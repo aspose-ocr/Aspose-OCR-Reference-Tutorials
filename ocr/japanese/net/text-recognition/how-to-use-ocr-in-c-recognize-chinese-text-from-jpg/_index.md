@@ -49,10 +49,6 @@ title: C#でOCRを使用する方法 – JPGから中国語テキストを認識
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-recognize-chinese-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – JPG から中国語テキストを認識する
 
 スマートフォンで撮影した画像から文字を取り出す **how to use OCR** について考えたことはありませんか？ あなたは一人ではありません。レシートスキャナー、翻訳アプリ、または自動データ入力など、実際のプロジェクトでは **extract text from image** ファイルを迅速かつ確実に取得する必要があります。
@@ -291,8 +287,3 @@ JPG にフレーズ “欢迎光临” が含まれている場合、コンソ�
 - [Aspose.OCR を使用した言語選択による画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [複数言語対応の Aspose OCR で画像テキストを認識する](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

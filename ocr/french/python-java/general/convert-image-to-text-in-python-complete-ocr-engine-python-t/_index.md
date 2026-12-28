@@ -33,10 +33,6 @@ title: Convertir une image en texte avec Python – Tutoriel complet sur le mote
 url: /fr/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une image en texte avec Python – Tutoriel complet du moteur OCR Python
 
 Vous avez déjà eu besoin de **convert image to text** sans savoir quelle bibliothèque choisir ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils essaient pour la première fois d'extraire des caractères d'un reçu numérisé ou d'une photo d'un panneau. Bonne nouvelle ? L'écosystème OCR de Python rend la tâche presque indolore.
@@ -175,8 +171,6 @@ Ces ajustements transforment souvent un **python ocr example** médiocre en code
 
 Voici le script complet, prêt à être exécuté, qui assemble toutes les pièces. Enregistrez‑le sous le nom `convert_image_to_text.py` et lancez `python convert_image_to_text.py`.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -184,8 +178,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte d'une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convertir une image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

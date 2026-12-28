@@ -22,10 +22,6 @@ title: 'बैच OCR कैसे करें: तेज़ समानां
 url: /hi/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बैच OCR कैसे करें: तेज़ समानांतर टेक्स्ट निष्कर्षण
 
 क्या आपने कभी सोचा है **how to batch ocr** जब आपके पास दर्जनों स्कैन किए हुए पेज, स्क्रीनशॉट और PDF फ़ाइलें मौजूद हों? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स इसी समस्या का सामना करते हैं: प्रत्येक फ़ाइल को एक‑एक करके प्रोसेस करना एक दर्दनाक बाधा बन जाता है।  
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 * यदि आपका OCR लाइब्रेरी async API देता है तो बिल्ट‑इन थ्रेड पूल को `asyncio` से बदलें।  
 
 प्रयोग जारी रखें—Tesseract, Azure Cognitive Services, या Google Vision को बदलें, और आप वही पैटर्न लागू होते देखेंगे। Happy OCR-ing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

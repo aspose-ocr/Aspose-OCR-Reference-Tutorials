@@ -22,10 +22,6 @@ title: Javaで並列処理を用いたバッチOCRの方法
 url: /ja/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでバッチOCRを行う方法 – 完全ガイド
 
 何十枚ものPNGスクリーンショットが目の前にあるときに、**how to batch OCR** と疑問に思ったことはありませんか？ あなたは一人ではありません。単一画像のデモが動作し、実際の作業負荷――数百ファイル――がCPUを圧迫し始めると、ほとんどの開発者が壁にぶつかります。  
@@ -231,8 +227,3 @@ public class ParallelOcrDemo {
 Happy coding, and may your OCR pipelines run as fast as your coffee machine! 🚀
 
 ![複数CPUコアでバッチOCRを実行する並列OCRワークフローの図]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

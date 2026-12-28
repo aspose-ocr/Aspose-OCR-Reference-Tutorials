@@ -24,10 +24,6 @@ title: Как выполнить OCR в C# – извлечь текст из и
 url: /ru/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR в C# – Извлечение текста из изображения с помощью Aspose OCR
 
 Когда‑нибудь задумывались **как выполнять OCR** в C# без потери волос? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно извлечь текст из отсканированных форм, чеков или рукописных заметок. Хорошая новость? С Aspose OCR вы можете **извлекать текст из изображения** файлов всего в несколько строк кода.
@@ -198,8 +194,3 @@ namespace AsposeOcrDemo
 Счастливого кодинга, и пусть ваши результаты OCR всегда точны! 
 
 ![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

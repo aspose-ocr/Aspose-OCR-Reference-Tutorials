@@ -52,10 +52,6 @@ title: Hoe afbeeldingen voor OCR te preprocessen – Complete Python-gids
 url: /nl/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen voor OCR voor te bewerken – Complete Python-gids
 
 Heb je je ooit afgevraagd **hoe je afbeeldingen voor OCR moet voorbewerken** zodat de tekst kristalhelder uitkomt? Je bent niet de enige. Gescande documenten—vooral ruisende Duitse pagina’s—kunnen een nachtmerrie zijn voor elke OCR-engine. Het goede nieuws? Een paar slimme voorbewerkingsstappen kunnen een wazige, vlekkerige scan omtoveren tot een schone, machinaal leesbare afbeelding.
@@ -220,7 +216,6 @@ Probeer het script met je eigen scans, experimenteer met de parameters, en laat 
 
 Happy coding, en moge je OCR altijd accuraat zijn!
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -228,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

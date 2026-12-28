@@ -22,10 +22,6 @@ title: アラビア語画像から検索可能なPDFを作成する – 完全�
 url: /ja/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アラビア語画像から検索可能なPDFを作成する – 完全ガイド
 
 スキャンしたアラビア語の請求書から **検索可能なPDF** を作成したいが、元の外観を保ちつつテキストを選択可能にする方法が分からないことはありませんか？ あなたは一人ではありません。多くの文書自動化プロジェクトでは、画像をPDFに変換するだけでなく、ビジュアルレイアウトを保持し、検索エンジンがインデックスできる隠しテキスト層を追加することが課題となります。
@@ -254,8 +250,3 @@ class Program
 - **Azure Blob Storage との統合** – 生成した PDF を直接クラウドに保存し、下流のワークフローで活用する。
 
 Each of those topics naturally involves the secondary keywords **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

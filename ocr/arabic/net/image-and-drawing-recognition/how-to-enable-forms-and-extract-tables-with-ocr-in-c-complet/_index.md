@@ -48,10 +48,6 @@ title: كيفية تمكين forms c# واستخراج الجداول باستخ
 url: /ar/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين النماذج c# واستخراج الجداول باستخدام OCR في C#
 
 إذا كنت بحاجة إلى **enable forms c#** أثناء معالجة الفواتير أو الإيصالات أو أي مسح منظم، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم أيضًا **how to extract tables c#** من نفس الصورة وتشغيل OCR على الصورة في استدعاء واحد. في نهاية البرنامج التعليمي ستحصل على برنامج C# Console جاهز للتنفيذ يكتشف الجداول، يستخرج أزواج المفتاح‑القيمة، ويطبع كل شيء إلى وحدة التحكم.
@@ -329,11 +325,3 @@ public class OcrDemo
 - [كيفية تطبيق الترخيص في Aspose Ocr خطوة بخطوة دليل C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [كيفية تمكين GPU لـ Aspose Ocr خطوة بخطوة دليل](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

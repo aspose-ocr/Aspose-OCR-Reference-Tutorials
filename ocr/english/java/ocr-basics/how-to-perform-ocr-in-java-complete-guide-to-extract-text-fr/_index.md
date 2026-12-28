@@ -45,10 +45,6 @@ title: How to Perform OCR in Java – Complete Guide to Extract Text from Images
 url: /java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in Java – Complete Guide to Extract Text from Images
 
 Ever wondered **how to perform OCR** on a picture you snapped on your phone? You're not the only one. Whether you're building a receipt‑scanning app or just need to pull text out of a scanned PDF, **how to perform OCR** in Java is a skill that pays off quickly. In this tutorial we’ll walk through a practical example that **extracts text from image** files, **converts image to text**, and even shows you how to **read text from jpg** with just a few lines of code.
@@ -232,17 +228,10 @@ That snippet demonstrates how easy it is to scale from a single JPG to an entire
 - **Language Packs:** Most OCR SDKs let you download additional language data files. Adding a new pack lets you **convert image to text** for languages beyond English and Mongolian.
 - **PDF OCR:** Combine this code with Apache PDFBox to
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

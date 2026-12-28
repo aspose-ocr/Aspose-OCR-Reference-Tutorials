@@ -37,10 +37,6 @@ title: Cách thực hiện OCR trên hình ảnh bằng Aspose OCR và bộ xử
 url: /vi/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trên hình ảnh bằng Aspose OCR và bộ xử lý hậu‑xử lý AI trong Python
 
 Nếu bạn cần **thực hiện OCR trên hình ảnh** trong Python, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ học cách **tải hình ảnh để OCR**, chạy engine Aspose OCR, và **nhận dạng văn bản từ biên lai** với tùy chọn xử lý hậu‑xử lý dựa trên AI.
@@ -221,17 +217,10 @@ Bạn đã biết cách **thực hiện OCR trên hình ảnh** bằng Aspose OC
 
 Chúc lập trình vui vẻ!
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản: Trích Xuất Văn Bản Từ Hình Ảnh Bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Cách OCR Văn Bản Hình Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách Thực Hiện OCR trong C# – Trích Xuất Văn Bản Từ Hình Ảnh Bằng Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

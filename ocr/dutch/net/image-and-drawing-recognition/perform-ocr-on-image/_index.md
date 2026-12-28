@@ -10,10 +10,6 @@ url: /nl/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding OCR'en – OCR uitvoeren op afbeelding in OCR-afbeeldingsherkenning
 
 ## Inleiding
@@ -140,10 +136,3 @@ Door de bovenstaande stappen te volgen, weet u nu **hoe een afbeelding OCR'en** 
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

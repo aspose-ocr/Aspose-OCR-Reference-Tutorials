@@ -20,10 +20,6 @@ title: 如何提取 OCR 文本——完整指南
 url: /zh/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提取 OCR 文本 – 完整编程教程
 
 是否曾好奇 **如何从扫描文档中提取 OCR**，却不想得到一堆错别字和断行？你并不孤单。在许多实际项目中，OCR 引擎的原始输出往往是一段乱七八糟的文字，清理起来像是做家务。
@@ -271,8 +267,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

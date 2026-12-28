@@ -58,10 +58,6 @@ title: Wyodrębnij tekst z obrazu w Javie – Pobierz tekst z OCR
 url: /pl/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Javie – Pobieranie tekstu z OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, którą bibliotekę Java wybrać? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz paragony, wyciągasz numery seryjne ze zdjęć produktów, czy po prostu bawisz się w ciekawy projekt poboczny, przekształcenie zdjęcia w edytowalny tekst jest powszechną przeszkodą.
@@ -291,14 +287,8 @@ Uruchomienie tego programu daje taki sam wynik w konsoli, jak pokazano wcześnie
 
 Przeszliśmy przez wszystko, co potrzebne, aby **wyodrębnić tekst z obrazu** przy użyciu Javy: od dodania zależności OCR, po **załadowanie obrazu do OCR**,
 
-
 ## Powiązane samouczki
 
 - [rozpoznaj tekst na obrazie przy użyciu Aspose OCR – Pełny samouczek OCR w Javie](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Konwertuj obraz na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

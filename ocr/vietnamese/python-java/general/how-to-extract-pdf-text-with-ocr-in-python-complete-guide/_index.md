@@ -53,10 +53,6 @@ title: Cách Trích Xuất Văn Bản PDF Bằng OCR Trong Python – Hướng D
 url: /vi/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Văn Bản PDF bằng OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách trích xuất PDF** khi tệp chỉ là một hình ảnh quét chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như hợp đồng, hoá đơn, hoặc lưu trữ lịch sử—PDF bạn nhận được không có văn bản có thể chọn được. Tin tốt? Chỉ vài dòng Python có thể biến những trang chỉ có hình ảnh thành văn bản có thể tìm kiếm và chỉnh sửa.
@@ -226,8 +222,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Trích Xuất Văn Bản Từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Nhận Dạng Văn Bản PDF – Các Hoạt Động OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
 - [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

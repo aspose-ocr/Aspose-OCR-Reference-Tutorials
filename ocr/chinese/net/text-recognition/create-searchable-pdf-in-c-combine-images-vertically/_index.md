@@ -19,10 +19,6 @@ title: 使用 C# 创建可搜索的 PDF – 垂直合并图像
 url: /zh/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建可搜索 PDF – 垂直合并图像
 
 是否曾经需要 **从少量扫描的 PNG 创建可搜索 PDF**，却不知从何入手？你并不孤单。在许多文档自动化项目中，最大痛点就是将一堆图像文件转换为一个整洁、可搜索的 PDF，以便索引和共享。
@@ -217,8 +213,3 @@ canvas.Save("combined_manual.png");
 动手试一试，尝试不同的过滤器，让你的文档自动化流水线更加顺畅。如遇到任何问题，欢迎留言——祝编码愉快！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

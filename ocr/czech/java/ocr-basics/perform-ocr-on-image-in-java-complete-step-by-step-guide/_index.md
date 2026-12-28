@@ -50,10 +50,6 @@ title: Provádějte OCR na obrázku v Javě – Kompletní krok‑za‑krokem pr
 url: /cs/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění OCR na obrázku v Javě – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **perform OCR on image** soubory, ale nebyli jste si jisti, kterou knihovnu pro Javu zvolit? Nejste v tom sami. Ať už vytváříte skener účtenek, archiv dokumentů, nebo jste jen zvědaví, jak převést obrázky na prohledávatelný text, naučit se **perform OCR on image** s Javou je užitečná dovednost.
@@ -319,8 +315,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

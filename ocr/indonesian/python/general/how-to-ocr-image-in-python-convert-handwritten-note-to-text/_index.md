@@ -24,10 +24,6 @@ title: Cara OCR Gambar di Python – Mengubah Catatan Tangan menjadi Teks
 url: /id/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Gambar di Python – Mengonversi Catatan Tertulis Tangan menjadi Teks
 
 Pernah bertanya-tanya **how to OCR image** file yang berisi tulisan tangan berantakan? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka harus mengubah catatan yang dipindai menjadi teks yang dapat diedit, terutama ketika catatan tersebut ditulis dengan coretan bukan diketik. Kabar baiknya? Dengan beberapa baris Python Anda dapat mengekstrak teks dari file gambar, mengonversi catatan menjadi teks, dan bahkan menyesuaikan mesin untuk karakter tulisan tangan.
@@ -266,8 +262,3 @@ A: Coba pra‑proses gambar: tingkatkan kontras, terapkan filter median, atau bi
 ## Kesimpulan
 
 Kami telah menjawab pertanyaan inti **how to OCR image** di Python, mendemonstrasikan cara **extract text from image**, dan menunjukkan cara praktis untuk **convert note to text** menggunakan **python OCR example** yang ringkas. Dengan mengubah engine ke
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

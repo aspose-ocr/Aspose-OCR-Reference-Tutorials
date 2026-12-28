@@ -23,10 +23,6 @@ title: Выполнить OCR на изображении — повысить �
 url: /ru/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение OCR на изображении – повышение точности с Aspose OCR
 
 Когда‑нибудь вам нужно было **perform OCR on image** файлы, но вы постоянно получали искажённый вывод? Вы не одиноки. Во многих реальных проектах шумный, наклонённый скан может сбить с толку даже лучшие OCR‑движки, оставляя текст, который выглядит так, будто его набирала кошка, проходящая по клавиатуре.
@@ -220,8 +216,3 @@ class Program
 Не стесняйтесь экспериментировать с силой фильтров, пробовать разные форматы изображений или интегрировать этот код в более крупный сервис обработки документов. Возможности безграничны, когда OCR‑конвейер надёжный.
 
 Есть вопросы или интересный кейс? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

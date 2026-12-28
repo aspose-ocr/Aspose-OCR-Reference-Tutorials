@@ -25,10 +25,6 @@ title: Πώς να κάνετε OCR αραβικών σε C# – Πλήρης Ο
 url: /el/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR αραβικών σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR αραβικών** από ένα σαρωμένο έγγραφο χωρίς να ξοδεύετε ώρες ρυθμίζοντας παραμέτρους; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν προβλήματα όταν οι αραβικοί χαρακτήρες εμφανίζονται παραμορφωμένοι ή εξαφανίζονται. Τα καλά νέα; Με το Aspose OCR μπορείτε να μετατρέψετε μια εικόνα αραβικών σε καθαρό, αναζητήσιμο κείμενο με λίγες μόνο γραμμές κώδικα.
@@ -211,8 +207,3 @@ class ArabicDemo
 - Ενσωμάτωση της ροής εργασίας σε ένα ASP.NET Core API ώστε οι πελάτες να μπορούν να ανεβάζουν εικόνες και να λαμβάνουν κείμενο σε μορφή JSON.
 
 Δοκιμάστε τα και σύντομα θα γίνετε το άτομο-αναφοράς για OCR αραβικών στην ομάδα σας. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 Aspose OCR에 GPU를 활성화하는 방법 – 빠른 이미지
 url: /ko/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR을 위한 GPU 활성화 방법 – 빠른 이미지에서 평문 텍스트 변환
 
 Aspose OCR을 사용하여 사진을 편집 가능한 텍스트로 변환할 때 **GPU를 어떻게 활성화하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 대형 청구서나 스캔된 계약서를 처리할 때 성능 한계에 부딪히곤 합니다. 좋은 소식은? 그래픽 카드를 활용하면 이미지를 평문 텍스트로 변환하는 속도가 번개처럼 빠릅니다.
@@ -229,8 +225,3 @@ foreach (var file in files)
 <img src="gpu-ocr.png" alt="C#에서 Aspose OCR으로 GPU를 활성화하는 방법 – 이미지를 빠르게 평문 텍스트로 변환">
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남기거나 Aspose 공식 포럼에서 더 자세한 정보를 확인하세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

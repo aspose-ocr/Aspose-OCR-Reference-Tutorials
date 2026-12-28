@@ -48,10 +48,6 @@ title: GPUアクセラレーションOCRを有効にする – 完全C#ガイド
 url: /ja/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU 加速 OCR を有効化 – 完全 C# ガイド
 
 大規模なスキャン、特に TIF ファイルから高スループットでテキスト抽出が必要なとき、**GPU 加速 OCR を有効化**する方法で頭を抱えたことはありませんか？ あなたは一人ではありません。多くの開発者が壁にぶつかります。朗報です！ Aspose.OCR を使えば、**GPU 加速 OCR を有効化**し、**OCR 言語を設定**し、**TIF 画像からテキストを認識**するコードを数行で実装できます。
@@ -249,8 +245,3 @@ C# で **GPU 加速 OCR を有効化**し、**OCR 言語を設定**し、**TIF �
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET を使って画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

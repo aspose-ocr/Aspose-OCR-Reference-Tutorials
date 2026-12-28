@@ -21,10 +21,6 @@ title: PDFでOCRを実行する方法 – 手書きモード付きステップ�
 url: /ja/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFでOCRを実行する方法 – 完全チュートリアル
 
 Ever wondered **how to run OCR** on a multi‑language PDF that contains messy handwriting? You're not alone. In many real‑world projects—think invoice digitization or archival of historic letters—plain text extraction just isn’t enough. This guide shows you exactly how to run OCR on PDFs, load PDF OCR, switch to handwritten OCR mode, and then polish the results with a **Hugging Face OCR model** for spelling and grammar fixes.
@@ -285,8 +281,3 @@ Give it a spin with your own documents, experiment with different models, or int
 Happy OCR hacking!
 
 OCRハッキングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Chạy OCR trên PNG – Hướng dẫn Python toàn diện để trích 
 url: /vi/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên PNG – Hướng Dẫn Python Đầy Đủ Để Trích Xuất Văn Bản Từ Hình Ảnh
 
 Bạn đã bao giờ cần **run OCR on PNG** nhưng không chắc thư viện nào sẽ cho kết quả sạch sẽ, có cấu trúc? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như tự động hoá hoá đơn hoặc quét biên lai—bước đầu tiên là **extract text from image** và PNG là định dạng phổ biến vì nó giữ chất lượng không mất dữ liệu.
@@ -257,8 +253,3 @@ Next, you might explore:
 Hãy thử, điều chỉnh ngưỡng tin cậy, và xem quy trình xử lý tài liệu của bạn trở nên nhẹ nhàng. Có thêm câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình luận bên dưới—chúc OCR vui vẻ!  
 
 ![ví dụ chạy OCR trên PNG](run-ocr-on-png.png "run OCR on PNG – ví dụ hình ảnh kết quả OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

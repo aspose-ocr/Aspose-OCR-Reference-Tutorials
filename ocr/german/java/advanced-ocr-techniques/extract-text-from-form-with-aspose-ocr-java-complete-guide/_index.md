@@ -52,10 +52,6 @@ title: Text aus Formular mit Aspose OCR Java extrahieren – Komplettanleitung
 url: /de/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Formularen mit Aspose OCR Java extrahieren – Komplett‑Anleitung
 
 Haben Sie schon einmal **Text aus einem Formular** extrahieren müssen, wussten aber nicht, wie Sie nur die Felder anvisieren, die Sie benötigen? Sie sind nicht allein – die meisten Entwickler stoßen auf dasselbe Problem, wenn ein gescanntes Formular einen lauten Hintergrund oder unerwünschte Ränder hat. Die gute Nachricht? Mit Aspose OCR für Java können Sie ein bestimmtes Rechteck auswählen, die Drehung automatisch korrigieren und sauberen Text in wenigen Zeilen herausziehen.
@@ -251,8 +247,3 @@ Was kommt als Nächstes? Erweitern Sie den ROI, um mehrere Felder zu erfassen, e
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

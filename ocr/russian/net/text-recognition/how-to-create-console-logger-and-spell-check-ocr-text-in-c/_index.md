@@ -34,10 +34,6 @@ title: Как создать консольный логгер и проверя
 url: /ru/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать консольный логгер и выполнить проверку орфографии OCR‑текста в C#
 
 Если вам необходимо **создать консольный логгер** для диагностического вывода при обработке отсканированных документов, это руководство покажет полное решение. К концу урока вы сможете **корректировать OCR‑текст** с помощью встроенного пост‑процессора проверки орфографии, используя Aspose AI SDK.
@@ -186,8 +182,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

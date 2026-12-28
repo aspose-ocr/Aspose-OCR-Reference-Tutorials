@@ -52,10 +52,6 @@ title: Как извлечь текст из PDF с помощью OCR в Python
 url: /ru/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из PDF с помощью OCR в Python – Полное руководство
 
 Когда‑нибудь задавались вопросом **как извлечь содержимое PDF**, если файл представляет собой просто отсканированное изображение? Вы не одиноки. Во многих реальных проектах — контракты, счета‑фактуры, исторические архивы — получаемый PDF не содержит выделяемого текста. Хорошая новость? Пара строк кода на Python могут превратить такие страницы‑изображения в поисковый, редактируемый текст.
@@ -228,17 +224,10 @@ print(full_text)
 
 ![Как извлечь PDF с помощью OCR в Python](image.png "Как извлечь PDF с помощью OCR в Python")
 
-
 ## Что вам стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

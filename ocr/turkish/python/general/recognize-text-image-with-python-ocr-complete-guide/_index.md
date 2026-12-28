@@ -29,10 +29,6 @@ title: Python OCR ile metin görüntüsünü tanıma – Tam Kılavuz
 url: /tr/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR ile Metin Görüntüsü Tanıma – Tam Kılavuz
 
 Ağır bir çerçeve (framework) kullanmadan bir Python betiğinde **metin görüntüsü tanıma** nasıl yapılır hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir ekran görüntüsü, taranmış bir fiş ya da basit bir PNG'yi *load image OCR* edip metni geri almak için hızlı bir yol arıyor.  
@@ -242,7 +238,6 @@ Kendi ekran görüntülerinizle deneyin, görüntü ön işleme ile oynayın ve 
 
 ![recognize text image example](placeholder.png)
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -250,8 +245,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

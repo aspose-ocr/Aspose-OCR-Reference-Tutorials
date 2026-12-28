@@ -23,10 +23,6 @@ title: Extrair texto de PDF com OCR em Python – Guia passo a passo
 url: /pt/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de PDF com OCR Engine Python – Tutorial Completo
 
 Já precisou **extrair texto de PDF** mas o arquivo é apenas uma imagem escaneada? Você não está sozinho. Em muitos projetos reais o PDF que você recebe não tem texto selecionável, então a única solução é **ler PDF com OCR**.  
@@ -260,8 +256,3 @@ Próximos passos que você pode explorar:
 - Integrar com `pdf2image` para pré‑processar PDFs que contenham layouts complexos.  
 
 Experimente em um lote de faturas multi‑página, ajuste o limiar de confiança e veja como rapidamente você pode transformar PDFs escaneados em texto pesquisável e editável. Se encontrar algum problema, deixe um comentário abaixo — boa extração com OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hướng dẫn OCR bằng Python – Xử lý OCR hàng loạt dễ dàng
 url: /vi/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Python OCR – Xử Lý Hàng Loạt OCR Dễ Dàng
 
 Bạn đã bao giờ cần một **python ocr tutorial** thực sự cho phép bạn chạy OCR trên hàng chục tệp PNG mà không phải đau đầu không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn phải **load png image** các tệp, đưa chúng vào một engine, và sau đó dọn dẹp các tài nguyên AI khi hoàn thành.  
@@ -293,8 +289,3 @@ def free_resources():
 Bây giờ bạn đã có một **python ocr tutorial** minh họa cách **load png image** các tệp, thực hiện **batch OCR processing**, và quản lý **free AI resources** một cách có trách nhiệm. Ví dụ hoàn chỉnh, có thể chạy này cho thấy chính xác cách **recognize text from image** các đối tượng và dọn dẹp sau đó, vì vậy bạn có thể sao chép‑dán nó vào dự án của mình mà không phải tìm kiếm các phần còn thiếu.
 
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế các mô-đun `aocr` và `ai` đã stub bằng các thư viện thực như `pytesseract` và `torchvision`. Bạn cũng có thể mở rộng script để xuất JSON, đẩy kết quả lên cơ sở dữ liệu, hoặc tích hợp với bucket lưu trữ đám mây. Không có giới hạn—chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'دليل C# للتعرف الضوئي على الأحرف: استخرا�
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR بلغة C# – استخراج النص من الصور وملفات DJVU
 
 هل تساءلت يومًا كيف تستخرج النص من ملفات الصور دون أن تشعر بالإحباط؟ في هذا **c# OCR tutorial** سنستعرض مثالًا كاملًا وجاهزًا للتنفيذ ي استخراج النص من صورة عادية *و* مستند DJVU.  
@@ -244,8 +240,3 @@ Hello World
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، جرّب الكود على مستنداتك الخاصة، وتمنياتنا لك ببرمجة سعيدة! 
 
 ![لقطة شاشة من دليل c# OCR تُظهر مخرجات وحدة التحكم](/images/csharp-ocr-tutorial.png "دليل c# OCR – مثال مخرجات وحدة التحكم")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

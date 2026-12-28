@@ -22,10 +22,6 @@ title: Come fare OCR di immagini in batch – Guida rapida per estrarre testo da
 url: /it/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR batch su immagini – Guida rapida per estrarre testo da file JPEG
 
 Ti sei mai chiesto **come eseguire OCR batch su immagini** senza dover scrivere uno script separato per ogni file? Non sei l'unico. In molti progetti—scansione di fatture, digitalizzazione di archivi o moderazione di contenuti—abbiamo bisogno di estrarre testo da decine o centinaia di file JPEG in un'unica operazione. La buona notizia è che puoi farlo con poche righe di Python, ottenendo un motore riutilizzabile da inserire in qualsiasi pipeline.
@@ -210,8 +206,3 @@ Ora sai **come eseguire OCR batch su immagini** e affidabilmente **estrarre test
 Pronto per il passo successivo? Prova a sostituire la libreria `ocr` con Tesseract, sperimenta diversi pre‑processamenti dell'immagine (soglia, ridimensionamento), o alimenta il testo estratto a un modello di elaborazione del linguaggio naturale per una categorizzazione automatica. Il cielo è il limite, e hai ora una solida base su cui costruire.
 
 Buon coding, e che i tuoi batch OCR siano sempre privi di errori!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

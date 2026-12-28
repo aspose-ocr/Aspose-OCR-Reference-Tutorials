@@ -23,10 +23,6 @@ title: Aspose OCR로 검색 가능한 PDF 만들기 – 단계별 가이드
 url: /ko/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 검색 가능한 PDF 만들기 – 완전한 Aspose OCR 튜토리얼
 
 스캔한 TIFF에서 **검색 가능한 PDF**를 만들어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 사무 환경에서 **이미지에서 텍스트 인식**하고 PDF에 폰트를 삽입하는 기능은 특히 PDF/A‑2b 아카이빙 규격을 충족해야 할 때 필수적인 요소입니다.  
@@ -214,8 +210,3 @@ class Program
 - 필요 시 폰트 삽입 및 규격 준수 검증
 
 이제 **convert scanned image to pdf**하면서 텍스트를 검색 가능하게 만들고, 문서를 장기 보존할 수 있는 신뢰성 높은 방법을 갖추었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

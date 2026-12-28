@@ -23,10 +23,6 @@ title: OCR PDF Batch dengan GPU – Panduan Ekstraksi Teks Cepat
 url: /id/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch PDF OCR dengan GPU – Panduan Ekstraksi Teks Cepat
 
 Perlu menjalankan **batch PDF OCR dengan GPU** untuk mempercepat pemrosesan dokumen dalam jumlah besar? Dalam panduan ini kami akan menunjukkan cara **mengekstrak teks dari PDF** menggunakan mesin **GPU‑accelerated OCR** Aspose.OCR. Baik Anda menangani ribuan faktur atau memindai arsip hukum, kemampuan untuk mengatur bahasa OCR dan mengaktifkan GPU dapat menghemat menit—atau bahkan jam—dari beban kerja Anda.
@@ -256,8 +252,3 @@ Anda baru saja menguasai **batch PDF OCR dengan GPU**, belajar cara **mengekstra
 Cobalah pada dataset Anda sendiri—sesuaikan daftar bahasa, bereksperimen dengan perangkat GPU yang berbeda, atau bungkus logika dalam layanan latar belakang. Langit adalah batasnya ketika Anda menggabungkan OCR berperforma tinggi dengan alat .NET modern.
 
 Ada pertanyaan, atau menemukan kasus pinggir yang tidak dibahas di sini? Tinggalkan komentar atau buka issue di forum Aspose. Selamat coding, semoga proses OCR Anda cepat dan bebas error!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

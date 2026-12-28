@@ -30,10 +30,6 @@ title: Aspose OCR으로 검색 가능한 PDF 만들기 – 완전 프로그래�
 url: /ko/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 검색 가능한 PDF 만들기 – 완전 프로그래밍 가이드
 
 스캔한 이미지에서 **검색 가능한 PDF**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 OCR 프로젝트를 처음 접할 때 이 장벽에 부딪힙니다. 좋은 소식은 Aspose OCR이 이미지 로드, 결과 향상을 위한 이미지 정제, 그리고 최종적으로 검색 가능한 PDF 저장까지 전체 파이프라인을 매우 간단하게 만들어 준다는 점입니다.
@@ -202,8 +198,3 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

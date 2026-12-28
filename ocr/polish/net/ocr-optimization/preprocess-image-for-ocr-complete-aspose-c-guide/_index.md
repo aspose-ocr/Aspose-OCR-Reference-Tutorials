@@ -46,10 +46,6 @@ title: Przygotowanie obrazu do OCR – Kompletny przewodnik Aspose C#
 url: /pl/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstępne przetwarzanie obrazu dla OCR – Kompletny przewodnik Aspose C#
 
 Zastanawiałeś się kiedyś, jak **preprocess image for OCR**, aby tekst zawsze wychodził czysty? Nie jesteś jedyny — programiści nieustannie walczą z zaszumionymi skanami, niskokontrastowymi JPEG‑ami i nieprzewidywalnym oświetleniem. Dobre wieści? Dzięki kilku sprytnym poprawkom możesz **improve OCR accuracy** dramatycznie, a Aspose sprawia, że jest to bezbolesne.
@@ -224,8 +220,3 @@ Razem te kroki dają niezawodne, produkcyjne rozwiązanie OCR w zaledwie kilku l
 - [Wstępne przetwarzanie obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

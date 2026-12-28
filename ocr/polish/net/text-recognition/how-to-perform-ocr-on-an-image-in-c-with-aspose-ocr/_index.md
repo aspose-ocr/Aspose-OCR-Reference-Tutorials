@@ -35,10 +35,6 @@ title: How to perform OCR on an image in C# with Aspose.OCR
 url: /pl/net/text-recognition/how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR na obrazie w C# przy użyciu Aspose.OCR
 
 Jeśli potrzebujesz **wykonać OCR na obrazie** w aplikacji .NET, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak **wczytać obraz do OCR**, rozpoznać znaki cyrylicy oraz **wyodrębnić tekst z plików JPG** bez pisania jakiegokolwiek niskopoziomowego kodu przetwarzania obrazu.
@@ -222,8 +218,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konwersja obrazu na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

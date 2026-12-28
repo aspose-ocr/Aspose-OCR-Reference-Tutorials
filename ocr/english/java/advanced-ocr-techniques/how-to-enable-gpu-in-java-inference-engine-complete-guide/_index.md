@@ -41,10 +41,6 @@ title: How to Enable GPU in Java Inference Engine – Complete Guide
 url: /java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable GPU in Java Inference Engine – Complete Guide
 
 Ever wondered **how to enable GPU** for your Java inference engine but felt stuck at the configuration stage? You're not the only one. In many machine‑learning projects the bottleneck is the CPU, and flipping the switch to GPU can shave seconds—or even minutes—off each prediction.  
@@ -202,17 +198,10 @@ Ready for the next challenge? Try loading a larger model, experiment with mixed�
 
 If you hit a snag, revisit the “Common Pitfalls” table or drop a comment below. Happy coding, and enjoy the speed boost!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

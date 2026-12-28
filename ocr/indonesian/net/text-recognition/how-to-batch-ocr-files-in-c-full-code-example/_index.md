@@ -26,10 +26,6 @@ title: Cara melakukan batch OCR file di C# – Contoh Kode Lengkap
 url: /id/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan batch OCR file di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** sekumpulan PDF dan pemindaian gambar tanpa menulis loop terpisah untuk setiap file? Anda tidak sendirian. Kebanyakan pengembang menemui kendala ini ketika harus mengambil teks dari puluhan halaman sekaligus. Kabar baiknya? Dengan Aspose OCR Anda dapat memberi koleksi file ke satu mesin dan membiarkannya melakukan pekerjaan berat.
@@ -217,8 +213,3 @@ Jalankan `dotnet run` dari folder proyek dan saksikan console terisi dengan teks
 - **Pustaka alternatif**: Bandingkan Aspose OCR dengan Tesseract.NET jika Anda mencari opsi open‑source—keduanya dapat **mengekstrak teks dari pdf yang dipindai** tetapi berbeda dalam lisensi dan akurasi out‑of‑the‑box.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

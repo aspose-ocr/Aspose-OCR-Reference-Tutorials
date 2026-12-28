@@ -25,10 +25,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Σαρωμένα
 url: /el/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Σαρωμένα Αρχεία Χρησιμοποιώντας το Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αναζητήσιμο PDF** από ένα σωρό σαρωμένων εγγράφων αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν χτίζουν pipelines διαχείρισης εγγράφων. Το καλό νέο; Με το Aspose OCR μπορείτε να **μετατρέψετε σαρωμένο PDF**, να προσθέσετε OCR και να ρυθμίσετε την ποιότητα της εικόνας με λίγες μόνο γραμμές C#.
@@ -232,8 +228,3 @@ namespace SearchablePdfDemo
 Μη διστάσετε να αφήσετε σχόλιο αν αντιμετωπίσετε πρόβλημα ή ανακαλύψετε έξυπνη βελτίωση. Καλή προγραμματιστική δουλειά και απολαύστε τα άμεσα αναζητήσιμα PDFs! 
 
 ![Διάγραμμα ροής δημιουργίας αναζητήσιμου PDF που δείχνει OCR engine → ρυθμίσεις γλώσσας → επιλογές αποθήκευσης PDF → έξοδος αναζητήσιμου PDF](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

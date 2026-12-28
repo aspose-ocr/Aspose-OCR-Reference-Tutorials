@@ -25,10 +25,6 @@ title: Εκτέλεση OCR σε εικόνα με C# – Πλήρης οδηγ�
 url: /el/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα σε C# – Πλήρης Οδηγός Aspose OCR
 
 Κάποτε χρειάστηκε να **perform OCR on image** αρχεία αλλά δεν ήξερες ποια βιβλιοθήκη να επιλέξεις για ένα έργο C#; Δεν είσαι μόνος. Σε πολλές πραγματικές εφαρμογές — σκεφτείτε σαρωτές αποδείξεων, αναγνώστες πολυγλωσσικών πινακίδων ή ψηφιοποίηση αρχείων — η δυνατότητα **extract text from image** γρήγορα είναι καθοριστική.
@@ -197,8 +193,3 @@ ocrEngine.Settings.Language = Language.English; // or Language.Hindi, etc.
 Από εδώ μπορείτε να εξερευνήσετε επεξεργασία παρτίδων, ενσωμάτωση του αποτελέσματος OCR με API μετάφρασης, ή αποθήκευση των αποτελεσμάτων σε μια αναζητήσιμη βάση δεδομένων. Ό,τι και αν είναι το επόμενο βήμα σας, το βασικό μοτίβο παραμένει το ίδιο: αρχικοποιήστε τη μηχανή, ρυθμίστε τη γλώσσα, δώστε της μια εικόνα, και διαβάστε το κείμενο.
 
 Έχετε περισσότερες ερωτήσεις για OCR, πολυγλωσσική υποστήριξη ή βελτιστοποίηση απόδοσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

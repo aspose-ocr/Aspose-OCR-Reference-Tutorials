@@ -30,10 +30,6 @@ title: Pra-proses Gambar untuk OCR di C# – Panduan Lengkap Aspose OCR
 url: /id/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra‑proses Gambar untuk OCR di C# – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara **preprocess image for OCR** sehingga mesin membaca setiap karakter dengan sempurna? Anda bukan satu‑satunya. Dalam banyak proyek dunia nyata—seperti kwitansi yang dipindai, foto ID yang buram, atau faktur yang diputar—gambar mentah tidak akan cukup. Kabar baik? Dengan perpustakaan Aspose OCR Anda dapat membersihkan, mengoreksi kemiringan, dan mengurangi noise gambar dalam beberapa baris kode, lalu menyerahkannya ke mesin OCR untuk hasil yang tepat.
@@ -218,8 +214,3 @@ Memahami nuansa ini membantu Anda memutuskan **when to preprocess image for OCR*
 ## Kesimpulan
 
 Kami baru saja membahas cara **preprocess image for OCR** di C# menggunakan Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

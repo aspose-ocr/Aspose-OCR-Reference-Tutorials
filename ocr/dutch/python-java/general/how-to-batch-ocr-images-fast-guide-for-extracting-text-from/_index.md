@@ -20,10 +20,6 @@ title: Hoe batch-OCR op afbeeldingen toepassen – Snelle gids voor het extraher
 url: /nl/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch OCR‑afbeeldingen – Snelle gids voor het extraheren van tekst uit JPEG‑bestanden
 
 Heb je je ooit afgevraagd **hoe je batch OCR‑afbeeldingen** kunt uitvoeren zonder voor elk bestand een apart script te schrijven? Je bent niet de enige. In veel projecten—factuurscanning, archiefdigitalisering of contentmoderatie—moeten we tekst uit tientallen of honderden JPEG‑bestanden in één keer halen. Het goede nieuws is dat je dit kunt doen met slechts een paar regels Python, en dat je een herbruikbare engine krijgt die je in elke pipeline kunt gebruiken.
@@ -211,8 +207,3 @@ Je weet nu **hoe je batch OCR‑afbeeldingen** kunt uitvoeren en betrouwbaar **t
 Klaar voor de volgende stap? Probeer de `ocr`‑bibliotheek te vervangen door Tesseract, experimenteer met verschillende beeld‑pre‑processing (drempeldetectie, schalen), of voer de geëxtraheerde tekst in een natural‑language‑processing‑model voor automatische categorisatie. De mogelijkheden zijn eindeloos, en je hebt een solide basis om op voort te bouwen.
 
 Veel plezier met coderen, en moge je OCR‑batches altijd foutloos zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

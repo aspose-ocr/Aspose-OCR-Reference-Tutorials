@@ -27,10 +27,6 @@ title: Как распознать изображение с помощью Aspo
 url: /ru/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR изображения с Aspose OCR – ускоренный с помощью GPU C# Руководство
 
 Когда-нибудь задавались вопросом **как выполнить OCR изображения**, когда файл — массивный скан 300 DPI, а вам нужны результаты за секунды? Вы не одиноки — разработчики постоянно борются с медленными OCR‑движками, работающими только на CPU, особенно с изображениями высокого разрешения. Хорошая новость? Aspose OCR позволяет использовать ваш GPU, резко сокращая время обработки при сохранении высокой точности.
@@ -190,8 +186,3 @@ image = image.AdjustContrast(1.2f).ApplyThreshold(0.5f);
 Далее вы можете изучить **пакетную обработку** (цикл по папке сканов) или интегрировать результат OCR в **поисковый индекс** для быстрого поиска документов. Оба направления естественно вытекают из рассмотренных здесь концепций и идеально подходят для последующих проектов.
 
 Счастливого кодинга, и пусть ваши OCR‑конвейеры будут быстрыми и безошибочными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

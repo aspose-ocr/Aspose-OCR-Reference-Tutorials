@@ -33,10 +33,6 @@ title: 'Aspose ile Korece Dil OCR: Görüntüyü PDF''ye Dönüştür ve C#''ta 
 url: /tr/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile Korece Dil OCR'ı: Görüntüyü PDF'ye Dönüştürme ve C#'ta Metin Çıkarma
 
 Hiç **Korece Dil OCR**'ını bir resimde, hiçbir şeyi buluta göndermeden çalıştırmayı düşündünüz mü? Tek başınıza değilsiniz. Sokak işaretlerini dijitalleştiriyor, fişleri işliyor ya da çok dilli bir arama indeksi oluşturuyorsanız, Korece karakterleri yerel olarak tanıyabilmek zaman, para ve gizlilik sorunlarından tasarruf sağlar.
@@ -271,14 +267,8 @@ Aspose.OCR, `Language = Language.AutoDetect` ayarına izin verir ya da bitwise O
 
 What’s next
 
-
 ## İlgili Öğreticiler
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

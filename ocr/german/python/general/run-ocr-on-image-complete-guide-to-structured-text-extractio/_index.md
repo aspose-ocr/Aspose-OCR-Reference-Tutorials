@@ -24,10 +24,6 @@ title: OCR auf Bild ausführen – Vollständiger Leitfaden zur strukturierten T
 url: /de/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild ausführen – Komplettanleitung zur strukturierten Textextraktion
 
 Haben Sie jemals **run OCR on image**-Dateien ausführen müssen, waren sich aber nicht sicher, wie Sie die genauen Positionen jedes Wortes beibehalten? Sie sind nicht allein. In vielen Projekten – Belegscan, Formulardigitalisierung oder UI-Tests – benötigen Sie nicht nur den Rohtext, sondern auch die Begrenzungsrahmen, die Ihnen zeigen, wo jede Zeile im Bild liegt.  
@@ -230,8 +226,3 @@ Sie haben nun eine solide, eigenständige Lösung, um **run OCR on image** und *
 Was kommt als Nächstes? Versuchen Sie, die `aocr`‑Engine durch eine andere Bibliothek (Tesseract, EasyOCR) zu ersetzen und sehen Sie, wie sich deren strukturierte Ausgaben unterscheiden. Experimentieren Sie mit verschiedenen Nachbearbeitungsstrategien, wie Rechtschreibprüfung oder benutzerdefinierten Regex‑Filtern, um die Genauigkeit für Ihr Fachgebiet zu steigern. Und wenn Sie eine größere Pipeline bauen, überlegen Sie, die `(text, bounds)`‑Paare in einer Datenbank für spätere Analysen zu speichern.
 
 Viel Spaß beim Programmieren und mögen Ihre OCR‑Projekte stets genau sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

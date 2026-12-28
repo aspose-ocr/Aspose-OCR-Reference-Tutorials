@@ -23,10 +23,6 @@ title: Hur man räta upp bild med Aspose OCR – Komplett C#-guide
 url: /sv/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild med Aspose OCR – Komplett C#-guide
 
 Att räta upp en bild är ett vanligt hinder när du försöker extrahera text från ett snedvridet foto. Om du någonsin har haft problem med att **preprocess image for OCR**, kommer du att uppskatta en ren, rätad fil som också **reduces noise** innan du **recognize text from image**.  
@@ -217,8 +213,3 @@ Nedan är en platshållarillustration som visar den ursprungliga snedvridna bild
 Vi har gått igenom **how to deskew image** med Aspose OCR, gått igenom **preprocess image for OCR** med brusreducering, och demonstrerat ett rent sätt att **recognize text from image** i C#. Genom att kedja `AdaptiveDeskewFilter`, `NoiseReductionFilter` och ett valfritt `ColorChannelFilter` får du en robust pipeline som fungerar på de flesta verkliga foton.
 
 Vad blir nästa? Prova att byta ut den röda kanalfiltren mot
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

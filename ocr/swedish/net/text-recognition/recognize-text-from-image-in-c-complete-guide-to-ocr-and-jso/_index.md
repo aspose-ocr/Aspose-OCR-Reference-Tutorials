@@ -21,10 +21,6 @@ title: igenkänna text från bild i C# – Komplett guide till OCR och JSON
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild – Fullständig C# OCR‑handledning
 
 Har du någonsin behövt känna igen text från en bild men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. I många verkliga appar – utgiftsspårare, kvittoskannrar eller dokumentarkiv – är pålitlig textutvinning det första hindret.  
@@ -289,8 +285,3 @@ Nästa steg? Prova att mata in JSON‑filen i ett front‑end som ritar avgräns
 Har du fler frågor om OCR, Aspose eller JSON‑hantering? Lämna en kommentar nedan, och lycka till med kodandet! 
 
 ![Receipt image example for recognize text from image](receipt.jpg "Receipt image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

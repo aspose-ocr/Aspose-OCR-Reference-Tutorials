@@ -37,10 +37,6 @@ title: Python’da yerel AI modellerini listele – adım adım rehber
 url: /tr/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Yerel AI Modellerini Listeleme – adım adım kılavuz
 
 Geliştirme makinesinde **yerel AI modellerini** listelemeniz gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. AI modelinin başlatıldığını nasıl doğrulayacağınızı, model eksik olduğunda otomatik indirmeyi nasıl tetikleyeceğinizi ve sonunda modellerin depolandığı dizini nasıl görüntüleyeceğinizi göreceksiniz.
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Python ile makine öğrenmesi modellerini listeleme – Hızlı Kılavuz](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

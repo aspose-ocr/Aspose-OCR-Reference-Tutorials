@@ -23,10 +23,6 @@ title: C#'ta OCR Metni Nasıl Çıkarılır – Tam Adım Adım Rehber
 url: /tr/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Metni Nasıl Çıkarılır – Tam Adım‑Adım Kılavuz
 
 Hiç **OCR nasıl çıkarılır** sorusunu, özel ayrıştırıcılar yazmak için saatler harcamadan bir taranmış formdan merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—fatura işleme, pasaport tarama veya eski arşivleri dijitalleştirme gibi—bir görüntü dosyasından metni güvenilir bir şekilde çekmeniz gerekir. İyi haber? Aspose.OCR ile bunu sadece birkaç satır C# koduyla yapabilirsiniz.
@@ -250,8 +246,3 @@ C# kullanarak bir görüntüden **OCR metni nasıl çıkarılır** öğrendiniz.
 Bu rehberi faydalı bulduysanız, ekip arkadaşlarınızla paylaşın, depoyu yıldızlayın veya kendi OCR başarı hikayelerinizi yorum olarak bırakın. İyi kodlamalar!
 
 ![ocr örneğini nasıl çıkarılır](https://example.com/ocr-demo.png "ocr örneğini nasıl çıkarılır")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

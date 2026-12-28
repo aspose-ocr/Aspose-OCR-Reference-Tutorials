@@ -57,10 +57,6 @@ title: 在 Python 中获取 OCR 支持的字符 – 完整指南
 url: /zh/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 Python 中 OCR 支持的字符 – 完整指南
 
 有没有想过在玩转 OCR 引擎时，**获取特定语言的 OCR 支持字符**？你并不孤单。无论是构建收据扫描器还是多语言文档解析器，准确了解引擎能够识别哪些字形都是救命稻草。在本教程中，我们将完整演示整个过程——安装库、配置语言，最后列出这些字符——让你在几分钟内调试并微调 OCR 流程。
@@ -282,8 +278,3 @@ A: aocr 包含 `ARABIC` 枚举。字符列表会包含阿拉伯字形，但在�
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

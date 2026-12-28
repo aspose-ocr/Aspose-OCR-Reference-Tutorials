@@ -51,10 +51,6 @@ title: PDF képek tömörítése Java-val – Teljes kötegelt OCR PDF-hez útmu
 url: /hu/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF képek tömörítése Java-val – Teljes kötegelt OCR PDF útmutató
 
 Valaha szükséged volt **PDF képek tömörítésére**, miközben egy PNG mappát kereshető PDF-ekké alakítod? Nem vagy egyedül. Sok automatizálási folyamatban a legnagyobb gond az, hogy egyszerre kell egyensúlyozni a képminőséget, az OCR pontosságát és a végső PDF méretét.
@@ -279,8 +275,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/english/java/ocr-operations/)
 - [szöveg kép felismerése Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 C# 中进行图像 OCR 预处理——完整指南：清晰、对比�
 url: /zh/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 预处理图像 OCR – 在 C# 中进行清晰、对比度增强的文本提取
 
 是否曾经因为源图片倾斜、噪声过多或难以辨认而需要 **预处理图像 OCR**？你并不孤单。在许多实际项目中——比如扫描收据、数字化旧文档，或将数据输入机器学习流水线——原始图像很少是完美的。  
@@ -223,8 +219,3 @@ class Program
 
 *展示预处理流水线的示意图*  
 ![预处理图像 OCR 工作流](https://example.com/ocr-workflow.png "预处理图像 OCR 工作流")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

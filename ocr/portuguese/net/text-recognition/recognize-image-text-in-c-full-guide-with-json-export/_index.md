@@ -22,10 +22,6 @@ title: reconhecer texto de imagem em C# – Guia completo com exportação JSON
 url: /pt/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de imagem em C# – Guia Completo Passo a Passo
 
 Já precisou **reconhecer texto de imagem** de um recibo escaneado mas não tinha certeza de qual biblioteca escolher? Você não está sozinho. Em muitos aplicativos do mundo real—rastreadores de despesas, processadores de faturas, até ferramentas de acessibilidade—extrair as palavras de uma foto é o primeiro obstáculo.  
@@ -245,8 +241,3 @@ O que vem a seguir? Experimente trocar o Aspose por outro motor (Tesseract, Micr
 Tem perguntas sobre escalabilidade, tratamento de erros ou integração com Azure Functions? Deixe um comentário ou me avise no GitHub. Boa codificação, e que seu OCR esteja sempre nítido! 
 
 ![Captura de tela da saída JSON do OCR – exemplo de reconhecer texto de imagem](https://example.com/ocr-example.png "exemplo de reconhecer texto de imagem")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

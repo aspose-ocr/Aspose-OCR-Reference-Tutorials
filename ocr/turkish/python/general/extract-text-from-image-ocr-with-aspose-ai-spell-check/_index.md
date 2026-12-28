@@ -25,10 +25,6 @@ title: görüntüden metin çıkarma – Aspose AI Yazım Denetimi ile OCR
 url: /tr/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin çıkarma – Tam OCR ve Yazım‑Denetimi Rehberi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz ama hangi kütüphanenin hem hız hem de doğruluk sağlayacağını bilmiyor muydunuz? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—fatura işleme, makbuz dijitalleştirme veya sözleşme tarama gibi—bir resimden temiz, aranabilir metin elde etmek ilk engeldir.
@@ -223,8 +219,3 @@ C: Kuantize `q4_k_m` versiyonu yaklaşık 1.5 GB. İlk çalıştırmadan sonra
 Bu öğreticide Aspose OCR kullanarak **görüntüden metin çıkarma**, küçük bir AI modeli yapılandırma, yazım‑denetimi son işlemcisini uygulama ve güvenli bir şekilde **GPU kaynaklarını serbest bırakma** nasıl yapılır gösterdik. İş akışı, resmi yüklemekten temizlik yapmaya kadar her şeyi kapsar ve **faturadan metin tanıma** senaryoları için güvenilir bir boru hattı sunar.
 
 Sonraki adımlar? Yazım‑denetimini özel bir varlık‑çıkarma modeliyle değiştirmeyi deneyin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

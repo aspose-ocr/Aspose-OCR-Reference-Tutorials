@@ -67,10 +67,6 @@ title: Esegui OCR su PDF con Aspose.OCR – Guida completa C#
 url: /it/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su PDF con Aspose.OCR – Guida Completa C#
 
 Ti sei mai chiesto **come eseguire OCR su PDF** senza dover combattere con decine di strumenti da riga di comando? Non sei solo. Che tu stia digitalizzando fatture, archiviando vecchi rapporti o semplicemente abbia bisogno di una versione ricercabile di un contratto scansionato, trasformare un PDF statico in qualcosa di effettivamente ricercabile è una svolta.
@@ -293,8 +289,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Riconosci Testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/english/java/ocr-operations/)
 - [Come fare OCR su PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Converti Immagini in PDF C# – Salva Risultato OCR Multipagina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

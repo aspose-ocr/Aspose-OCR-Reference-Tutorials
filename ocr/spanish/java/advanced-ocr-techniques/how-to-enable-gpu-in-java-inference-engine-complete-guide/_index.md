@@ -42,10 +42,6 @@ title: Cómo habilitar la GPU en el motor de inferencia de Java – Guía comple
 url: /es/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar GPU en el motor de inferencia Java – Guía completa
 
 ¿Alguna vez te has preguntado **cómo habilitar GPU** para tu motor de inferencia Java pero te has quedado atascado en la etapa de configuración? No eres el único. En muchos proyectos de aprendizaje automático el cuello de botella es la CPU, y cambiar a GPU puede ahorrar segundos—o incluso minutos—en cada predicción.  
@@ -210,8 +206,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo usar OCR - Técnicas avanzadas con Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

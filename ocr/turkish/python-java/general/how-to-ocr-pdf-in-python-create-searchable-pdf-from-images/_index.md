@@ -48,10 +48,6 @@ title: Python'da PDF'yi OCR ile İşlemek – Görsellerden Aranabilir PDF Oluş
 url: /tr/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi OCR'lamak – Tarama Görüntülerini Aranabilir PDF'lere Dönüştürmek
 
 Hiç **PDF'yi OCR'lamak** istediğinizde elinizde sadece bir fatura ya da makbuzun taranmış görüntüsü olduğunu düşündünüz mü? Tek başınıza değilsiniz. Birçok ofiste gelen evraklar düz PNG ya da JPEG dosyaları olarak gelir ve bir sonraki adım—içeriği aranabilir hâle getirmek—bir kara kutu gibi görünür.  
@@ -279,17 +275,10 @@ Kendi faturalarınız, makbuzlarınız veya taranmış sözleşmelerinizle deney
 
 ![PDF'yi OCR'lamak örneği, orijinal görüntü ve aranabilir PDF katmanı gösteriyor](placeholder.png "PDF'yi OCR'lamak örneği")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

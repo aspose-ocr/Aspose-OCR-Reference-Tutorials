@@ -42,10 +42,6 @@ title: C#で画像からテキストを認識する – 完全なOCR例
 url: /ja/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを認識する – 完全な OCR 例
 
 画像からテキストを**認識**したいけれど、どのライブラリを選べば良いか分からないことはありませんか？ 請求書のスキャン、ID の検証、あるいは写真からキャプションを抽出するだけでも、画像ファイルからテキストを読み取る機能は生産性を大幅に向上させます。
@@ -215,8 +211,3 @@ A: まず PDF ページを画像に変換します（例: Aspose.PDF を使用�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

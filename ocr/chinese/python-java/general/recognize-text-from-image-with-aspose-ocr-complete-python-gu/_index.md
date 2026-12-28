@@ -44,10 +44,6 @@ title: 使用 Aspose OCR 识别图像中的文本 – 完整 Python 指南
 url: /zh/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 进行图像文字识别 – 完整 Python 指南
 
 是否曾经需要 **从图像中识别文字**，但不确定哪个库能够兼顾速度和准确性？你并不孤单。在文档自动化的世界里，能够 **对图像执行 OCR** 是日常需求——无论是数字化收据、扫描护照，还是从多语言标志中提取数据。
@@ -260,8 +256,3 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose OCR 进行多语言图像文字识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

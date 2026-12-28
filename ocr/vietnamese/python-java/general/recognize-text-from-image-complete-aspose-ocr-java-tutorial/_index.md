@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ hình ảnh – Hướng dẫn toàn diện
 url: /vi/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn đầy đủ Aspose OCR Java
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng cảm thấy bế tắc ở phần “làm‑thế‑nào‑để‑thực‑hiện” chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như quét hoá đơn, xác minh CMND, hoặc chỉ đơn giản là lấy chú thích từ ảnh—việc trích xuất văn bản đáng tin cậy từ một tệp JPEG có thể giống như săn một con kỳ lân.  
@@ -194,8 +190,3 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy xem xét:
 - **Xử lý hậu kỳ** bằng biểu thức chính quy để làm sạch các lỗi OCR thường gặp (ví dụ, “0” vs “O”).
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

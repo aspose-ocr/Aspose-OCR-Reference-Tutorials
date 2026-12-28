@@ -39,10 +39,6 @@ title: exemplo c# OCR cirílico – realizar OCR em texto cirílico
 url: /pt/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # exemplo c# ocr cirílico – executar OCR em texto cirílico
 
 Se você precisa de um **c# example ocr cyrillic**, este tutorial o guiará por todo o processo. Você aprenderá como configurar uma biblioteca C# OCR, carregar uma imagem que contém caracteres cirílicos e recuperar o texto puro do motor de reconhecimento.
@@ -202,8 +198,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como executar OCR em C# – Reconhecer texto cirílico com Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [ler texto de png – extrair texto cirílico com Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [Extrair texto de imagem em C# – Exemplo completo de Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

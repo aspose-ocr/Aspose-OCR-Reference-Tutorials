@@ -22,10 +22,6 @@ title: Görüntü Yükleme OCR – Python'da OCR Motoru Oluşturma – Tam Kıla
 url: /tr/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü OCR Yükleme – Python'da OCR Motoru Oluşturma
 
 Hiç **görüntü OCR** yüklemeniz gerekti ama nereden başlayacağınızı bilemediniz mi? Belki bir kütüphane denediniz, gizemli bir istisna aldınız ve “Şimdi ne yapacağım?” diye düşündünüz. Yalnız değilsiniz. Bu öğreticide sıfırdan bir OCR motoru oluşturmayı, görüntüleri güvenli bir şekilde yüklemeyi ve bir dosya eksik ya da bozuk olduğunda ortaya çıkan kaçınılmaz sorunları ele almayı adım adım göstereceğiz.
@@ -246,8 +242,3 @@ Unutmayın: sağlam OCR sadece seçtiğiniz kütüphane ile ilgili değildir; ay
 - OCR çıktısını bir veritabanına veya belge‑geri getirme senaryoları için bir arama indeksine entegre edin.
 
 Sorularınız veya karşılaştığınız tuhaf bir durum var mı? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

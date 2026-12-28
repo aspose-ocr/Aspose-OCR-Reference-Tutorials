@@ -26,10 +26,6 @@ title: OCR के लिए छवि को पूर्व-प्रसंस�
 url: /hi/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के लिए इमेज प्रीप्रोसेसिंग – एक पूर्ण जावा गाइड
 
 क्या आपने कभी **preprocess image for OCR** करने की कोशिश की है और फिर भी गड़बड़ आउटपुट मिला है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, एक कच्चा स्कैन या स्मार्टफ़ोन फोटो में skew, noise, या low contrast होता है जो सबसे स्मार्ट recognition engine को भी भ्रमित कर देता है। अच्छी खबर? एक छोटा preprocessing pipeline—de‑skew, denoise, binarize—OCR की सटीकता को बहुत बढ़ा सकता है।
@@ -218,8 +214,3 @@ ocrEngine.getRecognitionSettings().setLanguage(OcrLanguage.SPANISH);
 ---
 
 *क्या आप अपने OCR पाइपलाइन को बूस्ट करना चाहते हैं? कोड ले‑आउट करें, फ़िल्टरों को ट्यून करें, और सटीकता में बढ़ोतरी देखें। अगर कोई समस्या आती है, तो नीचे कमेंट करें—हैप्पी कोडिंग!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

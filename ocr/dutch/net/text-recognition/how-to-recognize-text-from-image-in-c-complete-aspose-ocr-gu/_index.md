@@ -27,10 +27,6 @@ title: Hoe tekst uit een afbeelding te herkennen in C# – Complete Aspose OCR-g
 url: /nl/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit afbeelding te herkennen – Complete Aspose OCR-gids
 
 Heb je je ooit afgevraagd **hoe je tekst uit een afbeelding kunt herkennen** wanneer het bestand enorm is en je CPU aanvoelt alsof hij vastzit in het verkeer? Je bent niet de enige. In veel real‑world projecten—denk aan factuurscanning of batchdocumentarchivering—ligt de bottleneck meestal bij de OCR‑stap, niet bij de rest van de pijplijn.
@@ -229,10 +225,7 @@ Probeer het, pas de batch‑grootte aan, en zie je OCR‑doorvoer stijgen. Wanne
 
 Heb je vragen of een lastig beeld dat niet wil meewerken? Laat een reactie achter, en laten we samen het probleem oplossen. Veel programmeerplezier!  
 
-
-
 ![hoe tekst uit afbeelding te herkennen met Aspose OCR GPU](ocr_gpu_example.png)
-
 
 ## Wat moet je hierna leren?
 
@@ -241,8 +234,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR‑beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hoe tekst uit afbeelding via URL te extraheren met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Hoe Aspose OCR te gebruiken voor JSON‑resultaat in beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

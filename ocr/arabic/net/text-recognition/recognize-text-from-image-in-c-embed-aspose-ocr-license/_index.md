@@ -20,10 +20,6 @@ title: التعرف على النص من الصورة في C# – تضمين ت�
 url: /ar/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في C# – تضمين ترخيص Aspose OCR
 
 هل احتجت يومًا إلى **التعرف على النص من صورة** في تطبيق C#؟ يصبح التعرف على النص من صورة باستخدام Aspose OCR سهلًا بمجرد تضمين الترخيص بشكل صحيح. في هذا الدليل سنوضح لك أيضًا كيفية **استخراج النص باستخدام OCR** وسنجيب على السؤال المتبقي **كيفية تضمين الترخيص** دون الحاجة إلى التعامل مع نظام الملفات.
@@ -226,8 +222,3 @@ dotnet run --project OcrDemo
 ما الخطوة التالية؟ جرّب تمرير مجموعة من الملفات إلى المحرك، جرب حزم اللغات، أو وجه ناتج OCR إلى فهرس بحث. النمط نفسه—تضمين الترخيص → تهيئة المحرك → تحميل الصورة → التعرف—يعمل مع ملفات PDF، TIFF متعددة الصفحات، وحتى تدفقات الكاميرا الحية.
 
 هل لديك أسئلة حول حالات خاصة أو تحتاج مساعدة في تصحيح صورة صعبة؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

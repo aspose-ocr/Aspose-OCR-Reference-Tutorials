@@ -52,10 +52,6 @@ title: 在 Python 中建立 AsposeAI 實例 – 簡明 OCR 指南
 url: /zh-hant/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立 AsposeAI 實例 – 簡明 OCR 教學
 
 如果你需要 **在 Python 中建立 AsposeAI 實例**，本教學將一步步帶你完成。無論你是要建構文件處理流水線，或是試驗 OCR，皆可看到如何以預設設定或自訂日誌回呼來啟動物件。
@@ -203,8 +199,3 @@ OCR succeeded, detected text length: 42
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

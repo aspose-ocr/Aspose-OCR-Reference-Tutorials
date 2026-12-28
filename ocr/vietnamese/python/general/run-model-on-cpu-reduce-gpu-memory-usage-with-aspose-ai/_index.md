@@ -43,10 +43,6 @@ title: Chạy mô hình trên CPU – Giảm việc sử dụng bộ nhớ GPU v
 url: /vi/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy Mô Hình trên CPU – Giảm Sử Dụng Bộ Nhớ GPU với Aspose AI
 
 Bạn đã bao giờ tự hỏi làm thế nào để **run model on CPU** khi máy chủ của bạn không có GPU sẵn có? Hoặc có thể bạn đang gặp lỗi hết bộ nhớ trên một GPU khiêm tốn và cần **reduce GPU memory usage** mà không làm giảm quá nhiều tốc độ. Trong hướng dẫn này, chúng tôi sẽ đi qua chính xác những bước đó: gắn một post‑processor, khởi tạo Aspose AI trên CPU, và tinh chỉnh số lượng lớp GPU để giữ dấu chân bộ nhớ ở mức tối thiểu.
@@ -204,8 +200,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Hướng Dẫn Aspose OCR – Nhận Diện Ký Tự Quang Ánh](/ocr/english/)
 - [Trích Xuất Văn Bản Từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách OCR Văn Bản Hình Ảnh Theo Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

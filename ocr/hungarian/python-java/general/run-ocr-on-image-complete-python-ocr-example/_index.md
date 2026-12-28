@@ -24,10 +24,6 @@ title: OCR futtatása képen – Teljes Python OCR példa
 url: /hu/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR futtatása – Teljes Python OCR példa
 
 Valaha is szükséged volt **run OCR on image** fájlok futtatására, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő szembesül ezzel, amikor először próbál szöveget kinyerni beolvasott dokumentumokból. Ebben az útmutatóban egy **Python OCR example**-t mutatunk be, amely lehetővé teszi **recognize text from PNG** fájlok, **load image for OCR**, és **extract words from image** bizalmi pontszámokkal – mindezt néhány sor kóddal.
@@ -236,8 +232,3 @@ Ezek a kiterjesztések közvetlenül az itt felépített alapra épülnek, lehet
 ### TL;DR
 
 Bemutattunk egy tömör, **python OCR example**-t, amely megmutatja, hogyan **load image for OCR**, **run OCR on image**, és **extract words from image**, miközben a bizalmi értékeket is jelzi. A teljes szkript készen áll a futtatásra, és most már tudod alkalmazni bármely projekthez, amelynek **recognize text from PNG** (vagy más formátum) szüksége van. Próbáld ki, állítsd be a bizalmi küszöböt, és nézd meg, hogyan válik alkalmazásod szöveg‑érzékennyé percek alatt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

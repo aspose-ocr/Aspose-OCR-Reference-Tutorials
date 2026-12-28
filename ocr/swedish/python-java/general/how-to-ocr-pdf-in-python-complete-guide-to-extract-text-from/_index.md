@@ -48,10 +48,6 @@ title: Hur man OCR:ar PDF i Python – Komplett guide för att extrahera text fr
 url: /sv/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man OCR:ar PDF i Python – Komplett guide för att extrahera text från PDF-filer
 
 Har du någonsin undrat **hur man OCR:ar PDF**-filer utan att kämpa med tunga skrivbordsverktyg? Du är inte ensam. I många verkliga projekt—tänk fakturautomatiskering eller digitalisering av arkivskanningar—behöver du ett pålitligt sätt att omvandla en skannad PDF till sökbar, redigerbar text.
@@ -267,17 +263,10 @@ Har du frågor om hur du hanterar krypterade PDF‑filer eller integrerar med mo
 
 ![Diagram showing the OCR PDF workflow – how to OCR PDF, load PDF from stream, recognize pages, and extract text](ocr-pdf-workflow.png "how to OCR PDF workflow diagram")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

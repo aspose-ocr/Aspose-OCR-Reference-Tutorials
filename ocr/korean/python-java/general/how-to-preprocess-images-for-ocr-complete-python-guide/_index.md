@@ -50,10 +50,6 @@ title: OCR을 위한 이미지 전처리 방법 – 완전한 파이썬 가이�
 url: /ko/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR을 위한 이미지 전처리 방법 – 완전한 파이썬 가이드
 
 OCR을 위한 이미지 전처리 방법이 궁금했던 적 있나요? 텍스트가 선명하게 나오도록 말이죠. 당신만 그런 것이 아닙니다. 스캔한 문서—특히 잡음이 많은 독일어 페이지—는 어떤 OCR 엔진에게도 악몽이 될 수 있습니다. 좋은 소식은? 몇 가지 스마트한 전처리 단계만으로 흐릿하고 잡음이 섞인 스캔을 깨끗하고 기계가 읽을 수 있는 이미지로 바꿀 수 있다는 것입니다.
@@ -225,8 +221,3 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

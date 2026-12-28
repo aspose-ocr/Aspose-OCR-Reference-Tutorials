@@ -25,10 +25,6 @@ title: Ekstrak Teks dari Gambar di C# – Panduan Langkah-demi-Langkah OCR Offli
 url: /id/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Panduan Langkah‑demi‑Langkah OCR Offline
 
 Pernah membutuhkan untuk **extract text from image** tetapi aplikasi Anda tidak dapat mengandalkan koneksi internet? Mungkin Anda sedang membangun pemindai aman yang berjalan pada perangkat sandboxed, atau Anda hanya ingin menghindari lonjakan latensi. Dalam kedua kasus, kabar baiknya adalah Aspose.OCR memungkinkan Anda **recognize text from png** secara lengkap offline.  
@@ -187,8 +183,3 @@ Anda sekarang tahu cara **extract text from image** file secara lengkap offline 
 Apa selanjutnya? Cobalah mengganti paket bahasa Inggris dengan bahasa lain, bereksperimen dengan pra‑pemrosesan gambar (thresholding, deskew), atau masukkan output OCR ke dalam pipeline bahasa alami untuk analisis sentimen. Langit adalah batasnya ketika Anda menggabungkan OCR offline dengan alat .NET modern.
 
 Selamat coding, dan semoga pemindaian Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

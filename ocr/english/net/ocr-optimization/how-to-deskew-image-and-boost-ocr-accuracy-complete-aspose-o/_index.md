@@ -71,10 +71,6 @@ title: How to Deskew Image and Boost OCR Accuracy – Complete Aspose OCR Guide
 url: /net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image and Boost OCR Accuracy – Complete Aspose OCR Guide
 
 How to deskew image is often the first hurdle when you need reliable OCR results. In this guide we’ll walk you through how to preprocess image for OCR using the Aspose.OCR library, covering everything from loading the image for OCR to recognizing text from image and finally how to improve OCR accuracy with a smart filter pipeline.
@@ -293,14 +289,8 @@ Give it a spin, experiment with additional filters, and watch your OCR results j
 
 ![Deskewed image example](deskewed_example.png){alt="how to deskew image using Aspose OCR"}
 
-
 ## Related Tutorials
 
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

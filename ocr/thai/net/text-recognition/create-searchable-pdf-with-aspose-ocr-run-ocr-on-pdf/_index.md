@@ -50,10 +50,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Aspose 
 url: /th/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR – รัน OCR บน PDF
 
 เคยต้อง **สร้างไฟล์ PDF ที่ค้นหาได้** จากกองเอกสารสแกนหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายกระบวนการทำงานของสำนักงาน สิ่งเดียวที่ขวางคุณจากการมีคลังข้อมูลที่ค้นหาได้เต็มรูปแบบคือเพียงไม่กี่บรรทัดของโค้ดที่รัน OCR บนหน้า PDF  
@@ -290,8 +286,3 @@ Searchable PDF created at: C:\Docs\handbook_searchable.pdf
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

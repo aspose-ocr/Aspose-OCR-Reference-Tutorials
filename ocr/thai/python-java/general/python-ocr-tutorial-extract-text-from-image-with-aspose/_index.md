@@ -22,10 +22,6 @@ title: บทเรียน OCR ด้วย Python – แยกข้อค�
 url: /th/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial – ดึงข้อความจากภาพด้วย Aspose
 
 เคยสงสัยไหมว่าจะแยกข้อความจากใบเสร็จที่เบลอหรือแบบฟอร์มที่สแกนโดยไม่ต้องใช้เวลาหลายชั่วโมงเขียน regex เอง? คุณไม่ได้เป็นคนเดียว ใน **python ocr tutorial** นี้เราจะอธิบายขั้นตอนการโหลดภาพสำหรับ OCR, การทำ OCR ใน Python, และสุดท้ายการจดจำข้อความจากไฟล์ใบเสร็จโดยใช้ไลบรารี Aspose OCR  
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 มีคำถามเกี่ยวกับการจัดการ PDF หลายหน้า หรือสคริปต์ที่ไม่ใช่ละติน? แสดงความคิดเห็นได้—ยินดีช่วยเหลือ!  
 
 **พร้อมที่จะยกระดับการอัตโนมัติเอกสารของคุณหรือยัง?** ดึงโค้ดมา, ทดลองกับภาพต่าง ๆ, แล้วให้ OCR Engine ทำงานหนักให้คุณ. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

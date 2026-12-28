@@ -22,10 +22,6 @@ title: 从阿拉伯文字图像创建可搜索PDF – 完整指南
 url: /zh/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从阿拉伯语图像创建可搜索 PDF – 完整指南
 
 是否曾需要 **创建可搜索 PDF**，将扫描的阿拉伯语发票转换为 PDF，却不确定如何在保持原始外观的同时让文本可选取？你并不孤单。在许多文档自动化项目中，挑战不仅是将图像转换为 PDF，还要保留视觉布局并添加搜索引擎能够索引的隐藏文本层。
@@ -254,8 +250,3 @@ class Program
 - **与 Azure Blob Storage 集成** – 直接将生成的 PDF 存入云端，供后续工作流使用。
 
 每个主题自然都会涉及次要关键词 **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

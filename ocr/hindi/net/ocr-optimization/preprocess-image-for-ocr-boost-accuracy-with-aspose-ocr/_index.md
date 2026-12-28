@@ -24,10 +24,6 @@ title: OCR के लिए छवि को पूर्व-प्रसंस�
 url: /hi/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के लिए इमेज प्रीप्रोसेस – एक पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **preprocess image for OCR** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन से फ़िल्टर वास्तव में अंतर लाते हैं? आप अकेले नहीं हैं—स्कैन किए गए पृष्ठ अक्सर तिरछे, धब्बेदार, या बस शोरयुक्त होते हैं, और यह किसी भी OCR इंजन को प्रभावित करता है।  
@@ -172,8 +168,3 @@ Thank you for your business!
 अगले कदम के लिए तैयार हैं? आउटपुट को CSV राइटर में फ़ीड करने, सर्च इंडेक्स में पुश करने, या `ContrastFilter` या `SharpenFilter` जैसे अन्य Aspose फ़िल्टर के साथ प्रयोग करने की कोशिश करें। जब आप ठोस प्रीप्रोसेसिंग को एक शक्तिशाली OCR इंजन के साथ मिलाते हैं तो संभावनाएँ असीमित हैं।
 
 कोडिंग का आनंद लें, और आपकी स्कैन हमेशा स्पष्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

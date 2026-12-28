@@ -24,10 +24,6 @@ title: Hoe het contrast in OCR te verbeteren – Complete Java‑voorverwerkings
 url: /nl/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Contrast te Verbeteren in OCR – Complete Java Pre‑processing Gids
 
 Heb je je ooit afgevraagd **hoe je contrast kunt verbeteren** zodat je OCR‑engine de tekst daadwerkelijk leest in plaats van onzin te produceren? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer de bronafbeelding donker, scheef of bezaaid met vlekjes is, en het resultaat is een frustrerende “recognize text from image” fout.  
@@ -210,8 +206,3 @@ Als je nieuwsgierig bent naar andere beeld‑verbeteringstrucs—zoals adaptieve
 ### Veel programmeerplezier!
 
 Nu weet je **how to enhance contrast** en het volledige pre‑processing verhaal dat een rommelige scan omzet in schone, doorzoekbare tekst. Laat een reactie achter als je tegen problemen aanloopt, of deel hoe je de pipeline voor je eigen projecten hebt aangepast. Laten we het OCR‑gesprek gaande houden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

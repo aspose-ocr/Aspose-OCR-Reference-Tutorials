@@ -44,10 +44,6 @@ title: 如何在 Java 中使用平行 OCR 從 PNG 提取文字
 url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用平行 OCR 從 PNG 提取文字
 
 如果您需要快速且可靠地**從 PNG 提取文字**，您來對地方了。無論是數位化發票、將螢幕截圖轉換為可搜尋的記錄，或是建立大規模檔案庫，將影像轉換為文字都是關鍵步驟。在本教學中，您將獲得完整、可直接執行的 Java 範例，使用 Aspose OCR 內建的平行引擎**大規模從 PNG 提取文字**。
@@ -292,10 +288,3 @@ A: 是的。`ParallelOptions` 設定確保在多次 OCR 呼叫時執行緒安全
 - [Aspose Ocr Java 範例：快速將影像轉換為文字](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Java 批次 OCR 處理指南：將影像轉換為文字](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose Ocr Java 範例：使用 GPU 從影像提取文字](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

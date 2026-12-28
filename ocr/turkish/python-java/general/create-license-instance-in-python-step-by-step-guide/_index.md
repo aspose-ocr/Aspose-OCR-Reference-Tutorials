@@ -45,10 +45,6 @@ title: Python'da lisans örneği oluşturma – Adım adım kılavuz
 url: /tr/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Lisans Örneği Oluşturma – Tam Kurulum Kılavuzu
 
 Python’da Aspose OCR için **create license instance** oluşturmanız mı gerekiyor? Doğru yerdesiniz. Bu öğreticide ayrıca **configure license path** nasıl yapılır, SDK’nın `.lic` dosyanızı nerede bulacağını nasıl ayarlarsınız, onu da göstereceğiz.
@@ -230,14 +226,8 @@ Bu bilgiyle OCR yeteneklerini web servislerine, masaüstü uygulamalarına ya da
 
 Dağıtım, Docker ya da birden fazla lisans yönetimi hakkında sorularınız mı var? Yorum bırakın, iyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása beolvasott fájlokból az Aspose OCR haszná
 url: /hu/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása beolvasott fájlokból az Aspose OCR használatával
 
 Valaha szükséged volt **kereshető PDF** létrehozására egy halom beolvasott dokumentumból, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával dokumentumkezelő csővezetékek építésekor. A jó hír? Az Aspose OCR segítségével **beolvasott PDF-et konvertálhatsz**, egy kis OCR-t adsz hozzá, és néhány C# sorral finomhangolhatod a képminőséget.
@@ -226,8 +222,3 @@ Mi a következő? Próbálj ki:
 Nyugodtan hagyj megjegyzést, ha elakadsz vagy találsz egy okos trükköt. Boldog kódolást, és élvezd a pillanatokban kereshető PDF-eket!
 
 ![Kereshető PDF folyamatábra, amely bemutatja: OCR motor → nyelvi beállítás → PDF mentési opciók → kereshető PDF kimenet](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

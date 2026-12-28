@@ -24,10 +24,6 @@ title: Hogyan növelhetjük a kontrasztot az OCR-ben – Teljes Java előfeldolg
 url: /hu/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan növelhetjük a kontrasztot az OCR-ben – Teljes Java előfeldolgozási útmutató
 
 Gondolkodtál már azon, **hogyan növelheted a kontrasztot**, hogy az OCR motorod tényleg elolvassa a szöveget ahelyett, hogy értelmetlen karaktereket adna ki? Nem vagy egyedül. A legtöbb fejlesztő szembe ütközik a problémával, amikor a forráskép sötét, ferde vagy foltokkal teli, és az eredmény egy frusztráló „szöveg felismerése képről” hiba.  
@@ -212,8 +208,3 @@ Ha érdekelnek más képnövelő trükkök – például adaptív küszöbölés
 ### Boldog kódolást!
 
 Most már tudod, **how to enhance contrast**, és ismered az egész előfeldolgozási folyamatot, amely egy rendezetlen beolvasást tiszta, kereshető szöveggé alakít. Hagyj kommentet, ha elakadsz, vagy oszd meg, hogyan szabályoztad a csővezetéket a saját projektjeidben. Tartsuk életben az OCR‑ról szóló beszélgetést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

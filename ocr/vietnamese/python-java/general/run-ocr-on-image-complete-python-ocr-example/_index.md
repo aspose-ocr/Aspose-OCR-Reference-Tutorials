@@ -24,10 +24,6 @@ title: Chạy OCR trên hình ảnh – Ví dụ hoàn chỉnh OCR bằng Python
 url: /vi/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh – Ví dụ Python OCR Hoàn chỉnh
 
 Bạn đã bao giờ cần **chạy OCR trên các tệp hình ảnh** nhưng không biết bắt đầu từ đâu? Bạn không cô đơn; nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên xử lý việc trích xuất văn bản từ tài liệu đã quét. Trong hướng dẫn này, chúng ta sẽ đi qua một **ví dụ Python OCR** cho phép bạn **nhận dạng văn bản từ PNG**, **tải hình ảnh cho OCR**, và **trích xuất các từ từ hình ảnh** kèm theo điểm tin cậy—tất cả chỉ trong vài dòng code.
@@ -236,8 +232,3 @@ Mỗi phần mở rộng này dựa trực tiếp trên nền tảng chúng ta �
 ### TL;DR
 
 Chúng tôi đã trình bày một **python OCR example** ngắn gọn, thể hiện cách **tải hình ảnh cho OCR**, **chạy OCR trên hình ảnh**, và **trích xuất các từ từ hình ảnh** đồng thời báo cáo độ tin cậy. Toàn bộ script đã sẵn sàng chạy, và bạn hiện đã có kiến thức để tùy chỉnh nó cho bất kỳ dự án nào cần **nhận dạng văn bản từ PNG** (hoặc các định dạng khác). Hãy thử, điều chỉnh ngưỡng tin cậy, và xem ứng dụng của bạn trở nên nhận thức được văn bản trong vài phút. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

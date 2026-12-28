@@ -55,10 +55,6 @@ title: Πώς να διορθώσετε την κλίση μιας εικόνα�
 url: /el/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση Εικόνας σε C# – Πλήρης Οδηγός Aspose.OCR
 
 Έχετε αναρωτηθεί **πώς να διορθώσετε την κλίση εικόνας** πριν τη δώσετε σε μια μηχανή OCR; Δεν είστε ο μόνος. Τα σαρωμένα έγγραφα συχνά φτάνουν κεκλιμένα, και αυτή η μικρή περιστροφή μπορεί να καταστρέψει τα αποτελέσματα αναγνώρισης. Τα καλά νέα; Με το Aspose.OCR μπορείτε να ευθυγραμμίσετε (deskew) και να καθαρίσετε τις εικόνες με λίγες μόνο γραμμές C#.
@@ -282,8 +278,3 @@ Total: $1,250.00
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -116,10 +116,6 @@ url: /zh-hant/java/ocr-operations/recognize-tiff/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for Java 從 TIFF 圖像提取文字
 
 在本完整指南中，您將學習如何使用 Aspose.OCR for Java **從 tiff 檔案提取文字**。無論您需要用於文件管理系統的可搜尋 PDF，或是想索引掃描的合約，本教學都會一步步帶領您——從安裝函式庫到列印 OCR 結果——讓您在數分鐘內開始處理 TIFF 圖像。
@@ -260,10 +256,3 @@ A: 加入 **[Aspose.OCR forum](https://forum.aspose.com/c/ocr/16)** 討論區，
 - [提取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/java/ocr-basics/)
 - [在 Aspose.OCR for Java 中辨識 PDF 文件的 OCR](/ocr/java/ocr-operations/recognize-pdf/)
 - [使用 Aspose.OCR 偵測區域模式在 Java 中提取圖像文字](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

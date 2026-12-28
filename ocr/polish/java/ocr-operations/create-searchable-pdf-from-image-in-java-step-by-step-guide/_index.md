@@ -24,10 +24,6 @@ title: Tworzenie przeszukiwalnego PDF z obrazu w Javie – przewodnik krok po kr
 url: /pl/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z obrazu w Javie – przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z zeskanowanego obrazu, ale nie wiedziałeś, które API wybrać? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy próbują zamienić bitmapę w PDF, który naprawdę można przeszukiwać. Dobra wiadomość? Dzięki Aspose OCR możesz to zrobić w kilku linijkach, a wynik wygląda dokładnie jak oryginalny obraz, jednocześnie będąc przeszukiwalnym tekstowo.
@@ -244,8 +240,3 @@ Jeśli ten przewodnik okazał się pomocny, wystaw gwiazdkę na GitHubie lub zos
 ![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

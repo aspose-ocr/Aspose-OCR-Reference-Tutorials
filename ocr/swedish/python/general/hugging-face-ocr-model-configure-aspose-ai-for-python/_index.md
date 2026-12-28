@@ -32,10 +32,6 @@ title: 'Hugging Face OCR-modell: konfigurera Aspose AI för Python'
 url: /sv/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hugging Face OCR-modell: konfigurera Aspose AI för Python
 
 Om du behöver arbeta med en Hugging Face OCR-modell i ett Python‑projekt, visar den här handledningen hur du konfigurerar OCR, bifogar en stavningskontroll‑postprocessor och frigör resurser på ett rent sätt. Du får se ett komplett, körbart exempel som integrerar Aspose AI‑hjälparen med OCR‑motorn.
@@ -227,8 +223,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur du korrigerar OCR‑resultat med Aspose OCR och Hugging Face – Steg‑för‑steg](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Hur du korrigerar OCR‑resultat med Aspose OCR och Hugging Face – Guide steg för steg](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Hur man korrigerar OCR‑resultat med Aspose OCR och Hugging Face – Steg‑för‑steg‑instruktion](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

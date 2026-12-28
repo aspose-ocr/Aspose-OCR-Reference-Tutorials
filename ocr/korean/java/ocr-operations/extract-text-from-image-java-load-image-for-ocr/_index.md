@@ -22,10 +22,6 @@ title: Java에서 이미지 텍스트 추출 – OCR을 위한 이미지 로드
 url: /ko/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 Java – Complete Guide
 
 이미지에서 **텍스트를 추출하고 싶지만** 어떤 라이브러리를 선택해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 OCR을 위해 이미지를 로드하고, 그 결과를 사용하기 어려운 형식으로 받아오는 단계에서 막히곤 합니다.  
@@ -222,8 +218,3 @@ public class JsonExportExample {
 ![extract text from image java](placeholder-image.png "extract text from image java")
 
 *Figure: Visual representation of the OCR pipeline – from image file to JSON output.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

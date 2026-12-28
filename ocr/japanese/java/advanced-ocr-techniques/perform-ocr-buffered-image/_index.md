@@ -66,10 +66,6 @@ url: /ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像をテキストに変換: BufferedImageを使用したAspose.OCRのOCR
 
 ## はじめに
@@ -207,18 +203,11 @@ A: `AsposeOCR` インスタンスを作成する前に、`License license = new 
 **テスト環境:** Aspose.OCR for Java 24.11 (執筆時点での最新)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/java/ocr-basics/)
 - [Aspose.OCR の検出領域モードで Java 画像からテキスト抽出](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

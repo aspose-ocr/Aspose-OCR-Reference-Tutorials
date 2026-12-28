@@ -25,10 +25,6 @@ title: Riconoscere il testo da un'immagine in C# – Guida completa a Aspose OCR
 url: /it/net/text-recognition/recognize-text-from-image-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere testo da immagine in C# – Tutorial completo Aspose OCR
 
 Hai mai dovuto **riconoscere testo da immagine** ma non sapevi quale libreria scegliere? Forse hai una serie di ricevute scannerizzate, uno screenshot PNG o una nota scritta a mano che vuoi trasformare in dati ricercabili. La buona notizia: con Aspose.OCR puoi farlo in poche righe di codice C#, e otterrai anche un file JSON ordinato da utilizzare in altri sistemi.
@@ -179,8 +175,3 @@ Passi successivi? Prova a importare il JSON in un indice di ricerca, combinarlo 
 Hai domande su casi limite o ottimizzazioni delle prestazioni? Lascia un commento qui sotto—buona programmazione! 
 
 ![recognize text from image demo](/images/ocr-demo.png "Diagram showing how Aspose OCR recognizes text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose OCR Örneği – C# için Adım Adım Rehber
 url: /tr/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Example – Full C# Walkthrough
 
 Hiç **aspose ocr example**'ın taranmış bir faturadan metin çıkarmak için nasıl çalıştığını merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde geliştiriciler aynı engelle karşılaşıyor: bir belgenin fotoğrafını, özel bir tanıma motoru yazmadan aranabilir, düzenlenebilir metne dönüştürmek.
@@ -260,8 +256,3 @@ Tanıma ayarlarını nasıl ince ayarlayacağınız ya da JSON çıktısını da
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

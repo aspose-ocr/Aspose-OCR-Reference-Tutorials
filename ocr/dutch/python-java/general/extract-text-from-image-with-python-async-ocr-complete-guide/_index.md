@@ -24,10 +24,6 @@ title: Tekst uit afbeelding halen met Python Async OCR – Complete gids
 url: /nl/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren met Python Async OCR – Complete gids
 
 Moet je snel **tekst uit afbeelding** extraheren? Met Python's async OCR kun je dat doen in slechts een paar regels code. Of je nu te maken hebt met een enorme .tif‑scan of een handvol JPEG's, deze tutorial laat je zien hoe je tif naar tekst converteert, afbeelding laadt voor OCR, en uiteindelijk tekst uit afbeelding herkent zonder je event‑loop te blokkeren.
@@ -246,8 +242,3 @@ Aspose ondersteunt meer dan 60 talen; raadpleeg de documentatie voor de exacte i
 Je hebt nu een solide **extract text from image**‑oplossing die Python’s `asyncio` en de asynchrone API van Aspose OCR Cloud benut. Door de bovenstaande stappen te volgen kun je **convert tif to text**, **load image for OCR** en **recognize text from image** uitvoeren op een non‑blocking manier—perfect voor zowel command‑line utilities als high‑traffic webservices.
 
 Wat nu? Probeer een map met scans te batchen, experimenteer met taalinstellingen, of pipe de OCR‑output naar een downstream NLP‑pipeline. De lucht is
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

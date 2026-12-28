@@ -51,10 +51,6 @@ url: /el/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετά-επεξεργασία OCR – λήψη επιλογών χαρακτήρων
 
 ## Εισαγωγή
@@ -209,15 +205,8 @@ Console.WriteLine("GetChoiceForRecognizedCharacters executed successfully");
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/net/ocr-optimization/)
 - [Καθορισμός επιτρεπόμενων χαρακτήρων OCR – Χρήση Aspose.OCR για .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -22,10 +22,6 @@ title: Bir formda OCR nasıl çalıştırılır – Görüntüden metin çıkarm
 url: /tr/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # form üzerinde ocr nasıl çalıştırılır – görüntüden metin çıkarma
 
 Hiç **ocr nasıl çalıştırılır** sorusunu, karmaşık kütüphanelerle saatler harcamadan bir taranmış belge üzerinde merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—faturaları dijitalleştirmek, sözleşmeleri arşivlemek ya da el yazısı formlardan veri çekmek—**görüntüden metin çıkarma** dosyaları günlük bir sıkıntı haline geliyor.
@@ -151,8 +147,3 @@ Taranmış bir formda **ocr nasıl çalıştırılır** konusundaki tüm adımla
 Sonraki adımlar? JPEG’i çok‑sayfalı bir TIFF ile değiştirin, farklı güven eşiklerini deneyin ya da çıktıyı otomatik veri girişi için bir veritabanına entegre edin. İşlemeye ihtiyaç duyduğunuz belgeler kadar geniş bir olasılık yelpazeniz var.
 
 OCR, görüntü ön‑işleme ya da lisanslama hakkında daha fazla sorunuz mu var? Aşağıya yorum bırakın, kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

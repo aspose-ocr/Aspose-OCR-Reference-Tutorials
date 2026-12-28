@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – طريقة سريعة 
 url: /ar/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في C# – طريقة سريعة لاستخراج نص ملفات PNG
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعي** لمجلد كامل من لقطات الشاشة دون كتابة حلقة لكل ملف؟ لست وحدك. في العديد من المشاريع—مثل رقمنة الفواتير أو أرشفة الإيصالات الممسوحة ضوئيًا—تنتهي بك الأمر بوجود عشرات، وأحيانًا مئات، من ملفات PNG التي تحتاج إلى استخراج نصها. الخبر السار؟ مع Aspose.OCR يمكنك **استخراج نص PNG** للصور بشكل متوازي، ويمكن إكمال العملية بأكملها في بضع أسطر فقط من C#.
@@ -242,8 +238,3 @@ Aspose يدعم العديد من اللغات؛ فقط أضف حزمة NuGet ا
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال الدالة الراجعة بدفع النتائج إلى قاعدة بيانات، أو أضف معالجة مسبقة للصور (مثل تصحيح الميل) قبل OCR. النمط قابل للتوسع بسهولة، لذا يمكنك تكييفه مع أي سيناريو معالجة دفعي تواجهه.
 
 برمجة سعيدة، ولتكن خطوط OCR الخاصة بك سريعة وخالية من الأخطاء!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

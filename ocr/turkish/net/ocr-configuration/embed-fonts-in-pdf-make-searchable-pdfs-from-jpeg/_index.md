@@ -25,10 +25,6 @@ title: PDF'ye Yazı Tipi Göm – JPEG'den Aranabilir PDF'ler Oluştur
 url: /tr/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Yazı Tipi Göm – JPEG'den Aranabilir PDF'ler Oluştur
 
 Tarayıcıdan oluşturulan PDF dosyalarına **yazı tiplerini gömmen** gerektiğinde hiç zorlandınız mı? Tek başınıza değilsiniz. Çoğu geliştirici, PDF'nin kendi makinesinde düzgün göründüğünü, ancak başka bir yerde açıldığında eksik metinler gösterdiğini fark eder; çünkü yazı tipleri gömülmemiştir.  
@@ -254,8 +250,3 @@ Aspose OCR, `EmbedFonts` true olduğunda metin yönünü otomatik değiştirir v
 5. Ayarladığınız seçeneklerle kaydedin.
 
 Artık bu akışı web servislerine, masaüstü yardımcı programlarına veya toplu işlere entegre ederek **görüntüyü anında aranabilir PDF'ye dönüştürebilirsiniz**. Bir sonraki adımda, çok sayfalı PDF'lerden veya zaten PDF olarak üretilen dosyalardan **aranabilir PDF** oluşturmayı keşfedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

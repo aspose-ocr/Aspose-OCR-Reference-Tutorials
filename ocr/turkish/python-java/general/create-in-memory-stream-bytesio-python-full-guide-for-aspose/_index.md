@@ -54,10 +54,6 @@ title: Python'da Bellek İçi Akış (BytesIO) Oluşturma – Aspose OCR Lisansl
 url: /tr/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bellek içi Akış BytesIO Python Oluşturma – Aspose OCR Lisanslama için Tam Kılavuz
 
 Bellek içi akış BytesIO Python **create in‑memory stream BytesIO Python** ihtiyacınız oldu mu, böylece bir lisansı doğrudan bir kütüphaneye dosya sistemine dokunmadan besleyebilirsiniz? Tek başınıza değilsiniz. Aspose OCR Python SDK ile çalışırken, birçok geliştirici “license file not found” hatasıyla karşılaşır çünkü lisansı diskteki bir dosyadan değil, bellek içi bir kaynaktan yüklemeye çalışırlar.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Python'da Aspose ile Görüntüyü Döndürme ve OCR Gerçekleştirme
 url: /tr/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Döndürme ve Aspose ile Python'da OCR Yapma
 
 Bir OCR motorunun metni gerçekten okuyabilmesi için **görüntüyü nasıl döndüreceğinizi** hiç merak ettiniz mi? Belki bir formu yan yatırarak taradınız ya da bir kamera çekimi saat yönünde 90° döndü. Bu durumda metin insan gözüyle düzgün görünür, ancak OCR motoru bir karmaşa görür. İyi haber? Yönlendirmeyi düzeltmek, ilgilendiğiniz bölgeyi kırpmak ve ardından metni çıkarmak birkaç satır Python ve Aspose kütüphanesi ile çocuk oyuncağı.
@@ -242,8 +238,3 @@ Daha ileri gitmek isterseniz şunları deneyin:
 - **Entegrasyon** (ör. çıkarılan veriyi bir veritabanına aktarma)
 
 Kodu kendi senaryonuza göre uyarlamaktan çekinmeyin ve kodlamanın tadını çıkarın! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

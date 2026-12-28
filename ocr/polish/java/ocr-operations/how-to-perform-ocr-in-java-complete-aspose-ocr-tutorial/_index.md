@@ -24,10 +24,6 @@ title: Jak wykonać OCR w Javie – Kompletny samouczek OCR Aspose
 url: /pl/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR w Javie – Kompletny samouczek Aspose OCR
 
 Zastanawiałeś się kiedyś, **jak wykonać OCR** na pliku PNG bez walki z niskopoziomowym przetwarzaniem obrazu? Nie jesteś sam. W wielu projektach — skanowanie faktur, digitalizacja paragonów lub po prostu wyciąganie tekstu ze zrzutów ekranu — programiści potrzebują niezawodnego sposobu na **rozpoznawanie tekstu z obrazu**. Dobra wiadomość? Dzięki Aspose OCR dla Javy możesz **konwertować obraz na tekst** w zaledwie kilku linijkach kodu.
@@ -227,8 +223,3 @@ Omówiliśmy **jak wykonać OCR** w Javie przy użyciu Aspose OCR, od licencjono
 Śmiało eksperymentuj z różnymi językami, ustawieniami DPI i przetwarzaniem wsadowym — te drobne zmiany często decydują o różnicy między prototypem a rozwiązaniem gotowym do produkcji. Jeśli podobał Ci się ten przewodnik, sprawdź nasze samouczki o **przetwarzaniu obrazu przed OCR** oraz **integracji wyników OCR z Elasticsearch** dla przeszukiwalnych archiwów dokumentów.
 
 Miłego kodowania i niech Twoje wyniki OCR zawsze będą krystalicznie czyste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

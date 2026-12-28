@@ -54,10 +54,6 @@ title: Cách thực hiện OCR trên hình ảnh PNG bằng Aspose.OCR trong C#
 url: /vi/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trên hình ảnh PNG với Aspose.OCR trong C#
 
 Nếu bạn cần **cách thực hiện OCR** trên một tệp PNG, hướng dẫn này sẽ cho bạn các bước chính xác để chuyển đổi PNG thành văn bản bằng Aspose.OCR. Dù bạn đang trích xuất văn bản Cyrillic từ tài liệu quét hoặc chỉ đơn giản là nhận dạng văn bản từ ảnh chụp màn hình PNG, giải pháp này hoạt động ngay lập tức và chỉ yêu cầu vài dòng mã C#.
@@ -315,8 +311,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách tải mô hình Aspose.OCR và trích xuất văn bản từ PNG trong C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [Cách thực hiện OCR trong C# – Nhận dạng văn bản Cyrillic với Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Cách thực hiện OCR hàng loạt trong C# – Cách nhanh để trích xuất văn bản từ các tệp PNG](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

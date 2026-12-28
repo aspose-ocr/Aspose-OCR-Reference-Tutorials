@@ -47,10 +47,6 @@ title: OCR végrehajtása képen az Aspose AI segítségével – Teljes útmuta
 url: /hu/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen Aspose AI‑val – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **végezz OCR‑t képfájlokon** anélkül, hogy nehéz könyvtárakkal kellene bajlódni? Sok valós alkalmazásban csak a szöveget kell kinyerni egy beolvasott számláról vagy nyugtáról, majd esetleg egy helyesírás‑ellenőrzővel megtisztítani. A jó hír, hogy az Aspose AI ezt gyerekjátékra egyszerűsíti, és **kivonhatod a tiszta szöveget a képből** egyetlen, áttekinthető szkriptben.
@@ -234,7 +230,6 @@ Innen tovább felfedezheted a saját szótárak hozzáadását, a javított szö
 
 Nyugodtan kísérletezz – cseréld le a képet, módosítsd a post‑processzor beállításait, vagy láncolj hozzá további AI modulokat. Ha elakadsz, írj egy megjegyzést alul; jó kódolást!
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
@@ -242,8 +237,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

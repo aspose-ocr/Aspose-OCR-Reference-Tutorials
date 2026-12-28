@@ -26,10 +26,6 @@ title: C#'ta Görüntüden Metni Tanıma – Tam Aspose OCR Kılavuzu
 url: /tr/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Tanıma – Tam Aspose OCR Kılavuzu
 
 Hiç **görüntüden metin tanımanın** dosya çok büyük olduğunda ve CPU’nuz trafik sıkışıklığında takılmış gibi hissettiğinde nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—örneğin fatura tarama veya toplu belge arşivleme—darboğaz genellikle OCR adımıdır, diğer pipeline adımları değil.
@@ -228,21 +224,12 @@ Deneyin, toplu boyutu ayarlayın ve OCR verimliliğinizin nasıl arttığını i
 
 Sorularınız veya iş birliğine ihtiyaç duyduğunuz zor bir görüntünüz varsa, aşağıya yorum bırakın, birlikte sorunları çözelim. İyi kodlamalar!  
 
-
-
 ![görüntüden metin tanıma Aspose OCR GPU kullanarak](ocr_gpu_example.png)
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.OCR ile Dil Kullanarak Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java ile URL’den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR ile JSON Sonucu Kullanarak Görüntü Tanıma](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

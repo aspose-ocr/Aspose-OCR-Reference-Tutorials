@@ -20,10 +20,6 @@ title: C#에서 TIFF를 텍스트로 변환 – 스캔된 이미지 텍스트 �
 url: /ko/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 TIFF를 텍스트로 변환 – 스캔 이미지 텍스트 추출
 
 **C#에서 TIFF를 텍스트로 변환**해야 하나요? 여러 페이지로 구성된 스캔 이미지가 검색 가능한 문자열로 바뀌지 않아 고민하고 계신 분들께 이 가이드는 완전한 실행 가능한 솔루션을 제공합니다. TIFF 파일을 Aspose OCR에 전달하고 순수 텍스트를 출력합니다—추가 서비스나 숨겨진 마법 없이.
@@ -230,8 +226,3 @@ namespace TiffToTextDemo
 ```
 
 `Program.cs`로 저장하고 `dotnet run`을 실행하면 텍스트가 출력되는 것을 확인할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /ar/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح ميل الصورة – حساب زاوية الميل للتعرف الضوئي على الأحرف
 
 مرحبًا بك في عالم Aspose.OCR لـ .NET، مكتبة قوية تتيح لك إضافة **معالجة ما قبل صورة OCR** مباشرةً إلى مشاريع C# الخاصة بك. في هذا البرنامج التعليمي سنوضح **كيفية تصحيح ميل الصورة** عن طريق حساب زاوية الميل، وهي خطوة حاسمة تحسن بشكل كبير **دقة OCR**. في النهاية ستفهم سير العمل بالكامل، من تحميل الصورة إلى استرجاع قيمة الدوران وتطبيقها على المستند الخاص بك.
@@ -190,7 +186,6 @@ Console.WriteLine(angle);
 **تم الاختبار مع:** Aspose.OCR 24.11 لـ .NET  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -201,8 +196,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [دورة التعرف على الصور بـ C# – حساب زاوية الميل من التدفق](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [كيفية استخدام OCR – حساب زاوية الميل من URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [معالجة ما قبل صورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

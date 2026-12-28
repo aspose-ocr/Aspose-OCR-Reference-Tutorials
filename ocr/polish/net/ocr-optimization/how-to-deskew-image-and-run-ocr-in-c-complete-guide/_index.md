@@ -24,10 +24,6 @@ title: Jak wyrównać obraz i uruchomić OCR w C# – Kompletny przewodnik
 url: /pl/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz i uruchomić OCR w C# – Kompletny przewodnik
 
 Jeśli kiedykolwiek zastanawiałeś się **jak prostować obraz** przed uruchomieniem OCR, jesteś we właściwym miejscu. W tym samouczku przeprowadzimy Cię przez zwiększanie kontrastu, ładowanie obrazu do OCR oraz w końcu **wyodrębnianie tekstu ze skanu** przy użyciu Aspose OCR.  
@@ -212,8 +208,3 @@ Wszystko to opiera się na podstawowych koncepcjach, które omówiliśmy: **how 
 Właśnie pokazaliśmy kompletny, gotowy do produkcji sposób na **how to deskew image** i uruchomienie OCR w C#. Łącząc filtr prostowania, krok odszumiania, zwiększenie kontrastu i binaryzator, otrzymujesz czyste wejście, które pozwala Aspose OCR niezawodnie **extract text from scan**.  
 
 Wypróbuj kod, dostosuj parametry filtrów do własnych dokumentów i zobacz, jak szybko poprawia się dokładność rozpoznawania. Masz pytania? zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

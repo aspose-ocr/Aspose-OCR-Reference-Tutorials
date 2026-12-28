@@ -59,10 +59,6 @@ title: Get OCR Supported Characters in Python – Complete Guide
 url: /python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get OCR Supported Characters in Python – Complete Guide
 
 Ever wondered how to **get OCR supported characters** for a specific language when you’re tinkering with an OCR engine? You’re not alone. Whether you’re building a receipt scanner or a multilingual document parser, knowing exactly which glyphs your engine can recognize is a lifesaver. In this tutorial we’ll walk through the whole process—installing the library, configuring the language, and finally listing those characters—so you can debug and fine‑tune your OCR pipeline in minutes.
@@ -277,17 +273,10 @@ Ready for the next step? Try pairing this character list with a custom word‑li
 
 Happy coding, and may your character sets always be complete!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

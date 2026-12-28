@@ -48,10 +48,6 @@ title: 如何在 C# 中使用 OcrEngine – 完整 OCR 指南
 url: /zh-hant/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OcrEngine – 完整 OCR 指南
 
 有沒有想過 **how to use OcrEngine** 在需要從掃描的 PDF 或多頁 TIFF 中提取文字時該怎麼做？你並不是唯一遇到這個問題的人——開發人員在嘗試自動化文件數位化時常常卡關。好消息是，只要幾行 C# 程式碼，你就能啟動 OCR 引擎，指向檔案，瞬間取得每一頁的文字。
@@ -312,8 +308,3 @@ namespace OcrEngineDemo
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何提取 OCR – OCR 設定](/ocr/english/net/ocr-configuration/)
 - [如何在 .NET 中使用 Aspose.OCR 處理封存影像](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

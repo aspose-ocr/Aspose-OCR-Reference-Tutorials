@@ -22,10 +22,6 @@ title: Aspose OCR을 사용하여 이미지에서 docx 만들기 – 단계별 C
 url: /ko/net/text-recognition/create-docx-from-image-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 docx 만들기 – 완전한 Aspose OCR C# 튜토리얼
 
 이미지에서 **create docx from image**를 빠르게 해야 하나요? Aspose OCR을 사용하면 C# 몇 줄만으로 바로 구현할 수 있습니다. 스캔한 계약서를 디지털화하든 손글씨 메모를 편집 가능한 Word 파일로 변환하든, 이 가이드는 전체 과정을 단계별로 안내합니다—복잡함 없이 명확한 코드만 제공합니다.
@@ -217,8 +213,3 @@ OCR 정확도는 300 dpi 이하에서 급격히 떨어집니다. 적절한 보
 이 기반을 바탕으로 **extract text from image**, **convert image to word**를 수행하고, 자체 프로젝트에서 “**how to use Aspose** for OCR image to docx”에 자신 있게 답변할 수 있습니다. 다양한 이미지 형식을 실험하고 저장 옵션을 조정하면 자동화 속도가 크게 향상되는 것을 확인할 수 있습니다.
 
 추가 아이디어가 있나요? 댓글을 남기고, 실험 결과를 공유하거나 다음 장을 탐색해 보세요—예를 들어 전체 기능을 갖춘 문서 변환 API를 구축하는 것처럼. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

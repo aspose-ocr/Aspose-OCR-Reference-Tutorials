@@ -22,10 +22,6 @@ title: c# OCR-handledning – Extrahera text från bilder och exportera till JSO
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR‑handledning – Extrahera text från bilder och exportera till JSON
 
 Har du någonsin undrat hur man extraherar text från en skannad faktura utan att spendera timmar på att skriva egna parserar? Du är inte ensam. I den här **c# OCR‑handledning** visar vi exakt hur du laddar en bild för OCR, kör igenkänningsmotorn och sedan **skriver JSON till fil** så att du kan föra data till efterföljande system.
@@ -212,8 +208,3 @@ Var och en av dessa utökningar bygger på de grundläggande koncept vi täckte:
 I denna **c# OCR‑handledning** gick vi igenom varje steg som krävs för att **ladda bild för OCR**, **extrahera text**, omvandla resultatet till en **OCR‑bild till JSON**‑payload, och slutligen **skriva JSON till fil**. Det kompletta kodexemplet är redo att infogas i vilket .NET‑projekt som helst, och förklaringarna ger dig den kontext du behöver för att anpassa lösningen till verkliga scenarier.
 
 Prova det med dina egna kvitton eller fakturor—justera bildförbehandlingen, experimentera med olika språk, och se JSON‑utdata växa. Om du stöter på problem, gå tillbaka till tabellen med fallgropar eller lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

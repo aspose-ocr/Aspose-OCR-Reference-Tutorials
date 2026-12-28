@@ -52,10 +52,6 @@ title: Wyodrębnianie tekstu z formularza przy użyciu Aspose OCR Java – Kompl
 url: /pl/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z formularza przy użyciu Aspose OCR Java – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **extract text from form**, ale nie byłeś pewien, jak skierować się tylko do interesujących Cię pól? Nie jesteś sam — większość programistów napotyka ten sam problem, gdy zeskanowany formularz ma zaszumione tło lub niechciane marginesy. Dobra wiadomość? Dzięki Aspose OCR for Java możesz precyzyjnie wybrać określony prostokąt, automatycznie skorygować obrót i wyciągnąć czysty tekst w kilku linijkach.
@@ -233,8 +229,3 @@ Co dalej? Spróbuj rozszerzyć ROI, aby objąć wiele pól, eksperymentuj z ró�
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
 - [Wyodrębnianie tekstu z obrazu Java z trybem wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

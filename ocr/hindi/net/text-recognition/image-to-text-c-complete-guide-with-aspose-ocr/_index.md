@@ -47,10 +47,6 @@ title: छवि से टेक्स्ट C# – Aspose OCR के साथ
 url: /hi/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट C# – Aspose OCR के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **image to text C#** रूपांतरण को लो‑लेवल पिक्सेल विश्लेषण से जूझे बिना कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन किए गए PNG या PDF से टेक्स्ट निकालना पड़ता है, और सामान्य “न्यूरल नेटवर्क लिखें” का तरीका बहुत अधिक है। इस ट्यूटोरियल में हम आपको एक साफ़, प्रोडक्शन‑रेडी तरीका दिखाएंगे जिससे आप PNG फ़ाइलों से टेक्स्ट निकाल सकें, OCR भाषा सेट कर सकें, और Aspose.OCR का उपयोग करके स्कैन किए गए पेज पढ़ सकें।
@@ -266,8 +262,3 @@ class Program
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/text-recognition/get-recognition-result/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

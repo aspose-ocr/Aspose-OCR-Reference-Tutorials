@@ -23,10 +23,6 @@ title: แยกข้อความจากภาพใน C# – บทเ�
 url: /th/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพ – คู่มือ OCR แบบออฟไลน์เต็มรูปแบบ
 
 เคยต้อง **recognize text from image** ขณะแอปของคุณทำงานบนเครื่องที่ไม่มีการเชื่อมต่ออินเทอร์เน็ตหรือไม่? บางทีคุณอาจกำลังสร้างเครื่องสแกนแบบฟิลด์, คีออสที่ปลอดภัย, หรือแค่ต้องการหลีกเลี่ยงความล่าช้าของบริการคลาวด์ ในบทแนะนำนี้เราจะพาไปดูโปรแกรม C# แบบ self‑contained ที่ **recognize text from image** ด้วย Aspose OCR และเราจะสาธิตวิธี **extract text from png** และ **load image for ocr** อย่างถูกต้องเมื่อทรัพยากรอยู่บนดิสก์
@@ -237,8 +233,3 @@ Hello World!
 ---
 
 *Happy coding! หากคุณเจออุปสรรคใด ๆ อย่าลังเลที่จะแสดงความคิดเห็นด้านล่าง—ผมจะพยายามช่วยคุณดึงข้อความออกจากภาพใด ๆ ไม่ว่าจะยากแค่ไหนก็ตาม*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Phát hiện ngôn ngữ tự động với OCR – Hướng dẫn Python
 url: /vi/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện Ngôn ngữ Tự động với OCR – Hướng dẫn Python Toàn diện
 
 Bạn đã bao giờ tự hỏi làm sao để một engine OCR *đoán* ngôn ngữ của tài liệu đã quét mà không cần bạn chỉ định trước? Đó chính là những gì **phát hiện ngôn ngữ tự động** thực hiện, và nó thực sự là một bước đột phá khi bạn làm việc với các PDF đa ngôn ngữ, ảnh biển hiệu đường phố, hoặc bất kỳ hình ảnh nào kết hợp nhiều chữ viết.  
@@ -233,14 +229,8 @@ Nếu bạn muốn tiến xa hơn, hãy cân nhắc:
 
 Hãy thử nghiệm với các định dạng ảnh khác nhau (`.jpg`, `.tif`) và xem độ chính xác phát hiện thay đổi như thế nào. Có câu hỏi hay ảnh khó đọc? Để lại bình luận bên dưới—chúc bạn lập trình vui!  
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [Cách OCR Văn bản Ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

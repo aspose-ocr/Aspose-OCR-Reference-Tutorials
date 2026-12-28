@@ -23,10 +23,6 @@ title: Voer OCR uit op afbeelding – Verhoog de nauwkeurigheid met Aspose OCR
 url: /nl/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding – Verbeter de nauwkeurigheid met Aspose OCR
 
 Heb je ooit **OCR op afbeelding** moeten uitvoeren, maar kreeg je steeds onsamenhangende output? Je bent niet de enige. In veel real‑world projecten kan een ruisachtige, scheve scan zelfs de beste OCR‑engines in de war brengen, waardoor je tekst krijgt die eruitziet alsof een kat over het toetsenbord heeft gelopen.
@@ -238,8 +234,3 @@ We hebben zojuist laten zien hoe je **OCR op afbeelding**‑bestanden kunt uitvo
 Voel je vrij om te experimenteren met filtersterktes, verschillende afbeeldingsformaten uit te proberen, of deze code te integreren in een grotere document‑verwerkingsservice. De mogelijkheden zijn eindeloos zodra de OCR‑pipeline solide is.
 
 Heb je vragen of een cool use‑case? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

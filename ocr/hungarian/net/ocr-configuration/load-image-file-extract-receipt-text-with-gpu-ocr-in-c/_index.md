@@ -25,10 +25,6 @@ title: Képfájl betöltése és nyugtatext kinyerése GPU OCR-rel C#‑ban
 url: /hu/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép fájl betöltése és nyugta szövegének kinyerése GPU OCR-rel C#-ban
 
 Valaha is szükséged volt **load image file** betöltésére és a nyugta pontos szövegének kinyerésére, de az OCR lépésnél elakadtál? Nem vagy egyedül. Sok valós alkalmazásban—költségkövetők, készletkezelő rendszerek vagy akár egyszerű nyugta‑szkennelő botok—a nyugta képének gyors olvasása igazi fordulópont lehet.  
@@ -217,8 +213,3 @@ A motor ezután a megfelelő karakterkészletet alkalmazza.
 Miután elsajátítottad az alapokat, fontold meg a következők felfedezését:
 
 * **Fine‑tuning OCR accuracy** – kísérletezz a `gpuEngine.RecognitionOptions` beállításokkal, például `EnableDeskew` vagy `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

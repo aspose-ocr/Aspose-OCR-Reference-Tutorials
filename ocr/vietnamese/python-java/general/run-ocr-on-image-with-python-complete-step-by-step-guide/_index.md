@@ -72,10 +72,6 @@ title: Chạy OCR trên hình ảnh bằng Python – Hướng dẫn chi tiết 
 url: /vi/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh bằng Python – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **run OCR on image** nhưng không chắc làm sao để lấy văn bản đáng tin cậy từ chúng? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một vấn đề khi các từ được trích xuất trông không ổn và điểm confidence là một bí ẩn.  
@@ -331,8 +327,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách đặt giá trị ngưỡng trong nhận dạng OCR hình ảnh](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

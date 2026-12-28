@@ -45,10 +45,6 @@ title: 使用 Python OCR 從圖像識別文字 – 完整指南
 url: /zh-hant/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 從圖像辨識文字 – 完整指南
 
 是否曾需要 **從圖像辨識文字**，卻發現結果像是亂碼？你並非唯一遇到這種情況的人。在許多小型企業的情境中——例如掃描收據、數位化發票，或從身分證上擷取資料——取得乾淨、可靠的輸出往往是流程順暢與頭痛不已的分水嶺。
@@ -240,8 +236,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

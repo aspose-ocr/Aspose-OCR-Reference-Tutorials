@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Yapılır – Metni Çıkar ve JSON Yaz
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Tam Kılavuz
 
 C#'ta OCR yapmak, **görüntüden metin çıkarma** dosyalarına ihtiyaç duyduğunuzda yaygın bir engeldir. Bu kılavuzda PNG'den metin tanımayı, ayrıntılı sonucu bir JSON dizesine dışa aktarmayı ve sonunda **write JSON file C#** tarzında kaydetmeyi adım adım göstereceğiz. Hiç taranmış bir formun önünde durup bu karalamaları aranabilir metne nasıl dönüştürebileceğinizi merak ettiniz mi? Yalnız değilsiniz; birçok geliştirici bu sorunu erken aşamalarda yaşar.
@@ -217,8 +213,3 @@ Başlangıçtan sona kadar C#'ta **how to perform OCR** sürecini gösterdik, **
 Sonraki adımda, toplu OCR boru hatlarını keşfedebilir, JSON çıktısını Azure Cognitive Search ile entegre edebilir veya özel dil modelleriyle deney yapabilirsiniz. C#'ta OCR temellerini kavradıktan sonra sınır yok.
 
 Herhangi bir sorunla karşılaştıysanız veya daha fazla uzantı için fikirleriniz varsa, aşağıya bir yorum bırakın. Kodlamaktan keyif alın ve o pikselli taramaları temiz, aranabilir verilere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

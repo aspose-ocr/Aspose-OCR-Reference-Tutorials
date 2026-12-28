@@ -38,10 +38,6 @@ title: Πώς να αναγνωρίσετε κείμενο από εικόνα �
 url: /el/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αναγνωρίσετε κείμενο από εικόνα python με το Aspose OCR
 
 Αν χρειάζεστε **αναγνώριση κειμένου από εικόνα python**, αυτό το tutorial σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Η χρήση του Aspose OCR μαζί με έναν προαιρετικό AI post‑processor σας προσφέρει αποτελέσματα υψηλότερης ποιότητας χωρίς να αφήσετε το οικοσύστημα της Python. Θα δείτε πώς να ρυθμίσετε την αυτόματη λήψη μοντέλου, να ορίσετε έναν προσαρμοσμένο φάκελο cache και να εφαρμόσετε έναν απλό post‑processor κεφαλαίων.
@@ -264,8 +260,3 @@ ai.free_resources()
 - [Μετατροπή Εικόνας σε Κείμενο: Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Πώς να Εκτελέσετε OCR σε Τιμολόγια – Εξαγωγή Κειμένου από Εικόνα με Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Μετατροπή εικόνας σε κείμενο: Εξαγωγή κειμένου από εικόνα με Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

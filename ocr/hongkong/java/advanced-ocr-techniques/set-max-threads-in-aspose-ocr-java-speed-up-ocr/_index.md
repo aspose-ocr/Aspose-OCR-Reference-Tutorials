@@ -18,10 +18,6 @@ title: 在 Aspose OCR Java 中設定最大執行緒 – 加速 OCR
 url: /zh-hant/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose OCR Java 中設定最大執行緒 – 加速 OCR
 
 有沒有想過在 Java 使用 Aspose OCR 時如何 **set max threads**？設定最大執行緒可以讓你 **speed up OCR**，並在多核心機器上更快地 **extract text image** 檔案。在本教學中，我們將逐步示範一個完整、可直接執行的範例，說明如何配置平行處理、為何重要，以及預期的輸出結果。
@@ -187,8 +183,3 @@ public class ParallelOcrDemo {
 
 1. **先行效能分析** – 先執行未使用任何平行設定的基準測試，然後啟用 `setMaxParallelThreads` 並比較時間。  
 2. **批次處理** – 若有數十張影像，可將它們依序透過相同的 `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Spusťte OCR na obrázku – Kompletní příklad OCR v Pythonu
 url: /cs/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku – Kompletní příklad Python OCR
 
 Už jste někdy potřebovali **spustit OCR na obrázku** a nevedeli jste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když poprvé řeší extrakci textu ze skenovaných dokumentů. V tomto tutoriálu projdeme **příkladem Python OCR**, který vám umožní **rozpoznat text z PNG** souborů, **načíst obrázek pro OCR** a **extrahovat slova z obrázku** s ukazateli spolehlivosti – a to vše během několika řádků kódu.
@@ -235,8 +231,3 @@ Každé z těchto rozšíření staví přímo na základech, které jsme zde vy
 ### TL;DR
 
 Ukázali jsme stručný **python OCR example**, který demonstruje, jak **načíst obrázek pro OCR**, **spustit OCR na obrázku** a **extrahovat slova z obrázku** s reportováním spolehlivosti. Kompletní skript je připraven k běhu a nyní máte znalosti, jak jej přizpůsobit libovolnému projektu, který potřebuje **rozpoznat text z PNG** (nebo jiných formátů). Vyzkoušejte ho, upravte prahové hodnoty spolehlivosti a sledujte, jak se vaše aplikace během minut stane textově uvědomělou. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,12 +55,6 @@ schemas:
     answer: Absolutely; you can **extract text from PNG** images with the same API.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save OCR Result as Document
 
 ## Introduction
@@ -170,10 +164,3 @@ A5: Join the Aspose.OCR community at **[Aspose Forum](https://forum.aspose.com/c
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Extract Text Images – OCR Settings](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hogyan végezzünk OCR-t az Aspose OCR Python segítségével
 url: /hu/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t az Aspose OCR Python segítségével
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy nyugtán, számlán vagy bármilyen beolvasott dokumentumon Python segítségével? Nem vagy egyedül. Sok valós projektben a képekből szöveg kinyerése az első lépés az automatizálás, az elemzés vagy az archiválás felé.  
@@ -276,8 +272,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

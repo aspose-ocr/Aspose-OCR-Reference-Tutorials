@@ -63,10 +63,6 @@ title: Thực hiện OCR trên hình ảnh với Aspose OCR Java – Hướng d�
 url: /vi/python-java/general/perform-ocr-on-image-with-aspose-ocr-java-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh với Aspose OCR Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **thực hiện OCR trên hình ảnh** nhưng không chắc thư viện nào sẽ cho kết quả đáng tin cậy mà không cần cấu hình phức tạp? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như quét hộ chiếu, số hoá hoá đơn, hoặc trích xuất văn bản từ ảnh chụp màn hình—khả năng nhận dạng nhanh chóng dữ liệu văn bản trong hình ảnh là một yếu tố quyết định.
@@ -264,8 +260,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách trích xuất văn bản từ hình ảnh từ URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Chuyển đổi hình ảnh thành văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Trích xuất văn bản từ hình ảnh Java với chế độ Detect Areas của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

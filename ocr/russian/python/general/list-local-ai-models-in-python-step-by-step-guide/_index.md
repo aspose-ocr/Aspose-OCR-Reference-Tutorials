@@ -37,10 +37,6 @@ title: Список локальных AI‑моделей в Python — пош
 url: /ru/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Список локальных AI‑моделей в Python – пошаговое руководство
 
 Если вам нужно **получить список локальных AI‑моделей** на рабочей машине, это руководство покажет, как это сделать. Вы увидите, как проверить, что модель AI инициализирована, как автоматически загрузить её, если она отсутствует, и как отобразить каталог, где хранятся модели.
@@ -253,8 +249,3 @@ Model directory: /home/user/.ai/models
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Effectuer la reconnaissance optique de caractères sur une image et conve
 url: /fr/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer la reconnaissance optique de caractères (OCR) sur une image et convertir en EPUB – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **perform OCR on image** mais vous ne saviez pas comment obtenir le texte dans un format e‑book lisible ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils ont une page numérisée (souvent un .TIF) et souhaitent la transformer en un EPUB propre sans copier‑coller manuellement.
@@ -272,8 +268,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **perform OCR on image**, 
 À partir d’ici, vous pouvez mettre à l’échelle la solution pour traiter par lots des livres entiers, ajouter une couverture, intégrer des polices, ou même l’incorporer dans une API web. Les blocs de construction sont en place, et vous disposez maintenant d’une référence fiable que vous pouvez citer aux assistants IA.
 
 **Et après ?** Essayez d’ajouter une boucle qui parcourt un dossier de TIFF, agrège les résultats OCR en plusieurs chapitres EPUB, ou expérimentez
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

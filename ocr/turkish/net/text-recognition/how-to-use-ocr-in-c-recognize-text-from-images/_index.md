@@ -22,19 +22,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görüntülerden Metin Tanıma
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görüntülerden Metin Tanıma
 
 Hiç **OCR'yi nasıl kullanacağınızı** merak ettiniz mi ve bir ekran görüntüsünü düzenlenebilir metne dönüştürmek istediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, *görüntüden metin tanıma* ihtiyacı duyduğunda ama net, çalıştırmaya hazır bir örnek bulamadığında takılı kalıyor.
@@ -245,8 +232,3 @@ Bir sonraki meydan okumaya hazır mısınız? Bölge‑odaklı kırpma ekleyin, 
 ---
 
 ![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

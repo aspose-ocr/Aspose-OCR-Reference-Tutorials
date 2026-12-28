@@ -42,10 +42,6 @@ title: Aspose OCR Java の例 – 並列処理で TIFF からテキストを抽�
 url: /ja/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – 並列処理で TIFF からテキストを抽出
 
 大量のスキャン文書からテキストを抽出する方法を、アプリケーションが停止せずに知りたくなったことはありませんか？ あなたは一人ではありません。この **Aspose OCR Java example** では、OCR エンジンの設定、並列処理の起動、そしてマルチメガバイトの TIFF ファイルからクリーンな Unicode テキストを取得する手順を数行で解説します。
@@ -235,8 +231,3 @@ String cleaned = result.getText().trim();
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Utwórz przeszukiwalny PDF z pliku TIF – konwertuj obraz na PDF, dodaj 
 url: /pl/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z pliku TIF – Pełny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze skanowanej faktury, ale nie byłeś pewien, jak zachować możliwość wyszukiwania tekstu i uporządkować metadane pliku? Nie jesteś sam. W wielu projektach automatyzacji PDF musi być zarówno czytelny dla maszyn, jak i odpowiednio otagowany informacjami takimi jak tytuł, autor i progi pewności.
@@ -195,8 +191,3 @@ Wszystkie te rozszerzenia opierają się na podstawowym wzorcu, który właśnie
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź dokumentację Aspose.OCR pod kątem najnowszych aktualizacji API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

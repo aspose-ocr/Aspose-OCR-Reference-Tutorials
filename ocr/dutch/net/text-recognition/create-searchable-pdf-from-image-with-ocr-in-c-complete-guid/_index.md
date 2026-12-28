@@ -32,10 +32,6 @@ title: Maak een doorzoekbare PDF van een afbeelding met OCR in C# – Complete g
 url: /nl/net/text-recognition/create-searchable-pdf-from-image-with-ocr-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van afbeelding met OCR in C# – Complete gids
 
 Heb je ooit een **doorzoekbare PDF** moeten maken van gescande facturen, bonnetjes of handgeschreven notities? Je bent niet de enige—ontwikkelaars lopen voortdurend tegen dit obstakel aan bij het bouwen van document‑beheerpijplijnen. Het goede nieuws? Met Aspose.OCR kun je **afbeelding naar PDF converteren**, de oorspronkelijke foto insluiten, en zelfs de uitvoer‑DPI regelen, allemaal in een paar regels C#.
@@ -195,8 +191,3 @@ Heb je vragen over randgevallen, licenties of prestatie‑afstemming? Laat een r
 - [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Afbeeldingen naar PDF C# converteren – Meerdere pagina's OCR‑resultaat opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hoe afbeeldingstekst OCR'en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

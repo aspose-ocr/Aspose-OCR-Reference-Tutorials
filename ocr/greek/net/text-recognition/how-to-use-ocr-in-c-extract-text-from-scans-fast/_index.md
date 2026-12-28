@@ -24,10 +24,6 @@ title: Πώς να χρησιμοποιήσετε OCR σε C# – Γρήγορη
 url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε C# – Εξαγωγή Κειμένου από Σαρώσεις Γρήγορα
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε αναγνώσιμο κείμενο από μια στοίβα σαρωμένων αρχείων TIFF; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε την ψηφιοποίηση τιμολογίων, την αρχειοθέτηση ιστορικών εγγράφων ή απλώς το να κάνετε τα PDF αναζητήσιμα—οι προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο για **να εξάγουν κείμενο από σαρώσεις** χωρίς κόπο.
@@ -260,8 +256,3 @@ class Program
 | **GPU δεν εντοπίστηκε** αλλά `UseGpu = true` | Ο engine επιστρέφει σιωπηλά στην CPU, αλλά μπορείτε να ελέγξετε `ocrEngine.IsGpuAvailable` μετά τη δημιουργία. |
 | **Λανθασμένο πακέτο γλώσσας** οδηγεί σε ακατάλληλο κείμενο | Πάντα ορίζετε ρητά `ocrEngine.Language`. Η προεπιλογή μπορεί να είναι `Language.Unknown`. |
 | **Διαδρομή αρχείου περιέχει Unicode χαρακτήρες** | Χρησιμοποιήστε `Path.GetFullPath` για κανονικοποίηση, ή προσθέστε το πρόθεμα `@"\\?\"` στα Windows αν οι διαδρομές υπερβαίνουν |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

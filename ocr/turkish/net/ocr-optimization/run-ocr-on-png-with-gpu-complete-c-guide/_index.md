@@ -24,10 +24,6 @@ title: GPU ile PNG üzerinde OCR çalıştırma – Tam C# Kılavuzu
 url: /tr/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU ile PNG Üzerinde OCR Çalıştırma – Tam C# Rehberi
 
 Hiç **PNG üzerinde OCR çalıştırmak** istediğinizde performans sorunlarıyla takıldınız mı? Tek değilsiniz. Gerçek dünyadaki birçok iş akışında tek bir yüksek çözünürlüklü PNG, yalnızca CPU kullanan bir OCR motorunu yavaşlatabilir ve hızlı bir arama olması gereken işlem bir dakikalık beklemeye dönüşebilir.  
@@ -268,8 +264,3 @@ Aspose OCR’ın GPU uzantılarını kullanarak **PNG üzerinde OCR çalıştır
 Unutmayın, önemli olan sadece kod değil, her ayarın neden önemli olduğunu anlamaktır. **GPU bellek sınırını ayarlamayı** ve gerektiğinde CPU’ya geri dönmeyi bildiğinizde, ölçeklenebilir OCR çözümleri oluşturabilirsiniz.
 
 Belirli bir PNG boyutu, çok sayfalı TIFF’ler veya GPU hatalarıyla ilgili sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

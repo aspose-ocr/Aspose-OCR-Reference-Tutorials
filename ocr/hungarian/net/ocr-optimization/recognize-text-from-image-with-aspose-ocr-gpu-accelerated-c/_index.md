@@ -23,10 +23,6 @@ title: Szöveg felismerése képről az Aspose OCR-rel – GPU-gyorsított C# ok
 url: /hu/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Teljes GPU‑gyorsított C# útmutató
 
 Ever needed to **szöveg felismerése képről** but found the CPU version painfully slow? Maybe you’re trying to **szöveg kinyerése a számláról** files and the latency is killing your user experience. The good news is you don’t have to settle for sluggish performance—Aspose OCR’s GPU package can turbo‑charge the process, and the code is only a few lines long.
@@ -177,8 +173,3 @@ Készen állsz a következő kihívásra? Próbáld meg egy élő videófolyamot
 *Boldog kódolást, és legyen az OCR mindig gyors!*
 
 ![szöveg felismerése képről demó képernyőkép](placeholder-image.png "szöveg felismerése képről példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

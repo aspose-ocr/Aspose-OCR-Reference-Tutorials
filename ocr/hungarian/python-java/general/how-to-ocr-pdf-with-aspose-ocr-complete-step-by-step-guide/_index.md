@@ -24,10 +24,6 @@ title: Hogyan OCR-eljünk PDF-et az Aspose OCR-rel – Teljes lépésről lépé
 url: /hu/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-elj PDF-et az Aspose OCR-rel – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan OCR-elj PDF** fájlokat anélkül, hogy parancssori eszközökkel küzdenél vagy drága SaaS‑ra fizetnél? Nem vagy egyedül. Sok projektben – számlák automatizálása, beolvasott szerződések archiválása vagy kereshető tudásbázis építése – gyorsan és megbízhatóan kell szöveget kinyerni a PDF‑ekből.  
@@ -178,8 +174,3 @@ Most már egy komplett, production‑kész megoldásod van arra, **hogyan OCR-el
 Próbáld ki, állítsd be a DPI‑t vagy a nyelvi beállításokat, és nézd meg, hogyan válnak kereshetővé a korábban átlátszó PDF‑eid. Szeretnél tovább menni? Indexeld a JSON‑t Elasticsearch‑be, vagy dolgozd fel az XML‑t XSLT‑vel egyedi jelentések generálásához.
 
 Boldog kódolást, és legyenek mindig olvashatóak a PDF‑eid! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

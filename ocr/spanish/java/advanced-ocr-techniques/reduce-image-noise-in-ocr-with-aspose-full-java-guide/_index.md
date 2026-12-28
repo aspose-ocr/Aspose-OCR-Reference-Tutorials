@@ -54,10 +54,6 @@ title: Image preprocessing para OCR con Aspose en Java – guía
 url: /es/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocesamiento de imágenes para OCR con Aspose en Java – guía
 
 Si alguna vez has intentado extraer texto de un escaneo ruidoso, sabes cuán rápido puede disminuir la precisión del OCR. **Preprocesamiento de imágenes para OCR** es el conjunto de pasos que limpian una imagen antes de que el motor de reconocimiento se ejecute, eliminando manchas, enderezando páginas inclinadas y mejorando el contraste. En este tutorial recorreremos un ejemplo completo y ejecutable en Java que muestra exactamente cómo aplicar esos filtros con Aspose OCR, por qué cada filtro es importante y qué resultados puedes esperar.
@@ -227,9 +223,3 @@ Hemos cubierto una solución completa de extremo a extremo que **reduce el ruido
 - [Reconocer texto de imagen con Aspose OCR tutorial completo Java OCR](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Reducir ruido de imagen en OCR con Aspose guía completa Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Extraer texto de imagen Java con Aspose.OCR modo detectar áreas](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

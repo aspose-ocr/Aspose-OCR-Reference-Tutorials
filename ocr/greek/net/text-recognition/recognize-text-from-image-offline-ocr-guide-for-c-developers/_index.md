@@ -23,10 +23,6 @@ title: Αναγνώριση κειμένου από εικόνα – Οδηγό�
 url: /el/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα – Πλήρης Εκπαιδευτικό Οδηγό Offline OCR
 
 Κάποτε χρειάστηκε να **αναγνωρίσετε κείμενο από εικόνα** αλλά η εφαρμογή σας δεν μπορεί να βασίζεται σε σύνδεση στο διαδίκτυο; Ίσως δημιουργείτε ένα εργαλείο εξυπηρέτησης πεδίου που τρέχει σε ανθεκτικά tablets, ή σε ασφαλές περιβάλλον όπου τα δεδομένα δεν πρέπει ποτέ να φύγουν από τη συσκευή. Σε τέτοιες περιπτώσεις, μια offline μηχανή OCR είναι η λύση.
@@ -191,8 +187,3 @@ Data: 01.01.2023
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αλλάξετε τη γλώσσα από Πολωνικά σε Αγγλικά, προσθέστε ένα απλό βήμα προεπεξεργασίας με `System.Drawing`, ή ενσωματώστε το αποτέλεσμα σε αναζητήσιμο PDF. Ο ουρανός είναι το όριο, και έχετε τα βασικά δομικά στοιχεία για να φτάσετε εκεί.
 
 Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

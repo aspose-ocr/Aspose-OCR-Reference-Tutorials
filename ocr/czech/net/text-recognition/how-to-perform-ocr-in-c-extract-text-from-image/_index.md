@@ -22,10 +22,6 @@ title: Jak provést OCR v C# – Extrahovat text z obrázku
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v C# – Extrahovat text z obrázku
 
 Jak provést OCR v C# je častá otázka pro vývojáře, kteří potřebují **číst text z obrázku** souborů. V tomto průvodci vás provedeme extrahováním textu z obrázku pomocí knihovny `OcrEngine`, která převádí obrázky na prohledávatelné řetězce pomocí několika řádků kódu.  
@@ -246,8 +242,3 @@ Jste připraveni na další výzvu? Zkuste změnit jazyk na angličtinu, předat
 Máte otázky nebo obtížný obrázek, který nespolupracuje? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!  
 
 ![jak provést OCR příklad](images/ocr-example.png "jak provést OCR příklad")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

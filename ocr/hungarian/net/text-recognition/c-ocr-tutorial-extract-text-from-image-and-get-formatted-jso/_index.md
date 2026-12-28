@@ -23,10 +23,6 @@ title: c# OCR oktató – Szöveg kinyerése képből és formázott JSON lekér
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Képről szöveg kinyerése és JSON kimenet formázása
 
 Valaha is elgondolkodtál, hogyan **extract text from image** fájlokból C# projektben anélkül, hogy alacsony szintű pixelfeldolgozással bajlódnál? Ez a *c# ocr tutorial* megoldja ezt a problémát. Néhány perc alatt megmutatjuk, hogyan **load image for ocr**, futtatod az Aspose OCR‑t, és **format json output**, hogy az adatot közvetlenül az API-dba vagy adatbázisodba táplálhasd.
@@ -213,8 +209,3 @@ Mi a következő? Próbáld megcserélni a `OcrLanguage.English`-t `OcrLanguage.
 Ha bármilyen problémába ütközöl, ellenőrizd, hogy a kép útvonala helyes-e, és hogy az Aspose OCR licenc (ha van) be legyen töltve a `Recognize` hívása előtt. Boldog kódolást, és legyenek az OCR eredményeid mindig élesek!
 
 *Kép, amely az OCR folyamatot ábrázolja (alt text: "c# ocr tutorial diagram, amely a kép betöltését, a szöveg felismerését és a JSON‑ba sorosítást mutatja")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

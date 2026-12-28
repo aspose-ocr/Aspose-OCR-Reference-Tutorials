@@ -45,10 +45,6 @@ title: Распознавание текста с изображения с по
 url: /ru/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения – Полный учебник по OCR на Python
 
 Когда‑то задавались вопросом, как **распознавать текст с изображения** без оплаты облачных сервисов? Вы не одиноки. Будь то оцифровка старых чеков или извлечение подписей из скриншотов, превращение картинки в редактируемый текст — полезный навык.
@@ -260,8 +256,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

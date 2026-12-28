@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από PDF με μηχανή OCR Python �
 url: /el/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PDF με OCR Engine Python – Πλήρες Tutorial
 
 Έχετε χρειαστεί ποτέ να **extract text from PDF** αλλά το αρχείο είναι μόνο μια σκαναρισμένη εικόνα; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα το PDF που λαμβάνετε δεν έχει επιλέξιμο κείμενο, οπότε ο μόνος τρόπος είναι να **read PDF with OCR**.  
@@ -261,8 +257,3 @@ python extract_pdf_ocr.py
 - Ενσωμάτωση με `pdf2image` για προεπεξεργασία PDF με πολύπλοκες διατάξεις.  
 
 Δοκιμάστε το σε μια παρτίδα τιμολογίων πολλαπλών σελίδων, ρυθμίστε το όριο εμπιστοσύνης, και δείτε πόσο γρήγορα μπορείτε να μετατρέψετε σκαναρισμένα PDF σε αναζητήσιμο, επεξεργάσιμο κείμενο. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω—καλή OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

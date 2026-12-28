@@ -22,10 +22,6 @@ title: สกัดข้อความ OCR – คู่มือฉบับ�
 url: /th/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Complete Guide with Aspose OCR
 
 เคยต้องการ **extract text ocr** จากสแกนที่เอียงแต่ไม่เข้าใจว่าทำไมผลลัพธ์ถึงดูเป็นอักขระไร้ความหมายหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อภาพเอียง, มีสัญญาณรบกวน, หรือมีคอนทราสต์ต่ำ ข่าวดีคือการปรับแต่งการตั้งค่าบางอย่างสามารถเปลี่ยนภาพที่รกเป็นข้อความที่สะอาดและค้นหาได้ ในบทเรียนนี้เราจะเดินผ่านตัวอย่างเต็มรูปแบบตั้งแต่ต้นจนจบเพื่อแสดงวิธีการ **improve ocr accuracy**, **load image ocr**, **preprocess image ocr**, และสุดท้าย **run OCR scan** ด้วย Aspose OCR for Python
@@ -168,8 +164,3 @@ processed_image.save("processed_debug.png")
 - **สำรวจการประมวลผลแบบ batch** สำหรับหลายร้อยสแกน — ห่อขั้นตอนทั้งหมดในฟังก์ชันและป้อนโฟลเดอร์ของภาพ
 
 ปรับแต่งโค้ดตามใจ เพิ่ม logging ของคุณเอง หรือเชื่อมต่อกับ pipeline การจัดการเอกสารที่ใหญ่ขึ้น หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างได้เลย — Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Szöveg kinyerése képből az Aspose
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#‑ban – Szöveg kinyerése képből az Aspose OCR‑rel
 
 Gondolkodtál már azon, **hogyan végezzünk OCR‑t** egy beolvasott számlán vagy egy tábla fényképén? Nem vagy egyedül. Sok valós projektben **szöveget kell kinyerni képből** fájlokból, legyen az egy nyugta, egy útlevél szkennelése vagy egy kézzel írt jegyzet. A jó hír? Az Aspose.OCR‑rel néhány C# sorral megteheted, és még **hindi szöveg felismerését** is megtanulod közben.
@@ -200,8 +196,3 @@ Megmutattuk, **hogyan végezzünk OCR‑t** C#‑ban az Aspose.OCR segítségév
 Következő lépésként próbáld ki a `Language.Hindi` helyett egy másik nyelvet, vagy tápláld az OCR kimenetét egy természetes nyelvfeldolgozó csővezetékbe, hogy automatikusan kategorizáld a számlákat. A lehetőségek végtelenek, a központi minta pedig változatlan: **szöveget kinyerni képből**, majd a szöveggel a saját alkalmazásod igényei szerint dolgozni.
 
 Van kérdésed a széljegyekkel, a teljesítményhangolással vagy a licenceléssel kapcsolatban? Írj egy megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

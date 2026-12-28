@@ -41,10 +41,6 @@ title: Python 批次 OCR 處理 – 完整程式設計指南
 url: /zh-hant/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批次 OCR 處理（Python） – 完整程式指南
 
 有沒有需要 **批次 OCR 處理**，卻不確定如何在數十頁掃描檔上有效執行？你並不是唯一遇到這個問題的人——開發者在嘗試從大量影像中擷取文字時，常常會卡在 CPU 負荷過高的問題上。
@@ -250,8 +246,3 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

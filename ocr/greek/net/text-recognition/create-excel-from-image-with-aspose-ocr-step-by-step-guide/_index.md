@@ -25,10 +25,6 @@ title: Δημιουργία Excel από εικόνα με το Aspose OCR – �
 url: /el/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel από Εικόνα με Aspose OCR – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε Excel από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να χειριστεί πίνακες αξιόπιστα; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να μετατρέψουν μια σαρωμένη απόδειξη ή ένα διάγραμμα εξαγόμενο από PDF σε ένα τακτοποιημένο υπολογιστικό φύλλο.  
@@ -243,8 +239,3 @@ wb.Save(@"C:\Output\styled_table.xlsx");
 ![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
 
 *Λεζάντα εικόνας: Το παραγόμενο αρχείο Excel αντικατοπτρίζει τον αρχικό πίνακα που καταγράφηκε στο PNG.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

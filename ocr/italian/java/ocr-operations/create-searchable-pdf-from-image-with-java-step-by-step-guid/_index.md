@@ -22,10 +22,6 @@ title: Crea PDF Ricercabile da Immagine con Java – Guida Passo‑Passo
 url: /it/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da Immagine con Java – Tutorial di Programmazione Completo
 
 Ti è mai capitato di dover **creare PDF ricercabile** da un’immagine scansionata senza sapere da dove iniziare? Non sei l’unico: gli sviluppatori chiedono continuamente come trasformare un PNG in un PDF ricercabile. In questa guida percorreremo passo passo, usando Aspose OCR per Java, la conversione di un’immagine in un documento PDF completamente ricercabile. Alla fine avrai una soluzione pronta all’uso per la conversione *image to searchable PDF* e comprenderai perché ogni impostazione è importante.
@@ -196,8 +192,3 @@ Abbiamo appena **creato PDF ricercabili** da immagini PNG usando Java, coprendo 
 Passi successivi? Prova a convertire un’intera cartella di immagini con un semplice ciclo `for‑each`, o sperimenta le funzionalità *java ocr pdf* come il riconoscimento di codici a barre. Potresti anche esplorare Aspose PDF per aggiungere filigrane o unire più PDF ricercabili in un unico report.  
 
 Hai domande su sfumature *png to pdf java* o sui dettagli di licenza di Aspose OCR? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

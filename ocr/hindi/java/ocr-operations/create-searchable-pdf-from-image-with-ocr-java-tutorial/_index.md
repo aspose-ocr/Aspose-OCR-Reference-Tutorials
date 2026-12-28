@@ -25,10 +25,6 @@ title: इमेज से OCR के साथ सर्चेबल PDF बन
 url: /hi/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से OCR के साथ सर्चेबल PDF बनाएं – जावा ट्यूटोरियल
 
 क्या आपको कभी **सर्चेबल PDF बनाना** पड़ा है स्कैन की गई तस्वीर से, लेकिन नहीं पता था कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे JPEG को ऐसे PDF में बदलने की कोशिश करते हैं जिसे आप वास्तव में सर्च कर सकें।  
@@ -193,8 +189,3 @@ public class CreateSearchablePdf {
 एज केस, लाइसेंसिंग, या प्रदर्शन ट्यूनिंग के बारे में सवाल हैं? नीचे कमेंट करें, और हैप्पी कोडिंग! 
 
 ![OCR पाइपलाइन को दर्शाने वाला आरेख – सर्चेबल PDF बनाएं](/images/ocr-pipeline.png "सर्चेबल PDF आरेख")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

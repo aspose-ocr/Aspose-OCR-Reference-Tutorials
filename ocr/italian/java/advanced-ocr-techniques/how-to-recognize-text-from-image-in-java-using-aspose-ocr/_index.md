@@ -56,10 +56,6 @@ title: Come riconoscere il testo da un'immagine in Java usando Aspose OCR
 url: /it/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come riconoscere il testo da un'immagine in Java usando Aspose OCR
 
 Se hai bisogno di **riconoscere il testo da un'immagine** in un'applicazione Java, questo tutorial ti mostra una soluzione pronta all'uso. Vedrai come estrarre testo da file jpg, abilitare l'accelerazione GPU e applicare la correzione ortografica per rispondere alla domanda comune *come migliorare la precisione OCR*.
@@ -231,8 +227,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Preprocessare l'OCR di immagine in Java con Aspose OCR – Aumentare la precisione & estrarre testo](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Come usare l'OCR in Java – Riconoscere rapidamente il testo da un'immagine](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Riconoscere il testo da un'immagine con Aspose OCR – Guida completa Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

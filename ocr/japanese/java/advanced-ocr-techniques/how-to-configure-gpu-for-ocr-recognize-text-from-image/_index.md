@@ -20,10 +20,6 @@ title: GPUをOCR用に設定する方法 – 画像からテキストを認識�
 url: /ja/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU を OCR に設定する方法 – 画像からテキストを認識する
 
 **GPU をどのように設定すれば** OCR が超高速で動作するか、気になったことはありませんか？ あなただけではありません。多くの Java 開発者が、画像からテキストへのパイプラインで性能を引き出そうとするとき、特に負荷が急増したときに壁にぶつかります。
@@ -189,8 +185,3 @@ public class BatchGpuOcr {
 次のステップは？ マルチ GPU ワークステーションで `deviceId` を変えてみる、あるいは OCR 出力を言語モデルのポストプロセッサに渡して誤認識を補正するといった実験です。また、非ラテン文字の精度向上のために `OcrEngine.setLanguage` メソッドを活用することも検討してください。
 
 Happy coding, and may your GPU stay cool while your OCR stays fast!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

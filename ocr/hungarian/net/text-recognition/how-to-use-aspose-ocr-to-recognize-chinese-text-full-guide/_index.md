@@ -26,10 +26,6 @@ title: Hogyan használjuk az Aspose OCR-t kínai szöveg felismerésére – Tel
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t kínai szöveg felismerésére – Teljes útmutató
 
 Gondoltad már valaha, **hogyan használjuk az Aspose**-t OCR feladatokra anélkül, hogy felhőszolgáltatásokkal küzdenél? Nem vagy egyedül. Sok fejlesztőnek megbízható módra van szüksége a **kínai szöveg felismerésére**, a beolvasott oldalak adatainak kinyerésére, és akár a nyelvek valós időben történő váltására is. Ebben az útmutatóban egy teljes, vég‑től‑végig példán keresztül bemutatjuk, hogyan **használjuk az Aspose**-t szöveg kinyerésére egy képből, **hindi nyelvi csomag letöltésére**, és **oldal szöveggé konvertálására**—mind offline.
@@ -201,8 +197,3 @@ Az Aspose a felhasználó helyi alkalmazásadat-mappájába (`%APPDATA%\Aspose\O
 Most, hogy van egy stabil alapod, kibővítheted a megoldást mappák kötegelt feldolgozására, integrálhatod ASP.NET API-kkal, vagy kombinálhatod fordítási szolgáltatásokkal többnyelvű folyamatokhoz. Nincs határ—kísérletezz különböző nyelvekkel, finomhangold az előfeldolgozási beállításokat, és figyeld, ahogy az OCR pontossága emelkedik.
 
 Van még kérdésed vagy szeretnél megosztani egy izgalmas felhasználási esetet? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

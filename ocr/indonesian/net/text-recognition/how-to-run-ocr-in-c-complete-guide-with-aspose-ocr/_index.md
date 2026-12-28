@@ -24,10 +24,6 @@ title: Cara Menjalankan OCR di C# – Panduan Lengkap dengan Aspose OCR
 url: /id/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR di C# – Panduan Lengkap dengan Aspose OCR
 
 Pernah bertanya-tanya **bagaimana cara menjalankan OCR** pada foto dan mengambil teksnya tanpa membuat Anda stres? Anda bukan satu-satunya. Baik Anda mendigitalkan faktur, memindai kwitansi, atau hanya mencoba membuat PDF yang dapat dicari, kemampuan mengekstrak teks dari gambar adalah kebutuhan harian bagi banyak pengembang.  
@@ -244,8 +240,3 @@ Kami telah membahas **cara menjalankan OCR** pada gambar menggunakan Aspose OCR,
 Langkah selanjutnya? Coba proses halaman PDF, bereksperimen dengan bahasa berbeda (set `ocrEngine.Config.Language = "spa"` untuk bahasa Spanyol), atau integrasikan alur ini ke dalam API web yang memproses unggahan secara langsung. Langit adalah batasnya, dan dengan alat yang kami bahas, Anda siap menghadapi tantangan OCR apa pun.
 
 Selamat coding, semoga teks Anda selalu bersih dan OCR Anda cepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

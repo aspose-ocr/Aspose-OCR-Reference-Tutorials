@@ -22,10 +22,6 @@ title: Cách Thực Hiện OCR trong C# – Hướng Dẫn Toàn Diện với Ti
 url: /vi/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong C# – Hướng Dẫn Toàn Diện với Tiền Xử Lý
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bản scan mờ, nghiêng mà không phải tốn hàng giờ để điều chỉnh cài đặt chưa? Bạn không cô đơn. Trong nhiều dự án thực tế, ảnh nguồn thường nhiễu, lệch, hoặc chỉ đơn giản là độ tương phản thấp, và việc đưa chúng trực tiếp vào engine OCR thường cho ra kết quả rác.  
@@ -216,8 +212,3 @@ Bây giờ bạn đã biết **cách thực hiện OCR** trong C# với một ch
 Sẵn sàng cho thử thách tiếp theo? Hãy thử nghiệm với các mức bộ lọc khác nhau, thêm bước nhị phân hoá, hoặc tích hợp phát hiện ngôn ngữ để xử lý biên lai đa ngôn ngữ. Mẫu tương tự cũng áp dụng cho CMND, hộ chiếu, và thậm chí là ghi chú viết tay—chỉ cần thay đổi các bộ lọc phù hợp với những đặc điểm hình ảnh bạn gặp phải.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một ngôi sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ, và mong OCR của bạn luôn sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

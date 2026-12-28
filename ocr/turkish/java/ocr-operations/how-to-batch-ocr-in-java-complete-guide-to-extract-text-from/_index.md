@@ -47,10 +47,6 @@ title: Java'da toplu OCR ile görüntülerden metin çıkarma
 url: /tr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden Metin Çıkarma Java'da Toplu OCR ile
 
 Eğer **görüntülerden metin çıkarmak** istiyor ve her dosya için döngü yazmadan hızlı bir çözüm arıyorsanız, toplu OCR cevaptır. Birçok gerçek dünya projesinde PNG makbuzlar, JPG ekran görüntüleri veya çok sayfalı TIFF'ler gibi tarama dosyalarıyla dolu bir klasör alırsınız ve bunları aranabilir metne dönüştürmeniz gerekir. Aspose OCR, PNG, JPG ve TIFF dosyalarını birlikte işleyen tek bir yöntem çağrısı ile bunu tam olarak yapmanızı sağlar, geliştirme süresini ve CPU döngülerini tasarruf ettirir.
@@ -301,10 +297,3 @@ C: Tek tek görüntü dosyaları 200 MB'a kadar desteklenir; daha büyük dosy
 - [Görüntülerden Metin Çıkarma – Java için OCR Temelleri](/ocr/java/ocr-basics/)
 - [Java'da Toplu OCR Nasıl Yapılır – Metin Çıkarma İçin Tam Kılavuz](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Java'da Görüntü Ön İşleme OCR – Doğruluğu Artırma ve Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

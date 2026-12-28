@@ -21,10 +21,6 @@ title: تحويل الصورة إلى JSON باستخدام Aspose OCR – دل�
 url: /ar/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى JSON باستخدام Aspose OCR – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **convert image to json** لواجهة برمجة تطبيقات لاحقة لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من سيناريوهات خطوط البيانات، عليك أولاً **read text from jpg** للملفات، وتحويل هذا النص الخام إلى تنسيق منظم، ثم إرساله كـ JSON.  
@@ -161,8 +157,3 @@ class Program
 جرّبه—استبدل `form.jpg` بفاتورة ممسوحة، أو إيصال، أو حتى ملاحظة مكتوبة يدويًا. بمجرد رؤية ناتج JSON، ستدرك مدى سهولة OCR عندما تقوم المكتبة المناسبة بالعمل الشاق.
 
 هل لديك أسئلة، أو سيناريوهات خاصة، أو أفكار للدرس التالي؟ اترك تعليقًا أدناه أو راسلني على Twitter. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

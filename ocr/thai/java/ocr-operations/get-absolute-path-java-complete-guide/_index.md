@@ -72,10 +72,6 @@ title: รับเส้นทางแบบเต็มใน Java – คู
 url: /th/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับเส้นทางแบบเต็มใน Java – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **get absolute path java** สำหรับโฟลเดอร์ที่เก็บทรัพยากร OCR คู่มือนี้จะแสดงโค้ดที่แม่นยำเพื่อกำหนดค่าและอ่านตำแหน่งนั้น โดยหลังจากสองประโยคแรกคุณจะเห็นว่า Resources API แก้ไขเส้นทางเป็นตำแหน่งไฟล์ระบบแบบเต็มอย่างไร
@@ -257,8 +253,3 @@ Verified: directory exists.
 - [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
 - [วิธีทำ OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [วิธีดึงข้อความจากภาพจาก URL ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

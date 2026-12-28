@@ -21,10 +21,6 @@ title: 测量推理时间 – 加载 GGUF 模型并优化 GPU
 url: /zh/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 测量推理时间 – 加载 GGUF 模型并优化 GPU
 
 是否曾需要 **测量推理时间**，但不知从何入手？你并不孤单——许多开发者在首次从 Hugging Face 拉取 GGUF 文件并尝试在 CPU/GPU 混合环境下运行时，都会遇到同样的难题。
@@ -217,8 +213,3 @@ A: 可以。直接调用 `ai_engine.run_model(...)`（或等效方法），并�
 - 将模型与真实的 OCR 流程结合，而非本文使用的示例文本。
 
 祝编码愉快，愿你的延迟始终保持低位！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

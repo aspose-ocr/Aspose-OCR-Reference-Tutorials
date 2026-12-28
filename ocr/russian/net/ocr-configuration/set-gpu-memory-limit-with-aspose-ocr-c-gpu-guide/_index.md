@@ -28,10 +28,6 @@ title: Установить ограничение памяти GPU с помо�
 url: /ru/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # установить ограничение памяти GPU с Aspose OCR – Полный учебник C#  
 
 Когда‑то вам **нужно было установить ограничение памяти GPU** для задачи OCR и вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем, что их GPU заканчивает память при обработке изображений высокого разрешения, например чеков или счетов. Хорошая новость в том, что поддержка GPU в Aspose OCR позволяет задать лимит памяти несколькими строками кода, так что приложение остаётся стабильным, а вы всё ещё получаете ускорение от аппаратного ускорения.
@@ -222,8 +218,3 @@ class GpuDemo
 Счастливого кодинга и пусть ваш GPU остаётся прохладным!  
 
 ![установить ограничение памяти GPU пример](placeholder-image.png "установить ограничение памяти GPU пример")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

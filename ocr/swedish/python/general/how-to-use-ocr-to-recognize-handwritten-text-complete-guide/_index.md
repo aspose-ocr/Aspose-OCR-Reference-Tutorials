@@ -24,10 +24,6 @@ title: Hur du använder OCR för att känna igen handskriven text – Komplett g
 url: /sv/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR för att känna igen handskriven text – Komplett guide
 
 Hur man använder OCR för handskrivna anteckningar är en fråga som många utvecklare ställer när de behöver digitalisera skisser, mötesprotokoll eller snabba idéer. I den här guiden går vi igenom de exakta stegen för att känna igen handskriven text, extrahera handskriven text och omvandla en handskriven bild till rena, sökbara strängar.  
@@ -218,8 +214,3 @@ Alla dessa idéer kretsar fortfarande kring kärnkoncepten **recognize handwritt
 Vi visade dig **how to use OCR** för att känna igen handskriven text, extrahera den och polera resultatet till en användbar sträng. Det fullständiga skriptet är redo att köras, arbetsflödet förklaras steg‑för‑steg, och du har nu en checklista för vanliga kantfall. Ta ett foto av din nästa mötesanteckning, mata in det i skriptet, och låt maskinen göra skrivandet åt dig.  
 
 Lycka till med kodandet, och må dina anteckningar alltid vara läsbara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

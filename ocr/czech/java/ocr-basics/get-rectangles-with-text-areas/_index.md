@@ -58,12 +58,6 @@ url: /cs/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrázek na text v Javě – Převod obrazu na text a získání obdélníků oblastí textu
 
 ## Úvod
@@ -202,10 +196,3 @@ V tomto **aspose ocr java tutoriálu** jste se naučili, jak **převést obráze
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/java/ocr-basics/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

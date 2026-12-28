@@ -25,10 +25,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR GPU trong C#
 url: /vi/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh bằng Aspose OCR GPU trong C#
 
 Bạn đã bao giờ **nhận dạng văn bản từ hình ảnh** nhưng tệp quá lớn khiến CPU của bạn bị nghẽn? Có thể bạn đã thử một thư viện OCR thông thường và nó mất cả ngày, hoặc kết quả không ổn định. Tin tốt là gì? Với khả năng tăng tốc GPU của Aspose OCR, bạn có thể biến một tệp TIFF quét khổng lồ thành văn bản sạch, có thể tìm kiếm chỉ trong vài giây.
@@ -215,8 +211,3 @@ Sẵn sàng biến nhiều bản quét thành dữ liệu có thể tìm kiếm?
 Chúc lập trình vui vẻ! 🚀
 
 ![ví dụ nhận dạng văn bản từ hình ảnh](/images/ocr-gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

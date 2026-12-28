@@ -24,10 +24,6 @@ title: كيفية تمكين وحدة معالجة الرسومات (GPU) لـ A
 url: /ar/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU لـ Aspose OCR في C# – تحويل الصورة إلى نص عادي بسرعة
 
 هل تساءلت يومًا **كيف يمكنك تمكين GPU** عند استخدام Aspose OCR لتحويل صورة إلى نص قابل للتحرير؟ لست وحدك—العديد من المطورين يواجهون جدار الأداء عند معالجة فواتير كبيرة أو عقود ممسوحة ضوئيًا. الخبر السار؟ تحويل الصورة إلى نص عادي يمكن أن يكون سريعًا كالبرق بمجرد الاستفادة من بطاقة الرسومات الخاصة بك.
@@ -215,8 +211,3 @@ foreach (var file in files)
 <img src="gpu-ocr.png" alt="كيفية تمكين GPU مع Aspose OCR في C# – تحويل الصورة إلى نص عادي بسرعة">
 
 *برمجة سعيدة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو اطلع على منتديات Aspose الرسمية للمزيد من التفاصيل.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

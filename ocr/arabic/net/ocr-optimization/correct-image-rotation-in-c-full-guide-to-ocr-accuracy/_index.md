@@ -22,10 +22,6 @@ title: التدوير الصحيح للصورة في C# – دليل كامل ل
 url: /ar/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصحيح دوران الصورة – تحسين دقة OCR في C#
 
 ## ما ستتعلمه
@@ -229,8 +225,3 @@ namespace OcrDemo
 الخطوات التالية؟ جرب تجربة `DenoiseStrength` أعلى، العب مع عتبات التثبيت الثنائي المختلفة، أو دمج الكود في نقطة نهاية ASP.NET Core التي تقبل التحميلات. نفس المبادئ تنطبق سواء كنت تعالج فواتير، جوازات سفر، أو ملاحظات مكتوبة يدويًا.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

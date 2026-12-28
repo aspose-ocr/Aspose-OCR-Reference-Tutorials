@@ -32,10 +32,6 @@ title: Python에서 청구서 이미지를 OCR하고 OCR 정확도를 향상시�
 url: /ko/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 청구서 이미지 OCR 및 정확도 향상 방법
 
 Python 프로젝트에서 **ocr invoice image**가 필요하다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 가벼운 AI 후처리기를 연결하면 **free AI resources** 덕분에 클라우드 서비스를 비용을 지불하지 않고도 **OCR 정확도 향상**을 할 수 있습니다.  
@@ -237,8 +233,3 @@ Total Amount: $1,250.00
 - [Aspose OCR을 사용한 Python 이미지 텍스트 인식 방법](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [이미지를 텍스트로 변환: Aspose OCR(Python)으로 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: OCR 엔진으로 이미지에서 텍스트 추출 방법](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

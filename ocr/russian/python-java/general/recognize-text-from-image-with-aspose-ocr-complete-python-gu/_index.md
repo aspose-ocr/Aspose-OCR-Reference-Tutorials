@@ -49,10 +49,6 @@ title: Распознавание текста с изображения с по
 url: /ru/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения с помощью Aspose OCR – Полное руководство на Python
 
 Когда‑то вам нужно **распознать текст с изображения**, но не было уверенности, какая библиотека обеспечит и скорость, и точность? Вы не одиноки. В мире автоматизации документов возможность **выполнять OCR на изображениях** является ежедневной потребностью — будь то оцифровка чеков, сканирование паспортов или извлечение данных из многоязычных вывесок.
@@ -258,17 +254,10 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 ![пример распознавания текста с изображения](/images/ocr_example.png "распознавание текста с изображения – вывод Aspose OCR")
 
-
 ## Что изучать дальше?
-
 
 Ниже представлены руководства, тесно связанные с темами, раскрытыми в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [распознавание текста изображения с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Как установить пороговое значение в OCR‑распознавании изображений](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

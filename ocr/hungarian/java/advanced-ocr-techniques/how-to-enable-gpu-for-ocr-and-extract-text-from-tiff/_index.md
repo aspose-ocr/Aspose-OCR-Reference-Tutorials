@@ -48,10 +48,6 @@ title: Hogyan nyerjünk ki szöveget TIFF fájlból GPU-val az OCR Java-ban
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nyerjünk ki szöveget tiff fájlból GPU-val az OCR Java-ban
 
 Ha gyorsan **szöveget kell kinyerni tiff fájlból**, a GPU gyorsítás bekapcsolása az Aspose OCR for Java-ban a leggyorsabb megoldás. Az első 100 szóban elmagyarázzuk, miért fontos a GPU, majd végigvezetünk a TIFF betöltésén, a GPU engedélyezésén, opcionálisan egy adott eszköz kiválasztásán, az OCR futtatásán, és végül a kinyert szöveg olvasásán. A végére néhány kódsorral képes lesz a TIFF-et szöveggé konvertálni.
@@ -229,11 +225,3 @@ Ha bármilyen problémába ütközöl, hagyj megjegyzést alább. Boldog kódol�
 - [Hogyan engedélyezzük a GPU-t Java OCR-hoz lépésről lépésre útmutató](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [Szöveg felismerése képről az Aspose OCR teljes Java útmutatóval](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Kép előfeldolgozása OCR-hez Java-ban a pontosság növeléséhez és szöveg kinyeréséhez](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

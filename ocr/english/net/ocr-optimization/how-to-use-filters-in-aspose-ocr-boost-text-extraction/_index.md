@@ -22,10 +22,6 @@ title: How to Use Filters in Aspose OCR – Boost Text Extraction
 url: /net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Filters in Aspose OCR – Boost Text Extraction
 
 Ever wondered **how to use filters** to get cleaner results when you read text from an image? You’re not alone—many developers hit a wall when noisy receipts or skewed scans throw off their OCR output. The good news is that Aspose OCR gives you a handful of preprocessing filters that can dramatically **improve OCR accuracy** without writing any custom image‑processing code.
@@ -217,8 +213,3 @@ Each of these topics leans on the same foundation: **how to use filters** and **
 ---
 
 *Happy coding! If you ran into a snag or have a clever filter combo to share, drop a comment below. Let’s keep the conversation going.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

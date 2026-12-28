@@ -20,10 +20,6 @@ title: Aspose OCR C# ile TIFF'ten Metin Çıkarma – Tam Kılavuz
 url: /tr/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'ten Metin Çıkarma – Tam Aspose OCR C# Öğreticisi
 
 Hiç **TIFF'ten metin çıkarmak** istediğinizde hangi kütüphaneye güveneceğinizi bilemediğiniz oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, özellikle performans önemli olduğunda, çok sayfalı TIFF'lerden aranabilir metin çıkarmaya çalışırken bir engelle karşılaşıyor.
@@ -252,8 +248,3 @@ Bu uzantıların tümü, **TIFF'ten metin çıkarmayı** verimli bir şekilde ya
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın – OCR hattını ince ayarlamanıza yardımcı olmak için elimden geleni yaparım.* 
 
 ![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

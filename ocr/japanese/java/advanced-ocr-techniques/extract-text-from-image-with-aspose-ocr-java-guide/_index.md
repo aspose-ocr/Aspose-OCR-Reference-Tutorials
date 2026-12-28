@@ -45,10 +45,6 @@ title: Aspose OCR を使用した画像からのテキスト抽出（java） –
 url: /ja/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像からのテキスト抽出（Java） – ガイド
 
 画像からテキストを**抽出**したくて、結局画像全体を解析して CPU サイクルを無駄にし、ノイズの多い結果になったことはありませんか？ あなただけではありません。実際のアプリケーションでは、請求書スキャナやパスポートリーダー、データ入力フォームなど、全体のキャンバスではなく、ほんの数個のフィールドだけが必要です。
@@ -297,8 +293,3 @@ A: Yes. Aspose OCR offers a free trial, but a commercial license is needed for d
 - [Aspose.OCR の検出領域モードを使用した Java での画像からテキスト抽出](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java で画像 OCR を前処理して精度とテキスト抽出を向上](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose OCR Java チュートリアルで画像の言語検出](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

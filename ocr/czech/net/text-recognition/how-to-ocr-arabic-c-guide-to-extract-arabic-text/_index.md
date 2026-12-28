@@ -23,10 +23,6 @@ title: Jak provést OCR arabštiny – C# průvodce pro extrakci arabského text
 url: /cs/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR arabštinu – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak OCR arabštinu** přímo ze skenovaného kontraktu nebo screenshotu? Nejste jediní — vývojáři se stále ptají: „Mohu opravdu extrahovat arabské znaky z PNG bez ztráty směru?“ Krátká odpověď je ano a tento návod vás provede celým procesem, od načtení obrázku až po vytištění výsledku.
@@ -199,8 +195,3 @@ Jste připraveni na další výzvu? Zkuste kombinovat tento postup s **extrahov�
 Pokud narazíte na problém nebo máte chytrou optimalizaci, podělte se v komentáři níže. Šťastné kódování!  
 
 ![how to ocr arabic example](arabic-ocr-example.png){alt="příklad OCR arabštiny"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

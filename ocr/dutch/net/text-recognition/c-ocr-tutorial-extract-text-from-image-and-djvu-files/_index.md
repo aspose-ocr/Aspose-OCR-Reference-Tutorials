@@ -24,10 +24,6 @@ title: 'c# OCR-tutorial: Tekst extraheren uit afbeelding en DJVU-bestanden'
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Tekst extraheren uit afbeelding en DJVU-bestanden
 
 Heb je je ooit afgevraagd hoe je tekst uit afbeeldingsbestanden kunt extraheren zonder je haar uit te trekken? In deze **c# OCR tutorial** lopen we een compleet, kant‑klaar voorbeeld door dat tekst uit een gewone foto *en* een DJVU‑document haalt.  
@@ -248,8 +244,3 @@ Vervolgens kun je **hoe tekst uit PDF's te extraheren** verkennen, de OCR‑stap
 Heb je meer vragen? Laat een reactie achter, probeer de code op je eigen documenten, en happy coding! 
 
 ![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

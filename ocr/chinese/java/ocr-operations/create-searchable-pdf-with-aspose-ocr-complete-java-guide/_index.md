@@ -54,10 +54,6 @@ title: 使用 Aspose OCR 创建可搜索 PDF – 完整 Java 指南
 url: /zh/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 创建可搜索 PDF – 完整 Java 指南
 
 是否曾需要 **创建可搜索的 PDF**，但不确定哪个库能实现？你并不孤单——许多开发者在将普通图像转换为可搜索的 PDF 时都会遇到同样的难题。
@@ -255,7 +251,6 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 ![创建可搜索 PDF 示例](https://example.com/images/create-searchable-pdf.png "展示 Aspose OCR 生成的可搜索 PDF 的截图")
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -263,8 +258,3 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 - [识别 PDF 文本 – 使用 Aspose.OCR for Java 进行 OCR 操作](/ocr/english/java/ocr-operations/)
 - [在 Aspose.OCR for Java 中 OCR 识别 PDF 文档](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

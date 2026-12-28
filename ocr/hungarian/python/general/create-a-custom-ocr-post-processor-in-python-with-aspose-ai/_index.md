@@ -39,10 +39,6 @@ title: Egyedi OCR utófeldolgozó létrehozása Pythonban az Aspose AI segítsé
 url: /hu/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Készíts egy egyedi OCR utófeldolgozót Pythonban az Aspose AI-val
 
 Ha **egyedi OCR utófeldolgozó** logikát kell létrehoznod Pythonban, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose OCR AI segítségével. Meg fogod látni, hogyan engedélyezheted az automatikus modellletöltést, hogyan definiálj egy utófeldolgozó függvényt, regisztráld, és futtasd a továbbfejlesztett OCR munkafolyamatot.
@@ -210,8 +206,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan loggoljuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Kép konvertálása szöveggé: Szöveg kinyerése képből az Aspose OCR (Python) segítségével](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

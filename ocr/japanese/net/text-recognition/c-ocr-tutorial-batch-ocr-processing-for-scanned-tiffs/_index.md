@@ -20,10 +20,6 @@ title: C# OCRチュートリアル – スキャンしたTIFFのバッチOCR処�
 url: /ja/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR チュートリアル – スキャンした TIFF のバッチ OCR 処理
 
 スキャンしたドキュメントから手動で文字を入力せずに **テキストを抽出** したいと思ったことはありませんか？それがまさに **c# OCR チュートリアル** が解決できることです。このガイドでは、マルチページ TIFF を単一のシンプルな呼び出しで検索可能なテキストに変換する方法を解説します—バッチ OCR 処理に最適です。
@@ -187,8 +183,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 自由に実験してください—自分の画像ファイルに差し替えたり、出力形式を調整したり、結果をデータベースに取り込んだりできます。C# で OCR の基礎をマスターすれば、可能性は無限です。
 
 コーディングを楽しんで、スキャンが常に鮮明でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

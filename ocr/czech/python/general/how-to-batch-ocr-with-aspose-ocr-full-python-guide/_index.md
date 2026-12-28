@@ -25,10 +25,6 @@ title: Jak provádět dávkové OCR pomocí Aspose OCR – Kompletní průvodce 
 url: /cs/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR pomocí Aspose OCR – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli **jak provádět hromadné OCR** na celou složku naskenovaných PDF nebo fotografií, aniž byste museli psát samostatný skript pro každý soubor? Nejste v tom sami. V mnoha reálných pipelinech budete potřebovat **extrahovat text z obrázků**, opravit pravopisné chyby a nakonec uvolnit jakékoli AI zdroje, které jste alokovali. Tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose OCR, lehkého AI post‑processoru, a několika řádků Pythonu.
@@ -208,8 +204,3 @@ Odtud můžete:
 Hromadné OCR nemusí být obtížné. Využitím Aspose OCR spolu s lehkým AI modelem získáte **komplexní řešení**, které **extrahuje text z obrázků**, **aplikuje pravopisnou kontrolu**, **opravuje OCR chyby** a **čistě uvolňuje AI zdroje**. Vyzkoušejte skript na testovací složce, upravte počet GPU vrstev podle vašeho hardwaru a během několika minut budete mít připravený pipeline pro produkci.
 
 Máte otázky ohledně ladění modelu, práce s PDF nebo integrace do webové služby? Zanechte komentář níže nebo mě kontaktujte na GitHubu. Šťastné kódování a ať je vaše OCR vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

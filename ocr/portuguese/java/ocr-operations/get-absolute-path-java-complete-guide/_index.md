@@ -73,10 +73,6 @@ title: Obtenha o caminho absoluto em Java – guia completo
 url: /pt/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter caminho absoluto java – guia completo
 
 Se você precisa **obter caminho absoluto java** para uma pasta que armazena recursos de OCR, este guia mostra o código exato para configurar e ler a localização. Ao final das duas primeiras frases, você verá como a Resources API resolve um caminho para uma localização absoluta no sistema de arquivos.
@@ -258,8 +254,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

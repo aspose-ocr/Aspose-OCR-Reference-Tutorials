@@ -60,10 +60,6 @@ title: Extrahovat text z obrázků v Pythonu pomocí aocr OCR Batch
 url: /cs/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázků v Pythonu pomocí aocr OCR Batch
 
 Už jste někdy potřebovali **extrahovat text z obrázků**, ale zahltil vás spousta drobných kroků? Nejste v tom sami. Ať už digitalizujete naskenované formuláře, získáváte data z účtenek nebo budujete prohledávatelný archiv, získání spolehlivých OCR výsledků ve velkém měřítku může připomínat výstup na strmý kopec.
@@ -320,17 +316,10 @@ A: Knihovna obsahuje jazykové balíčky. Nainstalujte požadovaný jazykový mo
 
 To je vše — nyní máte solidní základ
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

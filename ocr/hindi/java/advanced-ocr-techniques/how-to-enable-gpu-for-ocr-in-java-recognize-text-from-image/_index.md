@@ -68,10 +68,6 @@ title: Java में OCR के लिए GPU कैसे सक्षम क�
 url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR के लिए GPU सक्षम कैसे करें – छवि से तेज़ टेक्स्ट पहचानें
 
 जावा OCR एप्लिकेशन में GPU त्वरण को सक्षम करने से प्रोसेसिंग समय में नाटकीय कमी आ सकती है, विशेष रूप से जब आपको बड़े चित्रों या उच्च‑वॉल्यूम बैचों से टेक्स्ट निकालना हो। इस ट्यूटोरियल में आप सीखेंगे **GPU कैसे सक्षम करें**, **छवि से टेक्स्ट कैसे पहचानें** फ़ाइलों को, और Aspose OCR लाइब्रेरी का उपयोग करके **PNG से टेक्स्ट कैसे निकालें** के सटीक चरण। हम इमेज‑प्रि‑प्रोसेसिंग विकल्पों को भी देखेंगे जो सटीकता बढ़ाते हैं और “टेक्स्ट कैसे पहचानें” के सामान्य प्रश्नों के उत्तर देंगे।
@@ -298,8 +294,3 @@ Total: $1,234.56
 - [Aspose OCR पूर्ण जावा OCR ट्यूटोरियल के साथ छवि से टेक्स्ट पहचानें](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [जावा में Aspose OCR लाइसेंस कैसे सेट करें और सत्यापित करें](/ocr/java/ocr-basics/set-license/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में छवि से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

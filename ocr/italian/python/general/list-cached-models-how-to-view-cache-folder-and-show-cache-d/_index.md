@@ -27,12 +27,6 @@ title: elencare i modelli nella cache – come visualizzare la cartella della ca
 url: /it/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # elenca i modelli nella cache – guida rapida per visualizzare la directory della cache
 
 Ti sei mai chiesto come **elencare i modelli nella cache** sul tuo workstation senza dover setacciare cartelle oscure? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono verificare quali modelli AI sono già memorizzati localmente, soprattutto quando lo spazio su disco è limitato. La buona notizia? Con poche righe di codice puoi sia **elencare i modelli nella cache** sia **mostrare la directory della cache**, ottenendo una visibilità completa sulla cartella di cache.
@@ -217,8 +211,3 @@ Abbiamo coperto tutto ciò che ti serve per **elencare i modelli nella cache**, 
 Successivamente, potresti esplorare **come svuotare la cache** programmaticamente, o integrare queste chiamate in una pipeline di distribuzione più ampia che verifica la disponibilità dei modelli prima di avviare i job di inferenza. In ogni caso, ora hai le basi per gestire lo storage locale dei modelli AI con sicurezza.
 
 Hai domande su uno specifico SDK AI? Lascia un commento qui sotto, e buona cache!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

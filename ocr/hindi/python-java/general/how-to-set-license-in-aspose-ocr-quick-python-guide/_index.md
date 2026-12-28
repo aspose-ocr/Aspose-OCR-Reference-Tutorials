@@ -23,10 +23,6 @@ title: Aspose OCR में लाइसेंस कैसे सेट कर�
 url: /hi/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR में लाइसेंस सेट करने का तरीका – त्वरित Python गाइड
 
 क्या आपने कभी Aspose OCR के लिए **लाइसेंस सेट करने** के बारे में सोचा है बिना सिर खुजलाए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स पहली बार लाइब्रेरी की पूरी शक्ति को अनलॉक करने की कोशिश में अटक जाते हैं, और “Trial version” वॉटरमार्क से परेशान हो जाते हैं। अच्छी खबर यह है कि समाधान काफी सरल है, और आप इसे तुरंत सत्यापित कर सकते हैं।
@@ -191,8 +187,3 @@ Pro tip: यदि आप “file not found” और “invalid format” त�
 हमने Aspose OCR के लिए **लाइसेंस सेट करने** की पूरी प्रक्रिया को कवर किया, **लाइसेंस वैलिडेट करने** को दर्शाया, और आपको एक पूर्ण, चलाने योग्य स्क्रिप्ट दी जो “License OK” प्रिंट करती है। त्रुटियों को पहले से संभालकर और environment variables का उपयोग करके आप अपने एप्लिकेशन को सुरक्षित और मजबूत बनाते हैं।
 
 OCR, लाइसेंसिंग, या Aspose को बड़े पाइपलाइन में इंटीग्रेट करने के बारे में और प्रश्न हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

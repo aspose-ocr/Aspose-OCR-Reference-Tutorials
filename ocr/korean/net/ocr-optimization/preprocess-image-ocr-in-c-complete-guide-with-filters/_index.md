@@ -22,10 +22,6 @@ title: C#에서 이미지 OCR 전처리 – 필터를 활용한 완전 가이드
 url: /ko/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 OCR 전처리 – 필터 적용 전체 가이드
 
 스캔 이미지가 비뚤어지거나 거칠어서 **이미지 OCR 전처리**에 어려움을 겪은 적 있나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 영수증 사진이 흔들리거나 스캔된 양식이 잡음이 많아 OCR 엔진이 의미 없는 문자열을 출력하는 경우가 흔합니다.  
@@ -191,8 +187,3 @@ Total: $123.45
 훌륭한 OCR의 핵심은 강력한 엔진뿐 아니라 **깨끗한 입력**이라는 점을 기억하세요. 이미지 잡음을 줄이고 텍스트를 정확히 정렬하면 인식기가 최상의 결과를 얻을 수 있습니다.  
 
 필터 값을 실험해 보거나 다른 이미지 포맷을 시도하고, Aspose의 다른 라이브러리와 결합해 보세요. 문제가 발생하면 아래 댓글을 남기거나 Aspose 공식 문서에서 각 필터 클래스에 대한 자세한 내용을 확인하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

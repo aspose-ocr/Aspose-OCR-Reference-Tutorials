@@ -22,10 +22,6 @@ title: C#で画像からePubを作成する方法 – ステップバイステ�
 url: /ja/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像から ePub を作成する方法 – 完全ガイド
 
 スキャンしたページのコレクションから **ePub を作成する方法** を考えたことはありませんか？ たとえば、古典小説の PNG が数枚あり、どのデバイスでも読めるきれいな ePub に変換したいとします。 良いニュースは、Aspose OCR を使えば **画像を OCR 用に読み込む**、テキストを抽出し、そして **画像を ePub に変換する** ことが C# の数行で可能です。
@@ -224,8 +220,3 @@ Aspose.OCR の ePub エクスポーターでは、`EpubExportOptions` の `Css` 
 次の課題に挑戦する準備はできましたか？ PDF を ePub に変換してみたり、ノイズの多いスキャンで精度を上げるために OCR の信頼度閾値を調整してみたりしてください。強力な OCR と柔軟な ePub 生成を組み合わせれば、可能性は無限です。
 
 コーディングを楽しみ、作成したばかりの ePub を読んでみてください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

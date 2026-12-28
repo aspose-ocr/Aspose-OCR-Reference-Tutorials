@@ -87,10 +87,6 @@ title: 'Ví dụ Aspose OCR Java: trích xuất văn bản từ PDF nhanh chóng
 url: /vi/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Aspose OCR Java: trích xuất văn bản từ PDF nhanh chóng
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách sử dụng một ví dụ Aspose OCR Java** để chuyển các PDF đã quét thành văn bản có thể tìm kiếm, máy‑đọc được. Cho dù bạn có một tệp đa trang duy nhất hoặc một loạt các PDF được bảo vệ bằng mật khẩu, các bước dưới đây sẽ chỉ cho bạn cách cấu hình engine OCR, bật xử lý song song, và lấy đầu ra kết hợp chỉ trong vài dòng mã Java.
@@ -307,10 +303,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [Cách sử dụng OCR trong Java xử lý song song với Aspose](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [Tạo PDF có thể tìm kiếm với hướng dẫn Aspose OCR Java](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [Cách sử dụng OCR trong Java để trích xuất văn bản từ PDF Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

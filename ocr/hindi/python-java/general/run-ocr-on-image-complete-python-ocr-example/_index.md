@@ -23,10 +23,6 @@ title: इमेज पर OCR चलाएँ – पूर्ण पायथ�
 url: /hi/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR चलाएँ – पूर्ण Python OCR उदाहरण
 
 क्या आपको कभी **run OCR on image** फ़ाइलों को प्रोसेस करना पड़ा लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं; कई डेवलपर्स पहली बार स्कैन किए गए दस्तावेज़ों से टेक्स्ट निकालते समय इस समस्या से जूझते हैं। इस ट्यूटोरियल में हम एक **Python OCR example** के माध्यम से दिखाएंगे कि कैसे **recognize text from PNG** फ़ाइलों, **load image for OCR**, और **extract words from image** को कॉन्फिडेंस स्कोर के साथ कुछ ही लाइनों के कोड में किया जा सकता है।
@@ -233,8 +229,3 @@ print(full_text)
 ### TL;DR
 
 हमने एक संक्षिप्त, **python OCR example** दिखाया है जो बताता है कैसे **load image for OCR**, **run OCR on image**, और **extract words from image** करते हुए कॉन्फिडेंस रिपोर्ट किया जाता है। पूरा स्क्रिप्ट चलाने के लिए तैयार है, और अब आपके पास वह ज्ञान है जिससे आप इसे किसी भी प्रोजेक्ट में एडेप्ट कर सकते हैं जिसे **recognize text from PNG** (या अन्य फ़ॉर्मेट) की ज़रूरत है। इसे आज़माएँ, कॉन्फिडेंस थ्रेशोल्ड को ट्यून करें, और देखें कि आपके एप्लिकेशन मिनटों में टेक्स्ट‑अवेयर कैसे बनते हैं। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

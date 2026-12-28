@@ -50,10 +50,6 @@ title: Jak wykonać OCR PDF w Pythonie – Kompletny przewodnik po wyodrębniani
 url: /pl/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR PDF w Pythonie – Kompletny przewodnik po wyodrębnianiu tekstu z PDF‑ów
 
 Zastanawiałeś się kiedyś, **jak wykonać OCR PDF** bez walki z ciężkimi narzędziami desktopowymi? Nie jesteś jedyny. W wielu rzeczywistych projektach — pomyśl o automatyzacji faktur lub digitalizacji archiwalnych skanów — potrzebujesz niezawodnego sposobu na przekształcenie zeskanowanego PDF‑a w przeszukiwalny, edytowalny tekst.
@@ -262,8 +258,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

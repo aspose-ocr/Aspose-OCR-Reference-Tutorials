@@ -25,10 +25,6 @@ title: C#'ta OCR Kaynaklarını İndirme ve Görüntüden Metin Tanıma
 url: /tr/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR Kaynaklarını Nasıl İndirir ve Görüntüden Metin Tanıma Yapılır?
 
 İnternet bağlantısı olmadan OCR çalıştırmak için **OCR modüllerini nasıl indirirsiniz** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, uzaktaki bir konumda dizüstü bilgisayarlarında resim işlemek zorunda kaldıklarında bu engelle karşılaşıyor. İyi haber şu ki Aspose OCR, ihtiyacınız olan dil paketlerini kolayca almanızı, motoru yerel bir klasöre yönlendirmenizi ve ardından **görüntü dosyalarından metin tanıma** yapmanızı çok basit bir hâle getiriyor.
@@ -194,8 +190,3 @@ Bunu `Program.cs` olarak kaydedin, `Aspose.OCR` NuGet paketini geri yükleyin ve
 Sonraki adımda **Hintçe metin görüntüsünü PDF’ye dönüştürmeyi** veya OCR çıktısını bir çeviri API’siyle bütünleştirmeyi keşfedebilirsiniz. Hangi yolu seçerseniz seçin, az önce indirdiğiniz çevrim dışı kaynaklar, internet erişimi olmadığında bile uygulamanızın hızlı ve güvenilir kalmasını sağlayacak.
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

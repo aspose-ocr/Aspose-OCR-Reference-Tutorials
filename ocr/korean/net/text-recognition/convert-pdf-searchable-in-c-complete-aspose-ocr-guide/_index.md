@@ -22,10 +22,6 @@ title: C#에서 PDF를 검색 가능하게 변환하기 – 완전한 Aspose OCR
 url: /ko/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF를 검색 가능하게 변환 – 완전한 Aspose OCR 가이드
 
 맞춤 OCR 루프를 작성하는 데 시간을 들이지 않고 **convert PDF searchable**를 어떻게 하는지 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스캔된 청구서나 이미지가 가득한 PDF를 받고 텍스트를 검색 가능하게 해야 할 때 난관에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 한 줄의 코드로 이를 수행할 수 있으며, 이 튜토리얼에서 정확히 보여줍니다.
@@ -243,8 +239,3 @@ A: 엔진은 120개 이상의 언어를 지원합니다. `ocrEngine.Language = L
 ### 결론
 
 당신은 이제 C#에서 Aspose OCR을 사용해 **convert PDF searchable**하는 방법을 배웠습니다. 이 튜토리얼은 엔진 초기화, 파일 경로 지정, 변환 수행, 원시 텍스트 추출, 다중 페이지 문서 처리 및 일반적인 문제 해결까지 모든 과정을 다루었습니다. 이제 **extract text scanned PDF**를 수행하고, **searchable pdf from image**를 생성하며, 효율적으로 **convert scanned pdf** 또는 **convert**를 할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

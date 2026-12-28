@@ -24,10 +24,6 @@ title: วิธีทำ OCR ไฟล์เป็นชุดใน C# – ต
 url: /th/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR เป็นชุดไฟล์ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีทำ OCR เป็นชุด** ของไฟล์ PDF และสแกนภาพหลายไฟล์โดยไม่ต้องเขียนลูปแยกสำหรับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่เจออุปสรรคนี้เมื่อจำเป็นต้องดึงข้อความจากหลายสิบหน้าในครั้งเดียว ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถส่งคอลเลกชันของไฟล์ไปยังเอนจินเดียวและให้มันทำงานหนักให้คุณ  
@@ -215,8 +211,3 @@ class Program
 - **Alternative libraries**: เปรียบเทียบ Aspose OCR กับ Tesseract.NET หากคุณมองหาโซลูชันโอเพนซอร์ส – ทั้งสองสามารถ **extract text scanned pdf** ได้ แต่แตกต่างกันเรื่องลิขสิทธิ์และความแม่นยำจากกล่อง
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

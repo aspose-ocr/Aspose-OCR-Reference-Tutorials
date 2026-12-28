@@ -22,10 +22,6 @@ title: Hướng dẫn OCR bằng Python – Trích xuất văn bản từ hình 
 url: /vi/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn OCR Python – Trích xuất Văn bản từ Hình ảnh với Aspose
 
 Bạn đã bao giờ tự hỏi làm sao để lấy văn bản ra từ một hoá đơn mờ hoặc một mẫu quét mà không phải tốn hàng giờ viết các biểu thức chính quy tùy chỉnh? Bạn không đơn độc. Trong **python ocr tutorial** này, chúng ta sẽ đi qua các bước tải ảnh để OCR, thực hiện OCR trong Python, và cuối cùng nhận dạng văn bản từ các tệp hoá đơn bằng thư viện Aspose OCR.  
@@ -222,8 +218,3 @@ Tiếp theo bạn có thể: kết hợp các bộ lọc Aspose Imaging để c�
 Có câu hỏi về xử lý PDF đa trang hoặc các script không phải Latin? Hãy để lại bình luận — mình sẵn sàng hỗ trợ!  
 
 **Sẵn sàng nâng tầm tự động hoá tài liệu?** Lấy code, thử nghiệm với các ảnh khác nhau, và để engine OCR làm phần việc nặng. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

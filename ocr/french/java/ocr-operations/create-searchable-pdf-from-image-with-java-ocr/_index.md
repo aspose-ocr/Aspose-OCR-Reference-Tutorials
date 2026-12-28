@@ -24,10 +24,6 @@ title: Créer un PDF consultable à partir d'une image avec Java OCR
 url: /fr/java/ocr-operations/create-searchable-pdf-from-image-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'une image avec Java OCR
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'une facture numérisée sans savoir par où commencer ? Vous n'êtes pas le seul — de nombreux développeurs rencontrent cet obstacle lorsqu'ils souhaitent un PDF réellement recherchable. Bonne nouvelle : avec Aspose OCR for Java, vous pouvez **convertir une image en PDF**, exécuter l'OCR à la volée et obtenir un fichier consultable propre en quelques lignes de code seulement.
@@ -189,8 +185,3 @@ Toutes ces extensions reposent toujours sur les concepts fondamentaux que nous a
 Nous avons parcouru un exemple complet et exécutable montrant comment **create searchable PDF** à partir d’une image avec Aspose OCR for Java. Les étapes incluent l’initialisation du moteur, la définition éventuelle de la langue (répondant à “how to set language”), le chargement de l’image, l’exécution de l’OCR, l’enregistrement d’un PDF consultable et, éventuellement, l’extraction du texte brut. Nous avons également traité la gestion de plusieurs pages, les pièges courants et des idées d’automatisation supplémentaire.
 
 Essayez avec vos propres reçus, contrats ou notes manuscrites — transformez ces images statiques en documents entièrement consultables en quelques secondes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

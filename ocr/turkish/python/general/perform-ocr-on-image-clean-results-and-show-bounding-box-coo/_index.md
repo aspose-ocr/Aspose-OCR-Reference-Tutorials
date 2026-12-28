@@ -25,10 +25,6 @@ title: Görüntüde OCR Gerçekleştir – Temiz Sonuçlar ve Sınırlama Kutusu
 url: /tr/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Yap – Sonuçları Temizle ve Sınırlayıcı Kutu Koordinatlarını Göster
 
 Görüntü dosyalarında **OCR yapma** ihtiyacı hissettiniz ama dağınık metinler alıyordunuz ve her kelimenin resimde nerede olduğunu bilemiyordunuz? Tek başınıza değilsiniz. Birçok projede—fatura dijitalleştirme, fiş tarama veya basit metin çıkarma—ham OCR çıktısını elde etmek sadece ilk engeldir. İyi haber? Bu çıktıyı temizleyebilir ve çok fazla tekrarlayan kod yazmadan her bölgenin sınırlayıcı kutu koordinatlarını anında görebilirsiniz.
@@ -180,8 +176,3 @@ Yukarıdaki örnek çıktıya benzer şekilde, temizlenmiş metinle eşleşen s�
 Eğer tuhaflıklarla karşılaşırsanız, en büyük kazancın sağlam bir post‑işlem adımından geldiğini unutmayın; temiz bir dize, karakterlerin ham dökümünden çok daha kolay işlenir.
 
 Kodlamaktan keyif alın, ve OCR boru hatlarınız her zaman düzenli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

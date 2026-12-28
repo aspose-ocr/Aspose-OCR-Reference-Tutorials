@@ -73,10 +73,6 @@ title: Cara Mengoreksi Kemiringan Gambar dan Meningkatkan Akurasi OCR – Pandua
 url: /id/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar dan Meningkatkan Akurasi OCR – Panduan Lengkap Aspose OCR
 
 Mengoreksi kemiringan gambar sering menjadi rintangan pertama ketika Anda membutuhkan hasil OCR yang dapat diandalkan. Dalam panduan ini kami akan memandu Anda melalui cara memproses gambar untuk OCR menggunakan pustaka Aspose.OCR, mencakup semua hal mulai dari memuat gambar untuk OCR hingga mengenali teks dari gambar dan akhirnya cara meningkatkan akurasi OCR dengan pipeline filter cerdas.
@@ -300,8 +296,3 @@ Cobalah, eksperimen dengan filter tambahan, dan saksikan hasil OCR Anda melompat
 - [Memproses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cara Menetapkan Nilai Ambang pada Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

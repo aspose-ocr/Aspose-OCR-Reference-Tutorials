@@ -73,10 +73,6 @@ title: C# में OCR के लिए इमेज का प्रीप्�
 url: /hi/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR के लिए इमेज प्रीप्रोसेसिंग – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि जब स्रोत चित्र कम‑कंट्रास्ट या शोरयुक्त हो तो **preprocess image for OCR** कैसे किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे स्कैन किए गए इनवॉइस, धुंधले रसीदें, या पुराने दस्तावेज़—कच्ची इमेज विश्वसनीय टेक्स्ट एक्सट्रैक्शन के लिए पर्याप्त नहीं होती।
@@ -342,8 +338,3 @@ A: `OcrImage.FromFile` अधिकांश सामान्य फॉर्�
 - [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

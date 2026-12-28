@@ -53,10 +53,6 @@ title: C#에서 이미지 기울기 보정하는 방법 – Aspose.OCR 완전 �
 url: /ko/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 기울기 보정 방법 – 완전한 Aspose.OCR 가이드
 
 OCR 엔진에 이미지를 전달하기 전에 **이미지 기울기 보정** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 스캔한 문서는 종종 기울어져 들어오며, 그 작은 회전이 인식 결과를 크게 저하시킬 수 있습니다. 좋은 소식은? Aspose.OCR을 사용하면 몇 줄의 C# 코드만으로 이미지를 바로 잡고(Deskew) 정리할 수 있다는 것입니다.
@@ -280,8 +276,3 @@ Total: $1,250.00
 - [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [이미지 OCR 수행 – 이미지 인식에서 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [OCR 이미지 인식에서 임계값 설정](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

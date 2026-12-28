@@ -55,10 +55,6 @@ title: Jak extrahovat text z png v Java – průvodce dávkovým OCR
 url: /cs/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z png v Javě – průvodce dávkovým OCR
 
 Pokud jste někdy potřebovali **extrahovat text z png** souborů, ale nebyli jste si jisti, jak operaci rozšířit mimo několik obrázků, jste na správném místě. Mnoho vývojářů začíná s jedním voláním OCR na obrázek a rychle narazí na výkonnostní limity, když složka naroste na desítky nebo stovky souborů. S Aspose OCR pro Javu můžete vytvořit robustní dávkový OCR pipeline, který prochází adresář, filtruje jen typy obrázků, o které vám jde, spouští rozpoznávání paralelně a vrací výsledky ve stejném pořadí jako zdrojové soubory. Na konci tohoto průvodce budete mít připravený Java úryvek, který spolehlivě a efektivně zvládne **dávkové zpracování OCR**.
@@ -434,11 +430,3 @@ public class BatchParallelExample {
 - [Převod obrázků na text v Java dávkovém OCR průvodci](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Čtení textu z obrázku v Javě – kompletní Aspose OCR průvodce](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Extrahování textu z obrázků pomocí Aspose.OCR – povolené znaky](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

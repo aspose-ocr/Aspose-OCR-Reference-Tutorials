@@ -23,10 +23,6 @@ title: c# tutorial OCR – Estrai testo hindi da ricevute PNG
 url: /it/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Estrarre testo Hindi da ricevute PNG
 
 Ti sei mai chiesto come **leggere il testo da file PNG** in un'applicazione C#? Forse hai una serie di ricevute in Hindi e devi estrarre gli importi automaticamente. È esattamente ciò che questo c# ocr tutorial affronta—trasformare un'immagine in testo ricercabile con poche righe di codice.
@@ -210,8 +206,3 @@ Se sei curioso di saperne di più, dai un'occhiata ai nostri tutorial su **conve
 ### Buona programmazione!
 
 Sentiti libero di lasciare un commento se incontri problemi, o condividi come hai esteso questo **c# ocr tutorial** nei tuoi progetti. Ricorda, l'OCR è solo il primo passo—i dati puliti sono dove avviene la vera magia. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

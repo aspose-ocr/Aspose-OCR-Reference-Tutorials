@@ -29,10 +29,6 @@ title: กำหนดพื้นที่สนใจใน OCR – บทเ�
 url: /th/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดพื้นที่สนใจใน OCR – บทเรียน Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าคุณจะ **define region of interest in OCR** อย่างไรเพื่อให้คุณอ่านเฉพาะส่วนของภาพที่ต้องการ? ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนนั้น รวมถึงแสดงวิธี **load image for OCR** และสกัดข้อความภาษาสเปนจากบัตรประจำตัวด้วยเพียงไม่กี่บรรทัดของ Python.  
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [วิธีสกัดข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [สกัดข้อความภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [สกัดข้อความจากภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

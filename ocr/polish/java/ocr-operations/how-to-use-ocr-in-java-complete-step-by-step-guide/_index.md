@@ -23,10 +23,6 @@ title: Jak używać OCR w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Javie – Kompletny przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **how to use OCR** na rozmazanym zrzucie ekranu i zastanawiałeś się, dlaczego wynik wygląda jak bełkot? Nie jesteś jedyny. W wielu rzeczywistych aplikacjach — skanowanie paragonów, digitalizacja formularzy czy wyciąganie tekstu z memów — uzyskanie wiarygodnych rezultatów zależy od kilku prostych ustawień.
@@ -198,8 +194,3 @@ Gotowy na kolejny krok? Spróbuj zamienić prostokąt ROI, aby skupić się na i
 Masz więcej pytań dotyczących OCR, przetwarzania obrazu lub integracji z Javą? Napisz komentarz i powodzenia w kodowaniu! 
 
 ![Przykład użycia OCR](/images/ocr-demo.png "how to use OCR – przykład w Javie pokazujący przetwarzanie wstępne i wynik")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

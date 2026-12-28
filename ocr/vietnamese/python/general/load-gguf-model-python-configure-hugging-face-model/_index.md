@@ -56,10 +56,6 @@ title: Tải mô hình GGUF bằng Python – Cấu hình mô hình Hugging Face
 url: /vi/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải GGUF Model Python – Cấu Hình Mô Hình Hugging Face
 
 Bạn đã bao giờ tự hỏi làm thế nào để **load GGUF model python** mà không phải vật lộn với các công cụ CLI khó hiểu? Bạn không phải là người duy nhất. Trong nhiều dự án, rào cản lớn nhất là làm sao để tệp GGUF đã được lượng tử chạy hiệu quả trên máy cục bộ, đặc biệt khi bạn cũng cần một cửa sổ ngữ cảnh lớn hơn cho các prompt dài.  
@@ -218,8 +214,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Đặt Giấy Phép và Xác Minh Giấy Phép Aspose.OCR trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách Trích Xuất Văn Bản Hình Ảnh Từ Stream Sử Dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

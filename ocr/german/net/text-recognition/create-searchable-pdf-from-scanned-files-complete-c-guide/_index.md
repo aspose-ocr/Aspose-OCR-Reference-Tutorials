@@ -64,10 +64,6 @@ title: Durchsuchbare PDFs aus gescannten Dateien erstellen – Vollständiger C#
 url: /de/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF aus gescannten Dateien erstellen – Vollständiger C# Leitfaden
 
 Haben Sie jemals **create searchable PDF** aus einem Stapel gescannter Dokumente erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Büroabläufen ist die Umwandlung einer gescannten PDF in eine searchable PDF das fehlende Glied, das statische Bilder in editierbaren, indexierbaren Text verwandelt.  
@@ -266,8 +262,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

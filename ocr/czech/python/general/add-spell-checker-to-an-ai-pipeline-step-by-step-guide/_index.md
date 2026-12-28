@@ -53,10 +53,6 @@ title: Přidejte kontrolu pravopisu do AI pipeline – průvodce krok za krokem
 url: /cs/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání kontroloru pravopisu do AI pipeline – krok za krokem průvodce
 
 Pokud potřebujete **přidat kontrolor pravopisu** do AI pipeline, tento tutoriál vám přesně ukáže, jak to provést. Uvidíte, jak nastavit post‑processor, přidat post‑processing a aplikovat kontrolu pravopisu s minimálním množstvím kódu.
@@ -208,8 +204,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Zlepšení přesnosti OCR pomocí kontroly pravopisu na obrázcích](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR post‑processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak používat AspOCR: Předzpracování filtrů OCR pro obrázky v .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

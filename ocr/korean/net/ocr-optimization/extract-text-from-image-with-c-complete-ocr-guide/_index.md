@@ -22,10 +22,6 @@ title: C#로 이미지에서 텍스트 추출 – 완전한 OCR 가이드
 url: /ko/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – 완전한 OCR 가이드
 
 이미지를 **텍스트로 추출**하려고 했지만 결과에 실수가 많았던 적 있나요? 혼자만 그런 것이 아닙니다; 잡음이 많거나 기울어진 사진은 최고의 OCR 엔진조차 추측 게임으로 만들 수 있습니다. 좋은 소식은? 몇 가지 전처리 단계를 거치면 정확도를 크게 높이고 깨끗하고 검색 가능한 텍스트를 얻을 수 있다는 것입니다.
@@ -226,8 +222,3 @@ A: Absolutely. Aspose.OCR is cross‑platform; just install the .NET runtime on 
 다음 도전 과제가 준비되셨나요? 추출된 텍스트를 전체 텍스트 검색 인덱스로 연결하거나, 손글씨 노트에 대해 denoise 강도를 조정해 보세요. OCR 전처리 기본기를 마스터하면 가능성은 무한합니다.
 
 이 튜토리얼이 도움이 되었다면 GitHub에 별을 달고, 동료와 공유하거나 아래에 댓글을 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

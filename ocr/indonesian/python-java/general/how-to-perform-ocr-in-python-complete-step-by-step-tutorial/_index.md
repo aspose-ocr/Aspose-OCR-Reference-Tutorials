@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di Python – Tutorial Lengkap Langkah demi Langkah
 url: /id/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di Python – Tutorial Lengkap Langkah‑per‑Langkah  
 
 Pernah bertanya‑tanya **cara melakukan OCR** pada foto yang baru saja Anda ambil dengan ponsel? Anda tidak sendirian—para pengembang di mana‑mana membutuhkan cara yang andal untuk mengenali teks dari file gambar tanpa harus berurusan dengan pustaka native yang rumit.  
@@ -178,8 +174,3 @@ Masing‑masing langkah ini memperluas gagasan inti **mengonversi gambar ke teks
 Kami telah membahas semua yang Anda perlukan untuk **cara melakukan OCR** di Python: mengaktifkan lisensi percobaan, membuat mesin, memuat PNG, menjalankan pengenalan, dan mencetak hasil. Dengan hanya beberapa baris kode Anda dapat **mengenali teks dari gambar**, **mengekstrak teks dari PNG**, dan **mengonversi gambar ke teks** untuk aplikasi downstream apa pun.  
 
 Cobalah, sesuaikan DPI atau pengaturan bahasa, dan biarkan mesin melakukan pekerjaan berat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

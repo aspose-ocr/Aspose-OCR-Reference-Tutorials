@@ -23,10 +23,6 @@ title: Aspose OCR'ı Kullanarak Çince Metni Tanıma – Tam Kılavuz
 url: /tr/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'ı Kullanarak Çince Metin Tanıma – Tam Kılavuz
 
 Aspose'ı **nasıl kullanacağınızı** bulut hizmetleriyle uğraşmadan OCR görevleri için hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici **Çince metni tanıma**, taranmış sayfalardan veri çekme ve hatta dilleri anında değiştirme konusunda güvenilir bir yol arıyor. Bu öğreticide, **Aspose'ı nasıl kullanacağınızı** bir görüntüden metin çıkarmak, **Hint dili paketini indirmek** ve **sayfayı metne dönüştürmek** için gösteren tam bir uçtan‑uç örnek üzerinden adım adım ilerleyeceğiz — tümü çevrim dışı.
@@ -198,8 +194,3 @@ Aspose, dosyaları kullanıcının yerel uygulama veri klasörüne (`%APPDATA%\A
 Şimdi sağlam bir temeliniz olduğuna göre, çözümü klasörleri toplu işlemek, ASP.NET API'leriyle entegre etmek veya çok dilli akışlar için çeviri hizmetleriyle birleştirmek için genişletebilirsiniz. Gökyüzü sınırdır — farklı dillerle deney yapın, ön‑işlem seçeneklerini ayarlayın ve OCR doğruluğunuzun yükselişini izleyin.
 
 Daha fazla sorunuz mu var ya da ilginç bir kullanım senaryosu paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur man utför OCR i Python – Extrahera text snabbt
 url: /sv/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i Python – Extrahera text snabbt
 
 Har du någonsin undrat **hur man utför OCR** på ett skannat kvitto eller en suddig PDF? Du är inte ensam. I många projekt dyker behovet av att **extrahera text från bild** upp förr eller senare, och den vanliga “skriv allt för hand”-metoden är helt enkelt inte skalbar.  
@@ -231,8 +227,3 @@ Du har nu ett solidt, end‑to‑end‑svar på **hur man utför OCR** i Python.
 Vad blir nästa steg? Prova att mata in en batch av filer i en loop, experimentera med olika språk, eller anslut outputen till ett PDF‑genereringsbibliotek för att skapa sökbara PDF‑filer. Himlen är gränsen, och koden du just såg är en robust startplattform.
 
 Har du frågor om ett specifikt filformat eller behöver hjälp med att justera förtroendetrösklar? Lämna en kommentar nedan—glad att hjälpa dig finjustera din OCR‑pipeline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

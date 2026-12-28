@@ -52,10 +52,6 @@ title: Convert notes to text – fix errors with Aspose OCR
 url: /java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert notes to text – fix errors with Aspose OCR
 
 If you need to **convert notes to text** and you’re tired of hand‑correcting OCR mistakes, you’re in the right place. Handwritten‑to‑text pipelines often misinterpret letters, drop characters, or swap similar symbols, leaving you with noisy output that requires tedious cleanup. Aspose OCR’s built‑in spell‑check engine automatically **extracts clean text** and can be extended with a **custom dictionary** for domain‑specific vocabularies. In this **Java OCR tutorial** we’ll walk through a complete, runnable example that loads a scanned image of your notes, runs OCR, and returns polished, searchable text.
@@ -271,11 +267,3 @@ Feel free to tweak the example, add your own dictionaries, and share your experi
 - [How To Ocr Image In Java Handwritten Notes With Spell Check](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extract Text From Image Java Complete Ocr Guide With Spell C](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

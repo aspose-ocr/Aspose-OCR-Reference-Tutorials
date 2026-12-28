@@ -48,10 +48,6 @@ title: Konwertuj TIFF na tekst w C# – Kompletny przewodnik po OCR wsadowym
 url: /pl/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja TIFF na tekst w C# – Kompletny przewodnik po batch OCR
 
 Kiedykolwiek potrzebowałeś **konwertować TIFF na tekst**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka problemy przy batch OCR w pracy ze zeskanowanymi dokumentami. W tym tutorialu przeprowadzimy praktyczne rozwiązanie, które **wyodrębnia tekst z plików TIFF** przy użyciu Aspose.OCR, a przy okazji zrobimy to równolegle, aby duże foldery zakończyły się w kilka sekund.
@@ -192,14 +188,8 @@ Wypróbuj je, dostosuj poziom równoległości i zacznij wprowadzać nowo powsta
 
 ---
 
-
 ## Powiązane tutoriale
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

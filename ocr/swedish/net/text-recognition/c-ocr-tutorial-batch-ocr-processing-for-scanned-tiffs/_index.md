@@ -23,10 +23,6 @@ title: c# OCR-handledning – batch-OCR-behandling för skannade TIFF-filer
 url: /sv/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR‑handledning – Batch‑OCR‑bearbetning för skannade TIFF‑filer
 
 Har du någonsin undrat hur man **extraherar text från skannade dokument** utan att manuellt skriva in allt? Det är precis vad en **c# OCR‑handledning** kan lösa. I den här guiden går vi igenom hur man konverterar en flersidig TIFF till sökbar text med ett enda, rent anrop—perfekt för batch‑OCR‑bearbetning.
@@ -189,8 +185,3 @@ Dessa byggstenar låter dig automatisera datainmatning, möjliggöra fulltextsö
 Känn dig fri att experimentera—byta ut egna bildfiler, justera utdataformatet eller koppla resultaten till en databas. Himlen är gränsen när du behärskar grunderna i OCR i C#.
 
 Lycka till med kodandet, och må dina skanningar alltid vara skarpa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Java 中的混合语言 OCR – 完整逐步指南
 url: /zh/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的混合语言 OCR – 完整分步指南
 
 是否曾需要 **mixed language OCR**，但不确定如何在 Java 中实现？你并非唯一遇到这种情况的人。无论是将英文和马拉雅拉姆文交替的旧文档数字化，还是构建支持多种文字的扫描应用，这个挑战都是真实存在的。在本教程中，我们将向你展示如何从包含两种语言的位图中 **获取 OCR 文本**，使用简洁的 **image to text Java** 工作流。
@@ -260,8 +256,3 @@ mixed-ocr-demo/
 - [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR 进行语言识别的图像 OCR 方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

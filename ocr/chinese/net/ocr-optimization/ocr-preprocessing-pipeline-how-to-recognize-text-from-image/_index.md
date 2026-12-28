@@ -20,10 +20,6 @@ title: OCR 预处理流水线 – 如何在 C# 中识别图像中的文本
 url: /zh/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr 预处理流水线 – 完整 C# 指南
 
 是否曾经为 **从图像文件中识别文本** 而苦恼，尤其是图像倾斜、噪声多或难以辨认？你并不孤单。在许多真实项目中，扫描仪或手机相机拍摄的原始照片在交给 OCR 引擎之前需要一点“呵护”。  
@@ -215,8 +211,3 @@ class PreprocessExample
 ---
 
 ![Diagram of an ocr preprocessing pipeline showing steps: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

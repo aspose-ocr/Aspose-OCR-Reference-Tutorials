@@ -8,10 +8,6 @@ url: /ja/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レイアウト分析 OCR – 画像から行の矩形を取得
 
 ## Introduction
@@ -149,10 +145,3 @@ A: ライブラリは .NET Framework 4.5 以上、.NET Core 3.1 以上、.NET 5/
 **最終更新日:** 2026-02-22  
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

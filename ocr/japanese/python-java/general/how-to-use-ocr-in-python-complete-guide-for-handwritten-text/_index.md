@@ -52,10 +52,6 @@ title: PythonでOCRを使う方法 – 手書き文字の完全ガイド
 url: /ja/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOCRを使用する方法 – 手書きテキストの完全ガイド
 
 散らかった手書きメモからテキストを抽出する**OCRの使い方**を考えたことはありませんか？ あなただけではありません。実際のプロジェクトでは、領収書、教室のホワイトボード、あるいは買い物リストなど、手書きのインクをきれいで検索可能なテキストに変換することは小さな奇跡です。
@@ -256,8 +252,3 @@ OCRは魔法ではなく、クリーンな入力と適切な後処理で性能�
 - [AspOCR の使い方：.NET 向け画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR で画像からテキストを抽出するための矩形準備](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Erstelle durchsuchbare PDF aus TIFF – Vollständiger C#‑Leitfaden
 url: /de/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF aus TIFF erstellen – Vollständige C#‑Anleitung
 
 Haben Sie schon einmal **ein durchsuchbares PDF** aus einem gescannten TIFF erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – vielen Entwicklern steht diese Hürde im Weg, wenn sie ein PDF/A‑2b‑Dokument benötigen, das von Suchmaschinen indexiert werden kann. In diesem Tutorial gehen wir Schritt für Schritt den genauen Code durch, erklären, warum jede Zeile wichtig ist, und zeigen Ihnen, wie Sie **tiff zu pdf konvertieren** können, ohne Text zu verlieren.
@@ -224,8 +220,3 @@ Wir haben gerade **ein durchsuchbares PDF** aus einem mehrseitigen TIFF mit Aspo
 Nächste Schritte? Versuchen Sie, einen Stapel von Rechnungen zu verarbeiten, experimentieren Sie mit verschiedenen Spracheinstellungen oder kombinieren Sie diesen Workflow mit einem Dokumenten‑Management‑System. Sobald Sie wissen, wie man **searchable pdf in großem Umfang erstellt**, sind Ihrer Kreativität keine Grenzen gesetzt.
 
 Wenn Sie auf Probleme gestoßen sind oder Verbesserungsvorschläge haben, hinterlassen Sie gern einen Kommentar. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

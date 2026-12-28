@@ -47,10 +47,6 @@ title: Táblázat kinyerése képből – Kép konvertálása TSV formátumba Py
 url: /hu/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képből táblázat kinyerése – Kép konvertálása TSV-re Pythonban
 
 Gondolkodtál már azon, hogyan lehet táblázatot kinyerni egy képből anélkül, hogy a hajadba ragadnál? Ebben az útmutatóban végigvezetünk **a táblázat** adatainak kinyerésén egy képről a `aocr` könyvtár segítségével, majd azt egy rendezett TSV fájlba mentjük. Nincs varázslat, csak néhány Python sor és egy kis AI‑alapú utófeldolgozás.
@@ -263,7 +259,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
         writer = csv.writer(tsv_file, delimiter="\
 ```
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -271,8 +266,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Táblázat kinyerése képből Aspose.OCR‑rel .NET‑hez](/ocr/english/net/text-recognition/recognize-table/)
 - [Szöveg kinyerése képből téglalapok előkészítésével OCR‑ban](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

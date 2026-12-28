@@ -31,10 +31,6 @@ title: تحميل الصورة للتعرف الضوئي على الأحرف ب�
 url: /ar/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة للتعرف الضوئي على الحروف (OCR) باستخدام Aspose OCR Java – دليل كامل
 
 هل تحتاج إلى **تحميل صورة للتعرف الضوئي على الحروف** في تطبيق Java؟ لست وحدك في هذه المشكلة. لحسن الحظ، تجعل مكتبة Aspose OCR for Java العملية شبه خالية من المتاعب، خاصةً عندما تضيف تصحيح الأخطاء الإملائية إلى العملية.
@@ -170,8 +166,3 @@ for (String path : imagePaths) {
 - [كيفية استخراج نص من صورة باستخدام Aspose.OCR مع اختيار اللغة](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR و BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

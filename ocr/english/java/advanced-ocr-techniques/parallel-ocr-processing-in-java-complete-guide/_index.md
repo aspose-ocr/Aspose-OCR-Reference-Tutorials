@@ -42,10 +42,6 @@ title: Implement Parallel OCR Processing for Multi‑Page TIFF in Java with Aspo
 url: /java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parallel OCR Processing in Java – Complete Guide
 
 Ever needed **parallel OCR processing** but weren’t sure how to scale it for huge multi‑page TIFF files? You’re not the only one—developers constantly wrestle with slow single‑threaded scans when documents run into the hundreds of pages.  
@@ -215,15 +211,8 @@ Feel free to tweak the thread count, experiment with different image qualities, 
 
 Got questions or want to share your own performance tricks? Drop a comment below, and happy coding!
 
-
 ## Related Tutorials
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial]({{< relref "ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial" >}})
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java]({{< relref "ocr/english/java/ocr-basics" >}})
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage]({{< relref "ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](../../ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](../../ocr-basics/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](../perform-ocr-buffered-image/)

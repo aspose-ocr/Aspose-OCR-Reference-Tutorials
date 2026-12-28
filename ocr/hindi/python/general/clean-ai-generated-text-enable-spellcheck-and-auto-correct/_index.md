@@ -25,10 +25,6 @@ title: AI‑जनित साफ़ पाठ – वर्तनी जाँ
 url: /hi/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # साफ AI जेनरेटेड टेक्स्ट – स्पेलचेक और ऑटो‑करेक्ट सक्षम करें
 
 क्या आपने कभी LLM से ऐसा पैराग्राफ प्राप्त किया है जो पहली नज़र में अच्छा लगता है लेकिन चुपके से टाइपो से भरा होता है? यही क्लासिक **clean ai generated text** समस्या है, और यह आपके सोच से अधिक बार होती है। इस ट्यूटोरियल में हम बिल्कुल **how to enable spellcheck** को समझेंगे, बिल्ट‑इन पोस्ट‑प्रोसेसर को जोड़ेंगे, और एक पॉलिश्ड, ऑटो‑करेक्टेड आउटपुट प्राप्त करेंगे जिसे आप सीधे अपने ऐप में डाल सकते हैं।
@@ -195,8 +191,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *कोडिंग का आनंद लें! यदि आप **cleaning AI generated text** के दौरान किसी अजीब समस्या का सामना करते हैं, तो नीचे टिप्पणी छोड़ें या ट्विटर पर मुझे पिंग करें। चलिए उन आउटपुट को चमकदार बनाते रहें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

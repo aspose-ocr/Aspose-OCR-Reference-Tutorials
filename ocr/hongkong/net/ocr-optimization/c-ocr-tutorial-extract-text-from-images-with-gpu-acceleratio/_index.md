@@ -21,10 +21,6 @@ title: C# OCR 教學 – 使用 GPU 加速從圖像提取文字
 url: /zh-hant/net/ocr-optimization/c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR 教學 – 使用 GPU 加速從圖像提取文字
 
 有沒有需要一個 **c# ocr tutorial**，能真正把模糊的掃描檔轉成可編輯文字而不讓你抓狂？你並不孤單。在許多實務專案中，你會面對龐大的 TIFF 檔，想知道如何 **recognize text from image** 快速且精確。  
@@ -228,8 +224,3 @@ dotnet run
 ---
 
 ![顯示 c# ocr 教學流程圖，載入 TIFF、使用 GPU 處理圖像、執行 OCR，並輸出文字](csharp-ocr-tutorial-diagram.png "c# ocr 教學圖 – 使用 GPU 處理圖像以從 TIFF 提取文字")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

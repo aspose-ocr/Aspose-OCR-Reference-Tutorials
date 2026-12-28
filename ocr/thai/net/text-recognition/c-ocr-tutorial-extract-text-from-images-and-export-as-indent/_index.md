@@ -23,10 +23,6 @@ title: บทเรียน OCR ด้วย C# – ดึงข้อควา
 url: /th/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – ดึงข้อความจากรูปภาพและส่งออกเป็น JSON ที่จัดย่อหน้า
 
 เคยต้องการ **c# ocr tutorial** ที่นำภาพของข้อความไปสู่ไฟล์ JSON ที่จัดรูปแบบอย่างสวยงามหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ – เช่น การสแกนใบแจ้งหนี้, การแยกข้อมูลใบเสร็จ, หรือแม้แต่การดึงข้อความจาก meme – คุณจะได้ไฟล์ PNG แล้วสงสัยว่าจะดึงคำออกมาอย่างไรโดยไม่ต้องเขียน recognizer เอง  
@@ -240,8 +236,3 @@ class JsonExportExample
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

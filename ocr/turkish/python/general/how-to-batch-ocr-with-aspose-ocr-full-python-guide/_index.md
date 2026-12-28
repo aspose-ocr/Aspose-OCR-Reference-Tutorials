@@ -25,10 +25,6 @@ title: Aspose OCR ile Toplu OCR Nasıl Yapılır – Tam Python Rehberi
 url: /tr/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Toplu OCR Nasıl Yapılır – Tam Python Rehberi
 
 Hiç **toplu OCR** işlemini, her dosya için ayrı bir betik yazmadan, taranmış PDF’ler ya da fotoğraflardan oluşan bir klasörü işlemek zorunda kaldınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok işlem hattında **görüntülerden metin çıkarma**, yazım hatalarını temizleme ve sonunda tahsis ettiğiniz AI kaynaklarını serbest bırakma ihtiyacınız olacak. Bu öğretici, Aspose OCR, hafif bir AI post‑işlemcisi ve birkaç Python satırıyla bunu tam olarak nasıl yapacağınızı gösteriyor.
@@ -208,8 +204,3 @@ Bundan sonra şunları yapabilirsiniz:
 Toplu OCR bir zahmet olmak zorunda değil. Aspose OCR’u hafif bir AI modeliyle birleştirerek **görüntülerden metin çıkar**, **yazım denetimi uygula**, **OCR hatalarını düzelt** ve **AI kaynaklarını temiz** bir çözüm elde edersiniz. Betiği bir test klasöründe çalıştırın, GPU katman sayısını donanımınıza göre ayarlayın ve dakikalar içinde üretime hazır bir işlem hattına sahip olun.
 
 Modeli özelleştirme, PDF işleme ya da bu çözümü bir web servisine entegre etme konularında sorularınız mı var? Aşağıya yorum bırakın ya da GitHub’da bana mesaj atın. İyi kodlamalar, OCR’unuz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Εκτελέστε OCR σε εικόνα με Python – Πλήρης ο�
 url: /el/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα με Python – Πλήρης Οδηγός Βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **εκτελέσετε OCR σε εικόνα** αλλά δεν ήξερες πώς να εξάγεις αξιόπιστο κείμενο; Δεν είσαι μόνος σου—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν οι εξαγόμενες λέξεις φαίνονται ασαφείς και η βαθμολογία εμπιστοσύνης είναι ακατανόητη.  
@@ -332,8 +328,3 @@ Low‑confidence word: 'imgae' (57.90%)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση OCR Εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

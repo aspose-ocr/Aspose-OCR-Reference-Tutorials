@@ -44,10 +44,6 @@ title: OCR图像预处理 – 完整的Aspose C#指南
 url: /zh/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 预处理图像用于 OCR – 完整 Aspose C# 指南
 
 有没有想过如何 **预处理图像以进行 OCR**，让文字每次都能干净地识别？你并不是唯一面临这个问题的人——开发者们经常要与噪声扫描、低对比度 JPEG 和不稳定的光照作斗争。好消息是，只需几项聪明的调整，就能显著 **提升 OCR 准确率**，而 Aspose 让这一过程变得轻而易举。
@@ -222,8 +218,3 @@ class Program
 - [使用 Aspose.OCR 滤镜对 .NET 进行图像预处理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [使用 Aspose.OCR 进行图像文本提取 – OCR 优化](/ocr/english/net/ocr-optimization/)
 - [使用 Aspose.OCR 进行语言选择的图像文本提取（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

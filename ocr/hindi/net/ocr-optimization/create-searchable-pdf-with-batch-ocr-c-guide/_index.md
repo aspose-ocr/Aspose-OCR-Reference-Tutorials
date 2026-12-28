@@ -25,10 +25,6 @@ title: बैच OCR के साथ खोज योग्य PDF बनाए
 url: /hi/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बैच OCR के साथ खोज योग्य PDF बनाएं – C# गाइड
 
 क्या आपको कभी स्कैन की गई बड़ी संख्या में छवियों से **searchable pdf** फ़ाइलें बनानी पड़ी हैं लेकिन पहले कदम पर अटक गए? आप अकेले नहीं हैं—अधिकांश डेवलपर्स को गंदे स्कैन, असमान पृष्ठ, या बस बड़े पैमाने पर रूपांतरण करते समय वही समस्या आती है।
@@ -226,8 +222,3 @@ Aspose OCR सीधे PDFs को इनजेस्ट कर सकता 
 अगले कदम? एक कस्टम नेमिंग स्कीम जोड़ें, OCR कॉन्फिडेंस स्कोर कैप्चर करने के लिए लॉगिंग फ्रेमवर्क को हुक करें, या फिके टेक्स्ट के लिए `Sharpen()` जैसे अन्य `ImageFilters` के साथ प्रयोग करें। Aspose OCR API आपके आवश्यकताओं के साथ बढ़ने के लिए पर्याप्त लचीला है।
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

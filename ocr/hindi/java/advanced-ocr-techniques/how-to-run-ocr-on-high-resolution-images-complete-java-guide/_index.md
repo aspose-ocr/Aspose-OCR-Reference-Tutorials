@@ -22,10 +22,6 @@ title: उच्च‑रिज़ॉल्यूशन छवियों प�
 url: /hi/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाई‑रिज़ॉल्यूशन इमेजेज़ पर OCR चलाने का तरीका – पूर्ण जावा गाइड
 
 क्या आपने कभी सोचा है **कैसे OCR चलाएँ** एक बड़े स्कैन किए गए दस्तावेज़ पर बिना आपके ऐप के रुकने के? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में इनपुट एक मल्टी‑मेगाबाइट TIFF होता है जिसे तेज़ी से प्रोसेस करना पड़ता है, और सामान्य सिंगल‑थ्रेडेड तरीका काम नहीं करता।  
@@ -213,8 +209,3 @@ public class ParallelOcrDemo {
 - **फ़ाइन‑ट्यूनिंग**: इंजन के कन्फिडेंस थ्रेशोल्ड को एडजस्ट करें ताकि लो‑क्वालिटी रिकग्निशन फ़िल्टर हो सके।
 
 यदि आपके पास **TIFF से टेक्स्ट पहचान** फ़ाइलों के बारे में प्रश्न हैं या आप अपने परफ़ॉर्मेंस ट्रिक्स साझा करना चाहते हैं, तो नीचे कमेंट करें। Happy coding, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

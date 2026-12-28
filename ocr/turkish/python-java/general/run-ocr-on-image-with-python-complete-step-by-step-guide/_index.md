@@ -73,10 +73,6 @@ title: Python ile Görüntüde OCR Çalıştırma – Tam Adım Adım Rehber
 url: /tr/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Çalıştırma – Python ile Tam Adım‑Adım Kılavuz
 
 Hiç **run OCR on image** dosyalarıyla çalışmanız gerekti, ancak güvenilir metni nasıl çıkaracağınızdan emin olamadınız mı? Yalnız değilsiniz—birçok geliştirici, çıkarılan kelimeler titrek göründüğünde ve güven puanı bir muamma olduğunda aynı duvara çarpar.  
@@ -327,14 +323,8 @@ Python ile **run OCR on image** yaptık, genel güveni inceledik ve manuel gözd
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

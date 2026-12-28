@@ -33,10 +33,6 @@ title: C#에서 모든 리소스 다운로드 – 에셋 사전 로드 가이드
 url: /ko/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 모든 리소스 다운로드 – 사전 로드 가이드
 
 애플리케이션이 시작되기 전에 **모든 리소스를 다운로드**해야 한다면, 이 가이드는 완전한 솔루션을 보여줍니다. 자산을 사전 로드하면 첫 실행 지연을 줄이고 OCR 엔진과 같은 필수 모델이 사용자가 요청을 시작할 때 사용할 수 있도록 보장합니다.
@@ -229,8 +225,3 @@ All download operations completed.
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

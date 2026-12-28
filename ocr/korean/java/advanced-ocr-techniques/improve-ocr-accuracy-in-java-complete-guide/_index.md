@@ -45,10 +45,6 @@ title: Java에서 OCR 정확도 향상 – 완전 가이드
 url: /ko/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 정확도 향상 – 완전 가이드
 
 오래된 책 스캔이나 흐릿한 영수증을 다룰 때 **improve OCR accuracy**가 어떻게 되는지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 실제 프로젝트에서 OCR 엔진의 원시 출력은 암호 같은 혼란스러운 형태이며, 이는 보통 이미지가 **perform OCR image**하기 전에 올바르게 전처리되지 않았기 때문입니다.
@@ -257,8 +253,3 @@ public class OcrAccuracyDemo {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: TIF'ten Aranabilir PDF Oluştur – Görüntüyü PDF'ye Dönüştür, PD
 url: /tr/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIF'ten Aranabilir PDF Oluşturma – Tam C# Kılavuzu
 
 Tarayıcıdan alınmış bir faturadan **aranabilir PDF** oluşturmanız gerektiğinde, metnin aranabilir kalmasını ve dosya meta verilerinin düzenli olmasını nasıl sağlayacağınızı hiç merak ettiniz mi? Yalnız değilsiniz. Birçok otomasyon projesinde PDF'in hem makine‑okunabilir hem de başlık, yazar ve güven eşiği gibi bilgilerle düzgün bir şekilde etiketlenmiş olması gerekir.  
@@ -196,8 +192,3 @@ Tüm bu uzantılar, az önce ele aldığımız temel kalıp üzerine inşa edili
 ---
 
 *Kodlamanız keyifli olsun! Herhangi bir sorunla karşılaşırsanız aşağıya yorum bırakın ya da en yeni API güncellemeleri için Aspose.OCR belgelerine göz atın.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: كيفية إنشاء ملف PDF قابل للبحث من JPG – دلي�
 url: /ar/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF قابل للبحث من JPG – دليل C# الكامل
 
 هل تساءلت يومًا **كيف تنشئ PDF قابل للبحث** من صورة مستند؟ لست وحدك—المطورون يحتاجون باستمرار إلى تحويل الصور الممسوحة ضوئيًا إلى ملفات PDF قابلة للبحث بالنص دون عناء. في هذا الدليل سنوضح لك ذلك بالضبط، بالإضافة إلى الفوائد الإضافية لتعلم **convert jpg to pdf with ocr**, **create pdf from scanned image**, و **generate pdf from ocr** باستخدام Aspose.OCR.
@@ -174,8 +170,3 @@ new OcrEngine().RecognizeImage("input.jpg").SaveAsPdf("output.pdf");
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه وسأساعدك في حل المشكلة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

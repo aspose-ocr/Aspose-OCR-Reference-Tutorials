@@ -30,10 +30,6 @@ title: แปลงรูปภาพเป็นข้อความใน Pyt
 url: /th/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความใน Python – บทเรียนเต็มของ OCR Engine ด้วย Python
 
 เคยต้องการ **แปลงรูปภาพเป็นข้อความ** แต่ไม่แน่ใจว่าจะใช้ไลบรารีไหน? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อลองดึงอักขระจากใบเสร็จสแกนหรือรูปป้าย. ข่าวดี? ระบบ OCR ของ Python ทำให้การทำงานนี้ง่ายเกือบไม่มีปัญหา.
@@ -172,8 +168,6 @@ ocr_result = ocr_engine.recognize(clean_image)
 
 ด้านล่างเป็นสคริปต์ที่สมบูรณ์พร้อมรันที่รวมส่วนต่าง ๆ เข้าด้วยกัน. บันทึกเป็น `convert_image_to_text.py` แล้วรันด้วย `python convert_image_to_text.py`.
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
@@ -181,8 +175,3 @@ ocr_result = ocr_engine.recognize(clean_image)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

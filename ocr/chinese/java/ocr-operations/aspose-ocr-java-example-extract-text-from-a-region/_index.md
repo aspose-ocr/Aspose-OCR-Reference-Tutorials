@@ -18,10 +18,6 @@ title: Aspose OCR Java 示例：从区域提取文本
 url: /zh/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 示例：从区域提取文本
 
 在寻找一个 **Aspose OCR Java 示例**，让您只提取图像中所需的部分吗？在本指南中，我们将演示 **加载图像进行 OCR** 和 **从区域提取文本**，非常适合发票号码、表单字段或任何隐藏在更大图片中的数据。
@@ -164,8 +160,3 @@ java -cp ".:aspose-ocr-23.10.jar" RegionOcrExample
 ---
 
 *Happy coding! If you hit any snags, drop a comment below or check the Aspose forums where the community shares real‑world tweaks for tricky layouts.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

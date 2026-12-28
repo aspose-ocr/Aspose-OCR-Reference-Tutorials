@@ -30,10 +30,6 @@ title: OCR uitvoeren op afbeelding in Python – Complete gids
 url: /nl/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voer OCR uit op afbeelding in Python – Complete gids
 
 Heb je ooit **perform OCR on image** bestanden moeten verwerken maar zat je vast bij de allereerste regel code? Je bent niet de enige. In deze walkthrough laten we je precies zien hoe je **load image for OCR** kunt doen, een lichte **OCR engine** instelt, en uiteindelijk **recognize text from PNG** met slechts een handvol commando's.
@@ -193,7 +189,6 @@ Heb je vragen of een eigenzinnige afbeelding die niet wil meewerken? Laat een re
 
 ![Diagram dat de stappen toont om OCR uit te voeren op afbeelding met Python](https://example.com/ocr-flow.png "Diagram dat laat zien hoe OCR uit te voeren op afbeelding met een Python OCR-engine")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -201,8 +196,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeelding omzetten naar tekst – OCR uitvoeren op afbeelding vanaf URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hoe AspOCR te gebruiken: afbeelding voorbewerken met OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe tekst uit afbeelding te extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

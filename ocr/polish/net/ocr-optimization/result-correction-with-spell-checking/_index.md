@@ -15,10 +15,6 @@ url: /pl/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popraw dokładność OCR za pomocą sprawdzania pisowni na obrazach
 
 Kiedy pracujesz z rozpoznawaniem znaków optycznych (OCR), ostatecznym celem jest **poprawa dokładności OCR**, aby wyodrębniony tekst idealnie odpowiadał oryginalnemu obrazowi. Błędnie napisane słowa są częstym źródłem błędów, szczególnie gdy obraz źródłowy jest zaszumiony lub zawiera nietypowe czcionki. Aspose.OCR dla .NET oferuje wbudowane funkcje sprawdzania pisowni, które nie tylko korygują te błędy, ale także pozwalają rozszerzyć silnik o własne słowniki. W tym samouczku dowiesz się, jak używać sprawdzania pisowni, aby zwiększyć wyniki OCR, zobaczysz efekty przed i po oraz odkryjesz, jak dostosować proces korekcji do konkretnych potrzeb językowych.
@@ -167,10 +163,3 @@ A5: Odwiedź [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) aby uzyskać 
 **Ostatnia aktualizacja:** 2026-04-29  
 **Testowano z:** Aspose.OCR for .NET latest version  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

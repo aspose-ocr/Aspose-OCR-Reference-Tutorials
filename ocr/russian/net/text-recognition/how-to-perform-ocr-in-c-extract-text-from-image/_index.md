@@ -23,10 +23,6 @@ title: Как выполнить OCR в C# — извлечь текст из �
 url: /ru/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR в C# – Извлечение текста из изображения
 
 Как выполнять OCR в C# – это частый вопрос у разработчиков, которым нужно **читать текст из файлов‑изображений**. В этом руководстве мы покажем, как извлекать текст из изображения с помощью библиотеки `OcrEngine`, превращая картинки в поисковые строки всего в несколько строк кода.  
@@ -249,8 +245,3 @@ class Program
 Есть вопросы или «упрямое» изображение, которое отказывается сотрудничать? Оставьте комментарий ниже, и мы разберёмся вместе. Счастливого кодинга!  
 
 ![пример выполнения OCR](images/ocr-example.png "пример выполнения OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

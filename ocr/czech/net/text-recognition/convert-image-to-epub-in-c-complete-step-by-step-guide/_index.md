@@ -44,10 +44,6 @@ title: Převod obrázku na ePub v C# – Kompletní průvodce krok za krokem
 url: /cs/net/text-recognition/convert-image-to-epub-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na ePub v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **převést obrázek na ePub**, ale nebyli jste si jisti, která knihovna vám to umožní udělat bez tisíc řádků tutoriálu? Nejste sami. Většina vývojářů narazí na problém, když se snaží převést naskenovanou stránku na pěkně naformátovaný ePub, zejména když je zdroj jen PNG nebo JPEG.  
@@ -307,14 +303,8 @@ Jste připraveni na další krok? Vyzkoušejte **Aspose OCR C#** pro generován�
 
 ![Diagram ukazující tok od souboru obrázku → OCR engine → ePub výstup (alt text: převod obrázku na epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
 
-
 ## Co byste se měli naučit dál?
 
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku pomocí Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Optimalizace OCR pro extrakci textu z obrázku s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

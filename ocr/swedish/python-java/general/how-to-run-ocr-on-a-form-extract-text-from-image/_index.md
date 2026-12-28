@@ -22,10 +22,6 @@ title: Hur man kör OCR på ett formulär – extrahera text från bild
 url: /sv/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man kör ocr på ett formulär – extrahera text från bild
 
 Har du någonsin undrat **hur man kör ocr** på ett skannat dokument utan att spendera timmar med kryptiska bibliotek? Du är inte ensam. I många projekt—oavsett om det handlar om att digitalisera fakturor, arkivera kontrakt eller hämta data från handskrivna formulär—är förmågan att **extrahera text från bild**-filer ett dagligt smärtpunktsområde.
@@ -151,8 +147,3 @@ Vi har gått igenom allt du behöver för att **hur man kör ocr** på ett skann
 Nästa steg? Prova att byta JPEG mot en fler‑sidig TIFF, experimentera med olika förtroendetrösklar, eller integrera resultatet i en databas för automatiserad datainmatning. Möjligheterna är lika breda som de dokument du behöver bearbeta.
 
 Har du fler frågor om OCR, bildförbehandling eller licensiering? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

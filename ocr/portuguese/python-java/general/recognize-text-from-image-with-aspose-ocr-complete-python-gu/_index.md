@@ -48,10 +48,6 @@ title: Reconhecer texto de imagem com Aspose OCR – Guia Completo de Python
 url: /pt/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de imagem com Aspose OCR – Guia Completo em Python
 
 Já precisou **reconhecer texto de imagem** mas não tinha certeza de qual biblioteca ofereceria velocidade e precisão? Você não está sozinho. No mundo da automação de documentos, ser capaz de **realizar OCR em imagem** é uma exigência diária—seja digitalizando recibos, escaneando passaportes ou extraindo dados de sinais multilíngues.
@@ -264,8 +260,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [reconhecer texto de imagem com Aspose OCR para múltiplos idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Como Definir o Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

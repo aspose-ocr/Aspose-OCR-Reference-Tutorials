@@ -29,10 +29,6 @@ title: OCR कैरेक्टर सेट – पाइथन में OCR 
 url: /hi/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR कैरेक्टर सेट – Python में OCR इंजन को प्राप्त करें और उपयोग करें
 
 क्या आप जानना चाहते हैं कि आपका लाइब्रेरी कौन सा **ocr character set** सपोर्ट करता है? इस ट्यूटोरियल में हम आपको दिखाएंगे कि **use OCR engine** का उपयोग करके विभिन्न स्क्रिप्ट्स के लिए समर्थित कैरेक्टर्स को कैसे क्वेरी करें, और यह वास्तविक‑दुनिया के प्रोजेक्ट्स के लिए क्यों महत्वपूर्ण है।
@@ -214,15 +210,8 @@ else:
 
 सब कुछ एक साथ मिलाकर, यहाँ एक सिंगल स्क्रिप्ट है जिसे आप कॉपी‑पेस्ट करके चला सकते हैं:
 
-
-
 ## अब आप क्या सीखें?
 
 - [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/english/)
 - [OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

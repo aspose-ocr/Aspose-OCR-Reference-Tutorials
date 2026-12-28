@@ -22,10 +22,6 @@ title: GPU के साथ बैच PDF OCR – तेज़ टेक्स�
 url: /hi/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU के साथ बैच PDF OCR – तेज़ टेक्स्ट एक्सट्रैक्शन गाइड
 
 क्या आपको **GPU के साथ बैच PDF OCR** चलाने की जरूरत है ताकि बड़े पैमाने पर दस्तावेज़ प्रोसेसिंग तेज़ हो सके? इस गाइड में हम आपको दिखाएंगे कि कैसे **PDF से टेक्स्ट निकालें** Aspose.OCR के **GPU‑accelerated OCR** इंजन का उपयोग करके। चाहे आप हजारों इनवॉइस संभाल रहे हों या कानूनी अभिलेख स्कैन कर रहे हों, OCR भाषा सेट करने और GPU को चालू करने की क्षमता आपके कार्यभार से मिनटों—या यहाँ तक कि घंटों—की बचत कर सकती है।
@@ -238,8 +234,3 @@ dotnet run
 अपने डेटा सेट पर इसे आज़माएँ—भाषा लिस्ट को ट्यून करें, विभिन्न GPU डिवाइस के साथ प्रयोग करें, या लॉजिक को बैकग्राउंड सर्विस में रैप करें। हाई‑परफ़ॉर्मेंस OCR को आधुनिक .NET टूलिंग के साथ मिलाकर संभावनाएँ असीम हैं।
 
 कोई सवाल है, या यहाँ न बताई गई कोई एज़ केस मिली? टिप्पणी करें या Aspose फ़ोरम पर इश्यू खोलें। Happy coding, और आपकी OCR रन तेज़ और त्रुटि‑मुक्त रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

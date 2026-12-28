@@ -24,10 +24,6 @@ title: Uruchom OCR na obrazie przy użyciu GPU – Przewodnik po Aspose OCR w C#
 url: /pl/net/ocr-optimization/run-ocr-on-image-with-gpu-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom OCR na obrazie – Pełny samouczek C# z przyspieszeniem GPU
 
 Czy kiedykolwiek potrzebowałeś **run OCR on image** plików, ale proces ciągnął się w nieskończoność? Być może próbowałeś biblioteki tylko na CPU i opóźnienie było nie do zniesienia, szczególnie przy fakturach o wysokiej rozdzielczości lub zeskanowanych umowach.  
@@ -255,8 +251,3 @@ The key takeaways are:
 Ready for the next step? Try feeding the OCR output into a natural‑language processing pipeline, or experiment with multi‑language support. You could also integrate this snippet into an ASP.NET Core API to provide OCR as a service.
 
 Got more questions about Aspose, GPU setup, or OCR best practices? Drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

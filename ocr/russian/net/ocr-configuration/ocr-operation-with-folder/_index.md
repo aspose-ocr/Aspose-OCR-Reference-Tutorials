@@ -70,12 +70,6 @@ url: /ru/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображений с помощью операции OCR в папках
 
 ## Введение
@@ -236,10 +230,3 @@ Console.WriteLine("OCROperationWithFolder executed successfully");
 - [Как пакетно выполнять OCR изображений со списком в Aspose.OCR for .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Как извлечь текст из ZIP‑архивов с помощью Aspose.OCR for .NET](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [Извлечение текста из изображений — настройки OCR с Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

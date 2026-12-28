@@ -52,10 +52,6 @@ title: Πώς να απαριθμήσετε μοντέλα με το Aspose AI �
 url: /el/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να καταγράψετε μοντέλα με το Aspose AI – Πλήρης Οδηγός
 
 Το πώς να καταγράψετε μοντέλα με το Aspose AI είναι μια ερώτηση που εμφανίζεται τη στιγμή που αρχίζετε να πειραματίζεστε με μεγάλα γλωσσικά μοντέλα σε Python. Σε αυτόν τον οδηγό θα περάσουμε από την ενεργοποίηση του **auto download**, τη διαμόρφωση μιας τοπικής κρυφής μνήμης (cache) και τη λήψη ενός μοντέλου απευθείας από το Hugging Face—ώστε να μπορείτε να ξεκινήσετε χωρίς να ψάχνετε χειροκίνητα για αρχεία.
@@ -266,8 +262,3 @@ if __name__ == "__main__":
 - [Πώς να Επεξεργαστείτε Μαζικά Εικόνες OCR με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Πώς να Ορίσετε Άδεια Aspose OCR και να την Επαληθεύσετε σε Java](/ocr/english/java/ocr-basics/set-license/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

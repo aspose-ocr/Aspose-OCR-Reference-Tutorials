@@ -23,10 +23,6 @@ title: 'Aspose OCR GPU útmutató: Szövegkinyerés felgyorsítása PNG képekb�
 url: /hu/java/advanced-ocr-techniques/aspose-ocr-gpu-guide-accelerate-text-extraction-from-png-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr gpu – Gyors, megbízható szövegkinyerés PNG képekből
 
 Szeretnéd felgyorsítani az OCR teljesítményedet az **aspose ocr gpu** segítségével? Az Aspose OCR GPU-val sokkal gyorsabban **recognize text from image** tudsz végezni egy CUDA‑támogatott grafikus kártya kihasználásával. Képzeld el, hogy egy nagy felbontású PNG-t másodpercek alatt dolgozol fel, nem percek alatt – többé nem kell várakozni az eredményekre.  
@@ -241,8 +237,3 @@ Ezek a kiegészítések mélyítik a **gpu accelerated ocr** ismereteidet, és m
 ---
 
 *Boldog kódolást! Ha bármilyen akadályba ütközöl, hagyj egy kommentet alul – szívesen segítek a hibaelhárításban.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

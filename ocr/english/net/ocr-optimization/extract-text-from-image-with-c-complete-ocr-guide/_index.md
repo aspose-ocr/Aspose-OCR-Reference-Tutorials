@@ -24,10 +24,6 @@ title: Extract Text from Image with C# – Complete OCR Guide
 url: /net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image – Complete OCR Guide
 
 Ever needed to **extract text from image** but the results were riddled with mistakes? You’re not alone; a noisy, skewed photo can turn even the best OCR engine into a guessing game. The good news? With a few preprocessing steps you can dramatically improve accuracy and finally get clean, searchable text.
@@ -228,8 +224,3 @@ We’ve covered everything you need to **extract text from image** using C#: loa
 Ready for the next challenge? Try feeding the extracted text into a full‑text search index, or experiment with handwritten notes by adjusting the denoise strength. The sky’s the limit once you’ve mastered the basics of OCR preprocessing.
 
 If you found this tutorial helpful, give it a star on GitHub, share it with a colleague, or drop a comment below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cara Meningkatkan OCR dengan Pra‑pemrosesan Lanjutan di Java
 url: /id/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan OCR dengan Pra‑pemrosesan Lanjutan di Java
 
 Pernah bertanya-tanya **bagaimana cara meningkatkan OCR** ketika hasil pemindaian Anda terlihat berantakan? Mungkin dokumen tersebut diputar, dipenuhi dengan artefak berbutir, atau terlalu rendah kontrasnya untuk dibaca. Kabar baiknya, beberapa langkah pra‑pemrosesan dapat mengubah gambar yang goyah menjadi teks bersih yang dapat dibaca mesin—tanpa sulap.
@@ -204,8 +200,3 @@ Ada pertanyaan lebih lanjut tentang trik OCR atau membutuhkan bantuan mengintegr
 ![Cara meningkatkan pra‑pemrosesan OCR](/images/ocr-preprocess-example.png "cara meningkatkan ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

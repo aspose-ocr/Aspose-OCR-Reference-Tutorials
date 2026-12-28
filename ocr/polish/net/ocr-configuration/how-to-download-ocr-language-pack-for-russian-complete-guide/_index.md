@@ -25,10 +25,6 @@ title: Jak pobrać pakiet językowy OCR dla języka rosyjskiego – kompletny pr
 url: /pl/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pobrać pakiet językowy OCR dla rosyjskiego – kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak pobrać OCR** dane językowe, aby Twoja aplikacja mogła odczytywać tekst cyrylicą? Nie jesteś jedyny. W wielu projektach pierwszą przeszkodą jest uzyskanie odpowiedniego pakietu językowego, szczególnie gdy potrzebujesz **rozpoznawać rosyjskie** znaki bez połączenia z internetem przy każdym użyciu.  
@@ -187,8 +183,3 @@ Jeśli jesteś ciekawy strategii **pobierania pakietów językowych** dla dużyc
 ---
 
 *Szczęśliwego kodowania! Jeśli napotkasz problemy przy **pobieraniu pakietów językowych OCR** lub potrzebujesz pomocy z konkretnym obrazem, zostaw komentarz poniżej. Odpowiem szybciej niż sieć neuronowa może wywnioskować etykietę.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

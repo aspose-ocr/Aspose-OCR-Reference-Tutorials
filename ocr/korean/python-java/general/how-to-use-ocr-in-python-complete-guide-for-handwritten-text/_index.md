@@ -54,10 +54,6 @@ title: Python에서 OCR을 사용하는 방법 – 손글씨 텍스트 완전 �
 url: /ko/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 사용 방법 – 손글씨 텍스트 완전 가이드
 
 복잡한 손글씨 메모에서 텍스트를 추출하는 **OCR 사용 방법**이 궁금하신가요? 여러분만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 영수증, 교실 화이트보드, 혹은 간단한 장보기 리스트—에서 흐릿한 잉크를 깨끗하고 검색 가능한 텍스트로 바꾸는 일은 작은 기적과도 같습니다.
@@ -258,8 +254,3 @@ OCR은 마법이 아니라 깨끗한 입력과 합리적인 후처리를 전제�
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

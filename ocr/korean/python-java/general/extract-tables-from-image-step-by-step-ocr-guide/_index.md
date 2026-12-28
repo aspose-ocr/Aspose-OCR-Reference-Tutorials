@@ -22,10 +22,6 @@ title: 이미지에서 표 추출 – 단계별 OCR 가이드
 url: /ko/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 표 추출 – 완전 OCR 튜토리얼
 
 이미지에서 **표를 추출**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 PDF나 스크린샷에 표 형태 데이터가 포함되어 있어 이를 편집 가능한 행과 열로 바꿔야 할 때 난관에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 Python 코드와 강력한 OCR 엔진을 결합하면 그 사진을 몇 초 만에 사용할 수 있는 스프레드시트로 변환할 수 있다는 것입니다.
@@ -253,8 +249,3 @@ Row2Col1   Row2Col2   Row2Col3
 다음 단계는? OCR 엔진에 PDF 페이지를 이미지로 렌더링해서 입력해 보거나, 다양한 언어와 폰트를 실험해 보세요. DataFrame을 바로 데이터베이스나 보고서 도구에 파이프라인으로 연결할 수도 있습니다—가능성은 무한합니다.
 
 이 가이드가 도움이 되었다면 공유하거나, SDK를 호스팅하는 저장소에 별표를 달고, 여러분만의 팁을 댓글로 남겨 주세요. 즐거운 코딩 되시고, 표가 언제나 완벽히 파싱되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Python में AsposeAI इंस्टेंस बनाएं – �
 url: /hi/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में AsposeAI इंस्टेंस बनाएं – संक्षिप्त OCR गाइड
 
 यदि आपको Python में **create AsposeAI instance** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरणों के माध्यम से ले जाएगा। चाहे आप दस्तावेज़‑प्रोसेसिंग पाइपलाइन बना रहे हों या OCR के साथ प्रयोग कर रहे हों, आप देखेंगे कि कैसे डिफ़ॉल्ट सेटिंग्स और एक कस्टम लॉगिंग कॉलबैक दोनों के साथ ऑब्जेक्ट को स्पिन अप किया जाता है।
@@ -202,8 +198,3 @@ OCR succeeded, detected text length: 42
 - [इमेज को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose OCR के साथ AI को लॉग कैसे करें – कस्टम लॉगर उदाहरण](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

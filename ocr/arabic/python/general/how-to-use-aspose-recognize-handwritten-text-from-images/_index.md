@@ -23,13 +23,6 @@ title: 'كيفية استخدام Aspose: التعرف على النص المك�
 url: /ar/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose: التعرف على النص المكتوب بخط اليد من الصور
 
 هل احتجت يوماً إلى **قراءة الملاحظات المكتوبة بخط اليد** الموجودة داخل صورة ولكنك لم تعرف من أين تبدأ؟ لست وحدك — المطورون يواجهون باستمرار صعوبة تحويل مخطط اجتماع غير واضح إلى نص قابل للبحث. الخبر السار؟ **كيفية استخدام Aspose** لهذه المهمة بسيطة إلى حد كبير، خاصةً مع مكتبة Aspose OCR للغة Python.
@@ -182,8 +175,3 @@ if __name__ == "__main__":
 ---
 
 ![مثال على كيفية استخدام Aspose OCR](/images/aspose-ocr-handwriting.png "كيفية استخدام Aspose OCR لقراءة الملاحظات المكتوبة بخط اليد")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

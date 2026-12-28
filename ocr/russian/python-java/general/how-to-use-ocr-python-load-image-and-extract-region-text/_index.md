@@ -43,10 +43,6 @@ title: 'Как использовать OCR в Python: загрузить изо
 url: /ru/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать OCR Python: загрузить изображение и извлечь текст из области
 
 **How to use OCR in Python** проще, чем вы думаете. Когда‑нибудь вы смотрели на отсканированный счет и задавались вопросом, как извлечь только номер счета, не разбирая всю страницу? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые пробуют оптическое распознавание символов. В этом руководстве мы пройдем загрузку изображения для OCR, определение прямоугольника, распознавание текста в этой области и, наконец, извлечение текста области. К концу вы получите готовый к запуску скрипт, который изолирует любой нужный вам фрагмент текста.
@@ -229,8 +225,3 @@ A: Сначала конвертируйте каждую страницу в и
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

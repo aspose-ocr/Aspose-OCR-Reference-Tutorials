@@ -49,10 +49,6 @@ title: Cara Menggunakan Aspose OCR untuk Mengekstrak Teks dari JPG Secara Offlin
 url: /id/net/text-recognition/how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose OCR untuk Mengekstrak Teks dari JPG Secara Offline
 
 Pernah bertanya-tanya **how to use aspose** OCR ketika Anda terjebak di kereta dengan Wi‑Fi yang tidak stabil? Anda bukan satu-satunya. Mengambil teks dari JPG tanpa panggilan jaringan adalah masalah umum, terutama untuk pemrosesan batch dokumen yang dipindai dalam lingkungan yang aman.
@@ -239,8 +235,3 @@ Ada pertanyaan tentang kasus tepi, penyetelan kinerja, atau integrasi dengan pro
 - [Cara Menggunakan Aspose untuk Mengenali Gambar dari Stream dalam OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

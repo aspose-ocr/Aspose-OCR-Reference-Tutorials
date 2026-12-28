@@ -22,10 +22,6 @@ title: كيفية تشغيل OCR باستخدام Aspose و Hugging Face – د�
 url: /ar/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تشغّل OCR باستخدام Aspose & Hugging Face – دليل كامل
 
 هل تساءلت يومًا **كيف تشغّل OCR** على مجموعة من المستندات الممسوحة ضوئيًا دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. في العديد من المشاريع، يحتاج المطورون إلى **التعرف على النص من المسحات** بسرعة، لكنهم يواجهون صعوبات في تنزيل النماذج ومعالجة ما بعد الاستخراج.  
@@ -173,8 +169,3 @@ ocr_engine.dispose()
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشكلة، اترك تعليقًا أدناه أو راجع وثائق Aspose OCR لمزيد من خيارات التكوين.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

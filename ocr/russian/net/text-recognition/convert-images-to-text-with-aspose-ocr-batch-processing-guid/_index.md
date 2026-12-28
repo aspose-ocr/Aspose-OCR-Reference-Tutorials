@@ -55,10 +55,6 @@ title: Преобразование изображений в текст с по
 url: /ru/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображений в текст с помощью Aspose OCR – Полное руководство
 
 Ever wondered how to **convert images to text** without manually opening each file? You’re not alone. Many developers hit a wall when they need to **process images with OCR** at scale, especially when the output requirement is just the first line of each document.  
@@ -207,8 +203,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Извлечение текста из изображений с помощью OCR операции по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Извлечение текста из изображений C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

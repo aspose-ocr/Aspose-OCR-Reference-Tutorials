@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน Java – คู่มือขั้น�
 url: /th/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Java – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **how to use OCR** บนภาพหน้าจอที่เอียงและสงสัยว่าทำไมผลลัพธ์ถึงดูเป็นอักษรไร้ความหมาย? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลาย ๆ อย่าง—การสแกนใบเสร็จ, การแปลงฟอร์มเป็นดิจิทัล, หรือการดึงข้อความจากมส์—การได้ผลลัพธ์ที่เชื่อถือได้ขึ้นอยู่กับการตั้งค่าไม่กี่อย่างง่าย ๆ.
@@ -197,8 +193,3 @@ public class OcrDemo {
 มีคำถามเพิ่มเติมเกี่ยวกับ OCR, การเตรียมภาพ, หรือการรวม Java? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด! 
 
 ![ตัวอย่างการใช้ OCR](/images/ocr-demo.png "how to use OCR – ตัวอย่าง Java แสดงการเตรียมข้อมูลและผลลัพธ์")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Convertir TIFF a Texto en C# – Extraer Texto de Imagen Escaneada
 url: /es/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir TIFF a Texto en C# – Extraer Texto de Imágenes Escaneadas
 
 ¿Necesitas **convertir TIFF a texto en C#**? No eres el único luchando con imágenes escaneadas de varias páginas que se niegan obstinadamente a convertirse en cadenas buscables.  
@@ -233,8 +229,3 @@ namespace TiffToTextDemo
 ```
 
 Guarda esto como `Program.cs`, ejecuta `dotnet run` y observa el texto
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

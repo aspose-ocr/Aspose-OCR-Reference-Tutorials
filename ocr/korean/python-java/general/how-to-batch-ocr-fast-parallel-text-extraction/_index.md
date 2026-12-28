@@ -22,10 +22,6 @@ title: '배치 OCR 방법: 빠른 병렬 텍스트 추출'
 url: /ko/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 배치 OCR 방법: 빠른 병렬 텍스트 추출
 
 수십 개의 스캔 페이지, 스크린샷, PDF 파일이 쌓여 있을 때 **배치 OCR**이 궁금하셨나요? 당신만 그런 것이 아닙니다—대부분의 개발자들이 같은 문제에 부딪힙니다: 파일을 하나씩 처리하는 것이 고통스러운 병목 현상이 됩니다.  
@@ -239,8 +235,3 @@ if __name__ == "__main__":
 * OCR 라이브러리가 async API를 제공한다면 내장 스레드 풀을 `asyncio`로 교체  
 
 계속 실험해 보세요—Tesseract, Azure Cognitive Services, Google Vision 등으로 교체해도 동일한 패턴이 적용됩니다. 즐거운 OCR 작업 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

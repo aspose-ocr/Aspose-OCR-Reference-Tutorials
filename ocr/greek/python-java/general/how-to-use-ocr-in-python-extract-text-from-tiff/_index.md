@@ -51,10 +51,6 @@ title: Πώς να χρησιμοποιήσετε OCR στην Python – Εξα
 url: /el/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε Python – Εξαγωγή Κειμένου από TIFF
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR σε Python** για να μετατρέψετε ένα σαρωμένο βιβλίο σε επεξεργάσιμο κείμενο; Δεν είστε οι μόνοι—προγραμματιστές, ερευνητές και ερασιτέχνες αντιμετωπίζουν αυτό το εμπόδιο όταν δουλεύουν με εικόνες TIFF πολλαπλών σελίδων. Τα καλά νέα; Με το **ocr library python** μπορείτε να δημιουργήσετε μια μικρή μηχανή OCR, να την κατευθύνετε σε ένα αρχείο TIFF και να λάβετε καθαρό, αναζητήσιμο κείμενο σε δευτερόλεπτα.
@@ -245,8 +241,3 @@ for page, result in zip(tiff_image.pages, page_results):
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να εξάγετε κείμενο από tiff με Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Πώς να Εκτελέσετε Εξαγωγή Κειμένου από Εικόνα από Ροή Χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

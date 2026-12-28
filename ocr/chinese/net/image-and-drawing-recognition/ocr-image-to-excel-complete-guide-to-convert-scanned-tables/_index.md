@@ -28,10 +28,6 @@ title: OCR图像转Excel——将扫描表格转换为Excel的完整指南
 url: /zh/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 图像转 Excel – 完整指南：将扫描表格转换为 Excel
 
 是否曾想过如何 **OCR 图像转 Excel**，而无需花费数小时手动输入数据？你并不是唯一遇到这种情况的人——许多开发者在客户交付扫描表格并期望得到整洁的电子表格时都会卡住。好消息是，只需几行 C# 代码和 Aspose.OCR，就能在几秒钟内将图片转换为干净的 Excel 工作簿。
@@ -228,8 +224,3 @@ class ExcelOutputExample
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

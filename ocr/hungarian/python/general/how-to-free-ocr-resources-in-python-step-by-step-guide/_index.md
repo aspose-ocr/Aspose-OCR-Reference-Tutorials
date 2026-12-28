@@ -23,10 +23,6 @@ title: Hogyan szabadítsuk fel az OCR erőforrásokat Pythonban – Lépésről 
 url: /hu/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szabadítsuk fel az OCR erőforrásokat Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **how to free ocr** erőforrások felszabadításán, miután befejezted a képek feldolgozását? Nem vagy egyedül; sok fejlesztő akad el, amikor az OCR motor memória- vagy fájlkezelőket hagy nyitva a feladat befejezése után is. Ebben az útmutatóban azonnal megválaszoljuk ezt a kérdést, és bemutatjuk a **how to list ai** modelleket, amelyek a lemezen vannak, valamint egy gyors tippet a **how to get ocr** modell útvonalakra és a **list ocr models** karbantartásra.
@@ -259,8 +255,3 @@ Készen állsz a következő kihívásra? Próbáld ki a alapértelmezett Aspose
 Van kérdésed vagy saját trükköd? Hagyj egy megjegyzést, oszd meg a tapasztalataidat, és tartsuk életben az OCR közösséget. Boldog kódolást! 
 
 ![Diagram, amely bemutatja az OCR erőforrások felszabadítását a feldolgozás után](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Aspose OCR을 사용한 OCR 향상을 위한 Hugging Face 모델 다운�
 url: /ko/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Download Hugging Face Model for OCR Enhancement using Aspose OCR
 
 원시 OCR 스캔이 오타와 잘못된 구두점으로 가득 차 있을 때 **hugging face 모델을 다운로드**하고 깨끗한 텍스트로 바꾸는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 같은 문제에 부딪히곤 합니다.  
@@ -263,8 +259,3 @@ ai.free_resources()
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for .NET으로 OCR 결과 얻는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR을 사용한 .NET PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

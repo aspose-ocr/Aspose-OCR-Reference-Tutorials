@@ -52,10 +52,6 @@ title: Afbeelding naar tekst converteren in C# – Volledige Aspose OCR-gids
 url: /nl/net/text-recognition/convert-image-to-text-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar Tekst Converteren in C# – Volledige Aspose OCR Gids
 
 Heb je je ooit afgevraagd hoe je **afbeelding naar tekst converteren** in een C#‑applicatie kunt doen zonder te worstelen met low‑level beeldverwerking? Je bent niet de enige. Of je nu een kassabon‑scanner, een document‑archiver of gewoon nieuwsgierig bent naar het halen van woorden uit screenshots, de mogelijkheid om tekst uit afbeeldingsbestanden te lezen is een handige truc om in je gereedschapskist te hebben.
@@ -261,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Afbeeldingstekst C# extraheren met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

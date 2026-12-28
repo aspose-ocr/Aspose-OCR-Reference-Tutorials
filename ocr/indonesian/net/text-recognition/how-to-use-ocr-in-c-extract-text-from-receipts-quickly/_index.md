@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di C# – Ekstrak Teks dari Resi dengan Cepat
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan OCR di C# – Ekstrak Teks dari Resi dengan Cepat
 
 Pernah bertanya-tanya **cara menggunakan OCR** untuk mengambil data langsung dari foto resi belanja? Anda tidak sendirian. Dalam banyak aplikasi usaha kecil, kendala utama adalah mengubah PNG yang buram menjadi teks terstruktur yang dapat Anda gunakan.
@@ -225,8 +221,3 @@ A: Buat loop `Parallel.ForEach` dan gunakan satu instance `OcrEngine` – ia thr
 
 **Q: Apakah ini bekerja dengan foto ponsel yang diambil dengan sudut miring?**  
 A: Mesin sudah menyertakan deskewing dasar, tetapi untuk gambar yang sangat miring Anda mungkin perlu pra‑proses dengan pustaka pemrosesan gambar (mis., OpenCV) untuk meluruskan resi terlebih dahulu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

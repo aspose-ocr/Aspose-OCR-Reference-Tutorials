@@ -24,10 +24,6 @@ title: Jak dávkově provádět OCR JPEG obrázků v C# – Kompletní průvodce
 url: /cs/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak hromadně provádět OCR JPEG obrázků v C# – Kompletní průvodce
 
 Už jste se někdy ptali, **jak hromadně provádět OCR** složky plné obrázků, aniž byste museli psát samostatný program pro každý soubor? V tomto průvodci vám ukážeme přesně, **jak hromadně provádět OCR** JPEG soubory pomocí Aspose.OCR, takže můžete **extrahovat text z jpg** a **převést jpg na txt** pomocí několika řádků kódu.  
@@ -257,8 +253,3 @@ Pokud chcete jít dál, zvažte následující kroky:
 Klidně experimentujte – měňte jazyk, vypínejte GPU nebo přesměrujte text do databáze. Základní vzor zůstává stejný a nyní máte solidní základ, na kterém můžete stavět.
 
 Šťastné programování a ať jsou vaše OCR pipeline vždy rychlé a přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

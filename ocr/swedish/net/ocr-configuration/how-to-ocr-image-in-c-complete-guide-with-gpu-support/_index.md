@@ -24,10 +24,6 @@ title: Hur man OCR:ar bild i C# – Komplett guide med GPU‑stöd
 url: /sv/net/ocr-configuration/how-to-ocr-image-in-c-complete-guide-with-gpu-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man OCR‑ar bild i C# – Komplett guide med GPU‑stöd
 
 Har du någonsin undrat **how to OCR image** filer direkt från din .NET-app? Du är inte ensam—utvecklare måste ständigt extrahera text från PDF‑filer, TIFF‑filer och foton, särskilt när de hanterar stora skannade dokument. De goda nyheterna? Med Aspose.OCR kan du **extract image text** på bara några rader, och du kan till och med **enable GPU**‑acceleration för snabbare bearbetning.
@@ -197,8 +193,3 @@ Vi har gått igenom ett komplett, end‑to‑end‑exempel på **how to OCR imag
 Prova det på ett fåtal av dina egna skanningar—experimentera med olika bildformat, växla GPU‑flaggan och se hur prestandan förändras. När du är redo, utforska de avancerade funktionerna som språk‑ordböcker eller extrahering av bound‑boxar för att göra din lösning ännu smartare.
 
 Lycka till med kodandet, och må dina OCR‑pipelines vara snabba, korrekta och problemfria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

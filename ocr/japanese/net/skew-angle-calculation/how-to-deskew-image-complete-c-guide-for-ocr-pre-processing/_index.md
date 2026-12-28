@@ -21,10 +21,6 @@ title: 画像の傾き補正方法 – OCR前処理の完全C#ガイド
 url: /ja/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正方法 – OCR 前処理の完全 C# ガイド
 
 スキャナーから出力された画像が、まるで斜めのはがきのように見えることに **画像の傾き補正方法** で悩んだことはありませんか？ あなただけではありません。実務では、元画像が傾いていたり、ノイズが多かったり、背景がごちゃごちゃしていたりして、OCR がうまく機能しないことが頻繁にあります。
@@ -206,8 +202,3 @@ Thank you for your business!
 次のステップに挑戦してみませんか？ スキャンした PDF フォルダ全体をこのパイプラインに流し込んだり、ノイズ除去設定を変えて信頼度スコアへの影響を観察したりしてみましょう。パラメータをいろいろ試すほど、速度と精度のトレードオフが見えてきます。
 
 質問や「この画像だけはうまくいかない」などのケースがあれば、下のコメント欄で教えてください。一緒にトラブルシュートしましょう。コーディングを楽しんで、OCR の結果が常にクリアになることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

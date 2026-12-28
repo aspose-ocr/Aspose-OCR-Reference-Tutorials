@@ -29,10 +29,6 @@ title: 从图像 PDF 中提取文本 – Python 指南：将扫描文档转换�
 url: /zh/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图片 PDF 中提取文本 – Python 将扫描文档转换为文本的指南
 
 是否曾经想要 **从图片 pdf 中提取文本**，却不想花费数小时手动重新输入？在本指南中，我们将展示如何使用 Python 中的简单异步 OCR 工作流 **将扫描文档转换为文本**。
@@ -200,7 +196,6 @@ if __name__ == "__main__":
 
 有什么新想法想分享——比如手写笔记的 OCR 或基于云的服务？欢迎留言，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧之上进一步深入。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并探索在项目中的替代实现方式。
@@ -208,8 +203,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

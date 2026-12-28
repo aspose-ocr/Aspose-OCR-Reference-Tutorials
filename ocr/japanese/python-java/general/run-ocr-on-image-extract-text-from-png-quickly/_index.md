@@ -20,10 +20,6 @@ title: 画像でOCRを実行 – PNGからテキストをすばやく抽出
 url: /ja/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像で OCR を実行 – PNG からテキストをすばやく抽出
 
 **画像で OCR を実行**したいけど、どこから始めればいいか分からないことはありませんか？たとえばスキャンした記事が `article.png` として保存されていて、単にプレーンテキストが欲しい、あるいはアーカイブ用に検索可能な PDF が必要、というケースです。どちらの場合でも、ここが正しい場所です。このチュートリアルでは PNG からテキストを抽出し、テキスト画像を認識し、さらにその PNG を検索可能な PDF に変換する方法を、数行のコードで実演します。
@@ -205,8 +201,3 @@ print(f"📄 PNG converted to PDF at {pdf_path}")
 これで **画像で OCR を実行**する方法、**PNG からテキストを抽出**する方法、**テキスト画像を認識**して下流タスクに活用する方法、**検索可能な PDF を生成**する方法、そして **PNG を PDF に変換**する方法がすべて分かりました。提供したスクリプトはコピー＆ペーストでそのまま動作する完全版で、オプションセクションを使えば出力を自分のワークフローに合わせて調整できます。
 
 ### 次は何をすべき？
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

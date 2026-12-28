@@ -24,10 +24,6 @@ title: Durchsuchbare PDF aus gescannten Dateien erstellen – Java‑Leitfaden
 url: /de/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF aus gescannten Dateien erstellen – Java‑Leitfaden
 
 Haben Sie jemals **ein durchsuchbares PDF** aus einem Stapel gescannter Bilder erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn ihr Dokumenten‑Workflow Textsuchbarkeit erfordert. Die gute Nachricht? Mit ein paar Zeilen Java und Aspose OCR können Sie ein einfaches gescanntes PDF in Sekundenschnelle in ein vollständig durchsuchbares Dokument verwandeln.
@@ -193,8 +189,3 @@ Wir begannen mit dem Problem, ein einfaches gescanntes Dokument in etwas zu verw
 * **Mit Text‑Analytics kombinieren** – füttern Sie den extrahierten Text in NLP‑Pipelines für automatische Klassifizierung oder Schwärzung.
 
 Probieren Sie gern verschiedene Sprachen aus, passen Sie die GPU‑Einstellungen an oder binden Sie den Code in Ihre bestehende Dokumenten‑Pipeline ein. Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten – happy OCRing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

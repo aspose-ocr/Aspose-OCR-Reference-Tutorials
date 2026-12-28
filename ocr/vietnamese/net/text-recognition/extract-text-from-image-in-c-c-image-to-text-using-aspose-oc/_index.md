@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – chuyển hình ả
 url: /vi/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong C# – Hướng dẫn Aspose OCR toàn diện
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc nên dùng thư viện nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi có một ảnh PNG, một hoá đơn đã quét, hoặc một biển hiệu đa ngôn ngữ và muốn biến các pixel thành văn bản có thể tìm kiếm.  
@@ -223,8 +219,3 @@ Bạn vừa học cách **extract text from image** trong C# bằng Aspose OCR
 Sẵn sàng cho thử thách tiếp theo? Hãy đưa chuỗi đã trích xuất vào một chỉ mục tìm kiếm, dịch nó bằng Azure Cognitive Services, hoặc tạo PDF có thể tìm kiếm với lớp văn bản đồng thời. Khả năng là vô hạn, và bạn đã có nền tảng vững chắc cho bất kỳ dự án **c# image to text** nào.
 
 Hãy thoải mái thử nghiệm, tinh chỉnh cài đặt ngôn ngữ, hoặc tích hợp đoạn mã này vào ứng dụng lớn hơn. Nếu gặp khó khăn, để lại bình luận bên dưới—chúc lập trình vui! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

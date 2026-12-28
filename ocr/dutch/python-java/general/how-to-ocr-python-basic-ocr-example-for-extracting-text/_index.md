@@ -24,10 +24,6 @@ title: hoe OCR met Python – Basis OCR‑voorbeeld voor het extraheren van teks
 url: /nl/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe ocr python – Basis OCR-voorbeeld voor het extraheren van tekst
 
 Heb je je ooit afgevraagd **how to ocr python** wanneer je een gescande TIFF op je bureau hebt liggen? Je bent niet de enige die naar een hoop afbeeldingsbestanden staart en zich afvraagt: “Hoe haal ik de woorden hieruit?” Het goede nieuws is dat het omzetten van een afbeelding naar platte tekst een fluitje van een cent is met de juiste bibliotheek en een paar duidelijke stappen.
@@ -186,8 +182,3 @@ Voel je vrij om te experimenteren—verwissel de OCR‑backend, pas de preproces
 Heb je vragen over randgevallen, taalpakketten of prestatie‑afstemming? Laat een reactie achter hieronder, en happy coding!
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

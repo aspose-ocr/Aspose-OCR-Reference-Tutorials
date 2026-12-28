@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eğrilik Açısı Hesabı
 
 ## giriiş
@@ -60,9 +56,3 @@ C# projelerinizde Aspose OCR ile görüntü eğimini düzeltmeyi adım adım ö�
 Aspose OCR kullanarak görüntüleri nasıl düzleştireceğinizi adım adım öğrenin ve C# projelerinizde doğruluğu artırın.
 ### [OCR Döndürülmüş Belge Öğreticisi – C#'ta Otomatik Eğim ve Döndürme Düzeltmesi](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 C# ile döndürülmüş belgelerde otomatik eğim ve döndürme düzeltmesi yaparak OCR doğruluğunu artırın.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

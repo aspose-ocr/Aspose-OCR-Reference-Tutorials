@@ -46,10 +46,6 @@ title: Αναγνώριση εικόνας κειμένου σε C# – Πλήρ
 url: /el/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου σε εικόνα σε C# – Πλήρης Οδηγός OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **recognize text image** απευθείας από μια σκαναρισμένη φωτογραφία χρησιμοποιώντας C#; Δεν είστε ο μόνος. Είτε ψηφιοποιείτε παλιές αποδείξεις, είτε εξάγετε δεδομένα από μια επαγγελματική κάρτα, είτε απλώς μετατρέπετε μια χαμηλής ανάλυσης σάρωση σε επεξεργάσιμο κείμενο, η δυνατότητα εξαγωγής κειμένου από μια εικόνα είναι ένα χρήσιμο κόλπο που κάθε προγραμματιστής πρέπει να έχει στο εργαλειοφόρο του.
@@ -239,8 +235,3 @@ A: Δεν είναι δυνατό εξ αρχής. Μετατρέψτε πρώτ
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στην OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

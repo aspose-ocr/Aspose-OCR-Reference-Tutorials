@@ -34,10 +34,6 @@ title: Πώς να εξάγετε κείμενο από εικόνα JPG χρη�
 url: /el/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από εικόνα JPG χρησιμοποιώντας Python OCR
 
 Αν χρειάζεστε **εξαγωγή κειμένου από εικόνα JPG** γρήγορα, αυτός ο οδηγός σας παρουσιάζει μια ολοκληρωμένη ροή εργασίας σε Python που συνδυάζει βασικό OCR με διόρθωση μέσω AI. Στο τέλος του tutorial θα έχετε ένα έτοιμο‑για‑εκτέλεση script που παρέχει καθαρό, αναζητήσιμο κείμενο από οποιαδήποτε φωτογραφία JPG.
@@ -219,8 +215,3 @@ python extract_text_from_jpg.py YOUR_DIRECTORY/sample.jpg
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

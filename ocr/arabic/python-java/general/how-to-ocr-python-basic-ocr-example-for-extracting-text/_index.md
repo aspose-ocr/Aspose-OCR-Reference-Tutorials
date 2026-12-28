@@ -23,10 +23,6 @@ title: كيفية OCR في بايثون – مثال أساسي لاستخراج
 url: /ar/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تستخدم OCR في بايثون – مثال أساسي لاستخراج النص
 
 هل تساءلت يومًا **how to ocr python** عندما يكون لديك ملف TIFF ممسوح ضائع على مكتبك؟ لست الوحيد الذي ينظر إلى مجموعة من ملفات الصور ويسأل: “كيف أحصل على الكلمات من هذا؟” الخبر السار هو أن تحويل صورة إلى نص عادي أمر سهل للغاية مع المكتبة المناسبة وبعض الخطوات الواضحة.
@@ -187,8 +183,3 @@ Your scanned document’s text appears here, line by line.
 هل لديك أسئلة حول حالات الحافة، حزم اللغات، أو تحسين الأداء؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

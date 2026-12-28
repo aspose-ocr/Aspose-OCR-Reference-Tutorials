@@ -24,10 +24,6 @@ title: herken tekst van afbeelding met Aspose OCR – Complete C#-gids
 url: /nl/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen van afbeelding – Full C# Tutorial
 
 Heb je ooit **tekst herkennen van afbeelding** maar bleven de resultaten domeinspecifieke woorden missen? Je bent niet de enige. In veel projecten—factuurscanning, badge‑lezen, of gewoon bijschriften uit screenshots halen— is de standaard OCR‑engine gewoon niet slim genoeg met jouw vocabulaire.  
@@ -199,8 +195,3 @@ Elk van deze bouwt voort op de basis die in deze gids is gelegd, waardoor je een
 ---
 
 *Happy coding! Als je een probleem tegenkomt, laat dan een reactie achter of raadpleeg de Aspose.OCR‑documentatie voor diepere configuratie‑opties. Onthoud, een goed samengesteld custom dictionary is vaak de geheime saus die middelmatige OCR verandert in haarscherpe tekstextractie.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

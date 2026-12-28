@@ -24,10 +24,6 @@ title: Cách OCR PDF với Aspose OCR – Hướng dẫn chi tiết từng bư�
 url: /vi/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF với Aspose OCR – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** mà không phải vật lộn với các công cụ dòng lệnh hay trả phí cho các dịch vụ SaaS đắt đỏ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—tự động hoá hoá đơn, lưu trữ hợp đồng đã quét, hoặc xây dựng cơ sở kiến thức có thể tìm kiếm—bạn sẽ gặp nhu cầu trích xuất văn bản từ PDF một cách nhanh chóng và đáng tin cậy.  
@@ -178,8 +174,3 @@ Bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho môi trường 
 Hãy thử nghiệm, điều chỉnh DPI hoặc cài đặt ngôn ngữ, và xem các PDF trước đây không thể đọc được trở thành tài sản có thể tìm kiếm. Muốn tiến xa hơn? Hãy index JSON vào Elasticsearch, hoặc post‑process XML bằng XSLT để tạo báo cáo tùy chỉnh.
 
 Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn đọc được! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

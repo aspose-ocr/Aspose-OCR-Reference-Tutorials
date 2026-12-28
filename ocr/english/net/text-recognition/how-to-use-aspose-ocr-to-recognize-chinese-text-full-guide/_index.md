@@ -23,10 +23,6 @@ title: How to Use Aspose OCR to Recognize Chinese Text – Full Guide
 url: /net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose OCR to Recognize Chinese Text – Full Guide
 
 Ever wondered **how to use Aspose** for OCR tasks without wrestling with cloud services? You're not alone. Many developers need a reliable way to **recognize Chinese text**, pull data from scanned pages, and even switch languages on the fly. In this tutorial we’ll walk through a complete, end‑to‑end example that shows **how to use Aspose** to extract text from an image, **download Hindi language pack**, and **convert page to text**—all offline.
@@ -200,8 +196,3 @@ We've covered **how to use Aspose** to **recognize Chinese text**, **extract tex
 Now that you have a solid baseline, you can extend the solution to batch‑process folders, integrate with ASP.NET APIs, or combine with translation services for multilingual pipelines. The sky's the limit—experiment with different languages, tweak preprocessing options, and watch your OCR accuracy soar.
 
 Got more questions or want to share a cool use‑case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: OCR 엔진 초기화 – PDF 텍스트 추출 완전 가이드
 url: /ko/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 엔진 초기화 – PDF 텍스트 추출 완전 가이드
 
 베트남어 인보이스 여러 장에 **OCR 엔진을 초기화**해야 하는데 어디서부터 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 가장 먼저 마주치는 장벽은 OCR 라이브러리를 PDF와 연결하는 일이며, 특히 언어 설정, 전처리, 혹은 커스텀 사전을 조정해야 할 때 더욱 그렇습니다.  
@@ -288,8 +284,3 @@ for page_index, page in enumerate(pages, start=1):
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

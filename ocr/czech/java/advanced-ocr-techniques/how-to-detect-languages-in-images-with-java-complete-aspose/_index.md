@@ -75,10 +75,6 @@ title: Jak detekovat jazyky na obrázcích pomocí Javy – kompletní průvodce
 url: /cs/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak detekovat jazyky na obrázcích pomocí Javy – Kompletní průvodce Aspose OCR
 
 Už jste se někdy zamýšleli **jak detekovat jazyky** na obrázku, aniž byste je museli ručně zadávat? Nejste sami. V mnoha reálných aplikacích – například skenery účtenek, čtečky vícejazyčných značek nebo analýza obrázků na sociálních sítích – je schopnost automaticky rozpoznat jazyk(y) a získat text skutečným průlomem.  
@@ -311,8 +307,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Javu](/ocr/english/java/ocr-basics/)
 - [Jak používat OCR – Pokročilé techniky s Aspose.OCR pro Javu](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

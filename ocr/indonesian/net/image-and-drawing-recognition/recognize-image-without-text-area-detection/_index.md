@@ -10,10 +10,6 @@ url: /id/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari png menggunakan OCR tanpa Deteksi Area Teks
 
 ## Pendahuluan
@@ -174,10 +170,3 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu **how to use OCR** dalam l
 **Terakhir Diperbarui:** 2026-02-22  
 **Diuji Dengan:** Aspose.OCR untuk .NET 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

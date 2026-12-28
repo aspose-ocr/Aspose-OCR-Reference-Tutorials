@@ -71,10 +71,6 @@ title: Как выполнить OCR изображения в текст на J
 url: /ru/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR изображения в текст на Java с рукописными заметками
 
 Когда‑то задавались вопросом **как выполнить OCR изображения в текст**, когда источник — исписанный список покупок или набросок протокола встречи? Вы не одиноки. Во многих реальных приложениях разработчикам нужно считывать рукописные заметки и преобразовывать их в поисковый текст — без ручного перепечатывания.  
@@ -329,10 +325,3 @@ Got questions about a particular edge case, or want to share how you integrated 
 - [Как выполнить OCR изображения в Java с рукописными заметками и проверкой орфографии](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Предобработка изображения OCR в Java для повышения точности извлечения текста](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Извлечение текста из изображения с Aspose OCR Java: Быстрое руководство](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

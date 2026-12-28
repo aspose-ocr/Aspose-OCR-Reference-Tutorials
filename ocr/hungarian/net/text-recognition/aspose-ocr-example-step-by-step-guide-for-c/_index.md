@@ -49,10 +49,6 @@ title: Aspose OCR példa – Lépésről lépésre útmutató C#-hoz
 url: /hu/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR példa – Teljes C# útmutató
 
 Gondolkodtál már azon, hogy a **aspose ocr example** hogyan működik, amikor egy beolvasott számlából kell szöveget kinyerni? Nem vagy egyedül. Sok valós projektben a fejlesztők ugyanazzal a kihívással szembesülnek: egy dokumentum képét kereshető, szerkeszthető szöveggé alakítani anélkül, hogy saját felismerő motorra lenne szükség.
@@ -256,14 +252,8 @@ Kísérletezz nyugodtan – cseréld le a számlaképet egy nyugtára, útlevél
 
 Van kérdésed a felismerési beállítások finomhangolásáról vagy a JSON kimenet nagyobb munkafolyamatba való integrálásáról? Írj kommentet alább, és jó kódolást kívánunk!
 
-
 ## Kapcsolódó tutorialok
 
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

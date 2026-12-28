@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása képből – Teljes C# útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Készíts kereshető PDF-et képből – Teljes C# útmutató
 
 Valaha szükséged volt **kereshető PDF** létrehozására egy beolvasott PNG-ből, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok projektben – gondolj a számlák digitalizálására vagy a régi kézikönyvek archiválására – az, hogy egy képet PDF‑vé alakíthatsz, amelyben tényleg kereshetsz, igazi áttörés.  
@@ -239,8 +235,3 @@ Most megtanultad, hogyan **készíts kereshető PDF-et** egy PNG képből az Asp
 Innen nyugodtan kísérletezhetsz kötegelt konverziókkal, különböző nyelvekkel vagy szorosabb tömörítéssel – bármi, ami a munkafolyamatodhoz illik. Ha problémákba ütközöl, az Aspose fórumok és API dokumentációk jó források, de a fenti alaplépések lefedik a tipikus esetek 90 %-át.
 
 Boldog kódolást, és legyenek a PDF-jeid mindig kereshetők!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

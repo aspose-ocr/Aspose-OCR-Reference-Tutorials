@@ -52,10 +52,6 @@ title: Πώς να ανιχνεύσετε τη γλώσσα από εικόνε�
 url: /el/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανιχνεύσετε τη γλώσσα από εικόνες με OCR – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να ανιχνεύσετε τη γλώσσα** σε μια εικόνα χωρίς να την ανοίξετε χειροκίνητα; Δεν είστε ο μόνος. Σε πολλά έργα—σκεφτείτε σαρωτές αποδείξεων, πολύγλωσσα αρχεία εγγράφων ή μια απλή εφαρμογή φωτογραφίας‑σε‑κείμενο—πρέπει να γνωρίζετε *ποια* γλώσσα ανήκει το κείμενο πριν το επεξεργαστείτε περαιτέρω.  
@@ -276,8 +272,3 @@ if __name__ == "__main__":
 - [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να χρησιμοποιήσετε το AspOCR: Φίλτρα προεπεξεργασίας εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

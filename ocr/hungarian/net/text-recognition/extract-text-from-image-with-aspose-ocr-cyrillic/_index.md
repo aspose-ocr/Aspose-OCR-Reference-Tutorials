@@ -52,10 +52,6 @@ title: Szöveg kinyerése képről az Aspose OCR-rel – Cirill
 url: /hu/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből Aspose OCR-rel – Cirill
 
 Gondolkodtál már azon, hogyan **extract text from image** (szöveget nyerjünk ki képből), ha az a kép cirill karaktereket tartalmaz? Nem vagy egyedül. Sok projektben – legyen szó útlevél beolvasásáról, régi archívumok digitalizálásáról vagy többnyelvű chatbot építéséről – eljön az a pont, amikor cirill szöveget kell kinyerni egy képből manuális másolás‑beillesztés nélkül.  
@@ -255,8 +251,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

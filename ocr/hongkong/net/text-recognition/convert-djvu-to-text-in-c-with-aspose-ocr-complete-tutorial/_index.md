@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 在 C# 中將 Djvu 轉換為文字 – 完整教學
 url: /zh-hant/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 於 C# 轉換 Djvu 為文字 – 完整教學
 
 有沒有曾經需要 **將 Djvu 轉換為文字**，卻不確定哪個函式庫能處理？你並不孤單。許多開發者在嘗試從掃描的 DjVu 文件中提取可搜尋的字串時，都會卡在這裡。好消息是？Aspose OCR 讓整個流程變得輕而易舉，讓你能 **從影像辨識文字**（包括 DjVu）而不必與低階像素操作糾纏。
@@ -195,8 +191,3 @@ class DjvuMultiPageDemo
 ---
 
 *祝編程愉快！若遇到任何問題，歡迎在下方留言，我們一起來排除故障。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

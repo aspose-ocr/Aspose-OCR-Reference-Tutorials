@@ -37,10 +37,6 @@ title: Python में स्थानीय AI मॉडल सूचीबद
 url: /hi/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में स्थानीय AI मॉडल सूचीबद्ध करें – चरण‑दर‑चरण गाइड
 
 यदि आपको विकास मशीन पर **स्थानीय AI मॉडल** सूचीबद्ध करने की आवश्यकता है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाता है कि यह कैसे किया जाता है। आप देखेंगे कि AI मॉडल का प्रारंभिककरण कैसे सत्यापित करें, मॉडल अनुपलब्ध होने पर स्वचालित डाउनलोड कैसे ट्रिगर करें, और अंत में मॉडल संग्रहीत करने वाली डायरेक्टरी कैसे प्रदर्शित करें।
@@ -246,7 +242,6 @@ Model directory: /home/user/.ai/models
 
 कोड को अपने विशिष्ट SDK के अनुसार अनुकूलित करने या लॉगिंग, त्रुटि‑हैंडलिंग, या मल्टी‑मॉडल चयन तर्क के साथ विस्तारित करने में संकोच न करें। मॉडलिंग का आनंद लें!
 
-
 ## आप अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -254,8 +249,3 @@ Model directory: /home/user/.ai/models
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

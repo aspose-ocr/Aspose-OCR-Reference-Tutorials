@@ -53,10 +53,6 @@ title: เพิ่มการพึ่งพา Aspose OCR Maven เพื่�
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการพึ่งพา Aspose OCR Maven เพื่อสกัดข้อความจากรูปภาพใน Java
 
 หากคุณต้องการ **สกัดข้อความจากรูปภาพใน Java** อย่างรวดเร็วและเชื่อถือได้ การเพิ่มการพึ่งพา Aspose OCR Maven เป็นวิธีที่ง่ายที่สุดในการเริ่มต้น ไม่ว่าคุณจะกำลังสร้างสายงานการประมวลผลใบแจ้งหนี้, คลังข้อมูลที่สามารถค้นหาได้, หรือแบ็กเอนด์มือถือที่อ่านแบบฟอร์มที่เขียนด้วยมือ ไลบรารีนี้จะมอบเครื่อง OCR ที่พร้อมใช้งานพร้อมการตรวจสอบการสะกดคำในตัว, การเลือกภาษา, และการสนับสนุนพจนานุกรมที่กำหนดเอง ในบทแนะนำนี้คุณจะได้เห็นวิธีเพิ่มการพึ่งพา Maven, กำหนดค่าเอนจิน, และดึงข้อความที่สะอาดและถูกต้องจากรูปแบบภาพที่รองรับใด ๆ
@@ -201,11 +197,6 @@ A: ต้อง—Aspose OCR ต้องการไลเซนส์ที่
 **ทดสอบกับ:** Aspose OCR 24.10 for Java  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -293,11 +284,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR สำหรับ Java](/ocr/java/ocr-basics/)
 - [image to text java: แปลงรูปภาพเป็นข้อความด้วย Aspose.OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [รัน OCR บนรูปภาพด้วย Java คู่มือ Aspose OCR ฉบับสมบูรณ์](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

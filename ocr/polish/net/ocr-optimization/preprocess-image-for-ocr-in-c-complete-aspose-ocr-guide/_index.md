@@ -30,10 +30,6 @@ title: Przetwarzanie obrazu pod OCR w C# – Kompletny przewodnik po Aspose OCR
 url: /pl/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstępne przetwarzanie obrazu pod OCR w C# – Kompletny przewodnik Aspose OCR
 
 Zastanawiałeś się kiedyś, jak **przygotować obraz pod OCR**, aby silnik odczytał każdy znak bezbłędnie? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o zeskanowanych paragonach, rozmazanych zdjęciach dowodów tożsamości czy obróconych fakturach — surowe zdjęcie po prostu nie wystarczy. Dobra wiadomość? Dzięki bibliotece Aspose OCR możesz w kilku linijkach oczyścić, wyrównać i odszumieć obraz, a następnie przekazać go silnikowi OCR, uzyskując wyniki „na miejscu”.
@@ -220,8 +216,3 @@ Zrozumienie tych niuansów pomaga zdecydować, **kiedy przygotować obraz pod OC
 ## Podsumowanie
 
 Właśnie omówiliśmy, jak **przygotować obraz pod OCR** w C# przy użyciu biblioteki Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

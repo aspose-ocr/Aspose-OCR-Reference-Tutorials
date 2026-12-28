@@ -25,10 +25,6 @@ title: Läs inbäddad resurs i .NET – Komplett guide för att sätta Aspose‑
 url: /sv/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs inbäddad resurs – Komplett guide för att ställa in Aspose‑licens
 
 Har du någonsin behövt **read embedded resource** vid körning och undrat hur du får ditt Aspose OCR‑bibliotek licensierat utan att hårdkoda sökvägar? Du är inte ensam. I många företagsapplikationer ligger licensfilen inuti assemblyn så att du inte behöver leverera extra filer eller oroa dig för saknade behörigheter. Den här handledningen visar exakt hur du läser en inbäddad resurs och ställer in Aspose‑licens med .NET‑metoden `GetManifestResourceStream`.
@@ -231,8 +227,3 @@ Känn dig fri att experimentera—kanske bäddar du in flera licenser för olika
 ---
 
 *Lycklig kodning! Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose‑forumet för fler exempel.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

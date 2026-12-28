@@ -45,10 +45,6 @@ title: C#'ta görüntüden metin tanıma – tam bir OCR örneği
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Tanıma C# – Tam OCR Örneği
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz mu ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Yalnız değilsiniz. Birçok projede—fatura tarama, kimlik doğrulama veya sadece fotoğraflardan altyazı çekme—görüntü dosyasından metin okuyabilmek gerçek bir verimlilik artışı sağlar.
@@ -218,8 +214,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

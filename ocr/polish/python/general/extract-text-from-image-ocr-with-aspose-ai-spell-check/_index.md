@@ -26,10 +26,6 @@ title: wyodrębnij tekst z obrazu – OCR z Aspose AI Spell‑Check
 url: /pl/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu – Kompletny przewodnik OCR i sprawdzania pisowni
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka zapewni zarówno szybkość, jak i dokładność? Nie jesteś jedyny. W wielu rzeczywistych projektach — myśl o przetwarzaniu faktur, digitalizacji paragonów lub skanowaniu umów — uzyskanie czystego, przeszukiwalnego tekstu z obrazu jest pierwszą przeszkodą.
@@ -224,8 +220,3 @@ A: Około 1,5 GB dla wersji kwantowanej `q4_k_m`. Jest buforowany po pierwszym
 W tym samouczku pokazaliśmy, jak **wyodrębnić tekst z obrazu** przy użyciu Aspose OCR, skonfigurować mały model AI, zastosować procesor sprawdzania pisowni i bezpiecznie **zwolnić zasoby GPU**. Przepływ pracy obejmuje wszystko, od ładowania obrazu po sprzątanie po sobie, zapewniając niezawodny pipeline dla scenariuszy **rozpoznawania tekstu z faktur**.
 
 Kolejne kroki? Spróbuj zamienić sprawdzanie pisowni na własny model ekstrakcji encji
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

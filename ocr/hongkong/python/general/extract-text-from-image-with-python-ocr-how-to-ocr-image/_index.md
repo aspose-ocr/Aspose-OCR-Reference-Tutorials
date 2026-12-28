@@ -53,10 +53,6 @@ title: 使用 Python OCR 從圖片提取文字 – 如何對圖片進行 OCR
 url: /zh-hant/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 從圖像提取文字 – 如何 OCR 圖像
 
 有沒有曾經需要**從圖像提取文字**，卻不確定哪個函式庫能處理像 “Ł”、 “Ž” 或 “ß” 這類奇特符號？你並不孤單。在許多實務專案中——例如掃描收據、多語言標示或歷史文件——**辨識特殊字元**的能力往往是資料集是否可用與走入死胡同的關鍵。
@@ -290,8 +286,3 @@ A: 當然可以。將 `main` 函式包在 `Path(folder).glob("*.png")` 的迴圈
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [從圖像提取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

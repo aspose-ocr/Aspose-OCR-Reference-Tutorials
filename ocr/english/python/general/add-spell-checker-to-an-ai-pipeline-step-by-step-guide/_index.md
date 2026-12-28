@@ -52,10 +52,6 @@ title: Add spell checker to an AI pipeline – step‑by‑step guide
 url: /python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add spell checker to an AI pipeline – step‑by‑step guide
 
 If you need to **add spell checker** to an AI pipeline, this tutorial shows you exactly how to do it. You’ll see how to set a post processor, add post processing, and apply spell checking with a minimal amount of code.
@@ -202,17 +198,10 @@ From here you can:
 
 Experiment with different configurations and share your findings with the community. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中进行 OCR – 使用 Aspose OCR 从图像提取文本
 url: /zh/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 使用 Aspose OCR 从图像提取文本
 
 是否曾经想过 **如何执行 OCR** 在扫描的发票或标志照片上？你并不是唯一的。在许多实际项目中，你需要 **从图像中提取文本**，无论是收据、护照扫描件，还是手写笔记。好消息是？使用 Aspose.OCR 只需几行 C# 代码，你甚至还能学习如何 **识别印地语文本**。
@@ -196,8 +192,3 @@ recognitionSettings.Language = Language.English | Language.Hindi;
 接下来，尝试将 `Language.Hindi` 替换为其他语言，或将 OCR 输出送入自然语言处理管道，以自动分类发票。可能性无限，而核心模式保持不变：**从图像读取文本**，然后根据业务需求处理该文本。
 
 如果对边缘情况、性能调优或授权有疑问，请在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

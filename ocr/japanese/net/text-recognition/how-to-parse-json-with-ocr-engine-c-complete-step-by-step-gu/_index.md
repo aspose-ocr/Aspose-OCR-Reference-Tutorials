@@ -21,10 +21,6 @@ title: OCRエンジン（C#）でJSONを解析する方法 – 完全ステッ�
 url: /ja/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRエンジン C# で JSON を解析する方法 – 完全ステップ‑バイ‑ステップガイド
 
 OCRエンジンから直接出力されるJSONを**how to parse json**したことがありますか？ あなたは一人ではありません。ほとんどの開発者が同じ壁にぶつかります—生のJSONを取得し、信頼度スコアや実際のテキストなどの有用な情報を抽出する最適な方法を見つけることです。このガイドでは、OCR用に画像をロードし、OCR認識を実行し、最後に**how to parse json**をクリーンで保守しやすい方法で行う手順を説明します。
@@ -270,8 +266,3 @@ A: はい。`engine.Recognize()` を `await engine.RecognizeAsync()` に置き�
 A: `result.Text` を取得した後、`File.WriteAllText(@"output.json", result.Text);` を呼び出します。その後 `JObject.Parse(File.ReadAllText(...))` で再読み込みできます。
 
 ## 次のステップ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

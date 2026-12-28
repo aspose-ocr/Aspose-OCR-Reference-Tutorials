@@ -55,10 +55,6 @@ title: Java'da png'den metin çıkarma – toplu OCR rehberi
 url: /tr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da PNG’den Metin Çıkarma – Toplu OCR Kılavuzu
 
 Eğer **PNG dosyalarından metin çıkarmak** gerektiğinde ancak işlemi birkaç resimle sınırlı tutmanın ötesine nasıl ölçeklendireceğinizi bilmiyorsanız, doğru yerdesiniz. Birçok geliştirici tek bir görüntü OCR çağrısıyla başlar ve klasör onlarca ya da yüzlerce dosyaya ulaştığında performans sınırlarına çabucak çarpar. Aspose OCR for Java ile bir dizini dolaşan, yalnızca ilgilendiğiniz görüntü türlerini filtreleyen, tanıma işlemini paralel olarak yürüten ve sonuçları kaynak dosyalarla aynı sırada döndüren sağlam bir toplu OCR hattı oluşturabilirsiniz. Bu kılavuzun sonunda **toplu OCR işleme**yi güvenilir ve verimli bir şekilde yöneten, doğrudan kullanıma hazır bir Java kod parçacığına sahip olacaksınız.
@@ -277,11 +273,6 @@ C: Evet. `ParallelRecognizer` oluştururken ikinci argüman olarak istenen maksi
 **Test Edilen:** Aspose OCR for Java 24.10  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -438,11 +429,3 @@ public class BatchParallelExample {
 - [Java’da Görüntüleri Metne Dönüştürme – Toplu OCR İşleme Kılavuzu](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Java’da Görüntüden Metin Okuma – Tam Aspose OCR Kılavuzu](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose.OCR Kullanarak Görüntülerden Metin Çıkarma – İzin Verilen Karakterler](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 使用 Aspose OCR AI 创建拼写检查处理器 – 完整指南
 url: /zh/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR AI 创建拼写检查处理器 – 完整指南
 
 是否曾经需要为你的 OCR 流程 **创建拼写检查处理器**，但不知从何入手？你并非唯一遇到这种情况的人。在许多文档自动化项目中，原始 OCR 输出充斥着拼写错误，手动修正这些错误会违背自动化的初衷。
@@ -296,8 +292,6 @@ This is an example
 
 如果模型需要下载，你会看到类似的简短日志行：
 
-
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南密切相关的主题，基于本指南展示的技术进行扩展。每篇资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -305,8 +299,3 @@ This is an example
 - [通过图像拼写检查提升 OCR 准确度](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose.OCR for .NET 提取图像文本的方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

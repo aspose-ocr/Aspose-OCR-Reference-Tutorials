@@ -45,10 +45,6 @@ title: 如何在 Java 中使用 Aspose.OCR 為 OCR 啟用 GPU
 url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.OCR 啟用 GPU 進行 OCR
 
 如果您需要在 Java 中 **啟用 GPU** 進行 OCR，本指南將逐步說明具體操作。啟用 GPU 加速可讓您 **辨識影像文字** 的速度提升數倍，這在大量 **擷取 JPG 文字** 時尤為重要。我們還會說明 **如何加入濾鏡**、**如何設定語言**，以及如何取得最終結果。
@@ -313,8 +309,3 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

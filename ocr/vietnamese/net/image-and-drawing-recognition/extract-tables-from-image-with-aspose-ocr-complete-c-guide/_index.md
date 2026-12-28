@@ -68,10 +68,6 @@ title: Trích xuất bảng từ hình ảnh bằng Aspose OCR – Hướng dẫ
 url: /vi/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất bảng từ hình ảnh – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **trích xuất bảng từ hình ảnh** nhưng không chắc bắt đầu từ đâu? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn này khi cố gắng chuyển đổi hóa đơn hoặc biên lai đã quét thành dữ liệu có thể sử dụng. Tin tốt là gì? Với Aspose OCR bạn có thể **chuyển đổi hình ảnh thành bảng** chỉ trong vài dòng mã C#.
@@ -359,8 +355,3 @@ Chúng tôi vừa cho bạn thấy cách
 - [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

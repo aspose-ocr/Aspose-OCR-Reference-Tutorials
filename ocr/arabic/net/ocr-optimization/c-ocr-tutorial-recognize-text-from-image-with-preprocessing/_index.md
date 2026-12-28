@@ -22,10 +22,6 @@ title: 'دليل c# OCR: التعرف على النص من الصورة مع ا�
 url: /ar/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل c# OCR – التعرف على النص من الصورة مع المعالجة المسبقة
 
 هل تساءلت يومًا كيف **تتعرف على النص من الصورة** في تطبيق C# دون قضاء أسابيع في تعديل الفلاتر؟ لست وحدك. في هذا **دليل c# OCR** سنستعرض مثالًا كاملًا جاهزًا للتنفيذ لا يقرأ النص فقط بل **يعالج الصورة مسبقًا للـ OCR** لزيادة الدقة.
@@ -222,8 +218,3 @@ class Program
 لا تتردد في التجربة—استبدل فلترًا بآخر، اضبط مستوى التباين، أو دمج النتيجة في خط أنابيب بيانات أكبر. المفاهيم هنا تنطبق على أي مكتبة OCR: المعالجة المسبقة غالبًا ما تكون الفارق بين فاتورة نصف مقروءة ومستند مُلتقط بالكامل.
 
 هل لديك أسئلة أخرى؟ ربما ترغب في معرفة كيفية التعامل مع النص المكتوب يدويًا أو معالجة آلاف الملفات دفعة واحدة. اترك تعليقًا، وسنستكشف تلك السيناريوهات معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

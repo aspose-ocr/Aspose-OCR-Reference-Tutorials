@@ -85,10 +85,6 @@ title: Hogyan végezzen OCR-t képeken az Aspose OCR segítségével Java-ban
 url: /hu/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képen OCR végrehajtása – teljes Java útmutató
 
 Ha megbízható módot keres a **how to perform OCR** képfájlok Java használatával történő feldolgozására, jó helyen jár. Az Aspose OCR for Java segítségével néhány kódsorral kivonhatja a szöveget a képeszközökből, egy egyedi szótárral növelheti a pontosságot, és engedélyezheti a helyesírás‑javítást a zajos beolvasások tisztításához. Ez az útmutató minden lépésen végigvezet – a kép betöltésétől az OCR-hez a javított szöveg kiírásáig – így még ma integrálhatja a kép‑szöveg konverziót alkalmazásaiba.
@@ -248,8 +244,6 @@ Ezek a kiegészítések az előbb bemutatott alaplépésekre épülnek, így a �
 **Tesztelve ezzel:** Aspose OCR 24.12 for Java  
 **Szerző:** Aspose  
 
-
-
 ## Gyakran ismételt kérdések
 
 **Q: Igényel az Aspose OCR internetkapcsolatot?**  
@@ -302,11 +296,3 @@ public class SpellCorrectDemo {
 - [OCR végrehajtása képen Aspose OCR Java lépésről lépésre útmutatóval](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [Kép előfeldolgozása OCR-ben Java-ban a pontosság növelése és szöveg kinyerése](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Hogyan engedélyezzük a GPU-t OCR-hez Java-ban a képről történő szövegfelismeréshez](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

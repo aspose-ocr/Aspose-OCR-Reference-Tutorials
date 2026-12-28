@@ -23,10 +23,6 @@ title: Cómo realizar OCR en Python – Guía paso a paso
 url: /es/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar OCR en Python – Guía paso a paso
 
 ¿Alguna vez necesitaste **realizar OCR** en una captura de pantalla que contiene caracteres latinos y cirílicos? No estás solo. En muchos proyectos—ya sea digitalizando recibos, indexando documentos multilingües o construyendo un archivo searchable—**cómo realizar OCR** rápidamente se convierte en una pregunta prioritaria.  
@@ -226,8 +222,3 @@ Hemos cubierto **cómo realizar OCR** en Python de principio a fin: instalar la 
 - Integrar el paso OCR en una API Flask para que otros servicios puedan llamarlo.  
 
 Si encuentras alguna anomalía, la comunidad alrededor de la mayoría de bibliotecas OCR está activa—busca “ocr library language pack installation” o deja un comentario abajo. ¡Feliz codificación y disfruta convirtiendo imágenes en texto buscable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

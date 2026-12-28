@@ -25,10 +25,6 @@ title: Görüntüden Aranabilir PDF Oluşturma – Tam C# Rehberi
 url: /tr/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Aranabilir PDF Oluşturma – Tam C# Rehberi
 
 Hiç taranmış bir PNG'den **aranabilir PDF** oluşturmanız gerekti ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz. Birçok projede—fatura dijitalleştirme veya eski kılavuzları arşivleme gibi—bir resmi gerçekten arayabileceğiniz bir PDF'ye dönüştürebilmek oyunu değiştiren bir özellik.  
@@ -223,8 +219,3 @@ Aspose.OCR ve C# kullanarak bir PNG görüntüsünden **aranabilir PDF** oluştu
 Şimdi toplu dönüşümler, farklı diller veya daha sıkı sıkıştırma gibi denemeler yapabilirsiniz—iş akışınıza en uygun olanı seçin. Sorunlarla karşılaşırsanız Aspose forumları ve API dokümantasyonu iyi kaynaklardır, ancak yukarıdaki temel adımlar tipik kullanım senaryolarının %90'ını kapsar.
 
 Kodlamanın tadını çıkarın, PDF'leriniz her zaman aranabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

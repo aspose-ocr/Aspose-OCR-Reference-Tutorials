@@ -71,10 +71,6 @@ url: /hi/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR सटीकता कैसे सुधारें – URI से स्क्यू एंगल की गणना
 
 ## परिचय
@@ -204,15 +200,8 @@ A: सभी उपलब्ध APIs और उपयोग पैटर्न �
 **परीक्षित संस्करण:** Aspose.OCR for .NET 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [OCR इमेज प्रीप्रोसेसिंग के लिए स्क्यू एंगल की गणना](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/net/ocr-optimization/)
 - [इमेज में स्पेल चेकिंग के साथ OCR सटीकता सुधारें](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

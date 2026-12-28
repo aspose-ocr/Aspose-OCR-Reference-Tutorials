@@ -47,10 +47,6 @@ title: كيفية تنفيذ التعرف الضوئي على الحروف في 
 url: /ar/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR على الإيصالات – دليل مدقق الإملاء
 
 هل تساءلت يومًا **how to perform OCR** على إيصال دون أن تشعر بالإحباط؟ لست وحدك. في العديد من التطبيقات الواقعية—متتبعات النفقات، أدوات المحاسبة، أو حتى ماسح بسيط لقائمة البقالة—تحتاج إلى **extract text from receipt** من صور الإيصالات والتأكد من أن النص قابل للقراءة. الخبر السار؟ ببضع أسطر من Python و Aspose AI يمكنك الحصول على سلسلة نظيفة تم فحص إملائها في ثوانٍ.
@@ -245,8 +241,3 @@ Thank you for shopping!
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية استخدام AspOCR: مرشحات معالجة مسبقة لصورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Извлечение текста из PDF с помощью OCR в Pytho
 url: /ru/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PDF с помощью OCR в Python – Полное пошаговое руководство
 
 Когда‑то вам нужно было **извлечь текст из PDF с помощью OCR**, но вы не знали, какая библиотека справится с многостраничными PDF без проблем? Вы не одиноки. Во многих реальных проектах — будь то юридические контракты, отсканированные счета или архивные отчёты — получение чистого, поискового текста из PDF является обязательным навыком.
@@ -216,8 +212,3 @@ python extract_pdf_text_ocr.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

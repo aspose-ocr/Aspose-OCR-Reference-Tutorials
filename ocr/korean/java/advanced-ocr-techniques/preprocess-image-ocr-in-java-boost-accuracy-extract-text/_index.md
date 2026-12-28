@@ -21,10 +21,6 @@ title: Java에서 이미지 OCR 전처리 – 정확도 향상 및 텍스트 추
 url: /ko/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지 OCR 전처리 – 완전 가이드
 
 스캔 이미지가 점이 많고 기울어진 텍스트 때문에 **preprocess image OCR**에 어려움을 겪은 적이 있나요? 혼자가 아닙니다. 대부분의 개발자는 원본 이미지가 노이즈가 많거나 기울어져 있거나 대비가 낮을 때 벽에 부딪히게 되며, OCR 엔진은 기대한 문장 대신 의미 없는 문자열을 출력합니다.  
@@ -221,8 +217,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 다음 단계는 `setBinarizationThreshold`와 같은 다른 전처리 기능을 실험하거나 여러 이미지를 배치 작업으로 연결하는 것입니다. 결과를 Apache Tika와 연동해 인덱싱하거나, 언어 모델에 전달해 감성 분석을 수행할 수도 있습니다. **how to preprocess OCR**의 기본을 마스터하면 활용 범위는 무한합니다.
 
 특정 파일 형식이나 언어에 대한 질문이 있나요? 아래 댓글로 알려 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

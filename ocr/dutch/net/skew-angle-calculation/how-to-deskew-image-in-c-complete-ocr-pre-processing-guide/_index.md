@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten in C# – Complete gids voor OCR‑voorver
 url: /nl/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten in C# – Complete OCR‑preprocessinggids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** voordat je ze aan een OCR‑engine voert? Je bent niet de enige. Gescande documenten zijn vaak scheef, ruisachtig of hebben een laag contrast, en dat verstoort elke poging tot teksterkenning.  
@@ -258,8 +254,3 @@ We hebben **hoe je een afbeelding rechtzet** met Aspose.OCR behandeld, een volle
 Volgende stappen? Probeer verschillende filtersterktes uit, voeg een `BinarizationFilter` toe voor pure zwart‑wit output, of voer de opgeschoonde afbeelding in een downstream NLP‑pipeline. Hetzelfde patroon werkt voor bonnen, paspoorten en historische documenten.  
 
 Heb je meer vragen over **hoe je OCR gebruikt** in andere talen of frameworks? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

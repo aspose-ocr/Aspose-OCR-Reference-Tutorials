@@ -47,10 +47,6 @@ title: igenkänn text från bild med Aspose OCR – komplett Python‑guide
 url: /sv/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild med Aspose OCR – Komplett Python‑guide
 
 Har du någonsin behövt **känna igen text från bild** men varit osäker på vilket bibliotek som ger både hastighet och noggrannhet? Du är inte ensam. I dokumentautomatiseringens värld är det ett dagligt krav att **utföra OCR på bild**‑filer—oavsett om du digitaliserar kvitton, skannar pass eller extraherar data från flerspråkiga skyltar.
@@ -256,17 +252,10 @@ Möjligheterna är lika breda som de dokument du behöver digitalisera. Har du e
 
 ![exempel på att känna igen text från bild](/images/ocr_example.png "känna igen text från bild – Aspose OCR‑utdata")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

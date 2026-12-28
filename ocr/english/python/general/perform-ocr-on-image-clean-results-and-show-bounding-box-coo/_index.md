@@ -23,10 +23,6 @@ title: Perform OCR on Image – Clean Results and Show Bounding Box Coordinates
 url: /python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image – Clean Results and Show Bounding Box Coordinates
 
 Ever needed to **perform OCR on image** files but kept getting messy text and unsure where each word lives on the picture? You're not alone. In many projects—invoice digitization, receipt scanning, or simple text extraction—getting raw OCR output is just the first hurdle. The good news? You can clean that output and instantly see each region’s bounding box coordinates without writing a ton of boilerplate code.
@@ -178,8 +174,3 @@ You’ve just learned **how to perform OCR on image**, clean the raw output, and
 If you run into quirks, remember that the biggest win comes from a solid post‑processing step; a clean string is far easier to work with than a raw dump of characters.
 
 Happy coding, and may your OCR pipelines be ever tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

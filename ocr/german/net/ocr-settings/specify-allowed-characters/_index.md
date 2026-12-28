@@ -64,10 +64,6 @@ url: /de/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR verbessert – Erlaubte Zeichen festlegen mit Aspose.OCR für .NET
 
 In diesem Tutorial erfahren Sie **wie man OCR** verbessert, indem Sie **erlaubte Zeichen festlegen**, wenn Sie Aspose.OCR für .NET verwenden. Das Einschränken der OCR‑Engine auf eine bekannte Whitelist – zum Beispiel nur Ziffern – erhöht die Genauigkeit, verkürzt die Verarbeitungszeit und eliminiert unerwünschte Symbole. Egal, ob Sie Seriennummern, Rechnungs‑IDs oder Zählerstände extrahieren, die nachfolgenden Schritte ermöglichen Ihnen die Anwendung dieser Technik in wenigen Minuten.
@@ -210,11 +206,3 @@ Durch das Befolgen dieser Schritte haben Sie **wie man OCR** verbessert, indem S
 - [OCR-Bildeinstellungen – Ignorierte Zeichen festlegen](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Bild-OCR mit Aspose.OCR-Filtern für .NET vorverarbeiten](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wie man den Schwellenwert in der OCR-Bilderkennung festlegt](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

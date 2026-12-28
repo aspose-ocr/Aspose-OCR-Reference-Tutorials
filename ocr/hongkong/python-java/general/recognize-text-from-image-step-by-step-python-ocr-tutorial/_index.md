@@ -21,10 +21,6 @@ title: 從圖像辨識文字 – 步驟式 Python OCR 教學
 url: /zh-hant/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像辨識文字 – 完整 Python OCR 教學
 
 是否曾經需要 **從圖像辨識文字**，卻不知從何下手？也許你手上有掃描的表格、收據或螢幕截圖，只想取得特定框格內的文字。好消息是，只要幾行 Python 程式碼，就能載入圖像、聚焦單一區域，並抽取所需的文字——不必手動複製。
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - 當需要更高可靠性與規模時，改用雲端 OCR 服務（Google Vision、Azure Computer Vision）。
 
 試著調整矩形座標以符合自己的表單，讓自動化為你工作。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

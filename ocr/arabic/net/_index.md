@@ -54,10 +54,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص من الصور باستخدام Aspose.OCR لـ .NET
 
 ## مقدمة
@@ -172,10 +168,3 @@ Aspose.OCR لـ .NET هي مكتبة .NET تقوم باستخراج النص ا�
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/)
 - [استخراج صور النص – إعدادات OCR](/ocr/net/ocr-settings/)
 - [معالجة مسبقة لصورة OCR باستخدام مرشحات Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

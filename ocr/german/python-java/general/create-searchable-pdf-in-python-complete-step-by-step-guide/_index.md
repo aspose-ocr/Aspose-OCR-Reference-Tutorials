@@ -47,10 +47,6 @@ title: Durchsuchbare PDFs in Python erstellen – Vollständige Schritt‑für�
 url: /de/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle durchsuchbare PDFs in Python – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Hast du schon einmal **durchsuchbare PDFs** aus einem gescannten Beleg erstellen wollen, wusstest aber nicht, wo du anfangen sollst? Du bist nicht allein – vielen Entwicklern stößt man an dieselbe Hürde, wenn sie versuchen, ein Bild von Text in ein PDF zu verwandeln, das man tatsächlich durchsuchen kann.  
@@ -283,14 +279,8 @@ Hast du eine eigene Variante, die du teilen möchtest? Hinterlasse einen Komment
 
 ## Was solltest du als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit du weitere API‑Funktionen meistern und alternative Implementierungsansätze in deinen eigenen Projekten erkunden kannst.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hur man ställer in språk för OCR och extraherar handskriven text – K
 url: /sv/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du ställer in språk för OCR och extraherar handskriven text – Komplett guide
 
 Har du någonsin undrat **hur du ställer in språk** på din OCR‑motor så att den faktiskt förstår tecknen du behöver? Kanske har du ett foto av en inköpslista, ett mötesanteckning eller ett skissartat diagram och du bara inte kan få ut texten. Den goda nyheten? Du behöver ingen doktorsexamen i datorseende—bara några rader Python och rätt flaggor.
@@ -219,8 +215,3 @@ Vi har gått igenom **hur du ställer in språk** på en OCR‑motor, slagit på
 Nästa steg är att experimentera med olika språkpaket, batch‑processa en mapp med bilder eller integrera logiken i en webbtjänst som returnerar JSON‑resultat. Grundprinciperna förblir desamma, och flexibiliteten i `ocr`‑biblioteket gör att du kan anpassa dig till nästan alla användningsfall.
 
 Har du frågor om edge cases, prestanda eller hur du utökar skriptet till andra språk? Lämna en kommentar eller kontakta mig på GitHub – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

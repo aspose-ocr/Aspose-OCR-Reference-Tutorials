@@ -57,10 +57,6 @@ title: Hogyan listázhatjuk a helyi AI modelleket és kezelhetjük a modell gyor
 url: /hu/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan listázhatók a helyi AI modellek és kezelhető a modell gyorsítótár
 
 Ha **listázni szeretnél helyi AI modelleket**, ez az útmutató megbízható módot mutat a gyorsítótár ellenőrzésére, a modelleket tároló mappa megtalálására, és arra, hogy megerősítsd, az AI motor készen áll a futtatásra. Akár egy fejlesztői környezet hibakereséséről van szó, akár egy olyan eszközt építesz, amely jelzi a modell elérhetőségét, az alábbi lépések mindent lefednek, amire szükséged lehet.
@@ -281,8 +277,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /es/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Análisis de Diseño OCR – Obtener Rectángulos de Líneas a partir de Imágenes
 
 ## Introducción
@@ -150,10 +146,3 @@ R: La biblioteca funciona con .NET Framework 4.5+, .NET Core 3.1+ y .NET 5/6.
 **Última actualización:** 2026-02-22  
 **Probado con:** Aspose.OCR 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

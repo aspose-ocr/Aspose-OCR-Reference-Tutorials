@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t Pythonban – Lépésről lépésre útmutató
 url: /hu/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t Pythonban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt **OCR végrehajtására** egy olyan képernyőképen, amely latin és cirill karaktereket egyaránt tartalmaz? Nem vagy egyedül. Sok projektben – legyen szó számlák digitalizálásáról, többnyelvű dokumentumok indexeléséről vagy kereshető archívum építéséről – **hogyan végezzünk OCR-t** gyorsan a legfontosabb kérdéssé válik.
@@ -227,8 +223,3 @@ Mi a következő? Próbálj ki a következőket:
 - Az OCR lépés integrálása egy Flask API-ba, hogy más szolgáltatások is hívhassák.
 
 Ha bármilyen furcsaságba ütközöl, a legtöbb OCR könyvtár körüli közösség aktív – keress rá a „ocr library language pack installation” kifejezésre, vagy hagyj megjegyzést alább. Boldog kódolást, és élvezd a képek kereshető szöveggé alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

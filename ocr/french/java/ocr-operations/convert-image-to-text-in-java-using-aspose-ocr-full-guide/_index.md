@@ -31,10 +31,6 @@ title: Convertir une image en texte en Java avec Aspose OCR – Guide complet
 url: /fr/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une image en texte en Java avec Aspose OCR – Guide complet
 
 Vous vous êtes déjà demandé comment **convertir une image en texte** sans vous battre avec des astuces de traitement d'image de bas niveau ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent extraire du texte à partir de fichiers numérisés ou de gros documents TIFF, surtout lorsque la source provient d'un flux plutôt que d'un simple chemin de fichier.  
@@ -230,8 +226,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment extraire du texte d'un tiff avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Convertir une image en texte en Java en utilisant Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

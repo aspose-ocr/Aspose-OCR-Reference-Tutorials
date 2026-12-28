@@ -54,10 +54,6 @@ title: Extract Text from Image in Java using Aspose OCR API – Get Text from OC
 url: /java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in Java – Get Text from OCR
 
 Ever needed to **extract text from image** but weren’t sure which Java library to pick? You’re not alone. Whether you’re digitizing receipts, pulling serial numbers from product photos, or just playing with a fun side project, turning a picture into editable text is a common hurdle.
@@ -291,12 +287,6 @@ We’ve walked through everything you need to **extract text from image** using 
 
 ## Related Tutorials
 
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial]({{< relref "ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial" >}})
-- [How to OCR Image Text with Language Using Aspose.OCR]({{< relref "ocr/english/java/ocr-operations/perform-ocr-language-selection" >}})
-- [Convert Image to Text in Java using Aspose.OCR BufferedImage]({{< relref "ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](../../ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
+- [How to OCR Image Text with Language Using Aspose.OCR](../../ocr-operations/perform-ocr-language-selection/)
+- [Convert Image to Text in Java using Aspose.OCR BufferedImage](../../advanced-ocr-techniques/perform-ocr-buffered-image/)

@@ -72,10 +72,6 @@ title: Cách thực hiện OCR với Aspose OCR trong Java – Hướng dẫn t�
 url: /vi/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR với Aspose OCR trong Java – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bức ảnh vừa chụp bằng điện thoại của mình chưa? Có thể bạn cần trích xuất các câu tiếng Hindi từ một biên lai đã quét hoặc số hoá một ghi chú viết tay. Tin tốt là bạn không cần phải viết một mạng nơ-ron từ đầu. Với Aspose OCR cho Java, bạn có thể **trích xuất văn bản từ hình ảnh** chỉ trong vài dòng mã.
@@ -278,8 +274,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL sử dụng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [nhận dạng văn bản hình ảnh với Aspose OCR – Tutorial OCR Java Đầy Đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

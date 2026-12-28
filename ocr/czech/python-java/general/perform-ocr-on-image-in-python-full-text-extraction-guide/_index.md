@@ -65,8 +65,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: Proveďte OCR na obrázku v Pythonu – Kompletní průvodce extrakcí textu
 url: /cs/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Proveďte OCR na obrázku v Pythonu – Kompletní průvodce extrakcí textu
 
@@ -297,8 +293,3 @@ A: Zvažte přidání filtru pro zaostření před voláním `engine.recognize`.
 
 **Q: Podporuje skript dávkové zpracování?**  
 A: Ano. Zabalte `perform_ocr` do smyčky přes seznam cest k souborům,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

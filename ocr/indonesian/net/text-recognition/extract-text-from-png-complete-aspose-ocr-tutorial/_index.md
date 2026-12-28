@@ -23,10 +23,6 @@ title: Ekstrak Teks dari PNG – Tutorial OCR Aspose Lengkap
 url: /id/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PNG – Tutorial Lengkap Aspose OCR
 
 Pernah perlu **mengekstrak teks dari file PNG** tetapi hasilnya penuh dengan karakter tak terbaca? Anda tidak sendirian. Dalam banyak proyek dunia nyata – faktur, kwitansi, atau formulir yang dipindai – kualitas output OCR dapat menentukan keberhasilan atau kegagalan alur otomatisasi.  
@@ -217,8 +213,3 @@ Siap untuk langkah selanjutnya? Coba ganti PNG dengan kwitansi yang dipindai, ta
 Selamat coding, semoga OCR Anda selalu tepat! 
 
 ![Ekstrak teks dari contoh png](/images/extract-text-from-png.png "ekstrak teks dari png – demo Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

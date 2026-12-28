@@ -22,10 +22,6 @@ title: Xử lý ghi chú viết tay bằng Python – Hướng dẫn OCR viết 
 url: /vi/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý Ghi chú viết tay với Python – Hướng dẫn OCR viết tay
 
 Nếu bạn cần **xử lý ghi chú viết tay** trong Python, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Cho dù các ghi chú nằm trên biên lai đã quét, ảnh bảng trắng trong lớp học, hay một bức ảnh nhanh của danh sách việc cần làm, bạn sẽ học **cách trích xuất văn bản** từ những hình ảnh đó mà không gặp khó khăn.
@@ -199,8 +195,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑tới‑cu�
 Từ đây, hãy thử nghiệm các kỹ thuật tiền xử lý hình ảnh khác nhau, tăng ngưỡng độ tin cậy, hoặc mở rộng giải pháp để xử lý hàng trăm ghi chú theo lô. Không có giới hạn, và đoạn mã bạn vừa học là bệ phóng của bạn.
 
 *Chúc lập trình vui vẻ, và hy vọng các ghi chú viết tay của bạn cuối cùng sẽ trở thành văn bản có thể tìm kiếm!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

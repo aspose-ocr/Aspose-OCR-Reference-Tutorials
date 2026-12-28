@@ -48,10 +48,6 @@ title: Modellkönyvtár beállítása az AsposeAI-ban – Teljes útmutató
 url: /hu/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modellkönyvtár beállítása az AsposeAI‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **állítsd be a modellkönyvtárat** az AsposeAI‑ban anélkül, hogy kézzel keresgélnél fájlok után? Nem vagy egyedül. Ha engedélyezed az automatikus letöltéseket, a könyvtár a legújabb modelleket futás közben tudja letölteni, de még mindig szükséged van egy rendezett helyre, ahol tárolhatók. Ebben az útmutatóban végigvezetünk az AsposeAI konfigurálásán, hogy **automatikusan letöltse a modelleket** és **a kívánt helyen gyorsítótárazza** őket.
@@ -255,8 +251,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

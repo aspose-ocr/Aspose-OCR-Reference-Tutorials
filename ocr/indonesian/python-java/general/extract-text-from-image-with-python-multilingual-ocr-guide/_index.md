@@ -24,10 +24,6 @@ title: Ekstrak teks dari gambar dengan Python – Panduan OCR Multibahasa
 url: /id/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ekstrak teks dari gambar dengan Python – Panduan OCR Multibahasa
 
 Pernahkah Anda perlu **mengekstrak teks dari gambar** tetapi tidak yakin pustaka mana yang dapat menangani halaman dengan bahasa campuran? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—seperti pemrosesan faktur, pemantauan media sosial, atau pengarsipan dokumen multibahasa—Anda akan menemukan gambar yang berisi karakter Latin dan Cyrillic.  
@@ -221,8 +217,3 @@ Selamat coding, semoga pipeline OCR Anda selalu akurat!
 ---  
 
 ![Tangkapan layar teks multibahasa yang diekstrak – contoh ekstrak teks dari gambar](image-placeholder.png "contoh ekstrak teks dari gambar")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

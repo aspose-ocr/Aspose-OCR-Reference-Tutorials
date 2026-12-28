@@ -70,10 +70,6 @@ title: วิธี OCR รูปภาพเป็นข้อความใ�
 url: /th/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปภาพเป็นข้อความใน Java กับโน้ตมือเขียน
 
 เคยสงสัย **how to OCR image to text** เมื่อแหล่งที่มาคือรายการของชำที่เขียนเป็นลายมือหรือสเก็ตช์บันทึกการประชุม? คุณไม่ได้เป็นคนเดียว ในหลายแอปจริง ๆ นักพัฒนาต้องอ่านโน้ตมือเขียนและแปลงเป็นข้อความที่ค้นหาได้—ไม่ต้องพิมพ์ใหม่ด้วยตนเอง  
@@ -313,10 +309,3 @@ A: ห่อขั้นตอน OCR ไว้ในลูป `for (File file :
 - [วิธี OCR รูปภาพใน Java โน้ตลายมือพร้อมการตรวจสอบการสะกด](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [เตรียมภาพ OCR ใน Java เพื่อเพิ่มความแม่นยำและสกัดข้อความ](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [สกัดข้อความจากภาพด้วย Aspose OCR Java คู่มือสั้น](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

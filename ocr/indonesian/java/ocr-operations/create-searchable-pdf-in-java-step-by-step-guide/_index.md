@@ -49,10 +49,6 @@ title: Cara menggunakan contoh aspose ocr java untuk membuat PDF yang dapat dica
 url: /id/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan contoh aspose ocr java untuk membuat PDF yang dapat dicari
 
 Pernah bertanya-tanya bagaimana cara **membuat PDF yang dapat dicari** dari sekumpulan gambar yang dipindai? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika mereka membutuhkan dokumen yang dapat dicari teks untuk pengarsipan atau kepatuhan. Kabar baiknya, dengan beberapa baris Java dan Aspose OCR Anda dapat mengubah PDF yang dipindai menjadi PDF yang sepenuhnya dapat dicari dalam hitungan detik. Tutorial ini menunjukkan **contoh aspose ocr java** yang memandu Anda melalui pengaturan, penyesuaian DPI dan bahasa, serta pemanggilan konversi akhir.
@@ -239,10 +235,3 @@ A: Alat lain ada, tetapi Aspose OCR menawarkan API Java paling lengkap dengan 
 - [Cara OCR Dokumen PDF dengan Aspose.OCR untuk Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Dapatkan Teks OCR di Java Contoh Lengkap Aspose OCR](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Buat PDF yang Dapat Dicari dari Gambar dengan Tutorial OCR Java](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

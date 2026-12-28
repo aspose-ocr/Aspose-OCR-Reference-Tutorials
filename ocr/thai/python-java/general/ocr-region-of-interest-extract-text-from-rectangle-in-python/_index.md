@@ -41,10 +41,6 @@ title: OCR พื้นที่สนใจ – ดึงข้อความ�
 url: /th/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – ดึงข้อความจากสี่เหลี่ยมใน Python
 
 เคยสงสัยไหมว่า **ocr region of interest** ส่วนใดส่วนหนึ่งของใบแจ้งหนี้ที่สแกนแล้วโดยไม่ต้องส่งทั้งหน้าเข้าไปในเอนจิน? คุณไม่ได้เป็นคนแรกที่มองใบเสร็จที่เบลอแล้วคิดว่า “จะดึงจำนวนเงินที่อยู่ตรงมุมขวาล่างได้อย่างไร?” ข่าวดีคือคุณสามารถบอกไลบรารี OCR ว่าจะมองที่ไหนได้อย่างชัดเจน ทำให้ความเร็วและความแม่นยำเพิ่มขึ้นอย่างมาก
@@ -225,14 +221,8 @@ Amount: 1,245.67
 
 ![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 - [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [ดึงข้อความจากรูปภาพด้วย Java และ Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

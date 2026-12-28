@@ -46,10 +46,6 @@ title: Kép konvertálása ePub formátumba C#-ban – Teljes lépésről‑lép
 url: /hu/net/text-recognition/convert-image-to-epub-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép ePub‑ra konvertálása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **képet ePub‑ra konvertálni**-ra, de nem tudtad, melyik könyvtár teszi ezt meg anélkül, hogy ezer soros útmutatót kellene követned? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor egy beolvasott oldalt szép formázott ePub‑ra szeretne átalakítani, különösen ha a forrás csak egy PNG vagy JPEG.  
@@ -307,14 +303,8 @@ Boldog kódolást, és legyenek az ePub konverzióid gyorsak és hibátlanok!
 
 ![Diagram a képfájl → OCR motor → ePub kimenet folyamatáról (alt text: kép ePub konvertálási munkafolyamat)](https://example.com/convert-image-to-epub-diagram.png)
 
-
 ## Mit érdemes még megtanulni?
 
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szöveg kinyerése képből Aspose.OCR .NET segítségével](/ocr/english/net/image-and-drawing-recognition/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR for .NET‑tel](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

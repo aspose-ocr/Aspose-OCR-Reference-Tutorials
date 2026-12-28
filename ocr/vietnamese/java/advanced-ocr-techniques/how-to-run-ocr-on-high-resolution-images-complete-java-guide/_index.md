@@ -22,10 +22,6 @@ title: Cách chạy OCR trên hình ảnh độ phân giải cao – Hướng d�
 url: /vi/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trên hình ảnh độ phân giải cao – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một tài liệu quét khổng lồ mà không làm ứng dụng của bạn bị treo không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, đầu vào là một tệp TIFF đa megabyte cần được xử lý nhanh, và cách tiếp cận đơn luồng thông thường sẽ không đủ.  
@@ -211,8 +207,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử:
 - **Tinh chỉnh** ngưỡng tin cậy của engine để lọc các nhận dạng chất lượng thấp.
 
 Nếu bạn có câu hỏi về **nhận dạng văn bản từ TIFF** hoặc muốn chia sẻ các mẹo tối ưu hiệu năng của mình, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

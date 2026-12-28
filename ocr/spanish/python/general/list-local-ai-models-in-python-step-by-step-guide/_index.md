@@ -37,10 +37,6 @@ title: Lista de modelos de IA locales en Python – guía paso a paso
 url: /es/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listar modelos de IA locales en Python – guía paso a paso
 
 Si necesitas **listar modelos de IA locales** en una máquina de desarrollo, este tutorial te muestra exactamente cómo hacerlo. Verás cómo verificar que el modelo de IA ha sido inicializado, activar una descarga automática cuando el modelo falta, y finalmente mostrar el directorio que almacena los modelos.
@@ -251,8 +247,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [listar modelos de aprendizaje automático con Python – Guía rápida](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

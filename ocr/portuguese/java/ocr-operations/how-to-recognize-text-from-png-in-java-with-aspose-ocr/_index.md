@@ -34,10 +34,6 @@ title: Como reconhecer texto de PNG em Java com Aspose OCR
 url: /pt/java/ocr-operations/how-to-recognize-text-from-png-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como reconhecer texto de PNG em Java com Aspose OCR
 
 Se você precisa **reconhecer texto de arquivos PNG** em uma aplicação Java, este tutorial mostra uma solução completa, pronta‑para‑executar. Ao final do guia você será capaz de **extrair texto de imagem**, converter uma imagem escaneada em texto e **carregar imagem para OCR** usando a biblioteca Aspose OCR.
@@ -188,17 +184,10 @@ Essas extensões se baseiam nos mesmos conceitos centrais abordados neste guia.
 
 *Você aprendeu como carregar uma imagem para OCR, converter uma imagem escaneada em texto e ler texto de imagem Java usando Aspose OCR. Aplique o padrão a outros formatos de imagem, idiomas e cenários de implantação para desbloquear poderosas capacidades de automação de documentos.*
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Extract text from image java using Aspose OCR – guide](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,12 +67,6 @@ url: /hu/java/advanced-ocr-techniques/recognize-lines/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java példa – Sorok felismerése képeken
 
 ## Bevezetés
@@ -210,10 +204,3 @@ A: Igen. Töltse le az ingyenes próbaverziót az Aspose weboldaláról [here]
 - [Képről szöveg kinyerése Java-val Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Képek szövegének kinyerése Aspose.OCR használatával – Engedélyezett karakterek](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Kép szöveggé konvertálása Java-ban Aspose.OCR BufferedImage használatával](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

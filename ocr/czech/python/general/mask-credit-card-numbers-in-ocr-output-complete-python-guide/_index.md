@@ -26,10 +26,6 @@ title: Maskování čísel kreditních karet v OCR výstupu – Kompletní prův
 url: /cs/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maskování čísel kreditních karet – Kompletní průvodce v Pythonu
 
 Už jste někdy potřebovali **maskovat čísla kreditních karet** v textu, který pochází přímo z OCR enginu? Nejste v tom sami. V regulovaných odvětvích může odhalení úplného PAN (Primary Account Number) přivést problémy s auditorem PCI compliance. Dobrá zpráva? S několika řádky Pythonu a post‑processing hookem AsposeAI můžete automaticky skrýt prostředních osm číslic a zůstat na bezpečné straně.
@@ -262,11 +258,4 @@ Jste připraveni na další krok? Zkuste propojit tuto masku s rutinou **vklád�
 
 Máte otázky ohledně okrajových případů, výkonu nebo toho, jak přizpůsobit kód pro jinou OCR knihovnu? Zanechte komentář níže a pojďme konverzaci posunout dál. Šťastné kódování a zůstaňte v bezpečí!  
 
-
-
 ![Diagram ilustrující, jak maskování čísel kreditních karet funguje v OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram post‑processing maskování v OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

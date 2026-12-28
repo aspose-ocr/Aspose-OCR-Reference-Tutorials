@@ -26,16 +26,6 @@ title: Hogyan javítsuk ki az OCR hibákat – Szöveg kinyerése képből az As
 url: /hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk ki az OCR hibákat – Szöveg kinyerése képből az Aspose OCR-rel – Lépésről‑lépésre útmutató
 
 Ha valaha is **szöveget kellett kinyerned képből** egy Python projektben, és a rendetlen OCR‑kimenettel küzdöttél, jó helyen vagy. Sok automatizálási szituációban – számlafeldolgozás, nyugtavizsgálat vagy történelmi dokumentumok digitalizálása – az első kihívás, hogy a képet tiszta, kereshető szöveggé alakítsuk. Ez a bemutató megmutatja, **hogyan javítsuk ki az OCR hibákat** az Aspose AI‑alapú helyesírás-ellenőrző segítségével, miközben lefedi a **kép betöltése OCR‑hez** alapvető lépéseit is, hogy megbízható eredményeket kapj.
@@ -209,11 +199,6 @@ A: Igen. Használd az `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Su
 ---
 
 ![Képből szöveg kinyerése példa](extract_text_image.png "Képből szöveg kinyerése az Aspose OCR-rel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

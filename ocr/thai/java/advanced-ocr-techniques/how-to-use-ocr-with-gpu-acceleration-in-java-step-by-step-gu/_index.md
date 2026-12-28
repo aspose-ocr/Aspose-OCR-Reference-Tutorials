@@ -52,10 +52,6 @@ title: วิธีจดจำภาพข้อความด้วย OCR �
 url: /th/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจดจำข้อความจากภาพด้วย OCR และ GPU ใน Java
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อดึงข้อความออกจากรูปภาพโดยไม่ต้องเขียนโค้ดเป็นล้านบรรทัดหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—การสแกนใบแจ้งหนี้, การประมวลผลใบเสร็จ, หรือเพียงแค่แปลงเอกสารเก่าเป็นดิจิทัล—นักพัฒนาต้องการวิธีที่เชื่อถือได้ในการ **จดจำข้อความจากภาพ** โดยเฉพาะไฟล์ PNG ที่มักมีกราฟิกที่คมชัดและความละเอียดสูง.  
@@ -249,11 +245,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [เตรียมภาพล่วงหน้า OCR ใน Java เพื่อเพิ่มความแม่นยำและสกัดข้อความ](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

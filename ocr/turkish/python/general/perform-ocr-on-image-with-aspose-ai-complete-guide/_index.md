@@ -46,10 +46,6 @@ title: Aspose AI ile Görüntüde OCR Yapma – Tam Rehber
 url: /tr/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI ile Görüntüde OCR Yapma – Tam Kılavuz
 
 Hiç **perform OCR on image** dosyalarını ağır kütüphanelerle uğraşmadan nasıl yapabileceğinizi merak ettiniz mi? Birçok gerçek dünyadaki uygulamada sadece taranmış bir faturadan ya da makbuzdan metni çıkarmanız ve ardından belki bir yazım denetleyicisiyle temizlemeniz yeterlidir. İyi haber, Aspose AI bunu çocuk oyuncağı haline getiriyor ve ayrıca **extract plain text from image** tek bir okunabilir betikte yapabilirsiniz.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR'yi Görüntü Tanıma'da JSON Sonucu İçin Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

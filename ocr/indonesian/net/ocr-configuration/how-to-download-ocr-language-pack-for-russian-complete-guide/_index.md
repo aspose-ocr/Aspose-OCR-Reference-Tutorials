@@ -25,10 +25,6 @@ title: Cara Mengunduh Paket Bahasa OCR untuk Bahasa Rusia – Panduan Lengkap
 url: /id/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengunduh Paket Bahasa OCR untuk Rusia – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengunduh OCR** data bahasa sehingga aplikasi Anda dapat membaca teks Cyrillic? Anda bukan satu-satunya. Dalam banyak proyek, rintangan pertama adalah mendapatkan paket bahasa yang tepat, terutama ketika Anda perlu **mengenali karakter Rusia** tanpa koneksi internet setiap kali.  
@@ -187,8 +183,3 @@ Jika Anda penasaran tentang strategi **mengunduh paket bahasa** untuk penyebaran
 ---
 
 *Selamat coding! Jika Anda mengalami kendala saat mencoba **mengunduh paket bahasa OCR** atau membutuhkan bantuan dengan gambar tertentu, tinggalkan komentar di bawah. Saya akan membalas Anda lebih cepat daripada jaringan saraf dapat menginferensikan label.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

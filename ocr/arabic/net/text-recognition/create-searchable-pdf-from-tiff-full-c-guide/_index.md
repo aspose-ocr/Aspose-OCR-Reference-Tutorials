@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من TIFF – دليل C# ال�
 url: /ar/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من TIFF – دليل C# كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من ملف TIFF ممسوح ضوئياً لكن لم تكن تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى مستند PDF/A‑2b يمكن فهرسته بواسطة محركات البحث. في هذا الدرس سنستعرض الشيفرة الدقيقة التي تحتاجها، نشرح لماذا كل سطر مهم، ونظهر لك كيفية **تحويل tiff إلى pdf** دون فقدان أي نص.
@@ -222,8 +218,3 @@ namespace SearchablePdfDemo
 ما الخطوة التالية؟ جرّب معالجة دفعة من الفواتير، جرب إعدادات لغات مختلفة، أو دمج هذا سير العمل مع نظام إدارة مستندات. السماء هي الحد عندما تعرف كيف **إنشاء pdf قابل للبحث** على نطاق واسع.
 
 إذا واجهت أي صعوبات أو لديك أفكار لتحسينات، لا تتردد بترك تعليق. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

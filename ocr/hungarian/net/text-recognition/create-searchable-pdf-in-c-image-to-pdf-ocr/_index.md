@@ -23,10 +23,6 @@ title: Kereshető PDF létrehozása C#-ban – Kép PDF OCR
 url: /hu/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ban – Kép PDF‑re OCR
 
 Valaha szükséged volt **kereshető PDF létrehozása** egy beolvasott dokumentumból, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok irodai munkafolyamatban a kereshető PDF a halott fájl és a kereshető archívum közötti különbség.  
@@ -239,8 +235,3 @@ Ha készen állsz a továbblépésre, próbáld ki:
 
 * **Convert TIFF to PDF** nem kereshető archívumokhoz (csak hagyd ki az OCR lépést).  
 * Kísérletezz a **image to searchable pdf**‑vel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

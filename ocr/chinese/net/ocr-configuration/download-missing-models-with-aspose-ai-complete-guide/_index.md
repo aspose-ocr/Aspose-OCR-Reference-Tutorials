@@ -32,10 +32,6 @@ title: 使用 Aspose AI 下载缺失模型——完整指南
 url: /zh/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 下载缺失模型的 Aspose AI – 完整指南
 
 如果您需要 **下载缺失模型** 用于 Aspose AI，本教程将精准演示如何在 C# 中启用自动模型获取并附加后处理器。您将看到 SDK 如何自动下载 AI 模型、配置拼写检查处理器，并对任意文本进行处理。
@@ -253,7 +249,6 @@ class Program
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
@@ -261,8 +256,3 @@ class Program
 - [OCR 后处理 – 获取字符候选](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 进行 .NET OCR 计算](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

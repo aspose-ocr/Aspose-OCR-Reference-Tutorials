@@ -28,10 +28,6 @@ title: 在 Java 中使用 Aspose OCR + GPU 识别文本图像
 url: /zh/java/advanced-ocr-techniques/recognize-text-image-in-java-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose OCR + GPU 识别文本图像
 
 有没有想过如何在 Java 应用程序中识别文本图像而不让 CPU 负荷过重？你并不孤单——开发者们一直在追求更快、更可靠的 OCR 流程。在本教程中，我们将演示一个完整的 GPU 加速解决方案，让你能够快速从 JPG 图片中提取文本。
@@ -184,8 +180,3 @@ public class GpuOcrExample {
 - [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR 检测区域模式从图像提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

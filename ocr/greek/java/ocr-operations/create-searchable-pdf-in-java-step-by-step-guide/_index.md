@@ -51,10 +51,6 @@ title: Πώς να χρησιμοποιήσετε το παράδειγμα aspo
 url: /el/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το παράδειγμα aspose ocr java για τη δημιουργία αναζητήσιμου PDF
 
 Έχετε αναρωτηθεί ποτέ πώς να **create searchable pdf** αρχεία από μια στοίβα σαρωμένων εικόνων; Δεν είστε μόνοι — πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν χρειάζονται έγγραφα με δυνατότητα αναζήτησης κειμένου για αρχειοθέτηση ή συμμόρφωση. Τα καλά νέα είναι ότι με λίγες γραμμές Java και Aspose OCR μπορείτε να μετατρέψετε οποιοδήποτε σαρωμένο PDF σε πλήρως αναζητήσιμο PDF σε δευτερόλεπτα. Αυτό το tutorial δείχνει ένα **aspose ocr java example** που σας καθοδηγεί μέσω της ρύθμισης, του DPI και της ρύθμισης γλώσσας, και της τελικής κλήσης μετατροπής.
@@ -241,10 +237,3 @@ A: Υπάρχουν άλλα εργαλεία, αλλά το Aspose OCR προ
 - [Πώς να κάνετε OCR σε έγγραφα PDF με Aspose.OCR για Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Λάβετε κείμενο OCR σε Java – Πλήρες παράδειγμα Aspose OCR](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Δημιουργία αναζητήσιμου PDF από εικόνα με OCR Java Tutorial](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

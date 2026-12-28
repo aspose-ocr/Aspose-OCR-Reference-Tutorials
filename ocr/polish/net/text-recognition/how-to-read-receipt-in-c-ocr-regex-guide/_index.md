@@ -24,10 +24,6 @@ title: Jak odczytać paragon w C# – przewodnik OCR + Regex
 url: /pl/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać paragon w C# – przewodnik OCR + Regex
 
 Zastanawiałeś się kiedyś **jak odczytać paragon** ze zdjęcia bez ręcznego przepisywania każdej linii? W wielu aplikacjach dla małych firm trzeba wyciągnąć kwotę całkowitą z fotografii paragonu, a robienie tego ręcznie podważa sens automatyzacji. Dobra wiadomość? Z Aspose OCR możesz pozwolić silnikowi wykonać ciężką pracę, a prosty wyrażenie regularne znajdzie sumę. W tym samouczku przeprowadzimy **process receipt with OCR**, wyodrębnimy kwotę przy użyciu regex i uzyskamy gotową do użycia wartość całkowitą.
@@ -307,8 +303,3 @@ Omówiliśmy **jak odczytać paragon** w C# przy użyciu Aspose OCR, a następ
 Gotowy na kolejny krok? Spróbuj rozszerzyć rozwiązanie o pobieranie poszczególnych pozycji, automatyczne obliczanie podatku lub integrację z API do śledzenia wydatków. A jeśli napotkasz paragon, który łamie wzorzec, pamiętaj, że podejście **regex find total** to tylko punkt wyjścia — zawsze możesz dostosować wzorzec do specyfiki swojego regionu.
 
 Powodzenia w kodowaniu i niech przetwarzanie paragonów będzie szybkie, dokładne i w pełni zautomatyzowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

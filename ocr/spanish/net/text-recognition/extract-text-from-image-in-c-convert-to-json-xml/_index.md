@@ -25,10 +25,6 @@ title: Extraer texto de una imagen en C# – Convertir a JSON y XML
 url: /es/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen en C# – Convertir a JSON y XML
 
 ¿Alguna vez necesitaste **extraer texto de una imagen** en un proyecto .NET pero te quedaste atascado en el “¿cómo obtengo realmente los datos?” No estás solo. En muchas aplicaciones del mundo real—piensa en procesamiento de facturas, escaneo de recibos o verificación de credenciales—obtener los caracteres crudos de una foto es el primer paso crucial.  
@@ -292,8 +288,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Tenga en cuenta que los conjuntos de idiomas más amplios pueden
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

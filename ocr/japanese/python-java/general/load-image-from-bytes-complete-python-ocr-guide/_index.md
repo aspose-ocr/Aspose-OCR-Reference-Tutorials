@@ -20,10 +20,6 @@ title: バイトデータから画像を読み込む – 完全なPython OCRガ�
 url: /ja/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バイトから画像をロード – 完全な Python OCR ガイド
 
 Python で **load image from bytes** が必要だったことはありますか？でもテキストの取得方法が分からずに困ったことはありませんか。実際のプロジェクトでは、API のレスポンスやメッセージキュー、データベースの BLOB など、画像が生のバイトストリームとして渡されることが多く、次のステップは通常 **extract text from image** です。  
@@ -208,8 +204,3 @@ Feel free to tweak the code, add logging, or integrate it into a Flask API—the
 --- 
 
 *Happy coding, and may your bytes always turn into readable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

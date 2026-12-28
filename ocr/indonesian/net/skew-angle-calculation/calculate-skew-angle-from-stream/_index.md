@@ -63,10 +63,6 @@ url: /id/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Sudut Skew dari Stream di C# – Tutorial Pengenalan Gambar
 
 ## Pendahuluan
@@ -189,11 +185,3 @@ Jelajahi lebih banyak kemampuan Aspose.OCR dengan memeriksa [dokumentasi](https:
 - [Hitung Sudut Skew untuk Praproses Gambar OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cara Menggunakan OCR – Hitung Sudut Skew dari URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Cara Menggunakan AspOCR: Praproses Filter OCR Gambar untuk .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

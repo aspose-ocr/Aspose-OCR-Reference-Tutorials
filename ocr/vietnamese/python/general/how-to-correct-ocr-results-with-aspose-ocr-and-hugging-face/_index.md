@@ -25,10 +25,6 @@ title: Cách sửa kết quả OCR bằng Aspose OCR và Hugging Face – Hướ
 url: /vi/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sửa Kết Quả OCR với Aspose OCR và Hugging Face – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách sửa OCR** khi kết quả vẫn giống như một mớ chữ sau lần chạy đầu tiên chưa? Bạn không phải là người duy nhất. Các ghi chú viết tay, ảnh quét độ tương phản thấp hoặc ảnh chụp bằng điện thoại giá rẻ thường khiến công cụ OCR phải đoán mò, và kết quả thô có thể đầy các lỗi chính tả. Trong tutorial này, chúng ta sẽ đi qua một giải pháp hoàn chỉnh **chạy OCR trên một hình ảnh**, sử dụng Aspose OCR để trích xuất văn bản thô, và sau đó tận dụng một **mô hình Hugging Face** để làm sạch lỗi chính tả và ngữ pháp – thực chất trả lời câu hỏi “cách sửa OCR”.
@@ -254,8 +250,3 @@ Trong hướng dẫn này, chúng ta đã minh họa **cách sửa OCR** bằng 
 Giờ đây, bạn có thể tự tin làm sạch các ghi chú viết tay, biên lai, hoặc bất kỳ bản quét chất lượng thấp nào mà không cần chỉnh sửa thủ công từng dòng. Muốn tiến xa hơn? Hãy thử thay thế mô hình Qwen bằng một biến thể LLaMA lớn hơn, hoặc tích hợp script vào một API Flask để ứng dụng web của bạn có thể sửa OCR ngay lập tức.
 
 Có câu hỏi về việc tải hình ảnh cho OCR, tinh chỉnh prompt, hoặc mở rộng quy mô giải pháp? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

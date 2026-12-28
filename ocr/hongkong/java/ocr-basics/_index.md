@@ -8,10 +8,6 @@ url: /zh-hant/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取文字圖像 – OCR 基礎
 
 ## 簡介
@@ -164,10 +160,3 @@ A: 超過 30 種語言，包括英文、西班牙文、中文、阿拉伯文等�
 **最後更新：** 2025-12-08  
 **測試環境：** Aspose.OCR for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何對圖像進行 OCR – 在 OCR 圖像識別中執行圖像 OCR
 
 ## 介紹
@@ -138,10 +134,3 @@ A: 可以，完整功能的 **free trial** 可於 [free trial](https://releases.
 **最後更新：** 2026-02-22  
 **測試環境：** Aspose.OCR for .NET 24.12（撰寫時最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

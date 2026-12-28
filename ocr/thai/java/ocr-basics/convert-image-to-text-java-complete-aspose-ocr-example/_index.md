@@ -29,10 +29,6 @@ title: แปลงรูปภาพเป็นข้อความด้ว�
 url: /th/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพเป็นข้อความ Java – คู่มือ Aspose OCR อย่างเต็ม
 
 เคยต้องการ **แปลงภาพเป็นข้อความ java** แต่ไม่แน่ใจว่าห้องสมุดใดจะทำงานหนักได้จริงหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องอ่านข้อความจากไฟล์ภาพ java แล้วพบว่าการมี OCR engine ที่แข็งแรงเป็นความแตกต่างระหว่างต้นแบบที่บกพร่องและโซลูชันพร้อมผลิตจริง
@@ -220,8 +216,3 @@ Hello World
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

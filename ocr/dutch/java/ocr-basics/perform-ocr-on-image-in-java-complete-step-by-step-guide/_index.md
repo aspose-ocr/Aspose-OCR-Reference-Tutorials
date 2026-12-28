@@ -51,10 +51,6 @@ title: Voer OCR uit op een afbeelding in Java – Complete stap‑voor‑stap gi
 url: /nl/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding in Java – Complete stapsgewijze gids
 
 Heb je ooit **perform OCR on image** bestanden moeten verwerken maar wist je niet welke Java‑bibliotheek je moest kiezen? Je bent niet de enige. Of je nu een bonscanner bouwt, een documentarchiver, of gewoon nieuwsgierig bent naar het omzetten van afbeeldingen naar doorzoekbare tekst, leren hoe je **perform OCR on image** met Java kunt doen is een handige vaardigheid.
@@ -320,8 +316,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [tekstafbeelding herkennen met Aspose OCR – Volledige Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

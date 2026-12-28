@@ -55,10 +55,6 @@ title: Распознавание текста из изображения с и
 url: /ru/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения с помощью Aspose OCR GPU
 
 Когда‑нибудь задумывались, как **распознать текст с изображения** без написания тысяч строк кода? Вы не одиноки. Будь то сканирование чеков для отчётов о расходах или преобразование рукописных заметок в поисковые PDF, получение чистого простого текста из картинки — распространённая потребность.
@@ -249,17 +245,10 @@ ocrEngine.Settings.Language = OcrLanguage.French;
 
 Счастливого кодинга, и пусть ваш OCR будет всегда точным!
 
-
 ## Что вам стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

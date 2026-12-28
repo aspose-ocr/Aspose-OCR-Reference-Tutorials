@@ -69,10 +69,6 @@ title: JavaでAspose OCRを使用したOCRの実行方法 – ステップバイ
 url: /ja/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose OCRを使用してOCRを実行する方法 – 完全ガイド
 
 スマートフォンで撮った写真に対して **OCR を実行する方法** を考えたことはありますか？ たとえば、スキャンしたレシートからヒンディー語の文を抽出したり、手書きメモをデジタル化したりしたいかもしれません。 良いニュースは、ゼロからニューラルネットワークを作成する必要がないことです。 Aspose OCR for Java を使えば、数行のコードで **画像からテキストを抽出** できます。
@@ -277,8 +273,3 @@ public class OcrDemo {
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java で URL から画像テキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR でテキスト画像を認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

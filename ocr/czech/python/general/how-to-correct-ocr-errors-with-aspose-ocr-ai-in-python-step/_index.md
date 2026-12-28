@@ -23,10 +23,6 @@ title: Jak opravit chyby OCR pomocí Aspose OCR AI v Pythonu – krok za krokem 
 url: /cs/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit chyby OCR pomocí Aspose OCR AI v Pythonu
 
 Chtěli jste někdy vědět **jak opravit OCR** výstup, aniž byste strávili hodiny ruční úpravou? Nejste v tom sami. Z mé zkušenosti většina vývojářů narazí na stejný problém: OCR engine vrací text plný překlepů a následná logika se zastaví.  
@@ -230,8 +226,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

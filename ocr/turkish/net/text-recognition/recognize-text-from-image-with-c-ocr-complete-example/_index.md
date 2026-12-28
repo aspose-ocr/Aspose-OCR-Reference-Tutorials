@@ -54,10 +54,6 @@ title: C# OCR ile görüntüden metin tanıma – Tam Örnek
 url: /tr/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR ile Görselden Metin Tanıma – Tam Örnek
 
 Ever needed to **recognize text from image** but weren’t sure which C# library to pick? You’re not alone—developers keep asking, “How do I turn a photo of a sign into editable text?” The good news is that with just a few lines of code you can get a fully‑working **c# ocr example** up and running.
@@ -290,8 +286,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

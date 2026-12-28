@@ -61,10 +61,6 @@ title: Python में OCR से बाउंडिंग बॉक्स न�
 url: /hi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR से Python में बाउंडिंग बॉक्स कोऑर्डिनेट्स प्राप्त करें – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए इनवॉइस में हर शब्द के **बाउंडिंग बॉक्स कोऑर्डिनेट्स** प्राप्त करने की ज़रूरत पड़ी, लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं। कई ऑटोमेशन प्रोजेक्ट्स में, आपको टेक्स्ट को इमेज पर लोकेट करना पड़ता है ताकि उसे हाइलाइट, रिडैक्ट या डाउनस्ट्रीम एनालिटिक्स में फीड किया जा सके। अच्छी खबर? कुछ ही लाइनों के Python कोड और Aspose.OCR के साथ आप टेक्स्ट **और** उसकी सटीक पोजीशन एक ही पास में निकाल सकते हैं।
@@ -315,17 +311,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

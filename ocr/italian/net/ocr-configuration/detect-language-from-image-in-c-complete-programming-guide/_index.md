@@ -66,10 +66,6 @@ title: Rileva la lingua da un'immagine in C# – Guida completa di programmazion
 url: /it/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rilevare la lingua da un'immagine in C# – Guida completa alla programmazione
 
 Ti sei mai chiesto come **rilevare la lingua da un'immagine** senza inviare il file a un servizio esterno? Non sei l'unico. Molti sviluppatori hanno bisogno di estrarre testo multilingue direttamente da una foto, per poi agire sulla lingua che il motore scopre.  
@@ -308,8 +304,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Tiền xử lý hình ảnh cho OCR – Hướng dẫn đầy đủ Aspos
 url: /vi/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR – Hướng dẫn đầy đủ Aspose C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tiền xử lý hình ảnh cho OCR** sao cho văn bản luôn sạch sẽ? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đấu tranh với các bản scan nhiễu, JPEG độ tương phản thấp và ánh sáng không ổn định. Tin tốt là gì? Với một vài điều chỉnh thông minh, bạn có thể **cải thiện độ chính xác của OCR** một cách đáng kể, và Aspose giúp việc này trở nên dễ dàng.
@@ -219,14 +215,8 @@ Hãy tự do thử nghiệm các giá trị bộ lọc, thử các định dạn
 
 *Chúc lập trình vui! Nếu gặp khó khăn, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng bạn khắc phục.*
 
-
 ## Các Hướng Dẫn Liên Quan
 
 - [Tiền xử lý Image OCR với Aspose.OCR Filters cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Trích xuất Văn bản từ Image – Tối ưu OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

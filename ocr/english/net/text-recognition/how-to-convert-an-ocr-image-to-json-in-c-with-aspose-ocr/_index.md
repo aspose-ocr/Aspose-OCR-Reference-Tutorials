@@ -61,12 +61,6 @@ title: Convert an OCR image to JSON in C# using Aspose.OCR API
 url: /net/text-recognition/how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert an OCR image to JSON in C# with Aspose.OCR
 
 If you need to **ocr image to json** in a .NET application, this guide shows you how to do it with Aspose.OCR. We'll walk through loading an image for OCR, recognizing text from photo, and converting the result to JSON so you can consume the data in APIs or databases.
@@ -279,13 +273,6 @@ Feel free to experiment with different languages, image formats, and output opti
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Recognize text from image in C# – Complete Guide to OCR and JSON]({{< relref "ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso.md" >}})
-- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide]({{< relref "ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid.md" >}})
-- [How to Extract Text from Image Using Aspose.OCR for .NET]({{< relref "ocr/english/net/text-recognition/get-recognition-result.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Recognize text from image in C# – Complete Guide to OCR and JSON](../recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
+- [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](../convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
+- [How to Extract Text from Image Using Aspose.OCR for .NET](../get-recognition-result/)

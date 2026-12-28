@@ -54,10 +54,6 @@ title: Python에서 AsposeAI 인스턴스 만들기 – 간결한 OCR 가이드
 url: /ko/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 AsposeAI 인스턴스 만들기 – 간결한 OCR 가이드
 
 Python에서 **AsposeAI 인스턴스 생성**이 필요하다면, 이 튜토리얼이 정확한 단계들을 안내합니다. 문서 처리 파이프라인을 구축하든 OCR을 실험하든, 기본 설정과 사용자 정의 로깅 콜백을 사용하여 객체를 초기화하는 방법을 확인할 수 있습니다.
@@ -205,8 +201,3 @@ OCR succeeded, detected text length: 42
 - [이미지를 텍스트로 변환: Aspose OCR (Python)으로 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose OCR로 AI 로깅하기 – 커스텀 로거 예제](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Aspose.OCR을 사용하여 언어별 이미지 텍스트 OCR 수행 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

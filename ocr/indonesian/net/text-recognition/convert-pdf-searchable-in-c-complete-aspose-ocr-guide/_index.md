@@ -24,10 +24,6 @@ title: Mengonversi PDF menjadi Dapat Dicari di C# – Panduan Lengkap OCR Aspose
 url: /id/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PDF yang Dapat Dicari di C# – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara **convert PDF searchable** tanpa menghabiskan berjam‑jam menulis loop OCR khusus? Anda bukan satu‑satunya. Banyak pengembang mengalami kebuntuan ketika mereka menerima faktur yang dipindai atau PDF yang berisi gambar dan membutuhkan teks yang dapat dicari. Kabar baiknya? Dengan Aspose OCR Anda dapat melakukannya dalam satu baris kode, dan tutorial ini menunjukkan cara tepatnya.
@@ -247,8 +243,3 @@ Setiap ekstensi ini dibangun di atas kode inti yang baru saja kami bahas, sehing
 ### Conclusion
 
 Anda baru saja belajar cara **convert PDF searchable** menggunakan Aspose OCR di C#. Tutorial ini mencakup semuanya mulai dari inisialisasi mesin, penentuan jalur file, melakukan konversi, mengekstrak teks mentah, menangani dokumen multi‑halaman, hingga memecahkan masalah umum. Dengan pengetahuan ini Anda kini dapat **extract text scanned PDF**, menghasilkan **searchable pdf from image**, dan secara efisien **convert scanned pdf** atau **convert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

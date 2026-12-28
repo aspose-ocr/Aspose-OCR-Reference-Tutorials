@@ -25,10 +25,6 @@ title: Как выпрямить изображение с помощью Aspose
 url: /ru/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения с помощью Aspose OCR – Полное руководство на C#
 
 Как исправить наклон изображения — это распространённая проблема, когда вы пытаетесь извлечь текст из наклонённого фото. Если вам когда‑нибудь приходилось **подготавливать изображение для OCR**, вы оцените чистый, выпрямленный файл, который также **снижает шум** перед тем, как вы **распознаёте текст с изображения**.  
@@ -219,8 +215,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 Мы рассмотрели **how to deskew image** с помощью Aspose OCR, прошли процесс **preprocess image for OCR** со снижением шума и продемонстрировали чистый способ **recognize text from image** в C#. Соединяя `AdaptiveDeskewFilter`, `NoiseReductionFilter` и опциональный `ColorChannelFilter`, вы получаете надёжный конвейер, работающий с большинством реальных фотографий.
 
 Что дальше? Попробуйте заменить фильтр красного канала на
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 배치 OCR 수행 방법 – PNG 파일에서 텍스트를 빠�
 url: /ko/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Batch OCR 수행하기 – PNG 파일에서 텍스트를 빠르게 추출하는 방법
 
 전체 스크린샷 폴더를 각 파일마다 루프를 작성하지 않고 **Batch OCR 수행 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—예를 들어 청구서 디지털화나 스캔된 영수증 보관—에서 텍스트를 추출해야 하는 수십, 때로는 수백 개의 PNG 파일을 다루게 됩니다. 좋은 소식은? Aspose.OCR을 사용하면 **PNG에서 텍스트 추출**을 병렬로 수행할 수 있으며, 전체 과정을 C# 몇 줄만으로 마무리할 수 있습니다.
@@ -240,8 +236,3 @@ Aspose는 다양한 언어를 지원합니다; 필요하면 해당 NuGet 패키�
 다음 단계가 준비되셨나요? 콜백을 교체해 결과를 데이터베이스에 저장하거나 OCR 전에 이미지 전처리(예: 디스큐)를 추가해 보세요. 이 패턴은 잘 확장되므로 어떤 배치 처리 시나리오에도 적용할 수 있습니다.
 
 코딩 즐겁게 하시고, OCR 파이프라인이 빠르고 오류 없이 동작하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

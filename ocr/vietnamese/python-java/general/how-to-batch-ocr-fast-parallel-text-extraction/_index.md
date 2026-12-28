@@ -22,10 +22,6 @@ title: 'Cách thực hiện OCR hàng loạt: trích xuất văn bản nhanh son
 url: /vi/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thực hiện batch ocr: trích xuất văn bản nhanh song song
 
 Bạn đã bao giờ tự hỏi **cách thực hiện batch ocr** khi có hàng chục trang quét, ảnh chụp màn hình và PDF nằm rải rác chưa? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp cùng một rào cản: xử lý từng tệp một cách tuần tự trở thành một nút thắt gây đau đầu.  
@@ -241,8 +237,3 @@ Từ đây bạn có thể:
 * Thay thế thread pool tích hợp bằng `asyncio` nếu thư viện OCR của bạn cung cấp API async.  
 
 Tiếp tục thử nghiệm—thay thế bằng Tesseract, Azure Cognitive Services, hoặc Google Vision, và bạn sẽ thấy cùng một mẫu áp dụng. Chúc bạn OCR vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

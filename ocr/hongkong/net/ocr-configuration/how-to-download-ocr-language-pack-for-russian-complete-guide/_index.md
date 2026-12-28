@@ -22,10 +22,6 @@ title: 如何下載俄語 OCR 語言包 – 完整指南
 url: /zh-hant/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何下載俄文 OCR 語言包 – 完整指南
 
 有沒有想過 **如何下載 OCR** 語言資料，讓你的應用程式能讀取西里爾文字？你並不是唯一有這個疑問的人。在許多專案中，第一道障礙就是取得正確的語言包，尤其當你需要 **辨識俄文** 並且不想每次都依賴網路時。
@@ -184,8 +180,3 @@ class Program
 ---
 
 *快樂寫程式！如果在 **下載 OCR** 語言包的過程中遇到任何問題，或需要針對特定影像的協助，歡迎在下方留言。我會比神經網路推論標籤還快回覆你。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

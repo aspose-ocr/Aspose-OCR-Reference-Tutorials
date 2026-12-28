@@ -22,10 +22,6 @@ title: इमेज से टेक्स्ट निकालें Python �
 url: /hi/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें Python – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **extract text from image python** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी लैटिन और सिरिलिक अक्षरों के मिश्रण को संभाल सकती है? आप अकेले नहीं हैं—डेवलपर्स लगातार मल्टीलिंगुअल स्क्रीनशॉट्स को OCR करने में इस समस्या का सामना करते हैं।  
@@ -216,8 +212,3 @@ Aspose OCR में बिल्ट‑इन डी‑स्क्यूइं�
 ![इमेज से टेक्स्ट निकालें python उदाहरण](/images/extract-text-from-image-python.png "OCR आउटपुट दिखाता स्क्रीनशॉट – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

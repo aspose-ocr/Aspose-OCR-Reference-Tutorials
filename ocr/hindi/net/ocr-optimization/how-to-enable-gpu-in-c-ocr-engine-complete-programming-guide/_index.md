@@ -32,10 +32,6 @@ title: C# OCR इंजन में GPU को कैसे सक्षम क
 url: /hi/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR इंजन में GPU कैसे सक्षम करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है **GPU को कैसे सक्षम करें** जब आप C# में OCR वर्कलोड चला रहे हों? आप अकेले नहीं हैं—डेवलपर्स लगातार धीमी CPU‑केवल प्रोसेसिंग की दीवार से टकराते रहते हैं, विशेष रूप से उच्च‑रिज़ॉल्यूशन स्कैन के साथ।  
@@ -218,7 +214,6 @@ Console.ReadKey();
 
 ---
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -226,8 +221,3 @@ Console.ReadKey();
 - [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR निष्पादित करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Aspose का उपयोग करके स्ट्रीम से इमेज को पहचानें OCR इमेज रिकग्निशन में](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Запуск модели на GPU с Aspose OCR – пошаговое
 url: /ru/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск модели на GPU с Aspose OCR – Полный учебник
 
 Когда‑то задумывались, как **запустить модель на GPU** без борьбы с низкоуровневым CUDA‑кодом? Вы не одиноки. Многие разработчики сталкиваются с проблемой ускорения большой языковой модели, но при этом хотят простоты высокоуровневой библиотеки. Хорошая новость? Aspose OCR поставляется с удобным AI‑движком, который может загрузить модель напрямую из Hugging Face, квантизировать её и перенести первые несколько слоёв на ваш GPU — всё это в паре строк кода Python.
@@ -159,8 +155,3 @@ print(result.text)
 ---
 
 *Счастливого кодинга! Если этот учебник помог вам запустить модель на GPU, оставьте комментарий или поделитесь своими настройками. Чем больше мы экспериментируем вместе, тем быстрее сообщество учится.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

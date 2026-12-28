@@ -45,10 +45,6 @@ title: カスタムスペルチェック・ポストプロセッサでAI生成�
 url: /ja/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムスペルチェックポストプロセッサでAI生成テキストを修正する
 
 AI が生成したテキストを **修正したい** 場合、このガイドでは Python で簡潔に行う方法を示します。**スペルチェックテキスト** をポストプロセッサとして適用することで、言語モデルが生成する可能性のある誤字や文法ミスを自動的にクリーンアップできます。
@@ -223,8 +219,3 @@ Python で **スペルチェックテキスト** をポストプロセッサと�
 - [画像をテキストに変換: Aspose OCR（Python）を使用して画像からテキストを抽出](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose OCR で画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

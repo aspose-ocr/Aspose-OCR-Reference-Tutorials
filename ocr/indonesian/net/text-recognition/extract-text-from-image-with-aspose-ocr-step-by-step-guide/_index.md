@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah demi Langk
 url: /id/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **mengekstrak teks dari gambar** tapi tidak yakin pustaka mana yang dapat diandalkan? Pada proyek terbaru saya, saya membutuhkan cara yang handal untuk mengambil catatan tulisan tangan dari JPEG yang berisik, dan Aspose OCR terbukti menjadi pilihan yang solid. Dalam tutorial ini Anda akan melihat secara tepat bagaimana **membuat mesin OCR**, **memuat gambar untuk OCR**, **menerapkan filter median**, dan akhirnya **menjalankan pengenalan OCR** untuk mendapatkan output teks yang bersih.
@@ -194,8 +190,3 @@ Jika ingin melangkah lebih jauh, coba:
 - Menggabungkan dengan `Tesseract` untuk pendekatan hibrida ketika Aspose kesulitan dengan font tertentu.
 
 Silakan bereksperimen, sesuaikan parameter filter, dan bagikan hasil Anda di kolom komentar. Selamat coding, semoga gambar Anda selalu dapat dibaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

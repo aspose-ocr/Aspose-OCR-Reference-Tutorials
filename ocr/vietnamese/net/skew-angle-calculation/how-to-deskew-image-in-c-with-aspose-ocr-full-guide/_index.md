@@ -22,10 +22,6 @@ title: Cách chỉnh nghiêng ảnh trong C# với Aspose OCR – Hướng dẫn
 url: /vi/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh nghiêng ảnh trong C# – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách chỉnh nghiêng ảnh** files that come from a scanner that’s just a little off‑kilter? Bạn không đơn độc. Trong nhiều dự án thực tế, ảnh nguồn bị nghiêng vài độ, có nhiễu dạng muối‑tiêu, và vẫn cần được đọc thành văn bản thuần.  
@@ -228,8 +224,3 @@ Từ đây bạn có thể khám phá:
 - Tích hợp phát hiện ngôn ngữ cho tài liệu đa ngôn ngữ.
 
 Hãy thử những ý tưởng này, và tự do điều chỉnh các tham số bộ lọc để phù hợp với các bản quét của bạn. Chúc lập trình vui vẻ, và mong ảnh của bạn luôn thẳng hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

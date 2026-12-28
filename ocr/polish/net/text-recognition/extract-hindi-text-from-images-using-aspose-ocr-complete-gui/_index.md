@@ -61,10 +61,6 @@ title: Wyodrębnianie tekstu hindi z obrazów przy użyciu Aspose OCR – Komple
 url: /pl/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu hindi z obrazów przy użyciu Aspose OCR – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst hindi** ze zdjęcia, ale nie wiedziałeś, której biblioteki zaufać? Dzięki Aspose OCR możesz **wyodrębnić tekst hindi** w zaledwie kilku linijkach C# i pozwolić SDK wykonać ciężką pracę.  
@@ -208,8 +204,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznawanie tekstu obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

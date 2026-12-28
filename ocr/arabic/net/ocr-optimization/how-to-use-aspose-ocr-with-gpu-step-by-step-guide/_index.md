@@ -24,10 +24,6 @@ title: كيفية استخدام Aspose OCR مع وحدة معالجة الرس�
 url: /ar/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose OCR مع GPU – دليل برمجة كامل
 
 هل احتجت يوماً إلى معالجة مجموعة من الفواتير الممسوحة ضوئياً بسرعة، لكن المعالج كان يعرقل العملية؟ هذه مشكلة شائعة عندما تحاول **how to use aspose** للتعرف الضوئي على الأحرف (OCR) على نطاق واسع. في هذا الدرس سنرشدك عبر مثال واقعي يُظهر **how to use aspose** للتعرف على النص من ملفات jpg، استخراج النص من الصورة، والاستفادة القصوى من وحدة معالجة الرسومات الخاصة بك.
@@ -206,8 +202,3 @@ class GpuExample
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقاً أدناه أو تواصل مع منتديات مجتمع Aspose. الـ GPU جاهز—لنُجعل OCR سريعاً كالبرق.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C# OCR 教程 – 批量处理扫描的 TIFF 图像的 OCR
 url: /zh/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 批量处理扫描的 TIFF
 
 有没有想过如何 **从扫描文档中提取文本**，而不必手动逐字输入？这正是 **c# OCR 教程** 能解决的问题。在本指南中，我们将演示如何将多页 TIFF 转换为可搜索的文本，只需一次简洁调用——非常适合批量 OCR 处理。
@@ -187,8 +183,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 尽情实验吧——替换为自己的图像文件，调整输出格式，或将结果写入数据库。当你掌握了 C# 中 OCR 的基础，可能性无限。
 
 祝编码愉快，愿你的扫描件始终清晰！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

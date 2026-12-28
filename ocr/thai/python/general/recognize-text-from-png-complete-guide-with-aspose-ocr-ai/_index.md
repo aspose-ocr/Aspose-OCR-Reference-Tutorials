@@ -56,10 +56,6 @@ title: แปลงข้อความจาก PNG – คู่มือฉ�
 url: /th/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก png – บทแนะนำ Aspose OCR & AI ที่ครบถ้วน
 
 เคยต้องการ **จดจำข้อความจากไฟล์ png** แต่รู้สึกสับสนกับรายละเอียดการตั้งค่าหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังแปลงใบเสร็จเป็นดิจิทัล, สแกนแบบฟอร์ม, หรือเปลี่ยนภาพหน้าจอให้เป็นข้อความที่สามารถค้นหาได้ การเชี่ยวชาญการทำ **batch OCR images** ด้วย Python สามารถช่วยคุณประหยัดเวลามาก
@@ -310,8 +306,3 @@ python recognize_text_from_png_batch.py
 - [วิธี Batch OCR Images ด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [ดึงข้อความจากรูปภาพโดยใช้ OCR Operation บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

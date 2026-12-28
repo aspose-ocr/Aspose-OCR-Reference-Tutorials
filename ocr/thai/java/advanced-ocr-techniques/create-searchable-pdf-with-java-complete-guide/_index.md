@@ -48,10 +48,6 @@ title: วิธีใช้ Java PDF OCR library เพื่อสร้าง
 url: /th/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ไลบรารี Java PDF OCR เพื่อสร้าง PDF ที่ค้นหาได้
 
 หากคุณต้องการแปลง PDF ที่เป็นภาพเท่านั้นให้เป็นเอกสารที่สามารถค้นหาข้อความได้, **Java PDF OCR library** เป็นวิธีที่เชื่อถือได้ที่สุด. ด้วย Aspose OCR คุณสามารถโหลด PDF ที่สแกน, ตั้งค่าความละเอียดที่เหมาะสม, และสร้าง PDF ที่ค้นหาได้ด้วยเพียงไม่กี่บรรทัดของ Java. บทแนะนำนี้จะพาคุณผ่านทุกขั้นตอน—การติดตั้ง, การกำหนดค่า, และการแปลง—เพื่อให้คุณสามารถจัดทำ PDF ที่ค้นหาได้ซึ่งผู้ใช้สามารถทำดัชนี, คัดลอก, และค้นหาได้ทันที.
@@ -262,9 +258,3 @@ A: คุณสามารถระบุรหัสผ่านเมื่�
 - [สร้าง PDF ที่ค้นหาได้จากไฟล์สแกน คู่มือ Java](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [วิธีรัน OCR บนภาพความละเอียดสูง คู่มือ Java ฉบับสมบูรณ์](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [OCR หลายภาษาใน Java คู่มือขั้นตอนเต็ม](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

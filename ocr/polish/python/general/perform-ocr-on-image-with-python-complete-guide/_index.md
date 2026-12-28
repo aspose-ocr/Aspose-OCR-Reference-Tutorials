@@ -22,10 +22,6 @@ title: Przeprowadź OCR na obrazie w Pythonie – Kompletny przewodnik
 url: /pl/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie w Pythonie – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **wykonać OCR na obrazie** i utknąłeś na etapie pobierania modelu lub czyszczenia pamięci GPU? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy łączy rozpoznawanie znaków optycznych z dużymi modelami językowymi.  
@@ -202,8 +198,3 @@ Pokazaliśmy, jak **perform OCR on image** w Pythonie, automatycznie **download 
 Co dalej? Spróbuj zamienić model Qwen 2.5 na większą wariację LLaMA, eksperymentuj z różnymi post‑procesorami lub zintegrować oczyszczony wynik z przeszukiwalnym indeksem Elasticsearch. Możliwości są nieograniczone, a Ty masz solidne podstawy do dalszej pracy.
 
 Miłego kodowania i niech Twoje potoki OCR będą zawsze czyste i przyjazne dla pamięci!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

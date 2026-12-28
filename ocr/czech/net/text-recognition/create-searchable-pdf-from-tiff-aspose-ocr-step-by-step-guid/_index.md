@@ -24,10 +24,6 @@ title: Vytvoření prohledávatelného PDF z TIFF – krok za krokem průvodce A
 url: /cs/net/text-recognition/create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z TIFF – Aspose OCR krok za krokem
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného TIFF, ale nebyli jste si jisti, která knihovna to zvládne? Nejste sami. V mnoha projektech kancelářské automatizace končíme s hromadou souborů TIFF, které vypadají jako obrázky, ne jako text. Dobrá zpráva? S Aspose OCR můžete **převést tiff na pdf**, spustit OCR na obrázku a získat PDF/A‑2b, které je plně prohledávatelné.
@@ -212,8 +208,3 @@ A: Ano. Použijte `ocrEngine.Options.PdfOptions.Font = PdfFont.CreateFont("path/
 ## Závěr
 
 Probrali jsme vše, co potřebujete k **vytvoření prohledávatelného PDF** souborů z TIFF obrázků pomocí Aspose OCR. Od instalace NuGet balíčku, načtení správného jazykového modelu, až po generování PDF/A‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

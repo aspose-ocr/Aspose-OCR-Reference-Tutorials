@@ -30,10 +30,6 @@ title: Perform OCR on Image with Aspose.OCR – Complete C# Guide
 url: /net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Aspose.OCR – Complete C# Guide
 
 Ever wondered how to **perform OCR on image** files without spending hours hunting for the right library? In my experience, Aspose.OCR makes the whole process feel like a walk in the park, especially when you need to **extract text from png** files written in Cyrillic.  
@@ -182,17 +178,10 @@ Ready for the next challenge? Try adding image preprocessing (deskew, noise remo
 
 Happy coding, and may your images always be legible!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

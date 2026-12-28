@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความภ
 url: /th/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน OCR ใน C# – ดึงข้อความภาษาอาหรับจาก PNG
 
 เคยสงสัยไหมว่า **how to run OCR** บนรูปภาพที่มีอักขระภาษาอาหรับ? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพวกเขาต้อง **extract Arabic text** จาก PNG แต่ไม่รู้ว่าคลังไหนจะจัดการสคริปต์จากขวาไปซ้ายได้โดยไม่มีปัญหา.  
@@ -216,8 +212,3 @@ ocrEngine.Language = OcrLanguage.AutoDetect;
 ขั้นตอนต่อไป? ลองเปลี่ยน `OcrLanguage.Arabic` เป็น Korean หรือ Serbian Cyrillic เพื่อดูพลังหลายภาษาของไลบรารี ทดลองใช้แฟล็ก preprocessing เพื่อเพิ่มความแม่นยำบนสแกนที่มีสัญญาณรบกวน หรือรวมฟังก์ชัน OCR เข้าไปในเว็บ API เพื่อให้ผู้ใช้อัปโหลดภาพและรับผลลัพธ์ข้อความทันที.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และผลลัพธ์ OCR ของคุณเป็นใสเหมือนคริสตัลเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

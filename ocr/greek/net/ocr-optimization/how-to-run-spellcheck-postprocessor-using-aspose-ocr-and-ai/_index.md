@@ -53,10 +53,6 @@ title: Πώς να εκτελέσετε τον επεξεργαστή ορθογ
 url: /el/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε το **run spellcheck postprocessor** χρησιμοποιώντας Aspose OCR και AI
 
 Αν χρειάζεστε **run spellcheck postprocessor** στην έξοδο OCR, αυτός ο οδηγός σας δείχνει μια πλήρη, έτοιμη προς εκτέλεση λύση. Είτε καθαρίζετε σαρωμένα τιμολόγια, επεξεργάζεστε φόρμες, είτε βελτιώνετε το κείμενο που εξάγεται από φωτογραφίες, τα παρακάτω βήματα σας επιτρέπουν να συνδέσετε τον AI‑powered spell‑check processor της Aspose σε οποιοδήποτε αντικείμενο `OcrResult`.
@@ -300,8 +296,3 @@ class Program
 - [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

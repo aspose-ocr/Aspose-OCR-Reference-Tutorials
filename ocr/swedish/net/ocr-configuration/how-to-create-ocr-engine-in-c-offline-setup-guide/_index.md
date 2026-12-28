@@ -22,10 +22,6 @@ title: Hur man skapar en OCR-motor i C# – Offline installationsguide
 url: /sv/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en OCR Engine i C# – Offline‑installationsguide
 
 Har du någonsin undrat **hur man skapar OCR** som aldrig kontaktar internet? Kanske bygger du en säker skrivbordsapp, eller så ogillar du bara opålitliga nätverksanrop. Oavsett så vill du ha en OCR‑motor som lever helt på klientmaskinen.  
@@ -229,8 +225,3 @@ Vi har gått igenom allt du behöver veta om **hur man skapar OCR** i ett C#‑p
 Redo för nästa utmaning? Prova att byta ut den engelska modellen mot ett annat språk, eller experimentera med olika bildförbehandlingssteg (gråskale‑konvertering, räta upp) för att öka noggrannheten. Samma mönster gäller—peka bara motorn mot en annan resursmapp.
 
 Om du stöter på problem, gå tillbaka till tabellen med edge‑cases ovan eller lämna en kommentar; lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

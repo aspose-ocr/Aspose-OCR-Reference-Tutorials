@@ -24,12 +24,6 @@ title: Convertir une image en ePub en C# – Guide complet pour générer un fic
 url: /fr/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une image en ePub en C# – Guide complet pour générer un fichier ePub
 
 Vous avez déjà eu besoin de **convertir une image en ePub** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils ont des pages de livre numérisées (souvent des fichiers TIF) et souhaitent un ePub propre pour les liseuses.  
@@ -210,8 +204,3 @@ Vous disposez maintenant d’une recette solide, prête pour la production, afin
 Ensuite, vous pourriez explorer **l’ajout d’images de couverture**, **le style du ePub avec CSS**, ou **le traitement par lots d’un livre entier numérisé**. Toutes ces extensions s’appuient sur les mêmes étapes de base que nous venons de couvrir.
 
 Des questions sur un cas particulier ? Laissez un commentaire, et bonne publication !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

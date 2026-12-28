@@ -24,10 +24,6 @@ title: como excluir arquivos em Python – tutorial para limpar o cache do model
 url: /pt/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como excluir arquivos em Python – tutorial de limpeza de cache de modelo
 
 Já se perguntou **como excluir arquivos** que você não precisa mais, especialmente quando eles estão entulhando um diretório de cache de modelo? Você não está sozinho; muitos desenvolvedores se deparam com esse problema ao experimentar grandes modelos de linguagem e acabam com uma montanha de arquivos *.gguf*.
@@ -203,8 +199,3 @@ Percorremos **como excluir arquivos** em Python com foco em limpar um cache de m
 Próximos passos? Tente adaptar o script para outras extensões (ex.: `.bin` ou `.ckpt`) ou integrá‑lo a uma rotina de limpeza maior que execute após cada download de modelo. Você também pode explorar `pathlib` para uma abordagem mais orientada a objetos, ou agendar o script com `cron`/`Task Scheduler` para manter seu ambiente de trabalho organizado automaticamente.
 
 Tem dúvidas sobre casos limites, ou quer ver como isso funciona no Windows vs. Linux? Deixe um comentário abaixo, e boa limpeza!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

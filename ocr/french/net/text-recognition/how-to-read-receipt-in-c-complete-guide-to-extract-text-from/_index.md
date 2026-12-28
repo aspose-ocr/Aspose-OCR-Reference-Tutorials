@@ -25,10 +25,6 @@ title: Comment lire un reçu en C# – Guide complet pour extraire le texte d’
 url: /fr/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire un reçu en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment lire un reçu** à partir d’images de façon programmatique ? Peut‑être que vous développez une application de suivi des dépenses et que vous devez extraire les lignes d’un reçu de supermarché à partir d’une photo. D’après mon expérience, le principal point de douleur est de transformer ce JPEG flou en données structurées réellement exploitables. Bonne nouvelle : avec quelques lignes de C# et Aspose OCR, vous pouvez **extraire du texte d’une image**, puis **convertir l’image en JSON** d’une manière presque magique.
@@ -270,8 +266,3 @@ Prochaines étapes possibles :
 - **Remplacer Aspose OCR** par un autre moteur (Tesseract, Microsoft Azure OCR) si la licence pose problème—tout en conservant le même modèle « load image file C# ».
 
 N’hésitez pas à expérimenter, à casser des choses, puis à revenir ici pour un rappel. Si vous rencontrez un obstacle, la communauté (et les forums Aspose) sont d’excellents endroits où poser vos questions. Bon codage, et profitez de la transformation de ces reçus papier en données propres et recherchables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

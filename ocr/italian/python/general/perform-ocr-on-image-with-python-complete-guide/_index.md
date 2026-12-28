@@ -23,10 +23,6 @@ title: Esegui OCR su immagine con Python – Guida completa
 url: /it/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine con Python – Guida Completa
 
 Ti è mai capitato di **eseguire OCR su immagine** file ma di restare bloccato nella fase di download del modello o di pulizia della memoria GPU? Non sei l'unico—molti sviluppatori incontrano questo ostacolo quando provano per la prima volta a combinare il riconoscimento ottico dei caratteri con grandi modelli linguistici.  
@@ -202,8 +198,3 @@ Ti abbiamo appena mostrato come **perform OCR on image** file in Python, scarica
 Prossimi passi? Prova a sostituire il modello Qwen 2.5 con una variante LLaMA più grande, sperimenta con diversi post‑processori, o integra l'output pulito in un indice Elasticsearch ricercabile. Le possibilità sono infinite, e ora hai una solida base su cui costruire.
 
 Buon coding, e che le tue pipeline OCR siano sempre pulite e amiche della memoria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

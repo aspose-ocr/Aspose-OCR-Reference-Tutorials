@@ -42,10 +42,6 @@ title: 在 C# 中從圖像辨識文字 – 完整的 OCR 範例
 url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像辨識文字於 C# – 完整 OCR 範例
 
 曾經需要 **從圖像辨識文字**，卻不確定該選哪個函式庫嗎？你並不孤單。無論是發票掃描、身分證驗證，或只是從照片中抓取說明文字，能夠從圖像檔案讀取文字都是極大的生產力提升。
@@ -215,8 +211,3 @@ A: 先將 PDF 頁面轉成影像（例如使用 Aspose.PDF），再將該影像�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

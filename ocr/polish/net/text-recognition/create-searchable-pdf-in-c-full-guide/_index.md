@@ -24,10 +24,6 @@ title: Tworzenie przeszukiwalnego PDF w C# – Pełny przewodnik
 url: /pl/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzenie przeszukiwalnego PDF w C# – Pełny przewodnik
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z zeskanowanej książki, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu projektach — archiwa prawne, biblioteki badawcze lub po prostu notatki osobiste — przekształcenie rastrowego PDF‑a w przeszukiwalny jest niezbędną umiejętnością.  
@@ -205,10 +201,3 @@ Właśnie pokazaliśmy, jak **utworzyć przeszukiwalny PDF** w C# od początku d
 Co dalej? Spróbuj dodać własne czcionki, aby poprawić dokładność OCR, lub zintegrować przepływ pracy z API webowym, aby użytkownicy mogli przesyłać skany i natychmiast otrzymywać przeszukiwalne PDF‑y. Możesz także zbadać inne komponenty Aspose, takie jak `Aspose.PDF`, do łączenia, dzielenia lub znakowania PDF‑ów po OCR.  
 
 Miłego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

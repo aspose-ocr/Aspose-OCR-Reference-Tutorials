@@ -60,10 +60,6 @@ title: Használd ki a Java-ban az összes CPU magot – Állítsd be hatékonyan
 url: /hu/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes CPU mag használata Java-ban – Teljes útmutató a szálkezelő pool konfigurációhoz
 
 Valaha is azon tűnődött, hogyan **használja az összes CPU magot** egy Java‑alkalmazásban anélkül, hogy túlbonyolítaná a megoldást? Nem Ön az egyetlen. Amikor háttérszálat vagy adatfeldolgozó csővezetéket indít, az alapértelmezett szálak száma gyakran sok nyers teljesítményt hagy ki.
@@ -261,8 +257,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

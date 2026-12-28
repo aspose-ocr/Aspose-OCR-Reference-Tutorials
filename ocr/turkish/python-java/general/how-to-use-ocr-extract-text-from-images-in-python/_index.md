@@ -23,10 +23,6 @@ title: 'OCR Nasıl Kullanılır: Python''da Görüntülerden Metin Çıkarma'
 url: /tr/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Nasıl Kullanılır: Görsellerden Metin Çıkarma
 
 Karmaşık bir ekran görüntüsü ya da taranmış bir fişiniz olduğunda **OCR nasıl kullanılır** diye merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, özellikle mobil uygulamalardan ya da web yüklemelerinden gelen PNG dosyalarından okunabilir metin çıkarmak zorunda kalıyor. Bu öğreticide, **görselden metin çıkarma**, **PNG’den metin tanıma** ve **OCR için görsel yükleme** işlemlerini sadece birkaç satır Python ile gösteren tam, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz.
@@ -269,8 +265,3 @@ Bundan sonra şunları yapabilirsiniz:
 - Doğruluğu artırmak için regex temizleme, yazım denetimi gibi son‑işlem adımları ekleyin.
 
 Unutmayın, OCR kalitesi görsel netliğine, doğru dil paketlerine ve bazen ön‑işleme adımlarına bağlıdır—deneyerek en iyi sonucu elde edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

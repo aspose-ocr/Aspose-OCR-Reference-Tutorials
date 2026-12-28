@@ -30,10 +30,6 @@ title: Aspose OCR Java の例 – 画像の読み込み、スペル補正、OCR 
 url: /ja/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – 画像の読み込み、スペル補正、OCR処理の完全ガイド
 
 実際にすぐ使える **Aspose OCR Java example** が欲しいことはありませんか？開発者はしばしばぼやけたスクリーンショットを見て、抽出されたテキストがめちゃくちゃになることに悩まされています。朗報です。Aspose の OCR エンジンはすでに組み込みのスペル補正機能を備えており、独自の単語リストをプラグインすることも可能です。このチュートリアルでは、画像 OCR の読み込み、補正機能の有効化、必要に応じてカスタム辞書の設定、そして最終的に画像 OCR を処理してクリーンなテキストを取得する手順を順に解説します。
@@ -183,8 +179,3 @@ The OCR engine has successfully recognized and corrected the content.
 - [Java で Aspose.OCR ライセンスを設定し、ライセンスを検証する方法](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR を使用して言語指定で画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – 画像内の行を認識する](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

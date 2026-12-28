@@ -27,10 +27,6 @@ title: 如何在 Python 中對 PDF 進行 OCR – 完整逐步指南
 url: /zh-hant/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中 OCR PDF – 完整步驟指南
 
 有沒有想過在不付高價 SaaS 工具的情況下 **如何 OCR PDF** 檔案？你並不是唯一有此需求的人。無論是將舊書數位化、從發票中提取資料，或只是需要從掃描報告中取得可搜尋的文字，掌握 Python 的 PDF OCR 能為你節省大量手動複製的時間。
@@ -208,8 +204,3 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 - [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
 - [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何在 .NET 使用 Aspose.OCR OCR PDF](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

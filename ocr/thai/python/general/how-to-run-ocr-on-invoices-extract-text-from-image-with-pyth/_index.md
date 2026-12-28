@@ -22,10 +22,6 @@ title: วิธีทำ OCR บนใบแจ้งหนี้ – ดึง
 url: /th/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรัน OCR บนใบแจ้งหนี้ – ดึงข้อความจากภาพด้วย Python
 
 เคยสงสัย **วิธีรัน OCR** บนใบแจ้งหนี้ที่สแกนและได้ข้อความที่สะอาดและสามารถค้นหาได้หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อผลลัพธ์ OCR ดิบเต็มไปด้วยการสะกดผิด การตัดบรรทัดที่ไม่ถูกต้อง และการขาดเครื่องหมายวรรคตอน ในบทแนะนำนี้เราจะพาไปผ่านโซลูชันแบบเต็มสแตกที่ไม่เพียง **ดึงข้อความจากภาพ** แต่ยัง **ปรับปรุงความแม่นยำของ OCR** ด้วยการประมวลผลต่อด้วยโมเดล AI ของ Aspose
@@ -302,8 +298,3 @@ ai.set_post_processor([simple_spell_check, extract_totals], None)
 ลองใช้กับรูปแบบใบแจ้งหนี้หลายแบบ—อาจเป็นใบเสร็จมือเขียนหรือสัญญาที่สแกน—pipeline เดียวกันสามารถปรับใช้ได้ด้วยการปรับแต่งเล็กน้อย แสดงให้เห็นว่า OCR + AI combo ที่ออกแบบดีเป็นเครื่องมืออเนกประสงค์สำหรับโครงการอัตโนมัติเอกสารใด ๆ
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ โปรดแชร์ให้ทีมงานหรือกดดาวที่ repository ที่โฮสต์แพ็กเกจ Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

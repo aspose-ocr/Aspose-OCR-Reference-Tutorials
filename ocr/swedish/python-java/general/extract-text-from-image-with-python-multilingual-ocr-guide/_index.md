@@ -22,10 +22,6 @@ title: Extrahera text från bild med Python – Flerspråkig OCR-guide
 url: /sv/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahera text från bild med Python – Flerspråkig OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek som kan hantera blandade språk‑sidor? Du är inte ensam. I många verkliga applikationer—tänk fakturabehandling, övervakning av sociala medier eller flerspråkigt dokumentarkiv—kommer du att stöta på bilder som innehåller både latinska och kyrilliska tecken.  
@@ -222,8 +218,3 @@ Lycka till med kodningen, och må dina OCR‑pipelines alltid vara precisa!
 ---  
 
 ![Skärmbild av extraherad flerspråkig text – exempel på extrahera text från bild](image-placeholder.png "exempel på extrahera text från bild")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

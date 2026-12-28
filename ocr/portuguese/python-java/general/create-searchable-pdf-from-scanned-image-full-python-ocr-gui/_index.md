@@ -32,10 +32,6 @@ title: Criar PDF pesquisável a partir de imagem escaneada – Guia completo de 
 url: /pt/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de imagem escaneada – Guia completo de OCR em Python
 
 Já se perguntou como **criar PDF pesquisável** a partir de uma foto escaneada sem pagar por software caro? Você não está sozinho. Em muitos escritórios, os PDFs chegam como imagens planas — difíceis de pesquisar, impossíveis de copiar‑colar e um pesadelo para auditorias de conformidade. A boa notícia? Com algumas linhas de Python você pode transformar aquele PNG estático em um PDF totalmente pesquisável, e o processo é mais fácil do que você imagina.
@@ -277,8 +273,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Converter imagens para PDF C# – Salvar resultado OCR de múltiplas páginas](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Reconhecimento OCR de documentos PDF no Aspose.OCR para Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

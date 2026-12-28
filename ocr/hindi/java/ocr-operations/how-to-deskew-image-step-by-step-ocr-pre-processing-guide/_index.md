@@ -24,10 +24,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image — Complete OCR Pre‑Processing Tutorial
 
 क्या आप कभी **छवि को डेस्क्यू कैसे करें** यह सोचते रहे हैं, OCR इंजन को फ़ीड करने से पहले? शायद आपने रसीदों का एक बैच स्कैन किया है, और पृष्ठ थोड़ा झुके हुए दिखते हैं, या स्कैन में यादृच्छिक बिंदु बिखरे हुए हैं। यह एक आम समस्या है—झुके हुए, शोरयुक्त चित्र टेक्स्ट पहचान में बाधा डालते हैं।  
@@ -165,8 +161,3 @@ ocrEngine.getPreprocessing().apply(); // modifies the internal copy
 - **एडवांस्ड फ़िल्टर** – जैसे `setContrastStretch` या `setBinarization` कम कॉन्ट्रास्ट स्कैन के लिए।  
 
 और सवाल हैं? टिप्पणी करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

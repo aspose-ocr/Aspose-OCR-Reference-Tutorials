@@ -23,10 +23,6 @@ title: Αναγνώριση κειμένου εικόνας σε C# – Πλήρ
 url: /el/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου εικόνας σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο εικόνας** από μια σαρωμένη απόδειξη αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε ο μόνος. Σε πολλές πραγματικές εφαρμογές—εφαρμογές παρακολούθησης εξόδων, επεξεργαστές τιμολογίων, ακόμη και εργαλεία προσβασιμότητας—η εξαγωγή των λέξεων από μια εικόνα είναι το πρώτο εμπόδιο.  
@@ -248,8 +244,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 ---
 
 ![Στιγμιότυπο του OCR JSON εξόδου – παράδειγμα αναγνώρισης κειμένου εικόνας](https://example.com/ocr-example.png "παράδειγμα αναγνώρισης κειμένου εικόνας")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

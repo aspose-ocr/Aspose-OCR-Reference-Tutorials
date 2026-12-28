@@ -23,10 +23,6 @@ title: Reconnaître le texte PDF avec Aspose OCR en Java – Guide complet
 url: /fr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître le texte PDF avec Aspose OCR en Java – Guide complet
 
 Vous avez déjà eu besoin de **reconnaître le texte PDF** mais vous n'étiez pas sûr de la bibliothèque qui vous offrirait à la fois vitesse et précision ? Vous n'êtes pas le seul. Dans de nombreux projets—pensez au traitement de factures, aux archives consultables ou à l'exploration de données—obtenir un texte propre et consultable à partir d'un PDF est une compétence indispensable.  
@@ -210,8 +206,3 @@ Nous venons de parcourir un **java ocr example** complet qui montre comment **re
 Et après ? Essayez d’alimenter le texte extrait dans un index de recherche, un pipeline de traitement du langage naturel, ou un simple surligneur de mots‑clés. Vous pouvez également expérimenter avec différentes langues, ajuster les paramètres DPI, ou intégrer le code dans un microservice Spring Boot pour un OCR à la demande.
 
 Si vous rencontrez des problèmes—par exemple une limitation de mémoire sur de très gros PDF ou une langue non reconnue—laissez un commentaire ci‑dessous. Bon codage, et profitez de transformer ces PDF numérisés récalcitrants en or consultable !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

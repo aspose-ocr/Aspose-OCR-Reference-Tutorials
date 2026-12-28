@@ -50,10 +50,6 @@ title: Java'da Belge Üzerinde OCR Çalıştırma – Tam Kılavuz
 url: /tr/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Belge Üzerinde OCR Çalıştırma – Tam Kılavuz
 
 Her zaman **belge üzerindeki OCR** çalıştırmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Eski arşivleri dijitalleştiriyor ya da taranmış formlardan veri çekiyorsanız, görüntülerden güvenilir metin elde etmek yaygın bir zorluktur.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak il
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

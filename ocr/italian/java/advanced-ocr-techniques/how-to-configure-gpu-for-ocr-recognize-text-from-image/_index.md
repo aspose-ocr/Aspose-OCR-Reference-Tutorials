@@ -24,10 +24,6 @@ title: come configurare la GPU per OCR – riconoscere il testo da un'immagine
 url: /it/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come configurare la GPU per OCR – Riconoscere il testo da un'immagine
 
 Ti sei mai chiesto **come configurare la GPU** in modo che il tuo OCR funzioni a velocità fulminea? Non sei l'unico. Molti sviluppatori Java si trovano di fronte a un ostacolo quando cercano di estrarre il massimo delle prestazioni dalle loro pipeline immagine‑testo, soprattutto quando il carico di lavoro aumenta improvvisamente.  
@@ -193,8 +189,3 @@ Abbiamo coperto **come configurare la GPU** per Aspose OCR, mostrato come **rico
 Passi successivi? Prova a sperimentare con valori diversi di `deviceId` su una workstation con più GPU, o combina l'output OCR con un post‑processore basato su modello linguistico per la correzione degli errori. Potresti anche esplorare il metodo `OcrEngine.setLanguage` per migliorare l'accuratezza su script non latini.
 
 Buona programmazione, e che la tua GPU rimanga fresca mentre il tuo OCR resta veloce!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cómo usar OCR en C# para extraer texto cirílico
 url: /es/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar OCR en C# para extraer texto en cirílico
 
 Si necesitas **how to use OCR** en C# para extraer texto en cirílico de documentos escaneados, esta guía te muestra una solución completa y lista para ejecutar. También aprenderás cómo **preprocess image for OCR**, y cómo **convert image to PDF** o **convert image to HTML** una vez que el texto haya sido reconocido.
@@ -178,8 +174,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cómo extraer texto OCR en C# – Guía completa paso a paso](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

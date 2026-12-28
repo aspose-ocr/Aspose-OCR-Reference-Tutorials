@@ -23,10 +23,6 @@ title: Känn igen text från bild – Steg‑för‑steg Python OCR‑handlednin
 url: /sv/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image – Complete Python OCR Walkthrough
 
 Har du någonsin behövt **recognize text from image** men varit osäker på var du ska börja? Kanske har du ett skannat formulär, ett kvitto eller en skärmdump och bara vill ha orden i en viss ruta. Den goda nyheten är att med några rader Python kan du **load image for OCR**, fokusera på ett enda område och hämta exakt den text du behöver—utan manuellt kopierande.
@@ -198,8 +194,3 @@ Nästa steg kan vara att utforska:
 - Byta till en molnbaserad OCR‑tjänst (Google Vision, Azure Computer Vision) när du behöver högre pålitlighet i stor skala.
 
 Prova det, justera rektangelkoordinaterna så att de matchar dina egna formulär, och se automatiseringen ta över. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

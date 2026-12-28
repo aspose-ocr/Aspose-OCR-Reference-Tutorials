@@ -21,10 +21,6 @@ title: Aspose OCR Cloudで画像のOCRを実行する – 完全ステップバ�
 url: /ja/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像でOCRを実行 – 完全 Aspose OCR Cloud チュートリアル
 
 画像ファイルでOCRを実行したことがありますか？しかし、出力が乱雑な文字列のように見えることはありませんか？私の経験では、最大の課題は認識そのものではなく、結果のクリーンアップです。幸い、Aspose OCR Cloud では、LLM ポストプロセッサーを添付して *OCR テキストを自動的にクリーンアップ* できるようになっています。このチュートリアルでは、**Hugging Face モデルのダウンロード**から LLM の設定、OCR エンジンの実行、そして最終的な結果の磨き上げまで、必要な手順をすべて解説します。
@@ -209,8 +205,3 @@ with open("cleaned_note.txt", "w", encoding="utf-8") as f:
 `gpu_layers` の値を調整したり、モデルを入れ替えたり、独自のプロンプトを組み込んだりして自由にカスタマイズしてください。可能性は無限で、現在手元にあるコードが出発点です。
 
 コーディングを楽しんで、OCR の出力が常にクリーンでありますように！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

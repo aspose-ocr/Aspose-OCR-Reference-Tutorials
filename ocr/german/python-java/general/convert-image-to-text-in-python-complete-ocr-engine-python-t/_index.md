@@ -31,10 +31,6 @@ title: Bild in Text umwandeln mit Python – Komplettes OCR‑Engine‑Tutorial
 url: /de/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in Text umwandeln in Python – Vollständiges OCR‑Engine‑Python‑Tutorial
 
 Haben Sie jemals **Bild in Text umwandeln** versucht, waren sich aber nicht sicher, welcher Bibliothek Sie vertrauen können? Sie sind nicht allein – viele Entwickler stoßen an diese Hürde, wenn sie zum ersten Mal versuchen, Zeichen aus einem gescannten Kassenbon oder einem Foto eines Schildes zu extrahieren. Die gute Nachricht? Das OCR‑Ökosystem von Python macht die Arbeit fast schmerzfrei.
@@ -175,8 +171,6 @@ Diese Anpassungen verwandeln ein mittelmäßiges **python ocr example** häufig 
 
 Unten finden Sie das komplette, sofort ausführbare Skript, das alle Teile zusammenführt. Speichern Sie es als `convert_image_to_text.py` und führen Sie `python convert_image_to_text.py` aus.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -184,8 +178,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Bild in Text umwandeln – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wie man Text aus Bild extrahiert, indem man Rechtecke im OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

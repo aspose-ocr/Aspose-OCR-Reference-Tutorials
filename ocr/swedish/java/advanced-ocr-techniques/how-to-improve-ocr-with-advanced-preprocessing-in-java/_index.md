@@ -22,10 +22,6 @@ title: Hur man förbättrar OCR med avancerad förbehandling i Java
 url: /sv/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så förbättrar du OCR med avancerad förbehandling i Java
 
 Har du någonsin undrat **hur man förbättrar OCR**‑resultat när dina skanningar ser ut som en röra? Kanske är dokumentet roterat, prickigt med korniga artefakter, eller helt enkelt för låg kontrast för att läsas. Den goda nyheten är att några få förbehandlingssteg kan förvandla en skakig bild till ren, maskinläsbar text—utan någon magi.
@@ -201,8 +197,3 @@ Har du fler frågor om OCR‑knep eller behöver hjälp med att integrera detta 
 ![Hur man förbättrar OCR-förbehandling](/images/ocr-preprocess-example.png "hur man förbättrar ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

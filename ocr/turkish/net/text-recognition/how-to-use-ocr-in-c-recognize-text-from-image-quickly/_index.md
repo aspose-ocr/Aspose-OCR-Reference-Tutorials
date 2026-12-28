@@ -22,10 +22,6 @@ title: C#'da OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Tanıma
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Tanıma
 
 Bir .NET projesinde **how to use OCR** ile bir resimden metin çıkarmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle JPEG dosyalarında *recognize text from image* gerektiğinde bir duvara çarpar ve sadece çalışan bir “büyülü” kod parçacığı aramaya başlar.
@@ -264,8 +260,3 @@ Buradan sonra şunları yapabilirsiniz:
 O halde devam edin—kodu deneyin, farklı görüntü kaliteleriyle oynayın ve motorun zor işi yapmasına izin verin. Bir sorunla karşılaşırsanız, topluluk (ve Aspose belgeleri) sadece bir arama uzakta. İyi kodlamalar!
 
 ![OCR kullanımı örnek ekran görüntüsü](placeholder-image.png "C#'ta OCR kullanımı örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

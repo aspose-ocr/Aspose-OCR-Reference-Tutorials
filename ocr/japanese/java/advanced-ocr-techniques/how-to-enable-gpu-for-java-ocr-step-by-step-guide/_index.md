@@ -49,10 +49,6 @@ title: Java OCR で GPU を有効にする方法 – ステップバイステッ
 url: /ja/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR の GPU 有効化 – ステップバイステップ ガイド
 
 Java で画像からテキストを抽出する際に **GPU を有効にする方法** を探しているなら、ここが適切な場所です。GPU 加速により、特に高解像度スキャンでは OCR の処理時間を数秒からほんの一瞬に短縮できます。このガイドでは、Aspose OCR のインストール、GPU デバイスの設定、GPU 対応と CPU のみのマシンの両方で安定して動作する完全なテキスト抽出プログラムの実行手順を説明します。
@@ -264,11 +260,3 @@ implementation 'com.aspose:aspose-ocr:23.9'
 - [GPU を使用した画像からテキスト抽出の Aspose OCR Java サンプル](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [GPU 加速による画像からのテキスト認識 Java OCR](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [GPU 加速 OCR チュートリアル Java ガイド – 高速画像からテキストへ](/ocr/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

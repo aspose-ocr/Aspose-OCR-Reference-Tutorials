@@ -24,10 +24,6 @@ title: c# OCR Öğreticisi – GPU Hızlandırmasıyla Görüntülerden Metin Ç
 url: /tr/net/ocr-optimization/c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – GPU Hızlandırmasıyla Görüntülerden Metin Çıkarma
 
 Saçlarınızı çekmeden bulanık bir taramadan düzenlenebilir metne geçmenizi sağlayan bir **c# ocr tutorial**'a hiç ihtiyaç duydunuz mu? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde devasa bir TIFF dosyasına bakarken, **recognize text from image**'i hızlı ve doğru bir şekilde nasıl yapacağınızı merak ediyorsunuz.  
@@ -231,8 +227,3 @@ Kodlamaktan keyif alın, ve OCR boru hatlarınız her daim hızlı olsun!
 ---
 
 ![Bir c# ocr tutorial'ının TIFF yükleyip, görüntüyü GPU ile işleyip, OCR çalıştırıp ve metin çıktısı verdiği akışı gösteren diyagram](csharp-ocr-tutorial-diagram.png "c# ocr tutorial diyagramı – tiff'ten metin çıkarmak için GPU ile görüntü işleme")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

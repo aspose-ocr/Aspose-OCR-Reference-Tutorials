@@ -66,10 +66,6 @@ url: /es/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo calcular el ángulo de sesgo a partir de un flujo en C# – Tutorial de reconocimiento de imágenes
 
 ## Introducción
@@ -192,11 +188,3 @@ A: El [foro](https://forum.aspose.com/c/ocr/16) de la comunidad Aspose.OCR es un
 - [Calcular ángulo de sesgo para preprocesamiento de imágenes OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cómo usar OCR – Calcular ángulo de sesgo desde URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Cómo usar AspOCR: filtros de preprocesamiento de imágenes OCR para .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

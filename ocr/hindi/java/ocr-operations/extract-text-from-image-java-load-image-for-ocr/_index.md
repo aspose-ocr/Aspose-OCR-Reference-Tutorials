@@ -22,10 +22,6 @@ title: जावा में छवि से पाठ निकालें �
 url: /hi/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज जावा से टेक्स्ट निकालें – पूर्ण गाइड
 
 Ever needed to **extract text from image java** but weren’t sure which library to pick? You’re not alone. Many developers hit a wall when they try to load image for OCR and then get the raw text back in a format that’s hard to consume.  
@@ -222,8 +218,3 @@ Give it a try, tweak the settings to match your specific documents, and let the 
 ![इमेज जावा से टेक्स्ट निकालें](placeholder-image.png "extract text from image java")
 
 *Figure: Visual representation of the OCR pipeline – from image file to JSON output.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

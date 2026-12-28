@@ -30,10 +30,6 @@ title: Python में इमेज पर OCR करें – पूर्ण
 url: /hi/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में इमेज पर OCR करें – पूर्ण गाइड
 
 क्या आपको कभी **इमेज पर OCR करना** पड़ा लेकिन कोड की पहली पंक्ति पर अटक गए? आप अकेले नहीं हैं। इस walkthrough में हम आपको बिल्कुल दिखाएंगे कि कैसे **OCR के लिए इमेज लोड करें**, एक हल्का **OCR engine** सेट अप करें, और अंत में **PNG से टेक्स्ट पहचानें** कुछ ही कमांड्स से।
@@ -200,8 +196,3 @@ Recognized text: SN12345
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

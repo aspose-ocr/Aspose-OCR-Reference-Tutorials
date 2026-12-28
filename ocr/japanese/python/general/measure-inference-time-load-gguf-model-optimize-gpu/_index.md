@@ -21,10 +21,6 @@ title: 推論時間の測定 – GGUFモデルをロードしてGPUを最適化
 url: /ja/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 推論時間の測定 – GGUFモデルのロードとGPU最適化
 
 大規模言語モデルの **推論時間を測定** したいと思ったことはありますか？しかし、どこから始めればよいか分からないことも多いでしょう。初めて Hugging Face から GGUF ファイルを取得し、CPU と GPU を混在させた環境で実行しようとしたとき、多くの開発者が同じ壁にぶつかります。
@@ -215,8 +211,3 @@ python measure_inference.py
 - ここで使用したダミーテキストの代わりに、実際の OCR パイプラインとモデルを組み合わせる。
 
 Happy coding, and may your latency numbers always stay low!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

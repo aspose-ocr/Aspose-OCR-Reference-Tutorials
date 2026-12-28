@@ -58,10 +58,6 @@ title: 在 Python 中从 OCR 获取边界框坐标 – 完整指南
 url: /zh/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 OCR 中获取 Python 的边界框坐标 – 完整指南
 
 是否曾经需要为扫描的发票中的每个单词**获取边界框坐标**，但不知从何入手？你并不是唯一遇到这种情况的人。在许多自动化项目中，你必须在图像上定位文本以进行高亮、编辑或输入到下游分析中。好消息是？只需几行 Python 和 Aspose.OCR，你就可以一次性获取文本**以及**其精确位置。
@@ -312,17 +308,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [通过准备矩形在 OCR 中提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Riconoscere il testo scritto a mano in Python – Guida completa all'OCR
 url: /it/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere il testo scritto a mano in Python – Guida OCR completa
 
 Hai mai avuto bisogno di **riconoscere il testo scritto a mano** da una foto dei tuoi appunti di riunione ma non sapevi quale libreria usare? Non sei il solo. Nel mondo della digitalizzazione degli appunti, trasformare uno schizzo veloce in testo ricercabile può sembrare magia—finché non vedi realmente il codice in esecuzione.
@@ -242,8 +238,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: ASP.NET Coreで画像からテキストを認識する – OCR用アッ�
 url: /ja/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core で画像からテキストを認識する – 完全チュートリアル
 
 Web API 内で **画像からテキストを認識** する必要があって、どこから始めればいいか分からないことはありませんか？ あなただけではありません。請求書スキャナや領収書トラッカー、あるいはシンプルな「read‑me」機能など、多くのプロジェクトで信頼できる OCR 結果を得ることは必須のスキルです。
@@ -212,8 +208,3 @@ curl -X POST https://localhost:5001/api/ocr/recognize \
 - [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [画像からテキストを抽出 – .NET 用 Aspose.OCR の OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

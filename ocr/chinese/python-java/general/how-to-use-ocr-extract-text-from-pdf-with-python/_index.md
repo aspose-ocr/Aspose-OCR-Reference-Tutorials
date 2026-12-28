@@ -21,10 +21,6 @@ title: 如何使用 OCR – 用 Python 从 PDF 中提取文本
 url: /zh/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR – 使用 Python 从 PDF 中提取文本
 
 是否曾想过 **如何使用 OCR** 从扫描的合同、收据或电子书中提取文本？你并不孤单。在许多实际项目中，你收到的 PDF 仅仅是图像，如果没有 OCR，就无法搜索、索引或分析其内容。  
@@ -222,8 +218,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![如何使用 OCR 示例](/images/ocr_workflow.png "如何使用 OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Python OCR ट्यूटोरियल – छवियों से �
 url: /hi/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – छवियों से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है कि एक गंदा रसीद फोटो को साफ, खोज योग्य टेक्स्ट में कैसे बदला जाए? आप अकेले नहीं हैं। मेरे अनुभव में, सबसे बड़ी बाधा OCR इंजन नहीं बल्कि इमेज को सही फॉर्मेट में लाना और बिना किसी समस्या के प्लेन टेक्स्ट निकालना है।  
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 बिना हिचकिचाए प्रयोग करें: विभिन्न इमेज फॉर्मेट आज़माएँ, कंट्रास्ट समायोजित करें, या भाषाएँ बदलें। OCR का क्षेत्र व्यापक है, और आपने जो कौशल अभी सीखे हैं वे किसी भी डॉक्यूमेंट‑ऑटोमेशन प्रोजेक्ट के लिए एक मजबूत आधार हैं।
 
 कोडिंग का आनंद लें, और आपका टेक्स्ट हमेशा पढ़ने योग्य रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

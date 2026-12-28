@@ -52,10 +52,6 @@ title: Baca Teks dari Gambar dengan Java OCR – Panduan Lengkap Aspose OCR
 url: /id/java/ocr-basics/read-text-from-image-with-java-ocr-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca Teks dari Gambar dengan Java OCR – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara **membaca teks dari gambar** dalam aplikasi Java tanpa berurusan dengan pemrosesan gambar tingkat rendah? Anda tidak sendirian. Kebanyakan pengembang menemui kebuntuan ketika harus mengekstrak kata-kata cetak atau tulisan tangan dari gambar, terutama ketika teks mencakup banyak bahasa.  
@@ -269,8 +265,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konversi Gambar ke Teks dalam Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

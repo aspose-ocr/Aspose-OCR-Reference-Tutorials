@@ -21,10 +21,6 @@ title: Předzpracování OCR obrázku v Javě – Zvyšte přesnost a extrahujte
 url: /cs/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování OCR obrázku v Javě – Kompletní průvodce
 
 Už jste někdy bojovali s **preprocess image OCR**, protože vaše skeny vypadají jako chaotický sprašek a šikmý text? Nejste v tom sami. Většina vývojářů narazí na problém, když je surový obrázek šumivý, nakřivený nebo jen málo kontrastní, a OCR engine místo očekávaných vět vypíše nesmysly.  
@@ -219,8 +215,3 @@ Právě jsme prošli praktickým způsobem, jak **preprocess image OCR** v Javě
 Co dál? Zkuste experimentovat s dalšími funkcemi předzpracování, jako je `setBinarizationThreshold` pro binární obrázky, nebo řetězit více obrázků do jedné dávky. Můžete také integrovat výsledek s Apache Tika pro indexování, nebo jej předat jazykovému modelu pro analýzu sentimentu. Možnosti jsou neomezené, jakmile zvládnete základy **how to preprocess OCR**.  
 
 Máte otázky ohledně konkrétního typu souboru nebo jazyka? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

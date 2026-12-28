@@ -22,10 +22,6 @@ title: Jak provést OCR TIFF – streamovat velké TIFFy a extrahovat textové d
 url: /cs/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak OCR tiff – Streamování velkých TIFF souborů a extrakce textových dlaždic v Javě
 
 Už jste se někdy zamýšleli **jak OCR tiff** soubory, které jsou tak velké, že se nevejdou najednou do paměti? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jsou jejich TIFF obrázky rozděleny na desítky dlaždic a běžné volání `ocrEngine.recognize()` selže.  
@@ -228,8 +224,3 @@ Nyní máte pevné pochopení **jak OCR tiff** soubory pomocí streamovacích mo
 Další kroky? Vyzkoušejte výměnu `"en"` za jiný jazyk, nebo experimentujte s různými formáty obrázků (`.png`, `.jpg`). Výsledek OCR můžete také přímo poslat do vyhledávacího indexu nebo generátoru PDF. Vzor zůstává stejný: stream, spoj, rozpoznávej.
 
 Máte otázky ohledně škálování na stovky dlaždic, nebo potřebujete pomoc s ošetřením chyb? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

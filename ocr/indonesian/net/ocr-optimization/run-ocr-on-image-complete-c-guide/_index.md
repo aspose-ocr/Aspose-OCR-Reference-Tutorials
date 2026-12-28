@@ -53,10 +53,6 @@ title: Jalankan OCR pada Gambar – Panduan Lengkap C#
 url: /id/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar – Panduan Lengkap C#
 
 Pernahkah Anda perlu **run OCR on image** file tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebuntuan itu saat pertama kali mencoba membaca teks dari data gambar. Kabar baiknya, dengan beberapa baris C# Anda dapat mengekstrak teks dari pemindaian struk, PDF, atau gambar apa pun yang Anda berikan. Dalam panduan ini kami akan membahas contoh lengkap yang siap dijalankan yang juga menunjukkan cara **load image for OCR**, memanfaatkan akselerasi GPU, dan membatasi penggunaan memori dengan aman.
@@ -204,8 +200,3 @@ Cobalah dengan beberapa tata letak struk yang berbeda, sesuaikan konfigurasi, da
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

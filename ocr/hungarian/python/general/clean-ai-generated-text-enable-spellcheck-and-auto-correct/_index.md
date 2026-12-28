@@ -27,10 +27,6 @@ title: AI által generált szöveg tisztítása – Helyesírás-ellenőrzés é
 url: /hu/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clean AI Generated Text – Helyesírás-ellenőrzés és automatikus javítás engedélyezése
 
 Ever gotten a paragraph from an LLM that looks good at first glance but is riddled with sneaky typos? That's the classic **clean ai generated text** problem, and it happens more often than you'd think. In this tutorial we’ll walk through exactly **how to enable spellcheck**, hook up the built‑in post‑processor, and end up with polished, auto‑corrected output that you can drop straight into your app.
@@ -197,8 +193,3 @@ Feel free to experiment: swap the built‑in spell‑check with an external API,
 ---
 
 *Boldog kódolást! Ha bármilyen furcsasággal találkozol a **cleaning AI generated text** során, hagyj egy megjegyzést alább, vagy írj nekem a Twitteren. Tartsuk ragyogóvá ezeket a kimeneteket.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

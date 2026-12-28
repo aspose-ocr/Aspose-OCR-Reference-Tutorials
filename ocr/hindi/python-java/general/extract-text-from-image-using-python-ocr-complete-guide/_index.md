@@ -49,10 +49,6 @@ title: Python OCR का उपयोग करके छवि से टेक
 url: /hi/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें Python OCR का उपयोग करके – पूर्ण गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी कई भाषाओं को स्वचालित रूप से संभाल सकती है? आप अकेले नहीं हैं—डेवलपर्स लगातार *how to extract OCR text* पूछते रहते हैं जब वे अंतरराष्ट्रीय दस्तावेज़, रसीदें या स्कैन किए हुए फ़्लायरों के साथ काम करते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक Python उदाहरण के माध्यम से दिखाएंगे कि कैसे इमेज से टेक्स्ट निकाला जाए और साथ‑साथ **भाषा का पता** भी लगाया जाए, जिससे बहु‑भाषी इमेज OCR बहुत आसान हो जाता है।
@@ -209,8 +205,3 @@ Welcome to our multilingual brochure.
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose OCR के साथ कई भाषाओं में टेक्स्ट इमेज को पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

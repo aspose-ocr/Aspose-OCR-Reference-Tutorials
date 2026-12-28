@@ -26,10 +26,6 @@ title: πώς να χρησιμοποιήσετε OCR – Εξαγωγή κει�
 url: /el/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε OCR – Εξαγωγή κειμένου από PDF με Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε κείμενο από ένα σαρωμένο συμβόλαιο, απόδειξη ή ebook; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα το PDF που λαμβάνετε είναι απλώς μια εικόνα, και χωρίς OCR δεν μπορείτε να αναζητήσετε, να ευρετηριάσετε ή να αναλύσετε το περιεχόμενό του.  
@@ -227,8 +223,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![παράδειγμα χρήσης OCR](/images/ocr_workflow.png "χρήση OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

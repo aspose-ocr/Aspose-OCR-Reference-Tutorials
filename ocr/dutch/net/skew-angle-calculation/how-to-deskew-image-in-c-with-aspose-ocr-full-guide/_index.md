@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten in C# met Aspose OCR – Volledige gids
 url: /nl/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten in C# – Complete Aspose OCR Tutorial
 
 Heb je je ooit afgevraagd **hoe je een afbeelding kunt rechtzetten** die afkomstig is van een scanner die net een beetje scheef staat? Je bent niet de enige. In veel real‑world projecten is de bronafbeelding een paar graden gekanteld, bezaaid met zout‑en‑peper‑ruis, en moet deze toch als platte tekst worden gelezen.  
@@ -252,8 +248,3 @@ Vanaf hier kun je het volgende verkennen:
 - Taalherkenning integreren voor meertalige documenten.
 
 Probeer deze ideeën uit, en voel je vrij om de filterparameters aan te passen aan jouw specifieke scans. Veel programmeerplezier, en moge je afbeeldingen altijd perfect recht staan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصور – أساسيات OCR
 
 ## المقدمة
@@ -159,10 +155,3 @@ weight: 20
 **آخر تحديث:** 2025-12-08  
 **تم الاختبار مع:** Aspose.OCR for Java 24.11  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

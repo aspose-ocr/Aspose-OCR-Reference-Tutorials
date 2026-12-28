@@ -76,10 +76,6 @@ url: /cs/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zlepšit přesnost OCR – režim detekce oblastí v rozpoznávání obrazu OCR
 
 ## Úvod
@@ -218,8 +214,6 @@ Ovládnutím **ocr document mode** a možností Detect Areas Mode můžete jemn�
 **Testováno s:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -256,8 +250,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/net/text-recognition/recognize-table/)
 - [Zlepšit přesnost OCR pomocí kontroly pravopisu v obrázcích](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

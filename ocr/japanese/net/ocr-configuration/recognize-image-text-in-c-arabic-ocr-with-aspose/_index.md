@@ -22,10 +22,6 @@ title: C#で画像テキストを認識 – Asposeによるアラビア語OCR
 url: /ja/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像テキストを認識 – Asposeによるアラビア語OCR
 
 レシートに書かれたアラビア語のテキストを **画像テキストとして認識** したいけれど、どこから始めればいいか分からないことはありませんか？右から左へ書かれるスクリプトを扱うとき、多くの開発者が同じ壁にぶつかります。このチュートリアルでは、アラビア語テキストを抽出し、必要な言語モデルを自動でダウンロードし、結果をコンソールに出力する、実行可能な完全な C# OCR サンプルを順を追って解説します。
@@ -215,8 +211,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - ソリューションをヘブライ語やペルシア語など、他の右から左へ書かれる言語へ拡張する。
 
 ぜひ試してみて、前処理オプションを調整しながら OCR に任せてみてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

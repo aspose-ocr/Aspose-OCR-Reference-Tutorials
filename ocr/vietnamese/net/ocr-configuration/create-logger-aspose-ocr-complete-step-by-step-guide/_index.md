@@ -47,10 +47,6 @@ title: Tạo Logger Aspose OCR – Hướng Dẫn Chi Tiết Từng Bước
 url: /vi/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Logger Aspose OCR – Hướng Dẫn Bước‑đầu Hoàn Chỉnh
 
 Bạn đã bao giờ cần **tạo logger Aspose OCR** nhưng không chắc logger sẽ nằm ở đâu trong quy trình AI? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, engine OCR thực hiện phần lớn công việc, nhưng nếu không có một logger thích hợp, bạn sẽ bỏ lỡ các chẩn đoán quan trọng, đặc biệt khi bạn thêm bộ xử lý hậu‑xử lý **Aspose OCR AI** kiểm tra chính tả.
@@ -283,8 +279,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đ
 - [Hướng Dẫn Aspose OCR – Nhận Dạng Ký Tự Quang Học](/ocr/english/)
 - [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Voer OCR uit op afbeelding – Stapsgewijze handleiding
 url: /nl/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR op afbeelding uitvoeren – Complete programmeertutorial
 
 Heb je ooit **OCR op afbeelding uitvoeren** moeten, maar wist je niet welke bibliotheek je moet kiezen of hoe je betrouwbare resultaten krijgt? Je bent niet de enige. In deze gids lopen we alles door wat je nodig hebt om **tekst uit afbeelding te extraheren**, van het laden van de afbeelding tot het aanpassen van taalopties zodat je **OCR‑nauwkeurigheid kunt verbeteren** bij elke stap.
@@ -232,8 +228,3 @@ Voer het script uit en bekijk de console. Als je het “OCR Output”‑blok met
 | **Verkeerde taal** | Standaardtaal kan ingesteld zijn op iets anders dan Engels | Call `engine.setLanguage("eng")` before `recognize()` |
 | **Ontbrekende woordenboek‑termen** | Domeinspecifieke woorden worden onleesbaar | Add them via `setDictionary` as shown in Step 3 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

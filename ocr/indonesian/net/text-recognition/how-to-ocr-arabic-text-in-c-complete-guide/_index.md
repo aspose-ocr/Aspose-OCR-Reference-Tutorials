@@ -52,10 +52,6 @@ title: Cara OCR Teks Arab di C# – Panduan Lengkap
 url: /id/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Teks Arab di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **cara OCR Arab** menggunakan C# tanpa menghabiskan hari mencari pustaka yang tepat? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka harus mengenali teks Arab dari file PNG, terutama karena skrip kanan‑ke‑kiri membutuhkan perhatian ekstra.
@@ -250,8 +246,3 @@ Ada pertanyaan lebih lanjut tentang mengenali teks dari file PNG, menangani baha
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

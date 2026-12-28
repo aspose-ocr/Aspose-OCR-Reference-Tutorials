@@ -25,10 +25,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản Hindi từ h�
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong C# – Trích Xuất Văn Bản Hindi từ Hình Ảnh
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy các câu tiếng Hindi từ một biên lai đã quét chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần *chuyển đổi hình ảnh thành văn bản* cho các ngôn ngữ có chữ viết phức tạp.  
@@ -200,8 +196,3 @@ Chúng tôi đã chỉ ra **cách sử dụng OCR** trong C# để **trích xu�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay `Language.Hindi` bằng `Language.Arabic` hoặc `Language.ChineseSimplified` để xem cùng một đoạn mã **trích xuất văn bản** từ các script khác. Hoặc thử nghiệm xử lý hàng loạt nhiều hình ảnh trong một thư mục—chỉ cần lặp qua tên tệp và tái sử dụng cùng một thể hiện `OcrEngine` để tăng tốc.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

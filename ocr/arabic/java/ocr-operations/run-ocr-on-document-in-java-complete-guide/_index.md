@@ -49,10 +49,6 @@ title: تشغيل OCR على مستند في جافا – دليل كامل
 url: /ar/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل OCR على المستند في جافا – دليل كامل
 
 هل احتجت يومًا إلى **تشغيل OCR على المستند** ولكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواء كنت تقوم برقمنة الأرشيفات القديمة أو استخراج البيانات من النماذج الممسوحة ضوئيًا، فإن الحصول على نص موثوق من الصور يُعد نقطة ألم شائعة.
@@ -231,8 +227,3 @@ public class OcrDemo {
 - [استخراج نص من الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [كيفية التعرف على TIFF باستخدام Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [كيفية OCR نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: วิธีดึงข้อความจากภาพด้วย 
 url: /th/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจากรูปภาพด้วย Aspose OCR ใน Java
 
 หากคุณต้องการ **ดึงข้อความจากรูปภาพ** ที่มีอักขระผสมระหว่างภาษาอังกฤษ, ยูเครน, และอาหรับ, Aspose OCR ทำให้กระบวนการง่ายดาย ในบทแนะนำนี้คุณจะได้เห็นตัวอย่างที่พร้อมใช้งานเต็มรูปแบบซึ่งแสดงวิธี **โหลดรูปภาพสำหรับ OCR**, เปิดใช้งาน *OCR หลายภาษา*, และสุดท้าย **รัน OCR บนรูปภาพ** เพื่อรับข้อความที่สะอาดและอ่านง่าย ขั้นตอนต่าง ๆ จะอธิบายด้วยภาษาง่าย ๆ เพื่อให้คุณเข้าใจทั้ง *สิ่งที่* ต้องทำและ *เหตุผล* ที่สำคัญ
@@ -294,11 +290,3 @@ A: Aspose OCR ทำงานกับ Java 8 ถึง Java 21 รวมถ
 - [คู่มือขั้นตอนการโหลดรูปภาพสำหรับ OCR ใน Java](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [คู่มือขั้นตอนการตรวจจับภาษาอัตโนมัติใน OCR Java](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [วิธีเปิดใช้งาน GPU สำหรับ OCR ใน Java เพื่อดึงข้อความจากรูปภาพ](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: التعرف الضوئي على الحروف للصور دفعةً في 
 url: /ar/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف الضوئي على الحروف للصور دفعةً في جافا – استخراج النص من ملفات PNG بسرعة
 
 هل احتجت يومًا إلى تشغيل **التعرف الضوئي على الحروف للصور دفعةً** على مجلد يحتوي على مسح PNG لكنك كنت قلقًا بشأن السرعة؟ لست وحدك. في العديد من المشاريع الواقعية—رقمنة الفواتير، أرشفة الكتب الممسوحة، أو معالجة الإيصالات—يجب على المطورين **استخراج النص من PNG** بسرعة وبشكل موثوق.  
@@ -227,8 +223,3 @@ lic.setLicense("Aspose.OCR.Java.lic");
 برمجة سعيدة، ولتكن استخراج النصوص سريعًا ودقيقًا! 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="مخطط معالجة OCR المتوازي للملفات PNG"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

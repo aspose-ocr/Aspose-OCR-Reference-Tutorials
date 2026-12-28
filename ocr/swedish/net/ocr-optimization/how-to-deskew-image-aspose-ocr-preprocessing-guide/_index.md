@@ -23,10 +23,6 @@ title: hur man räta upp en bild – Aspose OCR‑förbehandlingsguide
 url: /sv/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man deskewar bild – Komplett Aspose OCR-guide
 
 Har du någonsin undrat **how to deskew image**‑filer innan du matar dem till en OCR‑motor? Du är inte ensam. En sned skanning eller ett foto taget i en vinkel kan störa textigenkänning och ge dig förvrängd output.  
@@ -217,8 +213,3 @@ Redo för nästa utmaning? Försök att mata in en fler‑sidig PDF i samma pipe
 Har du frågor eller ett märkligt specialfall? Lämna en kommentar, så felsöker vi tillsammans. Lycka till med kodandet!  
 
 ![exempel på hur man deskewar bild](deskew-example.png "exempel på hur man deskewar bild")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

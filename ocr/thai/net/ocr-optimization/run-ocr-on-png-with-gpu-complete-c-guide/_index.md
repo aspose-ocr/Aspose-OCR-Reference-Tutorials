@@ -23,10 +23,6 @@ title: เรียกใช้ OCR บน PNG ด้วย GPU – คู่ม
 url: /th/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # run OCR on PNG with GPU – Complete C# Guide
 
 เคยต้องการ **run OCR on PNG** ไฟล์แต่รู้สึกติดขัดเรื่องประสิทธิภาพหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการจริง ๆ PNG ความละเอียดสูงเพียงไฟล์เดียวก็อาจทำให้เครื่องมือ OCR ที่ทำงานบน CPU ช้าเกินไป ทำให้การค้นหาแบบเร็ว ๆ กลายเป็นการรอคอยเป็นนาที
@@ -267,8 +263,3 @@ class GpuExample
 จำไว้ว่า สิ่งสำคัญไม่ใช่แค่โค้ด แต่คือการเข้าใจว่าทำไมแต่ละการตั้งค่าถึงสำคัญ เมื่อคุณรู้วิธี **set GPU memory limit** และเมื่อควรสำรองกลับไปใช้ CPU คุณจะสร้างโซลูชัน OCR ที่ขยายตัวได้อย่างราบรื่น.
 
 มีคำถามเกี่ยวกับขนาด PNG เฉพาะ, TIFF หลายหน้า, หรือการแก้ไขข้อผิดพลาดของ GPU? แสดงความคิดเห็นด้านล่าง แล้วขอให้โค้ดสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

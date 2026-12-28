@@ -24,10 +24,6 @@ title: Comment redresser une image – Guide complet avec OCR
 url: /fr/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment deskew une image – Guide complet avec OCR
 
 Vous vous êtes déjà demandé **comment deskew image** qui provient d'un scanner bon marché ? Vous n'êtes pas seul. Une page de travers a l'air non professionnel, et surtout, l'inclinaison peut perturber tout moteur OCR essayant de **reconnaître le texte à partir d'une image**.  
@@ -202,8 +198,3 @@ N'hésitez pas à expérimenter avec différents seuils, rayons de débruitage, 
 ---
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous—je serai ravi de vous aider à peaufiner la pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

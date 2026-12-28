@@ -72,10 +72,6 @@ title: 使用 Java 偵測圖像中的語言 – 完整 Aspose OCR 指南
 url: /zh-hant/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 檢測圖像中的語言 – 完整 Aspose OCR 指南
 
 有沒有想過 **如何檢測語言** 在圖片中，而不需要手動指定每種語言？你並不孤單。在許多實際應用中——例如收據掃描器、多語言標示閱讀器或社交媒體圖像分析——能自動辨識語言並提取文字是個改變遊戲規則的功能。  
@@ -286,8 +282,3 @@ A: 請先將 PDF 頁面轉為圖像（例如使用 Aspose PDF 或任何 PDF‑to
 - [如何使用 Aspose.OCR 進行語言選擇的圖像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [提取圖像文字 – Aspose.OCR for Java 基礎教學](/ocr/english/java/ocr-basics/)
 - [如何使用 OCR – Aspose.OCR for Java 進階技術](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

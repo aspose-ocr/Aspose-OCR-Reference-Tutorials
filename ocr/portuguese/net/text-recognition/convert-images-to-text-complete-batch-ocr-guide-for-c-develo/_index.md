@@ -24,10 +24,6 @@ title: Converter Imagens em Texto – Guia Completo de OCR em Lote para Desenvol
 url: /pt/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Imagens em Texto – Guia Completo de OCR em Lote para Desenvolvedores C#
 
 Já precisou **converter imagens em texto** mas ficou preso na pergunta “como processar uma pasta inteira?”? Você não está sozinho. Em muitos projetos do mundo real — pense em digitalização de faturas, arquivamento de recibos ou até mesmo escaneamento de notas manuscritas — os desenvolvedores precisam **extrair texto de imagens** em massa, não um arquivo por vez.
@@ -208,8 +204,3 @@ Cobrimos tudo o que você precisa para **converter imagens em texto** usando os 
 Próximos passos? Experimente encadear os arquivos `.txt` gerados em um motor de busca full‑text como **Lucene.NET**, ou alimentá‑los em um pipeline de aprendizado de máquina para análise de sentimento. Você também pode explorar **salvar OCR como texto** em outros formatos (CSV, JSON) para melhor adequar aos modelos de dados posteriores.
 
 Feliz codificação, e que suas imagens sempre se transformem em texto limpo e pesquisável!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

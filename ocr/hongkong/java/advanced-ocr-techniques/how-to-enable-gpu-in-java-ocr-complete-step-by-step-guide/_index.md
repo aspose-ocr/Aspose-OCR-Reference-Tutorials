@@ -53,10 +53,6 @@ title: 如何在 Java OCR 中啟用 GPU – 完整逐步指南
 url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java OCR 中啟用 GPU – 完整步驟指南
 
 有沒有想過 **how to enable GPU** 在 Java 的光學字符識別 (OCR) 中如何啟用？你並非唯一的提問者——開發者常常問：「能否在不重寫全部程式碼的情況下讓 OCR 更快？」簡短的答案是肯定的，詳細的答案就在此處。在本教學中，我們將逐步說明一個 **java ocr example**，它 **extracts text from JPEG** 檔案，**converts image to text**，並利用 **GPU accelerated OCR** 以極速完成。
@@ -244,8 +240,3 @@ for (String path : imagePaths) {
 - [提取文字圖像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/english/java/ocr-basics/)
 - [在 Java 中使用 Aspose.OCR BufferedImage 將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

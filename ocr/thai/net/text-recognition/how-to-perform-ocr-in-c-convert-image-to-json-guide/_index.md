@@ -22,10 +22,6 @@ title: วิธีทำ OCR ใน C# – คู่มือแปลงภา
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – คู่มือแปลงภาพเป็น JSON
 
 เคยสงสัย **วิธีทำ OCR** บนใบเสร็จ, ใบแจ้งหนี้, หรือเอกสารสแกนใด ๆ ด้วย C# หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนมักติดขัดเมื่อจำเป็นต้องดึงข้อความ *และ*รักษาโครงสร้างโดยไม่ต้องเขียนพาร์เซอร์เองหลายชั่วโมง  
@@ -244,8 +240,3 @@ Console.WriteLine(plainText);
 ต่อไปคุณอาจลองส่ง JSON ไปยังฐานข้อมูล, แสดงกล่องขอบเขตบน UI, หรือทำ OCR เป็นชุดหลายไฟล์ คุณยังสามารถทดลองฟีเจอร์ Aspose อื่น ๆ เช่น การจดจำลายมือหรือการตรวจจับบาร์โค้ด—ทั้งหมดสามารถผสานเข้ากับ pipeline เดียวกันได้
 
 หากเจออุปสรรคใด ๆ ให้กลับไปตรวจสอบเคล็ดลับในส่วน “Load Image File C#” หรือสำรวจเอกสารของ Aspose สำหรับการตั้งค่าขั้นสูง ขอให้สนุกกับการเขียนโค้ดและแปลงภาพเป็นข้อมูลโครงสร้าง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

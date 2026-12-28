@@ -25,10 +25,6 @@ title: Hogyan használjuk a szálkezelést a kép OCR-hez történő betöltés�
 url: /hu/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk szálkezelést a kép betöltéséhez OCR-hez
 
 Gondolkodtál már azon, **hogyan használjunk szálkezelést** a kép betöltéséhez OCR-hez anélkül, hogy lefagyna az alkalmazásod? Ez a helyzet bármikor felmerül, akár asztali szkenner, webszolgáltatás vagy egyszerű szkriptet építesz, amely hatalmas képeket dolgoz fel. A jó hír? Néhány Python sor és a megfelelő szálkezelési minta biztosítja, hogy a felhasználói felület gyors maradjon, miközben az OCR motor varázsol.
@@ -206,8 +202,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

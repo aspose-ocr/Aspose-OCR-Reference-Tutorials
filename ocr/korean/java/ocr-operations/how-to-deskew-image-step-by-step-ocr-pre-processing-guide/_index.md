@@ -22,10 +22,6 @@ title: 이미지 기울기 보정 방법 — 단계별 OCR 전처리 가이드
 url: /ko/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 — 완전한 OCR 전처리 튜토리얼
 
 OCR 엔진에 넣기 전에 **이미지 기울기 보정** 방법이 궁금하셨나요? 영수증을 여러 장 스캔했는데 페이지가 약간 기울어 보이거나 스캔에 무작위 점이 섞여 있는 경우가 있을 겁니다. 이것은 흔한 문제로, 기울어지고 노이즈가 있는 사진은 텍스트 인식을 방해합니다.  
@@ -163,8 +159,3 @@ ocrEngine.getPreprocessing().apply(); // modifies the internal copy
 - **고급 필터** – `setContrastStretch` 혹은 `setBinarization` 같은 저대비 스캔용 필터 적용.  
 
 추가 질문이 있으면 댓글로 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

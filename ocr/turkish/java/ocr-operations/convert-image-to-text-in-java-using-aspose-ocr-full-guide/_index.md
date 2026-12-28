@@ -31,10 +31,6 @@ title: Aspose OCR Kullanarak Java'da Görüntüyü Metne Dönüştürme – Tam 
 url: /tr/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose OCR Kullanarak Görüntüyü Metne Dönüştürme – Tam Kılavuz
 
 Hiç **görüntüyü metne dönüştürme** işlemini düşük seviyeli görüntü işleme hileleriyle uğraşmadan nasıl yapabileceğinizi merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle kaynak bir dosya yolu yerine bir akıştan geldiğinde, tarama dosyalarından veya büyük TIFF belgelerinden metin çıkarmak zorunda kaldığında bir duvara çarpar.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java için Aspose.OCR ile tiff'ten metin çıkarma nasıl yapılır](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Aspose.OCR BufferedImage kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

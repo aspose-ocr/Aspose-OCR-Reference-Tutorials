@@ -53,10 +53,6 @@ title: Wczytaj obraz do OCR, wyodrębnij tekst z regionu – Java
 url: /pl/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wczytaj obraz do OCR, wyodrębnij tekst z regionu – Java
 
 Czy kiedykolwiek potrzebowałeś **wczytać obraz do OCR**, ale nie wiedziałeś, jak ograniczyć skanowanie tylko do części, która Cię interesuje? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o fakturach, formularzach lub dowodach osobistych — chcesz **wyodrębnić tekst z regionu**, który faktycznie zawiera dane, a nie całego obrazu.
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
 - [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR-ować tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

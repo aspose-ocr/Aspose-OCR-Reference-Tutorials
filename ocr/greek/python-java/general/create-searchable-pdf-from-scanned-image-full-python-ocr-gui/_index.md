@@ -33,10 +33,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Σαρωμένη
 url: /el/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Σαρωμένη Εικόνα – Πλήρης Οδηγός Python OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε αναζητήσιμο PDF** από μια σαρωμένη εικόνα χωρίς να πληρώσετε για ακριβά λογισμικά; Δεν είστε μόνοι. Σε πολλά γραφεία, τα PDF εμφανίζονται ως επίπεδες εικόνες — δύσκολες στην αναζήτηση, αδύνατο το αντιγραφή‑επικόλληση, και εφιάλτης για ελέγχους συμμόρφωσης. Τα καλά νέα; Με λίγες γραμμές Python μπορείτε να μετατρέψετε αυτό το στατικό PNG σε πλήρως αναζητήσιμο PDF, και η διαδικασία είναι πιο εύκολη απ' ό,τι νομίζετε.
@@ -271,7 +267,6 @@ python create_searchable_pdf.py
 
 Θα πρέπει να δείτε ένα
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας ανάπτυξη.
@@ -279,8 +274,3 @@ python create_searchable_pdf.py
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

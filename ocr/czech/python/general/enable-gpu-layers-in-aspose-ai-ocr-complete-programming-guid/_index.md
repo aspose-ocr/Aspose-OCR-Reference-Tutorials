@@ -30,10 +30,6 @@ title: Povolení GPU vrstev v Aspose AI OCR – kompletní programovací průvod
 url: /cs/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolení GPU vrstev v Aspose AI OCR – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **povolit GPU vrstvy** při spuštění OCR vylepšeného Aspose AI? Stručně řečeno, můžete přenést první několik transformerových vrstev na grafickou kartu, což často zkrátí dobu inference na polovinu. Tento průvodce vás provede celým procesem – od stažení modelu **download model HuggingFace**, přes **configure LLM model**, až po **improve OCR accuracy** pomocí malého post‑processoru pro kontrolu pravopisu.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

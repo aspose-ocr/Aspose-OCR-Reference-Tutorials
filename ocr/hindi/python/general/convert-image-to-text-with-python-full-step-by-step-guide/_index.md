@@ -26,10 +26,6 @@ title: Python के साथ इमेज को टेक्स्ट मे�
 url: /hi/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को टेक्स्ट में बदलें – पूरा Python ट्यूटोरियल
 
 क्या आपको कभी **इमेज को टेक्स्ट में बदलने** की ज़रूरत पड़ी, लेकिन परिणाम गड़बड़ रहे? आप अकेले नहीं हैं। कई डेवलपर्स को OCR आउटपुट में गलत स्पेलिंग, अनचाहे सिंबल या गलत लाइन ब्रेक्स की समस्या आती है। अच्छी खबर? कुछ ही पंक्तियों के Python कोड और Aspose OCR के साथ, आप किसी भी इमेज से सीधे‑साधे टेक्स्ट को निकाल सकते हैं **और** उसे स्वचालित रूप से साफ़ कर सकते हैं।
@@ -267,8 +263,3 @@ spell_checker.free_resources()
 * परिणामों को वेक्टर डेटाबेस में स्टोर करके सेमेंटिक सर्च करें।
 
 इसे आज़माएँ, मॉडल पैरामीटर्स के साथ प्रयोग करें, और OCR‑से‑टेक्स्ट पाइपलाइन को अपने डेटा‑इंगेस्ट टूलबॉक्स में एक मुख्य घटक बनाएं। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

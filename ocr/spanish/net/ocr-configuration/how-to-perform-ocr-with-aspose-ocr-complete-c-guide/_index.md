@@ -51,10 +51,6 @@ title: Cómo realizar OCR con Aspose.OCR – Guía completa de C#
 url: /es/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar OCR con Aspose.OCR – Guía completa en C#
 
 ¿Alguna vez te has preguntado **cómo realizar OCR** en una factura escaneada sin escribir una tonelada de código repetitivo? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan extraer texto de imágenes, especialmente cuando el formato de salida debe ser JSON para un consumo fácil.
@@ -246,8 +242,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

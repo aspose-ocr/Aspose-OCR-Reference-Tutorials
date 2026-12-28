@@ -43,10 +43,6 @@ title: การจดจำข้อความจากภาพใน C# –
 url: /th/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากภาพใน C# – คู่มือ OCR ครบชุด
 
 เคยสงสัยไหมว่า **recognize text image** ทำได้อย่างไรโดยตรงจากรูปสแกนด้วย C#? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์ใบเสร็จเก่า ดึงข้อมูลจากนามบัตรธุรกิจ หรือแค่แปลงสแกนความละเอียดต่ำให้เป็นข้อความที่แก้ไขได้ ความสามารถในการสกัดข้อความจากภาพเป็นเทคนิคที่นักพัฒนาทุกคนควรมีในเครื่องมือของตน
@@ -236,8 +232,3 @@ A: ไม่ได้โดยตรง ต้องแปลงแต่ละ�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

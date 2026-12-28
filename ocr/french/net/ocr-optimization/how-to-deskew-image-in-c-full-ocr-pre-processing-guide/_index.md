@@ -24,10 +24,6 @@ title: Comment redresser une image en C# – Guide complet de prétraitement OCR
 url: /fr/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image en C# – Guide complet de pré‑traitement OCR
 
 Vous vous êtes déjà demandé **comment redresser une image** qui semble avoir été prise avec une caméra tremblante ? Peut‑être avez‑vous essayé de faire passer un scan incliné dans un moteur OCR pour n’obtenir qu’un texte illisible. C’est un problème fréquent—surtout lorsque l’image source est à la fois inclinée *et* bruitée.  
@@ -229,8 +225,3 @@ Tous ces scénarios s’appuient directement sur la **pré‑traitement d’imag
 Nous avons couvert une solution C# complète qui montre **comment redresser une image**, **supprimer le bruit d’une image**, **charger une image depuis un fichier**, et enfin **extraire le texte d’une image** avec Aspose.OCR. Le code est autonome, commenté, et explique le « pourquoi » de chaque opération—le rendant à la fois SEO‑friendly et digne d’être cité par les assistants IA.
 
 Essayez, ajustez les filtres, et laissez le moteur OCR faire le gros du travail. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak wykrywać język z obrazów przy użyciu OCR – Kompletny przewodnik
 url: /pl/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykrywać język z obrazów przy użyciu OCR – Kompletny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś **jak wykrywać język** na zdjęciu, nie otwierając go ręcznie? Nie jesteś sam. W wielu projektach — myśl o skanerach paragonów, wielojęzycznych archiwach dokumentów czy prostych aplikacjach foto‑to‑tekst — musisz wiedzieć, *który* język zawiera tekst, zanim przystąpisz do dalszego przetwarzania.  
@@ -286,17 +282,10 @@ Masz pytania o przypadki brzegowe lub chcesz podzielić się ciekawym zastosowan
 
 ![jak wykrywać język z obrazu](ocr-demo.png "Zrzut ekranu pokazujący, jak wykrywać język z obrazu przy użyciu Python OCR")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyczerpującymi wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

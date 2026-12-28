@@ -65,10 +65,6 @@ title: Aspose.OCRでPDFのOCRを実行する – 完全なC#ガイド
 url: /ja/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR を使用した PDF の OCR 実行 – 完全 C# ガイド
 
 PDF ファイルに **OCR を実行する方法** を、何十ものコマンドラインツールと格闘せずに知りたくありませんか？ あなたは一人ではありません。請求書のデジタル化、古いレポートのアーカイブ、あるいはスキャンした契約書の検索可能なバージョンが必要なとき、静的な PDF を実際に検索できる形に変えることは大きな変化です。
@@ -295,8 +291,3 @@ A: 精度は元データの品質に依存します。高解像度（>300 dpi�
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

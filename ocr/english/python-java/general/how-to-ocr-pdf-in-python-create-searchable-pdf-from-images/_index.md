@@ -47,10 +47,6 @@ title: How to OCR PDF in Python – Create Searchable PDF from Images
 url: /python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR PDF – Turn Scanned Images into Searchable PDFs
 
 Ever wondered **how to OCR PDF** files when all you have is a scanned image of an invoice or a receipt? You’re not the only one. In many offices the incoming paperwork arrives as flat PNGs or JPEGs, and the next step—making that content searchable—feels like a black‑box.  
@@ -278,17 +274,10 @@ Give it a spin with your own invoices, receipts, or scanned contracts. If you hi
 
 ![How to OCR PDF example showing original image and searchable PDF overlay](placeholder.png "How to OCR PDF example")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

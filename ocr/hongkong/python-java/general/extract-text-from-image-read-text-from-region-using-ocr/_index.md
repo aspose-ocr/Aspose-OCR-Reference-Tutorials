@@ -29,10 +29,6 @@ title: 從圖像提取文字 – 使用 OCR 從區域讀取文字
 url: /zh-hant/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – 使用 OCR 從區域讀取文字
 
 是否曾需要**從圖像提取文字**，但只關注特定部份——例如發票上的總金額？你並非唯一有此需求的人。在許多實務專案中，你會發現自己需要**從區域讀取文字**，而不是解析整張圖片。幸好，只要幾行 Python 程式碼，就能載入圖像以供 OCR、定義感興趣區域（ROI），並精確擷取所需的字元。
@@ -225,7 +221,6 @@ for name, rect in fields.items():
 
 歡迎自行實驗
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -233,8 +228,3 @@ for name, rect in fields.items():
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

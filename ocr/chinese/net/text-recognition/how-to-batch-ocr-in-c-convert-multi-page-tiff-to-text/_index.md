@@ -19,10 +19,6 @@ title: 如何在 C# 中批量 OCR – 将多页 TIFF 转换为文本
 url: /zh/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR – 将多页 TIFF 转换为文本
 
 是否曾经想过 **如何批量 OCR** 一堆扫描页，而不必为每张图像写一个循环？你并不是唯一有此困惑的人。在许多项目中——比如发票处理或档案数字化——**将 TIFF 转换为文本** 的需求每天都会出现，而一次只处理一页很快就会变成噩梦。
@@ -250,8 +246,3 @@ ocrEngine.AutoRotate = true;             // Detects rotated text automatically
 准备好下一步了吗？尝试将此方法与 PDF 生成库结合，生成可搜索的 PDF，或将输出写入数据库以构建可检索的档案。你也可以通过将 `Image.FromMultiPageFile` 替换为 `Image.FromFile` 来实验其他图像格式（PNG、JPEG）。
 
 对 OCR、授权或性能调优还有其他疑问？在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

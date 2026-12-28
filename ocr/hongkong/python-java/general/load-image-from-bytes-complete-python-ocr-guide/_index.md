@@ -20,10 +20,6 @@ title: 從位元組載入圖像 – 完整 Python OCR 指南
 url: /zh-hant/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從位元組載入圖像 – 完整的 Python OCR 指南
 
 是否曾經需要在 Python 中 **load image from bytes**，卻不確定如何從中取得文字？你並不孤單。在許多實務專案中，你會收到原始位元組串流的圖像——例如 API 回應、訊息佇列或資料庫 BLOB——接下來通常要 **extract text from image**。  
@@ -208,8 +204,3 @@ for txt in texts:
 --- 
 
 *祝程式開發愉快，願你的位元組永遠轉換成可讀文字！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

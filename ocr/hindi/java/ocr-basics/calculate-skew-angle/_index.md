@@ -66,12 +66,6 @@ url: /hi/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.OCR का उपयोग करके स्कैन किए गए दस्तावेज़ को घुमाने और स्क्यू एंगल की गणना कैसे करें
 
 ## परिचय
@@ -232,10 +226,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

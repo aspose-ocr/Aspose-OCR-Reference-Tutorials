@@ -37,10 +37,6 @@ title: Afbeelding voor OCR voorbewerken – Verhoog de nauwkeurigheid met voorve
 url: /nl/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – Verhoog Nauwkeurigheid met Preprocessing
 
 Heb je je ooit afgevraagd waarom je OCR‑resultaten eruitzien als een warboel, terwijl de bronafbeelding er prima uitziet? In de meeste gevallen zit de boosdoener verborgen in de afbeelding—scheefstand, ruis, laag contrast—dingen die zelfs de slimste herkenner in de war brengen. **Preprocess image for OCR** en je zult een dramatische kwaliteitsverbetering zien.  
@@ -227,15 +223,8 @@ public class PreprocessDemo {
 
 Sla dit op als `PreprocessDemo.java`, voeg de Aspose OCR JAR toe aan je classpath (of declareer het in Maven), en voer uit:
 
-
-
 ## Wat moet je hierna leren?
 
 - [Hoe OCR‑beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe de scheefstandhoek te berekenen in Java met Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

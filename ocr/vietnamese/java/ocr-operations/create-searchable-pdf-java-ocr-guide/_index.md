@@ -23,10 +23,6 @@ title: Tạo PDF có thể tìm kiếm – Hướng dẫn OCR Java
 url: /vi/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể Tìm kiếm – Hướng dẫn OCR Java
 
 Bạn đã bao giờ cần **tạo các tệp PDF có thể tìm kiếm** từ một đống sách đã quét nhưng lại gặp khó khăn ngay từ bước đầu tiên? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp cùng một rào cản khi các PDF của họ trông giống như hình ảnh tĩnh và không thể được các công cụ tìm kiếm lập chỉ mục. Tin tốt là gì? Chỉ với vài dòng Java và một engine OCR có thể tận dụng GPU, bạn có thể biến những PDF chỉ có hình ảnh thành tài liệu có thể tìm kiếm hoàn toàn trong chớp mắt.
@@ -241,8 +237,3 @@ Hãy thử, điều chỉnh các thiết lập cho phù hợp với phần cứn
 ---
 
 ![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="luồng công việc tạo pdf có thể tìm kiếm"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

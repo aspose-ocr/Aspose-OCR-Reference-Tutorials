@@ -25,10 +25,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Offline szövegkinyerési útmutató
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#‑ban – Offline szövegkinyerési útmutató
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy C# alkalmazásban anélkül, hogy bármilyen adatot a felhőbe küldenénk? Nem vagy egyedül. Sok fejlesztőnek megbízható módra van szüksége a *szöveg kép fájlokból történő kinyerésére*, miközben mindent helyben tart – különösen érzékeny dokumentumok esetén.
@@ -182,8 +178,3 @@ Most már egy szilárd, vég‑től‑végig megoldással rendelkezel arra, **ho
 Ne feledd, a sikeres OCR kulcsa a jó erőforrások, a megfelelő előfeldolgozás és a szélhelyzetek (pl. többoldalas dokumentumok) kezelése. Kísérletezz más nyelvekkel, finomhangold a motor beállításait, vagy integráld a kódot egy nagyobb munkafolyamatba.
 
 Boldog kódolást, és legyen a szöveged mindig olvasható! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

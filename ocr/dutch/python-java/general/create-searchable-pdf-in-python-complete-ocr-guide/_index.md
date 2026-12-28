@@ -55,10 +55,6 @@ title: Maak een doorzoekbare PDF in Python – Complete OCR‑gids
 url: /nl/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken in Python – Complete OCR-gids
 
 Heb je ooit een **zoekbare PDF** moeten maken van een gescand contract, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst een bitmap‑afbeelding willen omzetten naar een tekst‑doorzoekbaar document. Het goede nieuws is dat je met een klein Python‑script **afbeelding naar PDF kunt converteren**, de OCR‑engine elk woord laat herkennen, en uiteindelijk een perfect doorzoekbaar bestand krijgt.
@@ -297,8 +293,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

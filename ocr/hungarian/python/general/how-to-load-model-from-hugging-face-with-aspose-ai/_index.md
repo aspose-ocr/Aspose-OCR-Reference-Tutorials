@@ -53,10 +53,6 @@ title: Hogyan töltsünk be modellt a Hugging Face-ről az Aspose AI segítség�
 url: /hu/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be modellt a Hugging Face-ről az Aspose AI-val
 
 Valaha is elgondolkodtál **hogyan töltsünk be modellt a Hugging Face-ről**, amikor az Aspose AI-val dolgozol? Nem vagy egyedül. Sok projektben a legnagyobb súrlódási pont az, hogy a távoli modellt a helyi GPU-ra juttassuk anélkül, hogy a hajunkat tépelnénk.  
@@ -253,8 +249,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan állítsuk be az Aspose OCR licencet és ellenőrizzük Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan OCR-eljük a képszöveget nyelv szerint az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

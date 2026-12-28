@@ -23,10 +23,6 @@ title: Tạo PDF có thể tìm kiếm từ TIF – Chuyển đổi hình ảnh 
 url: /vi/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ TIF – Hướng dẫn đầy đủ bằng C#
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một hoá đơn đã quét nhưng không chắc làm sao để giữ cho văn bản có thể tìm kiếm và siêu dữ liệu tệp gọn gàng? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá, PDF phải vừa có thể đọc được bởi máy móc vừa được gắn thẻ đúng cách với các thông tin như tiêu đề, tác giả và ngưỡng độ tin cậy.
@@ -194,8 +190,3 @@ Tất cả các mở rộng này dựa trên mẫu cốt lõi chúng ta vừa kh
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose.OCR để cập nhật các API mới nhất.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

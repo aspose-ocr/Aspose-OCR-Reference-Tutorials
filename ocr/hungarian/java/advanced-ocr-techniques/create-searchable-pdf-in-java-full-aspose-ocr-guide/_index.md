@@ -62,10 +62,6 @@ title: Kereshető PDF létrehozása Java-ban – Teljes Aspose OCR útmutató
 url: /hu/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Java-ban – Teljes Aspose OCR útmutató
 
 Valaha is elgondolkodtál, hogyan lehet **kereshető PDF** fájlokat közvetlenül Java-ból anélkül, hogy tucatnyi parancssori eszközzel kellene bajlódni? Nem vagy egyedül. Sok fejlesztő akad el, amikor beolvasott PDF-eket kell szövegkereshető dokumentumokká alakítani, különösen ha a forrás PDF-ek több oldalasak.
@@ -272,8 +268,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java használatával](/ocr/english/java/ocr-operations/)
 - [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [PDF dokumentumok OCR felismerése Aspose.OCR for Java-ban (spanyol)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

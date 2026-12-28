@@ -61,10 +61,6 @@ title: Melhore a Precisão do OCR em Python – Guia Completo
 url: /pt/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melhore a Precisão do OCR em Python – Guia Completo
 
 Já se perguntou como **melhorar a precisão do OCR** quando o texto que você está escaneando contém símbolos estranhos, códigos de produto ou nomes de marcas? Você não está sozinho. Em muitos projetos o motor padrão simplesmente gera lixo, e isso é um verdadeiro obstáculo à produtividade.
@@ -303,17 +299,10 @@ Tem perguntas ou um caso extremo? Deixe um comentário abaixo, e feliz codifica�
 
 ![improve OCR accuracy
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Reconhecer texto em imagem com Aspose OCR para múltiplos idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Trích xuất văn bản từ hình ảnh trong Python – Hướng dẫn
 url: /vi/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong Python – Hướng dẫn OCR hàng loạt đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—các nhà phát triển luôn phải đối mặt với thách thức chuyển đổi các tệp PDF đã quét, biên lai chụp ảnh, hoặc ảnh chụp màn hình thành văn bản có thể tìm kiếm. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, cho thấy cách **chuyển đổi hình ảnh đã quét thành văn bản**, nhận dạng văn bản từ ảnh, và thậm chí **liệt kê các tệp hình ảnh theo kiểu python**. Khi kết thúc, bạn sẽ có một script có thể tái sử dụng để xử lý toàn bộ thư mục chỉ trong một lần.
@@ -284,8 +280,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn chi tiết](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

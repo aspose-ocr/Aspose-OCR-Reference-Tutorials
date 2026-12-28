@@ -23,10 +23,6 @@ title: How to Deskew Image – Complete Guide with OCR
 url: /python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image – Complete Guide with OCR
 
 Ever wondered **how to deskew image** that came out of a cheap scanner? You're not alone. A crooked page looks unprofessional, and more importantly, the tilt can throw off any OCR engine trying to **recognize text from image**.  
@@ -201,8 +197,3 @@ Feel free to experiment with different thresholds, denoise radii, or even swap t
 ---
 
 *Happy coding! If you run into trouble, drop a comment below—I'll be glad to help you fine‑tune the pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

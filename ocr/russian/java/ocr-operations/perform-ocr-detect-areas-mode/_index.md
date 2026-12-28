@@ -59,12 +59,6 @@ url: /ru/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в текст на Java с использованием Aspose.OCR Detect Areas Mode
 
 ## Введение
@@ -216,10 +210,3 @@ printResult(result);
 - [Распознавание текста на изображении с полным руководством Aspose OCR на Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Как выполнять OCR текста изображения с выбором языка, используя Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Преобразование изображения в текст — распознавание текста и получение прямоугольников текстовых областей](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

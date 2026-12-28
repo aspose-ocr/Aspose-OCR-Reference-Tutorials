@@ -48,10 +48,6 @@ title: 如何在 Python 中使用 OCR —— 从 TIFF 中提取文本
 url: /zh/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 OCR – 从 TIFF 提取文本
 
 有没有想过 **how to use OCR in Python** 将扫描的书籍转换为可编辑的文本？你并不是唯一遇到这个难题的人——开发者、研究人员和爱好者在处理多页 TIFF 图像时都会碰到这个障碍。好消息是？使用 **ocr library python**，你可以启动一个小型 OCR 引擎，指向 TIFF 文件，几秒钟内即可获得干净、可搜索的文本。
@@ -242,8 +238,3 @@ for page, result in zip(tiff_image.pages, page_results):
 - [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR for Java 提取 TIFF 文本](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [使用 Aspose OCR 从流中执行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

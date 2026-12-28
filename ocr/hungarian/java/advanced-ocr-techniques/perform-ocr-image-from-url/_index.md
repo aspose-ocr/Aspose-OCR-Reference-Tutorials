@@ -40,12 +40,6 @@ url: /hu/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL‑ből szöveg kinyerése az Aspose.OCR for Java segítségével
 
 Ebben a gyakorlati **Aspose OCR Java tutorial**‑ban megtudja, hogyan **szöveg kinyerése egy URL‑ről** a webcímekről származó képekkel, mindössze néhány kódsorral. A útmutató végére egy kész, futtatható Java kódrészletet kap, amely közvetlenül letölti a képet egy webcímről, futtatja az Aspose.OCR magas pontosságú motorját, és visszaadja a tiszta szöveget valamint a részletes JSON metaadatokat. Ez a munkafolyamat ideális webkötélőkhöz, automatizált dokumentumcsővezetékekhez, vagy bármely rendszerhez, amelynek online képeket kell kereshető szöveggé alakítania.
@@ -192,10 +186,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

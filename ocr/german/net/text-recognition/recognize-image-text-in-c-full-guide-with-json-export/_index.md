@@ -22,10 +22,6 @@ title: Bildtext in C# erkennen – Vollständige Anleitung mit JSON‑Export
 url: /de/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize image text in C# – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **recognize image text** von einem gescannten Kassenbon benötigen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollen? Sie sind nicht allein. In vielen realen Anwendungen—Ausgaben‑Tracker, Rechnungs‑Verarbeiter, sogar Barrierefrei‑Tools—ist das Herausziehen der Wörter aus einem Bild das erste Hindernis.  
@@ -245,8 +241,3 @@ Was kommt als Nächstes? Versuchen Sie, Aspose durch eine andere Engine (Tessera
 Haben Sie Fragen zu Skalierung, Fehlerbehandlung oder der Integration mit Azure Functions? Hinterlassen Sie einen Kommentar oder melden Sie sich auf GitHub. Viel Spaß beim Coden, und möge Ihre OCR immer scharf sein! 
 
 ![Screenshot der OCR‑JSON‑Ausgabe – Beispiel für recognize image text](https://example.com/ocr-example.png "Beispiel für recognize image text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z pliku TIFF przy użyciu silnika OCR Aspose – ko
 url: /pl/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst z TIFF – Pełny przykład silnika OCR w C#
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z TIFF** obrazów, ale nie byłeś pewien, która biblioteka poradzi sobie z plikami wielostronicowymi bez mnóstwa obejść? Nie jesteś jedyny. W wielu starszych systemach dokumenty przychodzą jako skany wielostronicowych TIFF‑ów, a wyciągnięcie surowego tekstu jest niezbędną funkcją dla wyszukiwania, zgodności lub automatyzacji wprowadzania danych.
@@ -257,8 +253,3 @@ Jeśli interesują Cię inne formaty obrazów, ten sam schemat działa dla PDF�
 ## Podsumowanie
 
 Przeszliśmy przez **kompletny przykład silnika OCR**, który pozwala **wyodrębnić tekst z TIFF** przy użyciu Aspose OCR, generując czysty JSON i opcjonalny XML dla dowolnego downstreamowego przepływu pracy. Kod jest samodzielny, a wyjaśnienia opisują „dlaczego” każdego kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

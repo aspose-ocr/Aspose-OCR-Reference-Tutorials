@@ -55,10 +55,6 @@ title: Python OCR로 이미지에서 텍스트 추출 – 이미지 OCR 방법
 url: /ko/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 – Python OCR 사용법
 
 특수 문자 “Ł”, “Ž”, “ß” 같은 것이 포함된 **이미지에서 텍스트를 추출**해야 하는데 어떤 라이브러리를 써야 할지 고민한 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 스캔한 영수증, 다국어 표지판, 혹은 역사적 문서—에서는 **특수 문자 인식**이 가능한 데이터셋을 만들 수 있는지와 전혀 만들 수 없는지를 가르는 중요한 요소가 됩니다.
@@ -292,8 +288,3 @@ A: 가능합니다. `main` 함수를 `Path(folder).glob("*.png")` 루프 안에 
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 이용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 활용한 이미지 텍스트 OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

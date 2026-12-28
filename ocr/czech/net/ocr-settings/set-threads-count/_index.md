@@ -13,10 +13,6 @@ url: /cs/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit počet vláken pro zlepšení přesnosti OCR
 
 ## Úvod
@@ -128,10 +124,3 @@ Nastavení **počtu vláken** je jednoduchý, ale výkonný způsob, jak **zlep�
 **Poslední aktualizace:** 2026-04-29  
 **Testováno s:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

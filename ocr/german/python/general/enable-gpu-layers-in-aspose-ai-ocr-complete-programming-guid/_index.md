@@ -32,10 +32,6 @@ title: GPU‑Schichten in Aspose AI OCR aktivieren – Vollständiger Progra
 url: /de/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑Schichten in Aspose AI OCR aktivieren – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, wie man **GPU‑Schichten** aktiviert, wenn man Aspose AI‑unterstütztes OCR ausführt? Kurz gesagt, Sie können die ersten paar Transformator‑Schichten auf die Grafikkarte auslagern, was die Inferenzzeit oft halbiert. Dieser Leitfaden führt Sie durch den gesamten Prozess – vom Abrufen des Modells **download model HuggingFace**, über **configure LLM model** bis hin zu **improve OCR accuracy** mit einem kleinen Rechtschreib‑Check‑Post‑Processor.
@@ -239,8 +235,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [OCR‑Genauigkeit mit Rechtschreibprüfung in Bildern verbessern](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR‑Genauigkeit – Erkennungs‑Bereich‑Modus](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

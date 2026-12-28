@@ -31,10 +31,6 @@ title: Lakukan OCR pada Gambar dengan Python – Panduan Lengkap
 url: /id/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dengan Python – Panduan Lengkap
 
 Pernah membutuhkan untuk **perform OCR on image** file tetapi tidak yakin harus mulai dari mana di Python? Anda tidak sendirian. Baik Anda mendigitalkan kwitansi, mengambil data dari formulir survei yang berisik, atau sekadar mengubah PDF yang dipindai menjadi teks yang dapat dicari, kemampuan mengekstrak teks dari formulir yang dipindai adalah masalah harian bagi banyak pengembang.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara Menggunakan AspOCR: Filter Pra‑proses Gambar OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

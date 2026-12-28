@@ -24,10 +24,6 @@ title: 'Tutoriel OCR Python : Extraire le texte des tableaux à partir d''images
 url: /fr/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel OCR Python : Extraire le texte d’un tableau à partir d’images
 
 Vous avez déjà eu besoin d’un **python ocr tutorial** qui montre réellement comment extraire un tableau d’un formulaire numérisé ? Vous n’êtes pas le seul. La plupart des tutoriels s’arrêtent à l’extraction de texte générique, vous laissant deviner comment isoler cette grille de données qui vous intéresse.  
@@ -232,8 +228,3 @@ Chacune de ces extensions s’appuie sur les concepts de base abordés dans ce *
 ---
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous—je serai ravi de vous aider à affiner l’extraction.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

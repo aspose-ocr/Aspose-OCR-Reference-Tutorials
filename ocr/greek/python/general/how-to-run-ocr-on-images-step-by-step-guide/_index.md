@@ -24,10 +24,6 @@ title: Πώς να εκτελέσετε OCR σε εικόνες – Οδηγός
 url: /el/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR – Πλήρης Οδηγός για Ακριβή Εξαγωγή Κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε ένα στιγμιότυπο οθόνης γεμάτο τυπογραφικά λάθη; Δεν είστε μόνοι. Σε πολλά έργα, οι προγραμματιστές χρειάζονται να εξάγουν καθαρό, αναζητήσιμο κείμενο από σαρωμένα έγγραφα, αποδείξεις ή ακόμη και memes, και η ακατέργαστη έξοδος μπορεί να είναι ακατάστατη. Τα καλά νέα; Με λίγες γραμμές Python μπορείτε να φορτώσετε μια εικόνα, να τρέξετε τη μηχανή OCR και στη συνέχεια να ενισχύσετε τα αποτελέσματα με έναν AI‑ενισχυμένο post‑processor.  
@@ -202,8 +198,3 @@ python ocr_demo.py
 Καλό κώδικα! 🚀
 
 ![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

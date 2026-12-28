@@ -31,10 +31,6 @@ title: Python ile Görüntüde OCR Yapın – Tam Adım Adım Kılavuz
 url: /tr/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Görüntü Üzerinde OCR Gerçekleştirme – Tam Adım‑Adım Kılavuz
 
 Üçüncü taraf bir hizmete göndermeden **görüntü üzerinde OCR gerçekleştirme** dosyalarını nasıl yapacağınızı hiç merak ettiniz mi? Yalnız değilsiniz. Pek çok projede—pasaport tarayıcıları, fiş dijitalleştiricileri veya arşivleme araçları—bir resimden ham metni elde etmek ilk engeldir.  
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

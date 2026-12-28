@@ -42,10 +42,6 @@ title: 在 C# 中识别文本图像 – 完整 OCR 指南
 url: /zh/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别文本图像 – 完整 OCR 教程
 
 有没有想过如何直接从扫描的照片中 **识别文本图像**？你并不是唯一的疑问者。无论是数字化旧收据、从名片中提取数据，还是将低分辨率扫描件转换为可编辑文本，能够从图像中提取文字都是每位开发者工具箱中必备的技巧。
@@ -235,8 +231,3 @@ Console.WriteLine(text);
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

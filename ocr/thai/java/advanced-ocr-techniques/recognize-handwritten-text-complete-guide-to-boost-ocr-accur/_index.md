@@ -49,10 +49,6 @@ title: วิธีรัน OCR บนรูปภาพและจดจำ�
 url: /th/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรัน OCR บนภาพและจดจำข้อความที่เขียนด้วยมือ
 
 เคยต้องการ **จดจำข้อความที่เขียนด้วยมือ** จากรูปภาพแต่กลับได้ผลลัพธ์เป็นตัวอักษรไร้สาระหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—แอปรับใบเสร็จ, แอปจดบันทึก, หรือเครื่องมือจัดเก็บข้อมูล—OCR สำหรับข้อความที่เขียนด้วยมืออาจรู้สึกเหมือนตามล่าตัวเป้าหมายที่เคลื่อนที่  
@@ -293,11 +289,6 @@ A: จำเป็นต้องมีไลเซนส์เชิงพา�
 **ทดสอบด้วย:** Example OCR Library 3.2.1 (Java)  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -316,11 +307,3 @@ for (String path : imagePaths) {
 - [ตัวอย่าง Aspose Ocr Java จดจำข้อความจากภาพ Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [ประมวลผลล่วงหน้าภาพ OCR ใน Java เพื่อเพิ่มความแม่นยำและดึงข้อความ](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [วิธีเปิดใช้งาน GPU สำหรับ OCR ใน Java จดจำข้อความจากภาพ](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

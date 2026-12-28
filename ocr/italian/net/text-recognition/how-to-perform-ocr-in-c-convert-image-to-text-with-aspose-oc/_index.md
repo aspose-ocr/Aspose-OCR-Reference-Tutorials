@@ -31,10 +31,6 @@ title: Come eseguire l'OCR in C# – Convertire l'immagine in testo con Aspose O
 url: /it/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR in C# – Guida completa
 
 Ti sei mai chiesto **come eseguire OCR** in un'applicazione C# senza dover combattere con l'elaborazione di immagini a basso livello? Non sei l'unico. Molti sviluppatori hanno bisogno di un modo affidabile per **convertire immagine in testo**, soprattutto quando si tratta di documenti scansionati o foto di ricevute. In questo tutorial vedremo passo passo come caricare un'immagine per OCR, eseguire il motore di riconoscimento e infine leggere il testo estratto—tutto con Aspose OCR.
@@ -233,14 +229,8 @@ Sentiti libero di lasciare un commento se incontri difficoltà o scopri un trucc
 
 ![How to perform OCR example](/images/ocr-example.png "How to perform OCR in C# – visual overview")
 
-
 ## Tutorial correlati
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

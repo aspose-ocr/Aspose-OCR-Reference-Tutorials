@@ -29,10 +29,6 @@ title: Förbehandla bild för OCR i C# – Komplett Aspose OCR‑guide
 url: /sv/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild för OCR i C# – Komplett Aspose OCR‑guide
 
 Har du någonsin funderat på hur man **preprocess image for OCR** så att motorn läser varje tecken felfritt? Du är inte ensam. I många verkliga projekt—tänk skannade kvitton, suddiga ID‑foton eller roterade fakturor—räcker inte den råa bilden. Den goda nyheten? Med Aspose OCR‑biblioteket kan du rensa, räta upp och ta bort brus i en bild med några få rader kod, och sedan skicka den till OCR‑motorn för perfekta resultat.
@@ -217,8 +213,3 @@ Att förstå dessa nyanser hjälper dig att avgöra **when to preprocess image f
 ## Slutsats
 
 Vi har precis gått igenom hur man **preprocess image for OCR** i C# med Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

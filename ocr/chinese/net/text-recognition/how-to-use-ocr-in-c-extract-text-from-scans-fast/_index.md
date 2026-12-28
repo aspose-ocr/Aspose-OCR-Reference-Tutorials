@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 快速从扫描件中提取文本
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 快速从扫描件中提取文本
 
 Ever wondered **how to use OCR** to pull readable text out of a stack of scanned TIFF files? You're not the only one. In many real‑world projects—think invoice digitisation, archival of historic documents, or simply making PDFs searchable—developers need a reliable way to **extract text from scans** without breaking a sweat.
@@ -256,8 +252,3 @@ class Program
 | **GPU not detected** but `UseGpu = true` | 引擎会静默回退到 CPU，你可以在构造后检查 `ocrEngine.IsGpuAvailable`。 |
 | **Wrong language pack** leads to garbled output | 始终显式设置 `ocrEngine.Language`；默认可能是 `Language.Unknown`。 |
 | **File path contains Unicode characters** | 使用 `Path.GetFullPath` 进行规范化，或在 Windows 上对超长路径前缀 `@"\\?\"`。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

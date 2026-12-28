@@ -43,10 +43,6 @@ title: CPU पर मॉडल चलाएँ – Aspose AI के साथ GP
 url: /hi/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CPU पर मॉडल चलाएँ – Aspose AI के साथ GPU मेमोरी उपयोग घटाएँ
 
 क्या आपने कभी सोचा है कि **CPU पर मॉडल चलाना** कैसे संभव है जब आपके सर्वर में GPU नहीं है? या शायद आप एक सीमित GPU पर मेमोरी‑ओवर‑फ़्लो त्रुटियों से जूझ रहे हैं और **GPU मेमोरी उपयोग घटाना** चाहते हैं बिना बहुत अधिक गति खोए। इस गाइड में हम ठीक‑ठीक यही करेंगे: एक पोस्ट‑प्रोसेसर जोड़ना, Aspose AI को CPU पर इनिशियलाइज़ करना, और GPU लेयर्स की संख्या को इस तरह ट्यून करना कि मेमोरी फ़ुटप्रिंट बहुत छोटा रहे।
@@ -206,8 +202,3 @@ def switch_to_gpu(layers=12):
 - [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/english/)
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – स्टेप‑बाय‑स्टेप गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

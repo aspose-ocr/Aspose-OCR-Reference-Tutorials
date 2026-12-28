@@ -35,10 +35,6 @@ title: распознавание текста с изображения с по
 url: /ru/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения с помощью Aspose OCR – полное руководство
 
 Когда‑то вам нужно **распознать текст с изображения**, но результаты OCR выглядят как набор бессвязных символов? Вы не одиноки. Во многих реальных проектах сырые выводы лишены пунктуации, путают цифры или просто не работают с низкокачественными сканами.  
@@ -101,8 +97,6 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 
 Здесь происходит волшебство. Переключив пару свойств, вы указываете Aspose загрузить последнюю модель Qwen2.5‑3B‑Instruct с Hugging Face при первом запуске. При последующих запусках будет использоваться кэшированная копия, так что после начальной загрузки сетевых задержек не будет.
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -110,8 +104,3 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Как выполнять OCR текста изображения с учётом языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

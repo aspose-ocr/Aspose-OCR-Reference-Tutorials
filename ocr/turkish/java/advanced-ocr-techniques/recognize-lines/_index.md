@@ -67,12 +67,6 @@ url: /tr/java/advanced-ocr-techniques/recognize-lines/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Örneği – Görüntülerde Satırları Tanıma
 
 ## Giriş
@@ -208,10 +202,3 @@ A: Evet. Aspose web sitesinden ücretsiz bir deneme indirin [burada](https://r
 - [Aspose.OCR Algıla Alanları Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Görüntülerden Metin Çıkarma – İzin Verilen Karakterler](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Aspose.OCR BufferedImage Kullanarak Java'da Görüntüyü Metne Dönüştür](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

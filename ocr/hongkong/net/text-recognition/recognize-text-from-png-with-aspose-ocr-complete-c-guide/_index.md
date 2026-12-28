@@ -64,10 +64,6 @@ title: 使用 Aspose OCR 從 PNG 識別文字 – 完整 C# 教程
 url: /zh-hant/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 識別文字（Aspose OCR）完整 C# 指南
 
 有沒有需要在 .NET 應用程式中 **recognize text from png** 檔案？使用 Aspose OCR，您可以快速 **extract text from scanned pages** 並 **perform OCR on images**，無需與底層影像處理糾纏。在本教學中，我們將逐步說明一個可直接執行的 C# 範例，解釋每一行程式碼的意義，並示範如何將其套用到實務專案中。
@@ -302,8 +298,3 @@ for (int pageNum = 1; pageNum <= pdf.Pages.Count; pageNum++)
 - [使用 Aspose.OCR 進行語言選擇的 C# 影像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [從影像提取文字 – 使用 Aspose.OCR 識別行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [從影像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

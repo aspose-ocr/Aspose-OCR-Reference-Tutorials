@@ -35,10 +35,6 @@ title: 'OCR coréen avec Aspose : convertir une image en PDF et extraire le te
 url: /fr/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR de langue coréenne avec Aspose : Convertir une image en PDF et extraire le texte en C#
 
 Vous vous êtes déjà demandé comment exécuter **Korean Language OCR** sur une image sans envoyer quoi que ce soit dans le cloud ? Vous n'êtes pas le seul. Que vous numérisiez des panneaux de rue, traitiez des reçus ou construisiez un index de recherche multilingue, pouvoir reconnaître les caractères coréens localement peut vous faire gagner du temps, de l'argent et éviter des problèmes de confidentialité.
@@ -280,8 +276,3 @@ Quelles sont les prochaines étapes
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Reconnaître du texte sur une image avec Aspose OCR pour plusieurs langues](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

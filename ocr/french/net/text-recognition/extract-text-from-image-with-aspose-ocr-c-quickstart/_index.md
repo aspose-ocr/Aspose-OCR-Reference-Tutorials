@@ -24,10 +24,6 @@ title: Extraire le texte d'une image avec Aspose OCR – Démarrage rapide C#
 url: /fr/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à partir d'une image avec Aspose OCR – Démarrage rapide C#
 
 Vous avez déjà eu besoin d'**extraire du texte à partir d'une image** mais vous ne saviez pas quelle bibliothèque choisir ? Vous n'êtes pas seul—les développeurs luttent constamment pour lire du texte à partir de fichiers jpg, surtout lorsque le contenu est dans une écriture non latine. Bonne nouvelle ? Avec Aspose OCR, vous pouvez exécuter l'OCR sur des fichiers image en quelques lignes de code C#, et la bibliothèque se charge de télécharger les packs de langues à la demande.
@@ -250,8 +246,3 @@ Prêt pour l'étape suivante ? Essayez :
 * Intégrer le flux OCR dans une API ASP.NET Core afin que d'autres services puissent demander l'extraction de texte à la demande.
 
 Bon codage, et que vos images soient toujours suffisamment nettes pour un OCR parfait !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

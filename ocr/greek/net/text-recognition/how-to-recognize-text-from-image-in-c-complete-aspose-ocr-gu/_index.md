@@ -27,10 +27,6 @@ title: Πώς να αναγνωρίσετε κείμενο από εικόνα �
 url: /el/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναγνωρίσετε Κείμενο από Εικόνα – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναγνωρίσετε κείμενο από εικόνα** όταν το αρχείο είναι τεράστιο και η CPU σας νιώθει σαν να είναι σε κίνηση; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε σάρωση τιμολογίων ή μαζική αρχειοθέτηση εγγράφων—το στενότερο σημείο είναι συνήθως το βήμα OCR, όχι το υπόλοιπο της αλυσίδας.
@@ -236,8 +232,3 @@ Processing time: 2.87s
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Πώς να χρησιμοποιήσετε Aspose OCR για JSON αποτέλεσμα στην αναγνώριση εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

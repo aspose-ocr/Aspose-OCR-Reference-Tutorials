@@ -15,10 +15,6 @@ url: /cs/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení přesnosti OCR pomocí kontroly pravopisu na obrázcích
 
 Když pracujete s optickým rozpoznáváním znaků (OCR), konečným cílem je **zlepšit přesnost OCR**, aby extrahovaný text odpovídal původnímu obrázku dokonale. Nesprávně napsaná slova jsou častým zdrojem chyb, zejména když je zdrojový obrázek šumivý nebo obsahuje neobvyklá písma. Aspose.OCR pro .NET nabízí vestavěné funkce kontroly pravopisu, které nejen opravují tyto chyby, ale také vám umožňují rozšířit engine o vlastní slovníky. V tomto tutoriálu se naučíte, jak použít kontrolu pravopisu ke zvýšení výsledků OCR, zobrazíte výstup před a po, a zjistíte, jak přizpůsobit proces korekce vašim konkrétním jazykovým potřebám.
@@ -168,10 +164,3 @@ A5: Navštivte [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) pro komunit
 **Poslední aktualizace:** 2026-04-29  
 **Testováno s:** Aspose.OCR pro .NET latest version  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

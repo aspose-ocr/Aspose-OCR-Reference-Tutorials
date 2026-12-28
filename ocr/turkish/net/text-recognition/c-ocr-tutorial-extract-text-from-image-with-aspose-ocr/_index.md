@@ -22,10 +22,6 @@ title: 'c# ocr öğretici: Aspose OCR ile Görüntüden Metin Çıkarma'
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Eğitimi – Aspose OCR ile Görüntüden Metin Çıkarma
 
 Gerçekten çalışan bir **c# ocr tutorial** mı arıyorsunuz? Bu rehberde Aspose.OCR kütüphanesini kullanarak **görüntüden metin çıkarma** ve **JPG dosyalarında OCR gerçekleştirme** nasıl yapılacağını göstereceğiz. İster bir fiş tarayıcı, bir belge arşivleyici oluşturuyor olun, ister sadece resimlerden metin okumaya meraklı olun, aşağıdaki adımlar sizi sıfırdan çalışan koda dakikalar içinde ulaştıracak.
@@ -196,8 +192,3 @@ Az önce **c# ocr tutorial**'ı tamamladınız; bu, Aspose.OCR kullanarak **gör
 Bir sonraki adıma hazır mısınız? İngilizce fişleri tanımak için `OcrLanguage.Russian` yerine `OcrLanguage.English` kullanmayı deneyin veya doğruluğu ince ayarlamak için `OcrEngine.Settings` seçenekleriyle (ör. `PageSegmentationMode`, `ImagePreprocessing`) oynayın. Çıktıyı bir veritabanına entegre edebilir, PDF oluşturabilir veya bir çeviri API'sine besleyebilirsiniz.
 
 Herhangi bir sorunla karşılaşırsanız, Aspose.OCR belgelerine bakın veya aşağıya yorum bırakın. Kodlamanız keyifli olsun ve OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

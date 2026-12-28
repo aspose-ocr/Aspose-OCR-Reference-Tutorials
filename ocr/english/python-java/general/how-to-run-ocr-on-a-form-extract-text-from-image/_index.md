@@ -21,10 +21,6 @@ title: how to run ocr on a form – extract text from image
 url: /python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to run ocr on a form – extract text from image
 
 Ever wondered **how to run ocr** on a scanned document without spending hours fiddling with obscure libraries? You're not alone. In many projects—whether it's digitizing invoices, archiving contracts, or pulling data from handwritten forms—being able to **extract text from image** files is a daily pain point.
@@ -150,8 +146,3 @@ We’ve covered everything you need to **how to run ocr** on a scanned form: ini
 Next steps? Try swapping the JPEG for a multi‑page TIFF, experiment with different confidence thresholds, or integrate the output into a database for automated data entry. The possibilities are as wide as the documents you need to process.
 
 Got more questions about OCR, image preprocessing, or licensing? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

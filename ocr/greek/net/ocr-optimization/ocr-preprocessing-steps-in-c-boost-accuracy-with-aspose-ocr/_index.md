@@ -43,10 +43,6 @@ title: Βήματα Προεπεξεργασίας OCR σε C# – Βελτιώ�
 url: /el/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Preprocessing Steps in C# – Boost Accuracy with Aspose.OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να κάνετε τα **ocr preprocessing steps** σωστά από την πρώτη φορά; Αν έχετε ποτέ κοίταξει κείμενο ακατάληπτο μετά την εισαγωγή μιας κεκλιμένης φωτογραφίας σε μια μηχανή OCR, ξέρετε τον πόνο. Τα καλά νέα; Μερικά κόλπα προεπεξεργασίας μπορούν να **improve OCR accuracy** δραματικά, και μπορείτε να τα υλοποιήσετε με λίγες μόνο γραμμές C#.
@@ -235,8 +231,3 @@ class PreprocessDemo
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ορισμός Αριθμού Νημάτων για Βελτίωση της Ακρίβειας OCR σε .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Υπολογισμός Γωνίας Κλίσης για Προεπεξεργασία Εικόνας OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

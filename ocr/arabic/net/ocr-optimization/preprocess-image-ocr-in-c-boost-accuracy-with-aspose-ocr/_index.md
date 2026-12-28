@@ -22,10 +22,6 @@ title: معالجة مسبقة لصورة OCR في C# – تعزيز الدقة 
 url: /ar/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – Boost Accuracy with Aspose OCR
 
 هل تساءلت يومًا كيف **preprocess image ocr** بحيث يقرأ المحرك فعليًا ما هو على الصفحة؟ لست وحدك—معظم المطورين يصطدمون بجدار عندما يرفض مسح ضوضائي ومائل التعاون. الخبر السار هو أن بعض خطوات المعالجة المسبقة الذكية يمكنها تحويل صورة فوضوية إلى نص نظيف قابل للقراءة.
@@ -260,8 +256,3 @@ Invoice #12345 Date: 01/15/2026 Total: $1,250.00
 
 **س: كيف أتعامل مع ملفات PDF متعددة الصفحات؟**  
 ج: حوّل كل صفحة إلى صورة (يمكن لـ Aspose.PDF القيام بذلك) ومررها واحدة تلو الأخرى إلى نفس مثيل `OcrEngine`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Λίστα αποθηκευμένων μοντέλων AI σε Python –
 url: /el/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λίστα Αποθηκευμένων Μοντέλων AI σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **καταγράψετε τα αποθηκευμένα μοντέλα AI** στον υπολογιστή σας χωρίς να ψάχνετε σε ακαταστασίες φακέλους; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να επαληθεύσουν ποια μοντέλα είναι ήδη αποθηκευμένα τοπικά, ειδικά όταν εργάζονται με περιορισμένο εύρος ζώνης ή σε εκδόσεις εκτός σύνδεσης. Σε αυτό το tutorial θα δείτε έναν γρήγορο, χωρίς περιττές λεπτομέρειες τρόπο να ερωτήσετε το AI SDK, να εκτυπώσετε τα περιεχόμενα της κρυφής μνήμης (cache) και να ανακαλύψετε ακριβώς πού βρίσκονται αυτά τα αρχεία.
@@ -312,8 +308,3 @@ Enter a model name to purge (or press Enter to skip):
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

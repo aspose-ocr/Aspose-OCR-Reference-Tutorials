@@ -23,10 +23,6 @@ title: Εξαγωγή κειμένου από PDF με OCR – Πλήρης οδ
 url: /el/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PDF με OCR – Πλήρης Οδηγός Python
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από PDF** αλλά το αρχείο είναι μόνο μια σαρωμένη εικόνα; Δεν είστε μόνοι που αντιμετωπίζετε αυτό το πρόβλημα. Σε πολλά πραγματικά έργα τα PDF που λαμβάνετε είναι μόνο εικόνες, έτσι μια απλή κλήση «read PDF» δεν επιστρέφει τίποτα. Εδώ έρχεται το OCR, και σήμερα θα σας δείξουμε ακριβώς **πώς να εξάγετε κείμενο από PDF** χρησιμοποιώντας το Aspose OCR για Python.
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 Διασχίσαμε μια πλήρη, end‑to‑end λύση που σας επιτρέπει να **εξάγετε κείμενο από PDF** χρησιμοποιώντας το Aspose OCR σε Python. Φορτώνοντας το PDF για OCR, εκτελώντας δομημένη αναγνώριση, και διασχίζοντας σελίδες, blocks, lines και words, λαμβάνετε όχι μόνο το ακατέργαστο κείμενο αλλά και την εμπιστοσύνη ανά λέξη—κρίσιμη για ποιοτικό έλεγχο.  
 
 Αισθανθείτε ελεύθεροι να τροποποιήσετε το script, να προσθέσετε προεπεξεργασία, ή να το ενσωματώσετε σε μεγαλύτερο workflow επεξεργασίας εγγράφων. Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω· καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

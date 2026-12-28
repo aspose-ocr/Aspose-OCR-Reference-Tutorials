@@ -49,10 +49,6 @@ title: Πώς να κάνετε OCR PDF σε Python – Δημιουργήστε
 url: /el/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να OCR PDF – Μετατρέψτε Σαρωμένες Εικόνες σε Αναζητήσιμα PDF
 
 Έχετε αναρωτηθεί ποτέ **πώς να OCR PDF** όταν το μόνο που έχετε είναι μια σαρωμένη εικόνα από τιμολόγιο ή απόδειξη; Δεν είστε οι μόνοι. Σε πολλά γραφεία τα εισερχόμενα έγγραφα φτάνουν ως επίπεδα PNG ή JPEG, και το επόμενο βήμα — η μετατροπή του περιεχομένου σε αναζητήσιμο — φαίνεται σαν μαύρο κουτί.
@@ -287,8 +283,3 @@ if __name__ == "__main__":
 - [Πώς να OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
 - [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελιδικού Αποτελέσματος OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

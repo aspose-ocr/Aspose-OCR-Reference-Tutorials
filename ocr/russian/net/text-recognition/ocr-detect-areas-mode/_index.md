@@ -76,10 +76,6 @@ url: /ru/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # улучшить точность OCR – режим обнаружения областей в распознавании изображений OCR
 
 ## Введение
@@ -218,8 +214,6 @@ Console.WriteLine(result);
 **Тестировано с:** Aspose.OCR 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -256,8 +250,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Как извлечь таблицу из изображения с помощью Aspose.OCR for .NET](/ocr/net/text-recognition/recognize-table/)
 - [Улучшить точность OCR с проверкой орфографии в изображениях](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

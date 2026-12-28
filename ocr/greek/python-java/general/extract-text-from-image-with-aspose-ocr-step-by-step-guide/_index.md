@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα με Aspose OCR – �
 url: /el/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα
 
 Χρειάζεστε **εξαγωγή κειμένου από εικόνα** γρήγορα; Δεν είστε μόνοι—οι προγραμματιστές αντιμετωπίζουν συνεχώς θορυβώδεις σκαναρίσματα, αποδείξεις και τιμολόγια. Σε αυτό το tutorial θα περάσουμε από μια πλήρη λύση που όχι μόνο δείχνει πώς να *εξάγετε κείμενο από εικόνα* αλλά επίσης δείχνει πώς να **ορίσετε περιοχή ενδιαφέροντος**, **φορτώσετε εικόνα για OCR**, και να πάρετε τη συγκεκριμένη γραμμή που χρειάζεστε από ένα τιμολόγιο.  
@@ -197,8 +193,3 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 Καλή προγραμματιστική, και το εξαγόμενο κείμενό σας να είναι πάντα καθαρό!  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Διάγραμμα ροής για εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

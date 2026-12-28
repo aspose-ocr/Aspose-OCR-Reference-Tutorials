@@ -58,10 +58,6 @@ title: Jak provést OCR na obrázku pomocí Aspose OCR v Javě
 url: /cs/java/ocr-operations/how-to-perform-ocr-on-image-with-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR na obrázku pomocí Aspose OCR v Javě
 
 Pokud potřebujete **provádět OCR na souborech obrázků** v aplikaci Java, tento průvodce poskytuje kompletní, připravené řešení. Uvidíte, jak **rozpoznat text z JPEG** souborů, **extrahovat text z obrázku** a **převést obrázek na text** pomocí moderního API Aspose OCR.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

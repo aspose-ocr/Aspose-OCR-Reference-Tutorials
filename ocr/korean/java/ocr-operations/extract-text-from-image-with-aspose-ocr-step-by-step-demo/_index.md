@@ -21,10 +21,6 @@ title: Aspose OCR로 이미지에서 텍스트 추출 – 단계별 데모
 url: /ko/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 데모
 
 이미지에서 텍스트를 **추출**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 당신만 그런 것이 아닙니다—많은 개발자들이 영수증 스캔이나 신분증 확인을 처음 시도할 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 이미지를 로드하고, 텍스트가 위치한 정확한 영역을 정의한 뒤, 몇 줄의 코드만으로 문자를 추출할 수 있습니다.
@@ -208,8 +204,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **Post‑processing** – 정규식이나 퍼지 매칭을 적용해 OCR 특이점을 정리합니다.
 
 이 아이디어들을 시도해보고, 사각형을 자신의 문서에 맞게 조정하면 곧 강력한 텍스트 추출 파이프라인을 구축할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

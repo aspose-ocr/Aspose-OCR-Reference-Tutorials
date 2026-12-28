@@ -28,10 +28,6 @@ title: Pythonでのレシート解析OCR – 完全ステップバイステッ�
 url: /ja/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レシート解析 OCR（Python） – 完全ステップバイステップガイド
 
 ぼやけたスーパーマーケットのレシートをクリーンで検索可能なJSONに変換する方法を考えたことはありますか？**Receipt parsing OCR** がその答えで、コンピュータビジョンの博士号は不要です。このチュートリアルでは、画像を読み込み、構造化テキスト認識を実行し、整形されたJSON文字列を出力する実用的な**python ocr example**を順に解説します—簿記ソフトや分析パイプラインに最適です。
@@ -203,8 +199,3 @@ Python で **receipt parsing OCR** を習得しました。以下はモチベー
 - [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像の OCR 方法 – OCR 画像認識で画像を OCR する](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

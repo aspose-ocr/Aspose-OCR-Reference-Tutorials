@@ -23,10 +23,6 @@ title: دورة OCR بلغة C# – استخراج النص الهندي من إ
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR بلغة C# – استخراج النص الهندي من إيصالات PNG
 
 هل تساءلت يومًا كيف **قراءة النص من ملفات PNG** في تطبيق C#؟ ربما لديك مجموعة من إيصالات الهندية وتحتاج إلى سحب المبالغ تلقائيًا. هذا بالضبط ما يتناوله دليل OCR بلغة C#—تحويل الصورة إلى نص قابل للبحث ببضع أسطر من الشيفرة.
@@ -234,8 +230,3 @@ if (amountMatch.Success)
 ### برمجة سعيدة!
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، أو مشاركة كيف قمت بتوسيع هذا **دليل OCR بلغة C#** في مشاريعك. تذكر، OCR هو الخطوة الأولى فقط—البيانات النظيفة هي حيث يحدث السحر الحقيقي. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

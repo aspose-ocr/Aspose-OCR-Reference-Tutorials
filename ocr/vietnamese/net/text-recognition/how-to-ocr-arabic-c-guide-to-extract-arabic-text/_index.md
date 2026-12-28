@@ -24,10 +24,6 @@ title: cách OCR tiếng Ả Rập – Hướng dẫn C# để trích xuất vă
 url: /vi/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR tiếng Ả Rập – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi **cách OCR tiếng Ả Rập** trực tiếp từ một hợp đồng đã quét hoặc một ảnh chụp màn hình chưa? Bạn không phải là người duy nhất—các nhà phát triển thường xuyên hỏi, “Liệu tôi có thực sự có thể trích xuất các ký tự tiếng Ả Rập từ một tệp PNG mà không mất hướng không?” Câu trả lời ngắn gọn là có, và hướng dẫn này sẽ dẫn bạn qua toàn bộ quá trình, từ việc tải hình ảnh đến việc in kết quả.
@@ -198,8 +194,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp điều này v�
 Nếu bạn gặp khó khăn hoặc có tối ưu thông minh muốn chia sẻ, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ!  
 
 ![ví dụ cách OCR tiếng Ả Rập](arabic-ocr-example.png){alt="ví dụ cách OCR tiếng Ả Rập"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

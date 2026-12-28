@@ -45,10 +45,6 @@ title: Como realizar OCR em Java – Guia completo para extrair texto de imagens
 url: /pt/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Realizar OCR em Java – Guia Completo para Extrair Texto de Imagens
 
 Já se perguntou **como realizar OCR** em uma foto que você tirou com o celular? Você não está sozinho. Seja construindo um aplicativo de escaneamento de recibos ou apenas precisando extrair texto de um PDF escaneado, **como realizar OCR** em Java é uma habilidade que traz resultados rápidos. Neste tutorial, vamos percorrer um exemplo prático que **extrai texto de arquivos de imagem**, **converte imagem em texto**, e ainda mostra como **ler texto de jpg** com apenas algumas linhas de código.
@@ -232,17 +228,10 @@ Esse trecho demonstra como é fácil escalar de um único JPG para uma pasta int
 - **Pacotes de Idioma:** A maioria dos SDKs OCR permite baixar arquivos de dados de idioma adicionais. Adicionar um novo pacote permite **convert image to text** para idiomas além de inglês e mongol.
 - **OCR em PDF:** Combine este código com Apache PDFBox para
 
-
 ## O Que Você Deve Aprender a Seguir?
-
 
 Os tutoriais abaixo cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

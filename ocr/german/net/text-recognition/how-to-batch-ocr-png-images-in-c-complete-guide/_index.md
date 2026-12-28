@@ -23,10 +23,6 @@ title: Wie man PNG‑Bilder stapelweise OCR in C# durchführt – Vollständiger
 url: /de/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PNG-Bilder in C# stapelweise OCR durchführt – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man stapelweise OCR** auf einen Ordner voller Screenshots anwendet, ohne jede Datei manuell zu öffnen? Sie sind nicht der Einzige – Entwickler fragen ständig, wie man große PNG‑Sammlungen stapelweise OCR durchführt, besonders wenn das Ziel ist, Text‑PNG‑Dateien für nachgelagerte Analysen zu extrahieren.  
@@ -188,8 +184,3 @@ Wir haben gerade **wie man stapelweise OCR** auf PNG‑Bilder in C# von Anfang b
 Was kommt als Nächstes? Versuchen Sie, den OCR‑Anbieter zu wechseln, fügen Sie mehr‑threaded Nachverarbeitung hinzu (z. B. Rechtschreibprüfung) oder speisen Sie die `.txt`‑Dateien in einen Suchindex ein. Der Himmel ist die Grenze, sobald Sie den Batch‑Workflow gemeistert haben.
 
 Haben Sie eine Variante, die Sie teilen möchten? Hinterlassen Sie einen Kommentar und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

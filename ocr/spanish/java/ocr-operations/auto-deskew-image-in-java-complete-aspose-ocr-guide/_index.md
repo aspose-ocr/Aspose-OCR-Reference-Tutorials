@@ -31,10 +31,6 @@ title: Desalineación automática de imágenes en Java – Guía completa de Asp
 url: /es/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desviación Automática de Imagen en Java – Guía Completa de Aspose OCR
 
 ¿Alguna vez te has preguntado cómo **auto deskew image** archivos antes de ejecutar OCR? Tal vez hayas tomado una foto de un recibo sobre una mesa inclinada, o un formulario escaneado llegó con una ligera inclinación, y la extracción de texto termina desordenada. Ese es un punto de dolor común, especialmente cuando necesitas resultados fiables de **extract text OCR** para el procesamiento posterior.
@@ -223,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo calcular el ángulo de skew en Java usando Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Reconocer texto en imagen con Aspose OCR – Tutorial Completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extraer Texto de Imagen en Java con Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

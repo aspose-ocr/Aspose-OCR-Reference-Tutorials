@@ -24,10 +24,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण ऑफ़लाइन OCR गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानना** पड़ा है जब आपका ऐप इंटरनेट कनेक्शन के बिना मशीन पर चल रहा हो? शायद आप एक फील्ड‑डिवाइस स्कैनर, एक सुरक्षित कियोस्क बना रहे हैं, या सिर्फ क्लाउड सेवाओं की लेटेंसी से बचना चाहते हैं। इस ट्यूटोरियल में हम एक स्व-निहित C# प्रोग्राम के माध्यम से **इमेज से टेक्स्ट पहचानना** Aspose OCR का उपयोग करके दिखाएंगे, और साथ ही बताएंगे कि कैसे **png से टेक्स्ट निकालें** और जब संसाधन डिस्क पर हों तो **ocr के लिए इमेज लोड करें**।
@@ -236,8 +232,3 @@ Hello World!
 यदि आप PDFs को हैंडल करने में रुचि रखते हैं, तो हमारे “recognize text from PDF using Aspose PDF” गाइड को देखें। अधिक उन्नत इमेज प्री‑प्रोसेसिंग के लिए OpenCV की C# बाइंडिंग्स देखें।
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट छोड़ें—मैं किसी भी इमेज से टेक्स्ट निकालने में मदद करने की कोशिश करूँगा, चाहे वह कितनी भी जिद्दी क्यों न हो।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

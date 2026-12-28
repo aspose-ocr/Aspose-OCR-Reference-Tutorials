@@ -23,10 +23,6 @@ title: 'Cách sử dụng OCR: Trích xuất văn bản từ hình ảnh trong P
 url: /vi/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR: Trích Xuất Văn Bản Từ Hình Ảnh trong Python
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** khi có một ảnh chụp màn hình lộn xộn hoặc một biên lai đã quét chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn cần lấy văn bản có thể đọc được từ hình ảnh, đặc biệt là các PNG xuất phát từ ứng dụng di động hoặc tải lên web. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ, có thể chạy được, cho bạn thấy cách **trích xuất văn bản từ hình ảnh** files, **nhận dạng văn bản từ PNG** assets, và thậm chí **tải hình ảnh cho OCR** chỉ với vài dòng Python.
@@ -259,8 +255,3 @@ Từ đây bạn có thể:
 - Thêm xử lý hậu kỳ (ví dụ: làm sạch regex, kiểm tra chính tả) để cải thiện độ chính xác.
 
 Hãy nhớ, chất lượng OCR phụ thuộc vào độ rõ của hình ảnh, các gói ngôn ngữ phù hợp, và đôi khi một chút tiền xử lý—vì vậy hãy thử nghiệm
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

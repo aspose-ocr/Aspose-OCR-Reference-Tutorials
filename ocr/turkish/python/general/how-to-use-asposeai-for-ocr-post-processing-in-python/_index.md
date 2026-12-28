@@ -35,10 +35,6 @@ title: Python'da OCR sonrası işleme için AsposeAI nasıl kullanılır
 url: /tr/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR sonrası işleme için AsposeAI nasıl kullanılır
 
 Eğer **AsposeAI'yi nasıl kullanacağınızı** OCR çıktısını temizlemek için öğrenmek istiyorsanız, bu kılavuz tam iş akışını gösterir. Otomatik model indirmeyi nasıl etkinleştireceğinizi, özel bir post‑processor kaydedeceğinizi, bir OCR sonucunda çalıştıracağınızı ve kaynakları güvenli bir şekilde nasıl serbest bırakacağınızı göreceksiniz.
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

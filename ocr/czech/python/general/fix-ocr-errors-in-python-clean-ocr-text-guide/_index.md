@@ -22,10 +22,6 @@ title: Oprava chyb OCR v Pythonu – Průvodce čištěním OCR textu
 url: /cs/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oprava chyb OCR v Pythonu – Průvodce čištěním textu OCR
 
 Už jste někdy zírali na naskenovanou fakturu a přemýšleli: *„Jak opravit chyby OCR, než ji vložím do své databáze?“* Nejste v tom sami. Ve světě automatizace dokumentů může jediný špatně přečtený znak zničit celý pipeline, takže naučit se **jak čistit OCR** výstup je nezbytné.  
@@ -214,8 +210,3 @@ Jste připraveni na další krok? Zkuste přidat regex validátor pro produktov�
 ---
 
 *Šťastné programování a ať vaše OCR pipeline zůstávají bez chyb!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

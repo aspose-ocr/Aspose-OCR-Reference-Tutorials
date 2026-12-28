@@ -62,10 +62,6 @@ title: Wyodrębnij tekst z obrazów w Pythonie przy użyciu aocr OCR Batch
 url: /pl/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazów w Pythonie przy użyciu aocr OCR Batch
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazów**, ale przytłoczyło cię dziesiątki drobnych kroków? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz zeskanowane formularze, pobierasz dane z paragonów, czy tworzysz przeszukiwalne archiwum, uzyskanie niezawodnych wyników OCR w dużej skali może przypominać wspinaczkę pod górę.
@@ -329,8 +325,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Jak przetwarzać wsadowo obrazy OCR przy użyciu listy w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

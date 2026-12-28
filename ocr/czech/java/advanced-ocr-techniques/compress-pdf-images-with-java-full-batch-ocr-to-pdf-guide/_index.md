@@ -51,10 +51,6 @@ title: Komprimujte PDF obrázky v Javě – Kompletní průvodce hromadným OCR 
 url: /cs/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprimujte obrázky PDF pomocí Javy – Kompletní průvodce hromadným OCR do PDF
 
 Už jste někdy potřebovali **komprimovat obrázky PDF** při převodu složky PNG souborů na prohledávatelné PDF? Nejste v tom sami. V mnoha automatizačních pipelinech je největší problém sladit kvalitu obrázku, přesnost OCR a konečnou velikost PDF – a to vše najednou.
@@ -295,8 +291,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
 - [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

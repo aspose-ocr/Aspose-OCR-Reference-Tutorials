@@ -25,10 +25,6 @@ title: Text aus Bild in C# extrahieren – Vollständiger OCR-Leitfaden
 url: /de/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild in C# – Vollständiger OCR-Leitfaden
 
 Haben Sie schon einmal **Text aus Bild extrahieren** müssen, nur um festzustellen, dass das Ergebnis Kauderwelsch war? Sie sind nicht allein. In vielen realen Anwendungen – denken Sie an das Scannen von Belegen, die Digitalisierung von Notizen oder die Migration von Alt-Dokumenten – ist es die erste und oft schwierigste Hürde, sauberen Text aus einem Bild zu erhalten.
@@ -254,8 +250,3 @@ Wenn Sie neugierig sind, wie man die extrahierten Zeichenketten in durchsuchbare
 ## Fazit
 
 Wir haben gezeigt, wie man **Text aus Bild** in C# mit Aspose OCR pragmatisch extrahiert, dabei **Bild für OCR lädt**, **die OCR‑Genauigkeit verbessert** und **OCR‑Fehler** mit einem integrierten Rechtschreibprüfer sowie einer kleinen Regex‑Bereinigung behebt. Das vollständige Beispiel läuft sofort, benötigt nur ein einziges NuGet‑Paket und lässt sich leicht an nahezu jedes Dokument‑Digitalisierungs‑Szenario anpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

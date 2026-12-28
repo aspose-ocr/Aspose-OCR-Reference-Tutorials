@@ -26,10 +26,6 @@ title: Cách hiển thị thông tin – Liệt kê các mô hình cục bộ, T
 url: /vi/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Hiển Thị Thông Tin – Liệt Kê Các Mô Hình Cục Bộ, Tên, Kích Thước, Lần Sử Dụng Cuối Cùng
 
 Bạn đã bao giờ tự hỏi **cách hiển thị thông tin** từ cài đặt AsposeAI của mình mà không cần dò tìm trong log hay giao diện UI chưa? Bạn không phải là người duy nhất. Trong nhiều pipeline khoa học dữ liệu, điều đầu tiên bạn cần là một cái nhìn nhanh về những mô hình nào đang có trên máy, chúng được đặt tên gì, kích thước bao nhiêu, và lần cuối bạn thao tác chúng khi nào.
@@ -182,8 +178,3 @@ Từ đây bạn có thể:
 Hãy nhớ, việc có cái nhìn rõ ràng về kho mô hình của bạn giúp tiết kiệm thời gian, giảm lãng phí dung lượng lưu trữ, và giữ cho các dịch vụ AI của bạn luôn hoạt động trơn tru. Hãy chạy thử script, tùy chỉnh định dạng theo sở thích, và biến nó thành công cụ không thể thiếu trong bộ công cụ của bạn.
 
 Chúc lập trình vui vẻ, và mong các mô hình của bạn luôn luôn tươi mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

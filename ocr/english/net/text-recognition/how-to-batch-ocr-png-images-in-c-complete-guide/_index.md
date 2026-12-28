@@ -21,10 +21,6 @@ title: How to Batch OCR PNG Images in C# – Complete Guide
 url: /net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Batch OCR PNG Images in C# – Complete Guide
 
 Ever wondered **how to batch OCR** a folder full of screenshots without opening each file manually? You're not the only one—developers constantly ask how to batch OCR large collections of PNGs, especially when the goal is to extract text PNG files for downstream analysis.  
@@ -186,8 +182,3 @@ We’ve just covered **how to batch OCR** PNG images in C# from start to finish.
 What’s next? Try swapping the OCR provider, add multi‑threaded post‑processing (e.g., spell‑checking), or feed the `.txt` files into a search index. The sky’s the limit once you’ve mastered the batch workflow.
 
 Got a twist you’d like to share? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

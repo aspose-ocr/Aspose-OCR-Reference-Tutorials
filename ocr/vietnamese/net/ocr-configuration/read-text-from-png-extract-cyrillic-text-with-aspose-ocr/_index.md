@@ -22,10 +22,6 @@ title: Đọc văn bản từ PNG – Trích xuất văn bản Cyrillic bằng A
 url: /vi/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # đọc văn bản từ png – trích xuất văn bản Cyrillic với Aspose OCR
 
 Cần **đọc văn bản từ file png** và lấy ra các ký tự Cyrillic? Trong hướng dẫn này chúng tôi sẽ chỉ cho bạn cách đọc văn bản từ png bằng Aspose OCR, trích xuất văn bản Cyrillic, và **chuyển đổi hình ảnh thành văn bản** chỉ trong vài dòng C#.  
@@ -195,8 +191,3 @@ Bây giờ bạn đã biết cách **đọc văn bản từ png**, **trích xu�
 Hãy thử với các ảnh khác nhau, khám phá các tùy chọn `Settings`, và xem ứng dụng của bạn trở nên tìm kiếm được, đa ngôn ngữ, và thông minh hơn rất nhiều.  
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

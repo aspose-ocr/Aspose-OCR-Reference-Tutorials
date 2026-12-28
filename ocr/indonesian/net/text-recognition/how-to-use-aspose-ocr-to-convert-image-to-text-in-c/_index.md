@@ -25,10 +25,6 @@ title: Cara Menggunakan Aspose OCR untuk Mengonversi Gambar menjadi Teks di C#
 url: /id/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose OCR untuk Mengonversi Gambar ke Teks dalam C#
 
 Pernah bertanya-tanya **how to use Aspose** untuk mengambil teks dari sebuah gambar tanpa menulis jaringan saraf khusus? Anda bukan satu-satunya. Banyak pengembang menemui kebuntuan ketika mereka perlu *convert image to text* secara langsung—terutama ketika bahasa sumber menggunakan karakter Cyrillic. Kabar baik? Aspose OCR membuat masalah itu hampir sepele.
@@ -238,8 +234,3 @@ Siap untuk tantangan berikutnya? Coba sambungkan output OCR ini ke indeks pencar
 Selamat coding, semoga gambar Anda selalu jernih!
 
 ![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

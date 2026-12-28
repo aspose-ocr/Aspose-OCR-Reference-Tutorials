@@ -46,10 +46,6 @@ title: Java में बैच OCR द्वारा छवियों से
 url: /hi/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में बैच OCR द्वारा छवियों से टेक्स्ट निकालने का तरीका
 
 यदि आपको **छवियों से टेक्स्ट निकालना** जल्दी और प्रत्येक फ़ाइल के लिए लूप लिखे बिना चाहिए, तो बैच OCR उत्तर है। कई वास्तविक‑दुनिया परियोजनाओं में आपको स्कैन की एक फ़ोल्डर मिलती है—PNG रसीदें, JPG स्क्रीनशॉट, या मल्टी‑पेज TIFFs—और आपको उन्हें खोज योग्य टेक्स्ट में बदलना होता है। Aspose OCR आपको यह एक ही मेथड कॉल के साथ करने देता है जो PNG, JPG, और TIFF फ़ाइलों को साथ में प्रोसेस करता है, जिससे विकास समय और CPU साइकिल दोनों बचते हैं।
@@ -302,10 +298,3 @@ ocrProcessor.setResolution(300); // increase DPI for better accuracy
 - [छवियों से टेक्स्ट निकालें – Java के लिए OCR बेसिक्स](/ocr/java/ocr-basics/)
 - [Java में बैच OCR कैसे करें – टेक्स्ट निकालने के लिए पूर्ण गाइड](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Java में इमेज OCR प्री‑प्रोसेसिंग – सटीकता बढ़ाएँ और टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

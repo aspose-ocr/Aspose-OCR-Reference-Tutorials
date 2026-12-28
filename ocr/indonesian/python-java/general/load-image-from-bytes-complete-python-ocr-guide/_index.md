@@ -22,10 +22,6 @@ title: Muat Gambar dari Byte – Panduan OCR Python Lengkap
 url: /id/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Gambar dari Byte – Panduan Lengkap OCR Python
 
 Pernah perlu **memuat gambar dari byte** di Python tetapi tidak yakin bagaimana cara mengekstrak teks darinya? Anda tidak sendirian. Dalam banyak proyek dunia nyata Anda menerima gambar sebagai aliran byte mentah—misalnya respons API, antrian pesan, atau blob basis data—dan langkah selanjutnya biasanya adalah **mengekstrak teks dari gambar**.  
@@ -210,8 +206,3 @@ Silakan sesuaikan kode, tambahkan logging, atau integrasikan ke API Flask—bany
 --- 
 
 *Selamat coding, semoga byte Anda selalu berubah menjadi teks yang dapat dibaca!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

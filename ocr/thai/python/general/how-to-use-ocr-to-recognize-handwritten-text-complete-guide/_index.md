@@ -21,10 +21,6 @@ title: วิธีใช้ OCR เพื่อจดจำข้อควา�
 url: /th/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR เพื่อจดจำข้อความที่เขียนด้วยมือ – คู่มือฉบับสมบูรณ์
 
 การใช้ OCR สำหรับโน้ตที่เขียนด้วยมือเป็นคำถามที่นักพัฒนาหลายคนถามเมื่อต้องการแปลงสเก็ตช์, รายงานการประชุม, หรือไอเดียที่จดไว้เร็ว ๆ ให้เป็นดิจิทัล ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อจดจำข้อความที่เขียนด้วยมือ, ดึงข้อความที่เขียนด้วยมือ, และแปลงภาพที่เขียนด้วยมือให้เป็นสตริงที่สะอาดและสามารถค้นหาได้
@@ -215,8 +211,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 เราได้แสดงให้คุณ **how to use OCR** เพื่อจดจำข้อความที่เขียนด้วยมือ, ดึงข้อความนั้น, และปรับผลลัพธ์ให้เป็นสตริงที่ใช้งานได้. สคริปต์เต็มพร้อมรัน, ขั้นตอนทำงานอธิบายเป็นขั้นตอน, และคุณมีรายการตรวจสอบสำหรับ edge case ทั่วไปแล้ว. ถ่ายภาพโน้ตการประชุมครั้งต่อไปของคุณ, ใส่ลงในสคริปต์, แล้วให้เครื่องทำการพิมพ์ให้คุณ  
 
 ขอให้เขียนโค้ดอย่างสนุก, และขอให้โน้ตของคุณอ่านได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

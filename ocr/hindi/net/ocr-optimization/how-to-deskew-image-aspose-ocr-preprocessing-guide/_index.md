@@ -23,10 +23,6 @@ title: छवि को डेस्क्यू कैसे करें – A
 url: /hi/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे इमेज को डेस्क्यू करें – Complete Aspose OCR Guide
 
 क्या आपने कभी **how to deskew image** फ़ाइलों को OCR इंजन में फीड करने से पहले ठीक करने के बारे में सोचा है? आप अकेले नहीं हैं। एक तिरछी स्कैन या कोण पर ली गई फोटो टेक्स्ट पहचान को बिगाड़ सकती है, जिससे आपको गड़बड़ आउटपुट मिल सकता है।  
@@ -217,8 +213,3 @@ class PreprocessDemo
 कोई सवाल या अजीब एज केस? कमेंट करें, और मिलकर ट्रबलशूट करें। Happy coding!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

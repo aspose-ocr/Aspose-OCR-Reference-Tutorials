@@ -22,10 +22,6 @@ title: تصحيح أخطاء OCR باستخدام Aspose OCR و HuggingFace – 
 url: /ar/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصحيح أخطاء OCR – دليل كامل لـ Aspose OCR و HuggingFace
 
 هل احتجت إلى **تصحيح أخطاء OCR** وشعرت بالعجز بعد الحصول على المخرجات الأولية؟ لست وحدك. يواجه العديد من المطورين أحرفًا مشوشة عند استخراج النص من المستندات الممسوحة، خاصةً عندما يحتوي المصدر على كتابة يدوية أو خطوط منخفضة التباين.  
@@ -189,8 +185,3 @@ ai_processor.free_resources()
 - دمج النص المصحح مع مهام NLP لاحقة (تلخيص، استخراج كيانات).
 
 برمجة سعيدة، ولتكن نتائج OCR خالية من الأخطاء!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

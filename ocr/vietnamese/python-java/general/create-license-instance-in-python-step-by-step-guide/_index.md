@@ -47,10 +47,6 @@ title: Tạo đối tượng giấy phép trong Python – Hướng dẫn từng
 url: /vi/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đối tượng license trong Python – Hướng dẫn thiết lập đầy đủ
 
 Cần **tạo đối tượng license** cho Aspose OCR trong Python? Bạn đang ở đúng chỗ. Trong hướng dẫn này chúng tôi cũng sẽ chỉ cho bạn cách **cấu hình đường dẫn license** để SDK biết nơi tìm file `.lic` của bạn.
@@ -237,8 +233,3 @@ Có câu hỏi về triển khai, Docker, hoặc quản lý nhiều license? Hã
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

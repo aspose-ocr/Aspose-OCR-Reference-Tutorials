@@ -24,10 +24,6 @@ title: Cara Menjalankan OCR pada PDF – Panduan Langkah-demi-Langkah dengan Mod
 url: /id/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR pada PDF – Tutorial Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menjalankan OCR** pada PDF multi‑bahasa yang berisi tulisan tangan berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata—misalnya digitalisasi faktur atau pengarsipan surat‑surat bersejarah—ekstraksi teks biasa tidak cukup. Panduan ini menunjukkan secara tepat cara menjalankan OCR pada PDF, memuat PDF OCR, beralih ke mode OCR tulisan tangan, dan kemudian memoles hasilnya dengan **model OCR Hugging Face** untuk perbaikan ejaan dan tata bahasa.
@@ -194,8 +190,3 @@ Cobalah dengan dokumen Anda sendiri, eksperimen dengan model yang berbeda, atau 
 - Selami lebih dalam teknik kuantisasi Hugging Face untuk memperkecil ukuran model lebih jauh.
 
 Selamat bereksperimen dengan OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

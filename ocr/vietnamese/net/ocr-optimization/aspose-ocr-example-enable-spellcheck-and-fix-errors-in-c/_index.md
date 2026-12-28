@@ -23,10 +23,6 @@ title: Ví dụ Aspose OCR – Bật kiểm tra chính tả và sửa lỗi tron
 url: /vi/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Aspose OCR – Bật Kiểm tra Chính tả và Sửa Lỗi trong C#
 
 Bạn đã bao giờ cần một **ví dụ Aspose OCR** không chỉ đọc văn bản từ hình ảnh mà còn làm sạch những lỗi chính tả phiền phức chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, đầu ra OCR thô đầy những lỗi đánh máy, đặc biệt khi hình ảnh nguồn chứa phông chữ ít tương phản hoặc ghi chú viết tay.  
@@ -211,8 +207,3 @@ Bây giờ bạn đã có một **ví dụ Aspose OCR hoàn chỉnh** thể hi�
 Sẵn sàng cho bước tiếp theo? Hãy thử đổi ngôn ngữ sang tiếng Tây Ban Nha, đưa vào một PDF đa trang, hoặc tích hợp kết quả vào chỉ mục Azure Cognitive Search có khả năng tìm kiếm. Mẫu tương tự vẫn áp dụng—chỉ cần điều chỉnh cờ ngôn ngữ và có thể mở rộng từ điển tùy chỉnh.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn không lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

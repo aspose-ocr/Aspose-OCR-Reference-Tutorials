@@ -20,10 +20,6 @@ title: igenkänn text från bild med Aspose OCR GPU i C#
 url: /sv/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild med Aspose OCR GPU – Komplett guide
 
 Har du någonsin behövt **recognize text from image** men filen var en massiv högupplöst TIFF? Du är inte ensam. I många verkliga projekt lämnar skanning av arkiv eller bearbetning av fakturor dig med enorma .tif‑filer som vanliga OCR‑bibliotek får svårt med.  
@@ -204,8 +200,3 @@ Nästa steg kan vara att utforska **post‑processing** av OCR‑outputen (stavn
 Har du frågor om GPU‑val, språkpaket eller skalning till hundratals sidor per dag? Lämna en kommentar nedan, och lycka till med kodandet!  
 
 ![Diagram som illustrerar OCR‑pipeline där en högupplöst TIFF matas in i GPU‑motorn, vilket ger igenkänd textoutput – recognize text from image](https://example.com/ocr-pipeline.png "igenkänna text från bild med Aspose OCR GPU‑motor")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

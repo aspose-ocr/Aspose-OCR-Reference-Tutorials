@@ -57,10 +57,6 @@ title: 使用 Aspose OCR 从图像中提取印地语文本 – 完整指南
 url: /zh/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从图像中提取印地语文本 – 完整指南
 
 是否曾经需要从照片中 **提取印地语文本**，但不确定该信任哪个库？使用 Aspose OCR，您只需几行 C# 代码即可 **提取印地语文本**，并让 SDK 处理繁重的工作。  
@@ -204,8 +200,3 @@ Console.WriteLine(liveText);
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 进行多语言文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

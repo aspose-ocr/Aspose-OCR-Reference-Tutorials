@@ -25,10 +25,6 @@ title: Crea PDF Ricercabile – Converti Immagine in EPUB e Aggiungi Testo
 url: /it/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile – Converti Immagine in EPUB e Aggiungi Testo
 
 Vuoi **creare PDF ricercabile** da una ricevuta scansionata o da qualsiasi immagine? In questo tutorial ti mostreremo come creare PDF ricercabile usando Aspose OCR e anche **convertire l'immagine in EPUB** e **aggiungere livelli di testo ricercabile**—tutto in un unico progetto C#.
@@ -179,8 +175,3 @@ Se apri il PDF in Adobe Acrobat e visualizzi **File → Properties → D
 ## Domande Frequenti & Casi Particolari
 
 **Q: Funziona con lingue non inglesi?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Πώς να εκτελέσετε OCR με το Aspose OCR σε Java – �
 url: /el/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR με το Aspose OCR σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια φωτογραφία που μόλις τραβήξατε με το τηλέφωνό σας; Ίσως χρειάζεται να εξάγετε προτάσεις στα Χίντι από μια σαρωμένη απόδειξη ή να ψηφιοποιήσετε ένα χειρόγραφο σημείωμα. Τα καλά νέα είναι ότι δεν χρειάζεται να γράψετε ένα νευρωνικό δίκτυο από το μηδέν. Με το Aspose OCR για Java μπορείτε **να εξάγετε κείμενο από εικόνα** σε λίγες μόνο γραμμές κώδικα.
@@ -280,8 +276,3 @@ public class OcrDemo {
 - [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

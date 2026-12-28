@@ -23,10 +23,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – GPU‑त्वरित OCR गाइड
 
 क्या आपने कभी सोचा है **how to deskew image** जब आपकी रसीदें अजीब कोण पर आती हैं? आप अकेले नहीं हैं; एक तिरछी फोटो एक पूरी तरह पढ़ी जा सकने वाली रसीद को गड़बड़ बना सकती है। अच्छी खबर यह है कि कुछ ही पायथन लाइनों के साथ आप ऑटो‑डेस्क्यू कर सकते हैं, कंट्रास्ट बढ़ा सकते हैं, और साफ़ प्लेन टेक्स्ट निकाल सकते हैं—बिना मैन्युअल फ़ोटोशॉप के।  
@@ -201,8 +197,3 @@ python deskew_and_ocr.py
 अपनी कुछ रसीदों के साथ इसे आज़माएँ, कंट्रास्ट लेवल को ट्यून करें, और OCR को भारी काम करने दें। यदि कोई अजीब बात मिले, तो ऊपर दी गई एज़‑केस टेबल को फिर देखें—अधिकतर समस्याएँ सिर्फ एक छोटा बदलाव ही हल कर देता है।
 
 हैप्पी कोडिंग, और आपकी इमेजेस हमेशा सीधी और उज्ज्वल रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

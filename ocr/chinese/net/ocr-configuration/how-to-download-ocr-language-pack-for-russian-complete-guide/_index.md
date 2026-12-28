@@ -22,10 +22,6 @@ title: 如何下载俄语 OCR 语言包 – 完整指南
 url: /zh/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何下载俄语 OCR 语言包 – 完整指南
 
 有没有想过 **如何下载 OCR** 语言数据，以便你的应用能够读取西里尔字母文本？你并不是唯一有此疑问的人。在许多项目中，第一道障碍是获取合适的语言包，尤其是当你需要 **识别俄语** 字符且每次都不想依赖网络连接时。
@@ -184,8 +180,3 @@ class Program
 ---
 
 *祝编码愉快！如果在 **下载 OCR** 语言包时遇到任何问题，或需要针对特定图片的帮助，请在下方留言。我会比神经网络推断标签还快地回复你。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

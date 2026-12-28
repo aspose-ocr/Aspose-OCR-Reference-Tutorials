@@ -22,10 +22,6 @@ title: Kör OCR på bild i C# – Komplett Aspose OCR-handledning
 url: /sv/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör OCR på bild i C# – Komplett Aspose OCR-handledning
 
 Har du någonsin behövt **köra OCR på bild** filer men var osäker på var du ska börja? Du är inte ensam—utvecklare stöter ständigt på den muren när de hanterar skannade dokument, kvitton eller flerspråkig skyltning. De goda nyheterna? Med Aspose OCR kan du **köra OCR på bild** filer på bara några rader, och du får ren, sökbar text tillbaka.
@@ -196,8 +192,3 @@ Du har precis lärt dig hur du **kör OCR på bild**‑filer med Aspose OCR i C#
 Känn dig fri att experimentera—byt ut hindi‑språket mot engelska, justera förbehandlingen, eller paketera koden i en mikrotjänst. Om du stöter på problem är Aspose‑forumet och den officiella dokumentationen utmärkta ställen att fördjupa dig.
 
 Lycka till med kodandet, och må dina bilder alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

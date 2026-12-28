@@ -25,10 +25,6 @@ title: Выполните OCR на изображении – пошаговое
 url: /ru/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение OCR на изображении – Полный программный учебник
 
 Когда‑то вам нужно **выполнить OCR на изображении**, но вы не знали, какую библиотеку выбрать или как получить надёжные результаты? Вы не одиноки. В этом руководстве мы пройдём всё, что нужно для **извлечения текста из изображения**, от загрузки картинки до настройки языковых параметров, чтобы вы могли **повысить точность OCR** на каждом этапе.
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 | **Неправильный язык** | Язык по умолчанию может быть не английским | Вызовите `engine.setLanguage("eng")` перед `recognize()` |
 | **Отсутствие терминов в словаре** | Специфические слова искажаются | Добавьте их через `setDictionary`, как показано в Шаге 3 |
 | **Blacklisted characters cause |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

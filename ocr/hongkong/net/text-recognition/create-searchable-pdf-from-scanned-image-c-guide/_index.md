@@ -21,10 +21,6 @@ title: 從掃描圖像建立可搜尋的 PDF – C# 指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從掃描圖像建立可搜尋 PDF – C# 教學
 
 有沒有需要 **建立可搜尋 PDF** 檔案的時候，面對紙本合約、收據或舊檔案？你並不孤單——大多數開發者在客戶交付一堆 TIFF 掃描檔，卻要求交付可搜尋 PDF 時，都會卡關。
@@ -181,8 +177,3 @@ namespace SearchablePdfDemo
 ### TL;DR
 
 現在你已掌握使用 Aspose OCR 在 C# 中 **建立可搜尋 PDF** 檔案的完整流程：初始化引擎、載入圖像、執行 OCR，最後以 `PdfSearchable` 儲存。調整語言、DPI 與壓縮設定即可因應各種情境，讓你能 **轉換掃描圖像**、 **從圖像中擷取文字**，甚至 **將 TIFF 轉成 PDF**，規模化處理。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

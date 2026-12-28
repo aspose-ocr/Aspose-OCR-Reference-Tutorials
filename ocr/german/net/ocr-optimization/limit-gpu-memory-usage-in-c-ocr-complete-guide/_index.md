@@ -24,10 +24,6 @@ title: GPU-Speichernutzung in C# OCR begrenzen – Vollständiger Leitfaden
 url: /de/net/ocr-optimization/limit-gpu-memory-usage-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU-Speichernutzung in C# OCR begrenzen – Vollständige Anleitung
 
 Haben Sie jemals **die GPU‑Speichernutzung** begrenzen müssen, wenn Sie einen Stapel von Belegen verarbeiten? Sie sind nicht allein – Entwickler stoßen häufig auf Out‑of‑Memory‑Fehler, sobald die GPU zu viele Bilder gleichzeitig verarbeiten soll. Die gute Nachricht ist, dass Aspose.OCR Ihnen ermöglicht, den Speicherverbrauch zu begrenzen **und** die GPU‑Beschleunigung mit einer einzigen Codezeile zu aktivieren.  
@@ -220,8 +216,3 @@ Wir haben alles behandelt, was Sie benötigen, um **GPU‑Speichernutzung zu beg
 Als Nächstes könnten Sie weiterführende **c# OCR tutorial**‑Themen erkunden – wie Batch‑Verarbeitung, benutzerdefinierte Sprachpakete oder die Integration der Ergebnisse in eine Datenbank. Experimentieren Sie mit verschiedenen `GpuMemoryLimitMb`‑Werten, um den optimalen Punkt für Ihre Arbeitslast zu finden, und behalten Sie die Diagnose des genutzten Speichers im Auge, um Überraschungen zu vermeiden.
 
 Viel Spaß beim Coden, und möge Ihre GPU kühl bleiben, während Ihr OCR scharf bleibt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

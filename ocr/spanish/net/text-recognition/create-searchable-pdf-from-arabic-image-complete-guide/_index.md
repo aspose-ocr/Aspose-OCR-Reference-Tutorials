@@ -26,10 +26,6 @@ title: Crear PDF buscable a partir de una imagen en árabe – Guía completa
 url: /es/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable a partir de una imagen en árabe – Guía completa
 
 ¿Alguna vez necesitaste **crear un PDF buscable** a partir de una factura escaneada en árabe pero no estabas seguro de cómo mantener el aspecto original mientras permitías que el texto fuera seleccionable? No estás solo. En muchos proyectos de automatización de documentos el desafío no es solo convertir una imagen a PDF, sino también preservar el diseño visual y añadir una capa de texto oculta que los motores de búsqueda puedan indexar.
@@ -258,8 +254,3 @@ Ahora que sabes cómo **crear un PDF buscable** a partir de una imagen en árabe
 - **Integración con Azure Blob Storage** – almacenar los PDFs generados directamente en la nube para flujos de trabajo posteriores.
 
 Cada uno de esos temas naturalmente implica las palabras clave secundarias **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

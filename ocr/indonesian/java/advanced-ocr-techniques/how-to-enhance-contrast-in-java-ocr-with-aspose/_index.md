@@ -64,10 +64,6 @@ title: Cara Meningkatkan Kontras pada OCR Java dengan Aspose
 url: /id/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan Kontras dalam OCR Java dengan Aspose
 
 Pernah bertanya-tanya **bagaimana cara meningkatkan kontras** saat menjalankan OCR pada foto yang goyah dan berisik? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata—misalnya memindai struk pada ponsel atau mengekstrak data dari formulir yang dipindai—gambar mentahnya jauh dari sempurna. Untungnya, Aspose OCR untuk Java menyediakan pipeline pra‑pemrosesan yang rapi yang dapat **mengenali teks dari gambar** bahkan ketika sumbernya tampak seperti selfie yang buruk.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

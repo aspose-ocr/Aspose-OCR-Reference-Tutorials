@@ -23,10 +23,6 @@ title: Cách Trích Xuất Văn Bản OCR – Hướng Dẫn Toàn Diện
 url: /vi/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Văn Bản OCR – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách trích xuất OCR** từ một tài liệu đã quét mà không bị rơi vào đống lỗi chính tả và các dòng bị cắt ngắt không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, đầu ra thô từ một công cụ OCR trông giống như một đoạn văn lộn xộn, và việc làm sạch nó cảm giác như một công việc vất vả.  
@@ -274,8 +270,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách thực hiện OCR hàng loạt cho ảnh PNG trong C# – Hướng 
 url: /vi/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt cho ảnh PNG trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to batch OCR** cho một thư mục đầy các ảnh chụp màn hình mà không cần mở từng tệp một không? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi cách thực hiện OCR hàng loạt cho các bộ sưu tập PNG lớn, đặc biệt khi mục tiêu là **extract text PNG** files for downstream analysis.  
@@ -182,8 +178,3 @@ Chúng tôi vừa trình bày **cách thực hiện OCR hàng loạt** cho ảnh
 Tiếp theo? Hãy thử thay đổi nhà cung cấp OCR, thêm xử lý hậu kỳ đa luồng (ví dụ, kiểm tra chính tả), hoặc đưa các tệp `.txt` vào chỉ mục tìm kiếm. Không gì là không thể khi bạn đã nắm vững quy trình batch.  
 
 Có cách tiếp cận nào bạn muốn chia sẻ? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

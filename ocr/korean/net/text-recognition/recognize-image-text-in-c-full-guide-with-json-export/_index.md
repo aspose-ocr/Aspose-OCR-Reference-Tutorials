@@ -21,10 +21,6 @@ title: C#에서 이미지 텍스트 인식 – JSON 내보내기 포함 전체 �
 url: /ko/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 텍스트 인식 – 완전 단계별 가이드
 
 스캔한 영수증에서 **이미지 텍스트를 인식**해야 하는데 어떤 라이브러리를 선택해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 실제 앱—경비 추적기, 청구서 처리기, 접근성 도구 등—에서 사진에서 단어를 추출하는 것이 첫 번째 장벽이 됩니다.  
@@ -246,8 +242,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 ---
 
 ![OCR JSON 출력 스크린샷 – 이미지 텍스트 인식 예시](https://example.com/ocr-example.png "이미지 텍스트 인식 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

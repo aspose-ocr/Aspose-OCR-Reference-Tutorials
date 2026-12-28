@@ -66,8 +66,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: 在 Java OCR 中提升影像對比度 – 完整程式設計指南
 url: /zh-hant/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Java OCR 中提升影像對比度 – 完整程式指南
 
@@ -333,8 +329,3 @@ A: 過度提升對比度會產生硬邊，可能使相鄰字元合併，特別�
 
 **Q: 去噪與銳化有何不同？**  
 A: 去噪會平滑隨機的像素尖峰，而銳化則強化邊緣。建議依此順序執行（去
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

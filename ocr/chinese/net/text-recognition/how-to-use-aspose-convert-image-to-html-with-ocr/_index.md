@@ -55,10 +55,6 @@ title: 如何使用 Aspose：将图像转换为带 OCR 的 HTML
 url: /zh/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose：将图像转换为带 OCR 的 HTML
 
 是否曾想过 **how to use Aspose** 将扫描的图片转换为整洁的 HTML？也许你有一页杂志、收据或手写笔记，并且需要保留文本和布局以用于网页发布。好消息是，你不需要编写自定义解析器或与底层图像处理搏斗——Aspose.OCR 为你完成繁重的工作。
@@ -266,8 +262,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: OCR के लिए इमेज लोड करने हेतु थ
 url: /hi/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # थ्रेडिंग का उपयोग करके OCR के लिए इमेज लोड करना
 
 क्या आपने कभी सोचा है **थ्रेडिंग का उपयोग कैसे करें** OCR के लिए इमेज लोड करने के बारे में, बिना आपके ऐप को फ्रीज़ किए? यह वह स्थिति है जो तब आती है जब आप डेस्कटॉप स्कैनर, वेब सर्विस, या बड़ी तस्वीरों को प्रोसेस करने वाली साधारण स्क्रिप्ट बना रहे हों। अच्छी खबर? कुछ पंक्तियों का Python कोड और सही थ्रेडिंग पैटर्न आपके UI को तेज़ रखेगा जबकि OCR इंजन अपना जादू चलाएगा।
@@ -206,8 +202,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

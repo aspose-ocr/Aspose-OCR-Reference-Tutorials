@@ -23,10 +23,6 @@ title: Jak zlepšit OCR pomocí Aspose OCR – Kompletní průvodce v C#
 url: /cs/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit OCR pomocí Aspose OCR – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **how to improve OCR** výsledky, když motor neustále špatně čte medicínský žargon nebo produktové kódy? Nejste v tom sami. V mnoha reálných projektech základní model postrádá doménově specifická slova, což vede k frustrujícímu poklesu **improve OCR accuracy**.  
@@ -252,8 +248,3 @@ Spuštěním na správně připraveném obrázku získáte čistý, slovníkem o
 Nyní máte konkrétní odpověď na **how to improve OCR** pomocí funkce vlastního slovníku v Aspose OCR. Poskytnutím chybějícího slovníku motoru **improve OCR accuracy** bez výměny motoru nebo placení za cloudové služby.
 
 Vyzkoušejte to na svých vlastních datových sadách—nahraďte medicínské termíny právním žargonem, produktovými SKU nebo jakýmkoli specifickým lexikónem, který potřebujete. Stejný vzor platí a uvidíte okamžitý
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

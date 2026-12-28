@@ -24,10 +24,6 @@ title: Realize OCR em Imagem com Java – Reconheça Texto de PNG
 url: /pt/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR em Imagem com Java – Reconhecer Texto de PNG
 
 Já precisou **realizar OCR em imagem** arquivos mas continuava obtendo resultados confusos? Você não está sozinho—digitalizações ruidosas, PNGs de baixo contraste e fontes estranhas podem transformar um documento limpo em uma bagunça de caracteres.  
@@ -211,8 +207,3 @@ A captura de tela ilustra um PNG ruidoso à esquerda e a saída limpa, corrigida
 ## Conclusão
 
 Acabamos de percorrer uma solução completa, de ponta a ponta, de como **perform OCR on image** arquivos usando Aspose OCR para Java. Ao habilitar a flag de correção ortográfica embutida, você pode **improve
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

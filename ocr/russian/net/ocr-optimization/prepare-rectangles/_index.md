@@ -46,12 +46,6 @@ url: /ru/net/ocr-optimization/prepare-rectangles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с прямоугольниками – Руководство по OCR
 
 ## Введение
@@ -222,10 +216,3 @@ foreach (string s in result.RecognitionAreasText)
 - [Как извлечь прямоугольники для абзацев в распознавании изображений OCR](/ocr/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/)
 - [Как выполнить OCR изображения — выполнить OCR на изображении в распознавании изображений OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Как извлечь текст из изображения с помощью Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

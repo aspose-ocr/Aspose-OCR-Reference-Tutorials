@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงของภาพใ�
 url: /th/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพใน C# – คู่มือการเตรียม OCR อย่างครบถ้วน
 
 เคยสงสัยหรือไม่ว่า **how to deskew image** ไฟล์ก่อนนำเข้าไปยังเครื่อง OCR? คุณไม่ได้เป็นคนเดียว เอกสารที่สแกนมักจะเอียง, มีเสียงรบกวน, หรือคอนทราสต์ต่ำ, ซึ่งทำให้การจดจำข้อความใด ๆ ล้มเหลว  
@@ -238,8 +234,3 @@ and the OCR engine has correctly read them.
 ขั้นตอนต่อไป? ลองทดลองปรับความแรงของฟิลเตอร์ต่าง ๆ, เพิ่ม `BinarizationFilter` เพื่อให้ได้ผลลัพธ์สีดำ‑ขาวบริสุทธิ์, หรือส่งภาพที่ทำความสะอาดเข้าสู่ pipeline NLP ต่อไป. รูปแบบเดียวกันใช้ได้กับใบเสร็จ, หนังสือเดินทาง, และเอกสารประวัติศาสตร์เช่นกัน.  
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **how to use OCR** ในภาษา หรือเฟรมเวิร์กอื่น ๆ? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

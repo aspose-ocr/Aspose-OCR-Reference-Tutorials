@@ -50,10 +50,6 @@ title: كيفية تشغيل معالج ما بعد التدقيق الإملا�
 url: /ar/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل معالج ما بعد التدقيق الإملائي باستخدام Aspose OCR و AI
 
 إذا كنت بحاجة إلى **run spellcheck postprocessor** على مخرجات OCR، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. سواءً كنت تقوم بتنظيف الفواتير الممسوحة ضوئيًا، أو معالجة النماذج، أو تحسين النص المستخرج من الصور، فإن الخطوات أدناه تسمح لك بربط معالج التدقيق الإملائي المدعوم بالذكاء الاصطناعي من Aspose بأي كائن `OcrResult`.
@@ -295,8 +291,3 @@ class Program
 - [إنشاء معالج تدقيق إملائي باستخدام Aspose OCR AI – دليل كامل](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [كيفية تشغيل OCR باستخدام Aspose – دليل كامل لإضافة معالج ما بعد المعالجة](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [كيفية تشغيل OCR باستخدام Aspose AI – دليل خطوة بخطوة](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

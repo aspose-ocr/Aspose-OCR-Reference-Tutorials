@@ -24,10 +24,6 @@ title: دروس OCR بلغة C# – استخراج النص من الصور با
 url: /ar/net/ocr-optimization/c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل c# OCR – استخراج النص من الصور باستخدام تسريع GPU
 
 هل احتجت يومًا إلى **دليل c# OCR** يوصلك فعليًا من مسح ضبابي إلى نص قابل للتحرير دون أن تقص شعرك؟ لست وحدك. في العديد من المشاريع الواقعية ستجد نفسك تحدق في ملف TIFF ضخم، متسائلًا كيف **تتعرف على النص من الصورة** بسرعة ودقة.
@@ -229,8 +225,3 @@ dotnet run
 برمجة سعيدة، ولتكن خطوط أنابيب OCR الخاصة بك سريعة دائمًا!  
 
 ![مخطط يوضح تدفق دليل c# OCR الذي يحمل ملف TIFF، يعالج الصورة باستخدام GPU، ينفذ OCR، ويخرج النص](csharp-ocr-tutorial-diagram.png "مخطط دليل c# OCR – معالجة الصورة باستخدام GPU لاستخراج النص من TIFF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

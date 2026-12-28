@@ -22,10 +22,6 @@ title: Wczytaj obraz OCR – Stwórz silnik OCR w Pythonie – Pełny przewodnik
 url: /pl/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie obrazu OCR – Tworzenie silnika OCR w Pythonie
 
 Kiedykolwiek potrzebowałeś **load image OCR**, ale nie wiedziałeś, od czego zacząć? Być może próbowałeś biblioteki, otrzymałeś niejasny wyjątek i pomyślałeś: „Co teraz?” Nie jesteś sam. W tym samouczku przeprowadzimy Cię przez tworzenie silnika OCR od podstaw, bezpieczne ładowanie obrazów oraz obsługę nieuniknionych problemów, które pojawiają się, gdy plik jest brakujący lub uszkodzony.
@@ -245,8 +241,3 @@ Pamiętaj: solidny OCR to nie tylko wybór biblioteki; to także elegancka obsł
 - Zintegruj wynik OCR z bazą danych lub indeksem wyszukiwania w zastosowaniach związanych z wyszukiwaniem dokumentów.
 
 Masz pytania lub napotkałeś nietypowy przypadek? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

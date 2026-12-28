@@ -22,10 +22,6 @@ title: Görselleri Nasıl Tanıyabilirsiniz – Görüntü Tanıma Sürecini Oto
 url: /tr/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüleri Tanıma – Görüntü Tanıma İş Akışını Otomatikleştirme
 
 Binlerce satır kod yazmadan **görüntüleri nasıl tanıyacağınızı** hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, ilk kez onlarca ya da yüzlerce fotoğraf işlemek zorunda kaldığında aynı duvara çarpar. İyi haber? Birkaç düzenli adımla, toplu işleme, çalıştırma ve temizleme işlemlerini kendiliğinden yapan tam teşekküllü bir görüntü tanıma iş akışı oluşturabilirsiniz.
@@ -238,8 +234,3 @@ Daha ileri gitmek ister misiniz? Bu sonraki adımları deneyin:
 - CSV yazarını bir bulut depolama kovasına bağlayarak dağıtık çalışanlar arasında **görüntü tanımayı otomatikleştirin**.  
 
 Denemekten, şeyleri kırmaktan ve ardından düzeltmekten çekinmeyin—bu, görüntü tanıma iş akışlarında gerçekten uzmanlaşmanın yoludur. Herhangi bir sorunla karşılaşırsanız ya da geliştirme fikirleriniz varsa, aşağıya bir yorum bırakın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

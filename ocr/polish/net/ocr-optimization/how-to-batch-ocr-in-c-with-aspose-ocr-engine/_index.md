@@ -53,10 +53,6 @@ title: Jak wykonywać wsadowe OCR przy użyciu Aspose OCR GPU w C# i .NET
 url: /pl/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonywać wsadowe OCR przy użyciu Aspose OCR GPU w C# w .NET
 
 Jeśli potrzebujesz **wsadowego OCR** setek zeskanowanych stron szybko, silnik Aspose OCR GPU zapewnia szybki, niezawodny sposób rozpoznawania tekstu z obrazów i plików TIFF w jednym przebiegu. W tym przewodniku zobaczysz, jak skonfigurować projekt .NET, włączyć przyspieszenie GPU i przetworzyć cały folder obrazów bez pisania żadnego kodu szablonowego.
@@ -279,9 +275,3 @@ class GpuBatchDemo
 
 - [How To Use Ocr In C Extract Text From Images With Gpu Accele](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Recognize Text From Image With Aspose Ocr Gpu Accelerated C](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

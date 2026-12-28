@@ -32,10 +32,6 @@ title: Hoe handschrift OCR'en in Python – Handgeschreven tekst herkennen
 url: /nl/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Handgeschreven Tekst OCR'en in Python – Herkennen van Handgeschreven Tekst
 
 Heb je je ooit afgevraagd **hoe je handgeschreven tekst kunt OCR'en** direct vanaf een foto van je notitieboek? Je bent niet de enige. In veel projecten—of je nu notulen digitaliseert of een notitie‑app bouwt—**handgeschreven tekst herkennen** is het ontbrekende puzzelstukje dat een rommelige afbeelding omzet in doorzoekbare data.
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: जावा इन्फ़रेंस इंजन में GPU क�
 url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा इनफ़रेंस इंजन में GPU कैसे सक्षम करें – पूर्ण गाइड
 
 क्या आपने कभी **GPU को कैसे सक्षम करें** अपने जावा इनफ़रेंस इंजन के लिए, इस बारे में सोचा है लेकिन कॉन्फ़िगरेशन चरण में अटक गए? आप अकेले नहीं हैं। कई मशीन‑लर्निंग प्रोजेक्ट्स में बाधा CPU होती है, और GPU पर स्विच करने से प्रत्येक प्रेडिक्शन में सेकंड‑सैकंड या यहाँ तक कि मिनट‑मिनट बच सकते हैं।  
@@ -209,8 +205,3 @@ engine.initialize();
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

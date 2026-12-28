@@ -54,10 +54,6 @@ title: إنشاء كائن AsposeAI في بايثون – دليل OCR مختص�
 url: /ar/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن AsposeAI في بايثون – دليل OCR المختصر
 
 إذا كنت بحاجة إلى **إنشاء كائن AsposeAI** في بايثون، فإن هذا الدليل يشرح لك الخطوات الدقيقة. سواءً كنت تبني خط أنابيب لمعالجة المستندات أو تجرب OCR، سترى كيف تُنشئ الكائن باستخدام الإعدادات الافتراضية وكذلك استدعاء تسجيل مخصص.
@@ -205,8 +201,3 @@ OCR succeeded, detected text length: 42
 - [تحويل الصورة إلى نص: استخراج النص من الصورة باستخدام Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [كيفية تسجيل AI مع Aspose OCR – مثال على مسجل مخصص](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

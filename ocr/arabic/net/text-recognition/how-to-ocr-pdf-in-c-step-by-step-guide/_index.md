@@ -24,10 +24,6 @@ title: كيفية تحويل PDF إلى نص باستخدام OCR في C# – د
 url: /ar/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص (OCR) لملف PDF في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR لملفات PDF** مباشرةً من تطبيق C# الخاص بك؟ ربما لديك مجموعة من الفواتير الممسوحة ضوئيًا وتحتاج إلى استخراج النص دون النسخ واللصق يدويًا. هذه مشكلة شائعة، خاصةً عندما تكون ملفات PDF مبنية على صور وتفشل طرق استخراج النص التقليدية.  
@@ -253,8 +249,3 @@ foreach (var region in ocrResult.Regions)
 هل أنت مستعد للخطوة التالية؟ جرّب إمداد مخرجات OCR إلى محرك بحث نص كامل مثل Lucene.NET، أو أنشئ ملفات PDF قابلة للبحث عن طريق وضع النص المعترف به فوق الصور الأصلية. السماء هي الحد، وقد حصلت الآن على الأدوات للوصول إلى هناك.
 
 ![مثال على كيفية عمل OCR لملف PDF](image-placeholder.png "توضيح عملية OCR على صفحة PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

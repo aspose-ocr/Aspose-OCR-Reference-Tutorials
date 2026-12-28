@@ -20,10 +20,6 @@ title: C#でOCRを行う方法 – 前処理を含む完全ガイド
 url: /ja/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを実行する方法 – 前処理付き完全ガイド
 
 ぼやけた、傾いたスキャンで **how to perform OCR** を行う方法を、設定を何時間も調整せずに知りたくありませんか？ あなたは一人ではありません。実際のプロジェクトでは、ソース画像がノイズが多い、歪んでいる、または単にコントラストが低いことが多く、そのままOCRエンジンに渡すと通常はゴミのような結果になります。  
@@ -200,8 +196,3 @@ A: ページごとに処理し、各 OCR 呼び出し後にビットマップを
 次のチャレンジに備えましたか？フィルタレベルを変えて実験したり、二値化ステップを追加したり、言語検出を統合して多言語レシートに対応したりしてみてください。同じパターンは ID、パスポート、手書きメモにも有効です—見た目の特徴に合わせてフィルタを入れ替えるだけです。
 
 このガイドが役立ったと思ったら、GitHub でスターを付けたり、チームメイトと共有したり、下にコメントを残したりしてください。コーディングを楽しんで、OCR が常に鮮明でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

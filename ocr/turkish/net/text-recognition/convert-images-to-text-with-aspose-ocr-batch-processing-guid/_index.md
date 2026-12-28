@@ -53,10 +53,6 @@ title: Aspose OCR ile Görüntüleri Metne Dönüştürme – Toplu İşlem Rehb
 url: /tr/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görselleri Metne Dönüştürme Aspose OCR – Tam Kılavuz
 
 Her dosyayı manuel olarak açmadan **görselleri metne dönüştürmeyi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle çıktı gereksinimi her belgenin sadece ilk satırı olduğunda, ölçekli olarak **OCR ile görselleri işlemek** zorunda kaldıklarında bir duvara çarpar.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

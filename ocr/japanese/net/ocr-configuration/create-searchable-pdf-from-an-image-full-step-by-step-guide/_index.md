@@ -45,10 +45,6 @@ title: 画像から検索可能なPDFを作成する – 完全ステップバ�
 url: /ja/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 検索可能な PDF を作成 – 完全 C# チュートリアル
 
 スキャンした請求書から **検索可能な PDF** を、GUI ツールで何時間もかけずに作成する方法を考えたことはありませんか？ あなたは一人ではありません。画像を元の見た目のまま PDF に変換し、ユーザーがテキストをコピーしたり検索できるようにする必要があるとき、多くの開発者が壁にぶつかります。  
@@ -233,8 +229,3 @@ OCR なしで **convert image to PDF**（単なる画像 PDF）を作成する�
 - [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
 - [画像を PDF に変換 C# – マルチページ OCR 結果の保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

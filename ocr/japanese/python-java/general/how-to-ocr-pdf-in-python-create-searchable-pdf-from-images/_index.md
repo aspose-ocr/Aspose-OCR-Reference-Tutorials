@@ -46,10 +46,6 @@ title: PythonでPDFをOCRする方法 – 画像から検索可能なPDFを作�
 url: /ja/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF を OCR する方法 – スキャン画像を検索可能な PDF に変換
 
 請求書や領収書のスキャン画像しかないとき、**PDF を OCR する方法**を知りたくありませんか？ あなただけではありません。多くのオフィスでは、受信した書類が PNG や JPEG のフラット画像として届き、次のステップである「内容を検索可能にする」作業がブラックボックスのように感じられます。
@@ -284,8 +280,3 @@ if __name__ == "__main__":
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

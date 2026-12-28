@@ -23,10 +23,6 @@ title: Jak provést OCR v C# – Extrahovat arabský text z obrázků
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v C# – Extrahovat arabský text z obrázků
 
 Už jste se někdy zamýšleli **jak provést OCR** na arabské faktuře nebo naskenovaném dokumentu? Nejste v tom sami — mnoho vývojářů narazí na problém, když potřebují získat arabské znaky z bitmapy. Dobrou zprávou je, že s několika řádky C# můžete rozpoznat text z obrazových souborů, převést obrázek na text a nakonec **extrahovat arabský text** pro další zpracování.
@@ -230,8 +226,3 @@ Vyzkoušejte to — změňte cestu k obrázku, přepněte jazyk na urdštinu
 Neváhejte zanechat komentář, pokud narazíte na problémy, nebo podělit se, jak jste tento vzor přizpůsobili ve svých projektech. Šťastné kódování!  
 
 ![jak provést OCR příklad](images/ocr_flow.png "jak provést OCR příklad")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

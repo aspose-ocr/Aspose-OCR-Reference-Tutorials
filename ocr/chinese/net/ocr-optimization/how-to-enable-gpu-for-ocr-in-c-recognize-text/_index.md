@@ -21,10 +21,6 @@ title: 如何在 C# 中为 OCR 启用 GPU – 文字识别
 url: /zh/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中启用 GPU 进行 OCR – 文本识别
 
 是否曾经好奇 **如何启用 GPU** 来进行 OCR，以便从图像文件中识别文本？你并不孤单——开发者经常会遇到基于 CPU 的识别速度慢的问题，尤其是在处理大型收据或高分辨率扫描时。好消息是，只需几行 C# 代码，你就可以打开开关，让引擎在 GPU 上运行，甚至还能限制其内存使用。
@@ -260,8 +256,3 @@ A: 底层 OCR 模型相同，只有执行引擎不同。准确率保持不变，
 快去试一试，依据你的硬件调节内存上限，感受速度的飞跃。当你准备好后，进一步探索预处理或批量处理，把单张图片的演示升级为企业级解决方案。
 
 祝编码愉快，愿
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

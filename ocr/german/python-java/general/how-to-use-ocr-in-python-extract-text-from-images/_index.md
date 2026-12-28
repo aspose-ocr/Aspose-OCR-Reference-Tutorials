@@ -48,10 +48,6 @@ title: Wie man OCR in Python verwendet – Text aus Bildern extrahieren
 url: /de/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in Python verwendet – Text aus Bildern extrahieren
 
 Haben Sie sich schon einmal gefragt, **wie man OCR** in einem Python‑Projekt verwendet? Sie sind nicht allein. Egal, ob Sie einen Belegscanner, ein Dokumentenarchiv erstellen oder einfach nur neugierig darauf sind, einen Screenshot in editierbaren Text zu verwandeln – die Möglichkeit, **Text aus Bild**‑Dateien zu **extrahieren**, ist ein echter Wendepunkt.
@@ -266,8 +262,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
 - [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

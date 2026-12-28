@@ -22,10 +22,6 @@ title: Criar PDF pesquisável a partir de arquivos digitalizados – Guia Java
 url: /pt/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF Pesquisável a partir de Arquivos Digitalizados – Guia Java
 
 Já precisou **criar PDF pesquisável** a partir de uma pilha de imagens digitalizadas, mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores se deparam com esse obstáculo quando seu fluxo de documentos exige capacidade de busca por texto. A boa notícia? Com algumas linhas de Java e Aspose OCR você pode transformar um PDF escaneado simples em um documento totalmente pesquisável em segundos.
@@ -191,8 +187,3 @@ Começamos com o problema de transformar um documento escaneado simples em algo 
 * **Combine com análise de texto** – alimente o texto extraído em pipelines de NLP para classificação automática ou redação.
 
 Sinta‑se à vontade para experimentar diferentes idiomas, ajustar as configurações de GPU ou conectar o código ao seu pipeline de documentos existente. Se encontrar algum obstáculo, deixe um comentário abaixo—bom OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

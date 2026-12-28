@@ -49,10 +49,6 @@ title: Kereshető PDF létrehozása képből – Teljes lépésről lépésre ú
 url: /hu/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **hozhatsz létre kereshető PDF-et** egy beolvasott számlából anélkül, hogy órákat töltenél egy GUI‑es eszközzel? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy képet kell PDF‑vé alakítani, amely úgy néz ki, mint az eredeti, és lehetővé teszi a szöveg másolását vagy keresését.
@@ -239,8 +235,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR‑zzünk PDF‑et .NET‑ben az Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Képek PDF‑be konvertálása C# – Többoldalas OCR‑eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hogyan OCR‑zzünk képet – OCR képfelismerés](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

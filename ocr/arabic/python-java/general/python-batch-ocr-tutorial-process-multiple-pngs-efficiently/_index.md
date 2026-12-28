@@ -49,10 +49,6 @@ title: 'دليل بايثون للمعالجة الدفعية للتعرف ال�
 url: /ar/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – OCR متعدد الخيوط سريع لصور PNG
 
 هل تساءلت يومًا كيف تقوم بـ **python batch ocr tutorial** عبر مئات لقطات شاشة PNG دون أن ترى معالجك يذوب؟ لست وحدك. سواءً كنت تقوم برقمنة النماذج الممسوحة، أو استخراج النص من الإيصالات، أو بناء أرشيف قابل للبحث، فإن خط أنابيب OCR الجماعي القوي يوفر لك ساعات.
@@ -246,8 +242,3 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 - [دورة Aspose OCR – التعرف الضوئي على الأحرف](/ocr/english/)
 - [كيفية معالجة صور OCR دفعيًا باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

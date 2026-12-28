@@ -22,10 +22,6 @@ title: تحميل الصورة من البايتات – دليل OCR الكام
 url: /ar/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة من بايتات – دليل OCR كامل للبايثون
 
 هل احتجت يومًا إلى **load image from bytes** في بايثون لكن لم تكن متأكدًا من كيفية استخراج النص منها؟ لست وحدك. في العديد من المشاريع الواقعية تتلقى صورًا كتيارات بايت خام — فكر في استجابات API أو قوائم الرسائل أو كتل البيانات في قاعدة البيانات — والخطوة التالية عادةً هي **extract text from image**.  
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *برمجة سعيدة، ولتتحول بايتاتك دائمًا إلى نص قابل للقراءة!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

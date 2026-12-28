@@ -51,10 +51,6 @@ title: Impor Perpustakaan Aspose OCR di Python – Panduan Lengkap
 url: /id/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor Pustaka Aspose OCR di Python – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **import Aspose OCR library** ke dalam proyek Python tanpa menemui kendala? Anda tidak sendirian. Banyak pengembang mengalami masalah yang sama ketika pertama kali mencoba menambahkan kemampuan OCR yang kuat ke dalam aplikasi mereka, terutama ketika lisensi terlibat.  
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cara mengekstrak teks dari gambar via URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

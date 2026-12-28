@@ -25,10 +25,6 @@ title: Εκτέλεση OCR σε PNG σε C# – Πλήρης Οδηγός με 
 url: /el/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε PNG με C# – Πλήρης Οδηγός με Aspose
 
 Έχετε χρειαστεί ποτέ να **run OCR on PNG** αρχεία αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς *how to extract text* από υψηλής ανάλυσης στιγμιότυπα, αποδείξεις ή σαρωμένα διαγράμματα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα μια πρακτική, ολοκληρωμένη λύση που σας επιτρέπει να **run OCR on PNG** χρησιμοποιώντας τη βιβλιοθήκη Aspose.OCR, όλα σε απλό C#.
@@ -244,8 +240,3 @@ ocrEngine.PreprocessOptions = PreprocessOptions.EnhanceContrast | PreprocessOpti
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε το `LanguageModel.English` με άλλη γλώσσα, πειραματιστείτε με το `PreprocessOptions` για θορυβώδεις σαρώσεις, ή ενσωματώστε το αποτέλεσμα σε έναν δείκτη πλήρους κειμένου. Οι δυνατότητες είναι απεριόριστες, και ο κώδικας που μόλις γράψατε είναι μια επαναχρησιμοποιήσιμη βάση για όλες αυτές τις περιπέτειες.
 
 Εάν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose για πιο προχωρημένες επιλογές διαμόρφωσης. Καλή προγραμματιστική, και απολαύστε τη μετατροπή αυτών των επίμονων PNG σε επεξεργάσιμο κείμενο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

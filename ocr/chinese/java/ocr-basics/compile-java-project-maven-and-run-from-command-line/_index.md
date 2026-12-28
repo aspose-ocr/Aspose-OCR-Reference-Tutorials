@@ -45,10 +45,6 @@ title: 使用 Maven 编译 Java 项目并在命令行运行
 url: /zh/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Maven 编译 Java 项目并从命令行运行
 
 如果您需要 **compile java project maven** 并直接从终端启动生成的类，本指南将准确展示操作方法。教程结束时，您将能够清理旧的构件、编译源代码，并使用单个 Maven 命令链 **execute java class command line**。
@@ -203,8 +199,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 - [如何在 Java 中使用 OCR – 完整分步指南](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [使用 Java 对图像运行 OCR – 完整 Aspose OCR 指南](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [如何在 Java 中使用 Aspose OCR 执行 OCR – 分步指南](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

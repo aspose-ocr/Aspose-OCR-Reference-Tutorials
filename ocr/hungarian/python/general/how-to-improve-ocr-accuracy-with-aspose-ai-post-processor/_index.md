@@ -46,10 +46,6 @@ title: Hogyan javítható az OCR pontossága az Aspose AI utófeldolgozóval
 url: /hu/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk az OCR pontosságát az Aspose AI utófeldolgozóval
 
 Ha **javítania kell az OCR pontosságát**, ez az útmutató megmutatja, hogyan használhatja az Aspose AI utófeldolgozót a nyers OCR eredmények tiszta egyszerű szöveggé és **strukturált OCR kimenetté** alakításához. Megtekint egy teljes, futtatható Python példát, megtudja, miért fontos minden lépés, és tippeket kap a szélsőséges esetek kezeléséhez.
@@ -300,8 +296,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemut
 - [OCR pontosság javítása Aspose OCR & AI utófeldolgozóval](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [hogyan javítsuk az OCR-t Aspose OCR & AI‑val – lépésről‑lépésre útmutató](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [OCR pontosság növelése Aspose OCR‑val – Teljes Python útmutató](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

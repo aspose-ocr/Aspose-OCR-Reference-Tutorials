@@ -22,10 +22,6 @@ title: استخراج جدول من صورة باستخدام Aspose OCR – د�
 url: /ar/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج جدول من صورة – دليل C# كامل
 
 هل احتجت يومًا إلى **extract table from image** لكن لم تكن متأكدًا أي مكتبة يمكنها القيام بذلك دون جبل من التحليل اليدوي؟ لست وحدك. في العديد من مشاريع معالجة الفواتير أو مسح الإيصالات، النقطة المؤلمة الحقيقية هي تحويل صورة bitmap صاخبة إلى جدول منظم يمكن لنظامك اللاحق استهلاكه.  
@@ -271,8 +267,3 @@ First cell value: Item
 ### الخاتمة
 
 لقد أظهرنا لك الآن كيفية **extract table from image** باستخدام Aspose  OCR، وتحويل ذلك الجدول إلى JSON نظيف، وحتى تفكيكه إلى كائنات C#. النمط نفسه
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Как пакетно выполнять OCR: быстрое парал�
 url: /ru/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как выполнять пакетный OCR: быстрое параллельное извлечение текста
 
 Когда‑то задавались вопросом **how to batch ocr**, имея десятки отсканированных страниц, скриншотов и PDF‑файлов? Вы не одиноки — большинство разработчиков сталкиваются с тем же препятствием: обработка каждого файла по отдельности становится болезненным узким местом.  
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 * Заменить встроенный пул потоков на `asyncio`, если ваша OCR‑библиотека предоставляет асинхронные API.  
 
 Продолжайте экспериментировать — замените Tesseract, Azure Cognitive Services или Google Vision, и вы увидите, что тот же шаблон применим. Счастливого OCR‑инга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

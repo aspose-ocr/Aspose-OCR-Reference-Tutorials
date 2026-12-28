@@ -22,10 +22,6 @@ title: c# OCR 教程 – 从图像提取文本并导出为缩进的 JSON
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 教程 – 从图像提取文本并导出为缩进的 JSON
 
 是否曾经需要一个 **c# ocr 教程**，直接把文字图片转换为格式良好的 JSON 文件？你并不孤单。在许多项目中——比如发票扫描、收据解析，甚至简单的 meme 文本提取——你会得到一个 PNG 文件，却不知道如何在不编写自定义识别器的情况下提取其中的文字。
@@ -239,8 +235,3 @@ class JsonExportExample
 ---  
 
 ![c# ocr 教程示意图](image.png "展示 OCR 流程的图示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

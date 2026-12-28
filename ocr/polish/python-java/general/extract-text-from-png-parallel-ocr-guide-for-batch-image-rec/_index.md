@@ -27,10 +27,6 @@ title: Wyodrębnianie tekstu z PNG – Przewodnik po równoległym OCR dla rozpo
 url: /pl/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PNG – Przewodnik po równoległym OCR dla przetwarzania wsadowego obrazów
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z PNG** plików, ale utknąłeś w miejscu, w którym pojedynczy obraz przetwarza się w nieskończoność? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o skanerach faktur, cyfrowych paragonach czy narzędziach archiwizacyjnych — szybkość ma znaczenie, a przetwarzanie każdego PNG po kolei po prostu nie wystarczy.  
@@ -275,8 +271,3 @@ def main():
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

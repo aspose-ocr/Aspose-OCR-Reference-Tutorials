@@ -24,10 +24,6 @@ title: Python'da OCR Nasıl Oluşturulur – Görüntüden Metin Çıkarma
 url: /tr/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Oluşturulur – Adım Adım Kılavuz
 
 Hiç **OCR nasıl oluşturulur** diye merak ettiniz mi ve taranmış PDF'lerinizi, ekran görüntülerinizi ya da el yazısı notlarınızı okuyabilen bir OCR? Tek başınıza değilsiniz. Birçok gerçek dünya projesinde *görüntüden metin çıkarma* dosyalarına ihtiyacımız var, ancak kutudan çıkan motorlar genellikle alan‑özel kelimelerde zorlanıyor.  
@@ -235,8 +231,3 @@ Script'i çalıştırın, sözlüğü kendi jargonunuza göre ayarlayın ve herh
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—yardımcı olmaktan mutluluk duyarız. Ve başarı hikayelerinizi paylaşmayı unutmayın; topluluk gerçek‑dünya örneklerinden en iyi şekilde öğrenir.  
 
 **Belgelerinizi otomatikleştirmeye hazır mısınız?** Kodu alın, uyarlayın ve bugün pikselleri aranabilir metne dönüştürmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

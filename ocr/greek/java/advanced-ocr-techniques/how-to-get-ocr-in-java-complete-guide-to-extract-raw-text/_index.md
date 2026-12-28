@@ -45,10 +45,6 @@ title: Πώς να αποκτήσετε OCR στη Java – Πλήρης οδη�
 url: /el/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε OCR σε Java – Πλήρης Οδηγός για την Εξαγωγή Ακατέργαστου Κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε OCR** αποτελέσματα χωρίς τον αυτόματο καθαρισμό της βιβλιοθήκης; Ίσως να δουλεύετε με ένα χειρόγραφο σημείωμα και χρειάζεστε ακριβώς τους χαρακτήρες που είδε η μηχανή, όχι μια «καλαίσθητη» έκδοση. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό παράδειγμα που δείχνει ακριβώς **πώς να λάβετε OCR** έξοδο, πώς να **εξάγετε ακατέργαστο κείμενο**, και γιατί ίσως θελήσετε να **απενεργοποιήσετε τη διόρθωση ορθογραφίας** όταν αναγνωρίζετε χειρόγραφο κείμενο. Στο τέλος θα γνωρίζετε επίσης **πώς να φορτώσετε εικόνα** αρχεία στη μηχανή Aspose OCR χωρίς προβλήματα.
@@ -285,8 +281,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

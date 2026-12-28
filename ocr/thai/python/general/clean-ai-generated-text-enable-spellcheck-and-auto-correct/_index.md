@@ -23,10 +23,6 @@ title: ทำความสะอาดข้อความที่สร้�
 url: /th/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำความสะอาดข้อความที่สร้างโดย AI – เปิดใช้งานการตรวจสอบการสะกดและการแก้ไขอัตโนมัติ
 
 เคยได้รับย่อหน้าจาก LLM ที่ดูดีในแวบแรกแต่เต็มไปด้วยการพิมพ์ผิดแอบแฝงหรือไม่? นั่นคือปัญหา **clean ai generated text** แบบคลาสสิก ซึ่งเกิดบ่อยกว่าที่คุณคิด ในบทเรียนนี้เราจะอธิบายอย่างละเอียดว่า **how to enable spellcheck** อย่างไร เชื่อมต่อ post‑processor ในตัว และได้ผลลัพธ์ที่ขัดเกลาแล้วพร้อมการแก้ไขอัตโนมัติที่คุณสามารถนำไปใช้ในแอปของคุณได้ทันที
@@ -193,8 +189,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Happy coding! หากคุณเจอปัญหาใด ๆ ขณะ **cleaning AI generated text** ฝากคอมเมนต์ด้านล่างหรือทวีตหาเราใน Twitter กันเถอะ เราจะทำให้ผลลัพธ์ของคุณเปล่งประกายต่อไป*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

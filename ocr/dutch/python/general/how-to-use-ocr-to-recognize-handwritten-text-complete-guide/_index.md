@@ -24,10 +24,6 @@ title: Hoe OCR te gebruiken om handgeschreven tekst te herkennen – Complete gi
 url: /nl/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken om handgeschreven tekst te herkennen – Complete gids
 
 Hoe OCR voor handgeschreven notities te gebruiken is een vraag die veel ontwikkelaars stellen wanneer ze schetsen, notulen of snelle ideeën moeten digitaliseren. In deze gids lopen we stap voor stap door hoe je handgeschreven tekst herkent, handgeschreven tekst extraheert en een handgeschreven afbeelding omzet in schone, doorzoekbare strings.  
@@ -218,8 +214,3 @@ Al deze ideeën draaien nog steeds om de kernconcepten **recognize handwritten t
 We hebben je laten zien **hoe OCR te gebruiken** om handgeschreven tekst te herkennen, te extraheren en het resultaat te polijsten tot een bruikbare string. Het volledige script staat klaar om te draaien, de workflow is stap‑voor‑stap uitgelegd, en je hebt nu een checklist voor veelvoorkomende randgevallen. Pak een foto van je volgende notitie, voer die in het script in, en laat de machine het typen voor je doen.  
 
 Happy coding, and may your notes always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

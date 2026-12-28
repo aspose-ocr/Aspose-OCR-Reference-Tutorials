@@ -48,10 +48,6 @@ title: Cách OCR PDF trong Python – Tạo PDF có thể tìm kiếm từ hình
 url: /vi/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF – Chuyển Hình Ảnh Quét Thành PDF Có Thể Tìm Kiếm
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** khi bạn chỉ có một hình ảnh quét của hoá đơn hoặc biên lai chưa? Bạn không phải là người duy nhất. Ở nhiều văn phòng, tài liệu đến dưới dạng PNG hoặc JPEG phẳng, và bước tiếp theo—làm cho nội dung có thể tìm kiếm—cảm giác như một hộp đen.  
@@ -286,8 +282,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Nhận dạng Văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
 - [Chuyển Đổi Hình Ảnh sang PDF C# – Lưu Kết Quả OCR Đa Trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

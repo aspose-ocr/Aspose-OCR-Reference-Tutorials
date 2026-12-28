@@ -23,10 +23,6 @@ title: '실시간 OCR 튜토리얼: C#로 비디오에서 텍스트 감지'
 url: /ko/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 실시간 OCR 튜토리얼: C#으로 비디오에서 텍스트 감지하기
 
 실제 비디오 피드에서 동작하는 **실시간 OCR 튜토리얼**이 필요했나요? 스마트 카메라 앱이나 실시간 번역 오버레이를 만들고 있는데 “각 프레임에서 텍스트를 어떻게 가져올까?”에 막혔다면, 휠을 다시 만들 필요가 없습니다. 이 가이드에서는 **OCR 언어 설정**, 카메라에서 프레임을 가져오기, 그리고 **실시간 비디오 스트림에서 텍스트 감지**를 수행하는 완전하고 실행 가능한 예제를 단계별로 살펴봅니다.
@@ -267,8 +263,3 @@ Live OCR session ended.
 - 위 전체 프로그램을 그대로 실행하면 실시간 텍스트 감지 프로젝트의 견고한 기반이 됩니다.
 
 한 번 실행해 보고 전처리 파이프라인을 조정해 보세요. 이제 앱이 한 프레임씩 세상을 읽어 내려갑니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

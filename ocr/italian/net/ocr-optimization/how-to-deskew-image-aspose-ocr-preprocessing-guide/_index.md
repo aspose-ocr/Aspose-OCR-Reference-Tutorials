@@ -24,10 +24,6 @@ title: come raddrizzare l'immagine – Guida alla pre‑elaborazione OCR di Aspo
 url: /it/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come correggere l'inclinazione di un'immagine – Guida completa Aspose OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** prima di inviarla a un motore OCR? Non sei il solo. Una scansione storta o una foto scattata di lato può compromettere il riconoscimento del testo, lasciandoti con un output incomprensibile.  
@@ -218,8 +214,3 @@ Pronto per la prossima sfida? Prova a inviare un PDF multi‑pagina nella stessa
 Hai domande o un caso limite strano? Lascia un commento e risolviamo insieme. Buon coding!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

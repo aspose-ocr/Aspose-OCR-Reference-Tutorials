@@ -36,10 +36,6 @@ title: Cách sử dụng OCR trong C# với nhận dạng hình ảnh
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# với nhận dạng hình ảnh
 
 Nếu bạn cần **cách sử dụng OCR** trong một ứng dụng C#, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình. Dù bạn đang số hoá các hợp đồng đã quét hoặc trích xuất thông tin từ ảnh, bạn sẽ học cách **nhận dạng hình ảnh văn bản** một cách nhanh chóng và đáng tin cậy.
@@ -184,8 +180,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sử dụng Windows.Media.Ocr để nhận dạng hình ảnh văn bản trong C# – Hướng dẫn OCR đầy đủ](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [Cách sử dụng OCR trong C# – Trích xuất văn bản từ ảnh một cách bất đồng bộ](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [Cách sử dụng OCR trong C# – Trích xuất văn bản từ ảnh với Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

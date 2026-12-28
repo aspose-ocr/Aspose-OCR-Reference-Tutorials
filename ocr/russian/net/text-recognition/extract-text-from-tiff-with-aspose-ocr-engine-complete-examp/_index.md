@@ -23,10 +23,6 @@ title: Извлечение текста из TIFF с помощью OCR‑дв�
 url: /ru/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из TIFF – Полный пример OCR‑движка на C#
 
 Когда‑нибудь вам нужно было **извлечь текст из TIFF** изображений, но вы не знали, какая библиотека может обрабатывать многостраничные файлы без кучи обходных решений? Вы не одиноки. Во многих устаревших системах документы поступают в виде многостраничных сканов TIFF, и извлечение сырого текста является обязательной функцией для поиска, соответствия требованиям или автоматизации ввода данных.
@@ -255,8 +251,3 @@ namespace TiffOcrDemo
 ## Заключение
 
 Мы прошли через **полный пример OCR‑движка**, который позволяет **извлекать текст из TIFF** файлов с помощью Aspose OCR, выводя чистый JSON и опциональный XML для любой последующей обработки. Код автономный, объяснения раскрывают «почему» каждого шага.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

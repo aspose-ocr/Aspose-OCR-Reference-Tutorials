@@ -23,10 +23,6 @@ title: إزالة الانحراف من الصورة – دليل شامل لم�
 url: /ar/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الانحراف من الصورة – دليل شامل لمعالجة ما قبل OCR
 
 هل احتجت يومًا إلى **إزالة الانحراف من الصورة** قبل تمريرها إلى محرك OCR؟ لست الوحيد—فالمستندات الممسوحة ضوئيًا، وصور الإيصالات، أو لقطات الشاشة غالبًا ما تكون مائلة، وهذا الزاوية الصغيرة يمكن أن تعيق التعرف على النص.  
@@ -240,8 +236,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة `BinarizeFilter` للحصول على مخرجات أبيض‑أسود، أو جرب مستويات مختلفة من `ContrastBoostFilter` لترى كيف تؤثر على دقة التعرف. كلما لعبت أكثر مع خط الأنابيب، كلما فهمت أفضل كيف يساهم كل فلتر في الحصول على نتيجة OCR نظيفة.
 
 برمجة سعيدة، ولتظل صورك دائمًا مستقيمة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

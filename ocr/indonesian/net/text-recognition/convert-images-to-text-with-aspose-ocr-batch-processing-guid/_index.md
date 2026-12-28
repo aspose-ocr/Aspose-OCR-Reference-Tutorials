@@ -53,10 +53,6 @@ title: Mengonversi Gambar menjadi Teks dengan Aspose OCR – Panduan Pemrosesan 
 url: /id/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks dengan Aspose OCR – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengonversi gambar ke teks** tanpa harus membuka setiap file secara manual? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka perlu **memproses gambar dengan OCR** secara massal, terutama ketika kebutuhan output hanya baris pertama dari setiap dokumen.  
@@ -205,8 +201,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Batch OCR Gambar dengan Daftar di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

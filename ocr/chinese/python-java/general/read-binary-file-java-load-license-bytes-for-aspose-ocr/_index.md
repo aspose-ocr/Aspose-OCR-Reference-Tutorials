@@ -21,10 +21,6 @@ title: 在 Java 中读取二进制文件 – 为 Aspose OCR 加载许可证字�
 url: /zh/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取二进制文件 Java – 为 Aspose OCR 加载许可证字节
 
 是否曾在处理第三方库的许可证时需要 **读取二进制文件 Java**？你并不孤单。大多数 Java 开发者在尝试将 `.lic` 文件喂给 OCR 引擎时都会遇到这个难题，而普通的文本文件处理方式根本行不通。  
@@ -236,8 +232,3 @@ Failed to load license file: License file not found at: YOUR_DIRECTORY/Aspose.OC
 接下来，你可以继续进行实际的 OCR 任务——从 PDF、图片乃至扫描文档中提取文本——而无需担心授权层面的障碍。如果你对相关主题感兴趣，建议阅读 **Java FileInputStream**、**binary data handling Java** 和 **read license file Java** 等教程。
 
 祝编码愉快，愿你的 OCR 结果清晰如晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

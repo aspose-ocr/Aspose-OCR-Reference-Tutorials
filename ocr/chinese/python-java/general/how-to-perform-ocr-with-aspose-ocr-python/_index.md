@@ -55,10 +55,6 @@ title: 如何使用 Aspose OCR Python 进行 OCR
 url: /zh/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR Python 执行 OCR
 
 是否曾想过 **如何使用 Python 对收据、发票或任何扫描文档进行 OCR**？你并不孤单。在许多实际项目中，从图像中提取文本是实现自动化、分析或归档的第一步。
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [如何使用 Aspose OCR 从流中进行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

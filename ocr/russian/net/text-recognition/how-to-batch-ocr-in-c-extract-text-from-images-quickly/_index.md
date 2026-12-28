@@ -23,10 +23,6 @@ title: Как выполнять пакетное OCR в C# — быстро и�
 url: /ru/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетное OCR в C# – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом **how to batch OCR** целой папки изображений без написания отдельной программы для каждого файла? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно извлечь текст из десятков — а иногда и тысяч — отсканированных страниц, чеков или скриншотов. Хорошая новость? С Aspose.OCR вы можете автоматизировать весь процесс, **extract text from images**, и **convert images to txt** всего несколькими строками.
@@ -221,8 +217,3 @@ Aspose.OCR поддерживает GPU через конфигурацию `Ocr
 ---
 
 **Счастливого кодинга!** Не стесняйтесь менять параллелизм, добавлять дополнительные шаги предобработки или упаковать всё в Windows‑service для непрерывного мониторинга. Возможности безграничны, когда вы сочетаете пакетные возможности Aspose.OCR с небольшим .NET‑вдохновением.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

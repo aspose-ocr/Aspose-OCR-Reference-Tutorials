@@ -22,10 +22,6 @@ title: Извлечение текста из изображения на Python
 url: /ru/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения Python – Руководство по асинхронному OCR
 
 Когда‑нибудь вам нужно было **извлекать текст из изображения Python** в скриптах, но вы застряли на этапе OCR? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда у них есть отсканированный документ, и они хотят превратить его в поисковый текст, не теряя волосы.
@@ -190,8 +186,3 @@ if __name__ == "__main__":
 - Интеграцию с веб‑фреймворком, таким как FastAPI, для REST‑сервиса OCR.
 
 Счастливого кодинга и приятного превращения отсканированных изображений в поисковый, редактируемый текст!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

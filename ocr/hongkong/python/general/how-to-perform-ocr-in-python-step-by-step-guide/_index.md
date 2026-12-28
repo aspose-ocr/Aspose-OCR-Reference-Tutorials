@@ -20,10 +20,6 @@ title: 如何在 Python 中執行 OCR – 步驟指南
 url: /zh-hant/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中執行 OCR – 步驟指南
 
 是否曾需要在包含拉丁文和西里爾字元的螢幕截圖上**執行 OCR**？你並不孤單。在許多專案中——無論是數位化收據、索引多語言文件，或建立可搜尋的檔案庫——**如何執行 OCR**很快就會成為最關注的問題。
@@ -223,8 +219,3 @@ python ocr_demo.py path/to/multilingual.png
 - 將 OCR 步驟整合至 Flask API，讓其他服務呼叫。  
 
 若遇到任何奇怪的情況，OCR 函式庫的社群相當活躍——可搜尋 “ocr library language pack installation” 或在下方留言。祝編程愉快，盡情將圖片變成可搜尋的文字吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Aspose OCR ile C#'ta Metin Tanıma – Karakter Sayısını Göster ve G�
 url: /tr/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose OCR Kullanarak Metin Tanıma – Tam Kılavuz
 
 Bir fotoğraftan **metni nasıl tanıyacağınızı** merak ettiniz mi, saçınızı çekmeden? Tek başınıza değilsiniz. Birçok geliştirici, taranmış makbuzlar, kimlik kartları veya ekran görüntülerinden dize çıkarmaları gerektiğinde bir duvara çarpar ve hangi API'yi seçeceklerini ya da değerlendirme limitleri içinde nasıl kalacaklarını bilmez.  
@@ -193,8 +189,3 @@ Aspose OCR kullanarak **metni nasıl tanıyacağınızı** adım adım gösterdi
 Bir sonraki adıma hazır mısınız? PDF’leri (her sayfayı önce bir görsele dönüştürerek) işleyin, diğer dillerle deney yapın veya bu snippet’i JSON yanıtları dönen bir ASP.NET Core API’sine entegre edin. Gökyüzü sınırdır—sadece değerlendirme kotanızı göz önünde bulundurun.
 
 İyi kodlamalar, OCR’unuz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

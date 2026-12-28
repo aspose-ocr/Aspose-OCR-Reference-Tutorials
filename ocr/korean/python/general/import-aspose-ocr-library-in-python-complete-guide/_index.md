@@ -50,10 +50,6 @@ title: Python에서 Aspose OCR 라이브러리 가져오기 – 완전 가이드
 url: /ko/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose OCR 라이브러리 가져오기 – 완전 가이드
 
 Python 프로젝트에 **Aspose OCR library**를 가져오는 것이 어려울까 고민해 본 적 있나요? 혼자가 아닙니다. 많은 개발자들이 강력한 OCR 기능을 앱에 도입하려 할 때, 특히 라이선스 문제가 발생하면 같은 어려움을 겪습니다.  
@@ -228,8 +224,3 @@ Happy coding, and may your OCR results be crystal‑clear!
 - [Aspose OCR를 사용한 스트림에서 이미지 텍스트 추출 방법](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Aspose OCR를 이용한 이미지 인식 결과를 JSON으로 받는 방법](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR for Java를 사용해 URL에서 이미지 OCR 수행하기](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

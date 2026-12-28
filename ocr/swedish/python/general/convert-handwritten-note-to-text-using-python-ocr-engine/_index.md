@@ -62,10 +62,6 @@ title: Konvertera handskriven anteckning till text med Python OCR-motor
 url: /sv/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera handskriven anteckning till text med Python OCR-motor
 
 Har du någonsin undrat hur man **konverterar handskriven anteckning till text** utan att spendera timmar på att skriva? Du är inte ensam—studenter, forskare och kontorsarbetare ställer samma fråga. De goda nyheterna? Några rader Python‑kod, i kombination med en kraftfull OCR‑motor, kan göra det tunga arbetet åt dig.
@@ -260,8 +256,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Extrahera text från bild med Aspose OCR – steg‑för‑steg guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konvertera bild till text – utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

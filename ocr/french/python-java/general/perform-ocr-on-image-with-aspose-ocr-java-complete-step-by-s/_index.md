@@ -64,10 +64,6 @@ title: Effectuer la reconnaissance optique de caractères (OCR) sur une image av
 url: /fr/python-java/general/perform-ocr-on-image-with-aspose-ocr-java-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer la reconnaissance OCR sur une image avec Aspose OCR Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **perform OCR on image** mais vous n'étiez pas sûr de la bibliothèque qui vous fournirait des résultats fiables sans une tonne de configuration ? Vous n'êtes pas seul. Dans de nombreux projets réels — pensez à la numérisation de passeports, à la digitalisation de factures ou à l'extraction de texte à partir de captures d'écran — la capacité de reconnaître rapidement les données textuelles d'une image est un véritable changement de jeu.
@@ -263,8 +259,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment extraire du texte d'une image depuis une URL avec Aspose.OCR pour Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

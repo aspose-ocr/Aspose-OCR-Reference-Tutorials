@@ -22,10 +22,6 @@ title: Rozpoznání textu z obrázku pomocí Aspose OCR C# – Kompletní průvo
 url: /cs/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznat textový obrázek pomocí Aspose OCR C# – Kompletní průvodce předzpracováním
 
 Už jste někdy potřebovali **rozpoznat textový obrázek**, ale výsledek vypadal spíše jako nesmyslný řetězec než čitelné věty? Nejste v tom sami — špinavé skeny, nakloněné účtenky nebo snímky s nízkým kontrastem mohou proměnit OCR v hádací hru. Dobrá zpráva? S Aspose OCR C# můžete předzpracovat problematické obrázky ještě před tím, než je engine vůbec zpracuje, a výstup bude podstatně čitelnější.
@@ -255,8 +251,3 @@ Ukázali jsme vám, jak **spolehlivě rozpoznat textový obrázek** pomocí Aspo
 Vezměte si tento kód, nasměrujte ho na své skeny, dolaďte prahy a uvidíte stejný nárůst přesnosti u faktur, účtenek nebo ručně psaných poznámek. Dále můžete prozkoumat **aspose ocr c#** pokročilé funkce jako vlastní slovníky, OCR na základě regionů nebo integraci s Azure Blob storage pro rozsáhlé pipeline.
 
 Šťastné programování a ať jsou vaše OCR výsledky vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

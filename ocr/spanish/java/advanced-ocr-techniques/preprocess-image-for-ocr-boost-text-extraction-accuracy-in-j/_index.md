@@ -26,10 +26,6 @@ title: Preprocesar imagen para OCR – Mejora la precisión de extracción de te
 url: /es/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocesar Imagen para OCR – Guía Completa en Java
 
 ¿Alguna vez intentaste **preprocess image for OCR** y aún así obtuviste una salida confusa? No estás solo. En muchos proyectos del mundo real, un escaneo sin procesar o una foto tomada con el smartphone contiene sesgo, ruido o bajo contraste que desorienta incluso al motor de reconocimiento más inteligente. ¿La buena noticia? Una breve canalización de preprocesamiento—de‑skew, denoise, binarize—puede mejorar drásticamente **improve OCR accuracy preprocessing**.
@@ -218,8 +214,3 @@ Al dominar el flujo de trabajo **preprocess image for OCR**, descubrirás que ex
 ---
 
 *¿Listo para mejorar tu canalización OCR? Obtén el código, ajusta los filtros y observa cómo aumenta la precisión. Si encuentras algún problema, deja un comentario abajo—¡feliz codificación!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

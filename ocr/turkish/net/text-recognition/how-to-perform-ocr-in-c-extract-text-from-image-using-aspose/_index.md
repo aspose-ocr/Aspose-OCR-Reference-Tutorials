@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin 
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin Çıkarma
 
 C#'ta **OCR nasıl yapılır** diye hiç merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Yalnız değilsiniz. Birçok geliştirici, taranmış formlardan, makbuzlardan veya el yazısı notlardan metin çıkarmaları gerektiğinde bir duvara çarpar. İyi haber? Aspose OCR ile sadece birkaç satır kodla **görüntüden metin çıkarabilirsiniz**.
@@ -197,8 +193,3 @@ Sırada ne var? İngilizce modelini başka bir dille değiştirin, farklı gör�
 Kodlamanın tadını çıkarın, OCR sonuçlarınız her zaman doğru olsun!
 
 ![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

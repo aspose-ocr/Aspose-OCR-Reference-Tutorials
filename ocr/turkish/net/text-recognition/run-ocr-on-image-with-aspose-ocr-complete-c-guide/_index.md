@@ -23,10 +23,6 @@ title: Aspose OCR ile Görüntüde OCR Çalıştırma – Tam C# Rehberi
 url: /tr/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntü Üzerinde OCR Çalıştırma – Tam C# Rehberi
 
 Görsel dosyalar üzerinde **OCR çalıştırma** ihtiyacınız oldu mu ama nereden başlayacağınızı bilemediniz mi? Gerçek dünyadaki birçok uygulamada – fatura tarayıcıları ya da makbuz izleyicileri gibi – ilk engel JPEG'ten güvenilir metin elde etmektir. İyi haber? Aspose OCR sayesinde **OCR çalıştırma** işlemini sadece birkaç satır C# kodu ile yapabilir ve **jpg'den metin çıkarma**, **OCR için görüntüyü ön işleme**, **OCR için görüntü yükleme** konularını da dağınık dokümanlar arasında kaybolmadan öğrenebilirsiniz.
@@ -227,8 +223,3 @@ Farklı filtre kombinasyonları, dil paketleri ya da PNG ve TIFF gibi formatlarl
 ---
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da gelişmiş ayarlar için Aspose OCR dokümantasyonuna göz atın. İyi kodlamalar ve resimleri aranabilir metne dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

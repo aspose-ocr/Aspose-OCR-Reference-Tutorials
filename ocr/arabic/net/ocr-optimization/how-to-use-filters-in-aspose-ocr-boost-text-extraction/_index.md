@@ -22,10 +22,6 @@ title: كيفية استخدام الفلاتر في Aspose OCR – تعزيز �
 url: /ar/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام الفلاتر في Aspose OCR – تحسين استخراج النص
 
 هل تساءلت يومًا **كيف تستخدم الفلاتر** للحصول على نتائج أنظف عند قراءة النص من صورة؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما تتسبب الإيصالات المليئة بالضوضاء أو المسح المائل في إفساد مخرجات OCR. الخبر السار هو أن Aspose OCR يوفر لك مجموعة من فلاتر ما قبل المعالجة التي يمكنها تحسين **دقة OCR** بشكل كبير دون الحاجة لكتابة أي كود مخصص لمعالجة الصور.
@@ -217,8 +213,3 @@ Total         $4.45
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشكلة أو لديك تركيبة فلاتر مبتكرة تريد مشاركتها، اترك تعليقًا أدناه. دعونا نستمر في النقاش.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

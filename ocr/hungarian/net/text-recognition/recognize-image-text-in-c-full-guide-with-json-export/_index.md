@@ -23,10 +23,6 @@ title: Képszöveg felismerése C#-ban – Teljes útmutató JSON exporttal
 url: /hu/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize image text in C# – Complete Step‑by‑Step Guide
 
 Valaha szükséged volt **recognize image text** egy beolvasott nyugta esetén, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok valós alkalmazásban—költségkövetők, számlafeldolgozók, még a hozzáférhetőségi eszközökben—az első akadály a szavak kiemelése a képből.  
@@ -248,8 +244,3 @@ Van kérdésed a skálázással, hiba kezelésével vagy az Azure Functions inte
 ---
 
 ![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

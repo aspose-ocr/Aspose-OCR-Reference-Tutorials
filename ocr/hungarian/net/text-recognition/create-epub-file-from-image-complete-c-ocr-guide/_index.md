@@ -25,10 +25,6 @@ title: EPUB fájl létrehozása képből – Teljes C# OCR útmutató
 url: /hu/net/text-recognition/create-epub-file-from-image-complete-c-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép alapján EPUB fájl létrehozása – Teljes C# OCR útmutató
 
 Valaha is szükséged volt **create EPUB file** létrehozására egy beolvasott képről, de nem tudtad, hol kezdjed? Nem vagy egyedül; a fejlesztők gyakran kérdezik: “Hogyan alakítsam át egy oldal JPEG‑ét egy megfelelő e‑könyvvé?”  
@@ -297,8 +293,3 @@ Most bemutattuk, hogyan lehet **create EPUB file**-t készíteni egyetlen képb�
 Készen állsz a következő kihívásra? Próbálj meg egy borítóképet hozzáadni, kísérletezz különböző OCR nyelvekkel, vagy integráld ezt a logikát egy ASP.NET API‑ba, hogy a felhasználók feltölthessék a képeket és azonnal EPUB‑ot kapjanak. A **convert image to epub** lehetőségek gyakorlatilag végtelenek – vágj bele, és építs valami nagyszerűt.
 
 Boldog kódolást, és legyenek az e‑könyveid mindig tökéletesen megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

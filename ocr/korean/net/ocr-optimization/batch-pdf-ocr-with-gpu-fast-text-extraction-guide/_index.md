@@ -21,10 +21,6 @@ title: GPU를 활용한 배치 PDF OCR – 빠른 텍스트 추출 가이드
 url: /ko/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU를 이용한 배치 PDF OCR – 빠른 텍스트 추출 가이드
 
 대량 문서 처리를 가속화하기 위해 **GPU를 이용한 배치 PDF OCR**이 필요하신가요? 이 가이드에서는 Aspose.OCR의 **GPU 가속 OCR** 엔진을 사용해 **PDF에서 텍스트를 추출**하는 방법을 보여드립니다. 수천 개의 청구서를 처리하거나 법률 아카이브를 스캔하든, OCR 언어를 설정하고 GPU를 활성화하면 작업 시간이 몇 분—심지어 몇 시간—까지 단축될 수 있습니다.
@@ -254,8 +250,3 @@ dotnet run
 자신의 데이터셋으로 직접 실행해 보세요—언어 목록을 조정하고, 다양한 GPU 장치를 실험하거나, 로직을 백그라운드 서비스로 감싸 보세요. 고성능 OCR과 최신 .NET 도구를 결합하면 가능성은 무한합니다.
 
 궁금한 점이 있거나 여기서 다루지 않은 엣지 케이스가 발생했나요? 댓글을 남기거나 Aspose 포럼에 이슈를 열어 주세요. 즐거운 코딩 되시길 바라며, OCR 실행이 빠르고 오류 없이 진행되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

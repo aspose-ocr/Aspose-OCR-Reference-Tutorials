@@ -48,10 +48,6 @@ title: Buat Instansi AsposeAI di Python – Panduan Lengkap
 url: /id/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Instansi AsposeAI di Python – Panduan Lengkap
 
 Pernahkah Anda perlu **create AsposeAI instance** dalam proyek Python tetapi tidak yakin argumen konstruktor mana yang harus digunakan? Anda tidak sendirian. Baik Anda sedang membuat prototipe demo cepat atau membangun layanan AI tingkat produksi, mendapatkan instansi yang tepat adalah langkah pertama menuju hasil yang dapat diandalkan.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

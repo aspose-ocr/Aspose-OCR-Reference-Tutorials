@@ -64,10 +64,6 @@ title: Rozpoznaj odręczny tekst za pomocą Aocr – Kompletny przewodnik Python
 url: /pl/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie odręcznego tekstu z Aocr – Kompletny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś, jak **rozpoznać odręczny tekst** na zdjęciu, nie tracąc przy tym włosów? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz notatki ze spotkań, przetwarzasz formularze, czy po prostu bawisz się AI dla przyjemności, uzyskanie czystego, przeszukiwalnego tekstu z bazgrołu może wydawać się magią.  
@@ -272,8 +268,3 @@ Masz więcej pytań lub chcesz podzielić się wynikami? zostaw komentarz poniż
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

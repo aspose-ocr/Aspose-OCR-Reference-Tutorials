@@ -9,10 +9,6 @@ url: /de/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild extrahieren – Zeile erkennen mit Aspose.OCR
 
 ## Einführung
@@ -155,10 +151,3 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie man **Text aus Bild**�
 **Zuletzt aktualisiert:** 2026-02-22  
 **Getestet mit:** Aspose.OCR 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

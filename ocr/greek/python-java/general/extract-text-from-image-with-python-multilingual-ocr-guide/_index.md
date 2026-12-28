@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα με Python – Οδ�
 url: /el/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εξαγωγή κειμένου από εικόνα με Python – Οδηγός Πολυγλωσσικού OCR
 
 Ποτέ χρειάστηκε να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να χειριστεί σελίδες με πολλαπλές γλώσσες; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—όπως επεξεργασία τιμολογίων, παρακολούθηση κοινωνικών μέσων ή αρχειοθέτηση πολυγλωσσικών εγγράφων—θα συναντήσετε εικόνες που περιέχουν τόσο λατινικούς όσο και κυριλλικούς χαρακτήρες.  
@@ -221,8 +217,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ---  
 
 ![Στιγμιότυπο οθόνης του εξαγόμενου πολυγλωσσικού κειμένου – παράδειγμα εξαγωγής κειμένου από εικόνα](image-placeholder.png "παράδειγμα εξαγωγής κειμένου από εικόνα")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

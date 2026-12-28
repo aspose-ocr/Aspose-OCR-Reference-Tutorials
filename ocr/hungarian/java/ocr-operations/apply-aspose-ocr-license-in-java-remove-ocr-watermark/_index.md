@@ -52,10 +52,6 @@ title: Aspose OCR licenc alkalmazása Java-ban – OCR vízjel eltávolítása
 url: /hu/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR licenc alkalmazása Java-ban – OCR vízjel eltávolítása
 
 Gondolkodtál már azon, hogyan **alkalmazhatod az Aspose OCR licencet** egy Java projektben anélkül, hogy a rettegett értékelő vízjelre bukkannál? Nem vagy egyedül. Amint kipróbálod az ingyenes próbaverziót, minden beolvasott kép megkapja azt a szürke „Aspose Evaluation” átfedést, ami még a legkorszerűbb dokumentumot is professzionálissá teheti.  
@@ -256,8 +252,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR oktatóanyag](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Dőlésszög kiszámítása Aspose OCR Java‑val – Teljes útmutató](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

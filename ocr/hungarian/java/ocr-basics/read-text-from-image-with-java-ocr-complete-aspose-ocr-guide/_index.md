@@ -52,10 +52,6 @@ title: Képről szöveg olvasása Java OCR-rel – Teljes Aspose OCR útmutató
 url: /hu/java/ocr-basics/read-text-from-image-with-java-ocr-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének olvasása Java OCR‑rel – Teljes Aspose OCR útmutató
 
 Gondolkodtál már azon, hogyan **olvass szöveget egy képről** egy Java alkalmazásban anélkül, hogy alacsony szintű képfeldolgozással bajlódnál? Nem vagy egyedül. A legtöbb fejlesztő elakad, amikor nyomtatott vagy kézírásos szavakat kell kinyerni a képekből, különösen, ha a szöveg több nyelven jelenik meg.  
@@ -269,8 +265,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Kép konvertálása szöveggé Java‑ban az Aspose.OCR BufferedImage‑vel](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

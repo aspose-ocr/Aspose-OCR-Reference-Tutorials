@@ -79,10 +79,6 @@ title: Come convertire una pagina scansionata in PDF in C# con OCR
 url: /it/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come trasformare una pagina scansionata in PDF in C# con OCR
 
 Se hai bisogno di **convertire una pagina scansionata in PDF** mantenendo il testo ricercabile, sei nel posto giusto. Questo tutorial ti guida nell'uso di Aspose OCR per **preprocessare l'immagine per OCR**, **riconoscere un'immagine di testo coreano**, e infine **creare un'immagine PDF ricercabile** – il tutto da una semplice applicazione console C#.
@@ -296,11 +292,3 @@ Hai altre domande? Lascia un commento, e buona programmazione!
 - [Create Searchable Pdf From Scanned Files Using Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [Ocr Preprocessing Pipeline How To Recognize Text From Image](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Recognize Text From Image With Aspose Ocr Complete C Guide](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

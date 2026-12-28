@@ -24,10 +24,6 @@ title: Extrahovat tabulky z obrázku – Kompletní průvodce Aspose OCR Java
 url: /cs/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování tabulek z obrázku – Kompletní průvodce Aspose OCR pro Javu
 
 Už jste někdy potřebovali **extrahovat tabulky z obrázku** soubory, ale narazili na překážku? Možná máte naskenovanou účtenku nebo vyfocenou fakturu a tabulková data jsou ukryta v PNG. V tomto tutoriálu uvidíte přesně, jak *načíst obrázek pro OCR*, převést ten obrázek na strukturované řádky a **převést text tabulky z obrázku** na něco, s čím můžete pracovat v Javě.  
@@ -239,8 +235,3 @@ Dále zkuste propojit výstup do CSV souboru, vložit řádky do relační datab
 Máte otázky ohledně zpracování nízkého rozlišení účtenek nebo škálování na dávkové zpracování? Zanechte komentář níže a šťastné programování!  
 
 ![Příklad extrahování tabulek z obrázku](https://example.com/assets/extract-tables-from-image.png "Extrahování tabulek z obrázku – ukázkový výstup")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

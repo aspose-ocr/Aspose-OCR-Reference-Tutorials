@@ -25,10 +25,6 @@ title: Az inferencia idő mérése – GGUF modell betöltése és GPU optimaliz
 url: /hu/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inferenz Idő Mérése – GGUF Modell Betöltése és GPU Optimalizálása
 
 Valaha is szükséged volt arra, hogy **measure inference time** egy nagy nyelvi modellnél, de nem tudtad, hol kezdjed? Nem vagy egyedül—sok fejlesztő ugyanabba a falba ütközik, amikor először húznak le egy GGUF fájlt a Hugging Face‑ről, és megpróbálják futtatni egy vegyes CPU/GPU környezetben.
@@ -219,8 +215,3 @@ Ezután esetleg szeretnéd:
 - A modellt egy valódi OCR pipeline‑nal kombinálni a helyettesítő szöveg helyett, amit itt használtunk.
 
 Boldog kódolást, és legyenek a késleltetési számaid mindig alacsonyak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

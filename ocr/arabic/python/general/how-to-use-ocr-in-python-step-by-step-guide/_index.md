@@ -49,10 +49,6 @@ title: كيفية استخدام OCR في بايثون – دليل خطوة ب�
 url: /ar/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **كيفية استخدام OCR** لتحويل المستندات الممسوحة ضوئياً أو لقطات الشاشة إلى نص قابل للتحرير، فإن هذا الدليل يوضح حلًا كاملاً في بايثون. ستتعلم كيفية التعرف على النص من الصورة، استخراج النص من الصورة، تحويل الصورة إلى نص، وتنظيف نص OCR باستخدام معالج ما بعد المعالجة الذكي الخفيف.
@@ -235,8 +231,3 @@ This is a sample text from an image.
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

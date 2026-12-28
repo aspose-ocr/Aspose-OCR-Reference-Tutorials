@@ -20,10 +20,6 @@ title: 如何在 Aspose OCR AI 中列出模型 – Python 指南
 url: /zh-hant/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose OCR AI 中列出模型 – Python 指南
 
 有沒有想過 **如何列出模型** 已經安裝在機器上的模型，當使用 Aspose OCR AI 時？你並不是唯一遇到這個問題的人。在許多專案中，你需要檢查模型資料夾、確認有哪些模型存在，甚至在不離開 Python REPL 的情況下除錯缺少模型的問題。
@@ -228,8 +224,3 @@ A: 使用 `list_remote()` 查看 Aspose 是否提供特定語言的模型。若�
 ![如何列出模型截圖](https://example.com/images/how-to-list-models.png "如何列出模型")
 
 *圖片替代文字:* **如何列出模型截圖**（符合主要關鍵字需求）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Python OCR Kullanarak Görüntüden Metin Çıkarma – Tam Rehber
 url: /tr/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Python OCR Tam Kılavuz
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama hangi kütüphanenin birden fazla dili otomatik olarak işleyebileceğinden emin olmadınız mı? Yalnız değilsiniz—geliştiriciler uluslararası belgeler, makbuzlar veya taranmış broşürlerle çalışırken *OCR metni nasıl çıkarılır* sorusunu sürekli soruyor. Bu öğreticide, yalnızca bir görüntüden metin çıkarmakla kalmayıp aynı zamanda **dili anlık olarak algılayan** pratik bir Python örneği üzerinden çok dilli görüntü OCR'ını nasıl kolayca yapabileceğinizi göstereceğiz.
@@ -204,17 +200,10 @@ Sırada ne var? Çıkarılan dizeleri bir çeviri API'sine gönderin, aranabilir
 
 Herhangi bir tuhaflıkla karşılaşırsanız, “Yaygın Tuzaklar” bölümüne geri dönün ya da görüntü ön‑işleme adımlarını ayarlayın. Kodlamanın tadını çıkarın ve bir sonraki projenizin doğru‑algılanan, kusursuz‑çıkarılan metinlerle dolu olmasını dileriz!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Resmi Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Resimden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose OCR ile birden fazla dilde metin tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

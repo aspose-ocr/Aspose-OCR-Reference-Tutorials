@@ -24,10 +24,6 @@ title: Hogyan készítsünk OCR-t Pythonban – Szöveg kinyerése képből
 url: /hu/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre OCR-t Pythonban – Lépésről‑lépésre útmutató
 
 Gondoltad már valaha, **hogyan hozzunk létre OCR-t**, amely képes beolvasni a beolvasott PDF-jeidet, képernyőképeidet vagy kézzel írt jegyzeteidet? Nem vagy egyedül. Sok valós projektben szükségünk van *szöveg kinyerésére képfájlokból*, de a kész megoldások gyakran elakadhatnak a szakterület‑specifikus szavaknál.  
@@ -235,8 +231,3 @@ Próbáld ki a szkriptet, finomítsd a szótárat a saját zsargonodhoz, és egy
 Ha bármilyen problémába ütköztél, írj egy megjegyzést alább – szívesen segítek. És ne felejtsd el megosztani a sikertörténeteidet; a közösség a valós példákból tanul a legjobban.  
 
 **Készen állsz a papírmunka automatizálására?** Szerezd meg a kódot, igazítsd a saját igényeidhez, és kezdj el ma pixelből kereshető szöveget varázsolni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

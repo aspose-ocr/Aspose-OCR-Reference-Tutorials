@@ -21,10 +21,6 @@ title: 使用 Aspose OCR GPU 從圖像提取文字 – 完整 C# 教程
 url: /zh-hant/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR GPU 進行影像文字擷取 – 完整 C# 教學
 
 是否曾需要 **從影像擷取文字**，卻在效能成為瓶頸時卡住？你並不孤單——許多開發者在 OCR 成為瓶頸時都會遇到相同問題。在本教學中，我們將示範如何使用 Aspose OCR 的 GPU 執行環境從檔案載入影像，甚至設定 GPU 記憶體上限以更精細地控制資源。
@@ -259,8 +255,3 @@ image you supplied.
 歡迎依需求自行調整程式碼，無論是建置文件數位化管線、即時翻譯應用，或是發票掃描服務，核心步驟皆相同：初始化 GPU 引擎、聰明管理記憶體、並始終驗證信心分數。
 
 有任何問題或遇到困難，請在下方留言，我們一起除錯。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

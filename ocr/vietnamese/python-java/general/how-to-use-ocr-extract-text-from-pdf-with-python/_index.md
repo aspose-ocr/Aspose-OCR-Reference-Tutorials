@@ -23,10 +23,6 @@ title: Cách sử dụng OCR – Trích xuất văn bản từ PDF bằng Python
 url: /vi/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng OCR – Trích xuất Văn bản từ PDF với Python
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy văn bản từ một hợp đồng, biên lai hoặc ebook đã được quét chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, PDF bạn nhận được chỉ là một hình ảnh, và nếu không có OCR bạn không thể tìm kiếm, lập chỉ mục hoặc phân tích nội dung của nó.  
@@ -224,8 +220,3 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn có thể tìm
 ![ví dụ cách sử dụng OCR](/images/ocr_workflow.png "cách sử dụng OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

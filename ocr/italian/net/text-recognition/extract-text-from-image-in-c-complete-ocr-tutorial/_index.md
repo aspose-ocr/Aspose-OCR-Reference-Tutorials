@@ -24,10 +24,6 @@ title: Estrai testo da un'immagine in C# – Tutorial completo di OCR
 url: /it/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da immagine in C# – Tutorial OCR completo
 
 Hai mai avuto bisogno di **estrarre testo da immagine** ma non eri sicuro quale libreria ti offrisse velocità *e* precisione? Non sei solo—molti sviluppatori incontrano questo ostacolo quando costruiscono pipeline di digitalizzazione dei documenti. La buona notizia? Con Aspose OCR puoi estrarre testo da praticamente qualsiasi bitmap, e con poche righe di codice avrai l'accelerazione GPU in sottofondo.
@@ -201,8 +197,3 @@ R: Imposta `ocrEngine.Language = OcrLanguage.Spanish` (o qualsiasi lingua suppor
 Ora hai un solido **tutorial OCR C#** che mostra esattamente **come estrarre testo** da un'immagine, sfrutta l'accelerazione GPU e gestisce i file multi‑pagina in modo fluido. Seguendo i passaggi sopra potrai integrare Aspose OCR in qualsiasi progetto .NET e iniziare a trasformare le immagini in testo ricercabile e modificabile in pochissimo tempo.
 
 Pronto per la prossima sfida? Prova a disattivare il flag GPU per vedere la differenza di prestazioni, o sperimenta con formati immagine diversi come PNG o JPEG. Il cielo è il limite—buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

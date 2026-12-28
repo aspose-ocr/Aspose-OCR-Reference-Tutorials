@@ -56,10 +56,6 @@ title: Aspose の使い方：画像を OCR で HTML に変換する
 url: /ja/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使い方: OCR で画像を HTML に変換する方法
 
 スキャンした画像をきれいな HTML に変換する方法を **Aspose の使い方** と疑問に思ったことはありませんか？ 雑誌のページやレシート、手書きのメモなどがあり、テキストとレイアウトをウェブ公開用に保持したい場合です。良いニュースは、カスタムパーサーを書いたり低レベルの画像処理に苦労したりする必要がないことです—Aspose.OCR がその重い作業を代わりに行ってくれます。
@@ -260,7 +256,6 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -268,8 +263,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像からテキストへ変換 – URL から画像に対して OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [複数言語に対応した Aspose OCR でテキスト画像を認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

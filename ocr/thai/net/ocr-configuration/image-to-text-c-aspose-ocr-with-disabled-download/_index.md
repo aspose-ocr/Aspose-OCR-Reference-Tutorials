@@ -48,10 +48,6 @@ title: แปลงภาพเป็นข้อความด้วย C# –
 url: /th/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยลองแปลงรูปสแกนให้เป็นข้อความที่แก้ไขได้ด้วย **image to text c#** แล้วเจอปัญหาเมื่อไลบรารีพยายามดาวน์โหลด language pack แบบเรียลไทม์หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ ในหลายสภาพแวดล้อมการผลิตคุณอาจต้องการทำงานแบบออฟไลน์—ไม่มีการเรียกเครือข่ายโดยไม่คาดคิด ไม่มีความล่าช้าแฝง นั่นคือเหตุผลที่คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าอย่างไรในการ **load image OCR**, ปิดฟีเจอร์ **disable automatic download**, และสุดท้าย **extract Cyrillic text** ด้วย Aspose OCR.  
@@ -231,8 +227,3 @@ Aspose มีเครื่องมือ **Language Pack Downloader** ที�
 - [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [จดจำข้อความจากรูปภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

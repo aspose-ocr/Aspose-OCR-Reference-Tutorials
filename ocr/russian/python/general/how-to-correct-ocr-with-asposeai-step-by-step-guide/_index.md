@@ -25,10 +25,6 @@ title: Как исправить OCR с помощью AsposeAI – пошаг�
 url: /ru/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как исправить ocr – полный учебник AsposeAI
 
 Когда‑нибудь задумывались **how to correct ocr** результаты, которые выглядят как сплошной беспорядок? Вы не одиноки. Во многих реальных проектах необработанный текст, который выдаёт OCR‑движок, полон опечаток, разорванных переносов строк и просто бессмыслицы. Хорошая новость? С помощью AI‑постпроцессора Aspose.OCR вы можете очистить его автоматически — без необходимости писать сложные регулярные выражения.
@@ -270,8 +266,3 @@ python correct_ocr.py
 
 ### 4. *Можно ли использовать другую модель HuggingFace?*  
 Конечно. Просто замените `hugging_face_repo_id` на другой репозиторий, содержащий GGUF‑файл, совместимый с квантизацией `int8`. Keep
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

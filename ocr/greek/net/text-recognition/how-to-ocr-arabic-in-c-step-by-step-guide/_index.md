@@ -25,10 +25,6 @@ title: Πώς να κάνετε OCR Αραβικών σε C# – Οδηγός β
 url: /el/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR Αραβικών σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR Αραβικών** σε μια εφαρμογή .NET; Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς διαδικασίες για **εξαγωγή αραβικού κειμένου** από μια εικόνα χρησιμοποιώντας το Aspose OCR. Είτε δημιουργείτε έναν πολυγλωσσικό σαρωτή είτε χρειάζεστε απλώς να μεταφέρετε αραβικές πινακίδες σε μια βάση δεδομένων, η διαδικασία είναι αρκετά απλή μόλις έχετε τα σωστά στοιχεία στη θέση τους.
@@ -219,8 +215,3 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose.OCR για πιο προχωρημένες επιλογές διαμόρφωσης.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

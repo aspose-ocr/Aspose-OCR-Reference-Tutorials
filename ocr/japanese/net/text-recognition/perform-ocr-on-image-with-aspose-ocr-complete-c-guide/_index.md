@@ -28,10 +28,6 @@ title: Aspose.OCRで画像のOCRを実行する – 完全なC#ガイド
 url: /ja/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR を使用した画像の OCR 実行 – 完全 C# ガイド
 
 画像ファイルで **OCR を実行** したいのに、適切なライブラリを探すのに何時間も費やしたことはありませんか？ 私の経験では、Aspose.OCR を使えば、特にキリル文字で書かれた **png からテキストを抽出** する場合でも、まるで公園を散歩するかのように簡単です。  
@@ -187,8 +183,3 @@ Happy coding, and may your images always be legible!
 - [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [画像 URL から OCR を実行 – 画像をテキストに変換](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

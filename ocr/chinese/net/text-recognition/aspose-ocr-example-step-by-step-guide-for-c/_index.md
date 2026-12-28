@@ -45,10 +45,6 @@ title: Aspose OCR 示例 – C# 逐步指南
 url: /zh/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 示例 – 完整 C# 演练
 
 有没有想过在需要从扫描的发票中提取文本时，**aspose ocr example** 是如何工作的？你并不是唯一的。 在许多真实项目中，开发者都会遇到同样的难题：将文档的图片转换为可搜索、可编辑的文本，而无需编写自定义识别引擎。
@@ -254,8 +250,3 @@ namespace AsposeOcrDemo
 - [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/english/net/text-recognition/recognize-table/)
 - [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

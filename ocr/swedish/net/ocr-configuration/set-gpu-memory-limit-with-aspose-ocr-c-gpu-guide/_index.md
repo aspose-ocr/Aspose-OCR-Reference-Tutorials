@@ -24,10 +24,6 @@ title: Ställ in GPU‑minnesgräns med Aspose OCR – C# GPU‑guide
 url: /sv/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in GPU-minnesgräns med Aspose OCR – Komplett C#-handledning
 
 Har du någonsin behövt **set GPU memory limit** för en OCR-arbetsbelastning och inte vetat var du ska börja? Du är inte ensam—många utvecklare stöter på problem när deras GPU får slut på minne medan de bearbetar högupplösta kvitton eller fakturor. Den goda nyheten är att Aspose OCR:s GPU-stöd låter dig begränsa minnesanvändningen med några rader kod, så att du kan hålla din applikation stabil och ändå njuta av hastighetsökningen från hårdvaruacceleration.
@@ -216,8 +212,3 @@ Vad blir nästa steg? Prova att experimentera med större bilder, olika språk e
 Lycka till med kodandet, och må din GPU hålla sig sval! 
 
 ![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

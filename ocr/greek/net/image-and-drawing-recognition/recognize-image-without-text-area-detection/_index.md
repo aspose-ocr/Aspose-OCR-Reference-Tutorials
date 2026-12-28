@@ -10,10 +10,6 @@ url: /el/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από PNG χρησιμοποιώντας OCR χωρίς ανίχνευση περιοχής κειμένου
 
 ## Εισαγωγή
@@ -174,10 +170,3 @@ A: Ναι, μπορείτε να ρυθμίσετε την αναγνώριση 
 **Τελευταία ενημέρωση:** 2026-02-22  
 **Δοκιμασμένο με:** Aspose.OCR για .NET 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: วิธีแก้ไขข้อผิดพลาด OCR ด้ว�
 url: /th/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขข้อผิดพลาด OCR ด้วย post‑processor ที่กำหนดเองใน Python
 
 หากคุณต้องการ **วิธีแก้ไขข้อผิดพลาด OCR** วิธีที่เชื่อถือได้ที่สุดคือการเพิ่ม post‑processor ที่กำหนดเองเพื่อแก้ไขข้อผิดพลาดทั่วไปที่เกิดจากเครื่องมือ OCR บทแนะนำนี้จะพาคุณผ่านขั้นตอนการลงทะเบียน post‑processor, ทำความสะอาดข้อความ OCR ธรรมดา, จัดการผลลัพธ์ OCR ที่มีโครงสร้าง, และสุดท้ายการปล่อยทรัพยากรของโมเดล เมื่อเสร็จคุณจะได้ pipeline ที่สามารถนำกลับมาใช้ใหม่ซึ่งเปลี่ยนผลลัพธ์ OCR ที่มีเสียงรบกวนให้เป็นข้อความที่สะอาดและสามารถค้นหาได้
@@ -276,7 +272,6 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
@@ -284,8 +279,3 @@ print("After first line  :", cleaned_struct["
 - [สร้าง custom OCR post‑processor ใน Python ด้วย Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [ทำความสะอาดข้อความ OCR ด้วย Custom OCR Post Processor – คู่มือ Python ฉบับเต็ม](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [วิธีปรับปรุงความแม่นยำ OCR ด้วย Aspose AI post‑processor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

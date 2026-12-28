@@ -53,10 +53,6 @@ title: Automatické rozpoznávání jazyka pomocí OCR – Kompletní průvodce 
 url: /cs/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické rozpoznávání jazyka pomocí OCR – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli, jak nechat OCR engine *uhádnout* jazyk naskenovaného dokumentu, aniž byste mu říkali, co má hledat? Přesně to dělá **automatické rozpoznávání jazyka** a představuje revoluci, když pracujete s vícejazyčnými PDF, fotografiemi pouličních značek nebo jakýmkoli obrázkem, který kombinuje různé písmo.
@@ -238,8 +234,3 @@ Nebojte se experimentovat s různými formáty obrázků (`.jpg`, `.tif`) a sled
 - [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Rozpoznat text z obrázku pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

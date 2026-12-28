@@ -21,10 +21,6 @@ title: C#でOCRを有効にする方法 – PDFを簡単にテキストへ変換
 url: /ja/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを有効にする方法 – PDFを簡単にテキストへ変換
 
 C#でOCRを有効にする方法は、PDFからテキストを抽出したい開発者がよく抱える質問です。スキャンした請求書を見て *「すべて手入力せずにテキストを抽出できないか？」* と考えたことがあるなら、ここがあなたの求めている場所です。このチュートリアルでは、**OCRを有効にする方法** を示すだけでなく、**PDFをテキストに変換する方法**、**多言語ドキュメントからテキストを抽出する方法**、そして **C#でPDFコンテンツを認識する方法** も実演します。
@@ -217,8 +213,3 @@ Welcome to our report...
 次のステップとして、言語フラグに中国語や韓国語を追加したり、ノイズが多いスキャン向けに `ImageProcessingOptions` を調整したり、抽出したテキストを自然言語処理パイプラインに流したりしてみてください。すべて同じコア原則、すなわち **OCR を正しく有効にする方法** に基づいています。
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何使用 Aspose OCR 改进 OCR – 完整 C# 指南
 url: /zh/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 改进 OCR – 完整 C# 指南
 
 是否曾经想过 **如何改进 OCR**，当引擎不断误读医学术语或产品代码时？你并不是唯一的遇到这种情况的人。在许多真实项目中，开箱即用的模型会遗漏特定领域的词汇，导致 **提升 OCR 准确率** 的体验大打折扣。  
@@ -250,8 +246,3 @@ class CustomDictionaryExample
 现在，你已经掌握了使用 Aspose OCR 的自定义词典功能来 **如何改进 OCR** 的具体方法。通过为引擎补充缺失的词汇，你可以 **提升 OCR 准确率**，而无需更换引擎或支付云服务费用。  
 
 尝试在自己的数据集上运行——将医学术语换成法律用语、产品 SKU 或任何你需要的专业词汇。模式相同，效果立竿见影。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

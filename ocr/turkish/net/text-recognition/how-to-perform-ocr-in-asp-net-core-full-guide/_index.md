@@ -31,10 +31,6 @@ title: ASP.NET Core'da OCR Nasıl Yapılır – Tam Rehber
 url: /tr/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core’da OCR Nasıl Yapılır – Tam Kılavuz
 
 Modern bir web API’si içinde **OCR nasıl yapılır** diye merak ettiniz mi? Saçınızı yolmak zorunda kalmadan. Tek başınıza değilsiniz. Geliştiriciler sürekli olarak kullanıcıların bir fotoğraf—belki bir makbuz, bir pasaport taraması ya da el yazısı bir not—bırakmasını ve ham metni JSON olarak almasını istiyor.  
@@ -233,14 +229,8 @@ Deney yapmaktan çekinmeyin—OCR motorunu değiştirin, farklı görüntü ön�
 
 İyi kodlamalar, ve metniniz her zaman okunaklı olsun!
 
-
 ## İlgili Öğreticiler
 
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

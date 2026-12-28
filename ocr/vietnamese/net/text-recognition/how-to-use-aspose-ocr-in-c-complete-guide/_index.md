@@ -25,10 +25,6 @@ title: Cách sử dụng Aspose OCR trong C# – Hướng dẫn đầy đủ
 url: /vi/net/text-recognition/how-to-use-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose OCR trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần lấy văn bản từ một bức ảnh nhưng không chắc thư viện nào thực sự *làm* được công việc? Bạn không phải là người duy nhất. **Cách sử dụng Aspose** cho nhận dạng ký tự quang học (OCR) là một câu hỏi thường xuất hiện trên các diễn đàn, các chủ đề Stack Overflow, và thậm chí trong các buổi gỡ lỗi khuya. Tin tốt? Aspose làm cho việc này bất ngờ đơn giản, đặc biệt khi bạn kết hợp với một vài dòng C#.
@@ -196,8 +192,3 @@ Bạn có thể thoải mái thử nghiệm: thay gói ngôn ngữ, đưa một 
 Có câu hỏi về việc xử lý các script khác hoặc mở rộng lên hàng trăm hình ảnh? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!  
 
 ![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

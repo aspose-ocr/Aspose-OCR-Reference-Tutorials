@@ -58,10 +58,6 @@ title: 使用 Aspose OCR 提升 OCR 準確度 – 完整 Python 指南
 url: /zh-hant/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 OCR 準確度 – Aspose OCR 完整 Python 指南
 
 是否曾經需要 **提升 OCR 準確度**，卻發現結果像是亂碼？你並不孤單。無論是數位化舊發票，或是從多語言收據中擷取資料，若 OCR 引擎表現不佳，都會把簡單的工作變成噩夢。
@@ -283,8 +279,3 @@ jython improve_ocr_accuracy.py
 - [從影像中擷取文字 – Aspose OCR 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從影像中擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [C# 影像文字擷取 – 使用語言選擇的 Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

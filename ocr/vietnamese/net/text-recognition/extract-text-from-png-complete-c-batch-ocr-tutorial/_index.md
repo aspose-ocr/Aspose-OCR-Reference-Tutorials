@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ PNG – Hướng dẫn OCR batch đầy đ�
 url: /vi/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ PNG – Hướng dẫn OCR C# Batch hoàn chỉnh
 
 Bạn đã bao giờ cần **trích xuất văn bản từ các tệp PNG** nhưng không biết bắt đầu từ đâu? Bạn không cô đơn—nhiều lập trình viên gặp khó khăn này khi lần đầu tiên thử OCR trên một thư mục chứa ảnh chụp màn hình. Tin tốt là chỉ với vài dòng C# và Aspose OCR, bạn có thể chuyển đổi hình ảnh thành văn bản, đọc tệp PNG, lặp qua các ảnh, và xử lý hàng loạt mọi thứ trong một lần chạy.  
@@ -274,8 +270,3 @@ Bây giờ bạn đã có **cách hoàn chỉnh, sẵn sàng sản xuất để 
 Nếu bạn muốn khám phá các bước tiếp theo, hãy thử:
 
 - **Chuyển đổi hình ảnh thành văn bản** cho các định dạng khác (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Tutorial Python OCR: Estrai il testo delle tabelle dalle immagini'
 url: /it/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python: Estrarre il Testo delle Tabelle dalle Immagini
 
 Ti è mai servito un **python ocr tutorial** che mostri davvero come estrarre una tabella da un modulo scansionato? Non sei l'unico. La maggior parte dei tutorial si ferma all'estrazione di testo generico, lasciandoti indovinare come isolare quella griglia ordinata di dati di cui hai bisogno.  
@@ -230,8 +226,3 @@ Ora che hai padroneggiato **how to extract table** dati con Aspose OCR, potresti
 Ciascuna di queste estensioni si basa sui concetti fondamentali trattati in questo **python ocr tutorial**, quindi sei ben posizionato per scalare.
 
 *Buona programmazione! Se incontri problemi, lascia un commento qui sotto—sarò felice di aiutarti a perfezionare l'estrazione.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

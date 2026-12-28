@@ -24,10 +24,6 @@ title: Nhận dạng văn bản viết tay trong Python – Hướng dẫn công
 url: /vi/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản viết tay trong Python – Hướng dẫn Engine OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản viết tay** nhưng cảm thấy bế tắc ở câu “bắt đầu từ đâu?”? Bạn không phải là người duy nhất. Dù bạn đang số hoá các ghi chú trong cuộc họp hay trích xuất dữ liệu từ một mẫu quét, việc có được kết quả OCR đáng tin cậy có thể giống như việc săn bắt một con kỳ lân.  
@@ -199,8 +195,3 @@ Trong một script tự chứa duy nhất, bạn có thể chuyển từ một b
 - **Tích hợp UI:** Kết hợp với Flask hoặc FastAPI để cung cấp dịch vụ tải lên qua web.
 
 Có câu hỏi về định dạng ảnh cụ thể hoặc cần trợ giúp tinh chỉnh mô hình? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

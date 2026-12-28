@@ -21,10 +21,6 @@ title: Cómo liberar recursos OCR en Python – Guía paso a paso
 url: /es/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo liberar recursos OCR en Python – Guía completa
 
 ¿Alguna vez te has preguntado **how to free ocr** recursos después de terminar de procesar imágenes? No estás solo; muchos desarrolladores se topan con un problema cuando el motor OCR mantiene la memoria o los manejadores de archivos abiertos mucho después de que el trabajo termina. En este tutorial responderemos esa pregunta de inmediato, y también mostraremos **how to list ai** modelos que residen en disco, además de un consejo rápido sobre **how to get ocr** rutas de modelo y **list ocr models** para el mantenimiento.
@@ -257,8 +253,3 @@ Hemos cubierto **how to free ocr** recursos, demostrado **how to list ai** model
 ¿Tienes preguntas o un consejo ingenioso? Deja un comentario, comparte tu experiencia y mantengamos la comunidad OCR en movimiento. ¡Feliz codificación! 
 
 ![Diagrama que muestra cómo liberar recursos OCR después del procesamiento](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

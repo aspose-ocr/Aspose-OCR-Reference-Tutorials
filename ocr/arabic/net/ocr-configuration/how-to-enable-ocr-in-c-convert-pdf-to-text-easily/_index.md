@@ -23,10 +23,6 @@ title: كيفية تمكين OCR في C# – تحويل PDF إلى نص بسهو
 url: /ar/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين OCR في C# – تحويل PDF إلى نص بسهولة
 
 كيفية تمكين OCR في C# هو سؤال يطرحه العديد من المطورين عندما يحتاجون إلى استخراج النص من ملفات PDF. إذا سبق لك وأن نظرت إلى فاتورة ممسوحة ضوئياً وتساءلت *“كيف يمكنني استخراج هذا النص دون إعادة كتابته بالكامل؟”* فأنت في المكان الصحيح. في هذا الدرس سنستعرض حلاً كاملاً جاهزاً للتنفيذ لا يوضح فقط **كيفية تمكين OCR** بل يوضح أيضاً **كيفية تحويل PDF إلى نص**، **كيفية استخراج النص** من مستندات متعددة اللغات، و**كيفية التعرف على محتوى PDF** باستخدام C#.
@@ -219,8 +215,3 @@ Welcome to our report...
 الخطوات التالية؟ جرّب تغيير علامات اللغة لتشمل الصينية أو الكورية، جرب `ImageProcessingOptions` للماسحات الضوضائية، أو مرّر النص المستخرج إلى خط أنابيب معالجة لغة طبيعية. كل هذه الإضافات لا تزال تعتمد على المبدأ الأساسي نفسه: **كيفية تمكين OCR** بشكل صحيح في البداية.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك قابلة للبحث دائماً!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

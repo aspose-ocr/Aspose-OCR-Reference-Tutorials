@@ -23,10 +23,6 @@ title: Hur man utför OCR i C# – Extrahera arabisk text från bilder
 url: /sv/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i C# – Extrahera arabisk text från bilder
 
 Har du någonsin undrat **hur man utför OCR** på en arabisk faktura eller ett skannat dokument? Du är inte ensam—många utvecklare stöter på problem när de behöver hämta arabisk tecken från en bitmap. Den goda nyheten är att med några rader C# kan du känna igen text från bildfiler, konvertera bild till text och slutligen **extrahera arabisk text** för vidare bearbetning.
@@ -230,8 +226,3 @@ Prova det—byt bildsökvägen, ändra språket till urdu, eller koppla utdata t
 Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur du har anpassat detta mönster för dina egna projekt. Lycka till med kodandet!  
 
 ![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: كيفية تمكين OCR في Java – دليل شامل
 url: /ar/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين OCR في Java – دليل كامل
 
 هل تساءلت يومًا **كيفية تمكين OCR** في مشروع Java دون أن تشعر بالإحباط؟ لست وحدك. المطورون الذين يبنون خطوط معالجة الفواتير أو تطبيقات المسح الضوئي يواجهون دائمًا نفس المشكلة: محرك OCR يعمل، لكن النص مليء بالأخطاء، خاصةً للغات غير الإنجليزية.  
@@ -243,10 +239,3 @@ Montant TTC: 1 250,00 €
 - [التعرف على نص الصورة باستخدام Aspose OCR دليل Java OCR كامل](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [قراءة النص من صورة في Java دليل Aspose OCR كامل](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [كيفية تمكين GPU لـ OCR في Java للتعرف على نص الصورة](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

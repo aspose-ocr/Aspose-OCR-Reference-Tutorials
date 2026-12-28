@@ -22,10 +22,6 @@ title: テキスト抽出 OCR – Aspose OCR を使った完全ガイド
 url: /ja/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Aspose OCR を使用した完全ガイド
 
 スキャン画像が歪んでいて、結果が意味不明な文字列になってしまったことはありませんか？同じ壁にぶつかる開発者は多いです。画像が傾いていたり、ノイズが多かったり、コントラストが低いだけで OCR の精度は大きく低下します。幸い、いくつかの設定を調整するだけで、乱れた画像をきれいな検索可能テキストに変換できます。このチュートリアルでは、OCR の精度向上、画像の OCR 読み込み、前処理、そして最終的に Aspose OCR for Python でスキャンを実行するまでのフルエンドツーエンド例を順を追って解説します。
@@ -168,8 +164,3 @@ Aspose OCR for Python を使って **extract text ocr** を行う方法を、ラ
 - **バッチ処理** を実装し、数百枚のスキャンを一括処理できるように関数化し、フォルダ単位で画像を渡す。
 
 コードを自由にカスタマイズし、ロギングを追加したり、ドキュメント管理パイプラインに組み込んだりしてください。問題があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

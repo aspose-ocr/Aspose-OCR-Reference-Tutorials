@@ -25,10 +25,6 @@ title: Skapa sökbar PDF – Konvertera bild till EPUB och lägg till text
 url: /sv/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF – Konvertera bild till EPUB och lägg till text
 
 Vill du **skapa sökbar PDF** från ett skannat kvitto eller någon bild? I den här handledningen visar vi hur du skapar sökbar PDF med Aspose OCR samtidigt som du **konverterar bild till EPUB** och **lägger till sökbara textlager** – allt i ett enda C#-projekt.  
@@ -179,8 +175,3 @@ Om du öppnar PDF‑filen i Adobe Acrobat och tittar på **File → Properti
 ## Vanliga frågor & kantfall
 
 **Q: Fungerar detta med icke‑engelska språk?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

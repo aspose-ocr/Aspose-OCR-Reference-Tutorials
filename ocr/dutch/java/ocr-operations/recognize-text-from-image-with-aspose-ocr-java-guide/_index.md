@@ -31,10 +31,6 @@ title: tekst herkennen uit afbeelding met Aspose OCR – Java-gids
 url: /nl/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen van afbeelding met Aspose OCR – Java gids
 
 Heb je ooit **tekst van een afbeelding moeten herkennen** maar wist je niet welke bibliotheek Duitse PDF's, PNG's en zelfs een spreadsheet kon verwerken? Je bent niet de enige. In deze tutorial lopen we een volledig Java‑voorbeeld door dat niet alleen de tekens extraheert, maar ook **afbeelding naar docx converteert**, **tekst uit png extraheert**, en zelfs **gescande afbeelding naar spreadsheet converteert**—alles met een handvol regels.
@@ -181,8 +177,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

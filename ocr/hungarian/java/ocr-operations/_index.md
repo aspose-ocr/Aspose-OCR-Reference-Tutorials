@@ -10,12 +10,6 @@ url: /hu/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF szöveg felismerése az Aspose.OCR for Java segítségével
 
 ## Bevezetés
@@ -231,9 +225,3 @@ Fedezd fel, hogyan ismerheted fel a PNG képek szövegét az Aspose OCR segíts�
 Fedezd fel, hogyan ismerheted fel a PNG képek szövegét az Aspose OCR segítségével Java‑ban, lépésről‑lépésre útmutató.
 ### [PNG képek szövegének felismerése Java OCR-rel](./how-to-recognize-text-png-images-with-java-ocr/)
 Ismerd fel a PNG képek szövegét Java és Aspose OCR segítségével.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

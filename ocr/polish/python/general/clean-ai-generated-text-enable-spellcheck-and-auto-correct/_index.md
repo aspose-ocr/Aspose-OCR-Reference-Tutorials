@@ -25,10 +25,6 @@ title: Oczyść tekst generowany przez AI – włącz sprawdzanie pisowni i auto
 url: /pl/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oczyszczony tekst generowany przez AI – Włącz sprawdzanie pisowni i autokorektę
 
 Czy zdarzyło Ci się otrzymać akapit od LLM, który na pierwszy rzut oka wygląda dobrze, ale jest pełen podstępnych literówek? To klasyczny problem **clean ai generated text**, który zdarza się częściej niż myślisz. W tym samouczku pokażemy dokładnie **how to enable spellcheck**, podłączymy wbudowany post‑processor i uzyskamy wypolerowany, automatycznie skorygowany wynik, który możesz od razu wstawić do swojej aplikacji.
@@ -195,8 +191,3 @@ Krótko mówiąc, **clean ai generated text** nie jest tylko miłym dodatkiem �
 ---
 
 *Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy podczas **cleaning AI generated text**, zostaw komentarz poniżej lub napisz do mnie na Twitterze. Utrzymujmy te wyniki w świetności.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

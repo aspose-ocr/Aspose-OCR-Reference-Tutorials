@@ -33,10 +33,6 @@ title: Ekstrak Teks dari Gambar – Baca Teks dari Wilayah Menggunakan OCR
 url: /id/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar – Baca Teks dari Wilayah Menggunakan OCR
 
 Pernah perlu **mengekstrak teks dari gambar** tetapi hanya bagian tertentu yang penting—seperti total pada faktur? Anda tidak sendirian. Dalam banyak proyek dunia nyata Anda akan menemukan kebutuhan untuk **membaca teks dari wilayah** alih‑alih memproses seluruh gambar. Untungnya, dengan beberapa baris Python Anda dapat memuat gambar untuk OCR, menentukan wilayah minat (ROI), dan mengambil tepat karakter yang Anda butuhkan.
@@ -251,17 +247,10 @@ Kami baru saja membahas alur kerja lengkap end‑to‑end untuk **mengekstrak te
 
 Silakan bereksperimen
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

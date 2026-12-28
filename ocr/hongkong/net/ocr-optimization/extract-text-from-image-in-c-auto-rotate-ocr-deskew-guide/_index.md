@@ -21,10 +21,6 @@ title: 在 C# 中從圖像提取文字 – 自動旋轉 OCR 與去斜指南
 url: /zh-hant/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#） – 自動旋轉 OCR 與去斜指南
 
 是否曾需要**從圖像中提取文字**，但檔案卻以奇怪的角度出現？這是常見的困擾——尤其在處理掃描發票、拍攝收據或歪斜的 PDF 時。好消息是，你不必自行編寫旋轉演算法。透過使用 Aspose OCR 內建的 *auto rotate OCR* 功能，你可以讓引擎自行校正圖片，然後在同一步驟中**從圖像中提取文字**。
@@ -208,8 +204,3 @@ class Program
 歡迎嘗試更大的批次、不同語言，甚至將輸出整合至可搜尋的 PDF。只要 OCR 引擎負責繁重的工作，你的文件流程就能升級到新高度。
 
 **準備好提升文件處理效能了嗎？** 把程式碼抓下來，指向自己的掃描檔，觀察旋轉角度消失的過程。若有任何問題，歡迎在下方留言——祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

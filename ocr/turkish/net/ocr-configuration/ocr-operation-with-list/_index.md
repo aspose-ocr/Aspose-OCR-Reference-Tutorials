@@ -71,12 +71,6 @@ url: /tr/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden Metin Toplu Olarak Çıkarma Aspose.OCR for .NET ile
 
 ## Giriş
@@ -215,10 +209,3 @@ Tebrikler! Aspose.OCR for .NET kullanarak bir listeyle **görüntüleri toplu OC
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/net/text-recognition/get-recognition-result/)
 - [Görüntülerden Metin Çıkarma – Aspose.OCR ile OCR Ayarları](/ocr/net/ocr-settings/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

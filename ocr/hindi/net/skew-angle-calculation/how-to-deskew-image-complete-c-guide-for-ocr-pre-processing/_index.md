@@ -24,10 +24,6 @@ title: छवि को कैसे सीधा करें – OCR प्र
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – OCR प्री‑प्रोसेसिंग के लिए पूर्ण C# गाइड
 
 क्या आप कभी सोचते थे कि स्कैनर से निकली इमेज फ़ाइलें, जो एक टेढ़ी पोस्टकार्ड जैसी दिखती हैं, उन्हें **how to deskew image** कैसे किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में स्रोत चित्र झुके हुए, शोरयुक्त, या धब्बेदार पृष्ठभूमि से ग्रस्त होते हैं, और इससे OCR बाधित हो जाता है।  
@@ -213,8 +209,3 @@ Thank you for your business!
 अगली चुनौती के लिए तैयार हैं? इस पाइपलाइन में स्कैन किए हुए PDFs के फ़ोल्डर को फीड करने की कोशिश करें, या विभिन्न डीनॉइज़ सेटिंग्स के साथ प्रयोग करें यह देखने के लिए कि वे कॉन्फिडेंस स्कोर को कैसे प्रभावित करती हैं। जितना अधिक आप पैरामीटर्स के साथ खेलेंगे, उतना ही आप स्पीड और एक्यूरेसी के बीच ट्रेड‑ऑफ़ को समझ पाएँगे।
 
 कोई प्रश्न या कठिन इमेज है जो अभी भी सहयोग नहीं कर रही? नीचे कमेंट छोड़ें, और साथ में ट्रबलशूट करें। कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

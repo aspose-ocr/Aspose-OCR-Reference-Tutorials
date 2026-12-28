@@ -26,10 +26,6 @@ title: Az OCR pontosságának javítása C#-ban az Aspose segítségével – L�
 url: /hu/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR pontosság javítása C#‑ban az Aspose‑val – Lépés‑ről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **javítható az OCR pontossága**, amikor beolvasod a szkennelt dokumentumok szövegét? Nem vagy egyedül. Sok valós projektben az OCR motor zavarba jön a zaj, a ferde oldalak vagy a nem latin ábécék miatt, és az eredmény inkább értelmetlen szöveg, mint hasznos adat.
@@ -172,8 +168,3 @@ Ha egy gyors diagramot szeretnél a folyamatról, nézd meg az alábbi képet. A
 Próbáld ki a kódot a saját képeiddel, kísérletezz az előfeldolgozó szűrőkkel, és hamar meglátod, hogy a kis finomhangolások milyen nagy különbséget jelenthetnek a pontosságban. PDF‑ek, TIFF‑ek vagy többoldalas dokumentumok kezelése? Ugyanazok az elvek – csak a megfelelő stream‑et kell átadni a `Recognize`‑nek.
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

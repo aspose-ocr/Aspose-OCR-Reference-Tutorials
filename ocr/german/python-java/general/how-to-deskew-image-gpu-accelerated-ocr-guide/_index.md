@@ -23,10 +23,6 @@ title: Wie man ein Bild entzerrt – GPU‑beschleunigter OCR-Leitfaden
 url: /de/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild deskewt – GPU‑beschleunigter OCR‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man ein Bild deskewt**, wenn Ihre Belege schräg eingescannt werden? Sie sind nicht allein; ein verzerrtes Foto kann einen eigentlich gut lesbaren Beleg in ein Durcheinander verwandeln. Die gute Nachricht: Mit wenigen Zeilen Python können Sie das Bild automatisch deskewen, den Kontrast erhöhen und sauberen Klartext extrahieren – ganz ohne manuelles Photoshop.
@@ -201,8 +197,3 @@ Wir haben gezeigt, **wie man ein Bild deskewt** mit einer GPU‑beschleunigten O
 Probieren Sie es mit ein paar Ihrer eigenen Belege aus, passen Sie den Kontrast an und lassen Sie die OCR die schwere Arbeit übernehmen. Wenn Sie auf Besonderheiten stoßen, schauen Sie noch einmal in die Randfall‑Tabelle – die meisten Probleme lassen sich mit einer kleinen Anpassung beheben.
 
 Viel Spaß beim Coden, und mögen Ihre Bilder immer gerade und hell sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

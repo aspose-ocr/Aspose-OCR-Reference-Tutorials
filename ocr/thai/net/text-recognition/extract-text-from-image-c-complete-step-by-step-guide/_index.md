@@ -23,10 +23,6 @@ title: สกัดข้อความจากรูปภาพด้วย 
 url: /th/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากภาพ C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **ดึงข้อความจากภาพ C#** อย่างไรโดยไม่ต้องยุ่งกับการประมวลผลพิกเซลระดับต่ำ? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—การสแกนใบแจ้งหนี้, การแปลงใบเสร็จเป็นดิจิทัล, หรือแค่เปลี่ยนภาพหน้าจอให้เป็นข้อความที่ค้นหาได้—การดึงคำออกจากรูปภาพเป็นทักษะที่ต้องมี
@@ -188,8 +184,3 @@ Preview:
 ---
 
 *ขอให้สนุกกับการเขียนโค้ด! หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างหรือดูเอกสาร Aspose.OCR สำหรับการตั้งค่าขั้นสูง*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

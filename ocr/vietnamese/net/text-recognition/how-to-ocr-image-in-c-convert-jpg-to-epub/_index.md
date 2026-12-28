@@ -22,10 +22,6 @@ title: Cách thực hiện OCR ảnh trong C# – Chuyển JPG sang ePub
 url: /vi/net/text-recognition/how-to-ocr-image-in-c-convert-jpg-to-epub/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR Ảnh trong C# – Chuyển JPG sang ePub
 
 Bạn đã bao giờ tự hỏi **cách OCR ảnh** trực tiếp từ một ứng dụng console C# chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất văn bản từ một bức ảnh và sau đó đóng gói văn bản đó thành một cuốn ePub có thể đọc được.  
@@ -179,8 +175,3 @@ Nếu muốn bước tiếp, hãy thử thay đổi đầu ra ePub thành PDF (`
 Có câu hỏi về định dạng ảnh cụ thể, hoặc muốn xem ví dụ ePub đa trang? Hãy để lại bình luận, mình sẽ sẵn sàng hỗ trợ. Chúc bạn lập trình vui vẻ và tận hưởng việc biến hình ảnh thành sách!  
 
 ![how to OCR image example](/images/ocr-image-to-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

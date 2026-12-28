@@ -47,10 +47,6 @@ title: Effectuer la reconnaissance optique de caractères (OCR) sur une image en
 url: /fr/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer une OCR sur une image en C# – Exemple complet Aspose OCR
 
 Vous avez déjà eu besoin d'**effectuer une OCR sur une image** depuis une application console C# mais vous n'étiez pas sûr de comment extraire le texte et le stocker proprement ? Vous n'êtes pas le seul. Dans de nombreux pipelines d'automatisation—pensez à la numérisation de factures ou à l'archivage multilingue de documents—la capacité de transformer une image en texte consultable puis **c# write json file** est un véritable gain de productivité.
@@ -281,8 +277,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment utiliser Aspose OCR pour obtenir un résultat JSON dans la reconnaissance d'image](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extraire le texte d'une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment extraire le texte d'une image depuis un flux en utilisant Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

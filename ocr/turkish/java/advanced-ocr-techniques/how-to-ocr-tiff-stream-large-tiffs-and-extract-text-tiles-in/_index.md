@@ -22,10 +22,6 @@ title: tiff'i nasıl OCR'layabilirsiniz – Büyük TIFF'leri akıtın ve Java'd
 url: /tr/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr tiff – Büyük TIFF'leri Akıtma ve Metin Parçalarını Java'da Çıkarma
 
 Hiç **how to ocr tiff** dosyalarının bir kerede belleğe sığmayacak kadar büyük olduğunu merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, TIFF görüntülerinin onlarca parçaya bölündüğü zaman bir duvara çarpar ve normal `ocrEngine.recognize()` çağrısı sadece tıkanır.  
@@ -228,8 +224,3 @@ Artık **how to ocr tiff** dosyalarını Aspose OCR’ın akış özellikleriyle
 Sonraki adımlar? `"en"` yerine başka bir dil kodu deneyin ya da farklı görüntü formatları (`.png`, `.jpg`) ile oynayın. OCR sonucunu doğrudan bir arama indeksine ya da PDF oluşturucuya da aktarabilirsiniz. Desen aynı kalır: akıt, birleştir, tanı.
 
 Yüzlerce parçaya ölçeklendirme konusunda sorularınız mı var, yoksa hata yönetimiyle ilgili yardıma mı ihtiyacınız var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

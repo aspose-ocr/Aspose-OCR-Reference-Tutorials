@@ -48,10 +48,6 @@ title: 從圖像提取文字 – 在 Java 中將 PNG 轉換為文字
 url: /zh-hant/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – 在 Java 中將 PNG 轉換為文字
 
 是否曾需要 **從圖像提取文字**，卻不確定哪個函式庫能讓你輕鬆完成而不必繞太多彎路？你並不孤單——開發者常問：「如何在 Java 中將 PNG 轉換為文字？」好消息是 Aspose OCR 讓整個流程變得如散步般簡單。在本指南中，我們將完整走過 **java ocr tutorial**，示範如何 **load image for OCR**，最終得到乾淨、可搜尋的文字。
@@ -270,8 +266,3 @@ A: 函式庫支援 JDK 8、11、17 以及之後的 LTS 版本。
 - [從圖像提取文字 Java 載入圖像進行 OCR](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Aspose Ocr Java 範例 快速將圖像轉換為文字](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [批次圖像 OCR 在 Java 中快速提取 PNG 檔案文字](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

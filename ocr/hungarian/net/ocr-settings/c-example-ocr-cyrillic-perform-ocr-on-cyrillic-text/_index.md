@@ -38,10 +38,6 @@ title: c# példa OCR cirill – OCR végrehajtása cirill szövegen
 url: /hu/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# példa OCR cirill – OCR végrehajtása cirill szövegen
 
 Ha szükséged van egy **c# example ocr cyrillic**-re, ez az útmutató végigvezet a teljes folyamaton. Megtanulod, hogyan konfigurálj egy C# OCR könyvtárat, tölts be egy képet, amely cirill karaktereket tartalmaz, és hogyan nyerj ki egyszerű szöveget a felismerő motorból.
@@ -201,8 +197,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan végezzünk OCR-t C#-ban – Cirill szöveg felismerése Aspose-szal](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [szöveg olvasása png-ből – cirill szöveg kinyerése Aspose OCR-rel](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [Szöveg kinyerése képből C#-ban – Teljes Aspose OCR példa](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

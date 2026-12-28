@@ -21,10 +21,6 @@ title: 이미지에서 텍스트 인식 – C# 개발자를 위한 오프라인 
 url: /ko/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – 완전 오프라인 OCR 튜토리얼
 
 이미지에서 텍스트를 인식해야 했지만 앱이 인터넷 연결에 의존할 수 없었던 적이 있나요? 혹시 견고한 태블릿에서 실행되는 현장 서비스 도구를 만들고 있거나, 데이터가 절대로 장치를 떠나서는 안 되는 보안 환경을 구축하고 있나요? 이런 경우에는 오프라인 OCR 엔진이 해답입니다.  
@@ -189,8 +185,3 @@ Data: 01.01.2023
 다음 도전 과제가 준비되셨나요? 폴란드어 대신 영어를 사용해 보거나, `System.Drawing` 으로 간단한 전처리 단계를 추가하거나, 결과를 검색 가능한 PDF 로 통합해 보세요. 가능성은 무한하며, 여러분은 이미 핵심 빌딩 블록을 갖추었습니다.
 
 코딩 즐겁게 하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

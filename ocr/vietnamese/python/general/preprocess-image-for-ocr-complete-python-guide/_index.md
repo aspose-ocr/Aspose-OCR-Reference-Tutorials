@@ -53,10 +53,6 @@ title: Tiền xử lý hình ảnh cho OCR – Hướng dẫn Python đầy đ�
 url: /vi/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **preprocess image for OCR** để engine thực sự đọc được những gì bạn thấy chưa? Bạn không đơn độc—hầu hết các nhà phát triển đều gặp cùng một vấn đề khi tài liệu đã quét của họ bị rối loạn. Tin tốt là gì? Một vài bước được đặt đúng chỗ—auto‑rotate, binarization và denoising—có thể biến một bức ảnh lộn xộn thành văn bản sạch, có thể đọc được bởi máy.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách Đặt Giá trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

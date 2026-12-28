@@ -23,10 +23,6 @@ title: Jak uruchomić OCR – wyodrębnić tekst z obrazu w Pythonie
 url: /pl/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR – wyodrębnić tekst z obrazu w Pythonie
 
 Zastanawiałeś się kiedyś **jak uruchomić OCR** na zeskanowanej fakturze lub zrzucie ekranu i uzyskać czysty, przeszukiwalny tekst? Nie jesteś sam. W wielu projektach wąskim gardłem jest po prostu wczytanie obrazu do OCR i nakłonienie silnika do zrozumienia słów specyficznych dla domeny.  
@@ -252,8 +248,3 @@ Jeśli interesują Cię bardziej zaawansowane tematy, sprawdź tutoriale o **loa
 Spróbuj zamienić `invoice_terms.txt` na listę terminologii medycznej, dodaj greckie znaki lub podaj silnikowi zdjęcie o niskiej rozdzielczości, aby zobaczyć, jak daleko może posunąć się dokładność. Im więcej bawisz się konfiguracją, tym lepiej zrozumiesz kompromisy między wstępnym przetwarzaniem, własnymi słownikami a ustawieniami silnika.
 
 Happy coding, and may your OCR results be ever crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

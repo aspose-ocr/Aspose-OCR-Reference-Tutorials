@@ -20,10 +20,6 @@ title: 如何对图像进行 OCR – 步骤指南
 url: /zh/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何运行 OCR – 完整教程，实现精准文本提取
 
 是否曾好奇 **如何运行 OCR** 在一张充满错别字的截图上？你并不孤单。在许多项目中，开发者需要从扫描文档、收据甚至表情包中提取干净、可搜索的文本，而原始输出往往杂乱无章。好消息是，只需几行 Python 代码，就能加载图像、运行 OCR 引擎，然后使用 AI 增强的后处理器提升结果。
@@ -198,8 +194,3 @@ python ocr_demo.py
 祝编码愉快！ 🚀
 
 ![如何运行 OCR 示例](https://example.com/ocr-demo.png "如何运行 OCR 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Kép szöveggé konvertálása C#-ban az Aspose OCR-rel – Lépésről l
 url: /hu/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szöveggé konvertálása C#‑ban – Teljes Aspose OCR útmutató
 
 Valaha is szükséged volt **képet szöveggé konvertálni**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő akad el, amikor először próbál szöveget kinyerni képfájlokból, különösen JPEG‑ekből, amelyek betűtípusok és zaj keverékét tartalmazzák.  
@@ -185,8 +181,3 @@ Ha kíváncsi vagy a következő lépésekre, próbáld ki:
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy az OCR végezze a nehéz munkát helyetted. Boldog kódolást!  
 
 ![konvertálás képből szöveggé példa](placeholder-image.png){alt="konvertálás képből szöveggé példa"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

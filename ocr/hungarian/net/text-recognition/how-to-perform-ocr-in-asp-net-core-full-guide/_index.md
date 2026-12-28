@@ -31,10 +31,6 @@ title: Hogyan végezzünk OCR-t az ASP.NET Core-ban – Teljes útmutató
 url: /hu/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t ASP.NET Core-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy modern web API-ban anélkül, hogy a hajadba kapnád? Nem vagy egyedül. A fejlesztőknek folyamatosan kell lehetővé tenniük a felhasználók számára, hogy egy képet – legyen az egy nyugta, egy útlevél szkennelése vagy egy kézzel írt jegyzet – feltöltsenek, és a nyers szöveget JSON formátumban kapják vissza.
@@ -236,8 +232,3 @@ Boldog kódolást, és legyen a szöveged mindig olvasható!
 - [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Hogyan használjuk az Aspose‑t kép felismerésére streamből az OCR képfelismerésben](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Hogyan állítsuk be a küszöbértéket az OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

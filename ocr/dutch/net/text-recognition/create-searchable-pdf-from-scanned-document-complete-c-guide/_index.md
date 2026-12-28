@@ -22,10 +22,6 @@ title: Maak doorzoekbare PDF van gescand document – Complete C#‑gids
 url: /nl/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van gescand document – Complete C# gids
 
 Heb je ooit **doorzoekbare PDF** moeten **maken** van een papieren scan, maar wist je niet waar te beginnen? Je bent niet de enige; veel ontwikkelaars komen tegen die muur wanneer ze voor het eerst een stapel alleen‑afbeelding‑PDF's tegenkomen. Het goede nieuws is dat je met een paar regels C# en Aspose OCR **gescande PDF kunt converteren**, de verborgen tekst kunt ophalen, en eindigt met een bestand dat zich gedraagt als elke native PDF.  
@@ -242,8 +238,3 @@ We hebben alles behandeld wat je nodig hebt om **doorzoekbare PDF**‑bestanden 
 Wat nu? Probeer batches te verwerken in een achtergrondservice, experimenteer met aangepaste beeld‑preprocessing, of voed de geëxtraheerde tekst in een full‑text zoekmachine. De mogelijkheden zijn eindeloos zodra je de basis van **hoe OCR PDF** onder de knie hebt.
 
 Als je deze gids nuttig vond, deel hem dan, laat een reactie achter met jouw use‑case, of bekijk onze andere tutorials over PDF‑manipulatie en document‑automatisering. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

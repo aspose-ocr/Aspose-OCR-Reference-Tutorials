@@ -58,12 +58,6 @@ url: /fr/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer le résultat OCR en tant que document
 
 ## Introduction
@@ -173,10 +167,3 @@ R5 : Rejoignez la communauté Aspose.OCR sur **[Aspose Forum](https://forum.as
 - [Extraire du texte d'une image avec Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [Convertir des images en PDF C# – Enregistrer le résultat OCR multipage](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Extraire du texte d'images – Paramètres OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

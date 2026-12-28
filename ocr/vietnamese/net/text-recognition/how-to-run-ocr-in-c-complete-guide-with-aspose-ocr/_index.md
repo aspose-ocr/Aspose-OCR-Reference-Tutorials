@@ -24,10 +24,6 @@ title: Cách chạy OCR trong C# – Hướng dẫn đầy đủ với Aspose OC
 url: /vi/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trong C# – Hướng dẫn đầy đủ với Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một bức ảnh và lấy được văn bản mà không phải rối bời chưa? Bạn không phải là người duy nhất. Dù bạn đang số hoá hoá đơn, quét biên lai, hay chỉ muốn tạo một PDF có thể tìm kiếm, việc trích xuất văn bản từ hình ảnh là nhu cầu hàng ngày của nhiều nhà phát triển.  
@@ -244,8 +240,3 @@ Chúng ta đã bao quát **cách chạy OCR** trên ảnh bằng Aspose OCR, t�
 Bước tiếp theo? Hãy thử đưa các trang PDF vào, thử nghiệm các ngôn ngữ khác (đặt `ocrEngine.Config.Language = "spa"` cho tiếng Tây Ban Nha), hoặc tích hợp quy trình này vào một API web xử lý tải lên ngay lập tức. Không có giới hạn, và với các công cụ chúng ta đã thảo luận, bạn đã sẵn sàng đối mặt với bất kỳ thử thách OCR nào.
 
 Chúc lập trình vui vẻ, và chúc văn bản của bạn luôn sạch sẽ, OCR luôn nhanh chóng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

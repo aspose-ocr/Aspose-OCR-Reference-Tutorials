@@ -51,10 +51,6 @@ title: Cara Melakukan OCR dengan Aspose.OCR – Panduan Lengkap C#
 url: /id/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR dengan Aspose.OCR – Panduan Lengkap C# 
 
 Pernah bertanya-tanya **bagaimana cara melakukan OCR** pada faktur yang dipindai tanpa menulis banyak kode boilerplate? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka perlu mengekstrak teks dari gambar, terutama ketika format hilir harus berupa JSON untuk konsumsi yang mudah.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

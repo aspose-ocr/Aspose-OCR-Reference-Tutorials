@@ -35,10 +35,6 @@ title: Πώς να εκτελέσετε OCR σε εικόνα με το Aspose O
 url: /el/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε εικόνα με το Aspose OCR και να βελτιώσετε την ακρίβεια
 
 Εάν χρειάζεται να **εκτελέσετε OCR σε εικόνα** σε Python, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη για παραγωγή ροή εργασίας. Θα δείτε πώς να ρυθμίσετε το μοντέλο OCR, να εξάγετε κείμενο από φωτογραφίες τιμολογίων και να βελτιώσετε την ακρίβεια του OCR με τον AI post‑processor της Aspose.
@@ -236,17 +232,10 @@ python process_invoice.py
 
 *Τώρα γνωρίζετε πώς να εκτελείτε OCR σε εικόνες με το Aspose OCR, να ρυθμίζετε το μοντέλο OCR για βέλτιστη απόδοση και να βελτιώνετε την ακρίβεια OCR χρησιμοποιώντας τον AI post‑processor. Εφαρμόστε αυτά τα βήματα στις δικές σας ροές επεξεργασίας τιμολογίων και απολαύστε πιο καθαρή, αξιόπιστη εξαγωγή κειμένου.*
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

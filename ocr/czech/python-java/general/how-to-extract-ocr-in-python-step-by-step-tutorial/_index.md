@@ -22,10 +22,6 @@ title: Jak extrahovat OCR v Pythonu – krok za krokem tutoriál
 url: /cs/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak extrahovat OCR v Pythonu – kompletní průvodce
 
 Už jste se někdy zamysleli **jak extrahovat OCR** z rozmazaného účtenky nebo naskenované faktury? Nejste v tom sami — vývojáři často narazí na problém, když potřebují čistý, strojově čitelný text z obrázků. Dobrá zpráva? Pouhých několik řádků Pythonu vám umožní převést fotografii účtenky na vysoce spolehlivý, prohledávatelný text.
@@ -203,8 +199,3 @@ Každé z těchto témat přirozeně zahrnuje naše sekundární klíčová slov
 Právě jsme prošli kompletním **python OCR příkladem**, který ukazuje **jak extrahovat OCR** text z obrázku účtenky, filtrovat nízkodůvěryhodné symboly a výstupovat čisté výsledky. Kroky jsou jednoduché, kód je samostatný a přístup je dostatečně flexibilní pro rozšíření na větší projekty.
 
 Vyzkoušejte to na svých vlastních účtenkách, upravte prahovou hodnotu důvěry a poté přejděte na dávkové zpracování. Pokud narazíte na podivnosti — například slabé logo nebo neobvyklé písmo — pamatujte na výše uvedené tipy pro okrajové případy. Šťastné programování a ať jsou vaše OCR pipeline vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

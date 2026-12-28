@@ -23,10 +23,6 @@ title: دليل استخراج النص السريع من ملفات PDF دفع�
 url: /ar/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR دفعي لملفات PDF باستخدام GPU – دليل استخراج النص السريع
 
 هل تحتاج إلى تشغيل **OCR دفعي لملفات PDF باستخدام GPU** لتسريع معالجة المستندات الضخمة؟ في هذا الدليل سنوضح لك كيفية **استخراج النص من ملفات PDF** باستخدام محرك **OCR المدعوم بـ GPU** من Aspose.OCR. سواء كنت تتعامل مع آلاف الفواتير أو تقوم بمسح أرشيفات قانونية، فإن القدرة على ضبط لغة OCR وتشغيل الـ GPU يمكن أن توفر دقائق – أو حتى ساعات – من وقت العمل.
@@ -256,8 +252,3 @@ dotnet run
 جرّبه على مجموعة البيانات الخاصة بك—عدّل قائمة اللغات، جرب بطاقات GPU مختلفة، أو غلف المنطق في خدمة خلفية. السماء هي الحد عندما تجمع بين OCR عالي الأداء وأدوات .NET الحديثة.
 
 هل لديك أسئلة، أو صادفت حالة خاصة لم تُغطى هنا؟ اترك تعليقًا أو افتح قضية في منتديات Aspose. برمجة سعيدة، ونتمنى أن تكون عمليات OCR سريعة وخالية من الأخطاء!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

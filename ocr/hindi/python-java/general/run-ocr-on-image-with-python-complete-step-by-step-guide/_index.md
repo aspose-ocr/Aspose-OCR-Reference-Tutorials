@@ -73,10 +73,6 @@ title: Python के साथ छवि पर OCR चलाएँ – पू�
 url: /hi/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ इमेज पर OCR चलाएँ – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **run OCR on image** फ़ाइलों को चलाने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि उनसे विश्वसनीय टेक्स्ट कैसे प्राप्त करें? आप अकेले नहीं हैं—कई डेवलपर्स इसी समस्या का सामना करते हैं जब निकाले गए शब्द अस्थिर लगते हैं और confidence स्कोर रहस्य बन जाता है।  
@@ -332,8 +328,3 @@ A: EasyOCR स्वचालित रूप से CUDA का उपयोग
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

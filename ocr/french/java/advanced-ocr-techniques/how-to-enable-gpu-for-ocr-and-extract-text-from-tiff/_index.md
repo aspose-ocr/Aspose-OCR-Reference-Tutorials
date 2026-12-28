@@ -49,10 +49,6 @@ title: Comment extraire du texte d'un fichier tiff avec l'accélération GPU dan
 url: /fr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire du texte d'un fichier tiff en utilisant le GPU dans OCR Java
 
 Si vous devez **extraire du texte d'un fichier tiff** rapidement, activer l'accélération GPU dans Aspose OCR for Java est la méthode la plus rapide. Dans les 100 premiers mots, nous expliquerons pourquoi le GPU est important, puis nous vous guiderons à travers le chargement d'un TIFF, l'activation du GPU, le choix éventuel d'un dispositif spécifique, l'exécution de l'OCR, et enfin la lecture du texte extrait. À la fin, vous pourrez convertir un TIFF en texte en quelques lignes de code.
@@ -229,11 +225,3 @@ Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous. Bon coda
 - [Comment activer le GPU pour l'OCR Java – Guide étape par étape](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [Reconnaître du texte à partir d'une image avec Aspose OCR – Guide complet Java](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Prétraiter l'image OCR en Java pour améliorer la précision de l'extraction de texte](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

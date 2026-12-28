@@ -25,10 +25,6 @@ title: تحويل الصورة إلى ePub في C# – دليل خطوة بخط�
 url: /ar/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة إلى ePub باستخدام C# – دليل برمجة شامل
 
 هل تريد **تحويل صورة إلى epub** دون مغادرة مشروع C# الخاص بك؟ في هذا الدرس سنوضح لك كيفية **تحويل صورة إلى epub** عن طريق استخراج النص من ملف JPG باستخدام OCR. إذا احتجت يوماً إلى **استخراج نص من صورة** لكتاب إلكتروني، فأنت في المكان المناسب.
@@ -155,8 +151,3 @@ Aspose.OCR يدعم العديد من اللغات؛ عليك فقط ضبط `ocr
 مستعد للتحدي التالي؟ جرّب معالجة مجلد كامل من الفصول الممسوحة، أضف عناوين الفصول، وولّد ePub متعدد الفصول. أو جرب إعدادات OCR مختلفة لتحسين الدقة في المستندات التاريخية. السماء هي الحد، والأدوات بين يديك.
 
 برمجة سعيدة، واستمتع بتحويل تلك الصور العنيدة إلى كتب ePub أنيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

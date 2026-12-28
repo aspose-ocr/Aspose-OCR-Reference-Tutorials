@@ -21,10 +21,6 @@ title: C#에서 이미지 텍스트 인식 – OCR 및 JSON 완전 가이드
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – 전체 C# OCR 튜토리얼
 
 이미지에서 텍스트를 인식해야 했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션—경비 추적기, 영수증 스캐너, 문서 보관소—에서 텍스트를 신뢰성 있게 추출하는 것이 첫 번째 장벽입니다.  
@@ -289,8 +285,3 @@ namespace ReceiptOcrDemo
 OCR, Aspose, JSON 처리에 대해 더 궁금한 점이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![Receipt image example for recognize text from image](receipt.jpg "Receipt image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: How to set Aspose license in C# – complete guide
 url: /net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set Aspose license in C# – complete guide
 
 If you need to **set Aspose license C#** for the OCR library and avoid the default trial restrictions, you’re in the right place. This tutorial walks you through every step—from reading the `.lic` file as raw bytes to feeding those bytes into a `MemoryStream` and finally calling `License.SetLicense`. By the end you’ll have a reusable snippet that works in console apps, web services, Azure Functions, or any .NET 6+ project.
@@ -195,8 +191,6 @@ Next steps could include reading the license file **asynchronously** for high‑
 **Tested with:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Frequently asked questions
 
 **Q: Can I set the license in an ASP.NET Core web app?**  
@@ -279,11 +273,3 @@ class LicenseDemo
 - [How To Check Ocr Language Support In C Complete Guide](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [How To Enable Gpu For Aspose Ocr Step By Step Guide](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extract Text From Image With Aspose Ocr Complete C Guide](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

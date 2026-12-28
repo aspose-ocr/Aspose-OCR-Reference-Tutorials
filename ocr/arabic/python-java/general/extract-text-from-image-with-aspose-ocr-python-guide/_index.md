@@ -25,10 +25,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR –
 url: /ar/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Aspose OCR – دليل Python
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نتائج موثوقة على مسح PNG؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند التعامل مع ملفات PDF الممسوحة ضوئيًا أو صور الإيصالات. الخبر السار؟ باستخدام Aspose OCR للغة Python يمكنك التعرف على النص من ملفات PNG، تحويل الصورة إلى نص بأسلوب Python، وتحميل الصورة للـ OCR في بضع أسطر فقط.
@@ -217,8 +213,3 @@ python extract_text.py
 ما الخطوة التالية؟ جرّب معالجة دفعة من الإيصالات الممسوحة، صدّر النتائج إلى CSV، أو دمج خطوة OCR في سير عمل معالجة مستندات أكبر (مثل ملء قاعدة بيانات تلقائيًا). يمكنك أيضًا استكشاف مكتبة Aspose PDF لتحويل ملفات PDF الممسوحة إلى مستندات قابلة للبحث—وهي خطوة منطقية إذا كنت تتعامل مع **قراءة النص من صورة ممسوحة ضوئيًا** في ملفات PDF.
 
 برمجة سعيدة، ولا تتردد في تجربة إعدادات لغات مختلفة، حيل ما قبل المعالجة للصور، أو حتى دمج Aspose OCR مع Tesseract لنهج هجين. إذا واجهت أي مشكلة، اترك تعليقًا أدناه—دعنا نحلها معًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

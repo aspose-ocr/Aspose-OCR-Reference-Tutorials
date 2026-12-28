@@ -24,10 +24,6 @@ title: Kínai szöveg felismerése C#-ban – Teljes OCR útmutató
 url: /hu/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kínai szöveg felismerése C#‑ban – Teljes OCR útmutató
 
 Valaha is szükséged volt **kínai szöveg felismerésére** egy beolvasott dokumentumból, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a falba, amikor többnyelvű képekkel dolgoznak. A jó hír? Néhány C#‑os sorral és az Aspose.OCR‑rel JPG‑t szöveggé konvertálhatsz, szöveget nyerhetsz ki a képből, és pillanatok alatt elolvashatod a szöveget a jpg‑ből.
@@ -209,8 +205,3 @@ Most már egy szilárd, vég‑től‑végig példával rendelkezel, amely **kí
 Készen állsz a következő kihívásra? Próbálj meg egy mappát képekkel feldolgozni, kísérletezz különböző nyelvi csomagokkal, vagy láncolj az OCR kimenetet egy fordítási API‑hoz. A határ csak a képzeleted, ha az Aspose.OCR‑t más .NET könyvtárakkal kombinálod.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj megjegyzést, vagy fedezd fel a többi képfeldolgozási és dokumentumautomatizálási tutorialunkat. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

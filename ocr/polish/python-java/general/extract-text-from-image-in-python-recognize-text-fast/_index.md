@@ -30,10 +30,6 @@ title: Wyodrębnij tekst z obrazu w Pythonie – Rozpoznaj tekst szybko
 url: /pl/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Pythonie – szybkie rozpoznawanie tekstu
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, którą bibliotekę wybrać? Jeśli kiedykolwiek pytałeś się *jak rozpoznać tekst z obrazu* bez używania zewnętrznych narzędzi, jesteś we właściwym miejscu. W tym samouczku uruchomimy mały silnik OCR, skierujemy go na obraz i wyciągniemy tekst — nic więcej, nic mniej.
@@ -201,8 +197,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: OCR futtatása képen Java-val – GPU-val támogatott szövegkinyerés
 url: /hu/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen Java‑val – GPU‑val gyorsított szövegkinyerés
 
 Szükséged volt már **OCR futtatására képfájlokon**, de nem tudtad, hol kezdjed Java‑ban? Nem vagy egyedül – sok fejlesztő ugyanabba a falba ütközik, amikor először próbál szöveget kinyerni egy beolvasott nyugtáról vagy egy PNG képernyőképről.  
@@ -206,8 +202,3 @@ Mi a következő lépés? Próbáld ki a GPU flag kikapcsolását, hogy lásd a 
 Jó kódolást, és legyenek mindig olvasható nyugtáid!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

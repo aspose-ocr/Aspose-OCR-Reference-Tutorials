@@ -23,10 +23,6 @@ title: Cách thực hiện OCR trong C# – Trích xuất văn bản từ hình 
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong C# – Trích Xuất Văn Bản Từ Hình Ảnh
 
 Cách thực hiện OCR trong C# là một câu hỏi phổ biến đối với các nhà phát triển cần **đọc văn bản từ hình ảnh**. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách trích xuất văn bản từ hình ảnh bằng thư viện `OcrEngine`, biến các bức ảnh thành các chuỗi có thể tìm kiếm chỉ với vài dòng mã.  
@@ -249,8 +245,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đổi ngôn ngữ sang ti�
 Có câu hỏi hoặc hình ảnh khó chịu không hợp? Để lại bình luận bên dưới, chúng ta cùng giải quyết. Chúc bạn lập trình vui vẻ!  
 
 ![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

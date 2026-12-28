@@ -58,10 +58,6 @@ title: Utwórz instancję AsposeAI w Pythonie – szybki przewodnik
 url: /pl/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz instancję AsposeAI w Pythonie – Krótki przewodnik
 
 Zastanawiałeś się kiedyś, jak **create AsposeAI instance** w Pythonie, nie tonąc w dokumentacji? Nie jesteś jedyny. Niezależnie od tego, czy prototypujesz chatbota, czy dodajesz możliwości wizji do aplikacji, uruchomienie biblioteki Aspose AI jest pierwszą przeszkodą, którą musisz pokonać.
@@ -267,8 +263,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu za pomocą Aspose OCR – Przewodnik krok po kroku](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak rozpoznawać tekst na obrazie z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak rozpoznawać dokumenty PDF przy użyciu Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

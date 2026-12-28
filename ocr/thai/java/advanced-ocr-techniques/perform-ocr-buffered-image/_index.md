@@ -66,10 +66,6 @@ url: /th/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพเป็นข้อความใน Java: OCR บน BufferedImage ด้วย Aspose.OCR
 
 ## บทนำ
@@ -209,18 +205,11 @@ A: โหลดไฟล์ไลเซนส์ด้วย `License license = 
 **ทดสอบด้วย:** Aspose.OCR for Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สกัดข้อความจากภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/java/ocr-basics/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

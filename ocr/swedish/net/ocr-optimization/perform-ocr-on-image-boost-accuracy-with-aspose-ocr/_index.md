@@ -22,10 +22,6 @@ title: Utför OCR på bild – Öka noggrannheten med Aspose OCR
 url: /sv/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild – Öka noggrannheten med Aspose OCR
 
 Har du någonsin behövt **utföra OCR på bild** filer men fått förvrängd output? Du är inte ensam. I många verkliga projekt kan en brusig, snedställd skanning störa även de bästa OCR-motorerna, vilket lämnar dig med text som ser ut som om den skrivits av en katt som går över tangentbordet.
@@ -217,8 +213,3 @@ Vi har just demonstrerat hur man **utför OCR på bild**‑filer med Aspose OCR,
 Känn dig fri att experimentera med filterstyrkor, prova olika bildformat, eller integrera denna kod i en större dokument‑behandlingsservice. Himlen är gränsen när OCR‑pipeline är stabil.
 
 Har du frågor eller ett coolt användningsfall? lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

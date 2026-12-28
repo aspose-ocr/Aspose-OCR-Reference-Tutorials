@@ -35,10 +35,6 @@ title: How to use AsposeAI for OCR post‑processing in Python
 url: /python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use AsposeAI for OCR post‑processing in Python
 
 If you need to **how to use AsposeAI** for cleaning up OCR output, this guide shows the complete workflow. You’ll see how to enable automatic model download, register a custom post‑processor, run it on an OCR result, and release resources safely.
@@ -203,17 +199,10 @@ From here you can experiment with different language models, enrich the post‑p
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

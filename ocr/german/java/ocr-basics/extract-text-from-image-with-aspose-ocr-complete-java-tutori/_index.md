@@ -55,10 +55,6 @@ title: Text aus Bild mit Aspose OCR extrahieren – Vollständiges Java‑Tutori
 url: /de/java/ocr-basics/extract-text-from-image-with-aspose-ocr-complete-java-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild extrahieren mit Aspose OCR – Vollständiges Java‑Tutorial
 
 Haben Sie jemals **Text aus einem Bild extrahieren** müssen, waren sich aber nicht sicher, welche Bibliothek sowohl Geschwindigkeit als auch Genauigkeit bietet? Sie sind nicht allein. In vielen Projekten – denken Sie an Rechnungsscan, Belegdigitalisierung oder mehrsprachige Dokumentenarchivierung – ist die Fähigkeit, Zeichen direkt aus einem Bild zu holen, ein echter Wendepunkt.
@@ -298,8 +294,3 @@ Haben Sie Fragen zu einem speziellen Szenario – vielleicht OCR auf handschrift
 - [Text aus Bild Java mit Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑durchführt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Bild in Text konvertieren in Java mit Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

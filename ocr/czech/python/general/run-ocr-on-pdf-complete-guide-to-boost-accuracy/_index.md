@@ -44,10 +44,6 @@ title: Proveďte OCR na PDF – Kompletní průvodce ke zvýšení přesnosti
 url: /cs/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na PDF – Kompletní průvodce ke zvýšení přesnosti
 
 Už jste se někdy zamysleli, jak **spustit OCR na PDF** souborech, aniž byste museli utrácet jmění za komerční SDK? Nejste v tom sami. Ať už digitalizujete faktury, extrahujete data ze skenovaných zpráv, nebo vás jen zajímá AI‑vylepšený výstup textu, schopnost **spustit OCR na PDF** efektivně je nezbytná dovednost pro každého moderního vývojáře.
@@ -250,7 +246,6 @@ Nebojte se experimentovat — vyměňte ID repozitáře modelu za novější
 
 Pokud jste šli krok za krokem, máte nyní solidní základ pro tvorbu robustních, AI‑vylepšených dokumentových řešení.
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -258,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

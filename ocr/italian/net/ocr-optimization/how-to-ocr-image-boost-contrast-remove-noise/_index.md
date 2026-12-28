@@ -23,10 +23,6 @@ title: 'Come fare OCR su un''immagine: aumentare il contrasto, rimuovere il rumo
 url: /it/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come fare OCR su immagine – Aumenta il contrasto e rimuovi il rumore in C#
 
 Ti sei mai chiesto **come fare OCR su immagine** quando i file sono inclinati, granulosi o semplicemente difficili da leggere? Non sei solo. In molti progetti reali—ad esempio la scansione di ricevute o la digitalizzazione di documenti vecchi—l’immagine grezza raramente è perfetta. La buona notizia? Con poche righe di C# e Aspose OCR puoi **rimuovere il rumore dell’immagine**, **aumentare il contrasto dell’immagine** e infine **estrarre il testo dall’immagine** senza sforzo.
@@ -144,8 +140,3 @@ Carica l’immagine a una risoluzione inferiore (`Image.Load(path, new LoadOptio
 
 ### Posso eseguire questo in una Web API?  
 Assolutamente. Avvolgi la stessa logica in un controller ASP.NET Core, accetta un `IFormFile` e restituisci il risultato OCR come JSON. Ricorda di rilasciare gli oggetti `Image` per
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

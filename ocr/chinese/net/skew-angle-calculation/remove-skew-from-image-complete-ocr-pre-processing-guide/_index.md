@@ -20,10 +20,6 @@ title: 去除图像倾斜 – 完整的 OCR 预处理指南
 url: /zh/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 去除图像倾斜 – 完整 OCR 预处理指南
 
 是否曾经在将图像输入 OCR 引擎之前需要 **remove skew from image**？你并不孤单——扫描的文档、收据的照片或截图常常是倾斜的，而这个小角度会严重影响文字识别。
@@ -237,8 +233,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 准备好进一步探索了吗？可以尝试加入 `BinarizeFilter` 实现黑白输出，或调节 `ContrastBoostFilter` 的级别，观察对识别准确率的影响。对管道的每一次实验，都能帮助你更好地理解各过滤器对清洁 OCR 结果的贡献。
 
 祝编码愉快，愿你的图像永远保持正直！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

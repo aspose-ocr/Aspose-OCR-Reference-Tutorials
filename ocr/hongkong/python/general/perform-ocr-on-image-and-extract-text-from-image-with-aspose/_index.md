@@ -30,10 +30,6 @@ title: 使用 Aspose 在圖像上執行 OCR 並提取文字
 url: /zh-hant/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 在圖像上執行 OCR 並提取文字
 
 如果您需要在 Python 中 **perform OCR on image** 檔案，本指南將為您展示完整的端對端解決方案。結合 Aspose OCR 與 Aspose AI 後處理器，您可以可靠地 **extract text from image** 檔案，並使用輕量級語言模型提升原始 OCR 輸出。
@@ -246,8 +242,3 @@ ai_processor.free_resources()
 - [使用 Aspose OCR 與 AI 提取圖像文字 – 完整步驟指南](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
 - [如何校正 OCR 錯誤 – 使用 Aspose OCR 提取圖像文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Python 圖像文字提取 – 完整 Aspose OCR 教學](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

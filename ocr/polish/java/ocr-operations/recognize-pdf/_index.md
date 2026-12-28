@@ -52,10 +52,6 @@ url: /pl/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj PDF na tekst przy użyciu Aspose.OCR dla Javy
 
 ## Wprowadzenie
@@ -207,11 +203,3 @@ static void printResult(RecognitionResult result) {
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Javy](/ocr/java/ocr-basics/)
 - [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/java/ocr-basics/set-license/)
 - [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Python OCR útmutató – Szöveg kinyerése képből az Aspose segítsé
 url: /hu/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial – Kép szövegének kinyerése Aspose-szal
 
 Valaha is elgondolkodtál azon, hogyan lehet kinyerni a szöveget egy homályos nyugtából vagy egy beolvasott űrlapról anélkül, hogy órákat töltenél egyedi reguláris kifejezések írásával? Nem vagy egyedül. Ebben a **python ocr tutorial** bemutatóban végigvezetünk a kép betöltésén OCR-hez, az OCR végrehajtásán Pythonban, és végül a nyugta fájlok szövegének felismerésén az Aspose OCR könyvtár segítségével.  
@@ -223,8 +219,3 @@ Mi a következő? Gondolj az Aspose Imaging szűrők láncolására az alacsony 
 Van kérdésed a többoldalas PDF-ek vagy a nem latin betűk kezelésével kapcsolatban? Hagyj megjegyzést – szívesen segítek!  
 
 **Készen állsz a dokumentumautomatizálás szintjének emelésére?** Szerezd be a kódot, kísérletezz különböző képekkel, és hagyd, hogy az OCR motor végezze a nehéz munkát. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

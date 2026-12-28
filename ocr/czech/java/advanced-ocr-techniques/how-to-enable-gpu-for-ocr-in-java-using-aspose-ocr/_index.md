@@ -47,10 +47,6 @@ title: Jak povolit GPU pro OCR v Javě pomocí Aspose.OCR
 url: /cs/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro OCR v Javě pomocí Aspose.OCR
 
 Pokud potřebujete **how to enable GPU** pro OCR v Javě, tento návod vás provede přesnými kroky. Povolení akcelerace GPU vám umožní **recognize image text** až několikanásobně rychleji, což je nezbytné, když musíte **extract text JPG** soubory hromadně. Také se podíváme na **how to add filter**, **how to set language** a jak získat finální výsledek.
@@ -295,8 +291,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak číst text z obrázku v Javě pomocí Aspose OCR – Kompletní průvodce](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Předzpracování OCR obrázku v Javě s Aspose OCR – Zvýšení přesnosti a extrakce textu](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

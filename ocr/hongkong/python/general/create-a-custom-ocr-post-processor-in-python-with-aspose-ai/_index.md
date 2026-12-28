@@ -37,10 +37,6 @@ title: 使用 Aspose AI 在 Python 中建立自訂 OCR 後處理器
 url: /zh-hant/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中使用 Aspose AI 建立自訂 OCR 後處理器
 
 如果你需要在 Python 中 **建立自訂 OCR 後處理器** 邏輯，本指南將會一步步示範如何使用 Aspose OCR AI 完成。你將會看到如何啟用自動模型下載、定義後處理函式、註冊它，以及執行增強的 OCR 工作流程。
@@ -208,8 +204,3 @@ print(enhanced)   # Output: SMAPLE TXT
 - [如何使用 Aspose OCR 記錄 AI – 自訂記錄器範例](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [將影像轉換為文字：使用 Aspose OCR (Python) 從影像提取文字](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR 後處理 – 取得字元選項](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

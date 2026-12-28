@@ -22,10 +22,6 @@ title: 在 C# 中將 PDF 轉換為可搜尋 – 完整 Aspose OCR 指南
 url: /zh-hant/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 PDF 轉換為可搜尋 – 完整 Aspose OCR 教學
 
 有沒有想過 **將 PDF 轉換為可搜尋**，卻不想花上好幾個小時寫自訂 OCR 迴圈？你並不是唯一有這個困擾的人。許多開發者在收到掃描的發票或充滿圖片的 PDF，且需要文字可搜尋時，常會卡住。好消息是？使用 Aspose OCR 只要一行程式碼就能完成，而本教學正好示範如何操作。
@@ -245,8 +241,3 @@ A: 引擎支援超過 120 種語言。只要設定 `ocrEngine.Language = Languag
 ### 結論
 
 你已學會如何使用 Aspose OCR 在 C# 中 **convert PDF searchable**。本教學涵蓋了從初始化引擎、指定檔案路徑、執行轉換、抽取原始文字、處理多頁文件，到排除常見問題的完整流程。掌握這些技巧後，你現在可以 **extract text scanned PDF**、產生 **searchable pdf from image**，並高效地 **convert scanned pdf** 或 **convert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

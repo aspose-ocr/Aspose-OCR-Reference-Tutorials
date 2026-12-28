@@ -22,10 +22,6 @@ title: วิธีสร้าง PDF/A จากภาพสแกนใน C#
 url: /th/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF/A จากภาพสแกนใน C# – บทเรียนครบถ้วน
 
 เคยสงสัย **วิธีสร้าง PDF/A** จากภาพสแกนโดยไม่ต้องค้นหาเครื่องมือบรรทัดคำสั่งที่ซับซ้อนหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจัดการเอกสาร ความต้องการ **แปลงภาพเป็น PDF** พร้อมให้ไฟล์สามารถค้นหาได้มักปรากฏขึ้น และข้อกำหนดการปฏิบัติตาม (PDF/A‑2b) อาจดูเหมือนอุปสรรค  
@@ -218,8 +214,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 คุณสามารถทดลองตั้งค่าภาษา, ตัวเลือกการเตรียมภาพ, หรือแม้แต่ฝังเมตาดาต้าตามต้องการ. ขีดจำกัดเดียวคือสเปคของ PDF—and your imagination.  
 
 มีเคล็ดลับหรือวิธีพิเศษที่อยากแชร์ไหม? แสดงความคิดเห็นหรือทักมาที่ GitHub ของฉัน. ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับ PDF ที่คุณเก็บใหม่!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

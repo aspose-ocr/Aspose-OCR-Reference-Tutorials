@@ -24,10 +24,6 @@ title: Cómo establecer la licencia en Aspose OCR – Guía completa en C#
 url: /es/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la licencia en Aspose OCR – Guía completa en C#
 
 Cómo establecer la licencia en Aspose OCR es un obstáculo común para los desarrolladores. En este tutorial repasaremos paso a paso los pasos exactos para establecer la licencia, incrustarla como recurso y cargarla desde un flujo, de modo que puedas comenzar a usar OCR sin la molesta marca de agua del modo de prueba.
@@ -227,8 +223,3 @@ Cada uno de estos temas se basa en los fundamentos cubiertos aquí y te ayuda a 
 Te hemos mostrado **cómo establecer la licencia** en Aspose OCR usando tres técnicas fiables: cargar desde un archivo, incrustar el `.lic` como recurso y aplicarlo mediante un flujo. Sigue el código, respeta los posibles problemas y tu motor OCR funcionará a plena velocidad—sin marcas de agua de prueba, sin sorpresas.
 
 ¡Feliz codificación, y que tus resultados de OCR sean cristalinos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

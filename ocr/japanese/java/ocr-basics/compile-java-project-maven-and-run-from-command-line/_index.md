@@ -45,10 +45,6 @@ title: JavaプロジェクトをMavenでコンパイルし、コマンドライ�
 url: /ja/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MavenでJavaプロジェクトをコンパイルし、コマンドラインから実行する
 
 ターミナルから直接生成されたクラスを起動したい場合、**compile java project maven** が必要です。このガイドではその手順を正確に示します。チュートリアルの最後までに、古いアーティファクトをクリーンし、ソースコードをコンパイルし、単一のMavenコマンドチェーンで **execute java class command line** を実行できるようになります。
@@ -203,8 +199,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 - [JavaでOCRを使用する方法 – 完全ステップバイステップガイド](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Javaで画像にOCRを実行する – 完全 Aspose OCR ガイド](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Javaで Aspose OCR を使用して OCR を実行する方法 – ステップバイステップガイド](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

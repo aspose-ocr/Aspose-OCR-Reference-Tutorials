@@ -50,10 +50,6 @@ title: 使用 Aspose OCR 从 PNG 提取文本 – 完整 C# 指南
 url: /zh/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从 PNG 中提取文本 – 完整 C# 指南
 
 是否曾需要 **从 PNG 中提取文本**，却不确定哪个库能够开箱即用地支持西里尔字符？你并不孤单。在许多项目中——比如自动收据处理或多语言文档归档——**将图像转换为文本**是日常痛点。
@@ -243,8 +239,3 @@ Console.WriteLine("Text saved to extracted_text.txt");
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [通过在 OCR 中准备矩形区域来提取图像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [将图像转换为文字 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

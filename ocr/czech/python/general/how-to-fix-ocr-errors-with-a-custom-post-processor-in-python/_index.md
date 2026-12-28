@@ -37,10 +37,6 @@ title: Jak opravit chyby OCR pomocí vlastního postprocesoru v Pythonu
 url: /cs/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit chyby OCR pomocí vlastního post‑processoru v Pythonu
 
 Pokud potřebujete **jak opravit chyby OCR**, nejspolehlivějším přístupem je přidat vlastní post‑processor, který opraví běžné chyby způsobené OCR enginem. Tento tutoriál vás provede registrací post‑processoru, čištěním prostého OCR textu, zpracováním strukturovaného OCR výstupu a nakonec uvolněním prostředků modelu. Na konci budete mít znovupoužitelný pipeline, který převádí šumivé OCR výsledky na čistý, prohledávatelný text.
@@ -278,7 +274,6 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok za krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -286,8 +281,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte vlastní OCR post‑processor v Pythonu s Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Vyčistěte OCR Text pomocí vlastního OCR Post Processor – Kompletní průvodce v Pythonu](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Jak zlepšit přesnost OCR s Aspose AI post‑processorem](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

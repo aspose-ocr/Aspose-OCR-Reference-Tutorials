@@ -24,10 +24,6 @@ title: Hoe OCR in C# uit te voeren – Complete gids met voorbewerking
 url: /nl/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in C# – Complete gids met pre‑processing
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een onscherpe, scheve scan zonder uren te besteden aan het aanpassen van instellingen? Je bent niet de enige. In veel real‑world projecten is de bronafbeelding ruisig, scheef, of gewoonweg laag‑contrast, en het direct invoeren van die afbeelding in een OCR‑engine levert meestal rommel op.  
@@ -218,8 +214,3 @@ Je weet nu **hoe je OCR kunt uitvoeren** in C# met een robuuste pre‑processing
 Klaar voor de volgende uitdaging? Probeer verschillende filterniveaus uit, voeg een binarisatiestap toe, of integreer taalherkenning om meertalige bonnen te verwerken. Hetzelfde patroon werkt voor ID's, paspoorten, en zelfs handgeschreven notities—vervang gewoon de filters die passen bij de visuele eigenaardigheden die je tegenkomt.
 
 Als je deze gids nuttig vond, geef hem een ster op GitHub, deel hem met een teamgenoot, of laat een reactie achter hieronder. Veel plezier met coderen, en moge je OCR altijd scherp zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

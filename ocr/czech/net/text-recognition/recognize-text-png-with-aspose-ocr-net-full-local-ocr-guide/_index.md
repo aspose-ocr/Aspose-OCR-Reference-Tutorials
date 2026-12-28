@@ -25,10 +25,6 @@ title: Rozpoznání textu v PNG pomocí Aspose OCR .NET – Kompletní lokální
 url: /cs/net/text-recognition/recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text png – Kompletní tutoriál Aspose OCR .NET
 
 Už jste někdy potřebovali **rozpoznat text png** soubory, ale byli jste omezeni službami jen v cloudu? Nejste v tom sami. V mnoha regulovaných prostředích nemůžete posílat obrázky na externí API, takže provozování OCR lokálně se stává nezbytnou dovedností.  
@@ -219,8 +215,3 @@ Nyní máte kompletní, samostatné řešení, které dokáže **rozpoznat text 
 Jste připraveni na další krok? Zkuste integrovat OCR engine do jednoduchého ASP.NET Core API, abyste mohli nahrávat PNG přes HTTP a okamžitě získat extrahovaný text. Nebo experimentujte s dávkovým zpracováním – projděte složku s obrázky a zapište každý výsledek do CSV souboru. Možnosti jsou neomezené a máte základy, které vás dovedou daleko.
 
 Šťastné programování a ať jsou vaše OCR výsledky vždy naprosto čisté! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

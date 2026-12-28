@@ -23,10 +23,6 @@ title: C#에서 이미지의 텍스트 인식 – 오프라인 OCR 튜토리얼
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – 완전 오프라인 OCR 가이드
 
 앱이 인터넷에 연결되지 않은 머신에서 실행될 때 **recognize text from image**가 필요했던 적이 있나요? 현장 디바이스 스캐너, 보안 키오스크를 만들거나 클라우드 서비스의 지연 시간을 피하고 싶을 때가 있겠죠. 이 튜토리얼에서는 Aspose OCR을 사용해 **recognize text from image**를 수행하는 독립형 C# 프로그램을 단계별로 살펴보고, **extract text from png**와 디스크에 있는 리소스를 **load image for ocr**하는 방법도 보여드립니다.
@@ -237,8 +233,3 @@ PDF 처리에 관심이 있다면 “recognize text from PDF using Aspose PDF”
 ---
 
 *코딩 즐겁게! 진행 중에 문제가 생기면 아래 댓글로 알려 주세요—어떤 이미지든 텍스트를 추출하도록 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

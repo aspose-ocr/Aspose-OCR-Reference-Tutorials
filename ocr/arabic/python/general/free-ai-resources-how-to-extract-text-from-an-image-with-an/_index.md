@@ -58,10 +58,6 @@ title: 'الموارد المجانية للذكاء الاصطناعي: كيف�
 url: /ar/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # موارد AI مجانية: استخراج النص من صورة باستخدام محرك OCR في بايثون
 
 هل تساءلت يومًا كيف **استخراج النص من الصورة** دون دفع مقابل منصات SaaS المكلفة؟ أنت لست وحدك. في العديد من المشاريع—الإيصالات، بطاقات الهوية، الملاحظات المكتوبة يدويًا—تحتاج إلى طريقة موثوقة لقراءة النص من الصور، وتريد الحفاظ على بساطة خط الأنابيب.  
@@ -305,8 +301,3 @@ Hello World On 2026
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

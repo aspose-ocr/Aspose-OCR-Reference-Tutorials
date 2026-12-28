@@ -21,10 +21,6 @@ title: aspose ocr java příklad – Převést obrázek na text rychle
 url: /cs/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example – Převod obrázku na text rychle
 
 Už jste někdy potřebovali **aspose ocr java example**, který skutečně funguje hned po vybalení? Nejste v tom sami — vývojáři se neustále ptají, *jak extrahovat text* ze screenshotů, naskenovaných faktur nebo ručně psaných poznámek, aniž by si trhali vlasy.  
@@ -223,8 +219,3 @@ Co dál? Zkuste změnit kód jazyka na `"en"` pro angličtinu, experimentujte s 
 Máte otázky nebo obtížný obrázek, který ne spolupracuje? Zanechte komentář níže — šťastné kódování!  
 
 ![aspose ocr java example výstup](https://example.com/placeholder.png "Snímek obrazovky výstupu konzole zobrazující ukrajinský text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

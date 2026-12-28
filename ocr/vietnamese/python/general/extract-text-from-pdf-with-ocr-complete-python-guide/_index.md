@@ -22,10 +22,6 @@ title: Trích xuất văn bản từ PDF bằng OCR – Hướng dẫn Python to
 url: /vi/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PDF bằng OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ PDF** nhưng tệp chỉ là một hình ảnh đã quét chưa? Bạn không phải là người duy nhất gặp phải rào cản này. Trong nhiều dự án thực tế, các PDF bạn nhận được chỉ là hình ảnh, vì vậy một lệnh “đọc PDF” thông thường sẽ không trả về gì. Đó là lúc OCR xuất hiện, và hôm nay chúng tôi sẽ chỉ cho bạn cách **trích xuất văn bản PDF** bằng Aspose OCR cho Python.
@@ -225,8 +221,3 @@ Mỗi mở rộng này dựa trên cùng một đoạn mã cốt lõi mà chúng
 Chúng ta đã đi qua một giải pháp hoàn chỉnh, từ đầu đến cuối, cho phép bạn **trích xuất văn bản từ PDF** bằng Aspose OCR trong Python. Bằng cách tải PDF cho OCR, thực hiện nhận dạng có cấu trúc, và duyệt qua các trang, khối, dòng, và từ, bạn không chỉ nhận được văn bản thô mà còn có điểm tin cậy cho mỗi từ—rất quan trọng cho việc kiểm soát chất lượng.  
 
 Hãy tự do tùy chỉnh script, thêm tiền xử lý, hoặc kết nối nó vào quy trình xử lý tài liệu lớn hơn. Nếu gặp khó khăn, hãy để lại bình luận bên dưới; chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

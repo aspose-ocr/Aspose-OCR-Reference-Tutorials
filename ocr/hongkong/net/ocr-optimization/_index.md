@@ -8,10 +8,6 @@ url: /zh-hant/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 優化
 
 ## 簡介
@@ -280,10 +276,3 @@ A: Aspose 提供永久授權與訂閱授權，您可依部署需求與預算選�
 利用 GPU 加速的 Aspose OCR，快速從圖像中提取文字，提升效能與精確度。
 ### [在 C# 中使用 Aspose OCR 將圖像轉為 PDF OCR：逐步指南](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 說明如何在 C# 中使用 Aspose OCR 將圖像轉換為可搜尋的 PDF，完整步驟指引。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Python में कैश किए गए AI मॉडल की सू
 url: /hi/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में कैश किए गए AI मॉडल की सूची – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **कैश किए गए AI मॉडल** को अपने वर्कस्टेशन पर फ़ोल्डरों में झाँके बिना कैसे सूचीबद्ध किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को यह पता लगाने में दिक्कत होती है कि कौन‑से मॉडल पहले से स्थानीय रूप से संग्रहीत हैं, विशेषकर जब बैंडविड्थ सीमित हो या ऑफ़लाइन डिप्लॉयमेंट की आवश्यकता हो। इस ट्यूटोरियल में आप एक तेज़, बिना फज़ी तरीके से AI SDK को क्वेरी करना, कैश की सामग्री प्रिंट करना, और ठीक‑ठीक पता लगाना सीखेंगे कि ये फ़ाइलें कहाँ रहती हैं।
@@ -312,8 +308,3 @@ Enter a model name to purge (or press Enter to skip):
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Python'da Aspose AI kullanarak özel bir OCR sonrası işlemci oluşturun
 url: /tr/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Aspose AI ile Özel OCR Post‑Processor Oluşturma
 
 Eğer **özel OCR post‑processor** mantığını Python’da oluşturmanız gerekiyorsa, bu kılavuz Aspose OCR AI ile bunu tam olarak nasıl yapacağınızı gösterir. Otomatik model indirmeyi etkinleştirmeyi, bir post‑processor fonksiyonu tanımlamayı, kaydetmeyi ve geliştirilmiş OCR iş akışını çalıştırmayı göreceksiniz.
@@ -203,17 +199,10 @@ Bu genişletmeler, az önce kurduğunuz `Aspose OCR AI` temeli üzerine inşa ed
 
 *Kodlamanın tadını çıkarın! Bu öğreticiyi faydalı bulduysanız, ekip arkadaşlarınızla paylaşın ya da Aspose OCR deposunu GitHub’da yıldızlayın.*
 
-
 ## Bir Sonraki Öğrenmeniz Gereken Konu Ne Olmalı?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Aspose OCR ile AI Günlüğü – Özel Günlükleyici Örneği](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Post Processing – Karakter Seçeneklerini Al](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

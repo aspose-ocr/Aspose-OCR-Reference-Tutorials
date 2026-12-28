@@ -27,10 +27,6 @@ title: Wie man KI mit Aspose OCR protokolliert – Beispiel für einen benutzerd
 url: /de/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man KI mit Aspose OCR protokolliert – Beispiel für benutzerdefinierten Logger
 
 Haben Sie sich jemals gefragt, **wie man KI protokolliert**, wenn Sie mit Aspose OCR experimentieren? Vielleicht haben Sie den Standard‑Console‑Logger ausprobiert und gedacht: „Das ist in Ordnung, aber kann ich ihn hübscher machen oder die Protokolle in eine Datei schreiben?“ Sie sind nicht allein. In diesem Tutorial führen wir Sie durch ein vollständiges **Beispiel für einen benutzerdefinierten Logger**, zeigen Ihnen den genauen Code, den Sie benötigen, und erklären *warum* jedes Element wichtig ist.
@@ -231,8 +227,3 @@ Wenn Sie weiter gehen möchten, ersetzen Sie den `print`‑basierten Logger durc
 Viel Spaß beim Coden, und mögen Ihre Logs stets so klar sein wie Ihre OCR‑Ergebnisse!
 
 ![Screenshot zum Protokollieren von KI](image.png "Beispiel zum Protokollieren von KI")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

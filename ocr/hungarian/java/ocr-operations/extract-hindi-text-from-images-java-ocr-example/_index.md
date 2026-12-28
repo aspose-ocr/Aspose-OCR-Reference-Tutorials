@@ -25,10 +25,6 @@ title: Hindi szöveg kinyerése képekből – Java OCR példa
 url: /hu/java/ocr-operations/extract-hindi-text-from-images-java-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hindi szöveg kinyerése képekből – Java OCR példa
 
 Valaha is szükséged volt **extract Hindi text** egy beolvasott dokumentumból, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor többnyelvű képekkel dolgozik. Ebben az útmutatóban egy teljes **java ocr example**-t mutatunk be, amely bemutatja, hogyan **convert image to text**, és ami még fontosabb, hogyan lehet megbízhatóan **extract Hindi text** az Aspose OCR segítségével.
@@ -187,8 +183,3 @@ Most egy egyszerű **java ocr example**-t mutattunk be, amely lehetővé teszi, 
 Nyugodtan kísérletezz – cseréld le a mintaképet, próbálj ki különböző nyelvkódokat, vagy csatlakoztasd a kimenetet egy fordítási szolgáltatáshoz. A lehetőségek határtalanok, ha az Aspose OCR-t a Java ökoszisztémával kombinálod. Ha bármilyen problémába ütközöl, írj kommentet alább, vagy nézd meg az Aspose Java OCR dokumentációt a részletesebb beállítási lehetőségekért.
 
 Boldog kódolást, és élvezd, ahogy a Hindi képernyőképeket kereshető, szerkeszthető szöveggé alakítod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/image-and-drawing-recognition/perform-ocr-on-image/
 date: 2026-02-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR Image – Perform OCR on Image in OCR Image Recognition
 
 ## Introduction
@@ -138,10 +134,3 @@ By following the steps above, you now know **how to OCR image** files using Aspo
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

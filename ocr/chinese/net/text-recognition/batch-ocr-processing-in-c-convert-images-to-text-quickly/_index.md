@@ -45,10 +45,6 @@ title: C# 批量 OCR 处理 — 快速将图像转换为文本
 url: /zh/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批量 OCR 处理（C#）——快速将图像转换为文本
 
 有没有想过如何 **批量 OCR 处理** 整个扫描文件夹，而无需为每个文件编写单独的循环？你并不是唯一有此需求的人。在许多项目中——比如发票自动化、旧文档归档，甚至是一个简单的个人照片转文本工具——你都需要 **将图像转换为文本** 大规模地进行。
@@ -288,8 +284,3 @@ connection.Execute(
 - [使用 OCR 操作在文件夹中提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [如何在 Aspose.OCR for .NET 中使用列表批量 OCR 图像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [如何使用 Aspose.OCR for .NET 从 ZIP 存档中提取文本](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

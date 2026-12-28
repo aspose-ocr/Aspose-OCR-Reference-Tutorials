@@ -32,10 +32,6 @@ title: Aspose OCR Java ile OCR için Görüntü Yükleme – Tam Kılavuz
 url: /tr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntü Yükleme – Aspose OCR Java – Tam Kılavuz
 
 Bir Java uygulamasında **OCR için görüntü yüklemek** mi istiyorsunuz? Bu konuda yalnız değilsiniz. Neyse ki, Aspose OCR for Java, özellikle hece düzeltmesini de eklediğinizde, süreci neredeyse sorunsuz hâle getiriyor.
@@ -171,8 +167,3 @@ Kodlamanın tadını çıkarın, OCR sonuçlarınız her zaman kristal berraklı
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

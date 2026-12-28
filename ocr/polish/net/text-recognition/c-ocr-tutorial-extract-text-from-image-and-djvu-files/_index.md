@@ -24,10 +24,6 @@ title: 'c# OCR tutorial: Wyodrębnij tekst z obrazu i plików DJVU'
 url: /pl/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek c# OCR – Wyodrębnianie tekstu z obrazów i plików DJVU
 
 Zastanawiałeś się kiedyś, jak wyodrębnić tekst z plików graficznych bez utraty włosów? W tym **c# OCR tutorial** przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który wyciąga tekst z zwykłego zdjęcia *oraz* dokumentu DJVU.  
@@ -248,8 +244,3 @@ Następnie możesz zbadać **jak wyodrębnić tekst** z PDF‑ów, zintegrować 
 Masz więcej pytań? Dodaj komentarz, wypróbuj kod na własnych dokumentach i powodzenia w kodowaniu! 
 
 ![zrzut ekranu samouczka c# OCR pokazujący wyjście konsoli](/images/csharp-ocr-tutorial.png "c# OCR tutorial – przykład wyjścia konsoli")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

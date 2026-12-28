@@ -15,10 +15,6 @@ url: /ar/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # استخراج النص من الصور – إعدادات OCR مع Aspose.OCR  
 
 ## المقدمة  
@@ -142,9 +138,3 @@ weight: 26
 - [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/)
 - [تحديد عدد الخيوط لتحسين دقة OCR في .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

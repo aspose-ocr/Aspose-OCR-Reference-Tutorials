@@ -46,10 +46,6 @@ title: Ange modellkatalog i AsposeAI – Komplett guide
 url: /sv/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in modellkatalog i AsposeAI – Komplett guide
 
 Har du någonsin funderat på hur du **ställer in modellkatalog** för AsposeAI utan att manuellt leta efter filer? Du är inte ensam. När du aktiverar automatiska nedladdningar kan biblioteket hämta de senaste modellerna i farten, men du behöver fortfarande en ordnad plats där de kan lagras. I den här handledningen går vi igenom hur du konfigurerar AsposeAI så att den **laddar ner modeller automatiskt** och **cachar dem** där du vill.
@@ -255,8 +251,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να εξάγετε πίνακες από εικόνες χρησ�
 url: /el/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Πίνακες από Εικόνες χρησιμοποιώντας το Aspose OCR (C#)
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε πίνακες** από ένα σαρωμένο τιμολόγιο ή ένα στιγμιότυπο οθόνης ενός υπολογιστικού φύλλου; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα πρέπει να μετατρέψουμε μια εικόνα πίνακα σε κάτι που μπορούμε να ερωτήσουμε—συνήθως ένα CSV ή ένα DataTable. Τα καλά νέα; Το Aspose OCR το κάνει παιχνιδάκι, και μπορείτε να το κάνετε με λίγες μόνο γραμμές C#.
@@ -257,8 +253,3 @@ extractedTables[0].SaveXls(@"C:\Output\invoice_table.xls");
 ---
 
 *Καλό κώδικα! Αν συναντήσετε προβλήματα ή έχετε ιδέες για βελτίωση, αφήστε ένα σχόλιο παρακάτω. Θα το λύσουμε μαζί.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

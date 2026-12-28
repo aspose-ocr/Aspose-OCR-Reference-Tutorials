@@ -20,10 +20,6 @@ title: 如何在 C# 中通过图像识别印地语 – 步骤指南
 url: /zh/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中识别图像中的印地语 – 完整教程
 
 是否曾想过 **如何在图片中识别印地语** 使用 C#？你并不是唯一的——许多开发者在需要从扫描文档或截图中提取印地语字符时都会遇到同样的难题。  
@@ -244,8 +240,3 @@ namespace HindiOcrDemo
 ---  
 
 ![how to recognize hindi example](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

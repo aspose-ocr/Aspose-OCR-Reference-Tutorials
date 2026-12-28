@@ -25,10 +25,6 @@ title: OCR Çıktısındaki Kredi Kartı Numaralarını Maskele – Tam Python R
 url: /tr/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kredi Kartı Numaralarını Maskeleme – Tam Python Rehberi
 
 OCR motorundan doğrudan gelen metinde **kredi kartı numaralarını maskelemeye** hiç ihtiyaç duydunuz mu? Tek başınıza değilsiniz. Düzenlenmiş sektörlerde, tam bir PAN (Primary Account Number) ifşa etmek, PCI uyumluluk denetçileriyle başınızı belaya sokabilir. İyi haber? Birkaç satır Python ve AsposeAI’nin post‑processing kancasıyla, orta sekiz rakamı otomatik olarak gizleyebilir ve güvende kalabilirsiniz.
@@ -262,8 +258,3 @@ Bir sonraki adıma hazır mısınız? Bu maskeyi yalnızca son dört rakamı sak
 Kenar durumları, performans veya kodu farklı bir OCR kütüphanesine uyarlama hakkında sorularınız mı var? Aşağıya bir yorum bırakın, sohbeti devam ettirelim. Mutlu kodlamalar ve güvende kalın!  
 
 ![OCR işlem hattında kredi kartı numaralarının nasıl maskelendiğini gösteren diyagram](https://example.com/images/ocr-mask-flow.png "OCR post‑processing maskleme akış diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

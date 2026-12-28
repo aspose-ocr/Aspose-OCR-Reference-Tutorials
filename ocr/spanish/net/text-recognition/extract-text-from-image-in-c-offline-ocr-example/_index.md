@@ -24,10 +24,6 @@ title: Extraer texto de una imagen en C# – Ejemplo de OCR sin conexión
 url: /es/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen en C# – Ejemplo de OCR sin conexión
 
 ¿Alguna vez necesitaste **extraer texto de una imagen** pero te quedaste atascado con APIs dependientes de la red? No estás solo. Muchos desarrolladores se topan con el problema cuando el servicio OCR intenta descargar paquetes de idioma en tiempo de ejecución, especialmente en entornos restringidos.
@@ -222,8 +218,3 @@ Acabamos de mostrarte cómo **extraer texto de una imagen** usando un pipeline O
 Siéntete libre de ajustar el código, agregar más idiomas o conectar la salida a una base de datos. El cielo es el límite una vez que domines los conceptos básicos de cargar una imagen para OCR y reconocer texto de una foto estilo pasaporte.
 
 ¿Tienes preguntas o quieres compartir tus propias modificaciones? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

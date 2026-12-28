@@ -49,10 +49,6 @@ title: 如何使用 Aspose AI 列出模型 – 完整指南
 url: /zh-hant/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose AI 列出模型 – 完整指南
 
 如何使用 Aspose AI 列出模型是當你開始在 Python 中試驗大型語言模型時會立即冒出的問題。在本教學中，我們將一步步說明如何啟用 **auto download**、設定本機快取，並直接從 Hugging Face 下載模型——讓你不必手動搜尋檔案即可快速上手。
@@ -279,8 +275,3 @@ if __name__ == "__main__":
 - [如何在 Aspose.OCR for .NET 中使用 List 批次處理 OCR 圖片](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [如何在 Java 中設定 Aspose OCR 授權並驗證](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR for .NET 從影像中擷取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Popraw tekst generowany przez AI przy użyciu własnego postprocesora spr
 url: /pl/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popraw generowany przez AI tekst przy użyciu własnego post‑procesora sprawdzania pisowni
 
 Jeśli potrzebujesz **poprawić tekst generowany przez AI**, ten przewodnik pokaże Ci zwięzły sposób realizacji tego w Pythonie. Poprzez **zastosowanie sprawdzania pisowni** jako post‑procesora, możesz automatycznie usuwać literówki i błędy gramatyczne, które model językowy może wygenerować.
@@ -228,8 +224,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

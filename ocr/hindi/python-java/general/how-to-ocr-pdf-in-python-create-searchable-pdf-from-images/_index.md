@@ -47,10 +47,6 @@ title: Python में PDF को OCR कैसे करें – छवि�
 url: /hi/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को OCR कैसे करें – स्कैन किए गए चित्रों को खोज योग्य PDF में बदलें
 
 क्या आपने कभी सोचा है **PDF को OCR कैसे किया जाए** जब आपके पास केवल इनवॉइस या रसीद की स्कैन की हुई छवि है? आप अकेले नहीं हैं। कई कार्यालयों में आने वाले कागजात PNG या JPEG के रूप में आते हैं, और अगला कदम—उस सामग्री को खोज योग्य बनाना—एक ब्लैक‑बॉक्स जैसा लगता है।
@@ -285,8 +281,3 @@ if __name__ == "__main__":
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

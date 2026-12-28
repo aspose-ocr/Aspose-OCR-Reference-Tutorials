@@ -22,10 +22,6 @@ title: Aspose OCR에서 평가 워터마크 제거 – 완전한 Java 라이선�
 url: /ko/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 평가 워터마크 제거 – 완전한 Java 라이선스 튜토리얼
 
 Aspose OCR 출력에서 **평가 워터마크 제거**를 끊임없는 스플래시 화면과 싸우지 않고 할 수 있는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 Java 프로젝트에서 체험판 실행 후 처음 나타나는 것이 바로 그 고집스러운 워터마크이며, 이는 데모를 금방 비전문적으로 보이게 합니다.  
@@ -200,8 +196,3 @@ try {
 다음으로 동일한 패턴을 사용해 다른 Aspose 제품(PDF, Words, Slides)의 **라이선스 로드 방법**을 살펴보거나, 언어 팩 및 맞춤 전처리기와 같은 고급 OCR 설정에 대해 탐구해 보세요. 두 주제 모두 방금 익힌 개념을 자연스럽게 확장합니다.
 
 코딩을 즐기시고, 워터마크 없는 OCR 결과를 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

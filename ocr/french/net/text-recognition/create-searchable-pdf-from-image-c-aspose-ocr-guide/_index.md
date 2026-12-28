@@ -25,10 +25,6 @@ title: Créer un PDF recherchable à partir d’une image – Guide OCR Aspose C
 url: /fr/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'une image – Guide C# Aspose OCR
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'une image numérisée mais vous ne saviez pas par où commencer ? Peut-être avez‑vous un reçu au format PNG, un JPEG d'un contrat, ou tout autre bitmap que vous souhaitez transformer en PDF réellement interrogeable. C’est un problème fréquent, surtout lorsque vous avez des scans anciens qui restent inutilisés dans un dossier.
@@ -231,8 +227,3 @@ Vous disposez maintenant d’une recette complète, prête pour la production, p
 Et après ? Essayez d’ajouter un filigrane, de chiffrer le PDF, ou d’alimenter le texte extrait dans un index de recherche comme Elasticsearch. Les possibilités sont infinies, et le même schéma — charger → reconnaître → enregistrer — vous servira pour tout flux de travail basé sur l’OCR.
 
 Si vous rencontrez des problèmes ou avez un cas d’utilisation intéressant à partager, laissez un commentaire ci‑dessous. Bon codage, et profitez de transformer ces scans récalcitrants en or consultable !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

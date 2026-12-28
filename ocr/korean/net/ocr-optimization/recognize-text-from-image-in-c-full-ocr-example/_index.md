@@ -48,10 +48,6 @@ title: C#에서 이미지의 텍스트 인식 – 전체 OCR 예제
 url: /ko/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식하기 – 전체 OCR 예제
 
 흐릿한 스캔 이미지 때문에 머리를 싸매던 적 있나요? 이제는 **이미지에서 텍스트 인식**을 C# 애플리케이션에서 손쉽게 할 수 있습니다. 영수증을 디지털화하거나, 양식에서 데이터를 추출하거나, AI 기반 이미지 트릭을 가지고 놀 때도, 깨끗한 OCR 결과를 얻으려면 적절한 전처리가 필수입니다—예를 들어 자동 이미지 기울기 보정(auto deskew)과 노이즈 감소와 같은 작업이 필요합니다.  
@@ -276,8 +272,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR for .NET을 사용해 이미지에서 텍스트 추출하기](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

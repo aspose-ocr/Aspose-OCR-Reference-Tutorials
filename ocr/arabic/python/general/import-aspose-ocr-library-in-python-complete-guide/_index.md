@@ -50,10 +50,6 @@ title: استيراد مكتبة Aspose OCR في بايثون – دليل كا�
 url: /ar/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد مكتبة Aspose OCR في بايثون – دليل كامل
 
 هل تساءلت يومًا كيف **استيراد مكتبة Aspose OCR** إلى مشروع بايثون دون مواجهة عقبة؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحاولون لأول مرة إضافة قدرات OCR قوية إلى تطبيقاتهم، خاصة عندما يتعلق الأمر بالترخيص.
@@ -224,8 +220,3 @@ print("📝 OCR Result:", result.text)
 - [كيفية استخراج نص الصورة من الدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للغة Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

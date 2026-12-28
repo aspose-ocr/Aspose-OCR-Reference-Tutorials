@@ -54,10 +54,6 @@ url: /hi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET के साथ छवियों से टेक्स्ट निकालने का तरीका
 
 ## परिचय
@@ -166,17 +162,8 @@ Unlock the power of Aspose.OCR for .NET with our OCR Settings Tutorials. Learn t
 **परीक्षित संस्करण:** Aspose.OCR for .NET 24.11  
 **लेखक:** Aspose  
 
-
-
 ## संबंधित ट्यूटोरियल्स
 
 - [छवि से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR अनुकूलन](/ocr/net/ocr-optimization/)
 - [छवि टेक्स्ट निकालें – OCR सेटिंग्स](/ocr/net/ocr-settings/)
 - [Aspose.OCR फ़िल्टर के साथ .NET के लिए इमेज OCR प्रीप्रोसेस करें](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

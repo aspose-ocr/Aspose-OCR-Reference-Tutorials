@@ -25,10 +25,6 @@ title: 'OCR корейского изображения: Полное руков
 url: /ru/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR корейского изображения – Полное руководство по извлечению текста из картинок
 
 Когда‑то вам нужно было **OCR Korean image**, но вы не знали, какая библиотека надёжно справится с хангулом? Вы не одиноки. Многие разработчики сталкиваются с проблемой, пытаясь **how to extract text** из корейских вывесок, меню или отсканированных документов.  
@@ -226,8 +222,3 @@ Aspose OCR может автоматически определять верти
 **Готовы к следующему уровню?** Попробуйте заменить `Language.Korean` на `Language.Arabic` или `Language.Tamil`, чтобы увидеть, как тот же конвейер **recognize text from image** работает с другими письменностями. Или поэкспериментируйте с параметрами `ocrEngine.Config` для тонкой настройки производительности на шумных сканах.
 
 Счастливого кодинга, и пусть ваши результаты OCR всегда будут чёткими и точными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

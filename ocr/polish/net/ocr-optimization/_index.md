@@ -10,10 +10,6 @@ url: /pl/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optymalizacja OCR
 
 ## Wstęp
@@ -99,7 +95,6 @@ Wykorzystaj GPU do przyspieszenia OCR w C# przy użyciu Aspose OCR.
 
 ### [Wykonywanie OCR na obrazie – zwiększ dokładność z Aspose OCR](./perform-ocr-on-image-boost-accuracy-with-aspose-ocr/)
 Zoptymalizuj proces OCR, wykorzystując techniki zwiększające precyzję rozpoznawania tekstu na obrazach przy pomocy Aspose OCR.
-
 
 ### [Jak używać Aspose OCR z GPU – przewodnik krok po kroku](./how-to-use-aspose-ocr-with-gpu-step-by-step-guide/)
 Dowiedz się, jak przyspieszyć OCR przy użyciu GPU w Aspose OCR, krok po kroku, zwiększając wydajność i dokładność.
@@ -330,10 +325,3 @@ Odpowiedź: Oferujemy licencje wieczyste i subskrypcyjne. Wybierz model, który 
 **Aktualizacja Ostatnia:** 2025-12-22
 **Testowano z:** Aspose.OCR dla .NET (najnowsza stabilna wersja)
 **Autor:** Asponuj
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

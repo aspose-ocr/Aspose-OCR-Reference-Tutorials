@@ -76,10 +76,6 @@ title: Как обнаружить языки на изображениях с �
 url: /ru/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обнаружить языки на изображениях с помощью Java – Полное руководство по Aspose OCR
 
 Когда‑нибудь задавались вопросом **как обнаружить языки** на картинке без ручного указания каждого из них? Вы не одиноки. Во многих реальных приложениях — будь то сканеры чеков, считыватели многоязычных вывесок или анализ изображений в соцсетях — возможность автоматически определить язык(и) и извлечь текст меняет правила игры.  
@@ -312,8 +308,3 @@ public class MixedLangDemo {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

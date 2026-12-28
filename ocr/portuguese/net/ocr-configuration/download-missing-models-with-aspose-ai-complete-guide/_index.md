@@ -36,10 +36,6 @@ title: Baixe modelos ausentes com Aspose AI – guia completo
 url: /pt/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baixe modelos ausentes com Aspose AI – guia completo
 
 Se você precisa **baixar modelos ausentes** para o Aspose AI, este tutorial mostra exatamente como habilitar a recuperação automática de modelos e anexar um pós‑processador em C#. Você verá como o SDK pode baixar automaticamente modelos de IA, configurar um processador de verificação ortográfica e executá‑lo em qualquer texto.
@@ -257,17 +253,10 @@ Experimente diferentes fontes de entrada — PDFs, arquivos Word ou strings brut
 
 ---
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Pós‑Processamento OCR – Obter Opções de Caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Como Fazer OCR de Texto em Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Como Calcular OCR com Aspose.OCR para .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

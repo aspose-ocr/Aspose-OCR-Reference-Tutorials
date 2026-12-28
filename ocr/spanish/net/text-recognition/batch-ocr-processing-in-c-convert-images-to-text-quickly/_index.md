@@ -49,10 +49,6 @@ title: Procesamiento por lotes de OCR en C# – Convierte imágenes a texto ráp
 url: /es/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento por lotes de OCR en C# – Convierta imágenes a texto rápidamente
 
 ¿Alguna vez se ha preguntado cómo **procesar OCR por lotes** una carpeta completa de escaneos sin escribir un bucle separado para cada archivo? No es el único. En muchos proyectos—piense en la automatización de facturas, el archivado de documentos antiguos o incluso una simple utilidad personal de foto‑a‑texto—necesita **convertir imágenes a texto** en masa.  
@@ -293,8 +289,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

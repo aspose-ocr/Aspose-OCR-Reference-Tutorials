@@ -25,10 +25,6 @@ title: Toplu OCR ile aranabilir PDF oluşturma – C# Rehberi
 url: /tr/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR ile aranabilir PDF oluşturma – C# Rehberi
 
 Bir dağ gibi taranmış görüntüden **aranabilir pdf** dosyaları oluşturmanız gerektiğinde ama ilk adımda takıldıysanız? Yalnız değilsiniz—çoğu geliştirici, dağınık taramalar, düzensiz sayfalar veya sadece toplu dönüşümle uğraşırken aynı duvara çarpar.
@@ -226,8 +222,3 @@ Artık herhangi bir taranmış görüntü topluluğundan **aranabilir pdf** dosy
 Sonraki adımlar? Özel bir adlandırma şeması eklemeyi deneyin, OCR güven skorlarını yakalamak için bir günlükleme çerçevesi bağlayın veya soluk metinler için `Sharpen()` gibi diğer `ImageFilters` ile deney yapın. Aspose OCR API, ihtiyaçlarınıza göre büyüyebilecek kadar esnektir.
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman aranabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

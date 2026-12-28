@@ -62,10 +62,6 @@ title: จดจำข้อความจากภาพด้วย Java – 
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Java – บทแนะนำ GPU OCR
 
 เคยสงสัยไหมว่าจะ **recognize text from image** ในแอปพลิเคชัน Java อย่างไรโดยไม่ทำให้ CPU ทำงานช้าลงจนหยุด? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ เมื่อคุณใส่ไฟล์ TIFF ขนาดหลายเมกะไบต์เข้าไปในไลบรารี OCR แบบดั้งเดิม UI จะค้าง, เซิร์ฟเวอร์จะอั้น, และคุณจะเริ่มตั้งคำถามกับการออกแบบทุกอย่างที่เคยทำ  
@@ -266,14 +262,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 
 ## สรุป
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

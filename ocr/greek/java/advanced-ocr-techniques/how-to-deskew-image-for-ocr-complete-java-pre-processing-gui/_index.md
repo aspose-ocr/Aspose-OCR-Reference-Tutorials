@@ -62,10 +62,6 @@ title: Πώς να deskew εικόνας για OCR – πλήρης οδηγό�
 url: /el/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση εικόνας για OCR – πλήρης οδηγός προεπεξεργασίας Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** πριν τη δώσετε σε μια μηχανή OCR; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε σαρωμένα τιμολόγια, χειρόγραφες φόρμες ή παλιές εφημερίδες—μια λανθασμένη σάρωση μπορεί να υπονομεύσει την ακρίβεια της αναγνώρισης. Τα καλά νέα; Με λίγες μόνο γραμμές Java και τη βιβλιοθήκη Aspose OCR, μπορείτε να ευθυγραμμίσετε, να καθαρίσετε και να δυαδικοποιήσετε τις εικόνες σας ώστε η μηχανή OCR να τις διαβάζει σαν επαγγελματίας.
@@ -231,11 +227,6 @@ Total                $6.50
 **Δοκιμή με:** Aspose.OCR 23.12 για Java  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -249,11 +240,3 @@ Total                $6.50
 - [Προεπεξεργασία Εικόνας Ocr σε Java για Βελτίωση Ακρίβειας και Εξαγωγή Κειμένου](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Μείωση Θορύβου Εικόνας σε OCR με Aspose – Πλήρης Οδηγός Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Υπολογισμός Γωνίας Κλίσης με Aspose OCR Java – Πλήρης Οδηγός](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

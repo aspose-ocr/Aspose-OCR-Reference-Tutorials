@@ -47,10 +47,6 @@ title: Wyodrębnianie tekstu z obrazu java przy użyciu Aspose OCR – przewodni
 url: /pl/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu java przy użyciu Aspose OCR – przewodnik
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale skończyło się na parsowaniu całego zdjęcia, marnowaniu cykli CPU i uzyskiwaniu szumnych wyników? Nie jesteś jedyny. W wielu rzeczywistych aplikacjach — pomyśl o skanerach faktur, czytnikach paszportów lub formularzach wprowadzania danych — zależy Ci tylko na kilku polach, a nie na całym płótnie.  
@@ -301,9 +297,3 @@ O: Tak. Aspose OCR oferuje darmową wersję próbną, ale do wdrożenia potrzebn
 - [Wyodrębnianie tekstu z obrazu Java z Aspose.OCR w trybie wykrywania obszarów](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wstępne przetwarzanie obrazu OCR w Javie – zwiększ dokładność wyodrębniania tekstu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Wykrywanie języka obrazu przy użyciu Aspose OCR – samouczek Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

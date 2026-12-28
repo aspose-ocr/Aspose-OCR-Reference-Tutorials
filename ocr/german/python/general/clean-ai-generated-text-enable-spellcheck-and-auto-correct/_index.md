@@ -25,10 +25,6 @@ title: KI-generierten Text bereinigen – Rechtschreibprüfung und Autokorrektur
 url: /de/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sauberer KI‑generierter Text – Rechtschreibprüfung und Auto‑Korrektur aktivieren
 
 Hast du schon einmal einen Absatz von einem LLM erhalten, der auf den ersten Blick gut aussieht, aber voller heimlicher Tippfehler steckt? Das ist das klassische **clean ai generated text**‑Problem, und es passiert öfter, als man denkt. In diesem Tutorial zeigen wir dir Schritt für Schritt **wie du Rechtschreibprüfung aktivierst**, den integrierten Post‑Processor anbinden und ein poliertes, automatisch korrigiertes Ergebnis erhalten, das du direkt in deine App einbinden kannst.
@@ -195,8 +191,3 @@ Experimentiere gern: Ersetze die eingebaute Rechtschreibprüfung durch eine exte
 ---
 
 *Viel Spaß beim Coden! Wenn du beim **cleaning AI generated text** auf Eigenheiten stößt, hinterlasse einen Kommentar unten oder ping mich auf Twitter. Lass uns dafür sorgen, dass die Ausgaben glänzen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

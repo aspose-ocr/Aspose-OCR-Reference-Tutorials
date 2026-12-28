@@ -21,10 +21,6 @@ title: .NETで埋め込みリソースを読む – Asposeライセンス設定�
 url: /ja/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 埋め込みリソースの読み取り – Aspose ライセンス設定 完全ガイド
 
 実行時に **read embedded resource** が必要で、Aspose OCR ライブラリのライセンスをパスをハードコーディングせずに取得する方法に悩んだことはありませんか？ あなただけではありません。多くの企業アプリでは、ライセンスファイルがアセンブリ内に存在するため、余分なファイルを配布したり、権限不足を心配したりする必要がありません。このチュートリアルでは、埋め込みリソースを読み取り、.NET の `GetManifestResourceStream` メソッドを使用して Aspose ライセンスを設定する方法を詳しく解説します。
@@ -227,8 +223,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *Happy coding! 何か問題があればコメントを残すか、Aspose フォーラムで他の例をチェックしてください。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

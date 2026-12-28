@@ -25,10 +25,6 @@ title: Hoe OCR in C# te gebruiken – Platte tekst uit afbeeldingen extraheren
 url: /nl/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in C# – Platte tekst uit afbeeldingen extraheren
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** in een .NET‑project zonder te worstelen met native bibliotheken? Misschien heb je een map met gescande bonnetjes, een handvol screenshots met Cyrillische bijschriften, of moet je gewoon de tekst uit een JPEG halen voor snelle analyse. Het goede nieuws is dat Aspose OCR dat hele proces een eitje maakt.
@@ -222,8 +218,3 @@ foreach (var line in ocrResult.Lines)
 We hebben zojuist **hoe je OCR kunt gebruiken** in C# om **platte tekst** uit een JPEG te **extraheren**, de stappen getoond om **een afbeelding te laden voor OCR**, laten zien hoe je **recognize text jpg** uitvoert, en zelfs **Cyrillische tekst** uit de afbeelding gehaald. Het voorbeeld is volledig functioneel, vereist slechts één NuGet‑pakket, en kan worden uitgebreid om documenten met meerdere talen, batch‑taken, of realtime‑scan‑scenario's te verwerken.
 
 Klaar voor de volgende uitdaging? Probeer de Cyrillische taal te vervangen door Arabisch, experimenteer met de `AutoRotate`‑vlag, of integreer de output in een zoekindex. De mogelijkheden zijn eindeloos
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

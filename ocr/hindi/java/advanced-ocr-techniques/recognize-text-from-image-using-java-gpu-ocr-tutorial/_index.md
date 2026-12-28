@@ -62,10 +62,6 @@ title: जावा का उपयोग करके छवि से टे�
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके इमेज से टेक्स्ट पहचानें – GPU OCR ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **इमेज से टेक्स्ट कैसे पहचानें** एक जावा एप्लिकेशन में बिना CPU को पूरी तरह से थकाए? आप अकेले नहीं हैं। जब आप एक मल्टी‑मेगाबाइट TIFF को क्लासिक OCR लाइब्रेरी में डालते हैं, तो UI फ्रीज़ हो जाता है, सर्वर धीमा पड़ जाता है, और आप अपनी सभी डिज़ाइन निर्णयों पर सवाल उठाने लगते हैं।  
@@ -266,14 +262,8 @@ A: Aspose OCR साफ़, 300 DPI स्कैन पर >95 % सटी�
 
 ## Wrap‑up
 
-
 ## What Should You Learn Next?
 
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
 - [इमेज से टेक्स्ट निकालें Java में Aspose.OCR Detect Areas Mode के साथ](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [भाषा के साथ इमेज टेक्स्ट OCR कैसे करें Aspose.OCR का उपयोग करके](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

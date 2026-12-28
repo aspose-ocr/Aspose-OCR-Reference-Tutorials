@@ -24,10 +24,6 @@ title: Cómo enderezar la imagen y mejorar el contraste para una mayor precisió
 url: /es/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen y aumentar el contraste para mejorar la precisión del OCR
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** que proviene de un escáner o un smartphone?  
@@ -255,8 +251,3 @@ Prueba el código, ajusta los parámetros de los filtros según las particularid
 --- 
 
 ![ejemplo de cómo enderezar imagen](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

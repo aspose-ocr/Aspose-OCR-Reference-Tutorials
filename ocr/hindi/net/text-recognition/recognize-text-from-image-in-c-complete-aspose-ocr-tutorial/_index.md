@@ -21,10 +21,6 @@ title: C# में इमेज से टेक्स्ट पहचाने
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट पहचानें – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सी लाइब्रेरी आपको गति और सटीकता दोनों देगी? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, “मैं स्कैन से टेक्स्ट कैसे निकालूँ बिना कस्टम न्यूरल नेटवर्क लिखे?” अच्छी खबर यह है कि Aspose OCR यह काम कर देता है, और इसके GPU एक्सटेंशन से आप प्रक्रिया को तेज़ कर सकते हैं।
@@ -205,8 +201,3 @@ class GpuExample
 ![इमेज से टेक्स्ट पहचानें](/images/ocr-sample.png "इमेज से टेक्स्ट पहचानने का उदाहरण")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

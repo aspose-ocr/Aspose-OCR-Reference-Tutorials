@@ -66,10 +66,6 @@ title: 如何使用 Aspose OCR 的 image to text java 指南
 url: /zh-hant/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 的圖像轉文字 Java 指南
 
 是否曾需要**從圖像中讀取文字**，卻不知從何開始？你並不孤單——開發者常常問：「如何在不抓狂的情況下將圖像轉換為文字？」好消息是，使用 Aspose OCR for Java，你只需幾行程式碼即可完成**image to text java**。在本**java OCR tutorial**中，我們將逐步說明整個流程，從載入 PNG 檔案到取得乾淨、拼寫檢查過的輸出。
@@ -207,11 +203,6 @@ A: Aspose OCR 可處理高達**100 百萬像素**的圖像，且不會一次將�
 **測試環境：** Aspose OCR for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 
@@ -314,11 +305,3 @@ public class FullOcrDemo {
 - [Java Ocr Example Load Image And Recognize Text With Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java Convert Image To Html Full Step By Step Guid](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

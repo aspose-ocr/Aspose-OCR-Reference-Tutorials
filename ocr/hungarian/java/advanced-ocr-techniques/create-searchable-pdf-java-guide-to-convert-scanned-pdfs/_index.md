@@ -74,10 +74,6 @@ title: Kereshető PDF létrehozása – Java útmutató a beolvasott PDF-ek konv
 url: /hu/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása – Java útmutató beolvasott PDF-ek konvertálásához
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy halom beolvasott dokumentumból? Ez egy gyakori fejfájás—PDF-jeid rendben néznek ki, de nem tudod használni a *Ctrl + F* keresést. A jó hír? Néhány Java sorral és az Aspose OCR-rel átalakíthatod ezeket a csak képet tartalmazó PDF-eket teljesen kereshető fájlokká, **beolvasott PDF** szöveggé konvertálhatod, és még a **PDF képek tömörítésével** is csökkentheted az eredményt.
@@ -247,10 +243,3 @@ A: Egy ingyenes értékelő licenc elegendő a teszteléshez; a termelési körn
 - [PDF szöveg kinyerése és felismerése Aspose.OCR Java API-val](/ocr/java/ocr-operations/)
 - [PDF képek tömörítése Java teljes kötegelt OCR PDF útmutatóval](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [OCR motor létrehozása Java-ban nagy képek szövegének felismeréséhez](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

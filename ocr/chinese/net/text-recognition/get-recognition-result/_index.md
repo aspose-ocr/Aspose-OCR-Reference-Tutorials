@@ -45,10 +45,6 @@ url: /zh/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.OCR for .NET 从图像中提取文本
 
 ## 介绍
@@ -193,11 +189,3 @@ A5: 可以，您可以在 [temporary license request page](https://purchase.aspo
 - [使用 Aspose.OCR 进行语言选择的 C# 提取图像文本](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/net/ocr-optimization/)
 - [从图像提取文本 – Aspose.OCR 的 OCR 设置](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

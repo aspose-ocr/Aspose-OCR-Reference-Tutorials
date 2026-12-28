@@ -22,10 +22,6 @@ title: Εξαγωγή κειμένου από εικόνα με Python – Πλ�
 url: /el/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image Python – Complete Aspose OCR Guide
 
 Έχετε ποτέ χρειαστεί να **extract text from image python** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να διαχειριστεί ένα μίγμα λατινικών και κυριλλικών χαρακτήρων; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν αυτό το πρόβλημα όταν κάνουν OCR σε πολυγλωσσικά screenshots.  
@@ -216,8 +212,3 @@ Got a different use case or ran into an issue? Drop a comment, share your experi
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

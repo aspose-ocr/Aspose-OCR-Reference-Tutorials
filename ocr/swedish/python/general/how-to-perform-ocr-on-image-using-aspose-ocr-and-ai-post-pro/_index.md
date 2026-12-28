@@ -35,10 +35,6 @@ title: Hur man utför OCR på bild med Aspose OCR och AI‑postprocessor i Pytho
 url: /sv/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR på bild med Aspose OCR och AI‑post‑processor i Python
 
 Om du behöver **perform OCR on image** filer i Python, visar den här handledningen en komplett, färdig‑att‑köra lösning. Du kommer att lära dig hur du **load image for OCR**, kör Aspose OCR‑motorn och **recognize text from receipt** dokument med valfri AI‑driven post‑processing.
@@ -224,8 +220,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man utför OCR i C# – Extrahera text från bild med Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

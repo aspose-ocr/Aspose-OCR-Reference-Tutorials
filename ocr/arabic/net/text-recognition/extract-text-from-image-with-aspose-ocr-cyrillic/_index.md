@@ -51,10 +51,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR –
 url: /ar/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Aspose OCR – السيريلي
 
 هل تساءلت يوماً كيف **استخراج النص من الصورة** عندما تحتوي تلك الصورة على أحرف سيريليّة؟ لست وحدك. في العديد من المشاريع—سواء كان ذلك مسح جوازات السفر، رقمنة الأرشيفات القديمة، أو بناء روبوت محادثة متعدد اللغات—ستواجه النقطة التي تحتاج فيها إلى سحب النص السيريلي من صورة دون النسخ واللصق اليدوي.  
@@ -254,8 +250,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

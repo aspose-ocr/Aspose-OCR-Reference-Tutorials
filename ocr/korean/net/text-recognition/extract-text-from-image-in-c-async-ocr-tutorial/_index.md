@@ -23,10 +23,6 @@ title: C#에서 이미지 텍스트 추출 – 비동기 OCR 튜토리얼
 url: /ko/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – 완전한 C# 비동기 OCR 가이드
 
 이미지에서 텍스트를 **추출**해야 할 때가 있었지만 어떤 API를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 스캐너, 영수증 앱, 혹은 빠른 미리보기 유틸리티—에서 사진에서 텍스트를 추출하는 기능은 일상적인 요구사항입니다.  
@@ -221,8 +217,3 @@ else
 다음 단계가 준비되셨나요? PDF로 교체해 보거나, 다양한 언어를 실험하거나, OCR 출력을 검색 인덱스로 파이프해 보세요. 가능성은 사실상 무한하며, 비동기 패턴을 사용하면 무거운 작업이 백그라운드에서 진행되는 동안 메인 스레드가 차단되지 않습니다.
 
 코딩을 즐기세요, 그리고 이미지가 항상 선명해서 정확한 OCR이 되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

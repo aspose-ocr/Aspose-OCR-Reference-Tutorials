@@ -22,10 +22,6 @@ title: Hur man använder filter i Aspose OCR – Förbättra textutvinning
 url: /sv/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du filter i Aspose OCR – Förbättra textutvinning
 
 Har du någonsin undrat **hur du använder filter** för att få renare resultat när du läser text från en bild? Du är inte ensam – många utvecklare fastnar när brusiga kvitton eller snedvridna skanningar stör deras OCR‑utdata. Den goda nyheten är att Aspose OCR ger dig ett antal förbehandlingsfilter som dramatiskt kan **förbättra OCR‑noggrannheten** utan att du behöver skriva någon egen bildbehandlingskod.
@@ -217,8 +213,3 @@ Alla dessa ämnen bygger på samma grund: **hur du använder filter** och **OCR�
 ---
 
 *Lycka till med kodandet! Om du stöter på problem eller har en smart filterkombination att dela, lämna en kommentar nedan. Låt oss hålla samtalet igång.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

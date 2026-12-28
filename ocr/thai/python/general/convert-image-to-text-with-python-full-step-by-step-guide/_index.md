@@ -24,10 +24,6 @@ title: แปลงรูปภาพเป็นข้อความด้ว�
 url: /th/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความ – คำแนะนำ Python ฉบับสมบูรณ์
 
 เคยต้อง **convert image to text** แล้วได้ผลลัพธ์ที่ยุ่งยากหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา OCR ให้ผลลัพธ์เต็มไปด้วยการสะกดผิด สัญลักษณ์แปลก ๆ หรือการตัดบรรทัดที่ไม่ถูกต้อง ข่าวดีคือ ด้วยไม่กี่บรรทัดของ Python และ Aspose OCR คุณสามารถดึงข้อความที่ตรงจากรูปภาพใด ๆ **และ** ทำความสะอาดโดยอัตโนมัติได้
@@ -265,8 +261,3 @@ spell_checker.free_resources()
 * เก็บผลลัพธ์ในฐานข้อมูลเวกเตอร์เพื่อการค้นหาเชิงความหมาย  
 
 ลองใช้, ปรับแต่งพารามิเตอร์ของโมเดล, แล้วให้ pipeline OCR‑to‑text กลายเป็นเครื่องมือสำคัญในกระบวนการนำเข้าข้อมูลของคุณ. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

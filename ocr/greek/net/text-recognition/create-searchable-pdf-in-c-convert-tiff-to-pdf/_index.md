@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF σε C# – Μετατ�
 url: /el/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF σε C# – Μετατροπή TIFF σε PDF
 
 Έχετε ποτέ χρειαστεί να **create searchable PDF** από ένα σαρωμένο έγγραφο αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης γραφείου η απαίτηση είναι να μετατρέψετε ένα πολυ-σελίδων TIFF σε PDF που μπορείτε να αναζητήσετε, να αντιγράψετε και να ευρετηριάσετε.  
@@ -198,8 +194,3 @@ We've covered everything you need to **create searchable PDF** from a **convert 
 Νιώστε ελεύθεροι να πειραματιστείτε—αντικαταστήστε τη μορφή εισόδου, δοκιμάστε διαφορετικές γλώσσες OCR, ή διοχετεύστε το PDF σε σύστημα διαχείρισης εγγράφων. Ο ουρανός είναι το όριο όταν ξέρετε πώς να **convert tiff to pdf** και **write pdf to file** προγραμματιστικά.
 
 Καλή προγραμματιστική δουλειά, και ας είναι πάντα τα PDF σας αναζητήσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Kézírásos szöveg felismerése C#-ban – Teljes lépésről‑lépés
 url: /hu/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kézírásos szöveg felismerése C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **kézírásos szöveg felismerésére**, de nem tudtad, melyik API‑t válaszd? Nem vagy egyedül – a kézírásos jegyzetek mindenhol megtalálhatók, a megbeszélések szövegénél a tantermi táblákig, és a kereshető karakterláncokká alakításuk szinte varázslatnak tűnhet.  
@@ -243,8 +239,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Képből szöveg kinyerése – Sor felismerése Aspose.OCR-rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR‑ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

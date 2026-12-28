@@ -54,10 +54,6 @@ title: Hur man räta upp en bild i C# – Komplett Aspose.OCR-guide
 url: /sv/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här räta upp bild i C# – Komplett Aspose.OCR-guide
 
 Har du någonsin undrat **how to deskew image** filer innan du matar dem till en OCR-motor? Du är inte ensam. Skannade dokument kommer ofta snett, och den lilla rotationen kan förstöra igenkänningsresultaten. Den goda nyheten? Med Aspose.OCR kan du räta upp (deskew) och rengöra bilder med bara några rader C#.
@@ -265,8 +261,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

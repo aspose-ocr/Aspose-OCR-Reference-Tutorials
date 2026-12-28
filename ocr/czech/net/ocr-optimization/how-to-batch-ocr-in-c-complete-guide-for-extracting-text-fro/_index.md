@@ -23,10 +23,6 @@ title: Jak provádět dávkové OCR v C# – Kompletní průvodce extrakcí text
 url: /cs/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v C# – Kompletní průvodce extrahováním textu z obrázků
 
 Už jste se někdy zamysleli, **jak provádět hromadné OCR** desítky naskenovaných stránek, aniž byste museli psát samostatné volání pro každý soubor? Nejste v tom sami. V mnoha projektech—automatizace faktur, digitalizace archivů nebo jen získávání dat ze screenshotů—potřebují vývojáři spolehlivý způsob, jak **extrahovat text z obrázků** hromadně.  
@@ -243,8 +239,3 @@ Všechny tyto scénáře znovu používají stejný základní vzor, který jsme
 Právě jsme odhalili **jak provádět hromadné OCR** v C# pomocí Aspose.OCR. Tutoriál vám ukázal, jak **extrahovat text z obrázků**, konkrétně **rozpoznat text z PNG** souborů, a jak vyladit **hromadné OCR zpracování** pro rychlost a spolehlivost. S kompletním kódem, vysvětlením každého nastavení a několika praktickými tipy jste připraveni toto začlenit do vlastních projektů—ať už digitalizujete účtenky, archivujete staré manuály nebo budujete prohledávatelný repozitář obrázků.
 
 Vyzkoušejte to, upravte paralelismus, změňte jazyk a sledujte, jak vaše pipeline pro extrakci textu ožívá. Pokud narazíte na problémy nebo máte nápady na další optimalizaci, neváhejte zanechat komentář níže. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

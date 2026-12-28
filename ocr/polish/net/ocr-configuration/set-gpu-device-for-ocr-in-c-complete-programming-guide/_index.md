@@ -25,10 +25,6 @@ title: Ustaw urządzenie GPU dla OCR w C# – Kompletny przewodnik programistycz
 url: /pl/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw urządzenie GPU dla OCR w C# – Kompletny przewodnik programistyczny
 
 Potrzebujesz **ustawić urządzenie GPU**, aby przyspieszyć przetwarzanie OCR? W tym przewodniku pokażemy dokładnie, jak ustawić urządzenie GPU przy użyciu Aspose OCR, a następnie wyodrębnić tekst z obrazu paragonu w zaledwie kilku linijkach kodu.  
@@ -234,8 +230,3 @@ Gotowy na kolejny krok? Spróbuj eksperymentować z:
 Śmiało zostaw komentarz, jeśli napotkasz problemy, i powodzenia w kodowaniu!
 
 ![Diagram przedstawiający, jak ustawić urządzenie GPU do przetwarzania OCR](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

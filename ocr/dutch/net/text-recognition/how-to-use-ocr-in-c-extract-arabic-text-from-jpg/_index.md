@@ -24,10 +24,6 @@ title: Hoe OCR in C# te gebruiken – Arabische tekst uit JPG extraheren
 url: /nl/net/text-recognition/how-to-use-ocr-in-c-extract-arabic-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in C# – Arabische tekst uit JPG extraheren
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** wanneer je een afbeelding van Arabische tekst op je harde schijf hebt staan? Je bent niet de enige. Veel ontwikkelaars lopen tegen hetzelfde probleem aan: ze hebben een JPEG, ze hebben de woorden erin nodig, en ze willen geen neurale net van de grond af aan handmatig coderen.  
@@ -185,8 +181,3 @@ Als je nieuwsgierig bent naar andere talen, verwissel dan gewoon de `Language`�
 ### TL;DR
 
 Je weet nu **hoe je OCR kunt gebruiken** in C# om **Arabische tekst** uit een JPEG te **extraheren**, effectief **tekst uit afbeelding te herkennen** en **JPG naar tekst te converteren**. Het complete, uitvoerbare voorbeeld hierboven toont elke stap, van het installeren van het NuGet‑pakket tot het afdrukken van de uiteindelijke string. Pak een voorbeeldafbeelding, plak de code, en zie de magie gebeuren — zonder externe services. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

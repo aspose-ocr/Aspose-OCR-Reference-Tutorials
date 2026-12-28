@@ -20,13 +20,6 @@ title: Pythonでファイルを削除する方法 – モデルキャッシュ�
 url: /ja/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でファイルを削除する方法 – モデルキャッシュのクリアチュートリアル
 
 不要になった **ファイルを削除する方法** が気になったことはありませんか？特にモデルキャッシュディレクトリがファイルで溢れているときは大変です。大規模言語モデルを試す開発者の多くが、*.gguf* ファイルが山のように増えて困っています。  
@@ -202,8 +195,3 @@ Python で **ファイルを削除する方法** を学び、モデルキャッ�
 次のステップは？拡張子を `.bin` や `.ckpt` に変えてみたり、モデルダウンロード後に自動実行される大規模クリーンアップルーチンに組み込んだりしてください。`pathlib` を使ってオブジェクト指向的に書き直したり、`cron`／`Task Scheduler` で定期実行させて作業環境を常に整頓された状態に保つこともおすすめです。
 
 エッジケースに関する質問や、Windows と Linux での挙動比較を知りたい方は、ぜひ下のコメント欄に書き込んでください。快適なクリーンアップをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

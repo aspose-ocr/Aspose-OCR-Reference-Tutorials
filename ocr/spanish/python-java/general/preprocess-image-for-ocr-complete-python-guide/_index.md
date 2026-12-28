@@ -53,10 +53,6 @@ title: Preprocesar imagen para OCR – Guía completa de Python
 url: /es/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocesar Imagen para OCR – Guía Completa en Python
 
 ¿Alguna vez te has preguntado cómo **preprocess image for OCR** para que el texto salga nítido como el cristal? No estás solo—muchos desarrolladores se topan con un muro cuando el motor OCR devuelve caracteres confusos, especialmente con escaneos cirílicos sesgados o ruidosos. ¿La buena noticia? Una tubería de preprocesamiento de imágenes bien diseñada puede aumentar drásticamente las tasas de reconocimiento.
@@ -286,8 +282,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calcular ángulo de inclinación para preprocesamiento de imágenes OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cómo establecer el valor de umbral en el reconocimiento de imágenes OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

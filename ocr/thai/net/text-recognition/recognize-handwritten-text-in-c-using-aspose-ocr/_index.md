@@ -21,10 +21,6 @@ title: รู้จำข้อความลายมือใน C# ด้ว
 url: /th/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความที่เขียนด้วยมือใน C# ด้วย Aspose OCR
 
 เคยต้อง **จดจำข้อความที่เขียนด้วยมือ** จากรูปถ่ายของรายการซื้อของบ้างไหม แต่ผลลัพธ์ออกมาดูเหมือนอักขระไร้สาระ? คุณไม่ได้เป็นคนเดียว—บันทึกที่เขียนด้วยมือมักจะรกและเครื่องมือ OCR ทั่วไปส่วนใหญ่ก็พลาดกับลูปของตัวอักษรลายมือ  
@@ -208,8 +204,3 @@ else
 **สรุป:** ด้วยเพียงไม่กี่บรรทัดของ C# คุณก็สามารถ **จดจำข้อความที่เขียนด้วยมือ** จาก JPEG หรือเอกสารสแกนได้อย่างเชื่อถือได้ ทำให้รอยเขียนที่รกกลายเป็นข้อความที่สะอาดและค้นหาได้ ลองใช้ ปรับค่าการเตรียมข้อมูลล่วงหน้า แล้วดูบันทึกของคุณกลายเป็นข้อมูลที่ค้นหาได้ทันที  
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

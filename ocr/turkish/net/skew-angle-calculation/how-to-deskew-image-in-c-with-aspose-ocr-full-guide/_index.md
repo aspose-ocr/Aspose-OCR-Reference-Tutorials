@@ -24,10 +24,6 @@ title: Aspose OCR ile C#’ta Görüntüyü Düzleştirme – Tam Kılavuz
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü Düzeltme – Tam Aspose OCR Öğreticisi
 
 Hiç **görüntüyü nasıl düzeltir** dosyalar bir tarayıcıdan geliyor ve biraz eğik olduğunda merak ettiniz mi? Yalnız değilsiniz. Birçok gerçek dünya projesinde kaynak resim birkaç derece eğik, tuz‑ve‑biber gürültüsüyle kaplı ve hâlâ düz metin olarak okunması gerekiyor.  
@@ -250,8 +246,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 - Çok dilli belgeler için dil algılamayı entegre etme.
 
 Bu fikirleri deneyin ve filtre parametrelerini özel taramalarınıza göre ayarlamaktan çekinmeyin. Kodlamanın tadını çıkarın, ve görüntüleriniz her zaman mükemmel düz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

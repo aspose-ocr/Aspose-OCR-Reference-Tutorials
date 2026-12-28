@@ -24,10 +24,6 @@ title: tekst herkennen uit afbeelding in C# – Aspose OCR‑tutorial
 url: /nl/net/text-recognition/recognize-text-from-image-in-c-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding herkennen in C# – Complete Aspose OCR‑gids
 
 Heb je ooit **tekst uit een afbeelding moeten herkennen** maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige—veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer een foto van een document in hun inbox belandt. Het goede nieuws? Met Aspose OCR kun je die foto in bewerkbare tekst omzetten in slechts een paar regels C#‑code, en zelfs direct spell‑gecontroleerde resultaten krijgen.
@@ -182,8 +178,3 @@ Al deze scenario’s bouwen voort op dezelfde basis die we hebben behandeld—de
 Voel je vrij om te experimenteren met verschillende afbeeldingsformaten, de taalinstellingen aan te passen, of deze code in een grotere workflow te integreren. Als je tegen problemen aanloopt, is de Aspose OCR‑documentatie een uitstekende gids, maar de bovenstaande code zou out‑of‑the‑box moeten werken voor de meeste alledaagse scenario’s.
 
 Happy coding, en moge je afbeeldingen altijd scherp genoeg zijn om **tekst uit afbeelding** moeiteloos te **herkennen**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

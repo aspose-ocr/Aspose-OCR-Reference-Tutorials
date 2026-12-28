@@ -24,10 +24,6 @@ title: Φόρτωση εικόνας για OCR σε Java – Οδηγός βή�
 url: /el/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Εικόνας για OCR σε Java – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ να **φορτώσετε εικόνα για OCR** αλλά δεν ήξερες ποιες κλήσεις να κάνεις; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές συναντούν αυτό το εμπόδιο όταν η πρώτη εικόνα εμφανίζεται και η μηχανή OCR φαίνεται μπερδεμένη. Τα καλά νέα είναι ότι η λύση είναι αρκετά απλή μόλις γνωρίζετε τα σωστά βήματα.
@@ -203,8 +199,3 @@ Total: $1,250.00
 Στην επόμενη φάση, δοκιμάστε διαφορετικές μορφές εικόνας (TIFF, BMP) ή προσθέστε βήμα προεπεξεργασίας με OpenCV για βελτίωση της ακρίβειας σε θορυβώδεις σαρώσεις. Και αν σας ενδιαφέρει η διαχείριση πολλαπλών σελίδων, επεκτείνετε το βρόχο στο `RoiOcrExample` για επανάληψη πάνω σε δείκτες σελίδων.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα kristall‑καθαρά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

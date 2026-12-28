@@ -23,10 +23,6 @@ title: C#로 PNG에서 텍스트 이미지 추출 – Aspose OCR을 활용한 �
 url: /ko/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 PNG에서 텍스트 이미지 추출 – Aspose OCR을 활용한 배치 OCR
 
 스캔한 PNG 폴더에서 **텍스트 이미지**를 추출해야 했지만 “어떻게 하면 빠르게 할 수 있을까?”에 막혔던 적 있나요? 혼자가 아닙니다. 실제 프로젝트에서는 **max parallelism**을 설정해 수십 페이지를 몇 초 안에 처리해야 하는 경우가 많습니다.  
@@ -214,8 +210,3 @@ class BatchExample
 다음 단계는 무엇인가요? PNG 리스트를 동적인 `Directory.GetFiles` 루프로 교체해 보거나, 스레드 수를 다양하게 실험해 보세요. 혹은 결과를 검색 가능한 PDF에 연결하는 것도 좋습니다. 같은 패턴으로 수백 페이지도 최소한의 코드 추가만으로 처리할 수 있습니다.
 
 궁금한 점이나 까다로운 예외 상황이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

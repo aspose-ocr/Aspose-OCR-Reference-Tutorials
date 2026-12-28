@@ -74,10 +74,6 @@ title: Absoluten Pfad in Java – komplette Anleitung
 url: /de/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Absoluten Pfad in Java erhalten – vollständige Anleitung
 
 Wenn Sie **absoluten Pfad java** für einen Ordner benötigen, der OCR‑Ressourcen speichert, zeigt Ihnen diese Anleitung den genauen Code zum Konfigurieren und Auslesen des Speicherorts. Nach den ersten beiden Sätzen sehen Sie, wie die Resources‑API einen Pfad zu einem absoluten Dateisystemstandort auflöst.
@@ -254,17 +250,10 @@ Sie wissen nun, wie Sie **absoluten Pfad java** für OCR‑Ressourcen mithilfe d
 
 Viel Spaß beim Coden!
 
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser Anleitung gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Wie man die Aspose OCR‑Lizenz setzt und in Java verifiziert](/ocr/english/java/ocr-basics/set-license/)
 - [Wie man PDF‑Dokumente mit Aspose.OCR für Java OCR‑t](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

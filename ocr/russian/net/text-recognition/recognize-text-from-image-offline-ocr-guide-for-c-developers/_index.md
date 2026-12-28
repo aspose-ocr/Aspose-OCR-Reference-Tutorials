@@ -24,10 +24,6 @@ title: Распознавание текста с изображения – �
 url: /ru/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения – Полный офлайн‑OCR‑урок
 
 Когда‑нибудь нужно было **распознать текст с изображения**, но ваше приложение не может полагаться на подключение к Интернету? Возможно, вы создаёте полевой сервисный инструмент, работающий на прочных планшетах, или работаете в защищённой среде, где данные никогда не должны покидать устройство. В таких ситуациях офлайн‑OCR‑движок – это решение.  
@@ -192,8 +188,3 @@ Data: 01.01.2023
 Готовы к следующему вызову? Попробуйте заменить польский язык на английский, добавить простой шаг предобработки с `System.Drawing` или интегрировать вывод в поисковый PDF. Возможности безграничны, а у вас уже есть основные строительные блоки.
 
 Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

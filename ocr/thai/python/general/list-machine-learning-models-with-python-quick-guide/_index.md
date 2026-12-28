@@ -22,10 +22,6 @@ title: รายการโมเดลการเรียนรู้ขอ�
 url: /th/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการโมเดลแมชชีนเลิร์นนิง – บทแนะนำ Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะรายการโมเดลแมชชีนเลิร์นนิง** ที่ติดตั้งอยู่แล้วบนเครื่องของคุณอย่างไร? บางทีคุณอาจกำลังดีบักพายป์ไลน์ หรือแค่ต้องการยืนยันว่าเวอร์ชันที่ถูกต้องของโมเดลมีอยู่ก่อนเริ่มการฝึกอบรม ข่าวดีคือคุณไม่ต้องค้นหาในโฟลเดอร์หรือคาดเดาด้วยเทคนิคบรรทัดคำสั่ง—Python สามารถบอกคุณได้อย่างแม่นยำว่ามีอะไรพร้อมใช้งานจากสคริปต์ของคุณโดยตรง
@@ -186,8 +182,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *Happy coding! หากคู่มือนี้ช่วยคุณรายการโมเดลได้, อย่าลังเลที่จะแบ่งปันการปรับแต่งของคุณในคอมเมนต์. ยิ่งเรารู้เรื่องการจัดการอินเวนทอรีโมเดล AI มากเท่าไหร่ โครงการของเราก็จะทำงานได้ราบรื่นยิ่งขึ้น*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

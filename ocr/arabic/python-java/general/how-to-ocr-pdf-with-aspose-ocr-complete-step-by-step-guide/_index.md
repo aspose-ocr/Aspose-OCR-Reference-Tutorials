@@ -25,10 +25,6 @@ title: كيفية تحويل PDF إلى نص باستخدام Aspose OCR – د�
 url: /ar/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام Aspose OCR – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا **كيفية التعرف الضوئي على النص في ملفات PDF** دون الحاجة إلى أدوات سطر الأوامر أو دفع مبالغ باهظة لخدمات SaaS؟ لست وحدك. في العديد من المشاريع—أتمتة الفواتير، أرشفة العقود الممسوحة ضوئيًا، أو بناء قاعدة معرفة قابلة للبحث—ستواجه الحاجة لاستخراج النص من ملفات PDF بسرعة وموثوقية.  
@@ -179,8 +175,3 @@ public class PdfOcrDemo {
 جرّبه، عدّل إعداد DPI أو اللغة، وشاهد ملفات PDF غير القابلة للبحث تتحول إلى أصول قابلة للبحث. هل تريد الذهاب أبعد؟ جرّب فهرسة JSON في Elasticsearch، أو عالج XML باستخدام XSLT لتوليد تقارير مخصصة.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا قابلة للقراءة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

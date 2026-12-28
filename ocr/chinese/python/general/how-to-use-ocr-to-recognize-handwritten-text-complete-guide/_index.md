@@ -20,10 +20,6 @@ title: 如何使用 OCR 识别手写文本 – 完整指南
 url: /zh/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR 识别手写文本 – 完整指南
 
 如何使用 OCR 处理手写笔记是许多开发者在需要数字化草图、会议记录或快速记下的想法时常问的问题。在本指南中，我们将逐步演示识别手写文本、提取手写文本以及将手写图像转换为干净、可搜索的字符串的完整步骤。  
@@ -214,8 +210,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 我们向你展示了 **how to use OCR** 来识别手写文本、提取文本并将结果打磨成可用的字符串。完整脚本已准备好运行，工作流已逐步解释，并提供了常见边缘情况的检查清单。拍一张下次会议记录的照片，放入脚本，让机器替你完成输入。
 
 祝编码愉快，愿你的笔记永远清晰可读！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

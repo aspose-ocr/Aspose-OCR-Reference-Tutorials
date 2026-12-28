@@ -32,10 +32,6 @@ title: जावा में OCR बाउंडिंग बॉक्स – �
 url: /hi/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR बाउंडिंग बॉक्स – इमेज से टेक्स्ट निकालें
 
 क्या आप कभी यह सोचते रहे हैं कि जावा इमेज में प्रत्येक टेक्स्ट के टुकड़े के लिए **ocr bounding box** कैसे प्राप्त करें? इस ट्यूटोरियल में हम आपको दिखाएंगे कि कैसे **extract text from image** फ़ाइलों से टेक्स्ट निकालें, **read text from image** करें, और यहाँ तक कि **ocr confidence score** देखें जबकि आप **recognize text from jpg** फ़ाइलों को पढ़ते हैं। छोटा जवाब? आधुनिक OCR लाइब्रेरी का उपयोग करके कुछ लाइनों का कोड, साथ ही यह समझाने के लिए कि प्रत्येक कॉल क्यों महत्वपूर्ण है।
@@ -185,7 +181,6 @@ public class OcrBoundingBoxDemo {
         File imageFile = new File("YOUR_DIRECTORY
 ```
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स निकटता से संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -193,8 +188,3 @@ public class OcrBoundingBoxDemo {
 - [जावा में Aspose.OCR डिटेक्ट एरिया मोड के साथ इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [इमेज से टेक्स्ट निकालें – जावा के लिए Aspose.OCR के साथ OCR मूल बातें](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

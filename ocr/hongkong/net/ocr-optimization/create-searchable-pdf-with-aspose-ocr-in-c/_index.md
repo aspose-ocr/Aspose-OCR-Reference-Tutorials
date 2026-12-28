@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 在 C# 中建立可搜尋的 PDF
 url: /zh-hant/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 C# 中建立可搜尋的 PDF
 
 是否曾需要從一堆掃描文件建立 **可搜尋的 PDF** 檔案？你並非唯一面臨此問題的使用者——許多團隊都在努力將僅含影像的 PDF 轉換成可文字搜尋的資產。好消息是？使用 Aspose OCR，你只需幾行 C# 程式碼即可 **將掃描的 PDF 轉換** 為完整可搜尋的版本。在本指南中，我們將逐步說明整個流程，從為 PDF 加入 OCR 到可選的 **啟用 GPU 加速** 以提升速度。
@@ -235,8 +231,3 @@ else
 - **進階語言支援：** 探索 `ocrEngine.Language = Language.Multilingual`，以處理包含多種文字的文件。
 - **OCR 後清理：** 使用 Aspose.PDF 的 `TextFragmentAbsorber` 來校正常見 OCR 錯誤（例如「0」與「O」）。
 - **Security
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

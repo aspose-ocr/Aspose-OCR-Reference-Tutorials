@@ -32,10 +32,6 @@ title: Voer OCR uit op afbeelding met Aspose.OCR – Complete C#-gids
 url: /nl/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR op afbeelding uitvoeren met Aspose.OCR – Complete C# gids
 
 Heb je je ooit afgevraagd hoe je **OCR op afbeelding** kunt uitvoeren zonder uren te zoeken naar de juiste bibliotheek? Naar mijn ervaring maakt Aspose.OCR het hele proces een makkie, vooral wanneer je **tekst uit png**‑bestanden in het Cyrillisch moet **extraheren**.  
@@ -189,8 +185,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Afbeelding naar tekst converteren – OCR op afbeelding uitvoeren vanaf URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

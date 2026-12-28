@@ -52,10 +52,6 @@ title: OCR-védett PDF C#-ban – Teljes útmutató a szöveg kinyeréséhez
 url: /hu/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR védett PDF C#-ban – Teljes útmutató a szöveg kinyeréséhez
 
 Valaha is szükséged volt **OCR protected pdf** fájlokra, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő akad el, amikor egy PDF jelszóval van védve, és mégis szükségük van a benne lévő szövegre.  
@@ -286,8 +282,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan OCR PDF-et .NET-ben az Aspose.OCR használatával](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Képek PDF-be konvertálása C# – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hogyan használjuk az Aspose.OCR-t PDF OCR-hez .NET-ben](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

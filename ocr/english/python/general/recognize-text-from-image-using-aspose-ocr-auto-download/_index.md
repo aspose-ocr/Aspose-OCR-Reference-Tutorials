@@ -34,10 +34,6 @@ title: recognize text from image using Aspose OCR – auto download
 url: /python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image with Aspose OCR – a complete guide
 
 Ever needed to **recognize text from image** but the OCR results look like a jumbled mess? You’re not the only one. In many real‑world projects the raw output misses punctuation, mixes up numbers, or just plain‑fails on low‑quality scans.  
@@ -107,17 +103,10 @@ ai.allow_auto_download = "true"          # enable auto‑download from HuggingFa
 ai.hugging_face_repo_id = "Qwen2.5-3B
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

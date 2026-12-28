@@ -34,10 +34,6 @@ title: Python으로 이미지 OCR 실행 – 단계별 가이드
 url: /ko/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on image with Python – step‑by‑step guide
 
 Python에서 **이미지에 OCR을 실행**해야 할 경우, 이 가이드는 전체 워크플로우를 단계별로 안내합니다. **이미지에서 텍스트 추출**, **OCR 텍스트 교정**, 그리고 몇 줄의 코드만으로 **OCR 정확도 향상**하는 방법을 배울 수 있습니다.
@@ -243,17 +239,10 @@ if __name__ == "__main__":
 
 다양한 이미지 전처리 기법, 후처리기, 혹은 대체 OCR 엔진을 실험해 보세요. 핵심 패턴—**이미지에 OCR을 실행 → 이미지에서 텍스트 추출 → OCR 텍스트 교정 → OCR 정확도 향상**—은 동일하게 유지되며, 문서 디지털화 프로젝트에 견고한 기반을 제공합니다.
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

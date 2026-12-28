@@ -20,10 +20,6 @@ title: 無料AIリソース：Aspose Pythonを使用したPNGからのOCRテキ�
 url: /ja/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 無料AIリソース: Aspose Python を使用した PNG からの OCR テキスト抽出
 
 クラウドサービスに料金を支払わずに PNG からテキストを抽出する方法を考えたことはありますか？ **Free AI resources** がそれを可能にし、Aspose OCR Python を使えば数行でローカルに実行できます。このガイドでは、パイプライン全体を順に解説します—PNG からテキストを認識し、Hugging Face のモデルをダウンロードし、完了したら無料AIリソースを解放します。
@@ -205,8 +201,3 @@ This is a simple text from a PNG image.
 - **Integrate with FastAPI:** OCR エンドポイントをマイクロサービスとして公開し、依然として無料AIリソースのみを使用。  
 
 PNG ではなく PDF からテキストを抽出する方法に興味がある場合
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

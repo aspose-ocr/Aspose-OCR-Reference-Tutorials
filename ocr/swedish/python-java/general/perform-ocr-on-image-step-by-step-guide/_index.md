@@ -24,10 +24,6 @@ title: Utför OCR på bild – Steg‑för‑steg guide
 url: /sv/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild – Komplett programmeringshandledning
 
 Har du någonsin behövt **perform OCR on image** men varit osäker på vilket bibliotek du ska välja eller hur du får pålitliga resultat? Du är inte ensam. I den här guiden går vi igenom allt du behöver för att **extract text from image**, från att ladda bilden till att justera språkalternativ så att du kan **improve OCR accuracy** i varje steg.
@@ -231,8 +227,3 @@ Kör skriptet och titta på konsolen. Om du ser “OCR Output”-blocket med dit
 | **Wrong language** | Standardspråket kan vara satt till något annat än engelska | Anropa `engine.setLanguage("eng")` före `recognize()` |
 | **Missing dictionary terms** | Domänspecifika ord blir förvrängda | Lägg till dem via `setDictionary` som visas i Steg 3 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

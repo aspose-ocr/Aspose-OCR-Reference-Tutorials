@@ -24,10 +24,6 @@ title: Extrahovat text z obrázku v C# – Kompletní průvodce OCR
 url: /cs/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v C# – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna zvládne obrovský TIFF, aniž by se zhroutila? Nejste v tom sami. V mnoha reálných projektech – například digitalizace faktur nebo archivace naskenovaných knih – se schopnost načíst obrázek pro OCR a poté rozpoznat text z TIFF rychle stane klíčovou funkcí.
@@ -175,8 +171,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Nyní máte kompletní, end‑to‑end příklad, který **extrahuje text z obrázku** pomocí Aspose OCR v C#. Načtením obrázku pro OCR, vyvoláním enginu k rozpoznání textu z TIFF a ošetřením scénářů GPU vs. CPU vám tento tutoriál poskytuje produkčně připravený základ, který můžete přizpůsobit fakturám, pasům nebo jakémukoli naskenovanému dokumentu.
 
 Co dál? Vyzkoušejte zaměnit TIFF za více‑stránkový PDF, experimentujte s vlastními jazykovými balíčky nebo nasměrujte výstup do pipeline pro zpracování přirozeného jazyka a automatické získávání dat. Možnosti jsou neomezené – hodně štěstí při kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

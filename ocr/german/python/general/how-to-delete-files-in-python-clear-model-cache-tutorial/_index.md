@@ -24,10 +24,6 @@ title: Wie man Dateien in Python löscht – Tutorial zum Leeren des Modell‑Ca
 url: /de/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Dateien in Python löscht – Tutorial zum Leeren des Model‑Cache
 
 Haben Sie sich jemals gefragt, **wie man Dateien** löscht, die Sie nicht mehr benötigen, besonders wenn sie ein Model‑Cache‑Verzeichnis verstopfen? Sie sind nicht allein; viele Entwickler stoßen auf dieses Problem, wenn sie mit großen Sprachmodellen experimentieren und am Ende einen Berg von *.gguf*-Dateien haben.  
@@ -203,8 +199,3 @@ Wir haben gezeigt, **wie man Dateien** in Python löscht, mit Fokus auf das Leer
 Nächste Schritte? Passen Sie das Skript für andere Endungen an (z. B. `.bin` oder `.ckpt`) oder integrieren Sie es in eine größere Aufräum‑Routine, die nach jedem Model‑Download läuft. Sie können auch `pathlib` für einen objektorientierteren Ansatz erkunden oder das Skript mit `cron`/`Task Scheduler` planen, um Ihren Arbeitsbereich automatisch sauber zu halten.
 
 Fragen zu Sonderfällen oder zum Verhalten unter Windows vs. Linux? Hinterlassen Sie einen Kommentar unten – und viel Spaß beim Aufräumen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

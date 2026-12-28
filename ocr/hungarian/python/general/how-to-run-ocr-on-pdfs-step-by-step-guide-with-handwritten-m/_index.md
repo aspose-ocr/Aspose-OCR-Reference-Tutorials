@@ -23,10 +23,6 @@ title: Hogyan hajtsunk végre OCR-t PDF-eken – Lépésről‑lépésre útmuta
 url: /hu/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t PDF-eken – Teljes útmutató
 
 Gondoltad már valaha, **hogyan futtassunk OCR-t** egy többnyelvű PDF-en, amely rendezetlen kézírást tartalmaz? Nem vagy egyedül. Sok valós projektben—gondolj a számlák digitalizálására vagy a történelmi levelek archiválására—a sima szövegkivonás egyszerűen nem elegendő. Ez az útmutató pontosan megmutatja, hogyan futtassunk OCR-t PDF-eken, hogyan töltsük be a PDF OCR-t, hogyan váltsunk kézírási OCR módra, és végül hogyan csiszoljuk a végeredményt egy **Hugging Face OCR modell** segítségével a helyesírási és nyelvtani javításokhoz.
@@ -219,8 +215,3 @@ Próbáld ki a saját dokumentumaiddal, kísérletezz különböző modellekkel,
 - Mélyedj el a Hugging Face kvantálási technikákban, hogy a modell méretét még tovább csökkentsd.
 
 Boldog OCR hackelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

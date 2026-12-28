@@ -48,10 +48,6 @@ title: C#でOcrEngineを使用する方法 – 完全OCRガイド
 url: /ja/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OcrEngine を使用する方法 – 完全 OCR ガイド
 
 スキャンした PDF やマルチページ TIFF からテキストを抽出する必要があるとき、**how to use OcrEngine** を思い浮かべたことはありませんか？ あなただけではありません—開発者はドキュメントのデジタル化を自動化しようとして壁にぶつかり続けています。 良いニュースは、数行の C# コードだけで OCR エンジンを起動し、ファイルを指定すれば、瞬時にすべてのページのテキストを取得できるということです。
@@ -312,8 +308,3 @@ namespace OcrEngineDemo
 - [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
 - [OCR 抽出方法 – OCR 設定](/ocr/english/net/ocr-configuration/)
 - [Aspose.OCR for .NET を使用したアーカイブ画像の OCR 実行方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

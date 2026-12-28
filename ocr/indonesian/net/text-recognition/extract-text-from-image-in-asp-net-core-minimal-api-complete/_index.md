@@ -55,10 +55,6 @@ title: Ekstrak Teks dari Gambar di ASP.NET Core Minimal API – Panduan Lengkap
 url: /id/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di ASP.NET Core Minimal API – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **extract text from image** tanpa berurusan dengan kerangka kerja yang berat? Anda tidak sendirian. Banyak pengembang membutuhkan cara cepat agar pengguna dapat mengunggah gambar dan mendapatkan kembali karakter mentah, baik itu memindai struk, mendigitalkan catatan tulisan tangan, atau menggerakkan indeks pencarian.
@@ -296,8 +292,3 @@ Ada pertanyaan tentang penanganan PDF, pemrosesan batch, atau penyetelan GPU? Ti
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

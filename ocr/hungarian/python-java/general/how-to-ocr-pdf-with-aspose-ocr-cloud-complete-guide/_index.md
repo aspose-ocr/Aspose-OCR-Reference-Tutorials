@@ -31,10 +31,6 @@ title: Hogyan OCR-eljük a PDF-et az Aspose OCR Cloud segítségével – Teljes
 url: /hu/python-java/general/how-to-ocr-pdf-with-aspose-ocr-cloud-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-elj PDF-et az Aspose OCR Cloud segítségével – Teljes útmutató
 
 Valaha is elgondolkodtál már azon, hogy **hogyan OCR-elj PDF** fájlokat anélkül, hogy nehéz asztali eszközökkel küzdenél? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor gyors, programozott módra van szükségük a beolvasott dokumentumok szövegének kinyeréséhez. A jó hír? Az Aspose OCR Cloud segítségével **kivonhatod a szöveget a PDF‑ből**, minden oldalt PNG‑vé alakíthatsz, és akár **elmentheted a PDF oldal képeit** későbbi felhasználásra, mindezt egy rendezett Python szkriptből.
@@ -197,8 +193,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)  
 - [PDF szöveg felismerése – OCR műveletek az Aspose.OCR Java verziójával](/ocr/english/java/ocr-operations/recognize-pdf/)  
 - [Képek konvertálása PDF‑re C#‑ban – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

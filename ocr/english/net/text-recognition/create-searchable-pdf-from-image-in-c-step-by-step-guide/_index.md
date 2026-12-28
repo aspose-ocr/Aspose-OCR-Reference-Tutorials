@@ -23,10 +23,6 @@ title: Create Searchable PDF from Image in C# – Step‑by‑Step Guide
 url: /net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from Image in C# – Complete Guide
 
 Ever needed to **create searchable PDF** from a scanned invoice but didn’t want to hand‑type everything? You’re not the only one. In many office workflows, turning a bitmap scan into a PDF that you can actually search is a daily pain point. The good news? With a few lines of C# and Aspose’s OCR & PDF libraries, you can automate the whole thing—no manual copy‑paste required.
@@ -276,8 +272,3 @@ We’ve just shown you how to **create searchable PDF** files from plain images 
 Ready for the next step? Try extending the code to batch‑process a folder of receipts, or integrate it into a web API that returns searchable PDFs on the fly. You could also experiment with different fonts, add metadata, or even embed OCR confidence scores as PDF annotations for audit trails.
 
 If you found this guide helpful, give it a star, share it with teammates, or drop a comment with your own tweaks. Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

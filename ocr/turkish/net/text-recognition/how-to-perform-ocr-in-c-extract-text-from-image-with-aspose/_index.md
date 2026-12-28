@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Yapılır – Aspose OCR ile Görüntüden Metin Çıkar
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Aspose OCR ile Görüntüden Metin Çıkarma
 
 Hiç bir taranmış faturada ya da bir tabela fotoğrafında **OCR nasıl yapılır** diye merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde **görüntüden metin çıkarma** ihtiyacınız olur, ister bir makbuz, bir pasaport taraması ya da el yazısı bir not olsun. İyi haber? Aspose.OCR ile bunu birkaç satır C# koduyla yapabilirsiniz ve hatta **Hintçe metin tanıma** öğrenebilirsiniz.
@@ -200,8 +196,3 @@ Aspose.OCR kullanarak C#'ta **OCR nasıl yapılır** gösterdik, **görüntüden
 Sonra `Language.Hindi` yerine başka bir dil deneyin veya OCR çıktısını doğal dil işleme hattına besleyerek faturaları otomatik sınıflandırın. Olasılıklar sonsuzdur ve temel desen aynı kalır: **görüntüden metin okuma**, ardından uygulamanızın ihtiyacı olan her şeyi bu metinle yapın.
 
 Kenar durumları, performans ayarı veya lisanslama hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

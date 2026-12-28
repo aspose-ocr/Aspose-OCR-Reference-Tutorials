@@ -22,10 +22,6 @@ title: OCR végrehajtása PDF-en az Aspose OCR segítségével – Teljes útmut
 url: /hu/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása PDF-en az Aspose OCR-rel – Teljes útmutató
 
 Valaha szükséged volt már **OCR végrehajtására PDF** fájlokon, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok valós projektben – gondolj az automatikus számlafeldolgozásra vagy az archivált jelentések digitalizálására – elengedhetetlen, hogy ki tudj nyerni szöveget egy beolvasott PDF-ből.  
@@ -249,8 +245,3 @@ Ezek a kiterjesztések is az alap **PDF betöltésén OCR‑hez** alapulnak, íg
 Mindezt lefedtük, ami ahhoz szükséges, hogy **OCR‑t hajts végre PDF‑en** az Aspose OCR‑rel C#‑ban. A könyvtár telepítésétől, a PDF betöltésén, az oldalak nyelvének hozzárendelésén, a felismerő motor futtatásán, egészen a **szöveg kinyeréséig PDF‑ből** és annak mentéséig, ez az útmutató egy önálló, termelésre kész megoldást nyújt.  
 
 Nyugodtan kísérletezz párhuzamos feldolgozással, különböző nyelvkombinációkkal, vagy akár kombináld az OCR‑szöveget más dokumentumfeldolgozó könyvtárakkal. Ha elakadsz, nézd meg a fenti hibaelhárítási táblázatot vagy hagyj egy megjegyzést – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

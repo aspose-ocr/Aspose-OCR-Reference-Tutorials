@@ -31,10 +31,6 @@ title: Ekstrak Teks dari Gambar dengan Python – Panduan OCR Batch Lengkap
 url: /id/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Python – Panduan OCR Batch Lengkap
 
 Pernah membutuhkan untuk **extract text from images** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang terus-menerus menghadapi tantangan mengubah PDF yang dipindai, kwitansi yang difoto, atau screenshot menjadi teks yang dapat dicari. Dalam tutorial ini kami akan membahas contoh lengkap yang siap‑jalan yang menunjukkan cara **convert scanned images to text**, mengenali teks dari gambar, dan bahkan **list image files python**‑style. Pada akhir Anda akan memiliki skrip yang dapat digunakan kembali yang memproses seluruh folder sekaligus.
@@ -283,8 +279,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

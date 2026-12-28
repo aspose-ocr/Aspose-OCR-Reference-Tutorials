@@ -56,10 +56,6 @@ title: Comment reconnaître le texte d’une image en Java avec Aspose OCR
 url: /fr/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment reconnaître du texte à partir d'une image en Java avec Aspose OCR
 
 Si vous devez **reconnaître du texte à partir d'une image** dans une application Java, ce tutoriel vous propose une solution prête à l’emploi. Vous verrez comment extraire du texte de fichiers jpg, activer l’accélération GPU et appliquer la correction orthographique pour répondre à la question fréquente *comment améliorer la précision de l’OCR*.
@@ -226,17 +222,10 @@ Prochaines étapes possibles :
 
 N’hésitez pas à expérimenter avec différentes qualités d’image, packs linguistiques et réglages matériels pour observer l’impact de chaque facteur sur les performances de l’OCR. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

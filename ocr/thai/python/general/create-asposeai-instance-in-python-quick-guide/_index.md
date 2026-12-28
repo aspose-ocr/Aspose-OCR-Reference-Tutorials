@@ -56,10 +56,6 @@ title: สร้างอินสแตนซ์ AsposeAI ใน Python – ค
 url: /th/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างอินสแตนซ์ AsposeAI ใน Python – คู่มือสั้น
 
 เคยสงสัยไหมว่า **จะสร้างอินสแตนซ์ AsposeAI** ใน Python อย่างไรโดยไม่ต้องจมอยู่กับเอกสาร? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังทำต้นแบบแชทบอทหรือเพิ่มความสามารถด้านคอมพิวเตอร์วิทัศน์ให้กับแอป การทำให้ไลบรารี Aspose AI ทำงานได้เป็นอุปสรรคแรกที่ต้องข้าม
@@ -265,8 +261,3 @@ With Logging health: True
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีทำ OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [วิธีทำ OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

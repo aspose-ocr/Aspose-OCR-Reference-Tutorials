@@ -21,10 +21,6 @@ title: 從掃描檔案建立可搜尋 PDF – C# 逐步指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可搜尋 PDF – 完整 C# 教程
 
 是否曾經需要從一堆掃描頁面 **create searchable PDF**？也許你正在數位化舊合約，或只是想讓 PDF 在 Windows Explorer 中可搜尋。無論如何，你大概在想要如何 **convert scanned pdf** 成為真正可以搜尋的內容。  
@@ -236,8 +232,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 你現在擁有完整、可投入生產的步驟，能將任何掃描文件轉換為 **create searchable pdf** 傑作。透過設定 OCR 引擎、載入來源、執行辨識、儲存結果，你已掌握整個流程——從原始影像到可搜尋、可抽取文字的 PDF。  
 
 試著用自己的檔案執行，調整 DPI 或語言設定，你將會
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

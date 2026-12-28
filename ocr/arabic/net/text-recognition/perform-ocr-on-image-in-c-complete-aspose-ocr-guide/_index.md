@@ -25,10 +25,6 @@ title: إجراء OCR على صورة في C# – دليل Aspose OCR الكام
 url: /ar/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء التعرف الضوئي على الحروف (OCR) على صورة في C# – دليل Aspose OCR الكامل
 
 هل احتجت يومًا إلى **perform OCR on image** للملفات لكنك لم تكن متأكدًا أي مكتبة تختار لمشروع C#؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل ماسحات الفواتير، قراء اللوحات متعددة اللغات، أو رقمنة الأرشيف—إن القدرة على **extract text from image** بسرعة تُغيّر قواعد اللعبة.  
@@ -197,8 +193,3 @@ ocrEngine.Settings.Language = Language.English; // or Language.Hindi, etc.
 من هنا قد ترغب في استكشاف المعالجة الدفعية، دمج ناتج OCR مع واجهة برمجة تطبيقات للترجمة، أو تخزين النتائج في قاعدة بيانات قابلة للبحث. مهما كانت خطوتك التالية، يبقى النمط الأساسي هو نفسه: تهيئة المحرك، ضبط اللغة، إمداده بصورة، وقراءة النص.  
 
 هل لديك المزيد من الأسئلة حول OCR، الدعم متعدد اللغات، أو تحسين الأداء؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hogyan töltsünk le OCR erőforrásokat, és ismerjünk fel szöveget eg
 url: /hu/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk le OCR erőforrásokat és ismerjünk fel szöveget képből C#‑ban
 
 Valaha is elgondolkodtál **hogyan töltsünk le OCR** modulokat, hogy internetkapcsolat nélkül is futtathasd az OCR‑t? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor egy távoli helyen lévő laptopon kell képeket feldolgozni. A jó hír, hogy az Aspose OCR segítségével egyszerűen letöltheted a szükséges nyelvi csomagokat, a motorra mutathatsz egy helyi mappát, majd **szöveget ismerhetsz fel képfájlokból**.
@@ -195,8 +191,3 @@ Mentsd el `Program.cs`‑ként, állítsd vissza az `Aspose.OCR` NuGet csomagot,
 A következő lépésként felfedezheted a **hindi szöveg képből PDF‑be** konvertálását, vagy integrálhatod az OCR kimenetet egy fordító API‑val. Akárhogy is, a most letöltött offline erőforrások gyorsak és megbízhatóak maradnak, még akkor is, ha nincs internetkapcsolat.
 
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést alul, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

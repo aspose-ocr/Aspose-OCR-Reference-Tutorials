@@ -9,10 +9,6 @@ url: /it/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre testo da PNG usando OCR senza rilevamento dell'area di testo
 
 ## Introduzione
@@ -173,10 +169,3 @@ Seguendo questi passaggi ora sai **how to use OCR** in un ambiente .NET per **ex
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR per .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

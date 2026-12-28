@@ -9,10 +9,6 @@ url: /sv/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar rektanglar för stycken i OCR‑bildigenkänning
 
 ## Introduktion
@@ -127,10 +123,3 @@ I den här handledningen har vi visat **hur man extraherar rektanglar** för sty
 **Senast uppdaterad:** 2025-12-17  
 **Testad med:** Aspose.OCR 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

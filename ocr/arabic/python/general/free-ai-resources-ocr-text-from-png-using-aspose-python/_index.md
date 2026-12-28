@@ -22,10 +22,6 @@ title: 'موارد الذكاء الاصطناعي المجانية: استخر�
 url: /ar/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # موارد الذكاء الاصطناعي المجانية: استخراج نص من PNG باستخدام Aspose Python
 
 هل تساءلت يومًا كيف تستخرج النص من ملف PNG دون دفع مقابل خدمة سحابية؟ **موارد الذكاء الاصطناعي المجانية** تجعل ذلك ممكنًا، ومع Aspose OCR Python يمكنك القيام بذلك محليًا في بضع أسطر فقط. في هذا الدليل سنستعرض كامل الخطوات — التعرف على النص من PNG، تنزيل نموذج من Hugging Face، وتحرير موارد الذكاء الاصطناعي عندما تنتهي.
@@ -207,8 +203,3 @@ This is a simple text from a PNG image.
 - **Integrate with FastAPI:** عرض نقطة النهاية OCR كخدمة مصغرة، مع الاستمرار في استخدام موارد الذكاء الاصطناعي المجانية فقط.  
 
 إذا كنت curious about **how to extract text** من PDFs بدلاً من PNGs
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

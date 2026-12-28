@@ -22,10 +22,6 @@ title: OCR में कंट्रास्ट कैसे बढ़ाएँ
 url: /hi/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR में कंट्रास्ट कैसे बढ़ाएँ – पूर्ण जावा प्री‑प्रोसेसिंग गाइड
 
 क्या आप कभी सोचते रहे हैं **how to enhance contrast** ताकि आपका OCR इंजन वास्तव में टेक्स्ट पढ़े और बेतुके अक्षर न निकाले? आप अकेले नहीं हैं। अधिकांश डेवलपर्स तब रुकते हैं जब स्रोत इमेज धुंधली, तिरछी, या धब्बों से भरपूर होती है, और परिणामस्वरूप “recognize text from image” में निराशाजनक विफलता आती है।  
@@ -210,8 +206,3 @@ Thank you for your business!
 ### कोडिंग की शुभकामनाएँ!
 
 अब आप **how to enhance contrast** और पूरी प्री‑प्रोसेसिंग कहानी जानते हैं जो एक गंदे स्कैन को साफ़, सर्चेबल टेक्स्ट में बदल देती है। यदि आपको कोई समस्या आती है तो कमेंट करें, या बताएं कि आपने अपने प्रोजेक्ट में पाइपलाइन को कैसे कस्टमाइज़ किया। चलिए OCR चर्चा जारी रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

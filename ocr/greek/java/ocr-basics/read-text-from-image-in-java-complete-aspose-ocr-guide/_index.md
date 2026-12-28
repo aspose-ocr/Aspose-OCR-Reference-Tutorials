@@ -68,10 +68,6 @@ title: Πώς να χρησιμοποιήσετε το image to text java με �
 url: /el/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε την εικόνα σε κείμενο java με τον οδηγό Aspose OCR
 
 Έχετε ποτέ χρειαστεί να **διαβάσετε κείμενο από μια εικόνα** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς, «Πώς μπορώ να μετατρέψω εικόνα σε κείμενο χωρίς να τσακώνομαι;» Τα καλά νέα είναι ότι με το Aspose OCR for Java μπορείτε να εκτελέσετε **image to text java** με λίγες μόνο γραμμές κώδικα. Σε αυτό το **java OCR tutorial** θα περάσουμε από όλη τη διαδικασία, από τη φόρτωση ενός αρχείου PNG μέχρι την λήψη καθαρού, ελεγμένου ορθογραφικά αποτελέσματος.
@@ -200,11 +196,6 @@ url: /el/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 **Δοκιμάστηκε με:** Aspose OCR for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 
@@ -307,11 +298,3 @@ public class FullOcrDemo {
 - [Παράδειγμα Java OCR Φόρτωση Εικόνας και Αναγνώριση Κειμένου με Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Ανίχνευση Γλώσσας Εικόνας με Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose OCR Java Μετατροπή Εικόνας σε HTML Πλήρης Οδηγός Βήμα προς Βήμα Guid](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

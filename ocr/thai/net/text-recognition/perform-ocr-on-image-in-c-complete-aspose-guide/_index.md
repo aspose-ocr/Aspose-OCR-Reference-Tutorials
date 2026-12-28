@@ -50,10 +50,6 @@ title: ทำ OCR บนภาพใน C# – คู่มือ Aspose ฉบ�
 url: /th/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพใน C# – คู่มือ Aspose ฉบับสมบูรณ์
 
 เคยต้องการ **perform OCR on image** ไฟล์แต่ไม่แน่ใจว่าคลัง .NET ตัวไหนจะให้ผลลัพธ์ที่สะอาดและเป็นโครงสร้าง? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธี **recognize text from image** โดยเฉพาะเมื่อทำงานกับใบแจ้งหนี้หรือใบเสร็จ ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่ไม่เพียง **loads image for OCR** แต่ยัง **extracts text from invoice** และ **writes JSON to file** สำหรับการประมวลผลต่อไป
@@ -257,8 +253,3 @@ Happy coding, and may your OCR results always be crisp and accurate!
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

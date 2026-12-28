@@ -31,10 +31,6 @@ title: Ekstrak Teks PDF OCR dengan Python – Panduan Lengkap Langkah demi Langk
 url: /id/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks PDF OCR dengan Python – Panduan Langkah‑ demi‑Langkah Lengkap
 
 Pernah membutuhkan **extract pdf text OCR** tetapi tidak yakin perpustakaan mana yang dapat menangani PDF multi‑halaman tanpa masalah? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti kontrak hukum, faktur yang dipindai, atau laporan arsip—mendapatkan teks bersih yang dapat dicari dari PDF adalah keterampilan yang wajib dimiliki.
@@ -217,8 +213,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑ demi‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Gambar Teks – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Obtén las coordenadas del cuadro delimitador del OCR en Python – Guía
 url: /es/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtén las coordenadas del cuadro delimitador (Bounding Box) desde OCR en Python – Guía completa
 
 ¿Alguna vez necesitaste **obtener las coordenadas del cuadro delimitador** para cada palabra en una factura escaneada, pero no sabías por dónde empezar? No eres el único. En muchos proyectos de automatización, tienes que localizar texto en una imagen para resaltarlo, censurarlo o enviarlo a análisis posteriores. ¿La buena noticia? Con unas pocas líneas de Python y Aspose.OCR puedes extraer tanto el texto **como** su posición exacta en una sola pasada.
@@ -317,17 +313,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

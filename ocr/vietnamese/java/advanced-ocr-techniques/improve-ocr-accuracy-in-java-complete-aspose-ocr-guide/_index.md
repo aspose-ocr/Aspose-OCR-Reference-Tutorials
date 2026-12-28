@@ -25,10 +25,6 @@ title: Cải thiện độ chính xác OCR trong Java – Hướng dẫn đầy 
 url: /vi/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện độ chính xác OCR trong Java – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn có bao giờ tự hỏi tại sao kết quả OCR của bạn trông giống như chữ viết tay của một đứa trẻ không? Nếu bạn đang gặp phải các ký tự bị thiếu, từ sai, hoặc chỉ là mớ hỗn độn, bạn không phải là người duy nhất. **Cải thiện độ chính xác OCR** là điều đầu tiên hầu hết các nhà phát triển tìm đến khi việc trích xuất văn bản của họ không đáng tin cậy.  
@@ -235,8 +231,3 @@ Bạn sẽ thấy văn bản đa ngôn ngữ đã được sửa lỗi được 
 ## Kết luận
 
 Chúng tôi vừa **cải thiện OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

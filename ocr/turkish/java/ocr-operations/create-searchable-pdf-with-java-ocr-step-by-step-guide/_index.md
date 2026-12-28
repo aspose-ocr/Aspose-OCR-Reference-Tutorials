@@ -24,10 +24,6 @@ title: Java OCR ile Aranabilir PDF Oluşturma – Adım Adım Kılavuz
 url: /tr/java/ocr-operations/create-searchable-pdf-with-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR ile Arama Yapılabilir PDF Oluşturma – Adım Adım Kılavuz
 
 Hiç **arama yapılabilir PDF** oluşturmanız gerektiğinde, taranmış görüntüler yığınıyla ne yapacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, kağıt arşivleri dijitalleştirirken bu engelle karşılaşıyor. İyi haber şu ki, birkaç satır Java ve Aspose OCR ile **taran PDF'yi** tamamen arama yapılabilir bir belgeye dakikalar içinde **dönüştürebilirsiniz**.
@@ -213,8 +209,3 @@ System.out.println("Text layer present? " + hasText);
 
 * **Batch processing** – PDF dizininde döngü oluşturun, başlangıç maliyetini azaltmak için tek bir `PdfOcrConverter` örneğini yeniden kullanın.  
 * **Custom OCR settings** – DPI ayarlayın, gürültü azaltmayı etkinleştirin, veya
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

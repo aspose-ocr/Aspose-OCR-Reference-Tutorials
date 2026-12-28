@@ -24,10 +24,6 @@ title: Предобработка изображений OCR в C# — Полн�
 url: /ru/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображений для OCR в C# – Полное руководство по повышению точности
 
 Когда‑то задумывались, как **предобрабатывать изображение для OCR**, чтобы извлечение текста было безупречным? Вы не одиноки. Шумное, наклонённое фото может превратить идеальный OCR‑движок в угадайку, а это раздражает, когда нужны надёжные данные быстро. В этом руководстве мы пройдём практическое решение, которое не только *загружает изображение C#*, но и **повышает точность OCR**, применяя умные фильтры перед **запуском OCR на изображении**.
@@ -185,8 +181,3 @@ Aspose.OCR поставляется с множеством фильтров: `G
 Счастливого кодинга, и пусть ваш OCR всегда будет кристально чистым! 
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Иллюстрация шагов предобработки для OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

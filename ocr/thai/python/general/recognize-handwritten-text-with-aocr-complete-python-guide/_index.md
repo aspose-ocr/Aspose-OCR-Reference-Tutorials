@@ -62,10 +62,6 @@ title: รู้จำข้อความที่เขียนด้วย�
 url: /th/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความลายมือด้วย Aocr – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จดจำข้อความลายมือ** ในรูปภาพโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังแปลงบันทึกการประชุมเป็นดิจิทัล, ประมวลผลแบบฟอร์ม, หรือแค่เล่นกับ AI เพื่อความสนุก การได้ข้อความที่สะอาดและค้นหาได้จากการเขียนมืออาจรู้สึกเหมือนเวทมนตร์  
@@ -270,8 +266,3 @@ A: `recognize()` คืนข้อความธรรมดา แต่ไ�
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีสกัดข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมด Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

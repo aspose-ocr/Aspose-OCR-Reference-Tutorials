@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพใน C# – ตัว�
 url: /th/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน C# – ตัวอย่าง OCR แบบออฟไลน์
 
 เคยต้องการ **ดึงข้อความจากรูปภาพ** แต่ติดขัดกับ API ที่ต้องพึ่งพาเครือข่ายหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อบริการ OCR พยายามดาวน์โหลดแพ็คภาษาในขณะทำงาน โดยเฉพาะในสภาพแวดล้อมที่จำกัด
@@ -220,8 +216,3 @@ dotnet run
 คุณสามารถปรับแต่งโค้ด เพิ่มภาษาอื่น ๆ หรือเชื่อมต่อผลลัพธ์เข้าฐานข้อมูลได้ตามต้องการ ท้องฟ้าเป็นขอบเขตเมื่อคุณเชี่ยวชาญพื้นฐานการโหลดรูปภาพสำหรับ OCR และการจดจำข้อความจากรูปแบบพาสปอร์ต
 
 มีคำถามหรืออยากแชร์การปรับแต่งของคุณ? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

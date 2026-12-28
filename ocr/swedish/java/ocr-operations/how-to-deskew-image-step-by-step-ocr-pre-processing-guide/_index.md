@@ -24,10 +24,6 @@ title: Hur man räta upp bild — Steg‑för‑steg OCR‑förbehandlingsgu
 url: /sv/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man deskew‑ar bild — Fullständig OCR‑förbehandlingshandledning
 
 Har du någonsin undrat **how to deskew image** filer innan du matar dem till en OCR‑motor? Kanske har du skannat en bunt kvitton och sidorna ser lite lutande ut, eller så är skanningen prickig med slumpmässiga punkter. Det är ett vanligt problem – sneda, brusiga bilder får textigenkänning att snubbla.  
@@ -165,8 +161,3 @@ Känn dig fri att experimentera: prova olika denoise‑strategier, mata in PDF�
 - **Avancerade filter** – som `setContrastStretch` eller `setBinarization` för lågkontrastskanningar.  
 
 Har du fler frågor? lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Voer OCR uit op afbeelding – Converteer handgeschreven afbeelding naar 
 url: /nl/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding – Full‑Stack handgeschreven tekstextractie
 
 Heb je ooit **perform OCR on image** bestanden nodig gehad maar wist je niet of de engine rommelig handschrift kon lezen? Je bent niet de enige. In veel real‑world apps—denk aan uitgaven‑bon scanners of notitie‑hulpmiddelen—kom je foto’s tegen van krabbels die omgezet moeten worden naar platte tekst.  
@@ -223,8 +219,3 @@ We hebben zojuist een concreet voorbeeld doorgelopen van hoe je **perform OCR on
 Vanaf hier kun je **extract text from jpg** bestanden in bulk verwerken, de output invoeren in een notitie‑app, of combineren met spraaksynthese voor toegankelijkheid. De mogelijkheden zijn eindeloos, en de bovenstaande code biedt een solide basis om mee te experimenteren.
 
 Heb je een eigen draai die je wilt delen—misschien een ander bestandsformaat of een eigenzinnige voorbewerkings‑truc? Laat een reactie achter, en laten we het gesprek voortzetten. Veel plezier met coderen, en geniet van het omzetten van die krabbels naar digitale goud!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

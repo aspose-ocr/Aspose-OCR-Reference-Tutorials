@@ -24,10 +24,6 @@ title: OCR त्रुटियों को कैसे सुधारें
 url: /hi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR त्रुटियों को सुधारने का तरीका – Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड
 
 यदि आपको कभी Python प्रोजेक्ट में **इमेज से टेक्स्ट निकालना** पड़ा और आप गंदे OCR आउटपुट से जूझ रहे थे, तो आप सही जगह पर हैं। कई ऑटोमेशन परिदृश्यों में—इनवॉइस प्रोसेसिंग, रसीद स्कैनिंग, या ऐतिहासिक दस्तावेज़ों को डिजिटाइज़ करने—पहली चुनौती तस्वीर को साफ़, सर्चेबल टेक्स्ट में बदलना होती है। यह ट्यूटोरियल Aspose के AI‑पावर्ड स्पेल‑चेक का उपयोग करके **OCR त्रुटियों को कैसे सुधारें** दिखाता है, साथ ही **OCR के लिए इमेज लोड करने** के आवश्यक चरणों को कवर करता है और विश्वसनीय परिणाम देता है।
@@ -201,11 +197,6 @@ python extract_invoice.py
 ---
 
 ![इमेज से टेक्स्ट निकालने का उदाहरण](extract_text_image.png "Aspose OCR के साथ इमेज से टेक्स्ट निकालें")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

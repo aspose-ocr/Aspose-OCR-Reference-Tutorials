@@ -7,10 +7,6 @@ weight: 22
 url: /fr/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniques avancées d'OCR
 
 ## Introduction
@@ -156,13 +152,8 @@ Apprenez à extraire et corriger les erreurs des notes manuscrites avec Aspose O
 ### [Créer un PDF recherchable – Guide Java pour convertir les PDF numérisés](./create-searchable-pdf-java-guide-to-convert-scanned-pdfs/)
 Apprenez à transformer des PDF scannés en fichiers PDF consultables avec Aspose.OCR pour Java, garantissant une extraction précise du texte.
 
-
-
-
 ### [Comment reconnaître le texte d'une image en Java avec Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Apprenez à extraire le texte d'une image en Java avec Aspose OCR grâce à ce guide complet.
-
-
 
 ### [Comment activer le GPU pour l'OCR et extraire du texte à partir de TIFF](./how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/)
 Activez le GPU pour l'OCR et extrayez du texte des fichiers TIFF avec Aspose.OCR pour Java.
@@ -304,9 +295,3 @@ Apprenez à compresser les images PDF et à effectuer un OCR par lots en Java, g
 
 ### [Reconnaître du texte à partir d'une image en Java – guide complet d'OCR](./recognize-text-from-image-in-java-complete-ocr-guide/)
 Apprenez à extraire du texte d'une image en Java avec un guide complet d'OCR, étape par étape, pour une précision optimale.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

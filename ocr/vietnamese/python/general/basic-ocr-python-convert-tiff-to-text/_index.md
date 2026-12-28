@@ -24,10 +24,6 @@ title: OCR cơ bản Python – chuyển đổi TIFF thành văn bản
 url: /vi/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – Chuyển đổi TIFF sang Văn bản với Xử lý hậu AI
 
 Bạn đang tìm cách thực hiện **basic ocr python** trên các tài liệu đã quét? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn chuyển đổi tệp TIFF thành văn bản sạch, có thể tìm kiếm được bằng Aspose OCR và một bộ xử lý hậu AI.  
@@ -196,8 +192,3 @@ Hãy thử nghiệm: thay đổi mức quantization (`float16` cho độ chính 
 - Thêm giao diện UI với Flask hoặc FastAPI để người dùng không chuyên có thể tải lên tệp và nhận văn bản đã làm sạch ngay lập tức.  
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn sắc nét, không còn số 0 dư!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Aspose.OCR를 사용하여 PDF에서 OCR 수행 – 완전한 C# 가이�
 url: /ko/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 Aspose.OCR을 사용한 OCR 수행 – 완전한 C# 가이드
 
 정말 **PDF에서 OCR을 수행하는 방법**을 수십 개의 명령줄 도구와 씨름하지 않고도 궁금하지 않으셨나요? 당신만 그런 것이 아닙니다. 청구서를 디지털화하거나 오래된 보고서를 보관하거나 스캔된 계약서의 검색 가능한 버전이 필요할 때, 정적인 PDF를 실제로 검색할 수 있는 형태로 바꾸는 것은 게임 체인저입니다.
@@ -296,8 +292,3 @@ A: 정확도는 원본 품질에 좌우됩니다. 깨끗하고 고해상도(>300
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

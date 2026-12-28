@@ -45,10 +45,6 @@ title: Elaborazione OCR parallela in Java – Guida completa
 url: /it/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione OCR Parallela in Java – Guida Completa
 
 Hai mai avuto bisogno di **parallel OCR processing** ma non sapevi come scalarlo per enormi file TIFF multi‑pagina? Non sei l’unico—gli sviluppatori lottano costantemente con scansioni lente a thread singolo quando i documenti arrivano a centinaia di pagine.  
@@ -221,8 +217,3 @@ Hai domande o vuoi condividere i tuoi trucchi di performance? Lascia un commento
 - [riconoscere immagine di testo con Aspose OCR – Tutorial OCR Java Completo](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Estrai Immagini di Testo – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Converti Immagine in Testo in Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับผลลัพธ์เป็น JSON ในการจดจำภาพ OCR
 
 ## บทนำ
@@ -124,10 +120,3 @@ A: เอกสารพร้อมให้บริการ [ที่นี
 **Last Updated:** 2026-01-02  
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

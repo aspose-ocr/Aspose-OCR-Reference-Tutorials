@@ -24,10 +24,6 @@ title: Convertir PDF a buscable en C# – Guía completa de Aspose OCR
 url: /es/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PDF buscable en C# – Guía completa de Aspose OCR
 
 ¿Alguna vez te has preguntado cómo **convertir PDF buscable** sin pasar horas escribiendo bucles de OCR personalizados? No eres el único. Muchos desarrolladores se topan con un muro cuando reciben una factura escaneada o un PDF lleno de imágenes y necesitan que el texto sea buscable. ¿La buena noticia? Con Aspose OCR puedes hacerlo en una sola línea de código, y este tutorial muestra exactamente cómo.
@@ -247,8 +243,3 @@ Cada una de estas extensiones se basa en el mismo código central que acabamos d
 ### Conclusión
 
 Acabas de aprender cómo **convertir PDF buscable** usando Aspose OCR en C#. El tutorial cubrió todo, desde la inicialización del motor, la especificación de rutas de archivo, la ejecución de la conversión, la extracción de texto bruto, el manejo de documentos multipágina y la solución de problemas comunes. Con este conocimiento ahora puedes **extract text scanned PDF**, generar un **searchable pdf from image**, y convertir eficientemente **convert scanned pdf** o **convert**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

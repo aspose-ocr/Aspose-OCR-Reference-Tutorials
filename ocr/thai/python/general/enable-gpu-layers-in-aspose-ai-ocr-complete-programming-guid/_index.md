@@ -30,10 +30,6 @@ title: เปิดใช้งานชั้น GPU ใน Aspose AI OCR – �
 url: /th/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งาน GPU Layers ใน Aspose AI OCR – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัยไหมว่า **enable GPU layers** ทำอย่างไรเมื่อใช้งาน Aspose AI‑enhanced OCR? สั้น ๆ คุณสามารถย้ายชั้น transformer แรกบางชั้นไปยังการ์ดกราฟิก ซึ่งมักจะลดเวลา inference ลงครึ่งหนึ่ง คู่มือนี้จะพาคุณผ่านขั้นตอนทั้งหมด — ตั้งแต่การดึงโมเดล **download model HuggingFace**, ไปจนถึง **configure LLM model**, และสุดท้าย **improve OCR accuracy** ด้วย post‑processor ตรวจสอบการสะกดขนาดเล็ก.
@@ -223,8 +219,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [ปรับปรุงความแม่นยำ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

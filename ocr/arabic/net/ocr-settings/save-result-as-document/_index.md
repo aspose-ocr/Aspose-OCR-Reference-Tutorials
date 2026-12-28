@@ -57,12 +57,6 @@ url: /ar/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ نتيجة OCR كوثيقة
 
 ## مقدمة
@@ -170,10 +164,3 @@ A5: انضم إلى مجتمع Aspose.OCR على **[Aspose Forum](https://forum.
 - [استخراج النص من صورة باستخدام Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [استخراج نص الصور – إعدادات OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

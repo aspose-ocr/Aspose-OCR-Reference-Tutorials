@@ -12,10 +12,6 @@ keywords:
 - parallel ocr processing
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Threads Count to Improve OCR Accuracy
 
 ## Introduction
@@ -127,10 +123,3 @@ Setting the **Threads Count** is a simple yet powerful way to **improve OCR accu
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

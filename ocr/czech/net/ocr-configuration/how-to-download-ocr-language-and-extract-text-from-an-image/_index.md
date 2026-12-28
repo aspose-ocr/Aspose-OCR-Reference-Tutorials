@@ -77,10 +77,6 @@ title: Jak stáhnout jazyk OCR a extrahovat text z obrázku
 url: /cs/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stáhnout OCR jazyk a extrahovat text z obrázku
 
 Pokud potřebujete **stáhnout OCR jazyk** zdroje a extrahovat text z obrázku, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.OCR. Ať už je zdroj PNG obsahující cyrilické znaky nebo jakýkoli jiný podporovaný formát, získáte kompletní, spustitelný řešení.
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR v C# – Rozpoznat cyrilický text s Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Jak stáhnout OCR zdroje a rozpoznat text z obrázku v C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [Jak stáhnout Aspose.OCR model a extrahovat text z PNG v C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

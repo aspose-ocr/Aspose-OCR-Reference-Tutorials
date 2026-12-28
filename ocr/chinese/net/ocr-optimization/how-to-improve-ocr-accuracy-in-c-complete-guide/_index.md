@@ -20,10 +20,6 @@ title: 如何在 C# 中提升 OCR 准确率 – 完整指南
 url: /zh/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中提升 OCR 准确率 – 完整指南
 
 有没有想过 **如何提升 OCR** 当你需要的文本看起来模糊、倾斜或噪声很大时？你并不孤单。在真实项目中，收据的晃动照片或扫描的合同往往会产生乱码，除非你采取一些额外的步骤。  
@@ -181,8 +177,3 @@ ocrEngine.Options.Preprocessing.Filters.Add(new BrightnessAdjustmentFilter(20));
 接下来，你可以探索更高级的主题，如自定义词典、批量处理，或将 OCR 流程集成到云函数中。尽情实验——或许可以尝试不同的过滤器组合，或将 Aspose 替换为其他库，观察结果的差异。
 
 **祝编码愉快，愿你的 OCR 始终读取干净！**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

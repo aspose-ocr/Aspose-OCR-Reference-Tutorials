@@ -43,10 +43,6 @@ title: Spusťte model na CPU – Snižte využití paměti GPU pomocí Aspose AI
 url: /cs/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte model na CPU – Snižte využití GPU paměti pomocí Aspose AI
 
 Už jste se někdy zamysleli, jak **spustit model na CPU**, když váš server nemá k dispozici GPU? Nebo možná bojujete s chybami out‑of‑memory na skromném GPU a potřebujete **snížit využití GPU paměti** bez výrazného snížení rychlosti. V tomto průvodci vás provedeme právě tímto: připojením post‑processoru, inicializací Aspose AI na CPU a doladěním počtu GPU vrstev, aby byl paměťový otisk co nejmenší.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
 - [Extrahujte text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

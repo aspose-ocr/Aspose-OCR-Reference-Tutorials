@@ -53,10 +53,6 @@ title: Lade OCR‑Lizenz‑URL in Java – Test‑Wasserzeichen entfernen
 url: /de/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Lizenz-URL in Java laden – Trial-Wasserzeichen entfernen
 
 Haben Sie jemals die **OCR-Lizenz-URL** in einem Java‑Projekt laden müssen, aber immer wieder das lästige Trial‑Wasserzeichen bei jeder Ausgabe gesehen? Sie sind nicht allein. In vielen Unternehmensszenarien sieht das Wasserzeichen nicht nur unprofessionell aus – es kann sogar nachgelagerte Workflows unterbrechen.  
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Lizenz setzt und die Aspose.OCR‑Lizenz in Java überprüft](/ocr/english/java/ocr-basics/set-license/)
 - [Wie man Text aus einem Bild von einer URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Berechnen Sie den Schrägwinkel mit Aspose OCR Java – Vollständige Anleitung](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

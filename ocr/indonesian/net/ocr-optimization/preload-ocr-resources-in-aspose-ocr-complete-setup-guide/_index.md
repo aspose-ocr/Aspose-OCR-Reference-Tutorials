@@ -46,10 +46,6 @@ title: Muat Awal Sumber Daya OCR di Aspose.OCR – Panduan Lengkap Penyiapan
 url: /id/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Awal Sumber Daya OCR di Aspose.OCR – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **preload OCR resources** sehingga aplikasi Anda dapat mengenali teks secara instan, bahkan offline? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika panggilan OCR pertama mencoba mengambil paket bahasa secara langsung, menyebabkan latensi yang tidak perlu. Dalam tutorial ini kami akan memandu langkah‑langkah tepat untuk **setup OCR engine** dengan Aspose.OCR dan juga menunjukkan cara **download OCR data** untuk bahasa tambahan bila diperlukan.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cara mengekstrak teks dari gambar dari URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

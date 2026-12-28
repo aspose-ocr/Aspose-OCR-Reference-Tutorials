@@ -44,10 +44,6 @@ title: Hoe de taal in OCR te wijzigen – Arabische taal stap‑voor‑stap inst
 url: /nl/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de taal in OCR te wijzigen – Complete programmeergids
 
 Hoe de taal in OCR‑engines te wijzigen is een veelvoorkomende hindernis wanneer je met meertalige documenten werkt. In deze tutorial lopen we stap voor stap door hoe je de OCR‑taal instelt op Arabisch, inclusief een uitvoerbaar code‑voorbeeld en uitleg voor elke regel. Als je je ooit hebt afgevraagd *“hoe je OCR* op een ander schrift kunt instellen zonder de pijplijn te breken*, ben je hier op het juiste adres*.
@@ -279,8 +275,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe afbeeldingstekst met taal te OCR'en met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe OCR te extraheren – OCR-configuratie](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

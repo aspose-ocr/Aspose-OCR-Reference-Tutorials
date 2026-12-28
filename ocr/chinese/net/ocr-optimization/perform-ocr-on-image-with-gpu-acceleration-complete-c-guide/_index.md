@@ -21,10 +21,6 @@ title: 使用 GPU 加速进行图像 OCR – 完整 C# 指南
 url: /zh/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 GPU 加速执行图像 OCR – 完整 C# 指南
 
 是否曾经需要 **perform OCR on image**，但 CPU 在处理巨大的 TIFF 文件时捉襟见肘？你并不孤单。在许多真实项目中，处理大型文档会把几秒的时间拉长到几分钟，而这种延迟会影响用户体验和预算。
@@ -196,8 +192,3 @@ namespace GpuOcrDemo
 欢迎自行实验——将 `OcrLanguage.English` 替换为其他语言，尝试不同的图像格式，或将引擎集成到 ASP.NET API 中。只要 **use GPU OCR** 合理使用，想象力就是唯一的限制。
 
 祝编码愉快，愿你的 OCR 任务闪电般快速！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

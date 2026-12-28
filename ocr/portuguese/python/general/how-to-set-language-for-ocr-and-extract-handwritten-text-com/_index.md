@@ -22,10 +22,6 @@ title: Como definir o idioma para OCR e extrair texto manuscrito – Guia comple
 url: /pt/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir o Idioma para OCR e Extrair Texto Manuscrito – Guia Completo
 
 Já se perguntou **como definir o idioma** no seu motor de OCR para que ele realmente entenda os caracteres que você precisa? Talvez você tenha uma foto de uma lista de compras, uma nota de reunião ou um diagrama de aparência esboçada e simplesmente não consiga extrair o texto. A boa notícia? Você não precisa de um doutorado em visão computacional—apenas algumas linhas de Python e as flags corretas.
@@ -218,8 +214,3 @@ Cobremos **como definir o idioma** em um motor de OCR, ativamos a flag de texto 
 Em seguida, experimente diferentes pacotes de idioma, processe em lote uma pasta de imagens ou integre essa lógica a um serviço web que devolva resultados em JSON. Os fundamentos permanecem os mesmos, e a flexibilidade da biblioteca `ocr` permite adaptar a quase qualquer caso de uso.
 
 Tem dúvidas sobre casos limites, desempenho ou como estender o script para outros idiomas? Deixe um comentário ou me chame no GitHub – boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

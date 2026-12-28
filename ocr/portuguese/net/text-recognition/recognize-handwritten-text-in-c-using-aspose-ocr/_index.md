@@ -23,10 +23,6 @@ title: Reconhecer texto manuscrito em C# usando Aspose OCR
 url: /pt/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto manuscrito em C# usando Aspose OCR
 
 Já precisou **reconhecer texto manuscrito** a partir de uma foto de uma lista de compras, mas o resultado parecia um conjunto de caracteres sem sentido? Você não está sozinho — anotações manuscritas são notoriamente bagunçadas, e a maioria das ferramentas OCR genéricas tropeça em laços cursivos.  
@@ -210,8 +206,3 @@ Se estiver curioso sobre como lidar com outros formatos de imagem, confira a doc
 **Resumo:** Com apenas algumas linhas de C# você pode reconhecer de forma confiável **texto manuscrito** a partir de um JPEG ou documento escaneado, transformando rabiscos bagunçados em strings limpas e pesquisáveis. Experimente, ajuste os flags de pré‑processamento e veja suas notas se tornarem instantaneamente pesquisáveis.  
 
 Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

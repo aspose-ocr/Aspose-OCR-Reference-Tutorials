@@ -7,10 +7,6 @@ weight: 22
 url: /id/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik OCR Tingkat Lanjut
 
 ## Perkenalan
@@ -164,12 +160,6 @@ Pelajari cara OCR gambar catatan tulisan tangan di Java dengan fitur pemeriksaan
 ### [Cara mengenali teks dari gambar di Java menggunakan Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Pelajari cara mengenali teks dalam gambar menggunakan Aspose OCR pada aplikasi Java dengan langkah mudah.
 
-
-
-
-
-
-
 ### [Mengenali Gambar Teks menggunakan Aspose OCR GPU untuk Java](./recognize-text-image-using-aspose-ocr-gpu-java/)
 Gunakan Aspose OCR berbasis GPU untuk mengenali teks dalam gambar dengan kecepatan tinggi di Java. Tingkatkan performa OCR proyek Anda.
 ### [Fixed Thread Pool Java – OCR Paralel untuk PNG](./fixed-thread-pool-java-parallel-ocr-for-png/)
@@ -300,10 +290,3 @@ Panduan lengkap untuk mengenali teks dari gambar menggunakan Aspose.OCR di Java.
 ### [Cara Mengaktifkan GPU untuk OCR di Java menggunakan Aspose.OCR](./how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/)
 
 Pelajari cara mengaktifkan GPU untuk OCR di Java dengan Aspose.OCR, meningkatkan kecepatan ekstraksi teks secara signifikan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

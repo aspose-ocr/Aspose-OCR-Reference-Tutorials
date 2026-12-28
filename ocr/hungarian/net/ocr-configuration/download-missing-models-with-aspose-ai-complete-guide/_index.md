@@ -36,10 +36,6 @@ title: Hiányzó modellek letöltése az Aspose AI segítségével – teljes ú
 url: /hu/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiányzó modellek letöltése az Aspose AI-val – teljes útmutató
 
 Ha **hiányzó modelleket** kell letöltenie az Aspose AI-hoz, ez a bemutató pontosan megmutatja, hogyan lehet engedélyezni az automatikus modelllek lekérését és egy post‑processzort csatolni C#-ban. Látni fogja, hogyan tudja az SDK automatikusan letölteni az AI modelleket, beállítani egy helyesírás-ellenőrző processzort, és futtatni azt bármilyen szövegen.
@@ -264,8 +260,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Hogyan OCR-eljük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan számítsuk ki az OCR-t az Aspose.OCR-rel .NET-hez](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

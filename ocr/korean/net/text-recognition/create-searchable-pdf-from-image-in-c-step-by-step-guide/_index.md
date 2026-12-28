@@ -22,10 +22,6 @@ title: C#에서 이미지로 검색 가능한 PDF 만들기 – 단계별 가이
 url: /ko/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 검색 가능한 PDF 만들기 (C#) – 완전 가이드
 
 스캔한 청구서에서 **검색 가능한 PDF**를 만들고 싶었지만 모든 내용을 직접 입력하고 싶지는 않으셨나요? 여러분만 그런 것이 아닙니다. 많은 사무 환경에서 비트맵 스캔을 실제로 검색할 수 있는 PDF로 변환하는 것이 일상적인 고충입니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose의 OCR 및 PDF 라이브러리만 있으면 전체 과정을 자동화할 수 있습니다—수동 복사‑붙여넣기 없이 말이죠.
@@ -275,8 +271,3 @@ pdfDocument.Encrypt("ownerPwd", "userPwd", EncryptionAlgorithms.AES256);
 다음 단계가 준비되셨나요? 코드를 확장해 영수증 폴더를 일괄 처리하거나, 웹 API에 통합해 실시간으로 검색 가능한 PDF를 반환하도록 해보세요. 다양한 폰트를 실험하거나 메타데이터를 추가하고, 감사 추적을 위해 OCR 신뢰도 점수를 PDF 주석으로 삽입하는 것도 좋은 아이디어입니다.
 
 이 가이드가 도움이 되었다면 별점을 주시고, 팀원과 공유하거나 직접 적용해 본 팁을 댓글로 남겨 주세요. 즐거운 코딩 되시고, 여러분의 PDF가 언제나 검색 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

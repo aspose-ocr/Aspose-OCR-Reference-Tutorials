@@ -31,10 +31,6 @@ title: Punteggi di fiducia OCR in C# – Guida completa
 url: /it/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Punteggi di confidenza OCR in C# – Guida completa
 
 Ti sei mai chiesto come ottenere **OCR confidence scores** quando devi *estrarre testo dall'immagine*? Forse stai cercando di **leggere immagini di ricevute** per tenere traccia delle spese e vuoi sapere quali caratteri il motore trova incerti. La buona notizia? Con Aspose.OCR puoi recuperare percentuali di confidenza, riquadri di delimitazione e testo semplice da un JPG in poche righe di C#.
@@ -259,8 +255,3 @@ Buon coding, e che i tuoi punteggi di confidenza rimangano sempre alti!
 - [Estrai testo immagine C# con selezione lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Come ottenere le scelte di carattere OCR per i caratteri riconosciuti in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Come usare Aspose OCR per risultato JSON in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

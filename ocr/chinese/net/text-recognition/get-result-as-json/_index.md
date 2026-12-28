@@ -8,10 +8,6 @@ url: /zh/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OCR 图像识别中获取 JSON 结果
 
 ## 介绍
@@ -125,10 +121,3 @@ A: 可以，购买链接在 [here](https://purchase.aspose.com/buy)。
 **作者：** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

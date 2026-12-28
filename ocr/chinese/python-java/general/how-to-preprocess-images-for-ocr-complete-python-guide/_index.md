@@ -50,10 +50,6 @@ title: 如何为 OCR 预处理图像——完整 Python 指南
 url: /zh/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何为 OCR 预处理图像 – 完整 Python 指南
 
 有没有想过 **how to preprocess images for OCR**，让文本清晰可辨？你并非唯一。扫描文档——尤其是嘈杂的德文页面——对任何 OCR 引擎来说都是噩梦。好消息是？只需几个聪明的预处理步骤，就能把模糊、斑点的扫描件变成干净、机器可读的图像。
@@ -225,8 +221,3 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 - [使用 Aspose.OCR 进行语言选择的 C# 提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [如何 OCR 图像 – 在 OCR 图像识别中对图像执行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

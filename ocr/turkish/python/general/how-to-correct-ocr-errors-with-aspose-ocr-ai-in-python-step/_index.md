@@ -23,10 +23,6 @@ title: Aspose OCR AI ile Python’da OCR Hatalarını Düzeltme – Adım Adım 
 url: /tr/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI ile Python'da OCR Hatalarını Nasıl Düzeltirsiniz
 
 Saatlerce elle düzenleme yapmadan **OCR çıktısını nasıl düzelteceğinizi** merak ettiniz mi? Tek başınıza değilsiniz. Benim deneyimime göre, çoğu geliştirici aynı engelle karşılaşıyor: OCR motoru typo dolu metinler üretiyor ve sonraki mantık duraklıyor.  
@@ -249,8 +245,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

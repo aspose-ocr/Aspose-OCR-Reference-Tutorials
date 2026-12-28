@@ -56,10 +56,6 @@ title: Vytvořte prohledávatelný PDF pomocí Aspose OCR Java – kompletní pr
 url: /cs/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF pomocí Aspose OCR Java – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného účtenky, ale nevedeli ste, kde začít? Nejste v tom sami. Přeměna statického obrázku na PDF, které můžete skutečně prohledávat, je revoluční dovednost pro každého, kdo pracuje s fakturami, smlouvami nebo jakýmkoli papírovým workflow.
@@ -221,8 +217,3 @@ Máte otázky ohledně **jak používat OCR** v jiném kontextu, nebo potřebuje
 - [Rozpoznání textu PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
 - [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

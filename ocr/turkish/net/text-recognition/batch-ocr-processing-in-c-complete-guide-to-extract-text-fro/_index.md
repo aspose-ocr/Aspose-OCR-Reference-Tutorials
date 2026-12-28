@@ -52,10 +52,6 @@ title: C#'ta Toplu OCR İşleme – Görsellerden Metin Çıkarma İçin Tam Reh
 url: /tr/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Toplu OCR İşleme – Görsellerden Metin Çıkarma Tam Kılavuzu
 
 Her bir resim için ayrı bir döngü yazmadan **toplu OCR işleme**yi C#’ta nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Onlarca—hatta yüzlerce—taralı fiş, fatura ya da el yazısı notunuz olduğunda, her dosyayı manuel olarak OCR motoruna beslemek kısa sürede bir kabusa dönüşür.  
@@ -264,17 +260,10 @@ Bu konular, burada ele aldığımız temel kavramlar üzerine inşa edildiği i�
 
 **Kodlamanın tadını çıkarın!** Bir sorunla karşılaşırsanız ya da geliştirme önerileriniz varsa, aşağıya yorum bırakın. Konuşmayı sürdürelim ve OCR otomasyonunu daha da sorunsuz hâle getirelim.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

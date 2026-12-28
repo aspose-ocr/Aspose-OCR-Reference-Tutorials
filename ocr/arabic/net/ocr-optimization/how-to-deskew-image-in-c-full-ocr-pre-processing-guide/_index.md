@@ -23,10 +23,6 @@ title: كيفية تصحيح انحراف الصورة في C# – دليل كا
 url: /ar/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة في C# – دليل كامل لمعالجة ما قبل OCR
 
 هل تساءلت يوماً **كيف تصحّح إمالة الصورة** التي تبدو كأنها مأخوذة من كاميرا مهتزة؟ ربما حاولت إدخال مسح مائل إلى محرك OCR فحصلت على ناتج مشوّش. هذه مشكلة شائعة—خاصة عندما تكون الصورة الأصلية مائلة *ومليئة* بالضوضاء.  
@@ -228,8 +224,3 @@ class Program
 غطينا حلًا كاملًا بلغة C# يوضح **كيفية تصحيح إمالة الصورة**، **إزالة الضوضاء من الصورة**، **تحميل الصورة من الملف**، وأخيرًا **استخراج النص من الصورة** باستخدام Aspose.OCR. الكود مستقل، يحتوي على تعليقات، ويشرح “السبب” وراء كل عملية—مما يجعله صديقًا لمحركات البحث ومفيدًا للمساعدين الذكائيين.
 
 جرّبه، عدّل الفلاتر، ودع محرك OCR يقوم بالعمل الشاق. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

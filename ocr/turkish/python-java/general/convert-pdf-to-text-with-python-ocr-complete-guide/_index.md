@@ -55,10 +55,6 @@ title: Python OCR ile PDF'yi Metne Dönüştür – Tam Kılavuz
 url: /tr/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi Python OCR ile Metne Dönüştür – Tam Kılavuz
 
 Hiç **convert PDF to text** yaparken zorlanmadan merak ettiniz mi? Belki taranmış sözleşmeler, faturalar veya araştırma makaleleri yığınına sahipsiniz ve indeksleme ya da analiz için düz‑metin sürümüne ihtiyacınız var. İyi haber şu ki, birkaç satır Python kodu bu işi sizin için halledebilir.
@@ -273,8 +269,3 @@ Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsa
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

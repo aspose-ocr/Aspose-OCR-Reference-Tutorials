@@ -34,10 +34,6 @@ title: Как выполнить OCR на изображении с помощь
 url: /ru/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR на изображении с Aspose OCR и повышать точность
 
 Если вам нужно **выполнять OCR на изображении** файлы в Python, это руководство покажет вам полный, готовый к продакшн рабочий процесс. Вы увидите, как настроить модель OCR, извлечь текст из изображений счетов и улучшить точность OCR с помощью AI‑постпроцессора Aspose.
@@ -240,8 +236,3 @@ python process_invoice.py
 - [Как выполнять OCR на счетах — извлечение текста из изображения с Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Извлечение текста из изображения с Aspose OCR — пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Преобразование изображения в текст: извлечение текста из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

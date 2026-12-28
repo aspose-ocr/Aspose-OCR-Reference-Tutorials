@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Yapılır – Adım Adım Rehber
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Tam Programlama Öğreticisi
 
 Telefonunuzla yeni çektiğiniz bir fotoğraftan **OCR nasıl yapılır** diye hiç merak ettiniz mi? Belki bir navigasyon uygulaması için JPEG'den sokak işareti metnini çekmeniz gerekiyor, ya da taranmış sözleşmelerden oluşan bir yığın var ve bunları aranabilir metne dönüştürmek istiyorsunuz. Kısacası, *görüntüden metin çıkarma* işlemini buluta göndermeden yapmak istiyorsunuz.
@@ -248,8 +244,3 @@ Bu rehberde Aspose.OCR kullanarak **C#'ta OCR nasıl yapılır** konusunu, NuGet
 Dil ayarlarını istediğiniz gibi değiştirin, klasörleri toplu işleyin veya çıktıyı bir web API'ye bağlayın. OCR bir yapı taşıdır; gerçek güç, onu daha büyük iş akışlarına dokunduğunuzda ortaya çıkar.
 
 Kodlamaktan keyif alın, ve görüntüleriniz her zaman kristal‑net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

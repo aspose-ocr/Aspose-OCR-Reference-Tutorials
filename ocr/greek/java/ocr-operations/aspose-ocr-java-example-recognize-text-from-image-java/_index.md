@@ -31,10 +31,6 @@ title: 'Παράδειγμα Aspose OCR Java: Αναγνώριση κειμέν�
 url: /el/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example: recognize text from image java
 
 Έχετε αναρωτηθεί ποτέ πώς να εξάγετε καθαρό, διορθωμένο κείμενο από μια θορυβώδη εικόνα χρησιμοποιώντας Java; **aspose ocr java example** είναι η συντόμευση που ψάχνατε. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από ένα πλήρως λειτουργικό απόσπασμα κώδικα που όχι μόνο διαβάζει την εικόνα αλλά εφαρμόζει διόρθωση ορθογραφίας για κείμενο στα Αγγλικά.
@@ -186,8 +182,3 @@ The quick brown fox jumps over the lazy dog.
 - [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Οδηγός Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Λειτουργία Ανίχνευσης Περιοχών](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

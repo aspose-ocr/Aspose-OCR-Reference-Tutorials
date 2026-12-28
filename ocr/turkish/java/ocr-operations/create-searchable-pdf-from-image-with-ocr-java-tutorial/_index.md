@@ -25,10 +25,6 @@ title: Görüntüden OCR ile Aranabilir PDF Oluşturma – Java Öğreticisi
 url: /tr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Aranabilir PDF Oluşturma – Java Öğreticisi
 
 Hiç taranmış bir fotoğraftan **aranabilir PDF** oluşturmanız gerekti, ancak nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—bir JPEG'i gerçekten içinde arama yapabileceğiniz bir PDF'e dönüştürmeye çalışan birçok geliştirici bu engelle karşılaşıyor.  
@@ -193,8 +189,3 @@ Artık kendi uygulamalarınızda **görüntüyü PDF'e dönüştürme**, **gör�
 Kenar durumları, lisanslama veya performans ayarlarıyla ilgili sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar! 
 
 ![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

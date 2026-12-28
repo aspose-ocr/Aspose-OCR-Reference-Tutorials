@@ -24,10 +24,6 @@ title: Hogyan használjunk OCR-t Java-ban – Szöveg gyors felismerése képbő
 url: /hu/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t Java-ban – Szöveg felismerése képről gyorsan
 
 Valaha is elgondolkodtál **hogyan használjunk OCR-t**, hogy szöveget nyerjünk ki egy nyugta fényképéből? Lehet, hogy már próbáltál néhány online eszközt, csak hogy összekuszálódott karakterekkel vagy olyan formátummal állsz szemben, amit nem tudsz feldolgozni. A jó hír, hogy néhány Java sorral **szöveget felismerhetsz képfájlokból**, **szöveget nyerhetsz ki PNG** nyugtákból, és még **nyugtát konvertálhatsz JSON-re** a további feldolgozáshoz.  
@@ -241,8 +237,3 @@ Igen – használhatod a `ocrInput.add(imagePath, new Rectangle(x, y, width, hei
 A következő lépésben érdemes lehet fejlettebb forgatókönyveket felfedezni: a JSON-t Apache Kafka-ba küldeni valós‑idő feldolgozáshoz, regex mintákat alkalmazni a tételösszegek kinyeréséhez, vagy egy felhőalapú OCR szolgáltatással integrálni a skálázhatóság érdekében. Akármit is választasz, a most megtanult alapok változatlanok maradnak.
 
 Van kérdésed, vagy elakadtál valahol a kipróbálás során? Hagyj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást, és élvezd, ahogy a rendezetlen nyugta képeket tiszta, kereshető adatokra változtatod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Nhận dạng văn bản từ hình ảnh – Hướng dẫn OCR Python t
 url: /vi/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn Python OCR toàn diện
 
 Bạn đã bao giờ cần **recognize text from image** nhưng không chắc bắt đầu từ đâu chưa? Có thể bạn có một mẫu quét, một biên lai, hoặc một ảnh chụp màn hình và chỉ muốn lấy các từ bên trong một hộp cụ thể. Tin tốt là chỉ với vài dòng Python, bạn có thể **load image for OCR**, tập trung vào một vùng duy nhất và trích xuất chính xác văn bản bạn cần—không cần sao chép thủ công.
@@ -200,8 +196,3 @@ Tiếp theo, bạn có thể khám phá:
 - Chuyển sang dịch vụ OCR dựa trên đám mây (Google Vision, Azure Computer Vision) khi bạn cần độ tin cậy cao hơn ở quy mô lớn.
 
 Hãy thử nghiệm, điều chỉnh tọa độ hình chữ nhật để phù hợp với mẫu của bạn, và xem tự động hoá diễn ra. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

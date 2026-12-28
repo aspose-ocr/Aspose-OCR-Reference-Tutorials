@@ -24,10 +24,6 @@ title: Cara Menjalankan OCR pada Faktur – Mengekstrak Teks dari Gambar dengan 
 url: /id/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR pada Faktur – Mengekstrak Teks dari Gambar dengan Python
 
 Pernah bertanya-tanya **bagaimana menjalankan OCR** pada faktur yang dipindai dan mendapatkan teks yang bersih serta dapat dicari? Anda tidak sendirian. Banyak pengembang menemui kendala ketika output OCR mentah dipenuhi dengan kesalahan ejaan, pemisahan baris yang rusak, dan tanda baca yang hilang. Dalam tutorial ini kami akan membahas solusi full‑stack yang tidak hanya **mengekstrak teks dari gambar** tetapi juga **meningkatkan akurasi OCR** dengan post‑processing menggunakan model AI Aspose.
@@ -302,8 +298,3 @@ Kami telah membahas **cara menjalankan OCR** pada faktur, mulai dari memuat gamb
 Cobalah dengan beberapa tata letak faktur yang berbeda—mungkin tanda terima tulisan tangan atau kontrak yang dipindai. Pipeline yang sama dapat beradaptasi dengan sedikit penyesuaian, membuktikan bahwa kombinasi OCR + AI yang terstruktur dengan baik adalah alat serbaguna untuk proyek otomasi dokumen apa pun.
 
 Jika Anda menemukan panduan ini berguna, pertimbangkan untuk membagikannya dengan rekan tim atau memberi bintang pada repositori yang menyimpan paket Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

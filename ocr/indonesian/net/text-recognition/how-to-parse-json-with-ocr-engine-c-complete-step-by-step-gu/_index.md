@@ -25,10 +25,6 @@ title: Cara Mengurai JSON dengan Mesin OCR C# – Panduan Lengkap Langkah demi L
 url: /id/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengurai JSON dengan OCR Engine C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **bagaimana cara mengurai json** yang keluar langsung dari mesin OCR? Anda tidak sendirian. Kebanyakan pengembang mengalami masalah yang sama—mendapatkan JSON mentah, lalu mencari cara terbaik untuk mengekstrak bagian berguna seperti skor kepercayaan atau teks sebenarnya. Dalam panduan ini kami akan menjelaskan cara memuat gambar untuk OCR, menjalankan pengenalan OCR, dan akhirnya **bagaimana cara mengurai json** secara bersih dan mudah dipelihara.
@@ -274,8 +270,3 @@ J: Ya. Ganti `engine.Recognize()` dengan `await engine.RecognizeAsync()` dan uba
 J: Setelah `result.Text` diperoleh, panggil `File.WriteAllText(@"output.json", result.Text);`. Anda kemudian dapat memuatnya kembali dengan `JObject.Parse(File.ReadAllText(...))`.
 
 ## Selanjutnya
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

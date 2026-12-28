@@ -26,10 +26,6 @@ title: Comment exécuter l’OCR sur des images – Guide étape par étape
 url: /fr/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exécuter l'OCR – Tutoriel complet pour une extraction de texte précise
 
 Vous vous êtes déjà demandé **comment exécuter l'OCR** sur une capture d’écran truffée de fautes ? Vous n’êtes pas seul. Dans de nombreux projets, les développeurs doivent extraire du texte propre et interrogeable à partir de documents numérisés, de reçus ou même de mèmes, et le résultat brut peut être désordonné. Bonne nouvelle : avec quelques lignes de Python, vous pouvez charger une image, lancer le moteur OCR, puis améliorer les résultats grâce à un post‑processeur enrichi par l’IA.  
@@ -204,8 +200,3 @@ Prêt pour le prochain défi ? Essayez d’intégrer **extraction de texte dep
 Bon codage ! 🚀
 
 ![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

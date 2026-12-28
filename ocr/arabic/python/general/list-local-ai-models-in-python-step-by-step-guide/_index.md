@@ -37,10 +37,6 @@ title: قائمة نماذج الذكاء الاصطناعي المحلية في
 url: /ar/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قائمة نماذج الذكاء الاصطناعي المحلية في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **قائمة نماذج الذكاء الاصطناعي المحلية** على جهاز التطوير، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك. ستتعرف على كيفية التحقق من أن نموذج الذكاء الاصطناعي قد تم تهيئته، تشغيل تحميل تلقائي عندما يكون النموذج مفقودًا، وأخيرًا عرض الدليل الذي يخزن النماذج.
@@ -253,8 +249,3 @@ Model directory: /home/user/.ai/models
 - [قائمة نماذج التعلم الآلي باستخدام بايثون – دليل سريع](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

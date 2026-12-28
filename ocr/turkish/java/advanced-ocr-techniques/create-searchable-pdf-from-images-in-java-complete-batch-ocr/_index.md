@@ -31,10 +31,6 @@ title: Java'da Görüntülerden Aranabilir PDF Oluşturma – Tam Batch OCR Rehb
 url: /tr/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden Aranabilir PDF Oluşturma – Tam Batch OCR Kılavuzu
 
 Hiç **aranabilir PDF** dosyalarını taranmış bir resim yığını üzerinden oluşturmanız gerekti mi? Tek başınıza değilsiniz—şirketler kağıt arşivlerini sürekli olarak aranabilir PDF'lere dönüştürerek verilerinin anında bulunabilir olmasını sağlıyor.  
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgil
 - [PDF Metin Tanıma – Aspose.OCR için Java OCR İşlemleri](/ocr/spanish/java/ocr-operations/)
 - [PDF Belgelerinde OCR Tanıma – Aspose.OCR için Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

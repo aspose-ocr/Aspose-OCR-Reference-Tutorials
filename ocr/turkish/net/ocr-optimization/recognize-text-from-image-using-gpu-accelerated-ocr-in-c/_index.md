@@ -23,10 +23,6 @@ title: C#'ta GPU hızlandırmalı OCR ile görüntüden metin tanıma
 url: /tr/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑hızlandırmalı OCR ile C#'ta görüntüden metin tanıma
 
 Hiç **görüntüden metin tanıma** yapmak istediniz ama CPU yüksek çözünürlüklü bir tarama ile boğuluyordu mu? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—örneğin fatura dijitalleştirme ya da eski gazetelerin arşivlenmesi—tek bir TIFF dosyası dakikalarca süren bir tıkanıklığa neden olabilir. İyi haber? Aspose.OCR bir anahtarı çevirmenize ve ağır işi GPU'nuza devretmenize olanak tanır; yavaş bir işlemi neredeyse anlık bir hâle getirir.
@@ -223,8 +219,3 @@ Sonraki adımlar? Bu kodu bir PDF oluşturucu ile zincirleyerek aranabilir PDF'l
 Keyifli kodlamalar ve OCR işlemlerinizin ışık hızında çalışması dileğiyle!
 
 ![görüntüden metin tanıma örneği](https://example.com/ocr-demo.png "GPU‑hızlandırmalı OCR ile görüntüden metin tanıma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Извлечение текста из рукописного изобр�
 url: /ru/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из рукописного изображения с помощью Python OCR – Пошаговое руководство
 
 Когда‑нибудь задавались вопросом **как распознавать рукописный текст** на фотографии, сделанной на вашем телефоне? Вы не одиноки. Во многих проектах — будь то оцифровка конспектов лекций или извлечение данных из подписанных форм — вам нужно **извлекать текст из рукописного изображения** быстро и без проблем.  
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - [Извлечение текста из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Как использовать OCR — распознавание изображения без определения текстовой области](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

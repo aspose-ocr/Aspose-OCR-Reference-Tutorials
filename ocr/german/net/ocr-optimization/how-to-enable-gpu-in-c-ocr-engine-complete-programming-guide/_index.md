@@ -32,10 +32,6 @@ title: Wie man die GPU im C#‑OCR‑Engine aktiviert – vollständiger Program
 url: /de/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man GPU in C# OCR Engine aktiviert – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **wie man GPU** aktiviert, wenn Sie eine OCR‑Last in C# ausführen? Sie sind nicht allein – Entwickler stoßen ständig an die Grenze langsamer CPU‑nur‑Verarbeitung, besonders bei hochauflösenden Scans.  
@@ -218,7 +214,6 @@ Wenn Sie auf Probleme stoßen oder Ideen zur Verbesserung haben, hinterlassen Si
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -226,8 +221,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung ausführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Wie man Aspose verwendet, um Bild aus Stream in OCR‑Bild­erkennung zu erkennen](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Wie man Schwellenwert in OCR‑Bild­erkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

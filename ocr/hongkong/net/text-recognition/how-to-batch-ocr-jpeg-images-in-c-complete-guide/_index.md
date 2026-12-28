@@ -21,10 +21,6 @@ title: 如何在 C# 中批量 OCR JPEG 圖像 – 完整指南
 url: /zh-hant/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR JPEG 圖像 – 完整指南
 
 有沒有想過 **如何批量 OCR** 一個充滿圖片的資料夾，而不必為每個檔案寫一個單獨的程式？在本指南中，我們將示範如何使用 Aspose.OCR **批量 OCR** JPEG 檔案，讓您只需幾行程式碼即可 **從 jpg 提取文字** 並 **將 jpg 轉換為 txt**。  
@@ -252,8 +248,3 @@ class Program
 * 探索 Aspose 的 PDF 轉換功能，直接從 OCR 結果產生可搜尋的 PDF。  
 
 盡情實驗吧——更換語言、關閉 GPU，或將文字導入資料庫。核心模式保持不變，現在您已擁有堅實的基礎可供構建。祝程式開發順利，願您的 OCR 流程始終快速且精確！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

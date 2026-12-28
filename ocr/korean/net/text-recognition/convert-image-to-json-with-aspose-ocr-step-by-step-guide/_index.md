@@ -21,10 +21,6 @@ title: Aspose OCR을 사용하여 이미지를 JSON으로 변환하기 – 단�
 url: /ko/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 → JSON 변환 – 단계별 가이드
 
 다운스트림 API를 위해 **convert image to json**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 데이터 파이프라인 시나리오에서 먼저 **read text from jpg** 파일에서 텍스트를 읽고, 그 원시 텍스트를 구조화된 형식으로 변환한 다음 JSON으로 전달해야 합니다.  
@@ -175,8 +171,3 @@ Aspose가 이 모든 작업을 내부적으로 처리하므로 직접 이미지 
 한 번 실행해 보세요—`form.jpg`를 스캔한 청구서, 영수증, 혹은 손글씨 메모로 교체해 보세요. JSON 출력 결과를 보면 올바른 라이브러리가 무거운 작업을 수행할 때 OCR이 얼마나 간편한지 체감할 수 있을 것입니다.
 
 질문이나 특수 상황, 다음 튜토리얼 아이디어가 있나요? 아래에 댓글을 남기거나 트위터로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

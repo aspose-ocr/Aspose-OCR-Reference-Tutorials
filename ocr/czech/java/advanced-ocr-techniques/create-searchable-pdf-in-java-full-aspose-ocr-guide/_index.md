@@ -61,10 +61,6 @@ title: Vytvořte prohledávatelný PDF v Javě – Kompletní průvodce Aspose O
 url: /cs/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v Javě – Kompletní průvodce Aspose OCR
 
 Už jste se někdy zamýšleli, jak **vytvořit prohledávatelné PDF** soubory přímo v Javě bez manipulace s desítkami nástrojů příkazové řádky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést naskenovaná PDF na dokumenty s textovým vyhledáváním, zejména když zdrojová PDF mají několik stránek.
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
 - [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [OCR rozpoznání PDF dokumentů v Aspose.OCR pro Java (španělsky)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как улучшить точность OCR в C# – полное р�
 url: /ru/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить точность OCR в C# – Полное руководство
 
 Когда‑нибудь задавались вопросом **как улучшить OCR**, когда нужный вам текст выглядит размытым, наклонённым или просто шумным? Вы не одиноки. В реальных проектах дрожащая фотография чека или отсканированный контракт часто дают искажённые символы, если не выполнить несколько дополнительных шагов.  
@@ -185,8 +181,3 @@ ocrEngine.Options.Preprocessing.Filters.Add(new BrightnessAdjustmentFilter(20));
 Отсюда вы можете изучать более продвинутые темы, такие как пользовательские словари, пакетная обработка или интеграция OCR‑конвейера в облачную функцию. Не бойтесь экспериментировать — попробуйте другую комбинацию фильтров или замените Aspose на другую библиотеку, чтобы увидеть различия в результатах.
 
 **Счастливого кодинга, и пусть ваш OCR всегда читает чисто!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

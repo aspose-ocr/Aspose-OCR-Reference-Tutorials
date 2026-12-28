@@ -66,8 +66,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: Java OCRで画像のコントラストを上げる ― 完全プログラミングガイド
 url: /ja/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCRで画像コントラストを上げる – 完全プログラミングガイド
 
@@ -333,8 +329,3 @@ A: コントラストを過度に上げると、特に密集した文字列で�
 
 **Q: How does denoising differ from sharpening?**  
 A: デノイズはランダムなピクセルスパイクを平滑化し、シャープ化はエッジを強調します。この順序（デノ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

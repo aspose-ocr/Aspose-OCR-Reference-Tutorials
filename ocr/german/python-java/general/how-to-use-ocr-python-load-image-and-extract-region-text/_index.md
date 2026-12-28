@@ -43,10 +43,6 @@ title: 'Wie man OCR mit Python nutzt: Bild laden und Text aus einem Bereich extr
 url: /de/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in Python verwendet: Bild laden und Text eines Bereichs extrahieren
 
 **Wie man OCR in Python verwendet** ist einfacher, als man denkt. Hast du schon einmal eine gescannte Rechnung angesehen und dich gefragt, wie man nur die Rechnungsnummer herausziehen kann, ohne die ganze Seite zu parsen? Du bist nicht allein – viele Entwickler stoßen beim ersten Experimentieren mit optischer Zeichenerkennung auf dieses Problem. In diesem Leitfaden gehen wir Schritt für Schritt durch das Laden eines Bildes für OCR, das Definieren eines Rechtecks, das Erkennen von Text in diesem Bereich und schließlich das Extrahieren des Bereichstextes. Am Ende hast du ein sofort ausführbares Skript, das jedes gewünschte Textstück isoliert.
@@ -237,8 +233,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Text aus Bild extrahieren, indem Rechtecke in OCR vorbereitet werden](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

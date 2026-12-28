@@ -53,10 +53,6 @@ url: /ar/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين ترخيص OCR والتحقق منه في Java
 
 ## مقدمة
@@ -208,10 +204,3 @@ try (InputStream licStream = getClass().getResourceAsStream("/Aspose.OCR.lic")) 
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/java/ocr-basics/)
 - [التعرف على نص الصورة باستخدام Aspose OCR دليل OCR كامل Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR for Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

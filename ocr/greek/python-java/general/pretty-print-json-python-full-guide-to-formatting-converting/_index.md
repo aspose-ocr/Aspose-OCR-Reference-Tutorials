@@ -28,10 +28,6 @@ title: Ωραία Εκτύπωση JSON με Python – Πλήρης Οδηγό�
 url: /el/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Όμορφη Εκτύπωση JSON Python – Πλήρης Οδηγός για Μορφοποίηση & Μετατροπή
 
 Έχετε χρειαστεί ποτέ να **pretty print JSON Python** και αναρωτηθήκατε γιατί το αποτέλεσμα φαίνεται πάντα σαν μία ενιαία, αδιάβαστη γραμμή; Δεν είστε μόνοι. Σε πολλά έργα η ακατέργαστη συμβολοσειρά JSON είναι ένα μπερδεμένο σύνολο, κάνοντας τον εντοπισμό σφαλμάτων να μοιάζει με αναζήτηση βελόνας σε άχυρο.  
@@ -303,8 +299,3 @@ python pretty_json_demo.py
 - [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Πώς να χρησιμοποιήσετε το Aspose OCR για λήψη αποτελεσμάτων JSON στην αναγνώριση εικόνων](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Πώς να χρησιμοποιήσετε το Aspose OCR για JSON‑αποτελέσματα στην αναγνώριση εικόνων](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

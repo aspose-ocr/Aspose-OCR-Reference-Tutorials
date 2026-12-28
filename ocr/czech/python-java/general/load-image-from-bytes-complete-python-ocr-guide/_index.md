@@ -22,10 +22,6 @@ title: Načtení obrázku z bajtů – Kompletní průvodce OCR v Pythonu
 url: /cs/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení obrázku z bajtů – Kompletní průvodce OCR v Pythonu
 
 Už jste někdy potřebovali **load image from bytes** v Pythonu, ale nebyli jste si jisti, jak z něj získat text? Nejste v tom sami. V mnoha reálných projektech dostáváte obrázky jako surové bajtové proudy – například odpovědi API, fronty zpráv nebo blob v databázi – a dalším krokem je obvykle **extract text from image**.  
@@ -210,8 +206,3 @@ Klidně upravte kód, přidejte logování nebo jej integrujte do Flask API – 
 --- 
 
 *Šťastné kódování a ať se vaše bajty vždy promění v čitelný text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

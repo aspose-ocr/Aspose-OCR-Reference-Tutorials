@@ -20,10 +20,6 @@ title: オフラインで中国語テキストを認識 – 完全なC# OCRチ�
 url: /ja/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オフラインで中国語テキストを認識 – 完全な C# OCR チュートリアル
 
 スキャンした PNG から **中国語テキストを認識** したいが、アプリがインターネットに接続できないマシンで動作する必要がありますか？ あなたは一人ではありません。多くのエンタープライズシナリオ—たとえばエアギャップされたサーバーやフィールドデバイス—では、クラウドサービスに依存することは選択肢になりません。
@@ -200,8 +196,3 @@ class OfflineExample
 ![recognize chinese text example](/images/recognize-chinese-text.png "コンソールに表示された中国語テキスト認識結果のスクリーンショット")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

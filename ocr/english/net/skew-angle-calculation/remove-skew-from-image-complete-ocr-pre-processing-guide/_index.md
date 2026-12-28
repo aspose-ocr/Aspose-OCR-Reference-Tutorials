@@ -22,10 +22,6 @@ title: Remove Skew from Image – Complete OCR Pre‑processing Guide
 url: /net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Skew from Image – Complete OCR Pre‑processing Guide
 
 Ever needed to **remove skew from image** before feeding it to an OCR engine? You’re not the only one—scanned documents, photos of receipts, or screenshots often arrive tilted, and that little angle can sabotage text recognition.  
@@ -239,8 +235,3 @@ We’ve shown how to **remove skew from image**, **reduce noise in image**, and 
 Ready for the next step? Try adding a `BinarizeFilter` to force black‑and‑white output, or experiment with different `ContrastBoostFilter` levels to see how they affect recognition accuracy. The more you play with the pipeline, the better you’ll understand how each filter contributes to a clean OCR result.
 
 Happy coding, and may your images always stay straight!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

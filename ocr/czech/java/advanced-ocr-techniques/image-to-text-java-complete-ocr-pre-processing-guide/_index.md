@@ -25,10 +25,6 @@ title: Obrázek na text v Javě – Kompletní průvodce předzpracováním OCR
 url: /cs/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – Kompletní průvodce předzpracováním OCR
 
 Už jste někdy potřebovali převést roztřesený, šumivý sken na čistý, prohledávatelný text pomocí **image to text java**? Nejste jediní—vývojáři neustále bojují se zkosenými fotografiemi, šmouhami a nízkokontrastními výtisky, které sabotují výsledky OCR. Dobrá zpráva? S několika řádky kódu Aspose OCR Java můžete dramaticky **zlepšit přesnost OCR**, i u nejnáročnějších obrázků.
@@ -191,8 +187,3 @@ Prošli jsme kompletním **image to text java** pipeline pomocí Aspose OCR Java
 Co dál? Zkuste integrovat extrahovaný text do vyhledávacího indexu, předat jej sumarizátoru jazykového modelu, nebo experimentovat s dalšími filtry předzpracování, jako je zvýšení kontrastu. Možnosti jsou nekonečné a s touto základnou vám bude rozšíření hračkou.
 
 Šťastné kódování a ať je vaše OCR vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

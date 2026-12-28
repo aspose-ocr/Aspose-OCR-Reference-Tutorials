@@ -25,10 +25,6 @@ title: εικόνα απόδειξης σε κείμενο – Κυριλλικ�
 url: /el/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εικόνα απόδειξης σε κείμενο – Cyrillic OCR with Aspose
 
 Κάποτε χρειάστηκε να μετατρέψετε μια **receipt image to text** αλλά όλα τα γράμματα είναι Κυριλλικά; Δεν είστε ο μόνος που το σκέφτεται. Σε πολλές εφαρμογές λιανικής ή λογιστικής, οι αποδείξεις εμφανίζονται στα ρωσικά, βουλγαρικά ή σερβικά αλφάβητα, και εσείς θέλετε ένα καθαρό, αναζητήσιμο κείμενο.  
@@ -218,8 +214,3 @@ class CyrillicDemo
 Τώρα έχετε μια σταθερή, end‑to‑end λύση για τη μετατροπή μιας **receipt image to text**—συγκεκριμένα για Κυριλλικά σενάρια—χρησιμοποιώντας το Aspose OCR. Καλύψαμε πώς να **δημιουργήσετε OCR engine**, **φορτώσετε εικόνα για OCR**, **εξάγετε Κυριλλικό κείμενο**, και **αναγνωρίσετε Κυριλλικούς χαρακτήρες** σε λίγες μόνο γραμμές C#.  
 
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε την επεξεργασία φακέλου αποδείξεων, πειραματιστείτε με το `ImagePreprocessor` για βελτιωμένη ακρίβεια, ή συνδυάστε το αποτέλεσμα OCR με μια βάση δεδομένων για αυτοματοποιημένη λογιστική. Αν χρειαστεί να υποστηρίξετε άλλα αλφάβητα, απλώς αντικαταστήστε `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

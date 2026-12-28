@@ -20,10 +20,6 @@ title: 画像からテーブルを抽出 – 完全な Aspose OCR Java ガイド
 url: /ja/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテーブルを抽出 – 完全な Aspose OCR Java ガイド
 
 画像からテーブルを抽出する必要があったのに、うまくいかなかったことはありませんか？スキャンしたレシートや撮影した請求書があり、表形式のデータが PNG に埋もれているかもしれません。このチュートリアルでは、*load image for OCR* の方法、画像を構造化された行に変換する方法、そして **convert image table text** を Java で扱える形に変換する方法を正確に示します。  
@@ -241,8 +237,3 @@ public class TableExtractor {
 ![画像からテーブルを抽出する例](https://example.com/assets/extract-tables-from-image.png "画像からテーブルを抽出 – サンプル出力")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

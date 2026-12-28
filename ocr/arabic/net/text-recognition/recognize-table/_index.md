@@ -52,12 +52,6 @@ url: /ar/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على الجدول في التعرف الضوئي على الأحرف (OCR) من الصور
 
 ## مقدمة
@@ -204,10 +198,3 @@ Console.WriteLine(result.RecognitionText);
 - [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [كيفية استخراج النص من صورة عن طريق إعداد المستطيلات في OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [كيفية تنفيذ OCR على صورة – إجراء OCR على صورة في التعرف الضوئي على الأحرف من الصور](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

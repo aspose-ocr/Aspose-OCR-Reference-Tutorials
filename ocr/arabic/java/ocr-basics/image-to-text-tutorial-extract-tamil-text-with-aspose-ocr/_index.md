@@ -52,10 +52,6 @@ title: استخراج النص التاميل – دليل تحويل الصور
 url: /ar/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص التاميلي – دليل تحويل الصورة إلى نص باستخدام Aspose OCR
 
 في هذا الدرس ستقوم **باستخراج النص التاميلي** من صورة باستخدام Aspose OCR للـ Java. في نهاية الدليل ستحصل على برنامج قابل للتنفيذ يحول أي صورة واضحة لعلامة تاميلية إلى أحرف Unicode قابلة للتحرير، دون الحاجة لاستدعاء خدمات سحابية خارجية.  
@@ -261,11 +257,3 @@ public class TamilOcrDemo {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Get Ocr Text In Java Complete Aspose Ocr Example](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

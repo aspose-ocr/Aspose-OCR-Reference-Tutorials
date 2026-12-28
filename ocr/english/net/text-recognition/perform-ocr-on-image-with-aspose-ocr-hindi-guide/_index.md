@@ -54,10 +54,6 @@ title: Perform OCR on Image with Aspose OCR – Hindi Guide
 url: /net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Aspose OCR – Hindi Guide
 
 Ever needed to **perform OCR on image** files but were stuck on how to get Hindi characters out of them? You're not alone—many developers hit that wall when they first try to read non‑Latin scripts. The good news is that Aspose OCR makes it pretty painless, and you can even do it completely offline.
@@ -257,17 +253,10 @@ Got questions or ran into a snag? Drop a comment—happy coding!
 
 ![Perform OCR on image example
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Aspose OCR 및 AI를 사용하여 이미지에서 텍스트 인식
 url: /ko/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR & AI를 사용하여 이미지에서 텍스트 인식
 
 이미지에서 텍스트를 인식해야 했지만 속도와 정확성을 모두 제공하는 라이브러리를 찾지 못한 적이 있나요? 당신만 그런 것이 아닙니다. 이 가이드에서는 **how to load image for OCR**, **perform OCR on image**를 보여주고 Aspose의 AI 포스트‑프로세서로 출력을 다듬는 완전한 엔드‑투‑엔드 예제를 단계별로 살펴봅니다. 마지막까지 따라 하면 PNG 파일을 깨끗하고 검색 가능한 텍스트로 변환하는 실행 가능한 스크립트를 얻을 수 있습니다.
@@ -275,8 +271,3 @@ Happy coding, and may your OCR results always be crystal‑clear!
 - [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

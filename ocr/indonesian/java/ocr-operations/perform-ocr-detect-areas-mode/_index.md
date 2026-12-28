@@ -57,12 +57,6 @@ url: /id/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java image to text menggunakan Aspose.OCR Detect Areas Mode
 
 ## Pendahuluan
@@ -214,10 +208,3 @@ J: Ya, Anda dapat menemukan dukungan dan berinteraksi dengan komunitas di [Aspos
 - [Mengenali Teks Gambar dengan Tutorial Aspose Ocr Java Lengkap](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Konversi Gambar ke Teks – Mengenali Teks dari Gambar dan Mengambil Persegi Panjang Area Teks](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

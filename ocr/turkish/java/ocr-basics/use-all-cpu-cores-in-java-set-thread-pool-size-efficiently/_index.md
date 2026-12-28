@@ -61,10 +61,6 @@ title: Java'da Tüm CPU Çekirdeklerini Kullanın – İş Parçacığı Havuzu 
 url: /tr/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Tüm CPU Çekirdeklerini Kullanma – İş Parçacığı Havuzu Yapılandırması İçin Tam Kılavuz
 
 Bir Java uygulamasında **tüm CPU çekirdeklerini** aşırı mühendislik yapmadan nasıl kullanabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Arka plan çalışanı ya da bir veri işleme hattı başlattığınızda, varsayılan iş parçacığı sayısı genellikle çok fazla ham gücü boşa bırakır.  
@@ -262,8 +258,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edi
 - [OCR Nasıl Kullanılır - Aspose.OCR for Java ile İleri Teknikler](/ocr/english/java/advanced-ocr-techniques/)
 - [.NET'te OCR Doğruluğunu Artırmak İçin İş Parçacığı Sayısını Ayarlama](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

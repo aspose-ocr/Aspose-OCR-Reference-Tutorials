@@ -48,10 +48,6 @@ title: C#에서 forms c#를 활성화하고 OCR로 표를 추출하는 방법
 url: /ko/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 양식 활성화 및 OCR을 사용한 테이블 추출 방법
 
 청구서, 영수증 또는 구조화된 스캔을 처리하면서 **enable forms c#**가 필요하다면, 이 가이드는 정확히 어떻게 수행하는지 보여줍니다. 또한 동일한 이미지에서 **how to extract tables c#**를 배우고 한 번의 호출로 사진에 OCR을 실행하는 방법을 배웁니다. 튜토리얼이 끝날 때쯤이면 테이블을 감지하고 키‑값 쌍을 추출하며 모든 내용을 콘솔에 출력하는 실행 가능한 C# 콘솔 프로그램을 갖게 됩니다.
@@ -320,10 +316,3 @@ public class OcrDemo
 - [Aspose OCR 단계별 C 가이드에서 라이선스 적용 방법](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose OCR 단계별 가이드에서 GPU 활성화 방법](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

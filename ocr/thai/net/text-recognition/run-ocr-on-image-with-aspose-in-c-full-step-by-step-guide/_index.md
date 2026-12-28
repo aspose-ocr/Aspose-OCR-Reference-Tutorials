@@ -22,10 +22,6 @@ title: เรียกใช้ OCR บนภาพด้วย Aspose ใน C#
 url: /th/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียกใช้ OCR บนรูปภาพด้วย Aspose ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **run OCR on image** ไฟล์แต่ไม่แน่ใจว่าคลังไหนจะให้ผลลัพธ์ทันทีหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องจัดการกับการเตรียมภาพ, แพ็คภาษา, และบางครั้งก็เจอทรัพยากรที่หายไป  
@@ -205,8 +201,3 @@ A: แน่นอน—แค่ติดตั้งแพ็กเกจ `lib
 ---
 
 **พร้อมที่จะนำทักษะ OCR ใหม่ของคุณไปใช้แล้วหรือยัง?** เก็บป้ายหลายภาษามา, ปรับค่า `Language` แล้วดู Aspose แปลงรูปภาพเป็นข้อความที่ค้นหาได้ในไม่กี่วินาที ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

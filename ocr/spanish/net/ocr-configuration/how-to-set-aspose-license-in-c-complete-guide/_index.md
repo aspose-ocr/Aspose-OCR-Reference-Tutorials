@@ -62,10 +62,6 @@ title: Cómo establecer la licencia de Aspose en C# – guía paso a paso
 url: /es/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la licencia de Aspose en C# – guía paso a paso
 
 Si necesitas **establecer la licencia de Aspose en C#** sin dejar un archivo `.lic` suelto junto a tu ejecutable, estás en el lugar correcto. Incrustar la licencia dentro de tu ensamblado mantiene las implementaciones ordenadas, protege la licencia de pérdidas accidentales y garantiza que el motor OCR se ejecute en modo totalmente licenciado en todo momento. En este tutorial aprenderás cómo incrustar el archivo de licencia, recuperar el flujo de recurso del manifiesto y aplicar la licencia a `OcrEngine`, todo en puro C#.
@@ -296,8 +292,3 @@ License active: True
 - [Leer recurso incrustado en .NET Guía completa para establecer Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Cómo aplicar la licencia en Aspose OCR paso a paso Guía C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Cómo procesar OCR por lotes en C con Aspose OCR Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR konfiguráció
 
 ## Bevezetés
@@ -77,11 +73,6 @@ Ismerje meg, hogyan olvassa be a beágyazott erőforrásokat .NET-ben, és áll�
 ### [OCR nyelvi modell letöltése C#-ban az Aspose segítségével – Teljes útmutató](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Töltsön le OCR nyelvi modellt C#-ban az Aspose segítségével, és ismerje meg a teljes folyamatot a beállítástól a használatig.
 
-
-
-
-
-
 ### [Hogyan engedélyezzük a GPU-t az Aspose OCR-hez – Lépésről‑lépésre útmutató](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Ismerje meg, hogyan használhatja a GPU gyorsítást az Aspose OCR .NET-ben a teljesítmény növelése érdekében.
 ### [Képszöveg felismerése C#‑ban – Arab OCR az Aspose‑szal](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
@@ -89,16 +80,8 @@ Ismerje meg, hogyan használhatja az Aspose OCR‑t arab nyelvű képek szöveg�
 ### [Hogyan állítsuk be az Aspose licencet C#‑ban – Teljes útmutató](./how-to-set-aspose-license-in-c-complete-guide/)
 Ismerje meg, hogyan konfigurálja az Aspose licencet C#‑ban a zökkenőmentes működéshez.
 
-
-
-
-
-
-
 ### [Hogyan alkalmazzon licencet az Aspose OCR-ben – Lépésről‑lépésre C# útmutató](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Ismerje meg, hogyan aktiválhatja a licencet az Aspose OCR .NET könyvtárban C# nyelven, részletes lépésekkel.
-
-
 
 ### [Kereshető PDF létrehozása C#‑ban – OCR konverziós útmutató](./create-searchable-pdf-in-c-ocr-conversion-guide/)
 Ismerje meg, hogyan hozhat létre kereshető PDF-et C#‑ban az Aspose.OCR segítségével.  
@@ -186,10 +169,3 @@ A: Igen, az `OcrResult` objektum bizalmi értékeket biztosít, amelyeket progra
 **Utolsó frissítés:** 2025-12-21  
 **Tesztelve:** Aspose.OCR 24.11 for .NET  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

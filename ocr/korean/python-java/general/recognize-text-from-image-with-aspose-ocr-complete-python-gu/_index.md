@@ -46,10 +46,6 @@ title: Aspose OCR로 이미지에서 텍스트 인식 – 완전한 파이썬 �
 url: /ko/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 텍스트 인식 – 완전한 Python 가이드
 
 이미지에서 **텍스트를 인식**해야 하는데 속도와 정확성을 모두 제공하는 라이브러리를 찾지 못하셨나요? 혼자가 아닙니다. 문서 자동화 분야에서는 영수증을 디지털화하거나, 여권을 스캔하거나, 다국어 표지판에서 데이터를 추출하는 등 **이미지에 OCR 수행**이 일상적인 요구사항입니다.
@@ -255,7 +251,6 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 ![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공합니다.
@@ -263,8 +258,3 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: OCR futtatása képen az Aspose AI-val – Teljes Python oktatóanyag
 url: /hu/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen az Aspose AI‑val – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **run OCR on image** fájlokon anélkül, hogy alacsony szintű API‑kkal küzdenél? Nem vagy egyedül. Sok projektben – számlafeldolgozás, nyugták beolvasása vagy régi dokumentumok digitalizálása – a képből tiszta, kereshető szöveg kinyerése az első, és gyakran legnehezebb lépés.
@@ -249,8 +245,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET‑tel](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

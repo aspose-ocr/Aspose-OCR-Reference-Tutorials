@@ -56,10 +56,6 @@ title: PDF átalakítása szöveggé Python OCR-rel – Teljes útmutató
 url: /hu/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása szöveggé Python OCR‑rel – Teljes útmutató
 
 Gondoltad már, hogyan **konvertálj PDF‑et szöveggé** anélkül, hogy izzadnál? Lehet, hogy egy csomó beolvasott szerződés, számla vagy kutatási anyag áll előtted, és a tiszta szövegre van szükséged indexeléshez vagy elemzéshez. A jó hír, hogy néhány Python sor elvégzi a nehéz munkát helyetted.
@@ -267,17 +263,10 @@ if __name__ == "__main__":
 
 Ezeknek a mintáknak a elsajátításával képes leszel
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

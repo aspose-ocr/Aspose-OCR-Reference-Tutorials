@@ -48,10 +48,6 @@ title: Tutorial OCR Python – Mengenali Teks Gambar dengan Akselerasi GPU
 url: /id/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python – Mengenali Teks Gambar dengan Akselerasi GPU
 
 Pernah bertanya-tanya bagaimana cara **mengenali teks gambar** dalam skrip Python tanpa menghabiskan berjam-jam mengatur pengaturan? Anda bukan satu-satunya. Dalam **python ocr tutorial** ini kami akan menunjukkan cara yang bersih, end‑to‑end untuk mengekstrak teks Spanyol dari gambar beresolusi tinggi, dan kami akan menambahkan akselerasi GPU sehingga proses berjalan sangat cepat.
@@ -285,8 +281,6 @@ print(final_text)
 
 **Output yang diharapkan (contoh):**
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -294,8 +288,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

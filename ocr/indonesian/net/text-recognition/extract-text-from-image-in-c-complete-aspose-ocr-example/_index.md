@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar dalam C# – Contoh Lengkap Aspose OCR
 url: /id/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Contoh Lengkap Aspose OCR
 
 Pernah membutuhkan untuk **ekstrak teks dari gambar** tetapi tidak yakin perpustakaan mana yang akan menjaga UI Anda tetap responsif? Anda tidak sendirian. Di banyak aplikasi desktop atau web, saat Anda memanggil rutinitas OCR yang berat, seluruh thread membeku—hingga Anda menemukan kemampuan async dari Aspose OCR.  
@@ -248,8 +244,3 @@ Setiap topik ini dibangun di atas konsep inti yang sama yang kami bahas, sehingg
 ---
 
 *Selamat coding! Jika Anda mengalami keanehan saat mencoba mengekstrak teks dari gambar, tinggalkan komentar di bawah—mari kita selesaikan bersama.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

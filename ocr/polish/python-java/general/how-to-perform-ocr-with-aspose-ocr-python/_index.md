@@ -59,10 +59,6 @@ title: Jak wykonać OCR przy użyciu Aspose OCR w Pythonie
 url: /pl/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR przy użyciu Aspose OCR Python
 
 Zastanawiałeś się kiedyś **jak wykonać OCR** na paragonie, fakturze lub dowolnym zeskanowanym dokumencie przy użyciu Pythona? Nie jesteś jedyny. W wielu rzeczywistych projektach wyodrębnianie tekstu z obrazów jest pierwszym krokiem w kierunku automatyzacji, analizy lub archiwizacji.  
@@ -276,8 +272,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Jak wykonać wyodrębnianie tekstu z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Aspose OCR'yi Kullanarak JPG'den Çevrim Dışı Metin Çıkarma
 url: /tr/net/text-recognition/how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'yi Kullanarak JPG'den Metin Çıkarma (Çevrimdışı)
 
 Hiç **how to use aspose** OCR'yi, kesintili Wi‑Fi'li bir trende sıkışıp kaldığınızda nasıl kullanacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Ağ çağrısı yapmadan bir JPG'den metin çıkarmak, özellikle güvenli bir ortamda taranmış belgeleri toplu olarak işlemek istediğinizde yaygın bir sıkıntıdır.
@@ -239,8 +235,3 @@ Kenar durumları, performans ayarlamaları veya diğer Aspose ürünleriyle ente
 - [Aspose'yi Kullanarak OCR Görüntü Tanıma'da Akıştan Görüntü Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Aspose OCR'yi Kullanarak Görüntü Tanıma'da JSON Sonucu Alma](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

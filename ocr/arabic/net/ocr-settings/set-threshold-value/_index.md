@@ -68,12 +68,6 @@ url: /ar/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين قيمة العتبة في التعرف على الصور باستخدام OCR
 
 مرحبًا بك في العالم المثير لـ Aspose.OCR لـ .NET! في هذا الدرس ستتعلم **how to set threshold** في التعرف على الصور باستخدام OCR، مع الغوص عميقًا في قدرات Aspose.OCR — أداة قوية تجعل التعرف الضوئي على الأحرف سهلًا في تطبيقات .NET. سواء كنت مطورًا متمرسًا أو مبتدئًا، سنرشدك خلال كل خطوة حتى تتمكن من تحسين دقة OCR والتعرف على نتائج OCR للصور بثقة.
@@ -233,10 +227,3 @@ Console.WriteLine("SetThresholdValue executed successfully");
 - [إعدادات التعرف على الصور OCR - تحديد الأحرف المتجاهلة](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

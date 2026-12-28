@@ -49,10 +49,6 @@ title: Hogyan engedélyezzük a GPU-t az OCR-hez Java-ban az Aspose.OCR használ
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az OCR-hez Java-ban az Aspose.OCR használatával
 
 Ha **hogyan engedélyezzük a GPU-t** az OCR-hez Java-ban, ez az útmutató végigvezet a pontos lépéseken. A GPU gyorsítás engedélyezése lehetővé teszi, hogy **képszöveget ismerjünk fel** akár többször gyorsabban, ami elengedhetetlen, ha **JPG fájlokból kell szöveget kinyerni** nagy mennyiségben. Emellett bemutatjuk a **szűrő hozzáadásának módját**, a **nyelv beállítását**, és a végső eredmény lekérését.
@@ -297,8 +293,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan olvassunk szöveget egy képről Java-ban az Aspose OCR használatával – Teljes útmutató](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Kép előfeldolgozás OCR Java-ban az Aspose OCR-rel – Pontosság növelése és szöveg kinyerése](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

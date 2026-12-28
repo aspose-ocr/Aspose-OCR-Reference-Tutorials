@@ -23,10 +23,6 @@ title: วัดเวลาอินเฟอเรนซ์ – โหลด�
 url: /th/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วัดเวลา Inference – โหลดโมเดล GGUF & ปรับประสิทธิภาพ GPU
 
 เคยต้อง **วัดเวลา inference** สำหรับโมเดลภาษาใหญ่แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องดึงไฟล์ GGUF จาก Hugging Face แล้วพยายามรันบนสภาพแวดล้อม CPU/GPU ผสม
@@ -219,8 +215,3 @@ A: ทำได้ ให้เรียก `ai_engine.run_model(...)` (หร�
 - เชื่อมโมเดลกับ pipeline OCR จริงแทนข้อความจำลองที่ใช้ในตัวอย่างนี้
 
 ขอให้เขียนโค้ดอย่างสนุกและ latency ของคุณต่ำตลอดไป!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

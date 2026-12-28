@@ -62,10 +62,6 @@ title: Text aus Bild mit Java erkennen – GPU-OCR‑Tutorial
 url: /de/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild mit Java erkennen – GPU OCR‑Tutorial
 
 Haben Sie sich jemals gefragt, wie man **recognize text from image** in einer Java‑Anwendung erkennt, ohne die CPU zum Stillstand zu bringen? Sie sind nicht allein. Wenn Sie ein mehrmegabyte‑großes TIFF an eine klassische OCR‑Bibliothek übergeben, friert die UI ein, der Server erstickt, und Sie beginnen, jede Design‑Entscheidung zu hinterfragen, die Sie je getroffen haben.  
@@ -267,8 +263,3 @@ A: Aspose OCR gibt eine Genauigkeit von >95 % bei sauberen 300 DPI‑Scans a
 - [Texte aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/english/java/ocr-basics/)
 - [Texte aus Bild (Java) mit Aspose.OCR Detect Areas‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑verarbeitet](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

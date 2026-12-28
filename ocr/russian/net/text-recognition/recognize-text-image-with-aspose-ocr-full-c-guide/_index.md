@@ -34,10 +34,6 @@ title: Распознавание текста на изображении с п
 url: /ru/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста на изображении с Aspose OCR – Полный C# учебник
 
 Когда‑то вам нужно было **recognize text image**, но вы не знали, какая библиотека даст чистый результат без кучи настроек? Вы не одиноки. Во многих проектах — обработка счетов, архивирование отсканированных книг или быстрая вводка данных — возможность извлечь текст из картинки является ежедневной проблемой.  
@@ -208,14 +204,8 @@ class ExportDemo
 
 ## Что изучать дальше?
 
-
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Конвертировать изображение в текст – выполнить OCR на изображении по URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

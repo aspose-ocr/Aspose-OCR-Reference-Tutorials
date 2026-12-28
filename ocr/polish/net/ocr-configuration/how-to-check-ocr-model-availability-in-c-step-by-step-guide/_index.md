@@ -23,10 +23,6 @@ title: Jak sprawdzić dostępność modelu OCR w C# – przewodnik krok po kroku
 url: /pl/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sprawdzić dostępność modelu OCR w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak sprawdzić OCR** dostępność modelu przed uruchomieniem skanowania? Może tworzysz aplikację wielojęzyczną i nie chcesz, aby użytkownik czekał na ogromne pobranie w czasie działania. Dobrą wiadomością jest to, że Aspose.OCR sprawia, że sprawdzenie lokalnej pamięci podręcznej i, w razie potrzeby, automatyczne uruchomienie pobierania jest dziecinnie proste.  
@@ -204,8 +200,3 @@ Teraz, gdy wiesz **jak sprawdzić OCR** i **jak pobrać OCR** modele, możesz:
 ---
 
 *Szczęśliwego kodowania! Jeśli coś jest niejasne, zostaw komentarz poniżej, a rozwiążemy to razem.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

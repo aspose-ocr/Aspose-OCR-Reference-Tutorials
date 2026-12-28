@@ -23,10 +23,6 @@ title: Aspose OCR ile görüntüden dili tespit et – C# Öğretici
 url: /tr/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden dili algıla – Tam C# Rehberi
 
 Ever needed to **detect language from image** and wondered why your OCR results look garbled? You're not alone; mixed‑language screenshots are a common headache for developers working on document automation. In this tutorial we'll walk through a hands‑on solution that not only **detects language from image** but also **extracts text from image** with Aspose OCR, all while keeping the code clear and reusable.
@@ -185,8 +181,3 @@ We’ve just walked through a complete, runnable example that shows how to **det
 Give it a try with your own screenshots, experiment with different image qualities, and let the engine do the heavy lifting. If you run into any quirks, the tips above should keep you moving forward without too many roadblocks.
 
 Happy coding, and may your OCR results always be spot‑on!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

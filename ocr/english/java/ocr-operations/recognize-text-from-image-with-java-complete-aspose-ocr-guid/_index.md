@@ -43,10 +43,6 @@ title: Recognize Text from Image with Aspose OCR for Java – Complete Guide
 url: /java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image – Full Aspose OCR Tutorial
 
 Ever needed to **recognize text from image** but the results kept missing domain‑specific words? You're not alone. In many projects—think of scanning schematics, manuals, or legal PDFs—the built‑in spell‑checker just doesn't get the jargon right.  
@@ -197,15 +193,8 @@ With these five steps you can automate data entry from schematics, manuals, or a
 
 Feel free to drop a comment if you run into any snags, or share how you customized the dictionary for your own domain. Happy coding!
 
-
 ## Related Tutorials
 
-- {{< relref "/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/" >}} – recognize text image with Aspose OCR – Full Java OCR Tutorial
-- {{< relref "/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/" >}} – Extract Text from Image Java with Aspose.OCR Detect Areas Mode
-- {{< relref "/ocr/english/java/ocr-operations/perform-ocr-language-selection/" >}} – How to OCR Image Text with Language Using Aspose.OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- ../../../ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/ – recognize text image with Aspose OCR – Full Java OCR Tutorial
+- ../../../ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/ – Extract Text from Image Java with Aspose.OCR Detect Areas Mode
+- ../../../ocr/english/java/ocr-operations/perform-ocr-language-selection/ – How to OCR Image Text with Language Using Aspose.OCR

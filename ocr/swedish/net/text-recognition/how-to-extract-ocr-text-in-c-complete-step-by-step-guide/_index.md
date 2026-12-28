@@ -22,10 +22,6 @@ title: Hur man extraherar OCR‑text i C# – Komplett steg‑för‑steg‑guid
 url: /sv/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar OCR‑text i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man extraherar OCR** från ett skannat formulär utan att spendera timmar på att skriva egna parsers? Du är inte ensam. I många verkliga projekt—tänk fakturabehandling, passskanning eller digitalisering av gamla arkiv—behöver du ett pålitligt sätt att hämta text från en bildfil. De goda nyheterna? Med Aspose.OCR kan du göra det på bara några få rader C#.
@@ -245,8 +241,3 @@ Redo för nästa steg? Prova att mata in en batch av skannade fakturor i samma p
 Om du fann den här guiden hjälpsam, dela gärna den med kollegor, stjärnmärka repot, eller lämna en kommentar med dina egna OCR‑framgångar. Happy coding! 
 
 ![exempel på hur man extraherar OCR](https://example.com/ocr-demo.png "exempel på hur man extraherar OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

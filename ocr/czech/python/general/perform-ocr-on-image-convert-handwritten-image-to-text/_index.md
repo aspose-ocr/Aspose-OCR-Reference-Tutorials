@@ -22,10 +22,6 @@ title: Proveďte OCR na obrázku – Převod ručně psaného obrázku na text
 url: /cs/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provést OCR na obrázku – Kompletní extrakce ručně psaného textu
 
 Už jste někdy potřebovali **perform OCR on image** soubory, ale nebyli jste si jisti, zda engine dokáže číst nečisté rukopisy? Nejste v tom sami. V mnoha reálných aplikacích – například skenery účtenek nebo nástroje pro poznámky – narazíte na fotografie čmáraní, které je potřeba převést na prostý text.  
@@ -221,8 +217,3 @@ Právě jsme prošli konkrétním příkladem, jak **perform OCR on image** soub
 Odtud můžete **extract text from jpg** soubory hromadně, předat výstup do aplikace pro poznámky, nebo jej zkombinovat se syntézou řeči pro zpřístupnění. Možnosti jsou neomezené a výše uvedený kód vám poskytuje pevný základ pro experimentování.
 
 Máte nějaký tip, který byste chtěli sdílet – možná jiný formát souboru nebo netradiční trik předzpracování? Zanechte komentář a pojďme konverzaci udržet. Šťastné programování a užívejte si převod těch čmáraných poznámek na digitální zlato!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# OCR tutorial – Elaborazione batch OCR per TIFF scansionati
 url: /it/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Elaborazione OCR Batch per TIFF Scansionati
 
 Ti sei mai chiesto come **estrarre testo da documenti scansionati** senza dover digitare tutto manualmente? È esattamente quello che può risolvere un **c# OCR tutorial**. In questa guida percorreremo la conversione di un TIFF multi‑pagina in testo ricercabile usando una singola chiamata pulita—perfetta per l'elaborazione OCR batch.
@@ -190,8 +186,3 @@ Questi mattoni ti permettono di automatizzare l'inserimento dati, abilitare la r
 Sentiti libero di sperimentare—sostituisci le tue immagini, modifica il formato di output o collega i risultati a un database. Il cielo è il limite quando hai padroneggiato le basi dell'OCR in C#.
 
 Buon coding, e che le tue scansioni siano sempre nitide!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

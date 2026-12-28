@@ -33,10 +33,6 @@ title: Wyodrębnianie tekstu z pliku TIFF przy użyciu Aspose OCR Java – przew
 url: /pl/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z plików TIFF przy użyciu Aspose OCR Java – Przewodnik
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z plików TIFF**, ale proces szedł jak ślimak? Nie jesteś jedyny. Gdy podajesz wielostronicowy TIFF jednowątkowemu silnikowi OCR, czas oczekiwania może wydawać się niekończący — szczególnie w scenariuszu przetwarzania wsadowego.
@@ -161,8 +157,6 @@ Po uruchomieniu demonstracji powinieneś zobaczyć wyodrębniony tekst otoczony 
 
 Demo na pojedynczy plik jest świetne do nauki, ale w produkcji często potrzebne jest przetwarzanie wsadowe. Poniżej lekka rozbudowa, która przeszukuje katalog, uruchamia pulę wątków i wykonuje OCR na każdym pliku jednocześnie. To pokazuje **równoległe przetwarzanie OCR** na poziomie aplikacji.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
@@ -170,8 +164,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)  
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)  
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'πώς να κάνετε OCR σε εικόνα: ενισχύστε τη�
 url: /el/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR εικόνας – Ενίσχυση Αντίθεσης & Αφαίρεση Θορύβου σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR εικόνας** σε αρχεία που είναι λοξά, θορυβώδη ή απλώς δύσκολα στην ανάγνωση; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε τη σάρωση αποδείξεων ή την ψηφιοποίηση παλιών εγγράφων—η ακατέργαστη εικόνα σπάνια είναι τέλεια. Τα καλά νέα; Με λίγες γραμμές C# και Aspose OCR μπορείτε να **αφαιρέσετε τον θόρυβο της εικόνας**, **ενισχύσετε την αντίθεση της εικόνας**, και τελικά **εξάγετε κείμενο από την εικόνα** χωρίς κόπο.
@@ -144,8 +140,3 @@ Thank you for your business!
 
 ### Can I run this in a web API?  
 Απόλυτα. Τυλίξτε την ίδια λογική σε έναν ελεγκτή ASP.NET Core, δεχτείτε ένα `IFormFile`, και επιστρέψτε το αποτέλεσμα OCR ως JSON. Θυμηθείτε να απελευθερώσετε τα αντικείμενα `Image` ώστε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

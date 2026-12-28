@@ -31,10 +31,6 @@ title: Realizar OCR en una imagen con Python – Guía completa
 url: /es/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR en Imagen con Python – Guía Completa
 
 ¿Alguna vez necesitaste **realizar OCR en imagen** pero no sabías por dónde empezar en Python? No eres el único. Ya sea que estés digitalizando recibos, extrayendo datos de un formulario de encuesta ruidoso, o simplemente convirtiendo un PDF escaneado en texto buscable, la capacidad de extraer texto de un formulario escaneado es un problema diario para muchos desarrolladores.
@@ -220,8 +216,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

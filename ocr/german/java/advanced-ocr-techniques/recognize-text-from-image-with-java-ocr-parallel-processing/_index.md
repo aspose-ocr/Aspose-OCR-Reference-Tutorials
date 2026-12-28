@@ -24,10 +24,6 @@ title: Text aus Bild mit Java OCR erkennen – Leitfaden zur Parallelverarbeitun
 url: /de/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild mit Java OCR erkennen – Leitfaden für Parallelverarbeitung
 
 Haben Sie schon einmal **Text aus Bild**‑Dateien erkennen müssen, aber sind an einem Leistungsengpass gescheitert? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn eine einstimmige OCR‑Engine durch mehrseitige TIFF‑Dateien kriecht und eine schnelle Aufgabe in einen Marathon verwandelt.  
@@ -199,8 +195,3 @@ Als Nächstes könnten Sie:
 - Die Lösung als Microservice hinter einem REST‑Endpoint bereitstellen, um OCR on‑Demand anzubieten.
 
 Probieren Sie es aus, passen Sie die Thread‑Anzahl an und sehen Sie, wie viel schneller Ihre Pipeline wird. Wenn Sie Probleme haben, hinterlassen Sie einen Kommentar unten – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

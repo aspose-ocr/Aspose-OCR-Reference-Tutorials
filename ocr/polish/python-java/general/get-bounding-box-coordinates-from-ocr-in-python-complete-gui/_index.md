@@ -64,10 +64,6 @@ title: Uzyskaj współrzędne prostokąta ograniczającego z OCR w Pythonie – 
 url: /pl/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz współrzędne prostokąta ograniczającego z OCR w Pythonie – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **pobrać współrzędne prostokąta ograniczającego** dla każdego słowa na zeskanowanej fakturze, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu projektach automatyzacji musisz zlokalizować tekst na obrazie, aby go podświetlić, zamazać lub przekazać do dalszej analizy. Dobra wiadomość? Kilka linijek Pythona i Aspose.OCR pozwoli Ci pobrać zarówno tekst **jak i** jego dokładną pozycję w jednym przebiegu.
@@ -316,17 +312,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

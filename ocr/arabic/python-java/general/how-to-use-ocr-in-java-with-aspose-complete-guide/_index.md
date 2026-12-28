@@ -47,10 +47,6 @@ title: كيفية استخدام OCR في جافا مع Aspose – دليل شا
 url: /ar/python-java/general/how-to-use-ocr-in-java-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في Java مع Aspose – دليل شامل
 
 هل تساءلت يومًا **كيف تستخدم OCR** في مشروع Java دون أن تجهد نفسك في الإعدادات؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى **استخراج نص من صورة** بسرعة، خاصةً عندما تكون عمليات المسح المصدرية مائلة أو مكتوبة بلغة غير معروفة.
@@ -250,8 +246,3 @@ Hello World
 - [كيفية استخراج نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية استخدام OCR - تقنيات متقدمة مع Aspose.OCR لـ Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

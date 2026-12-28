@@ -10,10 +10,6 @@ url: /id/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Hasil sebagai JSON dalam OCR Image Recognition
 
 ## Perkenalan
@@ -127,10 +123,3 @@ Dengan mengikuti langkah‑langkah ini, Anda kini tahu **bagaimana cara mengguna
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

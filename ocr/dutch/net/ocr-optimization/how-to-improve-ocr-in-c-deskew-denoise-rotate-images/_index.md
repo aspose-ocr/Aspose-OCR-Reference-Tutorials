@@ -25,10 +25,6 @@ title: Hoe OCR in C# te verbeteren – Kantelen, ruis verwijderen en afbeeldinge
 url: /nl/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te verbeteren in C# – Kantelen, ruis verwijderen & afbeeldingen roteren
 
 Heb je je ooit afgevraagd **hoe je OCR** resultaten kunt verbeteren bij het werken met scheve, korrelige scans? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer de OCR-engine onzin teruggeeft omdat de bronafbeelding gekanteld is of bezaaid met vlekjes. Het goede nieuws? Met slechts een paar regels C# kun je de pagina automatisch rechtzetten, de ruis wegnemen en de herkenningsnauwkeurigheid verhogen.
@@ -211,8 +207,3 @@ Als je geïnteresseerd bent in **c# deskew image** technieken buiten Aspose, bek
 ---
 
 Dat is alles! Je hebt nu een solide, productie‑klare aanpak voor **how to improve OCR** in C#. Speel met de instellingen, voeg nog een paar afbeeldingen toe, en zie de herkenningskwaliteit stijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

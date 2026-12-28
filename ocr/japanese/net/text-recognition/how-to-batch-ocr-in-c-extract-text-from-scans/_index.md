@@ -20,10 +20,6 @@ title: C#でバッチOCRを行う方法 – スキャンからテキストを抽
 url: /ja/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でバッチOCRを行う方法 – スキャンからテキストを抽出
 
 スキャンした PDF や JPEG が大量に入ったフォルダーがあるときに **バッチOCRのやり方** を考えたことはありませんか？ 画像の山を前に「テキストをもっと速く取り出す方法があるはずだ」と思っているのはあなただけではありません。このチュートリアルでは、**スキャンからテキストを抽出** できる実用的なソリューションを紹介すると同時に、GPU 加速と並列処理で処理速度を向上させる方法を解説します。
@@ -236,8 +232,3 @@ Batch completed.
 - **コンソール アプリを Windows Service にラップ**して、ドロップフォルダーの継続監視を実現する。
 
 自由に実験し、並列度を調整したり、言語モデルを入れ替えたりしてください。問題が発生したらコメントで教えてください—楽しい OCR ライフを！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

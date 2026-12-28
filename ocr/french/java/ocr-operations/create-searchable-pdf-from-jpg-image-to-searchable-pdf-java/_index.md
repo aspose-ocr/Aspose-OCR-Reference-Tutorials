@@ -25,10 +25,6 @@ title: 'Créer un PDF interrogeable à partir de JPG – Guide Java : de l''imag
 url: /fr/java/ocr-operations/create-searchable-pdf-from-jpg-image-to-searchable-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'un JPG – Guide Java Image vers PDF consultable
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une image numérisée sans savoir par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu’ils disposent d’un JPG qui doit être consultable. La bonne nouvelle, c’est qu’avec Aspose OCR for Java, vous pouvez transformer cette image en un PDF entièrement consultable en quelques lignes de code seulement.
@@ -182,8 +178,3 @@ Toutes ces actions s’appuient sur la même base que vous venez de mettre en pl
 Testez-le avec vos propres documents, ajustez les paramètres de langue si nécessaire, et laissez l’OCR faire le gros du travail. Bon codage !  
 
 ![Create searchable PDF example](placeholder.png){alt="Créer un PDF consultable"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

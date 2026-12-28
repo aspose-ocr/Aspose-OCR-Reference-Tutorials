@@ -21,10 +21,6 @@ title: 收据图像转文本 – 使用 Aspose 的西里尔文 OCR
 url: /zh/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 收据图像转文本 – 使用 Aspose 的西里尔文 OCR
 
 是否曾需要将 **收据图像转文本**，但字符全是西里尔字母？你并不是唯一为此抓狂的人。在许多零售或会计应用中，收据可能是俄语、保加利亚语或塞尔维亚语脚本，而你仍然希望得到干净、可搜索的字符串。
@@ -214,8 +210,3 @@ class CyrillicDemo
 现在，你已经拥有一个完整的端到端解决方案，能够使用 Aspose OCR 将 **收据图像转文本**——尤其是西里尔文脚本——转换为可用的文本。我们介绍了如何 **创建 OCR 引擎**、**加载图像进行 OCR**、**提取西里尔文本**，以及在几行 C# 代码中 **识别西里尔字符**。
 
 接下来可以尝试批量处理收据文件夹，使用 `ImagePreprocessor` 提升识别率，或将 OCR 输出与数据库结合，实现自动记账。如果需要处理其他字母表，只需替换 `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

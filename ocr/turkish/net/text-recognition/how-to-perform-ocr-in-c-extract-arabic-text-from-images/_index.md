@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Yapılır – Görüntülerden Arapça Metin Çıkarma
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile OCR Nasıl Yapılır – Görsellerden Arapça Metin Çıkarma
 
 Bir Arapça fatura ya da taranmış bir belgede **OCR nasıl yapılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici bitmap’ten Arapça karakterleri çıkarmaya çalışırken takılıp kalıyor. İyi haber şu ki, sadece birkaç C# satırıyla görüntü dosyalarından metin tanıyabilir, görüntüyü metne dönüştürebilir ve nihayetinde **Arapça metin çıkarabilirsiniz**.
@@ -231,8 +227,3 @@ Deneyin—görüntü yolunu değiştirin, dili Urdu’ya ayarlayın ya da çıkt
 Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu deseni kendi projelerinizde nasıl uyarladığınızı paylaşın. İyi kodlamalar!  
 
 ![görüntüden OCR örneği](images/ocr_flow.png "görüntüden OCR örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

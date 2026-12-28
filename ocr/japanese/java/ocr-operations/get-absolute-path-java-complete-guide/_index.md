@@ -70,10 +70,6 @@ title: Javaで絶対パスを取得する – 完全ガイド
 url: /ja/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 絶対パス java の取得 – 完全ガイド
 
 フォルダーに格納された OCR リソースの **絶対パス java** を取得する必要がある場合、このガイドでは場所を設定して読み取るための正確なコードを示します。最初の 2 文が終わる頃には、Resources API がパスを絶対的なファイルシステムの場所に解決する方法が分かります。
@@ -257,8 +253,3 @@ Happy coding!
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

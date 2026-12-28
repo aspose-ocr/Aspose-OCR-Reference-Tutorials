@@ -56,10 +56,6 @@ url: /ko/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – OCR을 위한 기울기 각도 계산
 
 Aspose.OCR for .NET의 세계에 오신 것을 환영합니다, 강력한 라이브러리로 **ocr image preprocessing**을 C# 프로젝트에 직접 추가할 수 있습니다. 이 튜토리얼에서는 **how to deskew image**를 기울기 각도를 계산하여 보여드리며, 이는 OCR 정확도를 크게 **improve(s) OCR accuracy**합니다. 끝까지 읽으면 이미지 로드부터 회전값을 가져와 문서에 적용하는 전체 워크플로우를 이해하게 됩니다.
@@ -182,7 +178,6 @@ A: 물론입니다! [free trial version](https://releases.aspose.com/)에서 체
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -193,8 +188,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# 이미지 인식 튜토리얼 – 스트림에서 기울기 각도 계산](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [OCR 사용 방법 – URI에서 기울기 각도 계산](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

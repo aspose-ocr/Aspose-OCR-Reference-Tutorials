@@ -55,10 +55,6 @@ title: Hogyan végezzünk OCR-t Pythonban – Teljes Aspose OCR és AI útmutat�
 url: /hu/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t Pythonban – Teljes Aspose OCR & AI útmutató
 
 Valaha is elgondolkodtál **hogyan végezzünk OCR-t** Pythonban anélkül, hogy alacsony szintű képi trükkökkel küzdenél? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk egy kép betöltésén az OCR-hoz, a nyers szöveg kinyerésén, majd a kimenet finomításán az Aspose AI utófeldolgozóval. A végére egy kész szkriptet kapsz, amely a zajos beolvasásokat tiszta, kereshető szöveggé alakítja – extra szolgáltatások nélkül.
@@ -288,8 +284,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

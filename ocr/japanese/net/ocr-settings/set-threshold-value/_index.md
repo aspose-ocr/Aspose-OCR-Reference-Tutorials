@@ -67,12 +67,6 @@ url: /ja/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR画像認識でしきい値を設定する
 
 Aspose.OCR for .NETのエキサイティングな世界へようこそ！このチュートリアルでは、OCR画像認識における **しきい値の設定方法** を学び、Aspose.OCRの機能を深く掘り下げます——.NETアプリケーションで光学文字認識を簡単にする強力なツールです。経験豊富な開発者でも、これから始める方でも、ステップバイステップで案内し、OCRの精度を向上させ、画像OCR結果を自信を持って認識できるようにします。
@@ -233,10 +227,3 @@ A: 必ずしもそうではありません。値が高すぎると薄い文字�
 - [OCR画像認識設定 - 無視する文字の指定](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [画像をテキストに変換 – URLから画像でOCRを実行](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose OCRで複数言語のテキスト画像を認識](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

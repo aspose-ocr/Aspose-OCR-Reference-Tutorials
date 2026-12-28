@@ -61,10 +61,6 @@ title: Python में OCR समर्थित अक्षर प्रा�
 url: /hi/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR समर्थित अक्षर प्राप्त करें – पूर्ण गाइड
 
 क्या आप कभी यह सोचते रहे हैं कि **OCR समर्थित अक्षर** किसी विशेष भाषा के लिए कैसे प्राप्त करें जब आप OCR इंजन के साथ प्रयोग कर रहे हों? आप अकेले नहीं हैं। चाहे आप रसीद स्कैनर बना रहे हों या बहुभाषी दस्तावेज़ पार्सर, यह जानना कि आपका इंजन कौन‑से glyphs पहचान सकता है, बहुत मददगार होता है। इस ट्यूटोरियल में हम पूरी प्रक्रिया—लाइब्रेरी स्थापित करना, भाषा कॉन्फ़िगर करना, और अंत में उन अक्षरों की सूची बनाना—परिचित कराएंगे, ताकि आप अपने OCR पाइपलाइन को मिनटों में डिबग और फाइन‑ट्यून कर सकें।
@@ -286,8 +282,3 @@ code_points = [hex(ord(ch)) for ch in supported_chars]
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

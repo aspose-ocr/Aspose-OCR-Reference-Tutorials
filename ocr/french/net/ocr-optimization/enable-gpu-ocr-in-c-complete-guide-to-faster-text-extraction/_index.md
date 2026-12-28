@@ -65,10 +65,6 @@ title: Activer l’OCR GPU en C# – Guide complet pour une extraction de texte 
 url: /fr/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer l'OCR GPU en C# – Guide complet pour une extraction de texte plus rapide
 
 Vous vous êtes déjà demandé comment **activer l'OCR GPU** dans un projet C# sans vous battre avec du code CUDA de bas niveau ? Vous n'êtes pas seul. Dans de nombreuses applications réelles — pensez aux scanners de factures ou à la numérisation massive d'archives — l'OCR uniquement CPU ne suffit tout simplement pas. Heureusement, Aspose.OCR vous offre une méthode propre et gérée pour activer l'accélération GPU, et vous pouvez **reconnaître du texte à partir d'une image C#** en quelques lignes.
@@ -308,7 +304,6 @@ N’hésitez pas à expérimenter, à casser des choses, puis à revenir à ce g
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -316,8 +311,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire du texte à partir d’une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
 - [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire du texte à partir d’une image en utilisant Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

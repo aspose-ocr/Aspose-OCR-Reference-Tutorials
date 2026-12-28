@@ -21,10 +21,6 @@ title: C#での正しい画像回転 – OCR精度向上の完全ガイド
 url: /ja/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の回転補正 – C#でOCR精度を向上させる
 
 スキャンしたドキュメントからテキストを抽出する前に、**画像の回転補正**が必要だったことはありませんか？ あなただけではありません。写真が数度ずれていたり、斑点が多かったりすると、ほとんどの開発者が壁にぶつかります。OCRエンジンは意味不明な文字列を出力してしまいます。  
@@ -234,8 +230,3 @@ A: もちろんです。認識コードを `foreach` ループで囲み、同じ
 次のステップは？ `DenoiseStrength` を高く設定したり、さまざまな二値化閾値を試したり、アップロードを受け付ける ASP.NET Core エンドポイントにコードを統合してみてください。請求書、パスポート、手書きメモの処理でも同じ原則が適用されます。
 
 コーディングを楽しんで、OCR の結果が常にクリアでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

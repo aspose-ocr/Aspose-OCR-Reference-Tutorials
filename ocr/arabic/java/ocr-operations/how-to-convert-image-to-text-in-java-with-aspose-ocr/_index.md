@@ -35,10 +35,6 @@ title: كيفية تحويل الصورة إلى نص في جافا باستخد
 url: /ar/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الصورة إلى نص في Java باستخدام Aspose OCR
 
 إذا كنت بحاجة إلى **تحويل الصورة إلى نص** بسرعة، فإن هذا الدليل يوضح لك الشيفرة الدقيقة التي يمكنك نسخها‑لصقها في أي مشروع Java. ستتعلم كيفية **قراءة النص من الصورة** باستخدام مكتبة Aspose OCR، وتعيين الصورة للـ OCR، واسترجاع السلسلة المعترف بها—كل ذلك في أقل من عشر أسطر من الشيفرة.
@@ -247,8 +243,3 @@ public class SimpleOcrExample {
 - [كيفية قراءة النص من صورة في Java باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [صورة إلى نص Java: تحويل الصورة إلى نص باستخدام Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

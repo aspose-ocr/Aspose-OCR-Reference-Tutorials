@@ -70,10 +70,6 @@ title: Aspose OCR ile Java’da görüntüyü dize dönüştürme
 url: /tr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Java'da Görüntüyü Metne Dönüştürme
 
 Eğer **görüntüyü metne dönüştürme** işlemini hızlı ve güvenilir bir şekilde yapmak istiyorsanız, Aspose OCR for Java en doğru, kutudan çıkar çıkmaz çözümlerden biridir. İster taranmış bir makbuz, etiketin PNG ekran görüntüsü, ister aranabilir metne dönüştürmek istediğiniz çok sayfalı bir PDF olsun, bu eğitim size kütüphaneyi projenize eklemekten, görüntüyü yüklemeye, karakterleri tanımaya ve sonunda elde edilen string'i uygulamanızda kullanmaya kadar her adımı gösterir.
@@ -266,10 +262,3 @@ C: Hayır. Aspose OCR saf bir Java kütüphanesidir; tüm yerel bileşenler JAR 
 - [Aspose Ocr Java Görüntüyü HTML'ye Dönüştürme Tam Adım Adım Kılavuzu](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Java'da Toplu Görüntü OCR - PNG Dosyalarından Hızlı Metin Çıkarma](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Aspose OCR Java ile Dil Algılama Görüntüsü Eğitimi](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

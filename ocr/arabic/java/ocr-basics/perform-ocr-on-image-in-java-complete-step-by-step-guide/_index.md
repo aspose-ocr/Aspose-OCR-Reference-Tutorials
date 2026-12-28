@@ -50,10 +50,6 @@ title: تنفيذ التعرف الضوئي على الأحرف (OCR) على ص�
 url: /ar/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء التعرف الضوئي على الأحرف (OCR) على صورة في جافا – دليل كامل خطوة بخطوة
 
 هل احتجت يومًا إلى **perform OCR on image** للملفات لكن لم تكن متأكدًا أي مكتبة جافا تختار؟ لست وحدك. سواء كنت تبني ماسحًا للإيصالات، أو مؤرشف مستندات، أو مجرد فضولي حول تحويل الصور إلى نص قابل للبحث، فإن تعلم كيفية **perform OCR on image** باستخدام جافا مهارة مفيدة.
@@ -319,8 +315,3 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [تحويل الصورة إلى نص في جافا باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [استخراج النص من صورة جافا باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

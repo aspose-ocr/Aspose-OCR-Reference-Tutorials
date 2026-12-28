@@ -24,10 +24,6 @@ title: Java ile Görüntüde OCR Yap – PNG'den Metin Tanıma
 url: /tr/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüdeki Metni Java ile OCR Yap – PNG’den Metin Tanıma
 
 Hiç **görüntü dosyalarında OCR yapmanız** gerekti ama sonuçların bozuk çıktığını gördünüz mü? Yalnız değilsiniz—gürültülü taramalar, düşük kontrastlı PNG’ler ve garip yazı tipleri temiz bir belgeyi karakter karmasına dönüştürebilir.  
@@ -231,8 +227,3 @@ Ekran görüntüsü, solda gürültülü bir PNG ve sağda temiz, imla‑düzelt
 ## Sonuç
 
 Aspose OCR for Java kullanarak **görüntü dosyalarında OCR yapma** için uçtan uca bir çözüm üzerinden geçtik. Yerleşik imla‑düzeltme bayrağını etkinleştirerek **OCR doğruluğunu artırabilir** ve daha temiz sonuçlar elde edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

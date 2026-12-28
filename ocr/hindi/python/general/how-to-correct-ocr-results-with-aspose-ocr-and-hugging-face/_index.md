@@ -26,10 +26,6 @@ title: Aspose OCR और Hugging Face के साथ OCR परिणामो
 url: /hi/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR और Hugging Face के साथ OCR परिणामों को सुधारने का तरीका – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **how to correct OCR** आउटपुट जो पहली बार के बाद भी एक बिखरे हुए लिखावट जैसा दिखता है? आप अकेले नहीं हैं। हस्तलिखित नोट्स, कम‑कॉन्ट्रास्ट स्कैन, या सस्ते फोन फोटो अक्सर OCR इंजन को अनुमान लगाने पर मजबूर कर देते हैं, और कच्चा परिणाम वर्तनी त्रुटियों से भरा हो सकता है। इस ट्यूटोरियल में हम एक पूर्ण समाधान के माध्यम से चलेंगे जिसमें **runs OCR on an image**, Aspose OCR का उपयोग करके कच्चा टेक्स्ट निकाला जाता है, और फिर **Hugging Face model** का उपयोग करके वर्तनी और व्याकरण को साफ़ किया जाता है – जिससे प्रश्न “how to correct OCR” का प्रभावी उत्तर मिलता है।
@@ -233,8 +229,3 @@ ocr_engine.dispose()
 अब आप आत्मविश्वास के साथ हस्तलिखित नोट्स, रसीदें, या कोई भी लो‑क्वालिटी स्कैन को मैन्युअली एडिट किए बिना साफ़ कर सकते हैं। आगे बढ़ना चाहते हैं? Qwen मॉडल को बड़े LLaMA वेरिएंट से बदलें, या स्क्रिप्ट को Flask API में इंटीग्रेट करें ताकि आपका वेब ऐप ऑन‑द‑फ्लाई OCR सुधार सके।  
 
 यदि आपके पास loading image for OCR, प्रॉम्प्ट को ट्यून करने, या समाधान को स्केल करने के बारे में प्रश्न हैं, तो नीचे कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

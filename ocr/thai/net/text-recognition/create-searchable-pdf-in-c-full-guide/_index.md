@@ -22,10 +22,6 @@ title: สร้าง PDF ที่ค้นหาได้ใน C# – คู
 url: /th/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ใน C# – คู่มือเต็ม
 
 เคยต้อง **สร้าง PDF ที่ค้นหาได้** จากหนังสือสแกนแต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—คลังเอกสารทางกฎหมาย, ห้องสมุดวิจัย, หรือแม้แต่การจดบันทึกส่วนบุคคล—การแปลง PDF แบบแรสเตอร์ให้เป็นไฟล์ที่ค้นหาได้เป็นทักษะที่จำเป็น  
@@ -203,8 +199,3 @@ for (int i = 0; i < pdfDocument.PageCount; i += batchSize)
 ขั้นตอนต่อไป? ลองเพิ่มฟอนต์กำหนดเองเพื่อปรับปรุงความแม่นยำของ OCR, หรือรวมเวิร์กโฟลว์นี้เข้าใน Web API เพื่อให้ผู้ใช้อัปโหลดสแกนและรับ PDF ที่ค้นหาได้ทันที. คุณอาจสำรวจคอมโพเนนต์ Aspose อื่น ๆ เช่น `Aspose.PDF` สำหรับการรวม, แบ่ง, หรือใส่สแตมป์ PDF หลัง OCR
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณค้นหาได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

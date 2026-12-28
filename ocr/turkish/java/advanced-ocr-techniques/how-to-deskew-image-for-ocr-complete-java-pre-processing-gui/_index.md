@@ -60,10 +60,6 @@ title: OCR için görüntüyü deskew etme – tam Java ön işleme rehberi
 url: /tr/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntüyü Düzeltme – Tam Java Ön İşleme Kılavuzu
 
 Bir OCR motoruna beslemeden önce **görüntüyü nasıl düzeltiriz** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—tarama faturaları, el yazısı formlar veya eski gazete arşivleri gibi—eğik bir tarama tanıma doğruluğunu ciddi şekilde azaltabilir. İyi haber? Sadece birkaç Java satırı ve Aspose OCR kütüphanesiyle, resimlerinizi düzleştirip temizleyip ikili (binary) hâle getirebilir, böylece OCR motoru onları bir profesyonel gibi okuyabilir.
@@ -238,11 +234,6 @@ Herhangi bir sorunla karşılaşırsanız veya geliştirme fikirleriniz varsa a�
 **Test Edilen Versiyon:** Aspose.OCR 23.12 for Java  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -256,11 +247,3 @@ Herhangi bir sorunla karşılaşırsanız veya geliştirme fikirleriniz varsa a�
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Reduce Image Noise In Ocr With Aspose Full Java Guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

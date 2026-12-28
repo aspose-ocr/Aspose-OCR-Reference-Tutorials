@@ -25,10 +25,6 @@ title: imagem para texto java – Guia completo de pré‑processamento OCR
 url: /pt/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – Guia Completo de Pré‑Processamento OCR
 
 Já precisou transformar uma digitalização tremida e ruidosa em texto limpo e pesquisável usando **image to text java**? Você não é o único—desenvolvedores lutam constantemente com fotos inclinadas, manchas e impressões de baixo contraste que sabotam os resultados de OCR. A boa notícia? Com algumas linhas de código Aspose OCR Java você pode melhorar drasticamente a **precisão do OCR**, mesmo nas imagens mais bagunçadas.
@@ -191,8 +187,3 @@ Percorremos um pipeline completo **image to text java** usando Aspose OCR Java, 
 Qual o próximo passo? Tente integrar o texto extraído a um índice de busca, alimentá‑lo a um resumidor baseado em modelo de linguagem, ou experimente outros filtros de pré‑processamento como realce de contraste. As possibilidades são infinitas, e com a base estabelecida aqui você achará muito fácil estender.
 
 Feliz codificação, e que seu OCR seja sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

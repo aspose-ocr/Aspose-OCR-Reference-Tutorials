@@ -26,10 +26,6 @@ title: lista zbuforowanych modeli – jak wyświetlić folder pamięci podręczn
 url: /pl/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lista buforowanych modeli – szybki przewodnik po katalogu pamięci podręcznej
 
 Zastanawiałeś się kiedyś, jak **list cached models** na swoim komputerze, nie przeszukując ukrytych folderów? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą sprawdzić, które modele AI są już zapisane lokalnie, zwłaszcza gdy miejsce na dysku jest ograniczone. Dobra wiadomość? W zaledwie kilku linijkach możesz zarówno **list cached models**, jak i **show cache directory**, uzyskując pełną widoczność swojego folderu pamięci podręcznej.
@@ -214,8 +210,3 @@ Omówiliśmy wszystko, co potrzebne, aby **list cached models**, **show cache di
 Następnie możesz zbadać **how to clear the cache** programowo lub zintegrować te wywołania z większym pipeline’em wdrożeniowym, który weryfikuje dostępność modeli przed uruchomieniem zadań inferencyjnych. Tak czy inaczej, masz już solidne podstawy do zarządzania lokalnym przechowywaniem modeli AI z pewnością.
 
 Masz pytania dotyczące konkretnego SDK AI? Zostaw komentarz poniżej i powodzenia w buforowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

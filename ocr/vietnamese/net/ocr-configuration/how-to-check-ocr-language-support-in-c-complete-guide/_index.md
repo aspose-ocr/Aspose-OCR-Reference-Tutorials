@@ -86,10 +86,6 @@ title: Kiểm tra hỗ trợ ngôn ngữ OCR trong C# – Hướng dẫn từng 
 url: /vi/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra hỗ trợ ngôn ngữ OCR trong C# – Hướng dẫn đầy đủ
 
 Trong nhiều dự án thực tế, engine OCR hoạt động phía sau, chuyển hình ảnh đã quét thành văn bản có thể tìm kiếm. Trước khi bạn phát hành giải pháp, bạn cần một cách đáng tin cậy để **check OCR language** các mô-đun để tính năng không bao giờ thất bại khi chạy. Hướng dẫn này chỉ cho bạn, từng bước, cách kiểm tra hỗ trợ ngôn ngữ OCR trong C# với Aspose.OCR, lý do xác minh quan trọng, và cách phản hồi khi thiếu gói ngôn ngữ cần thiết.
@@ -274,11 +270,6 @@ Happy coding, and may your OCR always read the right characters!
 **Tested With:** Aspose.OCR 24.10 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ```csharp
 // FullDemo.cs – complete, runnable example
 using System;
@@ -342,11 +333,3 @@ Press any key to exit...
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How To Apply License In Aspose Ocr Step By Step C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [How To Enable Gpu For Aspose Ocr Step By Step Guide](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

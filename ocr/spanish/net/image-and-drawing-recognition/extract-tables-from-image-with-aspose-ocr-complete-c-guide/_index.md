@@ -68,10 +68,6 @@ title: Extraer tablas de una imagen con Aspose OCR – Guía completa de C#
 url: /es/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer tablas de una imagen – Guía completa en C#
 
 ¿Alguna vez necesitaste **extraer tablas de una imagen** pero no sabías por dónde empezar? No estás solo; muchos desarrolladores se topan con este obstáculo al intentar convertir facturas o recibos escaneados en datos utilizables. ¿La buena noticia? Con Aspose OCR puedes **convertir imagen a tabla** con solo unas pocas líneas de código C#.
@@ -335,14 +331,8 @@ class Program
 
 Acabamos de mostrarte cómo
 
-
 ## ¿Qué deberías aprender a continuación?
 
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

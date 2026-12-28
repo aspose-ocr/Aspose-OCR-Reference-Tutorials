@@ -24,10 +24,6 @@ title: Как выровнять изображение в C# с помощью 
 url: /ru/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения в C# – Полный учебник по Aspose OCR
 
 Когда‑нибудь задавались вопросом, **как исправить наклон изображения** файлов, полученных со сканера, который слегка наклонён? Вы не одиноки. Во многих реальных проектах исходное изображение наклонено на несколько градусов, покрыто «соль‑перец» шумом, и всё равно его нужно распознать как обычный текст.  
@@ -230,8 +226,3 @@ class Preprocess
 - Интеграция определения языка для многоязычных документов.
 
 Попробуйте эти идеи и не стесняйтесь настраивать параметры фильтров под ваши конкретные сканы. Приятного кодинга, и пусть ваши изображения всегда будут идеально прямыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

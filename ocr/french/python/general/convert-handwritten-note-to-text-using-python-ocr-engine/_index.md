@@ -63,10 +63,6 @@ title: Convertir une note manuscrite en texte avec le moteur OCR Python
 url: /fr/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une note manuscrite en texte avec le moteur OCR Python
 
 Vous êtes‑vous déjà demandé comment **convertir une note manuscrite en texte** sans passer des heures à taper ? Vous n'êtes pas le seul – étudiants, chercheurs et employés de bureau posent la même question. La bonne nouvelle ? Quelques lignes de code Python, associées à un moteur OCR performant, peuvent faire le travail lourd pour vous.
@@ -259,8 +255,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte d'une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convertir une image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

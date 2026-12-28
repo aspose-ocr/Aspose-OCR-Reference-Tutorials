@@ -48,10 +48,6 @@ title: Jak wyodrębnić tekst z pliku TIFF przy użyciu GPU w OCR Java
 url: /pl/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z pliku TIFF przy użyciu GPU w OCR Java
 
 Jeśli potrzebujesz **wyodrębnić tekst z pliku TIFF** szybko, włączenie przyspieszenia GPU w Aspose OCR for Java jest najszybszym rozwiązaniem. W pierwszych 100 słowach wyjaśnimy, dlaczego GPU ma znaczenie, a następnie przeprowadzimy Cię przez ładowanie pliku TIFF, włączanie GPU, opcjonalny wybór konkretnego urządzenia, uruchamianie OCR i w końcu odczyt wyodrębnionego tekstu. Po zakończeniu będziesz mógł przekonwertować TIFF na tekst w kilku linijkach kodu.
@@ -228,11 +224,3 @@ Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej. Szczęśliweg
 - [Jak włączyć GPU dla OCR w Javie – przewodnik krok po kroku](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [Rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR – pełny przewodnik Java](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Wstępne przetwarzanie obrazu OCR w Javie – zwiększ dokładność wyodrębniania tekstu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Создание PDF с возможностью поиска из изо
 url: /ru/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из изображения на C# – Полное руководство
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из нескольких отсканированных изображений? Вы не одиноки — юридические отделы, бухгалтеры и разработчики сталкиваются с этой проблемой, когда пытаются превратить бумажные контракты во что‑то, что можно искать с помощью Ctrl‑F.  
@@ -227,8 +223,3 @@ class Program
 Попробуйте с вашими собственными контрактами, счетами или любыми отсканированными документами. Овладев этим процессом, вы легко сможете **convert scanned document** пакетами, **extract text from scan** и **perform OCR on image** для любых последующих задач обработки данных.  
 
 Если возникнут проблемы или у вас есть идеи для дальнейшей автоматизации, оставьте комментарий ниже. Счастливого кодинга и наслаждайтесь превращением бумажных стопок в поисковые цифровые ресурсы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

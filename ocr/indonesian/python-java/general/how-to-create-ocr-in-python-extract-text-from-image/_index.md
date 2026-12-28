@@ -24,10 +24,6 @@ title: Cara Membuat OCR di Python – Ekstrak Teks dari Gambar
 url: /id/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat OCR di Python – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara membuat OCR** yang dapat membaca PDF yang dipindai, tangkapan layar, atau catatan tulisan tangan Anda? Anda tidak sendirian. Dalam banyak proyek dunia nyata kami perlu *mengekstrak teks dari file gambar*, tetapi mesin bawaan sering kesulitan dengan kata‑kata khusus domain.  
@@ -237,8 +233,3 @@ Jalankan skrip tersebut, sesuaikan kamus agar cocok dengan jargon Anda, dan Anda
 Jika Anda mengalami kendala, tinggalkan komentar di bawah—kami senang membantu. Dan jangan lupa membagikan kisah sukses Anda; komunitas belajar paling baik dari contoh dunia nyata.  
 
 **Siap mengotomatisasi pekerjaan kertas Anda?** Ambil kode, sesuaikan, dan mulailah mengubah piksel menjadi teks yang dapat dicari hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

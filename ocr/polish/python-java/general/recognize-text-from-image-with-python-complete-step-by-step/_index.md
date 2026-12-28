@@ -45,10 +45,6 @@ title: Rozpoznawanie tekstu z obrazu w Pythonie – Kompletny przewodnik krok po
 url: /pl/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu – Pełny samouczek OCR w Pythonie
 
 Zastanawiałeś się kiedyś, jak **rozpoznać tekst z obrazu** bez płacenia za usługę w chmurze? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz stare paragony, czy wyodrębniasz napisy ze zrzutów ekranu, przekształcenie zdjęcia w edytowalny tekst to przydatna umiejętność.
@@ -260,8 +256,3 @@ Poniższe samouczki obejmują tematy blisko powiązane, które rozwijają techni
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

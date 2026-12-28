@@ -30,10 +30,6 @@ title: ดึงข้อความจากไฟล์ PDF ภาพ – ค
 url: /th/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากไฟล์ PDF รูปภาพ – คู่มือ Python เพื่อแปลงเอกสารสแกนเป็นข้อความ
 
 เคยต้องการ **ดึงข้อความจากไฟล์ PDF รูปภาพ** โดยไม่ต้องใช้เวลาหลายชั่วโมงในการพิมพ์ซ้ำหรือไม่? ในคู่มือนี้เราจะสาธิตวิธี **แปลงเอกสารสแกนเป็นข้อความ** ด้วยกระบวนการ OCR แบบอะซิงโครนัสที่ง่ายใน Python.  
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากรูปภาพโดยใช้การทำงาน OCR บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [ดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR – ตัวอักษรที่อนุญาต](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

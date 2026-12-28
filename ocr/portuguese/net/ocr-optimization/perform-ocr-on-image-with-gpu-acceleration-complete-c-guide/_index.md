@@ -23,10 +23,6 @@ title: Realize OCR em Imagem com Aceleração GPU – Guia Completo em C#
 url: /pt/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR em Imagem com Aceleração GPU – Guia Completo em C#
 
 Já precisou **realizar OCR em imagem** mas sua CPU estava sobrecarregada com arquivos TIFF enormes? Você não está sozinho. Em muitos projetos do mundo real, processar documentos grandes pode transformar alguns segundos em minutos, e essa lentidão prejudica tanto os usuários quanto os orçamentos.  
@@ -198,8 +194,3 @@ Acabamos de mostrar a você **como realizar OCR em imagem** usando o motor acele
 Sinta‑se à vontade para experimentar — troque `OcrLanguage.English` por outro idioma, experimente diferentes formatos de imagem ou integre o motor em uma API ASP.NET. O céu é o limite quando você **usa GPU OCR** de forma responsável.
 
 Boa codificação, e que seus trabalhos de OCR rodem a velocidade da luz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

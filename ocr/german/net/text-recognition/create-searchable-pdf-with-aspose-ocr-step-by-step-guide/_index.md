@@ -27,10 +27,6 @@ title: Erstellen Sie ein durchsuchbares PDF mit Aspose OCR – Schritt‑für‑
 url: /de/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF erstellen – Vollständiges Aspose OCR Tutorial
 
 Haben Sie jemals **durchsuchbare PDFs** aus einem gescannten TIFF erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Büroabläufen ist die Fähigkeit, **Text aus Bild zu erkennen** und Schriftarten in PDF einzubetten, ein entscheidendes Merkmal, insbesondere wenn Sie die PDF/A‑2b‑Konformität für die Archivierung erfüllen müssen.  
@@ -218,8 +214,3 @@ All diese Ideen bauen auf den Kernkonzepten **ocr image to pdf**, **recognize te
 - Schriftart‑Einbettung und Konformität bei Bedarf überprüfen.
 
 Das war’s. Sie haben jetzt eine zuverlässige, produktionsreife Methode, um **convert scanned image to pdf** zu realisieren, wobei der Text durchsuchbar ist und das Dokument zukunftssicher bleibt. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

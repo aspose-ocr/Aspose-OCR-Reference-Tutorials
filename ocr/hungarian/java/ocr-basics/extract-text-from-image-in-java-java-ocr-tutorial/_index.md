@@ -23,10 +23,6 @@ title: Szöveg kinyerése képből Java-ban – Java OCR útmutató
 url: /hu/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése Java-ban – Teljes OCR útmutató
 
 Valaha is szükséged volt **kép szövegének kinyerésére**, de nem tudtad, hol kezdjed Java-ban? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a falba, amikor beolvasott táblákat, nyugtákat vagy kézzel írt jegyzeteket szeretnének kereshető karakterláncokká alakítani.  
@@ -226,8 +222,3 @@ Ezek a témák mind a **java ocr tutorial**‑ban lefektetett alapokra épülnek
 Végigvettünk egy komplett Java példát, amely **kép szövegének kinyerését** mutatja be, részletesen bemutatva, hogyan **betöltsünk képet OCR‑hez**, állítsuk be a nyelvi beállításokat, és **használjuk az OCR‑t Java‑ban** a olvasható karakterláncok visszaszerzéséhez. A kódrészlet önálló, hibákat kedvesen kezeli, és bármely Java projektbe könnyedén beilleszthető minimális erőfeszítéssel.  
 
 Próbáld ki, módosítsd a nyelvkódot, és hamarosan a beolvasott dokumentumokat kereshető adatokként fogod kezelni gond nélkül. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

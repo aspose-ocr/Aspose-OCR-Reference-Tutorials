@@ -24,10 +24,6 @@ title: Как распознавать арабский текст в C# — П
 url: /ru/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR арабского текста в C# – Полное руководство
 
 Когда‑нибудь вам нужно было **как выполнить OCR арабского текста**, но вы застряли на вопросе «с чего начать?» Вы не одиноки. OCR для арабского может быть сложным из‑за письма справа налево, лигатур и обширного набора символов. Хорошая новость? С Aspose OCR вы можете извлекать арабский текст из изображения всего в несколько строк кода C#.
@@ -206,8 +202,3 @@ We’ve covered the complete **how to OCR Arabic** workflow in C#: install Aspos
 Give it a try with your own pictures—whether it’s a street sign, a receipt, or a scanned contract. Once you see the Arabic characters appear in the console, you’ll know you’ve mastered the essential pieces of **arabic language OCR**.
 
 Got questions, or discovered a clever tweak? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

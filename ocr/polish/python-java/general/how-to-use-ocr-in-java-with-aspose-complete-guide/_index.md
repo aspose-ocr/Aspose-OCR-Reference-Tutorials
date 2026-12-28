@@ -49,10 +49,6 @@ title: Jak używać OCR w Javie z Aspose – kompletny przewodnik
 url: /pl/python-java/general/how-to-use-ocr-in-java-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Javie z Aspose – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak używać OCR** w projekcie Java, nie tracąc włosów z powodu konfiguracji? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy muszą szybko **wyodrębnić tekst z obrazu**, szczególnie gdy skany źródłowe są krzywe lub napisane w nieznanym języku.
@@ -252,8 +248,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wyodrębnij tekst z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak używać OCR – zaawansowane techniki z Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

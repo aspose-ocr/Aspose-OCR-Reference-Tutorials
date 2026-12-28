@@ -31,10 +31,6 @@ title: Hogyan használjuk az Aspose OCR-t C#-ban – Szöveg kinyerése képekb�
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t C#‑ban – Szöveg kinyerése képekből
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose‑t**, hogy szavakat nyerjünk ki egy dokumentum fényképéből? Nem vagy egyedül ezzel a kérdéssel. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig példát mutatunk be, amely pontosan megmutatja, hogyan nyerhetünk ki szöveget képekből, futtathatunk OCR‑t képeken kötegben, és még szkennelt dokumentumokból is felismerhetünk szöveget néhány C#‑sorral.
@@ -222,17 +218,10 @@ Végigvezettünk egy komplett, termelés‑kész példán keresztül, amely megv
 
 Próbáld ki, finomítsd a beállításokat, és hamarosan hegyeknyi papírt alakítasz át kereshető szöveggé.
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

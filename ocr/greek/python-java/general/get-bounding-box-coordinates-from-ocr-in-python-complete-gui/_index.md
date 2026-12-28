@@ -62,10 +62,6 @@ title: Λάβετε Συντεταγμένες Πλαισίου Περιγράμ
 url: /el/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Συντεταγμένων Πλαισίου Περιγράμματος από OCR σε Python – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **λάβετε τις συντεταγμένες του πλαισίου περιγράμματος** για κάθε λέξη σε ένα σαρωμένο τιμολόγιο, αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης, πρέπει να εντοπίσετε το κείμενο σε μια εικόνα για να το επισημάνετε, να το διαγράψετε ή να το τροφοδοτήσετε σε επόμενες αναλύσεις. Τα καλά νέα; Με λίγες γραμμές Python και Aspose.OCR μπορείτε να εξάγετε τόσο το κείμενο **όσο και** τη ακριβή θέση του σε μία μόνο εκτέλεση.
@@ -316,17 +312,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

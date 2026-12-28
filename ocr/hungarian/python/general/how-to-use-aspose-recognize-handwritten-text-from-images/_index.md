@@ -24,10 +24,6 @@ title: 'Hogyan használjuk az Aspose-ot: kézírásos szöveg felismerése képe
 url: /hu/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-ot: kézírásos szöveg felismerése képekből
 
 Valaha is szükséged volt **kézírásos jegyzetek** olvasására, amelyek egy fényképen vannak, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek azzal, hogy egy homályos megbeszéléses vázlatot kereshető szöveggé alakítsanak. A jó hír? **Hogyan használjuk az Aspose-ot** ehhez a feladathoz meglehetősen egyszerű, különösen a Python számára készült Aspose OCR könyvtárral.
@@ -180,8 +176,3 @@ Készen állsz a következő kihívásra? Próbáld meg az OCR kimenetet egy ker
 ---
 
 ![példa az aspose OCR használatára](/images/aspose-ocr-handwriting.png "hogyan használjuk az aspose OCR-t kézírásos jegyzetek olvasásához")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

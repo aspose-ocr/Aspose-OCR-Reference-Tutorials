@@ -24,10 +24,6 @@ title: Hur man ställer in licens i Aspose OCR – Komplett C#‑guide
 url: /sv/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger licens i Aspose OCR – Komplett C#-guide
 
 Att ange licens i Aspose OCR är ett vanligt hinder för utvecklare. I den här handledningen går vi igenom de exakta stegen för att ange licensen, bädda in den som en resurs och ladda den från en ström—så att du kan börja OCR:a utan den irriterande vattenstämpeln i provläget.
@@ -227,8 +223,3 @@ Var och en av dessa ämnen bygger på grunderna som täcks här och hjälper dig
 Vi har visat dig **how to set license** i Aspose OCR med tre pålitliga tekniker: laddning från en fil, inbäddning av `.lic` som en resurs och tillämpning via en ström. Följ koden, respektera fallgroparna, så kommer din OCR‑motor att köra på full hastighet—utan provvattenstämplar, utan överraskningar.
 
 Lycka till med kodningen, och må dina OCR‑resultat vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

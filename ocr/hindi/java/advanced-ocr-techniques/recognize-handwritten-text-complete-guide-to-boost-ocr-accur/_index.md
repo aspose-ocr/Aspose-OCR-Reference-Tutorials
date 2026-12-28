@@ -49,10 +49,6 @@ title: छवि पर OCR चलाने और हस्तलिखित �
 url: /hi/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR चलाने और हस्तलिखित टेक्स्ट को पहचानने के तरीके
 
 क्या आपको कभी फोटो से **हस्तलिखित टेक्स्ट को पहचानने** की जरूरत पड़ी लेकिन लगातार बेतुके परिणाम मिले? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—रसीद‑लेने वाले ऐप्स, नोट‑लेने वाले ऐप्स, या अभिलेखीय टूल्स—में हस्तलिखित OCR एक चलती हुई लक्ष्य को पकड़ने जैसा महसूस हो सकता है।  
@@ -293,11 +289,6 @@ java -cp .:ocr-lib.jar HandwrittenOcrDemo
 **परीक्षित संस्करण:** Example OCR Library 3.2.1 (Java)  
 **लेखक:** Aspose
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -316,11 +307,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java उदाहरण इमेज से टेक्स्ट पहचानें Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [जावा में इमेज प्रीप्रोसेस OCR सटीकता बढ़ाएँ टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [जावा में OCR के लिए GPU सक्षम करें इमेज से टेक्स्ट पहचानें](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

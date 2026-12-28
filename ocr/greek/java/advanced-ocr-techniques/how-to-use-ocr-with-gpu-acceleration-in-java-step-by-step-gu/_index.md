@@ -52,10 +52,6 @@ title: Πώς να αναγνωρίσετε εικόνα κειμένου με O
 url: /el/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αναγνωρίσετε εικόνα κειμένου με OCR και GPU σε Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε κείμενο από μια εικόνα χωρίς να γράψετε εκατομμύρια γραμμές κώδικα; Δεν είστε μόνοι. Σε πολλά έργα—σάρωση τιμολογίων, επεξεργασία αποδείξεων ή απλώς ψηφιοποίηση παλαιών εγγράφων—οι προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο για **να αναγνωρίσουν εικόνα κειμένου** αρχεία, ειδικά PNG που συχνά περιέχουν καθαρά, υψηλής ανάλυσης γραφικά.  
@@ -253,11 +249,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Εξαγωγή κειμένου από εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να OCR κείμενο εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Προεπεξεργασία εικόνας OCR σε Java για βελτίωση ακρίβειας εξαγωγής κειμένου](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

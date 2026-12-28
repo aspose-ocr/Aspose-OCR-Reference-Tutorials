@@ -33,10 +33,6 @@ title: Jak uzyskać ścieżkę zasobów w Javie i ustawić folder pobierania
 url: /pl/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać ścieżkę zasobów w Javie i ustawić folder pobierania
 
 Jeśli potrzebujesz **get resources path java** dla projektu, który pobiera pliki, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Dowiesz się, jak skonfigurować folder pobierania i przechowywać lokalizację pobranych plików bez pozostawiania luźnych końcówek.
@@ -180,8 +176,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Jak odczytać tekst z obrazu w Javie przy użyciu Aspose OCR – Kompletny przewodnik](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Jak włączyć OCR w Javie – Przewodnik krok po kroku](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

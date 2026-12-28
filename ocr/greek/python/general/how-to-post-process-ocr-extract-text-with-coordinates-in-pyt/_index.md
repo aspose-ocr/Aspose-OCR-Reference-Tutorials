@@ -26,10 +26,6 @@ title: Πώς να επεξεργαστείτε το OCR μετά την εκτ�
 url: /el/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε μετά το OCR – Εξαγωγή κειμένου με συντεταγμένες σε Python
 
 Έχετε χρειαστεί ποτέ να **how to post‑process OCR** τα αποτελέσματα επειδή η ακατέργαστη έξοδος ήταν θορυβώδης ή μη ευθυγραμμισμένη; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σάρωση τιμολογίων, ψηφιοποίηση αποδείξεων ή ακόμη και ενίσχυση εμπειριών AR—η μηχανή OCR σας δίνει ακατέργαστες λέξεις, αλλά πρέπει ακόμη να τις καθαρίσετε και να παρακολουθείτε πού βρίσκεται κάθε λέξη στη σελίδα. Εκεί που ξεχωρίζει μια λειτουργία δομημένης εξόδου σε συνδυασμό με έναν AI‑οδηγούμενο μετα‑επεξεργαστή.
@@ -268,8 +264,3 @@ python ocr_postprocess_demo.py
 Τώρα έχετε μια στιβαρή, end‑to‑end συνταγή για **how to post‑process OCR** και αξιόπιστη **extract text with coordinates**. Ενεργοποιώντας τη δομημένη έξοδο, τροφοδοτώντας το αποτέλεσμα σε ένα επίπεδο διόρθωσης AI και διατηρώντας τα αρχικά πλαίσια περιγράμματος, μπορείτε να μετατρέψετε θορυβώδεις σκαναρίσματα OCR σε καθαρό, χωρικά‑συνειδητοποιημένο κείμενο έτοιμο για downstream εργασίες όπως δημιουργία PDF, αυτοματοποίηση εισαγωγής δεδομένων ή επαυξημένες πραγματικότητες.
 
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το stub AI με μια κλήση OpenAI `gpt‑4o‑mini`, ή ενσωματώστε το pipeline σε ένα FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

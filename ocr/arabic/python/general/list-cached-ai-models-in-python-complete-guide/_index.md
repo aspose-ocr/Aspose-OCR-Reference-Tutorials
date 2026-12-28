@@ -73,10 +73,6 @@ title: قائمة نماذج الذكاء الاصطناعي المخزنة مؤ
 url: /ar/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قائمة نماذج الذكاء الاصطناعي المخزنة مؤقتًا في بايثون – دليل كامل
 
 هل تساءلت يومًا كيف **list cached AI models** على جهازك دون البحث في مجلدات غامضة؟ أنت لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى التحقق من النماذج المخزنة محليًا، خاصةً عند العمل بحدود عرض نطاق محدود أو نشرات دون اتصال. في هذا الدرس ستتعرف على طريقة سريعة ومباشرة لاستعلام AI SDK، طباعة محتويات الذاكرة المؤقتة، واكتشاف المكان الدقيق لتلك الملفات.
@@ -308,8 +304,3 @@ Enter a model name to purge (or press Enter to skip):
 - [كيفية معالجة مجموعة من صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

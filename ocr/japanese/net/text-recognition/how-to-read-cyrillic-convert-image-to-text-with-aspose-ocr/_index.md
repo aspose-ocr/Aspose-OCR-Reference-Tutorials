@@ -21,10 +21,6 @@ title: キリル文字の読み方：Aspose OCRで画像をテキストに変換
 url: /ja/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # キリル文字の読み方: Aspose OCRで画像をテキストに変換する
 
 スクリーンショットやスキャンした文書から **キリル文字の読み方** を直接取得したいと思ったことはありませんか？ 開発者はデータ入力、ローカリゼーション、チャットボットの学習用に画像からロシア語テキストを抽出する必要が頻繁にあります。 良いニュースは、数行の C# と Aspose OCR さえあれば、**画像をテキストに変換** できるということです。
@@ -176,8 +172,3 @@ public async Task<IActionResult> Upload(IFormFile image)
 言語コードを `"uk"`（ウクライナ語）や `"bg"`（ブルガリア語）に変更すれば、Aspose OCR がキリル文字全体をサポートします。
 
 エッジケースやパフォーマンス調整に関する質問があれば、下のコメント欄にどうぞ。 happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

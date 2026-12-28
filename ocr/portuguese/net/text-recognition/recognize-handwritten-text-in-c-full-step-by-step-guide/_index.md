@@ -32,10 +32,6 @@ title: Reconheça Texto Manuscrito em C# – Guia Completo Passo a Passo
 url: /pt/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconheça Texto Manuscrito em C# – Guia Completo Passo a Passo
 
 Já precisou **reconhecer texto manuscrito** mas não sabia qual API escolher? Você não está sozinho—anotações manuscritas estão em todo lugar, desde rabiscos de reuniões até quadros brancos de salas de aula, e transformá‑las em strings pesquisáveis pode parecer mágica.  
@@ -236,7 +232,6 @@ Tem uma imagem complicada que ainda não colabora? Deixe um comentário abaixo e
 
 ![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -244,8 +239,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Extrair Texto de Imagem – Reconhecer Linha com Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

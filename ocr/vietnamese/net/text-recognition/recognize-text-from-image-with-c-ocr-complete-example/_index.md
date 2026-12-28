@@ -54,10 +54,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng C# OCR – Ví dụ hoà
 url: /vi/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh với C# OCR – Ví dụ hoàn chỉnh
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng không chắc thư viện C# nào nên chọn? Bạn không cô đơn—các nhà phát triển luôn hỏi, “Làm sao tôi biến một bức ảnh biển hiệu thành văn bản có thể chỉnh sửa?” Tin tốt là chỉ với vài dòng code, bạn có thể có một **c# ocr example** hoạt động đầy đủ.
@@ -290,8 +286,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách thực hiện trích xuất văn bản hình ảnh từ luồng bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

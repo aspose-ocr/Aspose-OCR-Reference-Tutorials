@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من TIF – تحويل الص�
 url: /ar/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من TIF – دليل C# كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من فاتورة ممسوحة ضوئيًا لكنك لم تكن متأكدًا من كيفية الحفاظ على النص قابل للبحث وتنظيم بيانات الملف التعريفية؟ لست وحدك. في العديد من مشاريع الأتمتة يجب أن يكون الـ PDF قابلًا للقراءة آليًا ومُعَلَّم بشكل صحيح بمعلومات مثل العنوان، المؤلف، وع thresholds الثقة.
@@ -194,8 +190,3 @@ class Program
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع توثيق Aspose.OCR للحصول على أحدث تحديثات الـ API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 在 ASP.NET Core 中辨識圖片文字 – 上傳以進行 OCR
 url: /zh-hant/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 ASP.NET Core 中從圖像辨識文字 – 完整教學
 
 有沒有曾經需要在 Web API 中 **recognize text from image**，卻不知道從哪裡開始？你並不孤單。在許多專案中——例如發票掃描器、收據追蹤器，甚至簡單的「read‑me」功能——取得可靠的 OCR 結果是一項必備技能。
@@ -212,8 +208,3 @@ curl -X POST https://localhost:5001/api/ocr/recognize \
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

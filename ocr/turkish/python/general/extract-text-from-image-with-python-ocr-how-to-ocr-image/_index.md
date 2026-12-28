@@ -57,10 +57,6 @@ title: Python OCR ile Görüntüden Metin Çıkarma – Görüntüyü OCR Nasıl
 url: /tr/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR ile Görüntüden Metin Çıkarma – OCR Nasıl Yapılır
 
 Görselden **metin çıkarmak** istediğinizde, “Ł”, “Ž” veya “ß” gibi tuhaf sembolleri işleyebilecek kütüphaneyi bulamadıysanız yalnız değilsiniz. Gerçek dünyadaki birçok projede—tarama fişleri, çok dilli tabelalar veya tarihi belgeler gibi—**özel karakterleri tanıma** yeteneği, kullanılabilir bir veri seti ile çıkmaza giren bir veri seti arasındaki fark olabilir.
@@ -294,8 +290,3 @@ Deneyin, dil ayarlarını değiştirin ve verilerinizin anında aranabilir hale 
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR kullanarak C# ile görüntü metni çıkarma ve dil seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görselden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

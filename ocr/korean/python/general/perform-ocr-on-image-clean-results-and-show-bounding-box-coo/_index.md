@@ -22,10 +22,6 @@ title: 이미지에서 OCR 수행 – 결과 정리 및 바운딩 박스 좌표 
 url: /ko/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 수행 – 결과 정리 및 경계 상자 좌표 표시
 
 이미지 파일에 **OCR을 수행**하고 싶지만 텍스트가 엉망이고 각 단어가 사진의 어느 위치에 있는지 모른 적이 있나요? 혼자만 그런 것이 아닙니다. 청구서 디지털화, 영수증 스캔, 간단한 텍스트 추출 등 많은 프로젝트에서 원시 OCR 출력은 첫 번째 장벽에 불과합니다. 좋은 소식은? 그 출력을 정리하고 수많은 보일러플레이트 코드를 작성하지 않고도 각 영역의 경계 상자 좌표를 즉시 확인할 수 있습니다.
@@ -177,8 +173,3 @@ python perform_ocr.py sample_invoice.jpg
 예상치 못한 문제가 발생하더라도, 가장 큰 성과는 견고한 후처리 단계에서 나온다는 점을 기억하세요. 깨끗한 문자열은 원시 문자 덤프보다 훨씬 다루기 쉽습니다.
 
 행복한 코딩 되시고, OCR 파이프라인이 언제나 깔끔하게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

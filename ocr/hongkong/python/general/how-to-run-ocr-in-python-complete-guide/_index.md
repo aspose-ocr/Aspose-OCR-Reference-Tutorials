@@ -42,10 +42,6 @@ title: 如何在 Python 中執行 OCR – 完整指南
 url: /zh-hant/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中執行 OCR – 完整指南
 
 有沒有想過 **如何在一批掃描 PDF 上執行 OCR**，卻不需要花上數小時調整設定？你並不孤單。在許多專案中，第一道障礙往往只是從影像中取得可靠的文字，而一次不穩定的辨識與一次乾淨的抽取之間的差異，常常只在於幾個聰明的步驟。
@@ -288,8 +284,3 @@ Total $60.50
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

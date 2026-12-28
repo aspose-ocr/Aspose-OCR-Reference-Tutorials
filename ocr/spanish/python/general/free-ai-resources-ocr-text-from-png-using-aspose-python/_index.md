@@ -24,10 +24,6 @@ title: 'Recursos de IA gratuitos: Texto OCR de PNG usando Aspose Python'
 url: /es/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recursos de IA gratuitos: Texto OCR de PNG usando Aspose Python
 
 ¿Alguna vez te has preguntado cómo extraer texto de un PNG sin pagar por un servicio en la nube? **Recursos de IA gratuitos** hacen eso posible, y con Aspose OCR Python puedes hacerlo localmente en solo unas pocas líneas. En esta guía recorreremos todo el flujo: reconocer texto de un PNG, descargar un modelo de Hugging Face y liberar los recursos de IA gratuitos cuando termines.
@@ -209,8 +205,3 @@ Observa cómo la frase “recognize text from PNG” se vuelve perfectamente leg
 - **Integrar con FastAPI:** Exponer el endpoint OCR como un micro‑servicio, siguiendo usando solo recursos de IA gratuitos.  
 
 Si tienes curiosidad sobre **cómo extraer texto** de PDFs en lugar de PNGs
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

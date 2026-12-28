@@ -60,10 +60,6 @@ title: Aspose OCR Java के साथ image को HTML में बदले
 url: /hi/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को HTML में बदलें Aspose OCR Java के साथ – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **इमेज को HTML में बदलने** की जरूरत पड़ी है ताकि स्कैन की गई तस्वीर को सीधे ब्राउज़र में दिखाया जा सके? शायद आप एक दस्तावेज़‑प्रबंधन पोर्टल बना रहे हैं और चाहते हैं कि ब्राउज़र निकाले गए लेआउट को PDF बनाने से पहले रेंडर करे। मेरे अनुभव में, सबसे तेज़ तरीका यह है कि आप Aspose के OCR इंजन को काम करने दें और उससे HTML आउटपुट माँगें।  
@@ -335,10 +331,3 @@ ocrEngine.getLanguage().setLanguage(Language.Russian);
 - [Aspose Ocr Java के साथ इमेज को टेक्स्ट में बदलें चरण‑दर‑चरण गाइड](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [Aspose Ocr Java गाइड के साथ इमेज से टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose Ocr Java उदाहरण: इमेज को तेज़ी से टेक्स्ट में बदलें](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

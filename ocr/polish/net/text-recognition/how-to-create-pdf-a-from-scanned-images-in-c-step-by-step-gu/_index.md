@@ -22,10 +22,6 @@ title: Jak stworzyć PDF/A ze skanowanych obrazów w C# – przewodnik krok po k
 url: /pl/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć PDF/A ze zeskanowanych obrazów w C# – Kompletny tutorial
 
 Zastanawiałeś się kiedyś **jak utworzyć PDF/A** ze zeskanowanego obrazu bez poszukiwania niejasnych narzędzi wiersza poleceń? Nie jesteś sam. W wielu projektach zarządzania dokumentami pojawia się potrzeba **konwersji obrazu do PDF**, jednocześnie zachowując możliwość przeszukiwania pliku, a wymóg zgodności (PDF/A‑2b) może przypominać niespodziewany rzut.  
@@ -218,8 +214,3 @@ Od tego momentu możesz:
 Śmiało eksperymentuj z ustawieniami języka, opcjami wstępnego przetwarzania lub nawet osadzaniem własnych metadanych. Jedynym ograniczeniem jest specyfikacja PDF — i Twoja wyobraźnia.  
 
 Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz lub napisz do mnie na GitHubie. Szczęśliwego kodowania i ciesz się nowo zarchiwizowanymi PDF‑ami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#で検索可能なPDFを作成する – ステップバイステップ
 url: /ja/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で検索可能な PDF を作成 – 完全チュートリアル
 
 スキャンしたドキュメントから **検索可能な PDF** を作成する必要があったが、どこから始めればよいか分からないことはありませんか？ あなただけではありません。多くの開発者が、フラットな画像ではなく検索可能なアーカイブが必要になる場面で壁にぶつかります。良いニュースは、C# と Aspose OCR の数行のコードで、任意のスキャンした TIFF（または他の画像）を即座に検索可能でテキスト抽出が可能な PDF/A‑2b ファイルに変換できることです。
@@ -207,8 +203,3 @@ class PdfAExample
 次は何をしますか？数十枚の TIFF をバッチ処理したり、異なる OCR 言語を試したり、結果を文書管理システムに統合したりしてみてください。透かしやデジタル署名の追加、最終 PDF の圧縮による保存容量削減も検討できます。
 
 実装中に問題が発生したらコメントで教えてください。また、独自に拡張した事例があればぜひ共有してください。コーディングを楽しみながら、静的なスキャンを検索可能で将来にわたって活用できる PDF に変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

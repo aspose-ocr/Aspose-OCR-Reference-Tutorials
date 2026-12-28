@@ -14,10 +14,6 @@ keywords:
 - extract text image c#
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Result as JSON in OCR Image Recognition
 
 ## Introduction
@@ -132,15 +128,8 @@ By following these steps, you now know **how to use Aspose** OCR to **extract te
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

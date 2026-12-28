@@ -24,10 +24,6 @@ title: Cómo enderezar la imagen y ejecutar OCR en C# – Guía completa
 url: /es/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen y ejecutar OCR en C# – Guía completa
 
 Si alguna vez te has preguntado **cómo enderezar una imagen** antes de ejecutar OCR, estás en el lugar correcto. En este tutorial te guiaremos paso a paso para mejorar el contraste, cargar una imagen para OCR y, finalmente, **extraer texto de un escaneo** con Aspose OCR.  
@@ -214,8 +210,3 @@ Todos estos se basan en los conceptos centrales que cubrimos: **cómo enderezar 
 Acabamos de demostrar una forma completa y lista para producción de **cómo enderezar una imagen** y ejecutar OCR en C#. Al encadenar un filtro de enderezado, un paso de eliminación de ruido, un aumento de contraste y un binarizador, obtienes una entrada limpia que permite a Aspose OCR extraer texto de forma fiable de los escaneos.  
 
 Prueba el código, ajusta los parámetros de los filtros para tus propios documentos y verás cuán rápido mejora la precisión del reconocimiento. ¿Tienes preguntas? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

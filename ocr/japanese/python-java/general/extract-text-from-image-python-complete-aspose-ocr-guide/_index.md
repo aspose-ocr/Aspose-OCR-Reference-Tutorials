@@ -22,10 +22,6 @@ title: Pythonで画像からテキストを抽出 – 完全なAspose OCRガイ�
 url: /ja/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出する Python – 完全 Aspose OCR ガイド
 
 **画像からテキストを抽出する Python** が必要だったけど、ラテン文字とキリル文字が混在した画像を扱えるライブラリが分からない、ということはありませんか？ 同じ悩みを抱える開発者は多く、マルチリンガルなスクリーンショットの OCR でつまずくことが頻繁にあります。
@@ -216,8 +212,3 @@ Aspose OCR には自動デスキューやノイズ除去機能がありますが
 ![画像からテキストを抽出する Python の例](/images/extract-text-from-image-python.png "OCR 出力を示すスクリーンショット – 画像からテキストを抽出する Python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

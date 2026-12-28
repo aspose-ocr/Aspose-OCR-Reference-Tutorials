@@ -25,10 +25,6 @@ title: Cara Menjalankan OCR dengan Aspose AI – Panduan Langkah demi Langkah
 url: /id/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menjalankan OCR dengan Aspose AI – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana menjalankan OCR** pada faktur yang dipindai dan mendapatkan angka yang bersih sempurna tanpa menghabiskan berjam‑jam memperbaiki typo? Anda tidak sendirian. Dalam banyak proyek dunia nyata, teks mentah yang dihasilkan oleh mesin OCR klasik masih mengandung karakter asing, simbol mata uang yang rusak, atau digit yang kacau—terutama ketika gambar sumber berisik.  
@@ -223,8 +219,3 @@ ai.free_resources()
 Kami telah membahas **how to run OCR** dengan Aspose, mengunduh model Hugging Face sesuai permintaan, membuat prompt yang **corrects OCR errors**, dan akhirnya **free gpu memory** sehingga workstation Anda tetap responsif. Seluruh alur kerja masuk dalam satu file Python yang berdiri sendiri—tanpa skrip eksternal, tanpa penanganan model manual, dan tanpa alokasi GPU yang tertinggal.
 
 Langkah selanjutnya? Coba ganti `financial_prompt` dengan sebuah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

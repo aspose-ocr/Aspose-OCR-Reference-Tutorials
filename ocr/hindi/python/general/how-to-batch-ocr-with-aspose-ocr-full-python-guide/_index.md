@@ -25,10 +25,6 @@ title: Aspose OCR के साथ बैच OCR कैसे करें – �
 url: /hi/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ बैच OCR कैसे करें – पूर्ण Python गाइड
 
 क्या आप कभी सोचे हैं **how to batch OCR** को पूरी स्कैन की हुई PDFs या फ़ोटो की फ़ोल्डर पर बिना प्रत्येक फ़ाइल के लिए अलग स्क्रिप्ट लिखे लागू करना? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया पाइपलाइन में आपको **extract text from images** करने की जरूरत पड़ेगी, वर्तनी की गलतियों को सुधारना होगा, और अंत में आपने जो AI संसाधन आवंटित किए हैं उन्हें मुक्त करना होगा। यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है कि Aspose OCR, एक हल्का AI पोस्ट‑प्रोसेसर, और कुछ Python लाइनों के साथ यह कैसे किया जाए।
@@ -208,8 +204,3 @@ ai_processor.free_resources()
 OCR को बैच करना कोई कठिन काम नहीं होना चाहिए। Aspose OCR को एक हल्के AI मॉडल के साथ उपयोग करके, आपको एक **one‑stop solution** मिलता है जो **extracts text from images**, **applies spell check**, **corrects OCR errors**, और **frees AI resources** को साफ़-सुथरे ढंग से करता है। स्क्रिप्ट को एक टेस्ट फ़ोल्डर पर चलाएँ, अपने हार्डवेयर के अनुसार GPU लेयर काउंट को समायोजित करें, और आपके पास मिनटों में एक प्रोडक्शन‑रेडी पाइपलाइन होगी।
 
 क्या मॉडल को ट्यून करने, PDFs को हैंडल करने, या इसे वेब सर्विस में इंटीग्रेट करने के बारे में प्रश्न हैं? नीचे कमेंट छोड़ें या GitHub पर मुझे पिंग करें। कोडिंग का आनंद लें, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

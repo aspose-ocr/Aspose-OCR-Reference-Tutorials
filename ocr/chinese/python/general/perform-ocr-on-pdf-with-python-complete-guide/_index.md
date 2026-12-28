@@ -48,10 +48,6 @@ title: 使用Python对PDF进行OCR – 完整指南
 url: /zh/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 对 PDF 执行 OCR – 完整指南
 
 是否曾需要 **对 PDF 执行 OCR**，却不知从何入手？也许你手头有一堆扫描的合同，或是一本体积庞大的手册，拒绝配合你平常的文本提取工具。简而言之，你想 **加载 PDF 进行 OCR**，提取文本，并快速预览——且不让机器内存爆炸。
@@ -300,8 +296,3 @@ Recitals: Whereas, the parties desire to ...
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

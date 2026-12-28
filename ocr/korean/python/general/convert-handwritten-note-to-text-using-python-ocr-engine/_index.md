@@ -61,10 +61,6 @@ title: Python OCR 엔진을 사용하여 손글씨 메모를 텍스트로 변환
 url: /ko/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 엔진으로 손글씨 노트를 텍스트로 변환하기
 
 시간을 들여 직접 타이핑하지 않고 **손글씨 노트를 텍스트로 변환**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—학생, 연구원, 사무직 모두가 같은 질문을 합니다. 좋은 소식은? 몇 줄의 Python 코드와 강력한 OCR 엔진만 있으면 무거운 작업을 대신해 줍니다.
@@ -259,8 +255,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

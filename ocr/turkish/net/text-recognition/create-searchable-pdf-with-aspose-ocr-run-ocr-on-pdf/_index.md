@@ -52,10 +52,6 @@ title: Aspose OCR ile Aranabilir PDF Oluşturun – PDF Üzerinde OCR Çalışt�
 url: /tr/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Aranabilir PDF Oluşturma – PDF Üzerinde OCR Çalıştırma
 
 Hiç taranmış belgeler yığınından **aranabilir PDF oluşturma** dosyaları oluşturmanız gerekti mi? Yalnız değilsiniz. Birçok ofis iş akışında, tamamen aranabilir bir arşive ulaşmanızın önündeki tek engel, PDF sayfalarında OCR çalıştıran birkaç satır kod.
@@ -272,8 +268,3 @@ Aspose OCR for .NET ile **aranabilir PDF** dosyalarının nasıl **oluşturulaca
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

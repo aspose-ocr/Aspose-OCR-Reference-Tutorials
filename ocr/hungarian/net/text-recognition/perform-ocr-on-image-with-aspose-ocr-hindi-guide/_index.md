@@ -55,10 +55,6 @@ title: Kép OCR-olása az Aspose OCR segítségével – Hindi útmutató
 url: /hu/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen az Aspose OCR-rel – Hindi útmutató
 
 Valaha szükséged volt **OCR végrehajtására képen** fájlokon, de elakadtál a hindi karakterek kinyerésében? Nem vagy egyedül – sok fejlesztő szembesül ezzel, amikor először próbál meg nem latin írásrendszereket olvasni. A jó hír, hogy az Aspose OCR ezt meglehetősen egyszerűvé teszi, ráadásul teljesen offline is használható.
@@ -258,7 +254,6 @@ Van kérdésed vagy elakadtál? Írj egy megjegyzést – jó kódolást!
 
 ![Perform OCR on image example
 
-
 ## What Should You Learn Next?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -266,8 +261,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Képszöveg felismerése több nyelven az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Képről szöveg kinyerése – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

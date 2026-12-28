@@ -23,10 +23,6 @@ title: Periksa Bendera Lisensi di Aspose OCR – Panduan Cepat untuk Memverifika
 url: /id/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # periksa flag lisensi – Verifikasi Lisensi Aspose OCR di C#
 
 Pernah bertanya‑tanya bagaimana cara **check license flag** untuk Aspose OCR tanpa harus menggali dokumen yang tak berujung? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan saat mencoba mengetahui apakah aplikasi mereka berjalan dengan lisensi penuh atau terjebak dalam mode evaluasi. Kabar baik? Ini hanya satu baris kode di C#, dan Anda akan melihat hasilnya secara langsung.
@@ -226,8 +222,3 @@ Apa selanjutnya? Cobalah mengintegrasikan pemeriksaan ini ke dalam pipeline OCR 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, semoga proses OCR Anda selalu berlisensi penuh! 
 
 ![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

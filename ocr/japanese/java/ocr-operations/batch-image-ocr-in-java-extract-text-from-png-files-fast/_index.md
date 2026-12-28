@@ -21,10 +21,6 @@ title: Javaによるバッチ画像OCR – PNGファイルからテキストを�
 url: /ja/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでバッチ画像OCR – PNGファイルからテキストを高速抽出
 
 PNGスキャンのフォルダーで **バッチ画像OCR** を実行したいけど速度が心配、ということはありませんか？ あなたは一人ではありません。実際のプロジェクト—請求書のデジタル化、スキャンした書籍のアーカイブ、領収書の処理—では、開発者は **PNGからテキストを抽出** する必要があり、かつ迅速かつ信頼性が求められます。  
@@ -223,8 +219,3 @@ A: はい。Aspose ライブラリを含む JAR をパッケージ化し、AWS L
 コーディングを楽しんでください。そして、テキスト抽出が迅速かつ正確でありますように！ 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="複数の PNG ファイルを処理する並列 OCR ワーカーを示す図"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

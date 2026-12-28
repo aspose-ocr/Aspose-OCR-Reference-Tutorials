@@ -20,10 +20,6 @@ title: C# OCR 教程 – 将图像转换为可搜索的 PDF
 url: /zh/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – 将图像转换为可搜索的 PDF
 
 是否曾想过在 C# 项目中 **识别文本图像** 文件，而不必寻找第三方服务？你并不孤单。在许多实际应用中——比如发票扫描器、收据跟踪器或多语言文档存档——开发者需要一个可靠的本地 OCR 引擎，并且还能输出置信度分数。
@@ -224,8 +220,3 @@ dotnet run
 ---
 
 ![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

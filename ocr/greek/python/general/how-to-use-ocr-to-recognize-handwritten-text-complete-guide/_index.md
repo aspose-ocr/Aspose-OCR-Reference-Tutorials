@@ -26,10 +26,6 @@ title: Πώς να χρησιμοποιήσετε OCR για την αναγνώ
 url: /el/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR για την Αναγνώριση Χειρόγραφου Κειμένου – Πλήρης Οδηγός
 
 Πώς να χρησιμοποιήσετε OCR για χειρόγραφες σημειώσεις είναι μια ερώτηση που πολλοί προγραμματιστές κάνουν όταν χρειάζεται να ψηφιοποιήσουν σκίτσα, πρακτικά συναντήσεων ή γρήγορες ιδέες. Σε αυτόν τον οδηγό θα περάσουμε από τα ακριβή βήματα για την αναγνώριση χειρόγραφου κειμένου, την εξαγωγή του και τη μετατροπή μιας χειρόγραφης εικόνας σε καθαρά, αναζητήσιμα strings.  
@@ -218,8 +214,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 Σας δείξαμε **πώς να χρησιμοποιήσετε OCR** για την αναγνώριση χειρόγραφου κειμένου, την εξαγωγή του και τη βελτίωση του αποτελέσματος σε ένα χρήσιμο string. Το πλήρες script είναι έτοιμο για εκτέλεση, η ροή εργασίας εξηγείται βήμα‑βήμα, και έχετε τώρα μια λίστα ελέγχου για κοινά edge cases. Πάρτε μια φωτογραφία της επόμενης σημείωσης της συνάντησής σας, τροφοδοτήστε τη στο script, και αφήστε τη μηχανή να κάνει την πληκτρολόγηση για εσάς.  
 
 Καλό coding, και ας είναι πάντα αναγνώσιμες οι σημειώσεις σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

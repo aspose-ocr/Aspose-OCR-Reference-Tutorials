@@ -56,10 +56,6 @@ title: 如何使用 Aspose OCR Python 執行光學字符辨識
 url: /zh-hant/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR Python 執行 OCR
 
 有沒有想過 **如何使用 Python 對收據、發票或任何掃描文件執行 OCR**？你並非唯一有此需求的人。在許多實務專案中，從影像中擷取文字是自動化、分析或歸檔的第一步。  
@@ -273,8 +269,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

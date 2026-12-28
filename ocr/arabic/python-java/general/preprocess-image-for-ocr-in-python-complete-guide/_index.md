@@ -65,10 +65,6 @@ title: معالجة مسبقة للصورة للتعرف الضوئي على ا�
 url: /ar/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصورة مسبقًا للتعرف الضوئي على الأحرف (OCR) في بايثون – دليل شامل
 
 هل تساءلت يومًا كيف **preprocess image for OCR** بحيث يكون النص نظيفًا وموثوقًا؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما تكون الصفحة الممسوحة مائلة أو التباين غير متساوٍ. الخبر السار هو أن بضع أسطر من بايثون يمكنها تصحيح ذلك الفوضى، تحويل الصورة إلى ثنائية، وإعطائك نصًا واضحًا وقابلًا للبحث.
@@ -260,8 +256,3 @@ Happy coding, and may your OCR always be crisp!
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية استخدام AspOCR: مرشحات معالجة الصورة لـ OCR في .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

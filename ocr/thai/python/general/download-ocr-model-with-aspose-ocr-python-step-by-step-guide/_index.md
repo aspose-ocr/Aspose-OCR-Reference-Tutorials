@@ -22,10 +22,6 @@ title: ดาวน์โหลดโมเดล OCR ด้วย Aspose OCR Py
 url: /th/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดาวน์โหลดโมเดล ocr – Complete Aspose OCR Python Tutorial
 
 เคยสงสัยไหมว่า **download ocr model** ทำอย่างไรโดยใช้ Aspose OCR ใน Python โดยไม่ต้องค้นหาเอกสารยาว ๆ? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อโมเดลไม่มีอยู่ในเครื่องและ SDK แสดงข้อผิดพลาดที่ไม่ชัดเจน ข่าวดีคือ? วิธีแก้เพียงไม่กี่บรรทัด และคุณจะมีโมเดลพร้อมใช้งานในไม่กี่นาที
@@ -248,8 +244,3 @@ Model is ready at: C:\ocr_models\openai_gpt2
 ต่อไปคุณอาจอยากสำรวจการเรียก OCR จริง (`ocr_ai.recognize_image(...)`) หรือทดลองโมเดล Hugging Face อื่นเพื่อเพิ่มความแม่นยำ ไม่ว่าคุณจะทำอย่างไร พื้นฐานที่คุณสร้างไว้—การตั้งค่าชัดเจน, การดาวน์โหลดอัตโนมัติ, และการตรวจสอบเส้นทาง—จะทำให้การรวมระบบในอนาคตเป็นเรื่องง่าย
 
 มีคำถามเกี่ยวกับกรณีขอบ หรืออยากแชร์วิธีที่คุณปรับเปลี่ยนโฟลเดอร์โมเดลสำหรับการปรับใช้บนคลาวด์? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

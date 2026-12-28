@@ -73,10 +73,6 @@ title: Abszolút útvonal lekérése Java-ban – teljes útmutató
 url: /hu/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abszolút útvonal lekérése java – teljes útmutató
 
 Ha szükséged van **get absolute path java**-ra egy mappához, amely OCR erőforrásokat tárol, ez az útmutató megmutatja a pontos kódot a hely konfigurálásához és olvasásához. Az első két mondat végére látni fogod, hogyan oldja fel a Resources API az útvonalat egy abszolút fájlrendszer‑helyre.
@@ -258,8 +254,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan OCR-elj PDF dokumentumokat az Aspose.OCR for Java segítségével](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Hogyan nyerj ki szöveget URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

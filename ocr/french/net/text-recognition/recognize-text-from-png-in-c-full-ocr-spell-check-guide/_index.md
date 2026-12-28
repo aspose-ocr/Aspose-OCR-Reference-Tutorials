@@ -23,10 +23,6 @@ title: Reconnaître du texte à partir d’un PNG en C# – Guide complet d’OC
 url: /fr/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaître du texte à partir de PNG – Tutoriel complet C# OCR & vérification orthographique
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir de png** mais vous ne saviez pas quelle bibliothèque choisir ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils abordent pour la première fois l'extraction de données à partir d'images. Bonne nouvelle ? Avec Aspose OCR, vous pouvez charger un fichier image en C#, extraire le texte, et même exécuter un correcteur orthographique intégré — le tout en quelques lignes.
@@ -232,8 +228,3 @@ Chacune de ces options s’appuie sur les étapes de base que nous avons couvert
 Nous avons parcouru un exemple complet, de bout en bout, qui montre comment **reconnaître du texte à partir de png** en C#, **charger correctement un fichier image C#**, puis **extraire du texte à partir d’une image C#** tout en détectant les fautes d’orthographe. Le code est autonome, les explications couvrent à la fois le « comment » et le « pourquoi », et vous disposez désormais d’une base solide pour toute fonctionnalité basée sur l’OCR dont vous pourriez avoir besoin.
 
 Essayez-le, ajustez les options de prétraitement, et voyez à quel point votre texte extrait peut devenir propre. Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous — bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

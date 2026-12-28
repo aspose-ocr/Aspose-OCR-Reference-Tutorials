@@ -23,10 +23,6 @@ title: Измерение времени инференса – загрузк
 url: /ru/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Измерение времени вывода – загрузка модели GGUF и оптимизация GPU
 
 Когда‑нибудь вам нужно было **измерить время вывода** для большой языковой модели, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем же, когда впервые скачивают файл GGUF с Hugging Face и пытаются запустить его на смешанной конфигурации CPU/GPU.
@@ -217,8 +213,3 @@ A: Да. Вызовите `ai_engine.run_model(...)` (или аналогичн�
 - Комбинацию модели с реальным OCR‑конвейером вместо использованного здесь фиктивного текста.
 
 Счастливого кодинга, и пусть ваши показатели задержки всегда остаются низкими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Αποθήκευση πίνακα ως CSV σε C# – Πλήρης οδ�
 url: /el/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Πίνακα ως CSV σε C# – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε πίνακα ως CSV** όταν το μόνο που έχετε είναι μια σαρωμένη απόδειξη ή ένα στιγμιότυπο οθόνης ενός υπολογιστικού φύλλου; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα τα δεδομένα προέρχονται από εικόνες, και η εξαγωγή τους σε μορφή που μπορεί να διαβαστεί από μηχανή μοιάζει με τράβηγμα δοντιών.  
@@ -262,8 +258,3 @@ class Program
 Πειραματιστείτε ελεύθερα—αλλάξτε το διαχωριστικό, προσθέστε καταγραφή, ή ενσωματώστε το σε ένα web API που λαμβάνει εικόνες σε πραγματικό χρόνο. Ο ουρανός είναι το όριο, και τώρα έχετε μια σταθερή βάση για οποιαδήποτε ροή εργασίας **αποθήκευσης πίνακα ως CSV**.
 
 Καλή προγραμματιστική, και οι CSV σας να είναι πάντα τέλεια ευθυγραμμισμένες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: OCR végrehajtása képen az Aspose OCR és LLM segítségével – Telje
 url: /hu/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen Aspose OCR & LLM segítségével – Teljes útmutató
 
 Szerettél volna **OCR-t végrehajtani képfájlokon**, de elakadtál a „hol is kezdjem?” kérdésnél? Nem vagy egyedül – sok fejlesztő találkozik ezzel a falakkal, amikor először foglalkozik dokumentumautomatizálással. A jó hír, hogy az Aspose OCR és egy könnyű LLM a Hugging Face‑ről néhány Python sorral nyers beolvasást egy számla tiszta, kereshető szöveggé alakíthat.
@@ -249,8 +245,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek tov�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

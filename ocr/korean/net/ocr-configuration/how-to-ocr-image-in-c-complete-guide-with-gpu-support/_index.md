@@ -23,10 +23,6 @@ title: C#에서 이미지 OCR하는 방법 – GPU 지원 완전 가이드
 url: /ko/net/ocr-configuration/how-to-ocr-image-in-c-complete-guide-with-gpu-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 OCR 하는 방법 – GPU 지원 완전 가이드
 
 .NET 앱에서 직접 **how to OCR image** 파일을 처리하고 싶으셨나요? 여러분만 그런 것이 아닙니다—개발자들은 PDF, TIFF, 사진 등에서 텍스트를 추출해야 할 일이 많으며, 특히 대용량 스캔 문서를 다룰 때 더욱 그렇습니다. 좋은 소식은 Aspose.OCR을 사용하면 몇 줄의 코드만으로 **extract image text** 를 할 수 있고, **enable GPU** 가속을 통해 처리 속도를 높일 수도 있다는 점입니다.
@@ -196,8 +192,3 @@ converted from image to editable characters.
 직접 몇 개의 스캔 파일을 가지고 실험해 보세요—이미지 포맷을 바꾸고, GPU 플래그를 토글해 보면서 성능 변화를 확인해 보시기 바랍니다. 준비가 되었다면 언어 사전, 바운딩 박스 추출 등 고급 기능을 탐색해 솔루션을 한층 더 스마트하게 만들어 보세요.
 
 Happy coding, and may your OCR pipelines be fast, accurate, and hassle‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

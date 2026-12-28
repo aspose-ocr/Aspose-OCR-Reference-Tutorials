@@ -73,10 +73,6 @@ title: 如何下载 OCR 语言并从图像中提取文本
 url: /zh/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何下载 OCR 语言并从图像中提取文本
 
 如果您需要 **download OCR language** 资源并从图像中提取文本，本指南将向您展示如何使用 Aspose.OCR 完成此操作。无论源文件是包含西里尔字符的 PNG 还是其他受支持的格式，您都将获得一个完整、可运行的解决方案。
@@ -269,8 +265,3 @@ A: 每个 `OcrEngine` 实例并非线程安全。如果需要高吞吐量处理�
 - [如何在 C# 中执行 OCR – 使用 Aspose 识别西里尔文本](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [如何下载 OCR 资源并在 C# 中识别图像文本](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [如何下载 Aspose.OCR 模型并在 C# 中从 PNG 提取文本](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

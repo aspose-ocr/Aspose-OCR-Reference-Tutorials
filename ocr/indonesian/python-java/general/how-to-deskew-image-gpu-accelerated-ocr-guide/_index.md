@@ -23,10 +23,6 @@ title: Cara Mengoreksi Kemiringan Gambar – Panduan OCR yang Dipercepat GPU
 url: /id/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Panduan OCR Berakselerasi GPU
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** ketika kwitansi Anda datang dengan sudut yang aneh? Anda tidak sendirian; foto yang miring dapat mengubah kwitansi yang seharusnya mudah dibaca menjadi berantakan. Kabar baiknya, dengan beberapa baris Python Anda dapat melakukan auto‑deskew, meningkatkan kontras, dan mengekstrak teks bersih—tanpa perlu Photoshop manual.  
@@ -201,8 +197,3 @@ Kami telah membahas **cara mengoreksi kemiringan gambar** menggunakan mesin OCR 
 Cobalah dengan beberapa kwitansi Anda sendiri, sesuaikan tingkat kontras, dan biarkan OCR melakukan pekerjaan berat. Jika Anda menemukan keanehan, tinjau kembali tabel kasus tepi di atas—sebagian besar masalah hanya memerlukan penyesuaian kecil.
 
 Selamat coding, semoga gambar Anda selalu lurus dan terang!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

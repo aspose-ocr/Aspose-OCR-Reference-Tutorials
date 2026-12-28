@@ -51,10 +51,6 @@ title: Crea PDF Ricercabile con Python – Guida Passo‑Passo
 url: /it/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile con Python – Guida Passo‑Passo
 
 Ti sei mai chiesto come **creare PDF ricercabili** da una pagina scansionata senza dover gestire decine di strumenti? Non sei il solo. In molti flussi di lavoro d'ufficio un TIFF o JPEG scansionato finisce su un'unità condivisa, e la persona successiva deve copiare‑incollare il testo manualmente—un'operazione dolorosa, soggetta a errori e dispendiosa in termini di tempo.  
@@ -229,14 +225,8 @@ Hai altre domande su **how to run OCR** in altri linguaggi o framework? Lascia u
 
 ![Diagram showing the flow from scanned image → OCR engine → searchable PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 - [Come fare OCR di PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Converti Immagini in PDF C# – Salva Risultato OCR Multi‑pagina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Come fare OCR di Testo Immagine con Lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

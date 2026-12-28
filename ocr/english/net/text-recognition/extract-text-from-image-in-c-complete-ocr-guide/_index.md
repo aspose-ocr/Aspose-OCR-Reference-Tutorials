@@ -24,10 +24,6 @@ title: Extract Text from Image in C# – Complete OCR Guide
 url: /net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in C# – Complete OCR Guide
 
 Ever needed to **extract text from image** but weren’t sure which library would handle a gigantic TIFF without choking? You’re not alone. In many real‑world projects—think invoice digitization or archival of scanned books—the ability to load image for OCR and then recognize text from TIFF quickly becomes a make‑or‑break feature.
@@ -175,8 +171,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 You now have a complete, end‑to‑end example that **extracts text from image** files using Aspose OCR in C#. By loading the image for OCR, invoking the engine to recognize text from TIFF, and handling GPU vs. CPU scenarios, this tutorial gives you a production‑ready foundation you can adapt to invoices, passports, or any scanned document.
 
 What’s next? Try swapping the TIFF for a multi‑page PDF, experiment with custom language packs, or pipe the output into a natural‑language processing pipeline for automated data extraction. The sky’s the limit—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

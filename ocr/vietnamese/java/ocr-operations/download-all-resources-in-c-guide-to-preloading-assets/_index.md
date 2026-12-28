@@ -36,10 +36,6 @@ title: Tải xuống tất cả tài nguyên trong C# – hướng dẫn tải t
 url: /vi/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải xuống tất cả tài nguyên trong C# – hướng dẫn tải trước các tài sản
 
 Nếu bạn cần **tải xuống tất cả tài nguyên** trước khi ứng dụng của bạn khởi động, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh. Tải trước các tài sản giúp giảm độ trễ lần chạy đầu tiên và đảm bảo rằng các mô hình cần thiết, chẳng hạn như engine OCR, có sẵn khi người dùng khởi tạo yêu cầu.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách trích xuất OCR – Cấu hình OCR](/ocr/english/net/ocr-configuration/)
 - [Cách đặt số lượng luồng để cải thiện độ chính xác OCR trong .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Cách batch ảnh OCR với List trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

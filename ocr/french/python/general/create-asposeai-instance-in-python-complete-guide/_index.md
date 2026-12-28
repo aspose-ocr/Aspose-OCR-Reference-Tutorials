@@ -49,10 +49,6 @@ title: Créer une instance AsposeAI en Python – Guide complet
 url: /fr/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une instance AsposeAI en Python – Guide complet
 
 Vous avez déjà eu besoin de **create AsposeAI instance** dans un projet Python mais vous ne saviez pas quels arguments de constructeur utiliser ? Vous n'êtes pas seul. Que vous prototypiez une démonstration rapide ou que vous construisiez un service d'IA de niveau production, obtenir la bonne instance est la première étape vers des résultats fiables.
@@ -225,8 +221,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment extraire OCR – Configuration OCR](/ocr/english/net/ocr-configuration/)
 - [Extraire le texte d’image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire du texte d’images en utilisant l’opération OCR sur des dossiers](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

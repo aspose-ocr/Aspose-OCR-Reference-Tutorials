@@ -22,10 +22,6 @@ title: Java에서 OCR을 위한 이미지 로드 – 단계별 가이드
 url: /ko/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR용 이미지 로드 – 완전 프로그래밍 가이드
 
 이미지를 **OCR용으로 로드**해야 하는데 어떤 호출을 해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—대부분의 개발자는 첫 번째 이미지가 들어오고 OCR 엔진이 혼란스러워 할 때 이 장벽에 부딪힙니다. 좋은 소식은 올바른 단계를 알면 해결책이 꽤 직관적이라는 점입니다.
@@ -201,8 +197,3 @@ OCR 엔진이 텍스트를 찾지 못하면 `ocrResult.getText()`는 빈 문자�
 다음에는 다양한 이미지 포맷(TIFF, BMP)을 실험하거나 OpenCV 전처리 단계를 추가해 잡음이 많은 스캔의 정확도를 높여보세요. 여러 페이지를 처리하고 싶다면 `RoiOcrExample`의 루프를 페이지 인덱스로 확장해 보세요.
 
 코딩 즐겁게, OCR 결과가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

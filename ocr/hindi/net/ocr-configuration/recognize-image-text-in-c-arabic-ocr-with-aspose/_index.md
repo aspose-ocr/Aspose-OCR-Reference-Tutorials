@@ -24,10 +24,6 @@ title: C# में छवि पाठ को पहचानें – Aspose 
 url: /hi/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज टेक्स्ट पहचानें – Arabic OCR with Aspose
 
 क्या आपको कभी **इमेज टेक्स्ट** को पहचानने की ज़रूरत पड़ी है, जैसे कि एक रसीद जो अरबी में लिखी हो, लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को राइट‑टू‑लेफ़्ट स्क्रिप्ट्स के साथ काम करते समय यही समस्या आती है। इस ट्यूटोरियल में हम एक पूरी, तैयार‑चलाने योग्य C# OCR उदाहरण के माध्यम से दिखाएंगे कि कैसे अरबी टेक्स्ट निकाला जाए, आवश्यक भाषा मॉडल को स्वचालित रूप से डाउनलोड किया जाए, और परिणाम को कंसोल में प्रिंट किया जाए।
@@ -217,8 +213,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - समाधान को हिब्रू या फ़ारसी जैसी अन्य राइट‑टू‑लेफ़्ट भाषाओं के लिए एक्सटेंड करना।
 
 इसे आज़माएँ, प्री‑प्रोसेसिंग विकल्पों को ट्यून करें, और OCR को भारी काम करने दें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

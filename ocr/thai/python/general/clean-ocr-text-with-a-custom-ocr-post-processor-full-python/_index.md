@@ -30,10 +30,6 @@ title: ทำความสะอาดข้อความ OCR ด้วย�
 url: /th/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำความสะอาดข้อความ OCR ด้วยตัวประมวลผลหลัง OCR แบบกำหนดเอง – คู่มือ Python ฉบับเต็ม
 
 เคยต้องการ **clean OCR text** แต่ผลลัพธ์ดิบกลับมีปัญหาเรื่องการขึ้นบรรทัดใหม่, ช่องว่างเกิน, และอักขระที่ความเชื่อมั่นต่ำหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของโลกจริง เครื่อง OCR จะให้คุณเป็นข้อความก้อนเดียวพร้อมคะแนนความเชื่อมั่น, แล้วคุณต้องหาวิธีแปลงให้เป็นประโยชน์  
@@ -245,8 +241,3 @@ print("Structured JSON:", structured_result.text)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

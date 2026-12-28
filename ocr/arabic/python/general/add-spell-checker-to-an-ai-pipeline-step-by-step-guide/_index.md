@@ -53,10 +53,6 @@ title: إضافة مدقق إملائي إلى خط أنابيب الذكاء ا
 url: /ar/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مدقق إملائي إلى خط أنابيب الذكاء الاصطناعي – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إضافة مدقق إملائي** إلى خط أنابيب الذكاء الاصطناعي، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعرف على كيفية تعيين معالج لاحق، إضافة معالجة لاحقة، وتطبيق التدقيق الإملائي بأقل قدر من الشيفرة.
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - [تحسين دقة OCR باستخدام التدقيق الإملائي في الصور](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [معالجة OCR لاحقاً – الحصول على خيارات الأحرف](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [كيفية استخدام AspOCR: تمهيد فلاتر OCR للصور لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

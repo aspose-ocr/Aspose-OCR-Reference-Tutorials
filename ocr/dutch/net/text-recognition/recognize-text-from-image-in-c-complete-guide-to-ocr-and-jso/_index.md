@@ -22,10 +22,6 @@ title: tekst herkennen uit afbeelding in C# – Complete gids voor OCR en JSON
 url: /nl/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding herkennen – volledige C# OCR‑tutorial
 
 Heb je ooit tekst uit een afbeelding moeten herkennen maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. In veel real‑world apps—uitgaven trackers, bon scanners, of documentarchieven—het betrouwbaar extraheren van tekst is de eerste hindernis.  
@@ -290,8 +286,3 @@ Volgende stappen? Probeer de JSON te voeden aan een front‑end dat de begrenzin
 Heb je meer vragen over OCR, Aspose of JSON‑verwerking? Laat een reactie achter hieronder, en happy coding! 
 
 ![Voorbeeld van bonafbeelding voor tekst uit afbeelding herkennen](receipt.jpg "Voorbeeld van bonafbeelding")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

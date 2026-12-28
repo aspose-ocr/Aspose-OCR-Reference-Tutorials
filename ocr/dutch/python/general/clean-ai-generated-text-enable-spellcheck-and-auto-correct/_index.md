@@ -26,10 +26,6 @@ title: Schoon AI‑gegenereerde tekst – Schakel spellingcontrole en autocorrec
 url: /nl/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clean AI Generated Text – Spellingscontrole en automatisch corrigeren inschakelen
 
 Heb je ooit een alinea van een LLM gekregen die er op het eerste gezicht goed uitziet maar vol zit met sluwe typefouten? Dat is het klassieke **clean ai generated text**-probleem, en het gebeurt vaker dan je zou denken. In deze tutorial lopen we precies door **how to enable spellcheck**, koppelen we de ingebouwde post‑processor, en eindigen we met een gepolijste, automatisch gecorrigeerde output die je direct in je app kunt gebruiken.
@@ -196,8 +192,3 @@ Voel je vrij om te experimenteren: vervang de ingebouwde spell‑check door een 
 ---
 
 *Veel plezier met coderen!* Als je tegen vreemde problemen aanloopt tijdens het **cleaning AI generated text**, laat dan een reactie achter of ping me op Twitter. Laten we die outputs sprankelend houden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

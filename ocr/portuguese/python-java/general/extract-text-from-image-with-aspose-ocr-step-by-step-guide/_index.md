@@ -24,10 +24,6 @@ title: Extrair texto de imagem com Aspose OCR – Guia passo a passo
 url: /pt/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo
 
 Precisa **extrair texto de imagem** rapidamente? Você não está sozinho—desenvolvedores lidam constantemente com digitalizações ruidosas, recibos e faturas. Neste tutorial, percorreremos uma solução completa que não só mostra como *extrair texto de imagem*, mas também demonstra como **definir região de interesse**, **carregar imagem para OCR** e obter a linha exata que você precisa de uma fatura.  
@@ -197,8 +193,3 @@ Pronto para o próximo passo? Tente integrar este script em uma API Flask para q
 Feliz codificação, e que seu texto extraído esteja sempre limpo!  
 
 ![Diagrama de fluxo mostrando como extrair texto de imagem usando Aspose OCR](workflow.png){: .center-image alt="Fluxo de trabalho para extrair texto de imagem usando Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

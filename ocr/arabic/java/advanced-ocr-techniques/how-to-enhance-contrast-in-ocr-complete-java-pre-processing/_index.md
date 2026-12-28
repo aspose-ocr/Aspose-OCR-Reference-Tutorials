@@ -23,10 +23,6 @@ title: كيفية تحسين التباين في التعرف الضوئي عل�
 url: /ar/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين التباين في OCR – دليل شامل للمعالجة المسبقة في Java
 
 هل تساءلت يومًا **كيف يمكن تحسين التباين** بحيث يقرأ محرك OCR الخاص بك النص فعليًا بدلاً من إنتاج هراء؟ لست وحدك. يواجه معظم المطورين صعوبة عندما تكون صورة المصدر باهتة، مائلة، أو مليئة بالبقع، والنتيجة فشل محبط في “التعرف على النص من الصورة”.  
@@ -211,8 +207,3 @@ Thank you for your business!
 ### ترميز سعيد!
 
 الآن تعرف **how to enhance contrast** والقصة الكاملة للمعالجة المسبقة التي تحول مسحًا فوضويًا إلى نص نظيف قابل للبحث. اترك تعليقًا إذا واجهت أي صعوبات، أو شارك كيف خصصت خط الأنابيب لمشاريعك الخاصة. دعونا نستمر في مناقشة OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

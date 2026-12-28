@@ -47,10 +47,6 @@ title: जावा प्रोजेक्ट को Maven से संकल
 url: /hi/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven के साथ Java प्रोजेक्ट को कंपाइल करें और कमांड लाइन से चलाएँ
 
 यदि आपको **compile java project maven** करने की आवश्यकता है और टर्मिनल से सीधे परिणामी क्लास लॉन्च करनी है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे। ट्यूटोरियल के अंत तक आप पुराने आर्टिफैक्ट्स को साफ़ कर सकेंगे, सोर्स कोड को कंपाइल कर सकेंगे, और एक ही Maven कमांड चेन का उपयोग करके **execute java class command line** कर सकेंगे।
@@ -205,8 +201,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 - [How to Use OCR in Java – Complete Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Run OCR on Image with Java – Complete Aspose OCR Guide](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [How to Perform OCR with Aspose OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

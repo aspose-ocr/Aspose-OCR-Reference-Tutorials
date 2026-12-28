@@ -52,10 +52,6 @@ title: Aspose OCR đọc VIN trong Java – trích xuất số nhận dạng xe 
 url: /vi/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR đọc VIN trong Java – trích xuất số nhận dạng xe nhanh
 
 Nếu bạn cần **đọc số nhận dạng phương tiện (VIN) từ một bức ảnh** và bạn đang làm việc với Java, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách sử dụng **Aspose OCR đọc VIN** để lấy chuỗi VIN 17 ký tự từ một hình ảnh, cô lập vùng chứa nó và xác thực kết quả. Dù bạn đang xây dựng bảng điều khiển quản lý đội xe hay một công cụ tra cứu VIN một lần, các bước dưới đây sẽ cung cấp cho bạn một giải pháp đáng tin cậy, sẵn sàng cho môi trường sản xuất.
@@ -286,10 +282,3 @@ Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn rõ nét!
 - [Trích xuất văn bản từ ảnh Java với Aspose.OCR Chế độ phát hiện vùng](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Tiền xử lý ảnh OCR trong Java tăng độ chính xác trích xuất văn bản](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Trích xuất văn bản từ ảnh bằng Aspose.OCR – Ký tự cho phép](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

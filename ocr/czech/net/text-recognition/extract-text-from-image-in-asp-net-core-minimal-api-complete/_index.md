@@ -56,10 +56,6 @@ title: Extrahování textu z obrázku v ASP.NET Core Minimal API – kompletní 
 url: /cs/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v ASP.NET Core Minimal API – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **extrahovat text z obrázku** bez zbytečného boje s těžkými frameworky? Nejste sami. Mnoho vývojářů potřebuje rychlý způsob, jak uživatelům umožnit nahrát obrázek a získat zpět surové znaky, ať už jde o skenování účtenek, digitalizaci ručně psaných poznámek nebo napájení vyhledávacího indexu.
@@ -297,8 +293,3 @@ Máte otázky ohledně zpracování PDF, hromadného zpracování nebo ladění 
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

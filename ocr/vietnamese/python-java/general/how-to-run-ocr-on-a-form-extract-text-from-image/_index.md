@@ -23,10 +23,6 @@ title: cách chạy OCR trên biểu mẫu – trích xuất văn bản từ hì
 url: /vi/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chạy OCR trên mẫu – trích xuất văn bản từ hình ảnh
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên tài liệu đã quét mà không phải mất hàng giờ với các thư viện khó hiểu chưa? Bạn không đơn độc. Trong nhiều dự án—dù là số hoá hoá đơn, lưu trữ hợp đồng, hay lấy dữ liệu từ các mẫu viết tay—việc **trích xuất văn bản từ hình ảnh** là một vấn đề hàng ngày.
@@ -152,8 +148,3 @@ Chúng ta đã bao phủ mọi thứ bạn cần để **cách chạy OCR** trê
 Bước tiếp theo? Thử thay JPEG bằng TIFF đa trang, thử nghiệm các ngưỡng tin cậy khác nhau, hoặc tích hợp đầu ra vào cơ sở dữ liệu để tự động nhập dữ liệu. Khả năng là vô hạn tùy thuộc vào các tài liệu bạn cần xử lý.
 
 Có thêm câu hỏi về OCR, tiền xử lý ảnh, hay giấy phép? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

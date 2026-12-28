@@ -31,10 +31,6 @@ title: Trích xuất văn bản từ hình ảnh trong Python – Nhận dạng 
 url: /vi/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong Python – Nhận dạng văn bản nhanh
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không biết nên chọn thư viện nào? Nếu bạn từng tự hỏi *cách nhận dạng văn bản từ hình ảnh* mà không phải dùng các công cụ bên ngoài, bạn đang ở đúng nơi. Trong hướng dẫn này, chúng ta sẽ khởi động một công cụ OCR nhỏ, chỉ vào một bức ảnh và lấy văn bản ra—không hơn, không kém.
@@ -202,8 +198,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

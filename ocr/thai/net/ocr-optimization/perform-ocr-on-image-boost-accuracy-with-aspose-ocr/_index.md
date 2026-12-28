@@ -21,10 +21,6 @@ title: ทำ OCR บนรูปภาพ – เพิ่มความแม
 url: /th/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image – Boost Accuracy with Aspose OCR
 
 เคยต้อง **ทำ OCR บนไฟล์รูปภาพ** แต่ผลลัพธ์ออกมาดูเป็นอักษรผสมกันหรือเปล่า? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายโครงการจริง ๆ การสแกนที่มีเสียงรบกวนหรือเอียงอาจทำให้เครื่องมือ OCR ที่ดีที่สุดก็ทำงานผิดพลาด ทำให้ข้อความดูเหมือนพิมพ์โดยแมวเดินบนคีย์บอร์ด
@@ -236,8 +232,3 @@ class Program
 ลองปรับความแรงของฟิลเตอร์, ทดลองฟอร์แมตภาพต่าง ๆ, หรือรวมโค้ดนี้เข้าในบริการประมวลผลเอกสารขนาดใหญ่ได้เลย ท้องฟ้าเป็นขอบเขตเมื่อ pipeline OCR ของคุณแข็งแรง
 
 มีคำถามหรือกรณีการใช้งานที่น่าสนใจ? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 使用 Aspose AI 配置 OCR 模型路径 – 完整指南
 url: /zh/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose AI 配置 OCR 模型路径 – 完整指南
 
 是否曾经需要**配置 OCR 模型路径**却不知从何入手？你并不孤单。在许多项目中，模型位置是隐藏的 bug 源，尤其是当你想要自动下载和自定义后处理时。本教程将逐步展示如何设置模型目录、启用按需下载，并使用 **Aspose AI OCR** 助手接入类似拼写检查器的后处理器。
@@ -200,8 +196,3 @@ ai.free_resources()
 - [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 从图像提取文本 – 限定字符](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

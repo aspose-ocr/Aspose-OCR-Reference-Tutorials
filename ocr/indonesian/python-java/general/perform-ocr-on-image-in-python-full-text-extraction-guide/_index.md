@@ -65,8 +65,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: Lakukan OCR pada Gambar di Python – Panduan Ekstraksi Teks Lengkap
 url: /id/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lakukan OCR pada Gambar di Python – Panduan Ekstraksi Teks Lengkap
 
@@ -297,8 +293,3 @@ J: Pertimbangkan menambahkan filter penajaman sebelum `engine.recognize`. Banyak
 
 **T: Apakah skrip ini mendukung pemrosesan batch?**  
 J: Ya. Bungkus `perform_ocr` dalam loop yang iterasi daftar path file,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

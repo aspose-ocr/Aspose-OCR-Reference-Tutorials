@@ -33,10 +33,6 @@ title: OCR-afbeelding naar Excel – Complete gids voor het converteren van gesc
 url: /nl/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-afbeelding naar Excel – Complete gids voor het converteren van gescande tabellen naar Excel
 
 Heb je je ooit afgevraagd hoe je **OCR-afbeelding naar Excel** kunt doen zonder uren handmatig gegevens in te typen? Je bent niet de enige—veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer een klant een gescande tabel overhandigt en een nette spreadsheet verwacht. Het goede nieuws? Met een paar regels C# en Aspose.OCR kun je die foto in enkele seconden omzetten in een schoon Excel‑werkboek.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Hoe tekst uit een afbeelding te extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

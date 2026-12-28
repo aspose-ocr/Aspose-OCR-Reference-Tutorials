@@ -25,10 +25,6 @@ title: Jalankan OCR pada Gambar dengan GPU di C# – Panduan Pemrograman Lengkap
 url: /id/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar dengan GPU di C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **run OCR on image** file tetapi menemukan versi CPU sangat lambat? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—pikirkan pemindai faktur atau arsip dokumen berskala besar—bottlenecknya adalah mesin OCR itu sendiri.  
@@ -277,8 +273,3 @@ class GpuExample
 ## Kesimpulan
 
 Anda sekarang memiliki **complete, end‑to‑end solution** untuk **run OCR on image**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

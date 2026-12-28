@@ -47,10 +47,6 @@ title: Python'da OCR Nasıl Kullanılır – Görsellerden Metin Çıkarma
 url: /tr/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Kullanılır – Görüntülerden Metin Çıkarma
 
 Ever wondered **how to use OCR** in a Python project? You're not the only one. Whether you're building a receipt scanner, a document archiver, or just curious about turning a screenshot into editable text, the ability to **extract text from image** files is a game‑changer.
@@ -265,8 +261,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

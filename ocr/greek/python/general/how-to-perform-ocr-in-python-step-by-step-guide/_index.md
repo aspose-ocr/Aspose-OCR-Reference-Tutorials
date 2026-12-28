@@ -24,10 +24,6 @@ title: Πώς να εκτελέσετε OCR στην Python – Οδηγός β�
 url: /el/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Python – Οδηγός Βήμα‑Βήμα
 
 Έχετε χρειαστεί ποτέ να **εκτελέσετε OCR** σε ένα στιγμιότυπο οθόνης που περιέχει τόσο λατινικούς όσο και κυριλλικούς χαρακτήρες; Δεν είστε μόνοι. Σε πολλά έργα—είτε πρόκειται για ψηφιοποίηση αποδείξεων, ευρετηρίαση πολυγλωσσικών εγγράφων, ή δημιουργία ενός αναζητήσιμου αρχείου—**πώς να εκτελέσετε OCR** γρήγορα γίνεται μια ερώτηση που απασχολεί πολλούς.  
@@ -229,8 +225,3 @@ python ocr_demo.py path/to/multilingual.png
 - Ενσωμάτωση του βήματος OCR σε Flask API ώστε άλλες υπηρεσίες να το καλούν.  
 
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, η κοινότητα γύρω από τις περισσότερες βιβλιοθήκες OCR είναι ενεργή—αναζητήστε “ocr library language pack installation” ή αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική δουλειά, και απολαύστε τη μετατροπή εικόνων σε αναζητήσιμο κείμενο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

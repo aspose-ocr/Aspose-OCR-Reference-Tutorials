@@ -60,10 +60,6 @@ title: Realize OCR em Imagem com Aspose – Guia Completo em C#
 url: /pt/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Executar OCR em Imagem com Aspose – Guia Completo em C#
 
 Já precisou **executar OCR em arquivos de imagem** mas os resultados ficaram confusos, faltando caracteres ou simplesmente errados? Você não está sozinho—digitalizar recibos, notas fiscais ou anotações manuscritas costuma virar um jogo de adivinhação. Neste guia vamos percorrer um método prático para **carregar imagem para OCR**, limpá‑la e, finalmente, **extrair texto do recibo** com uma notável **melhoria na precisão do OCR**.
@@ -272,7 +268,6 @@ Se este tutorial ajudou a superar os obstáculos típicos do OCR, dê uma estrel
 
 ---
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -280,8 +275,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

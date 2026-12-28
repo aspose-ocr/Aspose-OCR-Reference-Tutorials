@@ -24,10 +24,6 @@ title: Ekstrak tabel dari gambar – Panduan Lengkap Aspose OCR Java
 url: /id/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak tabel dari gambar – Panduan Lengkap Aspose OCR Java
 
 Pernah membutuhkan untuk **extract tables from image** file tetapi selalu menemui kendala? Mungkin Anda memiliki struk yang dipindai atau faktur yang difoto dan data tabel tersembunyi di dalam PNG. Dalam tutorial ini Anda akan melihat secara tepat cara *load image for OCR*, mengubah gambar tersebut menjadi baris terstruktur, dan **convert image table text** menjadi sesuatu yang dapat Anda gunakan di Java.  
@@ -245,8 +241,3 @@ Ada pertanyaan tentang menangani struk beresolusi rendah atau memperluas ini ke 
 ![Contoh ekstrak tabel dari gambar](https://example.com/assets/extract-tables-from-image.png "Ekstrak tabel dari gambar – contoh output")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF에 글꼴 삽입 – JPEG에서 검색 가능한 PDF 만들기
 url: /ko/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에 폰트 삽입 – JPEG에서 검색 가능한 PDF 만들기
 
 스캔 이미지에서 생성된 **PDF에 폰트를 삽입**해야 할 때가 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 결과 PDF는 자신의 컴퓨터에서는 정상적으로 보이지만, 다른 곳에서 열면 폰트가 삽입되지 않아 텍스트가 사라지는 문제를 겪습니다.  
@@ -252,8 +248,3 @@ Aspose OCR는 텍스트 방향을 자동으로 전환하고 `EmbedFonts`가 true
 5. 설정한 옵션으로 저장.
 
 이제 이 흐름을 웹 서비스, 데스크톱 유틸리티, 혹은 배치 작업에 통합해 **이미지를 실시간으로 검색 가능한 PDF로 변환**할 수 있습니다. 다음 단계로는 **다중 페이지 PDF에서 검색 가능한 PDF 생성** 등을 탐색해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

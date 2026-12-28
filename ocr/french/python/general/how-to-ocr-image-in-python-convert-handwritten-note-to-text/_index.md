@@ -25,10 +25,6 @@ title: Comment faire de l'OCR d'une image en Python – Convertir une note manus
 url: /fr/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR d'image en Python – Convertir une note manuscrite en texte
 
 Vous êtes-vous déjà demandé **how to OCR image** contenant une écriture manuscrite désordonnée ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent transformer une note numérisée en texte éditable, surtout lorsque la note est griffonnée plutôt que tapée. La bonne nouvelle ? En quelques lignes de Python, vous pouvez extraire le texte d'un fichier image, convertir la note en texte, et même affiner le moteur pour les caractères manuscrits.
@@ -287,8 +283,3 @@ R : Essayez le pré‑traitement de l’image : augmentez le contraste, appl
 ## Conclusion
 
 Nous avons répondu à la question centrale **how to OCR image** en Python, démontré comment **extract text from image**, et présenté une méthode pratique pour **convert note to text** à l’aide d’un **python OCR example** concis. En passant le moteur en
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

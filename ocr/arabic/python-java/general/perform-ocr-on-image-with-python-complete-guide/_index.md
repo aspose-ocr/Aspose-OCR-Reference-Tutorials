@@ -31,10 +31,6 @@ title: تنفيذ التعرف الضوئي على الحروف في الصور�
 url: /ar/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة باستخدام Python – دليل كامل
 
 هل احتجت يومًا إلى **perform OCR on image** للملفات لكنك لم تكن متأكدًا من أين تبدأ في Python؟ لست وحدك. سواءً كنت تقوم برقمنة الإيصالات، أو استخراج البيانات من نموذج استبيان صاخب، أو ببساطة تحويل ملف PDF ممسوح ضوئيًا إلى نص قابل للبحث، فإن القدرة على استخراج النص من نموذج ممسوح ضوئيًا هي نقطة ألم يومية للعديد من المطورين.
@@ -202,8 +198,3 @@ if __name__ == "__main__":
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخدام AspOCR: تصفية معالجة الصورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

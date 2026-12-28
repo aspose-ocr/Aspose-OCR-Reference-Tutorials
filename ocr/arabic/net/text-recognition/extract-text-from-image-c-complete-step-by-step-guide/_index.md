@@ -23,10 +23,6 @@ title: استخراج النص من الصورة باستخدام C# – دلي�
 url: /ar/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام C# – دليل شامل خطوة بخطوة
 
 هل تساءلت يومًا كيف **استخراج النص من صورة C#** دون الحاجة إلى معالجة البكسل منخفض المستوى؟ لست وحدك. في العديد من المشاريع—مسح الفواتير، رقمنة الإيصالات، أو مجرد تحويل لقطات الشاشة إلى نص قابل للبحث—يعد استخراج الكلمات من صورة مهارة أساسية.
@@ -188,8 +184,3 @@ Preview:
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع وثائق Aspose.OCR للحصول على خيارات تكوين متقدمة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

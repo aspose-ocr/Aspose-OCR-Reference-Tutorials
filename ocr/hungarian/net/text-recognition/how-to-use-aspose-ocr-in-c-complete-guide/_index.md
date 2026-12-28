@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose OCR-t C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t C#-ban – Teljes útmutató
 
 Valaha is szükséged volt szöveget kinyerni egy képből, de nem tudtad, melyik könyvtár tudja valóban *elvégezni* a feladatot? Nem vagy egyedül. **How to use Aspose** az optikai karakterfelismerés (OCR) terén egy kérdés, amely a fórumokon, a Stack Overflow szálakon és még az éjszakai hibakeresési ülések során is felmerül. A jó hír? Az Aspose meglepően egyszerűvé teszi, különösen ha néhány C# sorral párosítod.
@@ -196,8 +192,3 @@ Nyugodtan kísérletezz: cseréld ki a nyelvi csomagot, tölts be egy PDF oldalt
 Kérdésed van más írásrendszerek kezeléséről vagy arról, hogyan skálázható ez több száz képre? Írj egy megjegyzést, és jó kódolást!
 
 ![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

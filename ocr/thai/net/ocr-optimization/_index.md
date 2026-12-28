@@ -9,10 +9,6 @@ url: /th/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มประสิทธิภาพ OCR
 
 ## คำแนะนำ
@@ -111,11 +107,6 @@ weight: 25
 เรียนรู้วิธีใช้ Aspose.OCR กับ C# เพื่อจดจำข้อความจากภาพโดยใช้การประมวลผลล่วงหน้าเพื่อเพิ่มความแม่นยำ
 ### [จดจำข้อความจากภาพด้วย Aspose OCR – การสอน C# เร่งด้วย GPU](./recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
 เรียนรู้การจดจำข้อความจากภาพด้วย Aspose OCR ที่เร่งด้วย GPU ด้วย C# เพื่อประสิทธิภาพสูงสุด
-
-
-
-
-
 
 ### [วิธีทำให้ภาพตรงและเพิ่มความคมชัดเพื่อความแม่นยำ OCR ที่ดียิ่งขึ้น](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 เรียนรู้วิธีปรับแนวภาพและเพิ่มความคมชัดเพื่อปรับปรุงความแม่นยำของ OCR อย่างมีประสิทธิภาพ
@@ -255,10 +246,3 @@ weight: 25
 **อัปเดตล่าสุด:** 2025-12-22  
 **ทดสอบด้วย:** Aspose.OCR for .NET (latest stable release)  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

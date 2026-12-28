@@ -24,10 +24,6 @@ title: Cómo hacer OCR de una imagen con Aspose OCR – Guía de C# acelerada po
 url: /es/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR de una imagen con Aspose OCR – Guía C# acelerada por GPU
 
 ¿Alguna vez te has preguntado **cómo hacer OCR de una imagen** cuando el archivo es una enorme escaneo de 300 DPI y necesitas resultados en segundos? No estás solo—los desarrolladores luchan constantemente contra motores OCR lentos solo de CPU, especialmente con imágenes de alta resolución. ¿La buena noticia? Aspose OCR te permite aprovechar tu GPU, reduciendo drásticamente el tiempo de procesamiento mientras mantiene alta precisión.
@@ -187,8 +183,3 @@ Prueba el código con varios archivos—intenta con un recibo borroso, un follet
 A continuación, podrías explorar **procesamiento por lotes** (recorrer una carpeta de escaneos) o integrar el resultado OCR en un **índice de búsqueda** para una recuperación rápida de documentos. Ambos temas se construyen de forma natural sobre los conceptos cubiertos aquí y son proyectos de seguimiento perfectos.
 
 ¡Feliz codificación, y que tus canalizaciones OCR sean rápidas y perfectas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

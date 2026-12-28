@@ -25,10 +25,6 @@ title: Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn chuyển đ�
 url: /vi/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn chuyển đổi OCR toàn diện
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một tài liệu đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một khó khăn khi họ có một đống các file PDF hoặc hình ảnh trông giống như ảnh thay vì văn bản thực.
@@ -206,8 +202,3 @@ Bây giờ bạn đã biết cách **tạo PDF có thể tìm kiếm** với Asp
 
 - **Trích xuất văn bản một cách lập trình** từ PDF đã tạo bằng `Aspose.Pdf` – hoàn hảo cho việc xây dựng các chỉ mục có thể tìm kiếm.  
 - **Quy trình chuyển đổi hàng loạt** giám sát một thư mục để
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

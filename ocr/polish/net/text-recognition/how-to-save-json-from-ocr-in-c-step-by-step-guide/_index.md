@@ -23,10 +23,6 @@ title: Jak zapisać JSON z OCR w C# – Przewodnik krok po kroku
 url: /pl/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać JSON z OCR w C# – Kompletny samouczek
 
 Jak zapisać json z wyników OCR w C# to powszechna potrzeba, gdy zamieniasz zeskanowane dokumenty na dane strukturalne. W tym przewodniku zobaczysz dokładnie, jak wyodrębnić tekst z obrazu, przekonwertować go na json i w końcu zapisać plik json w stylu C# — bez zbędnych wstępów, tylko działające rozwiązanie.
@@ -251,8 +247,3 @@ Te szybkie kontrole utrzymają Twój **workflow zapisu json w c#** płynnym i za
 Teraz, gdy wiesz **jak zapisać json**, możesz chcieć:
 
 - **Przechowywać**...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

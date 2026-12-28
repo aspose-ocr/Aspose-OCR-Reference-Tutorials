@@ -29,10 +29,6 @@ title: Python으로 이미지 OCR 수행 – 완전 단계별 가이드
 url: /ko/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 수행하기 (Python) – 완전 단계별 가이드
 
 이미지 파일에 **perform OCR on image** 를 수행하면서 제3자 서비스에 넘기지 않을 수 있을까 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 여권 스캐너, 영수증 디지털화, 아카이브 도구 등 많은 프로젝트에서 사진으로부터 원시 텍스트를 추출하는 것이 첫 번째 장벽입니다.  
@@ -239,8 +235,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

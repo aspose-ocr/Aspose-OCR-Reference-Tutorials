@@ -22,10 +22,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR –
 url: /ar/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Aspose OCR – عرض خطوة بخطوة
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يبدؤون في مسح الفواتير أو التحقق من الهوية. الخبر السار؟ مع Aspose OCR يمكنك تحميل صورة، تحديد المنطقة الدقيقة التي يتواجد فيها النص، واستخراج الأحرف ببضع أسطر.
@@ -209,8 +205,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **ما بعد المعالجة** – تطبيق تعبيرات regex أو المطابقة الضبابية لتنظيف عيوب OCR.
 
 جرّب هذه الأفكار، عدّل المستطيل ليناسب مستنداتك، وستحصل على خط أنابيب استخراج نص قوي في وقت قصير. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tải Ảnh OCR – Tạo Engine OCR trong Python – Hướng Dẫn Toà
 url: /vi/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải ảnh OCR – Tạo Engine OCR trong Python
 
 Bạn đã bao giờ cần **load image OCR** nhưng không chắc bắt đầu từ đâu? Có thể bạn đã thử một thư viện, gặp một ngoại lệ khó hiểu, và tự hỏi, “Bây giờ sao?” Bạn không đơn độc. Trong hướng dẫn này, chúng ta sẽ đi qua việc tạo một engine OCR từ đầu, tải ảnh một cách an toàn, và xử lý những trục trặc không thể tránh khi một tệp bị thiếu hoặc hỏng.
@@ -245,8 +241,3 @@ Hãy nhớ: OCR mạnh mẽ không chỉ phụ thuộc vào thư viện bạn ch
 - Tích hợp đầu ra OCR vào cơ sở dữ liệu hoặc chỉ mục tìm kiếm cho các trường hợp sử dụng truy xuất tài liệu.
 
 Có câu hỏi hoặc gặp trường hợp khó xử? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

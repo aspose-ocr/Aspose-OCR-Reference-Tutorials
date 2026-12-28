@@ -23,10 +23,6 @@ title: Python OCR-tutorial – Tekst uit afbeelding extraheren met Aspose
 url: /nl/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR‑tutorial – Tekst extraheren uit afbeelding met Aspose
 
 Heb je je ooit afgevraagd hoe je de tekst uit een wazige bon of een gescande formulier kunt halen zonder uren te besteden aan eigen regexes? Je bent niet de enige. In deze **python ocr tutorial** lopen we stap voor stap door het laden van een afbeelding voor OCR, het uitvoeren van OCR in Python, en tenslotte het herkennen van tekst uit bonbestanden met de Aspose OCR‑bibliotheek.  
@@ -223,8 +219,3 @@ Wat nu? Overweeg om Aspose Imaging‑filters te combineren om scans met weinig c
 Vragen over het verwerken van meer‑pagina‑PDF’s of niet‑Latijnse scripts? Laat een reactie achter — ik help graag!  
 
 **Klaar om je documentautomatisering naar een hoger niveau te tillen?** Pak de code, experimenteer met verschillende afbeeldingen, en laat de OCR‑engine het zware werk doen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

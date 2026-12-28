@@ -26,10 +26,6 @@ title: Cara Menggunakan OCR di C# – Mengekstrak Teks dari Gambar dengan GPU
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Mengekstrak Teks dari Gambar dengan GPU
 
 Pernah bertanya-tanya **bagaimana cara menggunakan OCR** untuk mengambil teks dari dokumen yang dipindai tanpa susah payah? Anda bukan satu-satunya—para pengembang terus menanyakan, “Bagaimana saya dapat mengekstrak teks dari file gambar secara efisien?” Kabar baiknya, dengan Aspose.OCR Anda dapat melakukannya, dan bahkan dapat **mengaktifkan pemrosesan GPU** untuk peningkatan kecepatan yang terlihat pada perangkat keras yang didukung.
@@ -185,8 +181,3 @@ Kami baru saja membahas **cara menggunakan OCR** dalam aplikasi konsol C#, mende
 - Gabungkan OCR dengan **API terjemahan** untuk secara otomatis menerjemahkan dokumen berbahasa asing yang dipindai.  
 
 Masih ada pertanyaan? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

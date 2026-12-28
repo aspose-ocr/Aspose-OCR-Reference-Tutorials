@@ -24,10 +24,6 @@ title: 'изображение в текст java: извлечение урду
 url: /ru/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java: Извлечение текста на урду с помощью Aspose OCR
 
 Если вам нужно выполнить **image to text java** конвертацию для урду‑документов, вы попали по адресу. Когда‑нибудь задумывались *как извлечь текст* из фотографии рукописной заметки или отсканированной страницы газеты? Это руководство проведёт вас через **java ocr example**, который извлекает символы урду прямо из изображения с помощью Aspose OCR.
@@ -175,8 +171,3 @@ java -cp ".:aspose-ocr-23.10.jar" UrduDemo
 Теперь у вас есть надёжный **image to text java** рабочий процесс, который извлекает символы урду из изображения с помощью Aspose OCR. Руководство охватило каждый шаг — от лицензирования и выбора языка до загрузки изображения и вывода результата, так что вы можете вставить код в любой Java‑проект и увидеть, как он работает.
 
 Далее попробуйте поэкспериментировать с более крупными PDF, различными скриптами или даже интегрировать шаг OCR в REST‑endpoint Spring Boot. Те же принципы — **how to extract text**, **load image o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

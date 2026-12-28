@@ -58,10 +58,6 @@ title: Πώς να εκτελέσετε OCR σε C# – εξαγωγή κειμ�
 url: /el/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε C# – εξαγωγή κειμένου από εικόνες
 
 Αν χρειάζεστε **how to perform OCR** σε μια εφαρμογή .NET, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Χρησιμοποιώντας το Aspose.OCR μπορείτε να **extract text from image** αρχεία, **convert image to text**, και **recognize text from JPEG** με μόνο μερικές γραμμές κώδικα.
@@ -243,8 +239,3 @@ catch (Exception ex)
 - [Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή κειμένου από αρχεία εικόνας](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Μετατροπή εικόνας σε κείμενο σε C# με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου και εγγραφή JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

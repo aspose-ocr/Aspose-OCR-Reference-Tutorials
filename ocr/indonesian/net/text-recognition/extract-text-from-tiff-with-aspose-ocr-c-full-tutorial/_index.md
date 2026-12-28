@@ -21,10 +21,6 @@ title: Ekstrak Teks dari TIFF dengan Aspose OCR C# – Tutorial Lengkap
 url: /id/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari TIFF – Tutorial Lengkap Aspose OCR C# 
 
 Pernah membutuhkan untuk **ekstrak teks dari TIFF** gambar tetapi tidak yakin perpustakaan mana yang dapat dipercaya? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba mengambil teks yang dapat dicari dari TIFF multi‑halaman, terutama ketika kinerja penting.
@@ -255,8 +251,3 @@ Semua ekstensi ini kembali ke ide utama **ekstrak teks dari TIFF** secara efisie
 *Selamat coding! Jika Anda menemukan hal aneh, tinggalkan komentar di bawah – saya akan berusaha membantu Anda menyempurnakan pipeline OCR.*  
 
 ![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

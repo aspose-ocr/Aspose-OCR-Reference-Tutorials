@@ -23,10 +23,6 @@ title: Aspose OCR के साथ JPG में टेक्स्ट पहच
 url: /hi/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jpg में टेक्स्ट पहचानें – Complete C# Guide
 
 क्या आपको कभी **jpg में टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब वे पहली बार फोटो या स्कैन किए हुए दस्तावेज़ से शब्द निकालने की कोशिश करते हैं।  
@@ -216,8 +212,3 @@ namespace ImageToEpubDemo
 इसे आज़माएँ, विभिन्न इमेज क्वालिटी के साथ प्रयोग करें, और OCR इंजन को भारी काम करने दें। कोडिंग का आनंद लें!
 
 ![jpg में टेक्स्ट पहचान आउटपुट स्क्रीनशॉट](placeholder-image.png "jpg में टेक्स्ट पहचान उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

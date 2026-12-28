@@ -30,10 +30,6 @@ title: OCR végrehajtása képen Pythonban – Teljes útmutató
 url: /hu/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen Pythonban – Teljes útmutató
 
 Valaha is szükséged volt **OCR végrehajtására képfájlokon**, de már az első kódsornál elakadtál? Nem vagy egyedül. Ebben az útmutatóban pontosan megmutatjuk, hogyan **tölts be képet OCR-hez**, állíts be egy könnyű **OCR motor**-t, és végül **szöveget ismerj fel PNG‑ből** néhány parancs segítségével.
@@ -200,8 +196,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR‑ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

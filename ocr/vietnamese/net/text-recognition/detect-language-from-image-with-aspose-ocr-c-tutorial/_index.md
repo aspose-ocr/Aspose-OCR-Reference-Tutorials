@@ -23,10 +23,6 @@ title: Phát hiện ngôn ngữ từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # phát hiện ngôn ngữ từ hình ảnh – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **detect language from image** và tự hỏi tại sao kết quả OCR của bạn lại bị rối loạn? Bạn không phải là người duy nhất; các ảnh chụp màn hình hỗn hợp ngôn ngữ là một vấn đề phổ biến đối với các nhà phát triển làm việc với tự động hoá tài liệu. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế không chỉ **detect language from image** mà còn **extract text from image** bằng Aspose OCR, đồng thời giữ cho mã nguồn rõ ràng và có thể tái sử dụng.
@@ -155,8 +151,3 @@ Chúng tôi vừa trình bày một ví dụ hoàn chỉnh, có thể chạy đ�
 Hãy thử với các ảnh chụp màn hình của bạn, thử nghiệm với các chất lượng hình ảnh khác nhau, và để engine thực hiện công việc nặng. Nếu gặp bất kỳ vấn đề nào, các mẹo trên sẽ giúp bạn tiến lên mà không gặp quá nhiều trở ngại.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

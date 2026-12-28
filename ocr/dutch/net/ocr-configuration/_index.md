@@ -9,10 +9,6 @@ url: /nl/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-configuratie
 
 ## Introductie
@@ -53,8 +49,6 @@ Til je OCR‑mogelijkheden naar een hoger niveau door **ocr taalselectie** onder
 Ontdek het enorme potentieel van Aspose.OCR voor .NET terwijl je moeiteloos OCR‑beeldherkenning ontdekt met lijsten. Deze tutorial verbetert niet alleen tekstextractie, maar verhoogt ook de productiviteit bij het verwerken van diverse datasets. Ontdek de efficiëntie van OCR met lijst‑operaties.
 
 ## OCR-configuratie-tutorials
-
-
 
 ### [OCRO-bewerking met archief in OCR-beeldherkenning](./ocr-operation-with-archive/)
 Ontgrendel het potentieel van OCR in .NET‑applicaties met Aspose.OCR. Leer stap‑voor‑stap tekst uit archief‑afbeeldingen te extraheren.
@@ -157,12 +151,6 @@ Leer hoe u een embedded resource leest en een Aspose-licentie instelt in .NET-to
 ### [Download OCR-taalmodel in C# met Aspose – Volledige gids](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Leer hoe u het OCR-taalmodel downloadt en integreert in C#-toepassingen met Aspose.
 
-
-
-
-
-
-
 ### [Hoe GPU in te schakelen voor Aspose OCR – Stapsgewijze gids](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Leer hoe u GPU-ondersteuning inschakelt voor Aspose OCR om de prestaties te verbeteren.
 ### [Afbeeldingstekst herkennen in C# – Arabische OCR met Aspose](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
@@ -170,18 +158,8 @@ Leer hoe u Arabische tekst uit afbeeldingen haalt met Aspose OCR in C#.
 ### [Hoe Aspose-licentie in C# instellen – Complete gids](./how-to-set-aspose-license-in-c-complete-guide/)
 Leer hoe u de Aspose-licentie in C# instelt voor optimale functionaliteit.
 
-
-
-
-
-
 ### [Hoe licentie toe te passen in Aspose OCR – Stapsgewijze C#-gids](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Leer hoe u de licentie van Aspose OCR installeert in uw C#-project, stap voor stap.
-
-
-
-
-
 
 ## Veelgestelde vragen
 
@@ -207,10 +185,3 @@ A: Ja, het `OcrResult`‑object levert vertrouwenswaarden die je programmatisch 
 **Auteur:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

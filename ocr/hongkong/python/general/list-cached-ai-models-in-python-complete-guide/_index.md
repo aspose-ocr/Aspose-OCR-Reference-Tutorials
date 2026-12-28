@@ -69,10 +69,6 @@ title: Python 中列出快取的 AI 模型 – 完整指南
 url: /zh-hant/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列出 Python 中已快取的 AI 模型 – 完整指南
 
 有沒有想過如何在工作站上 **列出已快取的 AI 模型**，而不必在繁雜的資料夾中搜尋？你並不孤單。許多開發者在需要確認哪些模型已經本地儲存時會卡住，尤其是在頻寬受限或離線部署的情況下。在本教學中，你將看到一個快速、直截了當的方式來查詢 AI SDK、列印快取內容，並確切找出這些檔案所在的位置。
@@ -300,8 +296,3 @@ A: 將匯入行改為實際的套件名稱，例如 `import myai as ai`。之後
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

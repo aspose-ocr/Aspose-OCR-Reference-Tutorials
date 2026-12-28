@@ -19,10 +19,6 @@ title: Extrahování textu z TIFF – kompletní průvodce Pythonem
 url: /cs/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z TIFF – Kompletní průvodce v Pythonu
 
 Potřebujete **extrahovat text z TIFF** obrázků ve svém Python projektu? Tento průvodce vám ukáže, jak **převést TIFF na text** pomocí knihovny Aspose OCR a dělá to tak, aby to zvládl i začátečník.  
@@ -257,8 +253,3 @@ Máte otázky ohledně škálování, licencování nebo integrace s cloudovým 
 ![Diagram ukazující tok OCR od TIFF souboru k extrahovanému textu](https://example.com/placeholder-image.png "Extrahování textu z TIFF pomocí Pythonu")
 
 *Image alt text: Diagram ukazující tok OCR od TIFF souboru k extrahovanému textu*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

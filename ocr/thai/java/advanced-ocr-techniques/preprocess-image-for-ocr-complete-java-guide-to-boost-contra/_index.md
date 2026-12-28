@@ -63,10 +63,6 @@ title: วิธีปรับปรุง OCR – การเตรียม�
 url: /th/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพสำหรับ OCR – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **preprocess image for OCR** แต่ไม่แน่ใจว่าการตั้งค่าใดทำให้เกิดความแตกต่างจริงหรือไม่? คุณไม่ได้อยู่คนเดียว. นักพัฒนาส่วนใหญ่จะโยนภาพเข้าสู่เครื่อง OCR แล้วหวังว่าเวทมนตร์จะทำงาน แต่กลับได้ผลลัพธ์ที่เป็นอักขระผสมกัน. ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างเชิงปฏิบัติแบบครบวงจรที่ **boosts image contrast**, ปรับ **contrast level**, และสุดท้าย **recognizes text from image** ด้วย Aspose OCR for Java.
@@ -268,10 +264,3 @@ Hello World!
 - [สกัดข้อความจากภาพด้วย Aspose Ocr Java Guide](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [รู้จำข้อความจากภาพโดยใช้ Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [สร้าง Ocr Engine Java เพื่อรู้จำข้อความจากภาพขนาดใหญ่](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

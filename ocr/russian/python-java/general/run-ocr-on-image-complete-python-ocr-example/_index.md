@@ -24,10 +24,6 @@ title: Запустить OCR на изображении – Полный пр
 url: /ru/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на изображении – Полный пример на Python
 
 Когда‑то вам нужно **запустить OCR на изображении**, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этим, когда впервые пытаются извлечь текст из отсканированных документов. В этом руководстве мы пройдемся по **примеру OCR на Python**, который позволяет **распознавать текст из PNG**‑файлов, **загружать изображение для OCR** и **извлекать слова из изображения** с оценкой уверенности — всё в нескольких строках кода.
@@ -236,8 +232,3 @@ print(full_text)
 ### TL;DR
 
 Мы представили лаконичный **python OCR example**, демонстрирующий, как **load image for OCR**, **run OCR on image** и **extract words from image**, выводя при этом оценки уверенности. Полный скрипт готов к запуску, и теперь вы знаете, как адаптировать его под любой проект, требующий **recognize text from PNG** (или других форматов). Попробуйте, настройте пороги уверенности и наблюдайте, как ваши приложения становятся «текстово‑осведомлёнными» за считанные минуты. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

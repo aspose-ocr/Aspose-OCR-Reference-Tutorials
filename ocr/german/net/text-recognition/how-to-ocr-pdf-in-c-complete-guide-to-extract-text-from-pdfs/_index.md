@@ -25,10 +25,6 @@ title: Wie man PDFs in C# OCRt – Vollständige Anleitung zum Extrahieren von T
 url: /de/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF in C# OCR‑t – Vollständige Anleitung zum Extrahieren von Text aus PDFs
 
 Haben Sie sich schon einmal gefragt, **wie man PDF in C# OCR‑t**, wenn Sie einen gescannten Vertrag haben, der sich nicht kopieren‑lassen will? Sie sind nicht allein; viele Entwickler stoßen an diese Grenze, wenn sie bildbasierte PDFs in durchsuchbaren Text umwandeln wollen. In diesem Leitfaden gehen wir den gesamten Prozess Schritt für Schritt durch – keine vagen Verweise, sondern konkreter Code, den Sie noch heute in ein .NET‑Projekt einbinden können. Egal, ob Sie **Text aus pdf extrahieren**, **pdf in Text konvertieren** oder einfach **pdf‑Seiten erkennen** möchten, wir haben die passende Lösung.
@@ -212,8 +208,3 @@ All diese Ideen knüpfen an unsere Kern‑Keywords – **extract text from pdf**
 ### TL;DR
 
 Sie haben nun ein klares, durchgängiges Beispiel, **wie man PDF in C# OCR‑t** mit Aspose OCR. Der Code erkennt jede Seite, extrahiert den Text und schreibt ihn in eine übersichtliche `.txt`‑Datei – ideal für Archivierung, Indexierung oder die Weitergabe an eine Suchmaschine. Passen Sie die Spracheinstellungen an, behandeln Sie Passwörter oder skalieren Sie den Ansatz für Massenverarbeitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

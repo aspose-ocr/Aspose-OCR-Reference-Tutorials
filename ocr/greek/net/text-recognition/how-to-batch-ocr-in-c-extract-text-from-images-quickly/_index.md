@@ -23,10 +23,6 @@ title: Πώς να κάνετε παρτίδα OCR σε C# – Εξαγωγή κ
 url: /el/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** σε ολόκληρο φάκελο εικόνων χωρίς να γράψετε ξεχωριστό πρόγραμμα για κάθε αρχείο; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να εξάγουν κείμενο από δεκάδες — ή ακόμη και χιλιάδες — σαρωμένες σελίδες, αποδείξεις ή στιγμιότυπα οθόνης. Τα καλά νέα; Με το Aspose.OCR μπορείτε να αυτοματοποιήσετε ολόκληρη τη διαδικασία, **να εξάγετε κείμενο από εικόνες** και **να μετατρέψετε εικόνες σε txt** με λίγες μόνο γραμμές.
@@ -221,8 +217,3 @@ If you’re curious about post‑processing, check out tutorials on “Parsing O
 ---
 
 **Happy coding!** Feel free to tweak the parallelism, add more preprocessing steps, or wrap the whole thing in a Windows service for continuous monitoring. The sky’s the limit when you combine Aspose.OCR’s batch capabilities with a little .NET ingenuity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

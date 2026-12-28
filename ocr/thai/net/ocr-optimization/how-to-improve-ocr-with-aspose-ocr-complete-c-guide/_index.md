@@ -23,10 +23,6 @@ title: วิธีปรับปรุง OCR ด้วย Aspose OCR – ค�
 url: /th/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุง OCR ด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to improve OCR** ผลลัพธ์เมื่อเครื่องอ่านทำให้คำศัพท์ทางการแพทย์หรือรหัสสินค้าถูกอ่านผิด? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ โมเดลที่มาพร้อมกับระบบมักพลาดคำเฉพาะโดเมน ทำให้เกิดการลดลงที่น่าหงุดหงิดของ **improve OCR accuracy**.  
@@ -252,8 +248,3 @@ class CustomDictionaryExample
 ตอนนี้คุณมีคำตอบที่ชัดเจนสำหรับ **how to improve OCR** ด้วยฟีเจอร์พจนานุกรมกำหนดเองของ Aspose OCR โดยการป้อนคำศัพท์ที่ขาดให้กับเครื่อง คุณ **improve OCR accuracy** โดยไม่ต้องเปลี่ยนเครื่องหรือจ่ายค่าใช้บริการคลาวด์.  
 
 ลองใช้กับชุดข้อมูลของคุณเอง—เปลี่ยนคำทางการแพทย์เป็นศัพท์กฎหมาย, SKU ของสินค้า, หรือพจนานุกรมเฉพาะทางใด ๆ ที่คุณต้องการ รูปแบบเดียวกันจะใช้ได้และคุณจะเห็นผลทันที
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

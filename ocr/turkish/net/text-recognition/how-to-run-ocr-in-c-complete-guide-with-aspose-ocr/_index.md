@@ -24,10 +24,6 @@ title: C#'de OCR Nasıl Çalıştırılır – Aspose OCR ile Tam Rehber
 url: /tr/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Çalıştırılır – Aspose OCR ile Tam Kılavuz
 
 Hiç **OCR'ı bir fotoğrafta çalıştırıp** metni çıkarmayı, saçınızı çekmeden nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Faturaları dijitalleştiriyor, makbuzları tarıyor ya da sadece aranabilir bir PDF oluşturmak istiyor olun, görüntüden metin çıkarabilmek birçok geliştirici için günlük bir ihtiyaç.  
@@ -244,8 +240,3 @@ Aspose OCR kullanarak bir görüntüde **OCR nasıl çalıştırılır** konusun
 Sıradaki adım? PDF sayfalarını beslemeyi deneyin, farklı dillerle (ör. `ocrEngine.Config.Language = "spa"` ile İspanyolca) deney yapın veya bu akışı, yüklemeleri anlık işleyen bir web API'ye entegre edin. Ufuklar geniş ve konuştuğumuz araçlarla her OCR zorluğuna hazır olduğunuzdan emin olabilirsiniz.
 
 Kodlamaktan keyif alın, metniniz her zaman temiz ve OCR'ınız hızlı olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

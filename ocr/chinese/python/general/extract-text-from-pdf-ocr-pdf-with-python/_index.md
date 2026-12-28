@@ -19,10 +19,6 @@ title: 从 PDF 中提取文本 – 使用 Python 进行 OCR
 url: /zh/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 中提取文本 – 使用 Python 进行 OCR PDF
 
 是否曾经需要 **从 PDF 中提取文本**，但文件只是扫描的图像？你并不孤单——很多开发者在尝试将 PDF 转换为可搜索数据时都会遇到这个难题。好消息是：使用 Aspose OCR for Python，你可以在几行代码内转换扫描的 PDF 文本，甚至在处理数十个文件时进行 **批量 OCR PDF 处理**。
@@ -208,8 +204,3 @@ engine.dispose()
 ## 完整端到端示例
 
 把所有内容组合在一起，下面是一个完整的示例脚本：
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

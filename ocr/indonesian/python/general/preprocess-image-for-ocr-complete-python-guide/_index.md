@@ -54,10 +54,6 @@ title: Pra-pemrosesan Gambar untuk OCR – Panduan Python Lengkap
 url: /id/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra‑pemrosesan Gambar untuk OCR – Panduan Python Lengkap
 
 Pernah bertanya‑tanya bagaimana cara **preprocess image for OCR** sehingga mesin benar‑benar membaca apa yang Anda lihat? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika dokumen hasil pemindaian mereka menjadi berantakan. Kabar baik? Beberapa langkah tepat—auto‑rotate, binarization, dan denoising—dapat mengubah foto berantakan menjadi teks bersih yang dapat dibaca mesin.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara Menetapkan Nilai Ambang pada Pengakuan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

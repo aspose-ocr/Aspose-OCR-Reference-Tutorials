@@ -22,10 +22,6 @@ title: ดึงข้อความจากรูปภาพด้วย Pyt
 url: /th/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Python – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้อง **ดึงข้อความจากรูปภาพ python** แต่ไม่แน่ใจว่าคลังไหนจะจัดการอักขระละตินและซีริลลิกได้พร้อมกัน? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหาเดียวกันเมื่อทำ OCR กับสกรีนช็อตหลายภาษา  
@@ -216,8 +212,3 @@ Aspose OCR มีฟังก์ชัน de‑skewing และลดนอย�
 ![ดึงข้อความจากรูปภาพ python ตัวอย่าง](/images/extract-text-from-image-python.png "ภาพหน้าจอแสดงผล OCR – ดึงข้อความจากรูปภาพ python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

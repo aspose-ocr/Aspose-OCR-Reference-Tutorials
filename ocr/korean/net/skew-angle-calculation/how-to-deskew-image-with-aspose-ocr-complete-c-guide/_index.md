@@ -23,10 +23,6 @@ title: Aspose OCR로 이미지 기울기 보정하는 방법 – 완전 C# 가�
 url: /ko/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 기울기 보정 방법 – 완전한 C# 가이드
 
 이미지 기울기 보정은 기울어진 사진에서 텍스트를 추출하려 할 때 흔히 마주치는 장애물입니다. **preprocess image for OCR**에 어려움을 겪어 본 적이 있다면, **recognize text from image**하기 전에 **reduces noise**도 수행하는 깨끗하고 바로 잡힌 파일의 가치를 알게 될 것입니다.  
@@ -217,8 +213,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 우리는 Aspose OCR을 사용한 **how to deskew image** 방법을 다루었고, 노이즈 감소와 함께 **preprocess image for OCR** 과정을 살펴보았으며, C#에서 **recognize text from image**를 깨끗하게 수행하는 방법을 시연했습니다. `AdaptiveDeskewFilter`, `NoiseReductionFilter`, 그리고 선택적인 `ColorChannelFilter`를 연결하면 대부분의 실제 사진에서 작동하는 견고한 파이프라인을 얻을 수 있습니다.
 
 다음은? 빨간색 채널 필터를 다른 것으로 교체해 보세요
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

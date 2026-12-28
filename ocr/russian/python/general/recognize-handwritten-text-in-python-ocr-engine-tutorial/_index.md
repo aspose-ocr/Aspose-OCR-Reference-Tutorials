@@ -24,10 +24,6 @@ title: Распознавание рукописного текста в Python 
 url: /ru/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание рукописного текста в Python – OCR Engine Tutorial
 
 Когда‑то вам нужно было **распознать рукописный текст**, но вы застряли на вопросе «с чего начать?». Вы не одиноки. Будь то оцифровка заметок с совещаний или извлечение данных из отсканированной формы, получение надёжного результата OCR иногда кажется охотой за единорогом.  
@@ -199,8 +195,3 @@ python handwriting_ocr.py
 - **Интеграция UI:** Скомбинируйте с Flask или FastAPI, чтобы предложить веб‑сервис загрузки.
 
 Есть вопросы о конкретном формате изображения или нужна помощь в настройке модели? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

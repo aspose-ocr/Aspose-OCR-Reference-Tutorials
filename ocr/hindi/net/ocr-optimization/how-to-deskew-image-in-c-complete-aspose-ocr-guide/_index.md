@@ -55,10 +55,6 @@ title: C# में इमेज को डेस्क्यू कैसे �
 url: /hi/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू कैसे करें – पूर्ण Aspose.OCR गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू** करने के बारे में सोचा है इससे पहले कि आप उन्हें OCR इंजन में फीड करें? आप अकेले नहीं हैं। स्कैन किए गए दस्तावेज़ अक्सर टिल्टेड आते हैं, और वह छोटी सी घुमाव पहचान परिणामों को बिगाड़ सकता है। अच्छी खबर? Aspose.OCR के साथ आप कुछ ही C# लाइनों में इमेज को सीधा (डेस्क्यू) और साफ़ कर सकते हैं।
@@ -282,8 +278,3 @@ Total: $1,250.00
 - [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर को प्रीप्रोसेस करना](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करना](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

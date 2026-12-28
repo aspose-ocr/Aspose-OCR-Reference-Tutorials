@@ -41,10 +41,6 @@ title: C# 影片字幕 OCR – 完整指南
 url: /zh-hant/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 影片字幕 OCR 完整指南
 
 曾經需要 **video subtitle ocr** 卻不知從何下手嗎？你並不孤單。無論是數位化講座錄影、從訓練影片中擷取字幕，或只是好奇如何從影片中讀取文字，本教學都會一步步示範如何使用 C# 與 Aspose.OCR 完成。
@@ -270,8 +266,3 @@ Frame 2: ...
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'كيفية التعرف الضوئي على النص في ملفات PDF
 url: /ar/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام Aspose: التحويل، التصدير والبحث
 
 هل تساءلت يومًا **كيف تقوم بالتعرف الضوئي على النص في ملفات PDF** دون إنفاق مبالغ طائلة على الخدمات الخارجية؟ لست وحدك. في العديد من المشاريع—مثل أتمتة الفواتير، أرشفة المستندات القديمة، أو مجرد جعل عقد ممسوح ضوئيًا قابلًا للبحث—تحتاج إلى طريقة موثوقة لاستخراج النص من الصور المخفية داخل ملفات PDF.
@@ -273,8 +269,3 @@ namespace AsposeOcrDemo
 - دمج OCR مع واجهات برمجة تطبيقات تلخيص الذكاء الاصطناعي لتوليد ملخصات سريعة للعقود الطويلة.
 
 جرّبه، عدّل الخيارات لتناسب حالتك بالضبط، ودع الأتمتة تتولى الأعمال الشاقة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

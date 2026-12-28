@@ -22,10 +22,6 @@ title: How to Deskew Image – GPU‑Accelerated OCR Guide
 url: /python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image – GPU‑Accelerated OCR Guide
 
 Ever wondered **how to deskew image** when your receipts come in at a funny angle? You're not alone; a skewed photo can turn a perfectly readable receipt into a jumbled mess. The good news is that with a few lines of Python you can auto‑deskew, boost the contrast, and pull out clean plain text—no manual Photoshop required.  
@@ -200,8 +196,3 @@ We’ve walked through **how to deskew image** using a GPU‑accelerated OCR eng
 Give it a try with a few of your own receipts, tweak the contrast level, and let the OCR do the heavy lifting. If you run into quirks, revisit the edge‑case table above—most issues are just a tweak away.
 
 Happy coding, and may your images always be straight and bright!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

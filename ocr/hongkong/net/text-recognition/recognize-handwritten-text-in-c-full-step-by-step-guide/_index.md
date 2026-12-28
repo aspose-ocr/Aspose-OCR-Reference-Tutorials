@@ -28,10 +28,6 @@ title: 辨識手寫文字於 C# – 完整逐步指南
 url: /zh-hant/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識手寫文字 – 完整步驟指南
 
 有沒有曾經想要 **辨識手寫文字**，卻不知道該選哪個 API？你並不孤單——手寫筆記隨處可見，從會議塗鴉到教室白板，將它們轉換成可搜尋的字串感覺就像魔法一般。
@@ -232,7 +228,6 @@ class Program
 
 ![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每篇資源皆附完整可執行的程式碼範例與逐步說明。
@@ -240,8 +235,3 @@ class Program
 - [從影像擷取文字 – 使用 Aspose.OCR 辨識行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [使用 Aspose.OCR 依語言選擇擷取影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [透過設定矩形區域擷取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 아랍어 OCR 방법 – C#를 이용한 아랍어 텍스트 추출 가�
 url: /ko/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 아랍어 OCR 방법 – 완전한 C# 가이드
 
 스캔한 계약서나 스크린샷에서 바로 **아랍어 OCR** 텍스트를 추출하는 것이 궁금했나요? 당신만 그런 것이 아닙니다—개발자들은 지속적으로 “PNG에서 방향성을 잃지 않고 아랍어 문자를 정말 추출할 수 있나요?” 라고 묻습니다. 짧은 답은 예이며, 이 가이드는 이미지 로드부터 결과 출력까지 전체 과정을 단계별로 안내합니다.
@@ -198,8 +194,3 @@ OCR 정확도는 150 dpi 이하에서 급격히 떨어집니다. Aspose에 전
 문제가 발생하거나 공유하고 싶은 멋진 최적화가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
 
 ![how to ocr arabic example](arabic-ocr-example.png){alt="아랍어 OCR 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

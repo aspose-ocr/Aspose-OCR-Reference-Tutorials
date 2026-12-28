@@ -25,10 +25,6 @@ title: Incorpora i font nei PDF – Crea PDF ricercabili da JPEG
 url: /it/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporare i Font nei PDF – Creare PDF Ricercabili da JPEG
 
 Hai mai avuto bisogno di **incorporare i font nei PDF** generati da immagini scannerizzate? Non sei l'unico. La maggior parte degli sviluppatori si imbatte nel problema in cui il PDF risultante appare corretto sul proprio computer ma mostra testo mancante quando viene aperto altrove perché i font non sono stati incorporati.  
@@ -265,8 +261,3 @@ Abbiamo coperto l'intero flusso per **incorporare i font nei PDF** mentre **rico
 5. Salvare con le opzioni configurate.
 
 Ora puoi integrare questo flusso in servizi web, utility desktop o processi batch che necessitano di **convertire un'immagine in PDF ricercabile** al volo. Successivamente, potresti esplorare **come creare PDF ricercabili** da PDF multi‑pagina o PDF generati
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

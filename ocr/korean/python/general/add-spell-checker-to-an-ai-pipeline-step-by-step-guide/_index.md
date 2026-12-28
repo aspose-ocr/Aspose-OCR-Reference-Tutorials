@@ -52,10 +52,6 @@ title: AI 파이프라인에 맞춤법 검사기 추가 – 단계별 가이드
 url: /ko/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI 파이프라인에 맞춤법 검사기 추가 – 단계별 가이드
 
 AI 파이프라인에 **맞춤법 검사기 추가**가 필요하다면, 이 튜토리얼은 정확히 어떻게 하는지 보여줍니다. 포스트 프로세서를 설정하고, 포스트 프로세싱을 추가하며, 최소한의 코드로 맞춤법 검사를 적용하는 방법을 확인할 수 있습니다.
@@ -209,8 +205,3 @@ if __name__ == "__main__":
 - [이미지에서 OCR 정확도 향상을 위한 맞춤법 검사](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR 포스트 프로세싱 – 문자 선택 가져오기](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [AspOCR 사용법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

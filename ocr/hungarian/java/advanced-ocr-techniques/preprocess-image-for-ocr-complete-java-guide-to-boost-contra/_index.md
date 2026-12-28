@@ -64,10 +64,6 @@ title: Hogyan javítsuk az OCR-t – képek előfeldolgozása OCR-hez Java-ban a
 url: /hu/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek előfeldolgozása OCR-hez – teljes Java útmutató
 
 Szükséged volt már **képek előfeldolgozására OCR-hez**, de nem tudtad, mely beállítások hoznak valódi javulást? Nem vagy egyedül. A legtöbb fejlesztő csak egy képet dob az OCR motorba, és reméli, hogy a varázslat megtörténik, csak hogy összekuszálódott kimenetet kapjon. Ebben a bemutatóban egy gyakorlati, vég‑től‑végig példán keresztül mutatjuk be, hogyan **növelheted a kép kontrasztját**, állíthatod a **kontraszt szintet**, és végül **szöveget ismerhetsz fel a képről** az Aspose OCR for Java segítségével.
@@ -271,11 +267,3 @@ Próbáld ki a kódot, állítsd be a **kontraszt szintet**, és figyeld, ahogy 
 - [Extract Text From Image With Aspose Ocr Java Guide](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Recognize Text Image Using Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Create Ocr Engine Java Recognize Text From Large Images](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Pobierz wszystkie zasoby i pakiety językowe w C# – kompletny przewodni
 url: /pl/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wszystkie zasoby i pakiety językowe w C# – kompletny przewodnik
 
 Jeśli potrzebujesz **pobrać wszystkie zasoby** dla biblioteki pracującej z danymi językowymi, ten przewodnik pokaże Ci dokładnie, jak to zrobić w C#. Niezależnie od tego, czy chcesz **pobrać pakiet językowy** dla OCR, skonfigurować **automatyczne pobieranie zasobów**, czy pobrać konkretne pliki, poniższe kroki obejmują wszystkie scenariusze.
@@ -272,8 +268,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Pobierz model językowy OCR w C# z Aspose – Pełny przewodnik](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [Jak sprawdzić wsparcie językowe OCR w C# – Kompletny przewodnik](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

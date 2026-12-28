@@ -45,10 +45,6 @@ title: ดึงข้อความจากภาพด้วย OCR – ค�
 url: /th/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย OCR – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะ **ดึงข้อความจากรูปภาพด้วย OCR** อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังแปลงเอกสารเก่าให้เป็นดิจิทัล, สร้างคลังข้อมูลที่ค้นหาได้, หรือแค่ต้องการเปลี่ยนภาพหน้าจอให้เป็นข้อความที่แก้ไขได้ การเชี่ยวชาญกระบวนการ “ดึงข้อความจากรูปภาพด้วย OCR” จะช่วยประหยัดเวลามากมาย
@@ -259,17 +255,10 @@ System.out.println("Text saved to output.txt");
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tải mô hình OCR với Aspose OCR Python – Hướng dẫn từng bư
 url: /vi/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tải mô hình ocr – Hướng dẫn đầy đủ Aspose OCR Python
 
 Bạn đã bao giờ thắc mắc làm sao **download ocr model** bằng Aspose OCR trong Python mà không phải lục lọi vô số tài liệu? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi mô hình không có sẵn cục bộ và SDK ném ra một lỗi khó hiểu. Tin tốt là gì? Giải pháp chỉ cần vài dòng code, và bạn sẽ có mô hình sẵn sàng trong vài phút.
@@ -249,8 +245,3 @@ Chúng ta vừa hoàn thành quy trình đầy đủ để **download ocr model*
 Tiếp theo, bạn có thể khám phá lời gọi OCR thực tế (`ocr_ai.recognize_image(...)`) hoặc thử một mô hình Hugging Face khác để cải thiện độ chính xác. Dù sao, nền tảng bạn đã xây dựng ở đây—cấu hình rõ ràng, tải tự động, và xác minh đường dẫn—sẽ làm cho bất kỳ tích hợp nào trong tương lai trở nên dễ dàng.
 
 Có câu hỏi về các trường hợp đặc biệt, hoặc muốn chia sẻ cách bạn điều chỉnh thư mục mô hình cho triển khai trên đám mây? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

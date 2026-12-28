@@ -25,10 +25,6 @@ title: Tạo PDF có thể tìm kiếm từ hình ảnh trong C# – Hướng d�
 url: /vi/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ Hình ảnh trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một loạt các ảnh quét chưa? Bạn không phải là người duy nhất—các đội ngũ pháp lý, kế toán và nhà phát triển đều gặp khó khăn này khi muốn biến các hợp đồng giấy thành tài liệu có thể Ctrl‑F.  
@@ -249,8 +245,3 @@ Chúng ta đã bao phủ mọi thứ cần thiết để **tạo PDF có thể t
 Hãy thử với các hợp đồng, hoá đơn, hoặc bất kỳ tài liệu quét nào của bạn. Khi đã nắm vững luồng này, bạn sẽ dễ dàng **chuyển đổi tài liệu quét** hàng loạt, **trích xuất văn bản từ ảnh quét**, và **thực hiện OCR trên hình ảnh** cho bất kỳ tác vụ xử lý dữ liệu nào tiếp theo.
 
 Nếu gặp khó khăn hoặc có ý tưởng tự động hoá thêm, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng việc biến những đống giấy tờ thành tài sản số có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

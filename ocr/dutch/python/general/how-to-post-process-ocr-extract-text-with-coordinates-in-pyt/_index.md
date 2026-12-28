@@ -23,10 +23,6 @@ title: Hoe OCR nabewerken – Tekst met coördinaten extraheren in Python
 url: /nl/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR na‑verwerken – Tekst met coördinaten extraheren in Python
 
 Heb je ooit **hoe OCR na‑verwerken** moeten doen omdat de ruwe output ruisig of mis‑aligned was? Je bent niet de enige. In veel real‑world projecten—factuurscanning, bondigitalisatie, of zelfs het verrijken van AR‑ervaringen—geeft de OCR‑engine je ruwe woorden, maar moet je ze nog opschonen en bijhouden waar elk woord zich op de pagina bevindt. Dat is waar een gestructureerde output‑modus gecombineerd met een AI‑gedreven post‑processor schittert.
@@ -265,8 +261,3 @@ Als je de echte bibliotheken geïnstalleerd hebt, verwerkt het script je `input.
 Je hebt nu een solide, end‑to‑end recept voor **hoe OCR na‑verwerken** en betrouwbaar **tekst met coördinaten extraheren**. Door gestructureerde output in te schakelen, het resultaat door een AI‑correctielaag te voeren, en de oorspronkelijke bounding boxes te behouden, kun je ruisige OCR‑scans omzetten in schone, ruimtelijk‑bewuste tekst die klaar is voor downstream‑taken zoals PDF‑generatie, data‑invoer‑automatisering, of augmented‑reality overlays.
 
 Klaar voor de volgende stap? Probeer de stub‑AI te vervangen door een OpenAI `gpt‑4o‑mini`‑call, of integreer de pipeline in een FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

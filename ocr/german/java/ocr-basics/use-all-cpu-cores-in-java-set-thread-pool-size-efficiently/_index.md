@@ -59,10 +59,6 @@ title: Alle CPU‑Kerne in Java nutzen – Thread‑Pool‑Größe effizient fes
 url: /de/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle CPU‑Kerne in Java nutzen – Vollständige Anleitung zur Thread‑Pool‑Konfiguration
 
 Haben Sie sich jemals gefragt, wie man **alle CPU‑Kerne** in einer Java‑Anwendung nutzt, ohne die Lösung zu über‑technisieren? Sie sind nicht allein. Wenn Sie einen Hintergrund‑Worker oder eine Daten‑Verarbeitungspipeline starten, lässt die Standard‑Thread‑Anzahl oft viel rohe Leistung ungenutzt.
@@ -260,8 +256,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man OCR verwendet – Fortgeschrittene Techniken mit Aspose.OCR für Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Wie man die Thread‑Anzahl einstellt, um die OCR‑Genauigkeit in .NET zu verbessern](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Text aus Bild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

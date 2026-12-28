@@ -55,10 +55,6 @@ title: OcrEngineConfig का उपयोग कैसे करें – C# �
 url: /hi/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OcrEngineConfig का उपयोग कैसे करें – C# में OCR इंजन कॉन्फ़िगरेशन
 
 OcrEngineConfig का उपयोग कैसे किया जाए, यह उन डेवलपर्स के लिए अक्सर पूछे जाने वाला प्रश्न है जिन्हें अपने OCR पाइपलाइन पर सूक्ष्म नियंत्रण चाहिए। चाहे आप स्कैन किए गए इनवॉइस प्रोसेस कर रहे हों, ऐतिहासिक अरबी पांडुलिपियों को डिजिटाइज़ कर रहे हों, या एक बहुभाषी स्कैनर बना रहे हों, OCR इंजन कॉन्फ़िगरेशन में महारत हासिल करने से आपका समय और झंझट दोनों बच सकते हैं।
@@ -225,8 +221,3 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

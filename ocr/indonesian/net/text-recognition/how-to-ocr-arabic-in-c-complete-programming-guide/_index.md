@@ -25,10 +25,6 @@ title: Cara OCR Bahasa Arab di C# – Panduan Pemrograman Lengkap
 url: /id/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara ocr arabic di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya‑tanya **cara ocr arabic** dari dokumen yang dipindai tanpa menghabiskan berjam‑jam mengutak‑atik pengaturan? Anda bukan satu‑satunya—para pengembang sering menemui masalah ketika karakter Arab menjadi berantakan atau bahkan menghilang. Kabar baiknya? Dengan Aspose OCR Anda dapat mengubah gambar Arab menjadi teks bersih yang dapat dicari hanya dalam beberapa baris kode.
@@ -211,8 +207,3 @@ Siap untuk tantangan berikutnya? Coba:
 - Mengintegrasikan alur kerja ke dalam API ASP.NET Core sehingga klien dapat mengunggah gambar dan menerima teks dalam format JSON.
 
 Cobalah, dan Anda akan cepat menjadi orang yang diandalkan untuk OCR Arab di tim Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

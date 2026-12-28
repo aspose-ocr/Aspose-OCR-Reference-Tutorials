@@ -67,10 +67,6 @@ url: /ja/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用したストリームからの画像からテキストへの変換方法
 
 このチュートリアルでは、**Aspose.OCR for .NET** を使用して、生の画像ストリームを検索可能で編集可能なテキストに変換する方法を学びます。ドキュメント処理パイプラインの構築、データ入力の自動化、または OCR の実験など、以下の手順に従うだけで PNG ストリームから数行の C# コードでクリーンな文字列を取得できます。
@@ -187,15 +183,8 @@ A: 本番環境で Aspose OCR を使用するには、[Aspose OCR purchase page]
 **テスト環境:** Aspose.OCR 24.12 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

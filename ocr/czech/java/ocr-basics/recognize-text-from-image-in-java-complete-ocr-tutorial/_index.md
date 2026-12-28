@@ -23,10 +23,6 @@ title: Rozpoznat text z obrázku v Javě – kompletní OCR tutoriál
 url: /cs/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z obrázku v Javě – Kompletní OCR tutoriál
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale nebyli jste si jisti, která Java knihovna to udělá? Nejste sami. Mnoho vývojářů narazí na stejný problém, když se snaží získat data ze skenovaných faktur nebo účtenek.  
@@ -232,8 +228,3 @@ Nyní máte konkrétní, end‑to‑end **java ocr tutoriál**, který ukazuje, 
 Co dál? Zkuste rozšířit řešení:
 
 - Parsovat rozpoznaný text do strukturovaných polí (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

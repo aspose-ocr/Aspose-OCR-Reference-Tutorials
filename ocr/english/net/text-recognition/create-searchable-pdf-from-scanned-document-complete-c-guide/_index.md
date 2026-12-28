@@ -22,10 +22,6 @@ title: Create Searchable PDF from Scanned Document – Complete C# Guide
 url: /net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from Scanned Document – Complete C# Guide
 
 Ever needed to **create searchable PDF** from a paper scan but weren’t sure where to start? You’re not alone; many developers hit that wall when they first confront a pile of image‑only PDFs. The good news is that with a few lines of C# and Aspose OCR you can **convert scanned PDF**, pull out the hidden text, and end up with a file that behaves like any native PDF.  
@@ -242,8 +238,3 @@ We’ve covered everything you need to **create searchable PDF** files in C#: se
 What’s next? Try processing batches in a background service, experiment with custom image preprocessing, or feed the extracted text into a full‑text search engine. The sky’s the limit once you’ve mastered the basics of **how to OCR PDF**.
 
 If you found this guide helpful, give it a share, drop a comment with your use‑case, or explore our other tutorials on PDF manipulation and document automation. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

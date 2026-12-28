@@ -62,10 +62,6 @@ title: 자동 감지를 위해 java ocr maven dependency 추가
 url: /ko/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자동 감지를 위한 java ocr maven 의존성 추가
 
 자동 언어 감지는 이미지에 여러 스크립트가 섞여 있을 때 큰 변화를 가져옵니다—예를 들어 영어와 러시아어가 혼합된 영수증이나 라틴 문자와 키릴 문자가 섞인 소셜 미디어 밈을 생각해 보세요. Java에서 Aspose OCR for Java은 이미지에 존재하는 언어를 자동으로 인식할 수 있어 직접 언어 설정을 하드코딩할 필요가 없습니다. 이 튜토리얼에서는 **java ocr example**을 통해 **java ocr maven dependency**를 추가하고, **자동 언어 감지**를 활성화하며, 혼합 언어 PNG를 처리하고, 추출된 텍스트를 콘솔에 출력하는 방법을 보여줍니다. 끝까지 따라오면 몇 줄의 코드만으로 **png를 텍스트로 변환**할 수 있게 됩니다.
@@ -263,11 +259,6 @@ A: 하나의 상용 라이선스로 개발, 스테이징, 프로덕션 등 모�
 **테스트 환경:** Aspose OCR for Java 24.12  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -281,11 +272,3 @@ A: 하나의 상용 라이선스로 개발, 스테이징, 프로덕션 등 모�
 - [Aspose Ocr Java 튜토리얼로 언어 이미지 감지](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Java에서 이미지 텍스트 추출 전체 OCR 예제](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Java에서 배치 이미지 OCR으로 PNG 파일 빠르게 텍스트 추출](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

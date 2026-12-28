@@ -30,10 +30,6 @@ title: Включение GPU‑слоёв в Aspose AI OCR – Полное р
 url: /ru/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение GPU‑слоёв в Aspose AI OCR – Полное руководство для разработчиков
 
 Когда‑нибудь задумывались, как **включить GPU‑слои** при работе с OCR, усиленным Aspose AI? Кратко: вы можете перенести первые несколько слоёв трансформера на видеокарту, что часто сокращает время инференса вдвое. Это руководство проведёт вас через весь процесс — от **скачивания модели с HuggingFace**, до **конфигурации LLM‑модели**, и, наконец, до **повышения точности OCR** с помощью небольшого пост‑процессора‑проверки орфографии.
@@ -241,8 +237,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

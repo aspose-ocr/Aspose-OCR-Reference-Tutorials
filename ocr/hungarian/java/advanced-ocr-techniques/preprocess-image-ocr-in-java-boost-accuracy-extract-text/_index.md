@@ -21,10 +21,6 @@ title: Kép OCR előfeldolgozása Java-ban – Növeld a pontosságot és nyerd 
 url: /hu/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image OCR in Java – Complete Guide
 
 Volt már nehézséged a **preprocess image OCR**-rel, mert a beolvasott képek pöttyök és ferde szöveg káoszának tűnnek? Nem vagy egyedül. A legtöbb fejlesztő elakad, amikor a nyers kép zajos, ferde vagy egyszerűen alacsony kontrasztú, és az OCR motor érthetetlen szöveget ad a várt mondatok helyett.  
@@ -223,8 +219,3 @@ Most egy gyakorlati módszert mutattunk be a **preprocess image OCR** Java-ban a
 Mi következik? Kísérletezz más előfeldolgozási funkciókkal, például a `setBinarizationThreshold`-tel bináris képekhez, vagy láncolj több képet egyetlen kötegelt feladatba. A végeredményt integrálhatod az Apache Tika-val indexeléshez, vagy egy nyelvi modellnek adhatod sentiment elemzéshez. A lehetőségek határtalanok, ha már elsajátítottad a **how to preprocess OCR** alapjait.
 
 Van kérdésed egy konkrét fájltípussal vagy nyelvvel kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

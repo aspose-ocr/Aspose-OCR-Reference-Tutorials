@@ -23,10 +23,6 @@ title: OCR को कैसे सुधारें – Aspose के साथ
 url: /hi/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR को कैसे सुधारें – Aspose के साथ छवियों से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **OCR को कैसे सुधारें** परिणामों के बारे में जब स्रोत चित्र धुंधला, तिरछा, या बहुत शोरयुक्त हो? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के प्रोजेक्ट्स में, एक धुंधला रसीद या झुका हुआ आईडी कार्ड एक मानक OCR इंजन को पूरी तरह से भ्रमित कर सकता है।  
@@ -184,8 +180,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![OCR को कैसे सुधारें उदाहरण](/images/aspose-ocr-example.png "OCR को कैसे सुधारें – फ़िल्टर लागू करने से पहले और बाद")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

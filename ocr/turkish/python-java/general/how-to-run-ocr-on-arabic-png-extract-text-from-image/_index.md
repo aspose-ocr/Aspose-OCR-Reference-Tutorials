@@ -24,10 +24,6 @@ title: Arapça PNG'de OCR Nasıl Çalıştırılır – Görüntüden Metin Çı
 url: /tr/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arapça PNG Üzerinde OCR Çalıştırma – Görüntüden Metin Çıkarma
 
 Arapça metin içeren bir görüntüde **OCR nasıl çalıştırılır** diye hiç merak ettiniz mi? Belki taranmış bir makbuz, tarihi bir el yazması ya da sadece bir sosyal medya gönderisinin ekran görüntüsüne sahipsiniz ve metni aranabilir bir formatta ihtiyacınız var. Tek başınıza değilsiniz—dünya çapındaki geliştiriciler, sağ‑dan‑sol dillerle çalışırken bu sorunu sıkça yaşarlar.
@@ -224,8 +220,3 @@ Bu konular, burada ele alınan temeller üzerine inşa edilir ve basit bir **gö
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

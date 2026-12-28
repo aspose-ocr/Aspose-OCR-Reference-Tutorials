@@ -23,10 +23,6 @@ title: 러시아어 OCR 언어 팩 다운로드 방법 – 완전 가이드
 url: /ko/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 러시아어 OCR 언어 팩 다운로드 방법 – 완전 가이드
 
 앱이 키릴 문자을 읽을 수 있도록 **OCR 언어 데이터를 어떻게 다운로드** 하는지 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 프로젝트에서 첫 번째 장벽은 올바른 언어 팩을 확보하는 것이며, 특히 **러시아어** 문자를 매번 인터넷에 연결하지 않고 인식해야 할 때 더욱 그렇습니다.  
@@ -185,8 +181,3 @@ class Program
 ---
 
 *행복한 코딩 되세요! **OCR 언어 팩을 다운로드**하는 과정에서 문제가 발생하거나 특정 이미지에 대한 도움이 필요하면 아래 댓글을 남겨 주세요. 신경망이 레이블을 추론하는 것보다 빠르게 답변 드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Hogyan ismerjük fel a kézírást Pythonban – Teljes OCR útmutató
 url: /hu/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel kézírást Pythonban – Teljes OCR útmutató
 
 Gondoltad már **hogyan ismerjünk fel kézírást** egy telefonoddal készített fényképen? Nem vagy egyedül. Sok fejlesztő ugyanabba a falba ütközik, amikor kézírásos jegyzeteket, aláírásokat vagy firkálásokat kell kinyerni adatbevitelhez. A jó hír? Néhány Python sorral egy rendezetlen beolvasást tiszta, kereshető szöveggé alakíthatsz.
@@ -206,17 +202,10 @@ Készen állsz a következő kihívásra? Próbáld meg a kimenetet egy termész
 
 *Boldog kódolást! Ha elakadsz, hagyj egy megjegyzést alul, és együtt megoldjuk.*
 
-
 ## What Should You Learn Next?
-
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

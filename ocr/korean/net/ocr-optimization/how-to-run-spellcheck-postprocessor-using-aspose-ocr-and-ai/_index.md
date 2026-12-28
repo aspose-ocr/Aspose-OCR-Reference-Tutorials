@@ -49,10 +49,6 @@ title: Aspose OCR와 AI를 사용하여 맞춤법 검사 후처리기 실행 방
 url: /ko/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 및 AI를 사용하여 spellcheck postprocessor 실행 방법
 
 OCR 출력에 **spellcheck postprocessor**를 실행해야 하는 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 스캔된 청구서를 정리하거나, 양식을 처리하거나, 사진에서 추출한 텍스트를 개선하고자 할 때, 아래 단계들을 따라 `OcrResult` 객체에 Aspose의 AI 기반 맞춤법 검사 프로세서를 연결할 수 있습니다.
@@ -296,8 +292,3 @@ class Program
 - [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

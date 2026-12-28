@@ -47,10 +47,6 @@ title: 画像でOCRを実行し、手書きテキストを認識する方法
 url: /ja/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像でOCRを実行し、手書きテキストを認識する方法
 
 写真から **手書きテキストを認識** したいのに、文字化けした結果ばかりだったことはありませんか？ あなただけではありません。レシート取得アプリ、ノート取りアプリ、アーカイブツールなど、多くのプロジェクトで手書きOCRは移動する標的を追いかけるように感じられます。  
@@ -291,11 +287,6 @@ java -cp .:ocr-lib.jar HandwrittenOcrDemo
 **テスト環境:** Example OCR Library 3.2.1 (Java)  
 **作者:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -314,11 +305,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java 例 画像からテキストを認識する Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Javaで画像を前処理してOCR精度を向上させテキスト抽出](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [JavaでOCRのGPUを有効にして画像からテキストを認識する方法](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

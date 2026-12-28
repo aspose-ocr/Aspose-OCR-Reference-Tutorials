@@ -52,10 +52,6 @@ title: C# 中将 OCR 图像转换为 HTML – 完整编程指南
 url: /zh/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的 OCR 图像转 HTML – 完整编程指南
 
 有没有想过如何在不抓狂的情况下 **OCR image to HTML**？你并不孤单。许多开发者需要 **extract text from PNG** 文件，然后将这些文本转换为结构良好的 HTML，以便在网页上显示或进行下游处理。  
@@ -283,8 +279,3 @@ OcrToHtmlDemo/
 - [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
 - [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

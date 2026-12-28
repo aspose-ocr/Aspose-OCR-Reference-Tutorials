@@ -22,10 +22,6 @@ title: maximális szálak beállítása az Aspose OCR Java-ban – Az OCR felgyo
 url: /hu/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # max szálak beállítása Aspose OCR Java‑ban – OCR felgyorsítása
 
 Valaha is elgondolkodtál, hogyan **set max threads** a Aspose OCR Java‑ban? A max szálak beállítása lehetővé teszi, hogy **speed up OCR** és **extract text image** fájlokat sokkal gyorsabban dolgozz fel többmagos gépeken. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan konfigurálható a párhuzamos feldolgozás, miért fontos, és milyen eredményre számíthatsz.
@@ -213,8 +209,3 @@ Ha drámaian meghaladod a fizikai magok számát, az OS erősen kontextus‑vál
 
 1. **Profile First** – Futtass egy alapmérést anélkül, hogy bármilyen párhuzamos beállítást használnál, majd engedélyezd a `setMaxParallelThreads`‑t és hasonlítsd össze az időket.  
 2. **Batch Process** – Ha több tucat képed van, add őket sorban ugyanazon a `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

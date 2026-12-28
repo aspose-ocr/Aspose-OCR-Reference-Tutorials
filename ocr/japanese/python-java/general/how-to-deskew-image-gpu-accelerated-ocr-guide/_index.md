@@ -20,10 +20,6 @@ title: 画像の傾き補正方法 – GPU 加速 OCR ガイド
 url: /ja/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像のデスクュー – GPU 加速 OCR ガイド
 
 レシートが斜めに撮られてしまったとき、**画像のデスクュー** 方法に悩んだことはありませんか？斜めの写真は、完璧に読めるはずのレシートを読みにくい混乱した状態にしてしまいます。朗報です。数行の Python コードさえ書けば、画像を自動でデスクューし、コントラストを上げ、きれいなプレーンテキストを取得できます—Photoshop の手作業は不要です。
@@ -196,8 +192,3 @@ GPU 加速 OCR エンジンを用いた **画像のデスクュー** 方法、�
 自分のレシートで試し、コントラストレベルを微調整し、OCR に任せてみてください。問題が発生したら、上記のエッジケース表を参照すればほとんどの課題は調整で解決できます。
 
 コーディングを楽しんで、画像が常にまっすぐで明るくありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

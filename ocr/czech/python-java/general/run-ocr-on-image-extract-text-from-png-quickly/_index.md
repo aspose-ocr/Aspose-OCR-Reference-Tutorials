@@ -24,10 +24,6 @@ title: Spusťte OCR na obrázku – rychle extrahujte text z PNG
 url: /cs/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku – Rychle extrahujte text z PNG
 
 Už jste někdy potřebovali **spustit OCR na obrázku** soubory, ale nebyli jste si jisti, kde začít? Možná máte naskenovaný článek uložený jako `article.png` a chcete jen prostý text, nebo potřebujete pro archivaci prohledávatelný PDF. V každém případě jste na správném místě. V tomto tutoriálu vás provedeme extrahováním textu z PNG, rozpoznáním textového obrázku a dokonce převodem tohoto PNG na prohledávatelný PDF – vše pomocí několika řádků kódu.
@@ -209,8 +205,3 @@ Spojte to s OCR krokem, pokud potřebujete prohledávatelnou verzi, nebo to nech
 Nyní víte **jak spustit OCR na obrázku** soubory, **extrahovat text z PNG**, **rozpoznat textový obrázek** pro následné úkoly, **vytvořit prohledávatelný PDF** a **převést PNG na PDF**, když potřebujete jednoduchý archiv. Poskytnutý skript je kompletní, připravený ke zkopírování a funguje ihned, a volitelné sekce vám umožní přizpůsobit výstup přesně vašemu workflow.
 
 ### Co dál?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

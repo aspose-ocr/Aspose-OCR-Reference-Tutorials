@@ -24,10 +24,6 @@ title: Kézírásos szöveg felismerése Pythonban – OCR motor útmutató
 url: /hu/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kézírásos szöveg felismerése Pythonban – OCR Motor Bemutató
 
 Valaha is szükséged volt **kézírásos szöveg felismerésére**, de elakadtál a „hol kezdjem?” kérdésnél? Nem vagy egyedül. Akár egy megbeszélés jegyzeteit digitalizálod, akár egy beolvasott űrlapról szeretnél adatot kinyerni, egy megbízható OCR eredmény elérése olyan, mintha egy unikornist kergetnél.  
@@ -199,8 +195,3 @@ Egyetlen, önálló szkriptben egy homályos fényképről a megbeszélés vázl
 - **UI integráció:** Kombináld Flask vagy FastAPI-vel, hogy webes feltöltő szolgáltatást nyújts.
 
 Van kérdésed egy adott képfájlformátummal kapcsolatban, vagy segítségre van szükséged a modell finomhangolásához? Hagyj megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

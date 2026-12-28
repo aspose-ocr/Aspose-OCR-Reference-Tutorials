@@ -63,10 +63,6 @@ title: Chuyển ghi chú viết tay sang văn bản bằng công cụ OCR Python
 url: /vi/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Ghi Chú Bằng Tay Thành Văn Bản Sử Dụng Động Cơ OCR Python
 
 Bạn đã bao giờ tự hỏi làm sao **chuyển ghi chú bằng tay thành văn bản** mà không phải ngồi gõ hàng giờ không? Bạn không phải là người duy nhất—sinh viên, nhà nghiên cứu và nhân viên văn phòng đều đặt câu hỏi này. Tin tốt là gì? Chỉ cần vài dòng code Python, kết hợp với một động cơ OCR mạnh mẽ, bạn đã có thể để máy làm công việc nặng.
@@ -261,8 +257,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản – Thực Hiện OCR Trên Hình Ảnh Từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách OCR Văn Bản Hình Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

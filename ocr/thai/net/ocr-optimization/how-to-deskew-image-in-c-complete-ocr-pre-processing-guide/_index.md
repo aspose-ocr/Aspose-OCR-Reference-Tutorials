@@ -42,10 +42,6 @@ title: วิธีทำให้ภาพไม่เอียงใน C# –
 url: /th/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพใน C# – คู่มือการเตรียมการ OCR อย่างครบถ้วน
 
 เคยสงสัย **วิธีแก้ไขการเอียงของภาพ** ก่อนนำเข้าไปยังเครื่อง OCR หรือไม่? บางครั้งคุณอาจพยายามจดจำข้อความจากภาพแล้วได้ผลลัพธ์ที่สับสนเพราะรูปถ่ายถูกถ่ายมาที่มุมเอียง นี่เป็นปัญหาที่พบบ่อยโดยเฉพาะเมื่อคุณต้องจัดการกับใบเสร็จสแกน ฟอร์ม หรือเอกสารใด ๆ ที่ไม่ได้แบนราบอย่างสมบูรณ์
@@ -229,8 +225,3 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

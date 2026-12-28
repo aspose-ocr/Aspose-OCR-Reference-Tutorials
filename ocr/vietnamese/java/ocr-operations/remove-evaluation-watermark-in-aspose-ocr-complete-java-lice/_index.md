@@ -24,10 +24,6 @@ title: Xóa Đánh Dấu Đánh Giá trong Aspose OCR – Hướng Dẫn Toàn D
 url: /vi/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Evaluation Watermark – Hướng Dẫn Đầy Đủ Về Giấy Phép Java
 
 Bạn đã bao giờ tự hỏi làm thế nào để **remove evaluation watermark** khỏi đầu ra Aspose OCR mà không phải đấu tranh với màn hình chào mừng không ngừng? Bạn không phải là người duy nhất. Trong nhiều dự án Java, điều đầu tiên xuất hiện sau khi chạy bản dùng thử là watermark cứng đầu đó, và nó có thể làm cho bản demo trông không chuyên nghiệp nhanh chóng.  
@@ -204,8 +200,3 @@ Bây giờ bạn đã biết cách **remove evaluation watermark** khỏi Aspose
 Tiếp theo, hãy cân nhắc khám phá **how to load license** cho các sản phẩm Aspose khác (PDF, Words, Slides) bằng cùng mẫu, hoặc tìm hiểu các cài đặt OCR nâng cao như gói ngôn ngữ và bộ tiền xử lý tùy chỉnh. Cả hai chủ đề đều mở rộng tự nhiên các khái niệm bạn vừa nắm vững.
 
 Chúc lập trình vui vẻ, và tận hưởng kết quả OCR không có watermark!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: El Yazısı Metni Tanımak İçin OCR Nasıl Kullanılır – Tam Rehber
 url: /tr/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # El Yazısı Metni Tanımak İçin OCR Nasıl Kullanılır – Tam Kılavuz
 
 El yazısı notlar için OCR kullanmak, taslakları, toplantı tutanaklarını veya hızlı notları dijitalleştirmeleri gerektiğinde birçok geliştiricinin sorduğu bir sorudur. Bu kılavuzda el yazısı metni tanıma, el yazısı metni çıkarma ve el yazısı görüntüsünü temiz, aranabilir dizelere dönüştürme adımlarını ayrıntılı olarak göstereceğiz.  
@@ -218,8 +214,3 @@ Bu fikirlerin tümü hâlâ **recognize handwritten text**, **extract handwritte
 Size **how to use OCR**'ı gösterdik; el yazısı metni tanıma, çıkartma ve sonucu kullanılabilir bir dizeye parlatma. Tam betik çalıştırmaya hazır, iş akışı adım adım açıklandı ve artık yaygın kenar durumları için bir kontrol listeniz var. Bir sonraki toplantı notunuzun fotoğrafını çekin, betiğe ekleyin ve makinenin sizin yerinize yazmasını sağlayın.  
 
 Kodlamaktan keyif alın, ve notlarınız her zaman okunaklı olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -120,10 +120,6 @@ url: /it/java/ocr-operations/recognize-tiff/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da immagini TIFF usando Aspose.OCR per Java
 
 ## Risposte rapide
@@ -260,10 +256,3 @@ A: Partecipa alla discussione sul **[Aspose.OCR forum](https://forum.aspose.com/
 - [Estrai testo da immagini – Nozioni di base OCR con Aspose.OCR per Java](/ocr/java/ocr-basics/)
 - [OCR riconoscimento documenti PDF in Aspose.OCR per Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Estrai testo da immagine Java con Aspose.OCR modalità Detect Areas](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

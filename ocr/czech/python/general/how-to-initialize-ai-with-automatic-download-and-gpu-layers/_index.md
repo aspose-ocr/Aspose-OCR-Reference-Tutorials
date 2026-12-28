@@ -50,10 +50,6 @@ title: Jak inicializovat AI s automatickým stažením a GPU vrstvami
 url: /cs/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak inicializovat AI s automatickým stažením a GPU vrstvami
 
 Inicializace AI je prvním krokem, když chcete spouštět velké jazykové modely na svém vlastním hardwaru. Povolení automatického stažení zajišťuje, že potřebné soubory modelu jsou získány bez ručních kroků, což urychluje vývojové cykly. Tento tutoriál vám ukáže, jak nakonfigurovat AsposeAI, nastavit cestu k modelu, povolit automatické stažení a specifikovat GPU vrstvy pro rychlejší inferenci.
@@ -251,7 +247,6 @@ Každé z těchto témat staví na konceptech konfigurace zde popsaných a posil
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -259,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Seznam modelů strojového učení v Pythonu – Rychlý průvodce](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Jak vyrovnat obrázek – Průvodce OCR s GPU akcelerací](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

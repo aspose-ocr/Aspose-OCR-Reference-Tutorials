@@ -24,10 +24,6 @@ title: Převod obrázku do JSON pomocí Aspose OCR C# průvodce
 url: /cs/net/text-recognition/convert-image-to-json-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na JSON s Aspose OCR C# Průvodcem
 
 Už jste někdy potřebovali **převést obrázek na JSON**, ale nebyli jste si jisti, která knihovna vám poskytne jak surový text, tak přesné souřadnice slov? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když se snaží extrahovat text z obrazových souborů – zejména účtenek – a zároveň potřebují strojově čitelný JSON payload pro další zpracování.
@@ -252,8 +248,3 @@ Právě jsme vám ukázali, jak **převést obrázek na JSON** pomocí Aspose OC
 Co dál? Zkuste předat JSON do front‑endového prohlížeče, který zvýrazní každé slovo, nebo data poslat do modelu strojového učení, který klasifikuje položky na účtenkách. Můžete také experimentovat s dalšími jazyky, vyššími nastaveními DPI nebo dávkovým zpracováním více obrázků ve smyčce.
 
 Pokud narazíte na problémy, vzpomeňte si na tipy ohledně cest k souborům, DPI a jazykových polí. Neváhejte zanechat komentář nebo otevřít issue v GitHub repozitáři, který pro tento demo vytvoříte. Šťastné programování a užívejte si převod obrázků na strukturovaný JSON!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

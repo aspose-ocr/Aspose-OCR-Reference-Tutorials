@@ -24,10 +24,6 @@ title: Cách Ghi Log AI với Aspose OCR – Ví dụ Logger Tùy chỉnh
 url: /vi/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Ghi Log AI với Aspose OCR – Ví dụ Logger Tùy Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách ghi log AI** khi đang chơi với Aspose OCR chưa? Có thể bạn đã thử logger console mặc định và nghĩ, “Ổn rồi, nhưng mình có thể làm nó đẹp hơn hoặc gửi log tới file không?” Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua một **ví dụ logger tùy chỉnh** hoàn chỉnh, cho bạn mã chính xác cần thiết, và giải thích *tại sao* mỗi phần lại quan trọng.
@@ -232,8 +228,3 @@ Chúc lập trình vui vẻ, và mong log của bạn luôn rõ ràng như kết
 ---
 
 ![cách ghi log ai screenshot](image.png "ví dụ cách ghi log ai")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

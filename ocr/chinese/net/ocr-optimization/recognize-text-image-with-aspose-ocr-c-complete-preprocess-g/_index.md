@@ -20,10 +20,6 @@ title: 使用 Aspose OCR C# 识别文本图像 – 完整预处理指南
 url: /zh/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR C# 识别文本图像 – 完整预处理指南
 
 是否曾需要**识别文本图像**，但结果看起来更像乱码而不是可读的句子？你并不孤单——噪声扫描、倾斜的收据或低对比度的截图都可能让 OCR 变成猜谜游戏。好消息是？使用 Aspose OCR C#，你可以在引擎处理之前清理这些问题图片，输出会显著更清晰。
@@ -253,8 +249,3 @@ Thank you for your business!
 使用这段代码，对你的扫描件进行指向，调节阈值，你将在发票、收据或手写笔记等场景中看到同样的提升。接下来，你可以探索 **aspose ocr c#** 的高级功能，如自定义词典、基于区域的 OCR，或与 Azure Blob 存储集成，以构建大规模流水线。
 
 祝编码愉快，愿你的 OCR 结果始终清晰如晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

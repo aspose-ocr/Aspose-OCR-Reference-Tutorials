@@ -50,10 +50,6 @@ title: kép szöveggé c# – Aspose OCR letiltott letöltéssel
 url: /hu/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kép szöveggé c# – Teljes Aspose OCR útmutató
 
 Próbált már egy beolvasott képet szerkeszthető szöveggé alakítani **image to text c#** segítségével, és közben elakadt, amikor a könyvtár megpróbálja letölteni a nyelvi csomagokat “on the fly”? Nem egyedül van. Sok termelési környezetben offline módra van szükség – nincs meglepetés hálózati hívás, nincs rejtett késleltetés. Ezért ez az útmutató pontosan megmutatja, hogyan **töltsük be az image OCR‑t**, hogyan kapcsoljuk ki a **disable automatic download** funkciót, és végül hogyan **extract Cyrillic text** az Aspose OCR‑rel.
@@ -233,8 +229,3 @@ Az OCR pontossága romlik rossz képminőség esetén. Előfeldolgozza a képet 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

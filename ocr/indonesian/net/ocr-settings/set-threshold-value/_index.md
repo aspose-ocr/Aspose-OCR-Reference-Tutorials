@@ -69,12 +69,6 @@ url: /id/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Nilai Ambang pada Pengenalan Gambar OCR
 
 Selamat datang di dunia menarik Aspose.OCR untuk .NET! Dalam tutorial ini Anda akan belajar **cara mengatur ambang** dalam pengenalan gambar OCR, menyelami kemampuan Aspose.OCR—sebuah alat kuat yang memudahkan pengenalan karakter optik dalam aplikasi .NET. Baik Anda pengembang berpengalaman maupun yang baru memulai, kami akan memandu Anda melalui setiap langkah sehingga Anda dapat meningkatkan akurasi OCR dan mengenali hasil OCR gambar dengan percaya diri.
@@ -216,10 +210,3 @@ Selamat atas selesainya tutorial komprehensif ini tentang Aspose.OCR untuk .NET!
 - [Pengaturan Pengenalan Gambar OCR - Tentukan Karakter yang Diabaikan](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Ubah Gambar menjadi Teks – Lakukan OCR pada Gambar dari URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [kenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

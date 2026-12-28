@@ -9,10 +9,6 @@ url: /ko/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 이미지 추출 – OCR 기본
 
 ## 소개
@@ -169,10 +165,3 @@ Aspose.OCR for Java로 OCR 정확도를 향상시키세요. 단계별로 기울�
 **마지막 업데이트:** 2025-12-08  
 **테스트 환경:** Aspose.OCR for Java 24.11  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

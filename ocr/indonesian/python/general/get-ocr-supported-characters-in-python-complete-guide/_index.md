@@ -61,10 +61,6 @@ title: Dapatkan Karakter yang Didukung OCR di Python – Panduan Lengkap
 url: /id/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Karakter OCR yang Didukung di Python – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana **mendapatkan karakter OCR yang didukung** untuk bahasa tertentu saat Anda bereksperimen dengan mesin OCR? Anda tidak sendirian. Baik Anda sedang membangun pemindai struk atau parser dokumen multibahasa, mengetahui tepatnya glyph apa yang dapat dikenali mesin Anda sangat membantu. Dalam tutorial ini kami akan membahas seluruh proses—menginstal pustaka, mengonfigurasi bahasa, dan akhirnya mencantumkan karakter‑karakter tersebut—sehingga Anda dapat men-debug dan menyempurnakan pipeline OCR dalam hitungan menit.
@@ -281,14 +277,8 @@ Selamat coding, semoga set karakter Anda selalu lengkap!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

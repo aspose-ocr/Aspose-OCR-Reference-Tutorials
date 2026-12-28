@@ -21,10 +21,6 @@ title: 양식에서 OCR 실행 방법 – 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to run ocr on a form – extract text from image
 
 스캔한 문서에서 **ocr을 실행하는 방법**을 고민해 본 적 있나요? 복잡한 라이브러리를 만지작거리며 시간을 허비하고 있지는 않나요? 청구서 디지털화, 계약서 보관, 손글씨 양식에서 데이터 추출 등 다양한 프로젝트에서 **이미지에서 텍스트 추출**은 일상적인 고통 포인트입니다.
@@ -150,8 +146,3 @@ Aspose OCR은 `TableRecognizer` 클래스를 제공하지만, 이는 초급 �
 다음 단계는? JPEG 대신 다중 페이지 TIFF를 사용해 보거나, 신뢰도 임계값을 조정해 보세요. 혹은 출력 결과를 데이터베이스에 연동해 자동 데이터 입력 파이프라인을 구축해 보세요. 처리해야 할 문서만큼 가능성은 무한합니다.
 
 OCR, 이미지 전처리, 라이선스 등에 대해 더 궁금한 점이 있으면 아래 댓글로 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

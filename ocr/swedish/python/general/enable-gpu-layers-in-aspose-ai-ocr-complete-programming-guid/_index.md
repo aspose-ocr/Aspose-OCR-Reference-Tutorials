@@ -31,10 +31,6 @@ title: Aktivera GPU-lager i Aspose AI OCR – Komplett programmeringsguide
 url: /sv/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera GPU-lager i Aspose AI OCR – Komplett programmeringsguide
 
 Har du någonsin undrat hur man **enable GPU layers** när man kör Aspose AI‑förbättrad OCR? Kort sagt kan du avlasta de första några transformerlagren till grafikkortet, vilket ofta halverar inferenstiden. Denna guide går igenom hela processen—från att hämta modellen **download model HuggingFace**, till **configure LLM model**, och slutligen **improve OCR accuracy** med en liten stavningskontroll‑postprocessor.
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Förbättra OCR‑noggrannhet – Detektera områden‑läge i OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

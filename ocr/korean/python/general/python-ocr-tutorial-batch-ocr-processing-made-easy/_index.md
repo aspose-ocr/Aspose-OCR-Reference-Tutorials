@@ -22,10 +22,6 @@ title: 파이썬 OCR 튜토리얼 – 배치 OCR 처리 쉽게 만들기
 url: /ko/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 튜토리얼 – 배치 OCR 처리 쉽게 만들기
 
 실제로 수십 개의 PNG 파일에 OCR을 실행할 수 있는 **python ocr tutorial**이 필요했던 적 있나요? 머리카락이 빠질 정도로 고생하지 않아도 됩니다. 여러분만 그런 것이 아닙니다. 많은 실제 프로젝트에서 **load png image** 파일을 로드하고 엔진에 전달한 뒤, 작업이 끝나면 AI 리소스를 정리해야 합니다.  
@@ -291,8 +287,3 @@ def free_resources():
 이제 **python ocr tutorial**을 통해 **load png image** 파일을 로드하고, **batch OCR processing**을 수행하며, **free AI resources**를 책임감 있게 관리하는 방법을 알게 되었습니다. 완전하고 실행 가능한 예제는 **recognize text from image** 객체를 어떻게 인식하고 이후에 정리하는지를 정확히 보여주므로, 누락된 부분을 찾지 않고 바로 프로젝트에 복사·붙여넣기 할 수 있습니다.
 
 다음 단계로는 스텁으로 만든 `aocr`와 `ai` 모듈을 실제 `pytesseract`·`torchvision` 같은 라이브러리로 교체해 보세요. 스크립트를 JSON 출력, 데이터베이스 저장, 클라우드 스토리지 연동 등으로 확장할 수도 있습니다. 가능성은 무한합니다—코딩을 즐기세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

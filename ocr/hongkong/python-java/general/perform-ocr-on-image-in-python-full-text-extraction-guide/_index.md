@@ -61,8 +61,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -74,10 +74,6 @@ tags:
 title: 在 Python 中對圖像執行 OCR – 完整文字提取指南
 url: /zh-hant/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中對圖像執行 OCR – 完整文字提取指南
 
@@ -293,8 +289,3 @@ A: 考慮在 `engine.recognize` 前加入銳化濾鏡。許多 OCR 函式庫提�
 
 **Q: 這個腳本支援批次處理嗎？**  
 A: 支援。只要將 `perform_ocr` 包在遍歷檔案路徑清單的迴圈中即可，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

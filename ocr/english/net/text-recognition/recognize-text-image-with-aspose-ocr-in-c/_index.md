@@ -35,10 +35,6 @@ title: recognize text image with Aspose OCR in C#
 url: /net/text-recognition/recognize-text-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text image with Aspose OCR in C#
 
 If you need to **recognize text image** in a .NET application, this guide shows you exactly how to do it with Aspose.OCR. Whether you are building a document scanner, a receipt‑processing service, or a multilingual chatbot, the steps below let you load an image, run OCR, and extract the resulting text—all in pure C#.
@@ -260,17 +256,10 @@ From here you can:
 
 Happy coding, and remember that accurate OCR starts with a clear image and the right language model!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

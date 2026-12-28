@@ -50,10 +50,6 @@ title: วิธีเตรียมภาพสำหรับ OCR – คู�
 url: /th/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเตรียมภาพสำหรับ OCR – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีการเตรียมภาพสำหรับ OCR** ว่าจะทำให้ข้อความออกมาชัดเจนเหมือนคริสตัลหรือไม่? คุณไม่ได้เป็นคนเดียว เอกสารสแกน—โดยเฉพาะหน้าภาษาเยอรมันที่มีสัญญาณรบกวน—อาจเป็นฝันร้ายสำหรับเครื่อง OCR ใด ๆ ข่าวดีคือ? ขั้นตอนการเตรียมภาพอัจฉริยะไม่กี่ขั้นตอนสามารถเปลี่ยนสแกนที่เบลอและมีจุดรบกวนให้เป็นภาพที่สะอาดและอ่านได้โดยเครื่อง
@@ -225,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [สกัดข้อความจากรูปภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [วิธี OCR รูปภาพ – ทำ OCR บนรูปภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: aspose ocr java tutorial – Spell‑Correct Noisy Images Quickly
 url: /java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Spell‑Correct Noisy Images Quickly
 
 Ever wondered how to turn a blurry, speck‑filled scan into crisp, readable text using Java? You’re not alone. In this **aspose ocr java tutorial** we’ll walk through the exact steps to load your license, turn on spell correction, and pull clean strings from a noisy picture.  
@@ -197,17 +193,10 @@ Give the code a spin, experiment with different images, and let the spell‑corr
 
 ![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

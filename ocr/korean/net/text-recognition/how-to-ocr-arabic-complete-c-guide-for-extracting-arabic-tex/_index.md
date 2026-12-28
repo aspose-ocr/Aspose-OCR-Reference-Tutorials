@@ -22,10 +22,6 @@ title: 아랍어 OCR 방법 – 아랍어 텍스트 추출을 위한 완전한 C
 url: /ko/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 아랍어 OCR 방법 – 아랍어 텍스트 추출을 위한 완전한 C# 가이드
 
 아무리 설정을 조정하는 데 시간을 들이지 않고도 거리 표지판 사진에서 **how to OCR Arabic** 텍스트를 추출하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 언어 방향이 오른쪽에서 왼쪽으로 바뀌고 문자 집합이 라틴어가 아닐 때 많은 개발자들이 난관에 봉착합니다. 좋은 소식은? Aspose.OCR을 사용하면 몇 줄의 C# 코드만으로 **load image for OCR**, **convert image arabic text**, **recognize arabic characters** 를 수행할 수 있습니다.
@@ -211,8 +207,3 @@ namespace ArabicOcrSample
 *이미지 대체 텍스트: 콘솔에서 아랍어 OCR 출력 예시*
 
 문제가 발생하거나 유용한 전처리 팁을 발견하면 자유롭게 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

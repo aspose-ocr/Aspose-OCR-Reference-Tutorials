@@ -58,10 +58,6 @@ title: 使用 aocr OCR 批处理在 Python 中从图像提取文本
 url: /zh/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 aocr OCR 批处理在 Python 中提取图像文本
 
 是否曾经需要**提取图像中的文本**，却被成百上千的细小步骤弄得不知所措？你并不孤单。无论是数字化扫描表单、从收据中提取数据，还是构建可搜索的档案库，在大规模获取可靠的 OCR 结果时，都可能感觉像在爬一座陡坡。
@@ -325,8 +321,3 @@ A: 库自带语言包。安装所需语言模块（例如 `pip install aocr-lang
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

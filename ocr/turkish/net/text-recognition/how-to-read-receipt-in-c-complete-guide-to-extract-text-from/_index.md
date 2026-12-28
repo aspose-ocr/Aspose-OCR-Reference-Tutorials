@@ -24,10 +24,6 @@ title: C# ile Makbuz Okuma – Görüntüden Metin Çıkarma Tam Rehberi
 url: /tr/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Makbuz Okuma – Tam Kılavuz
 
 Programlı olarak **makbuz okuma** görsellerini hiç merak ettiniz mi? Belki bir harcama‑takip uygulaması geliştiriyorsunuz ve bir market makbuzunun fotoğrafından satır‑kalemlerini çekmeniz gerekiyor. Benim deneyimime göre en büyük sıkıntı, o bulanık JPEG'i gerçekten kullanabileceğiniz yapılandırılmış verilere dönüştürmek. İyi haber? Birkaç C# satırı ve Aspose OCR ile **görüntüden metin çıkarabilir**, ardından **görüntüyü JSON’a dönüştürebilirsiniz**, bu neredeyse sihirli bir şekilde.
@@ -257,8 +253,3 @@ C# ile **makbuz okuma** görsellerini baştan sona nasıl yapacağınızı yeni 
 - **Aspose OCR’yi** başka bir motorla değiştir (Tesseract, Microsoft Azure OCR) lisans endişesi varsa—sadece aynı “C# ile görüntü dosyasını yükle” desenini koruyun.
 
 Deney yapmaktan, şeyleri kırmaktan çekinmeyin ve ardından bir yenileme için buraya geri dönün. Bir sorunla karşılaşırsanız, topluluk (ve Aspose forumları) sormak için harika yerlerdir. Mutlu kodlamalar, ve o kağıt makbuzları temiz, aranabilir verilere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

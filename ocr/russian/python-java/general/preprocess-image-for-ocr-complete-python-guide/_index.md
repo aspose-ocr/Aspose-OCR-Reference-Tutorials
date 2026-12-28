@@ -53,10 +53,6 @@ title: Предобработка изображения для OCR — Пол�
 url: /ru/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображения для OCR – Полное руководство на Python
 
 Когда‑то задавались вопросом, как **preprocess image for OCR**, чтобы текст получался кристально‑чистым? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда OCR‑движок выдаёт искажённые символы, особенно при работе со скосанными или шумными кириллическими сканами. Хорошая новость: правильно построенный конвейер предобработки изображения может значительно повысить точность распознавания.
@@ -286,8 +282,3 @@ def batch_extract(folder: str):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

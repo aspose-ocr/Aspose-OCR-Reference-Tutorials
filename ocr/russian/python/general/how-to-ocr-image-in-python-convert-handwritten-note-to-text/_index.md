@@ -25,10 +25,6 @@ title: Как выполнить OCR изображения в Python – пре
 url: /ru/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR изображения в Python – Преобразовать рукописную заметку в текст
 
 Когда‑то задумывались **how to OCR image** файлов с неаккуратным почерком? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить отсканированную заметку в редактируемый текст, особенно если заметка написана от руки, а не напечатана. Хорошая новость? С несколькими строками кода на Python вы можете извлечь текст из файлов изображений, convert note to text и даже тонко настроить движок для рукописных символов.
@@ -287,8 +283,3 @@ print(result.text)
 ## Заключение
 
 Мы ответили на главный вопрос **how to OCR image** в Python, продемонстрировали, как **extract text from image**, и показали практический способ **convert note to text** с помощью лаконичного **python OCR example**. Переключив движок на
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

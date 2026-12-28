@@ -69,12 +69,6 @@ url: /es/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el valor de umbral en el reconocimiento de imágenes OCR
 
 ¡Bienvenido al emocionante mundo de Aspose.OCR para .NET! En este tutorial aprenderá **cómo establecer el umbral** en el reconocimiento de imágenes OCR, profundizando en las capacidades de Aspose.OCR—una herramienta poderosa que hace que el reconocimiento óptico de caracteres sea muy fácil en aplicaciones .NET. Ya sea que sea un desarrollador experimentado o que recién esté comenzando, le guiaremos paso a paso para que pueda mejorar la precisión del OCR y reconocer los resultados de OCR de imágenes con confianza.
@@ -234,10 +228,3 @@ R: No necesariamente. Un valor demasiado alto puede borrar caracteres tenues. Pr
 - [Configuración de reconocimiento de imágenes OCR - Especificar caracteres ignorados](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Convertir imagen a texto – Realizar OCR en imagen desde URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

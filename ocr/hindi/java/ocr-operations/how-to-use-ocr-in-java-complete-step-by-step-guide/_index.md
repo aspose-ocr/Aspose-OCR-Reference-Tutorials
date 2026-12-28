@@ -22,10 +22,6 @@ title: जावा में OCR का उपयोग कैसे करे�
 url: /hi/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR in Java – Complete Step‑by‑Step Guide
 
 क्या आपको कभी **how to use OCR** एक झुके हुए स्क्रीनशॉट पर उपयोग करना पड़ा और आश्चर्य हुआ कि आउटपुट गड़बड़ क्यों दिख रहा है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के एप्लिकेशन—रसीदें स्कैन करना, फॉर्म को डिजिटल बनाना, या मीम्स से टेक्स्ट निकालना—में भरोसेमंद परिणाम पाने के लिए कुछ सरल सेटिंग्स पर निर्भर होना पड़ता है।
@@ -197,8 +193,3 @@ public class OcrDemo {
 OCR, इमेज प्री‑प्रोसेसिंग, या Java इंटीग्रेशन के बारे में और सवाल हैं? कमेंट करें, और हैप्पी कोडिंग!
 
 ![How to use OCR example](/images/ocr-demo.png "how to use OCR – Java example showing preprocessing and result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

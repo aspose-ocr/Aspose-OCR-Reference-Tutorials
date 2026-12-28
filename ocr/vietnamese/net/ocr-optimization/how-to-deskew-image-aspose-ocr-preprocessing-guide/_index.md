@@ -23,10 +23,6 @@ title: cách chỉnh nghiêng ảnh – Hướng dẫn tiền xử lý OCR của
 url: /vi/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chỉnh nghiêng ảnh – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách chỉnh nghiêng ảnh** trước khi đưa chúng vào công cụ OCR chưa? Bạn không phải là người duy nhất. Một bản quét lệch hoặc một bức ảnh chụp góc có thể làm sai lệch việc nhận dạng văn bản, để lại kết quả rối rắm.  
@@ -215,8 +211,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa một PDF đa trang v
 Có câu hỏi hoặc trường hợp đặc biệt? Để lại bình luận, và chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!  
 
 ![ví dụ cách chỉnh nghiêng ảnh](deskew-example.png "ví dụ cách chỉnh nghiêng ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

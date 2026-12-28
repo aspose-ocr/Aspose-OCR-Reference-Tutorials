@@ -54,10 +54,6 @@ title: ดึงข้อความจากรูปภาพด้วย Pyt
 url: /th/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Python – คู่มือ OCR ฉบับเต็ม
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรไหม? ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอน **โหลดรูปภาพสำหรับ OCR**, **ทำ OCR ด้วย Python**, และ **แปลงใบเสร็จเป็น JSON**—ทั้งหมดด้วยไม่กี่บรรทัดของโค้ด
@@ -255,8 +251,3 @@ python receipt_ocr.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

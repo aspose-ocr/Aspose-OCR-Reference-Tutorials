@@ -56,10 +56,6 @@ title: Java'da Karışık Dil OCR – Tam Adım Adım Kılavuz
 url: /tr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Karışık Dil OCR – Tam Adım‑Adım Kılavuz
 
 Hiç **mixed language OCR**'a ihtiyaç duydunuz ama Java'da nasıl yapacağınızı bilemediniz mi? Tek başınıza değilsiniz. İngilizce ve Malayalam arasında geçiş yapan eski belgeleri dijitalleştiriyor olun ya da birden fazla betiği destekleyen bir tarayıcı uygulaması geliştiriyor olun, zorluk gerçektir. Bu öğreticide, her iki dili içeren bir bitmap'ten **get OCR text**'i nasıl alacağınızı, öz bir **image to text Java** iş akışıyla göstereceğiz.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Metin Görsellerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR Kullanarak Dil ile Görsel Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR ile Metin Görselini Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

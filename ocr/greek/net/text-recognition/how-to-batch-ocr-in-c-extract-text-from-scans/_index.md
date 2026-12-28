@@ -24,10 +24,6 @@ title: Πώς να κάνετε ομαδική OCR σε C# – Εξαγωγή κ
 url: /el/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε C# – Εξαγωγή κειμένου από σαρώσεις
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** όταν έχετε έναν φάκελο γεμάτο σαρωμένα PDF ή JPEG; Δεν είστε ο μόνος που κοιτάζει ένα βουνό εικόνων και σκέφτεται, “Πρέπει να υπάρχει ένας πιο γρήγορος τρόπος να εξάγετε το κείμενο”. Σε αυτό το tutorial θα περάσουμε από μια πρακτική λύση που όχι μόνο σας επιτρέπει να **εξάγετε κείμενο από σαρώσεις**, αλλά επίσης επιταχύνει τη διαδικασία με επιτάχυνση GPU και παράλληλη εκτέλεση.
@@ -242,8 +238,3 @@ Batch completed.
 - **Μετατροπή της εφαρμογής console σε Windows Service** για συνεχή παρακολούθηση ενός φακέλου εισόδου.
 
 Νιώστε ελεύθεροι να πειραματιστείτε, να ρυθμίσετε το επίπεδο παράλληλης εκτέλεσης ή να αλλάξετε το μοντέλο γλώσσας. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω — καλή OCR εμπειρία!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

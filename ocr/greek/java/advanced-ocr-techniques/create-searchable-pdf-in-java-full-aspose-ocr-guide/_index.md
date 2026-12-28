@@ -62,10 +62,6 @@ title: Δημιουργία Αναζητήσιμου PDF σε Java – Πλήρ�
 url: /el/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF σε Java – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε αναζητήσιμο PDF** απευθείας από τη Java χωρίς να χειρίζεστε δεκάδες εργαλεία γραμμής εντολών; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να μετατρέψουν σαρωμένα PDF σε έγγραφα με δυνατότητα αναζήτησης κειμένου, ειδικά όταν τα αρχικά PDF καλύπτουν πολλές σελίδες.
@@ -272,8 +268,3 @@ public class FullFeatureDemo {
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
 - [OCR Αναγνώριση Εγγράφων PDF στο Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [OCR Αναγνώριση εγγράφων PDF στο Aspose.OCR για Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

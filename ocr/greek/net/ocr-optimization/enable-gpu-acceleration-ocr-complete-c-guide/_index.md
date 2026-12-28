@@ -52,10 +52,6 @@ title: Ενεργοποίηση επιτάχυνσης GPU OCR – Πλήρης 
 url: /el/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Επιτάχυνσης GPU OCR – Πλήρης Οδηγός C#
 
 Έχετε ποτέ αναρωτηθεί πώς να **enable GPU acceleration OCR** σε ένα έργο C# χωρίς να τσαλακώνετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν χρειάζονται υψηλής απόδοσης εξαγωγή κειμένου από μεγάλες σαρώσεις, ειδικά αρχεία TIF. Τα καλά νέα; Με το Aspose.OCR μπορείτε να **enable GPU acceleration OCR**, **set OCR language**, και **recognize text from TIF** εικόνες με λίγες μόνο γραμμές.
@@ -249,8 +245,3 @@ class GpuDemo
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

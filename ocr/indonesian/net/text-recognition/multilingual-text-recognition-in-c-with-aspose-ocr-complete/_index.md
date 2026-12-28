@@ -23,10 +23,6 @@ title: Pengenalan Teks Multibahasa di C# dengan Aspose OCR – Panduan Lengkap
 url: /id/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengenalan Teks Multibahasa dalam C# dengan Aspose OCR – Panduan Lengkap
 
 Pernah membutuhkan **pengenalan teks multibahasa** dalam aplikasi .NET tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—para pengembang terus menanyakan cara *mengekstrak teks dari gambar* yang berisi skrip Latin dan Cyrillic. Dalam tutorial ini kami akan membahas solusi praktis menggunakan Aspose OCR, mencakup semua hal mulai dari **load image for OCR** hingga **run OCR recognition** dan akhirnya **recognize Cyrillic characters** secara andal.
@@ -226,8 +222,3 @@ Apa selanjutnya? Coba ganti mask bahasa untuk menyertakan paket tambahan seperti
 Selamat coding, semoga hasil OCR Anda selalu jernih!
 
 ![Diagram showing multilingual text recognition flow – load image, set languages, run OCR, get text](/images/multilingual-ocr-flow.png "Multilingual text recognition flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Nhận dạng văn bản tiếng Ả Rập từ PNG bằng Aspose OCR –
 url: /vi/net/text-recognition/recognize-arabic-text-from-png-using-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản tiếng Ả Rập từ PNG bằng Aspose OCR – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **nhận dạng văn bản tiếng Ả Rập** ẩn trong một ảnh chụp màn hình hoặc mẫu quét chưa? Bạn không phải là người duy nhất bối rối với vấn đề này. Trong nhiều ứng dụng khu vực—như lập hóa đơn, máy quét hộ chiếu, hoặc bot ảnh trên mạng xã hội—các ký tự tiếng Ả Rập xuất hiện trong các tệp PNG, và việc trích xuất chúng một cách đáng tin cậy có thể giống như truy đuổi ảo ảnh.  
@@ -225,8 +221,3 @@ Chúng ta vừa **recognize arabic text** từ tệp PNG bằng Aspose OCR, ba
 Sẵn sàng cho bước tiếp theo? Hãy thử thay `Language.Arabic` bằng `Language.French` hoặc `Language.ChineseSimplified` để xem engine xử lý các script khác như thế nào. Hoặc tích hợp lời gọi OCR vào một API ASP.NET Core để khách hàng có thể tải lên ảnh và nhận ngay văn bản đã trích xuất. Các khả năng là vô hạn, và giờ bạn đã có nền tảng vững chắc cho bất kỳ dự án **how to recognize arabic** nào bạn gặp phải.  
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong sạch và rõ ràng!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Tworzenie przeszukiwalnego PDF za pomocą Pythona – Przewodnik krok po 
 url: /pl/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF w Pythonie – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **utworzyć przeszukiwalny PDF** ze zeskanowanej strony bez używania dziesiątek narzędzi? Nie jesteś sam. W wielu procesach biurowych zeskanowany plik TIFF lub JPEG trafia na współdzielony dysk, a kolejna osoba musi ręcznie kopiować‑wklejać tekst — bolesne, podatne na błędy i marnujące czas.  
@@ -229,14 +225,8 @@ Masz więcej pytań o **how to run OCR** w innych językach lub frameworkach? zo
 
 ![Diagram pokazujący przepływ od zeskanowanego obrazu → silnika OCR → przeszukiwalnego PDF (create searchable pdf)](searchable-pdf-flow.png "Diagram przepływu tworzenia przeszukiwalnego pdf")
 
-
 ## Co powinieneś nauczyć się dalej?
 
 - [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konwertuj obrazy do PDF C# – Zapisz wynik OCR wielostronicowy](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

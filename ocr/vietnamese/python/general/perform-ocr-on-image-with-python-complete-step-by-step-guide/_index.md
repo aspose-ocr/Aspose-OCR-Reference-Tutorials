@@ -31,10 +31,6 @@ title: Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn chi 
 url: /vi/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **perform OCR on image** các tệp mà không phải chuyển chúng cho dịch vụ bên thứ ba? Bạn không phải là người duy nhất. Trong nhiều dự án—máy quét hộ chiếu, công cụ số hóa biên lai, hoặc phần mềm lưu trữ—việc lấy văn bản thô từ một bức ảnh là rào cản đầu tiên.  
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

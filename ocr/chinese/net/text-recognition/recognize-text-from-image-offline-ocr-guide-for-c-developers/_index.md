@@ -19,10 +19,6 @@ title: 从图像识别文本 – C# 开发者离线 OCR 指南
 url: /zh/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像识别文本 – 完整离线 OCR 教程
 
 是否曾需要 **从图像识别文本**，但你的应用无法依赖网络连接？也许你正在构建一款在坚固平板上运行的现场服务工具，或是在数据绝不能离开设备的安全环境中。在这些情况下，离线 OCR 引擎就是答案。
@@ -187,8 +183,3 @@ Data: 01.01.2023
 准备好迎接下一个挑战了吗？尝试将波兰语换成英语，使用 `System.Drawing` 添加一个简单的预处理步骤，或将输出集成到可搜索的 PDF 中。天地无限，而你已经拥有了实现它的核心构件。
 
 祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

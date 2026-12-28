@@ -53,10 +53,6 @@ title: Como Extrair Texto de PDF com OCR em Python – Guia Completo
 url: /pt/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Extrair Texto de PDF com OCR em Python – Guia Completo
 
 Já se perguntou **como extrair PDF** quando o arquivo é apenas uma imagem escaneada? Você não está sozinho. Em muitos projetos do mundo real — pense em contratos, faturas ou arquivos históricos — o PDF que você recebe não tem texto selecionável. A boa notícia? Algumas linhas de Python podem transformar essas páginas apenas de imagem em texto pesquisável e editável.
@@ -226,8 +222,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Reconhecer Texto de PDF – Operações OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

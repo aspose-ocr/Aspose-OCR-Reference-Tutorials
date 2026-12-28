@@ -48,10 +48,6 @@ title: C#で画像のOCRを実行する – 完全ステップバイステップ
 url: /ja/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像の OCR を実行する – 完全ステップバイステップガイド
 
 重い GUI なしで **画像の OCR を実行** したいと思ったことはありませんか？ あなたは一人ではありません。領収書をデジタル化したり、スキャンしたフォームからデータを抽出したり、単に PNG を検索可能なテキストに変換したりする場合でも、数行の C# で作業を完了できます。
@@ -231,8 +227,3 @@ C# で **画像の OCR を実行** し、**PNG からテキストを抽出** し
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF kereshetővé alakítása C#-ban – Teljes Aspose OCR útmutató
 url: /hu/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF kereshetővé alakítása C#-ban – Teljes Aspose OCR útmutató
 
 Gondoltad már, hogyan **convert PDF searchable** anélkül, hogy órákat töltenél egyedi OCR ciklusok írásával? Nem vagy egyedül. Sok fejlesztő szembekerül a problémával, amikor egy beolvasott számlát vagy képekkel teli PDF-et kap, és a szöveget kereshetővé kell tenni. A jó hír? Az Aspose OCR segítségével egyetlen kódsorral megoldható, és ez a tutorial pontosan megmutatja, hogyan.
@@ -245,8 +241,3 @@ Ezek a kiterjesztések mind ugyanazon a magkódon alapulnak, amelyet most bemuta
 ### Összegzés
 
 Most megtanultad, hogyan **convert PDF searchable** használva az Aspose OCR‑t C#‑ban. A tutorial mindent lefedett az motor inicializálásától, a fájlútvonalak megadásán, a konvertáláson, a nyers szöveg kinyerésén, a többoldalas dokumentumok kezelésén, és a gyakori problémák hibaelhárításán. Ezzel a tudással már **extract text scanned PDF**-t tudsz végrehajtani, generálhatsz **searchable pdf from image**-t, és hatékonyan **convert scanned pdf** vagy **convert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

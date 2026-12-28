@@ -23,10 +23,6 @@ title: كيفية إنشاء OCR في بايثون – استخراج النص �
 url: /ar/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء OCR في بايثون – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تنشئ OCR** يمكنه قراءة ملفات PDF الممسوحة ضوئيًا، لقطات الشاشة، أو الملاحظات المكتوبة يدويًا؟ لست وحدك. في العديد من المشاريع الواقعية نحتاج إلى *استخراج النص من ملفات الصورة*، لكن المحركات الجاهزة غالبًا ما تتعثر مع الكلمات المتخصصة.  
@@ -234,8 +230,3 @@ python run_ocr.py
 إذا واجهت أي مشاكل، اترك تعليقًا أدناه—سعيد بالمساعدة. ولا تنس مشاركة قصص نجاحك؛ المجتمع يتعلم أفضل من الأمثلة الواقعية.  
 
 **هل أنت مستعد لأتمتة أوراقك؟** احصل على الكود، عدّله، وابدأ بتحويل البكسلات إلى نص قابل للبحث اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

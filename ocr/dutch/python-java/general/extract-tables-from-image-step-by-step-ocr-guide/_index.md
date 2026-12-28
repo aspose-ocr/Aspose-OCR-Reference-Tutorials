@@ -24,10 +24,6 @@ title: Tabellen uit afbeelding extraheren – Stapsgewijze OCR-gids
 url: /nl/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen uit afbeelding extraheren – Complete OCR Tutorial
 
 Heb je ooit **tabellen uit afbeelding moeten extraheren** maar wist je niet waar te beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer een PDF of screenshot tabulaire gegevens bevat die omgezet moeten worden naar bewerkbare rijen en kolommen. Het goede nieuws? Een paar regels Python‑code, gecombineerd met een robuuste OCR‑engine, kunnen die afbeelding in enkele seconden omzetten naar een bruikbare spreadsheet.
@@ -255,8 +251,3 @@ Je hebt nu een complete, end‑to‑end oplossing voor **extract tables from ima
 Wat nu? Probeer de OCR‑engine een PDF‑pagina te geven die als afbeelding is gerenderd, of experimenteer met verschillende talen en lettertypen. Je kunt de DataFrames ook direct naar een database of rapportagetool sturen—je verbeelding is de enige limiet.
 
 Als je deze gids nuttig vond, deel hem gerust, geef een ster aan de repository die de SDK host, of laat een commentaar achter met je eigen tips. Veel plezier met coderen, en moge je tabellen altijd perfect worden geparseerd!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

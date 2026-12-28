@@ -56,10 +56,6 @@ title: OCR Bahasa Campuran di Java – Panduan Lengkap Langkah demi Langkah
 url: /id/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bahasa Campuran di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan **mixed language OCR** tetapi tidak yakin bagaimana melakukannya di Java? Anda bukan satu-satunya. Baik Anda sedang mendigitalkan dokumen lama yang beralih antara English dan Malayalam, atau membangun aplikasi pemindai yang mendukung beberapa skrip, tantangannya nyata. Dalam tutorial ini kami akan menunjukkan secara tepat cara **get OCR text** dari bitmap yang berisi kedua bahasa, menggunakan alur kerja **image to text Java** yang ringkas.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks Gambar – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [mengenali gambar teks dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

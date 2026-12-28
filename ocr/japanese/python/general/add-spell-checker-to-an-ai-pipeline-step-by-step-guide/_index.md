@@ -50,10 +50,6 @@ title: AIパイプラインにスペルチェッカーを追加する – ステ
 url: /ja/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI パイプラインにスペルチェッカーを追加する – ステップバイステップガイド
 
 If you need to **add spell checker** to an AI pipeline, this tutorial shows you exactly how to do it. You’ll see how to set a post processor, add post processing, and apply spell checking with a minimal amount of code.
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 - [画像内のスペルチェックで OCR 精度を向上させる](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR ポストプロセッシング – 文字候補を取得する](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

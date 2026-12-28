@@ -25,10 +25,6 @@ title: C# में GPU के साथ इमेज पर OCR चलाएँ
 url: /hi/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU के साथ C# में इमेज पर OCR चलाएँ – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको **इमेज पर OCR चलाने** की ज़रूरत पड़ी है लेकिन CPU संस्करण बहुत धीमा लग रहा था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे इनवॉइस स्कैनर या बड़े‑पैमाने पर दस्तावेज़ संग्रह—में बॉटलनेक स्वयं OCR इंजन होता है।  
@@ -277,8 +273,3 @@ class GpuExample
 ## निष्कर्ष
 
 अब आपके पास **इमेज पर OCR चलाने** के लिए **पूरा, एंड‑टू‑एंड समाधान** है।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

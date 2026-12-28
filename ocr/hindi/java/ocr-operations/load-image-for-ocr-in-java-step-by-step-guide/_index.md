@@ -23,10 +23,6 @@ title: जावा में OCR के लिए इमेज लोड कर
 url: /hi/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Image for OCR in Java – Complete Programming Guide
 
 क्या आपको **load image for OCR** करने की ज़रूरत पड़ी है लेकिन सही कॉल्स नहीं पता थे? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को वही समस्या आती है जब पहली इमेज आती है और OCR इंजन उलझन में पड़ जाता है। अच्छी बात यह है कि सही कदम जानने पर समाधान काफी सीधा है।
@@ -202,8 +198,3 @@ Total: $1,250.00
 अगला कदम, विभिन्न इमेज फ़ॉर्मैट्स (TIFF, BMP) के साथ प्रयोग करें या OpenCV के साथ एक प्री‑प्रोसेसिंग स्टेप जोड़ें ताकि शोरयुक्त स्कैन की एक्यूरेसी बढ़े। और यदि आप मल्टी‑पेज हैंडलिंग में रुचि रखते हैं, तो `RoiOcrExample` में लूप को विस्तारित करके पेज इंडेक्सेज़ पर इटरेट करें।
 
 Happy coding, और आपके OCR रिज़ल्ट हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

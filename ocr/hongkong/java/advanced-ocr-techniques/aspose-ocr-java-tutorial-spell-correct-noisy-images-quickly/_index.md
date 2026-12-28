@@ -27,10 +27,6 @@ title: Aspose OCR Java 教程 – 快速拼寫校正噪聲圖像
 url: /zh-hant/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – 快速拼寫校正噪點圖像
 
 有沒有想過如何使用 Java 把模糊、斑點密布的掃描件轉換成清晰、可讀的文字？你並不孤單。在本 **aspose ocr java tutorial** 中，我們將逐步說明如何載入授權、開啟拼寫校正，並從噪點圖片中提取乾淨的字串。
@@ -202,8 +198,3 @@ public class SpellCorrectDemo {
 - [如何在 Java 中設定授權並驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
 - [擷取文字影像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR 偵測區域模式從影像擷取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

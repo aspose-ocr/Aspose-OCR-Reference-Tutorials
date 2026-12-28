@@ -25,10 +25,6 @@ title: Mengonversi Gambar ke ePub dalam C# – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke ePub dengan C# – Panduan Pemrograman Lengkap
 
 Ingin **mengonversi gambar ke epub** tanpa meninggalkan proyek C# Anda? Pada tutorial ini kami akan menunjukkan cara **mengonversi gambar ke epub** dengan mengekstrak teks dari JPG menggunakan OCR. Jika Anda pernah perlu **mengekstrak teks dari gambar** untuk sebuah e‑book, Anda berada di tempat yang tepat.
@@ -155,8 +151,3 @@ Sekarang Anda tahu cara **mengonversi gambar ke epub** secara menyeluruh dengan 
 Siap untuk tantangan berikutnya? Cobalah memproses seluruh folder berisi bab yang dipindai, tambahkan judul bab, dan hasilkan ePub multi‑bab. Atau bereksperimen dengan pengaturan OCR yang berbeda untuk meningkatkan akurasi pada dokumen bersejarah. Langit adalah batasnya, dan alat‑alatnya sudah berada di ujung jari Anda.
 
 Selamat coding, dan selamat mengubah gambar‑gambar keras itu menjadi buku ePub yang elegan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

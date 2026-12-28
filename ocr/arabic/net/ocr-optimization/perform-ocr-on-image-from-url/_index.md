@@ -69,12 +69,6 @@ url: /ar/net/ocr-optimization/perform-ocr-on-image-from-url/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص – إجراء OCR على صورة من URL
 
 ## المقدمة
@@ -219,10 +213,3 @@ Console.WriteLine("PerformOCROnImageFromUrl executed successfully");
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [استخراج نص من الصور – إعدادات OCR مع Aspose.OCR](/ocr/net/ocr-settings/)
 - [كيفية استخراج نص من صورة عبر إعداد المستطيلات في OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

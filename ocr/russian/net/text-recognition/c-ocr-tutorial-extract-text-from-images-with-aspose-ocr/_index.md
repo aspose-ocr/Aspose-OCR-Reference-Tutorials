@@ -25,10 +25,6 @@ title: c# OCR учебник – Извлечение текста из изоб
 url: /ru/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Извлечение текста из изображений с помощью Aspose OCR
 
 Когда‑нибудь вам нужен был **c# ocr tutorial**, который действительно работает с реальным PNG‑файлом? Возможно, вы создаёте сканер чеков, многоязычный процессор форм или просто хотите узнать, как превратить фотографию текста в поисковую строку. В любом случае, вы попали в нужное место.
@@ -222,8 +218,3 @@ A: Сначала преобразуйте каждую страницу PDF в 
 Счастливого кодинга, и не забывайте экспериментировать с различным качеством изображений — ваш OCR‑движок вам благодарен!
 
 ![c# ocr tutorial – пример вывода OCR на PNG с несколькими скриптами](placeholder-image.png "c# ocr tutorial – скриншот результата OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

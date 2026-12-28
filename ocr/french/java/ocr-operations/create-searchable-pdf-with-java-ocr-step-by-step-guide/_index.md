@@ -23,10 +23,6 @@ title: Créer un PDF interrogeable avec Java OCR – Guide étape par étape
 url: /fr/java/ocr-operations/create-searchable-pdf-with-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable avec Java OCR – Guide étape par étape
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une pile d’images numérisées mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils s’attaquent pour la première fois à la numérisation d’archives papier. La bonne nouvelle, c’est qu’avec quelques lignes de Java et Aspose OCR, vous pouvez **convertir un PDF numérisé** en un document entièrement consultable en quelques minutes.
@@ -216,8 +212,3 @@ Maintenant que vous pouvez **convertir un PDF numérisé** fichier par fichier, 
 
 * **Traitement par lots** — Parcourez un répertoire de PDF, en réutilisant une même instance de `PdfOcrConverter` pour réduire le temps de démarrage.  
 * **Paramètres OCR personnalisés** — Ajustez le DPI, activez la réduction du bruit, ou
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

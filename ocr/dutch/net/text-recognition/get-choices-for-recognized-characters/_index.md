@@ -49,10 +49,6 @@ url: /nl/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-nabewerking – tekenkeuzes ophalen
 
 ## Inleiding
@@ -214,15 +210,8 @@ In deze **Aspose OCR‑tutorial** hebben we onderzocht hoe je **OCR‑tekenkeuze
 **Getest met:** Aspose.OCR 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/net/ocr-optimization/)
 - [Specificeer toegestane tekens OCR – Gebruik van Aspose.OCR voor .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

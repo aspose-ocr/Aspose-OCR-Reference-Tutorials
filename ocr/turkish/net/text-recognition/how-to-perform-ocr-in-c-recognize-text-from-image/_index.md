@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Yapılır – Görüntüden Metin Tanıma
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Görüntüden Metin Tanıma
 
 Bir tarayıcı ya da telefonla çektiğiniz bir resimde **OCR nasıl yapılır** diye hiç merak ettiniz mi? Birçok projede **görüntüden metin tanıma** dosyalarına ihtiyaç duyarsınız—ister bir makbuz, el yazısı not, ister JPEG'e dönüştürülmüş bir PDF sayfası olsun. İyi haber şu ki, Aspose.OCR ile sadece birkaç C# satırıyla **jpg dosyalarından metin çıkarabilir** ve **görüntüyü metne dönüştürebilirsiniz**.
@@ -228,8 +224,3 @@ Artık Aspose.OCR kullanarak C#'ta **OCR nasıl yapılır** konusunda sağlam bi
 Sırada ne? JPEG yerine PNG deneyin, `OcrLanguage.Multilingual` ile oynayın veya çıkarılan metni bir doğal dil işleme hattına yönlendirin. Resimleri aranabilir, düzenlenebilir dizelere dönüştürebildiğiniz sürece sınır yoktur.
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

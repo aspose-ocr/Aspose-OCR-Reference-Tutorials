@@ -22,10 +22,6 @@ title: बाइट्स से छवि लोड करें – पूर�
 url: /hi/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बाइट्स से इमेज लोड करना – पूर्ण Python OCR गाइड
 
 क्या आपको कभी Python में **load image from bytes** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि उससे टेक्स्ट कैसे निकालें? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में आप इमेजेज़ को कच्चे बाइट स्ट्रीम के रूप में प्राप्त करते हैं—जैसे API प्रतिक्रियाएँ, मेसेज क्यूज़, या डेटाबेस ब्लॉब्स—और अगला कदम आमतौर पर **extract text from image** होता है।  
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *हैप्पी कोडिंग, और आपके बाइट्स हमेशा पढ़ने योग्य टेक्स्ट में बदलें!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

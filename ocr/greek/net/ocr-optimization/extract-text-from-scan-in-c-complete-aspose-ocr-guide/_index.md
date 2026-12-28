@@ -21,10 +21,6 @@ title: Εξαγωγή κειμένου από σάρωση σε C# – Πλήρ�
 url: /el/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Σάρωση – Πλήρης Οδηγός Aspose OCR
 
 Κάποτε χρειάστηκε να **εξάγετε κείμενο από σάρωση** αρχείων αλλά έπαιρνες ακατάστατο αποτέλεσμα; Δεν είσαι μόνος. Σε πολλά πραγματικά έργα—σκέψου την ψηφιοποίηση τιμολογίων ή την αρχειοθέτηση παλιών εγγράφων—η λήψη καθαρού κειμένου από μια σκαναρισμένη εικόνα είναι το πρώτο εμπόδιο. Τα καλά νέα; Με λίγες γραμμές C# και Aspose OCR μπορείς να μετατρέψεις ένα θορυβώδες JPEG σε αναγνώσιμους χαρακτήρες, και μια μικρή προεπεξεργασία κάνει τη διαφορά μεταξύ “meh” και “wow”.
@@ -193,8 +189,3 @@ if (ocrResult.Confidence < 0.75)
 - Συνδυάστε το αποτέλεσμα του OCR με Natural Language Processing για αυτόματη εξαγωγή βασικών πεδίων.
 
 Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε δυσκολίες ή βρείτε κάποιο έξυπνο κόλπο. Καλή προγραμματιστική, και να είναι οι σαρώσεις σας πάντα κρυστάλλινα καθαρές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

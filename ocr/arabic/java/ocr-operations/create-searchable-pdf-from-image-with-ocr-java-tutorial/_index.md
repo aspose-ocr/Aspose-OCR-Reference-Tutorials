@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة باستخدام 
 url: /ar/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من صورة باستخدام OCR – دليل Java
 
 هل احتجت يوماً إلى **إنشاء ملف PDF قابل للبحث** من صورة ممسوحة ضوئياً لكن لم تعرف من أين تبدأ؟ لست وحدك—الكثير من المطورين يواجهون هذه المشكلة عندما يحاولون أول مرة تحويل JPEG إلى PDF يمكنك فعلاً البحث فيه.  
@@ -191,8 +187,3 @@ public class CreateSearchablePdf {
 هل لديك أسئلة حول حالات الحافة، الترخيص، أو تحسين الأداء؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة! 
 
 ![مخطط يوضح خط أنابيب OCR – إنشاء PDF قابل للبحث](/images/ocr-pipeline.png "مخطط إنشاء PDF قابل للبحث")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

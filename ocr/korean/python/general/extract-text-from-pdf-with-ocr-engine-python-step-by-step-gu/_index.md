@@ -22,10 +22,6 @@ title: Python OCR 엔진으로 PDF에서 텍스트 추출 – 단계별 가이�
 url: /ko/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Engine Python을 사용한 PDF 텍스트 추출 – 완전 튜토리얼
 
 PDF에서 **텍스트를 추출**해야 하는데 파일이 단순히 스캔된 이미지일 때가 있나요? 혼자가 아닙니다. 실제 프로젝트에서 받는 PDF가 선택 가능한 텍스트가 없을 때가 많으며, 이 경우 **OCR로 PDF를 읽는** 것이 유일한 방법입니다.  
@@ -259,8 +255,3 @@ python extract_pdf_ocr.py
 - 복잡한 레이아웃을 가진 PDF를 사전 처리하기 위해 `pdf2image`와 통합하기.  
 
 다중 페이지 청구서 배치에 적용해 보고, 신뢰도 임계값을 조정해 스캔된 PDF를 검색 가능하고 편집 가능한 텍스트로 얼마나 빠르게 전환할 수 있는지 확인해 보세요. 문제가 생기면 아래에 댓글을 남겨 주세요—행복한 OCR 작업 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

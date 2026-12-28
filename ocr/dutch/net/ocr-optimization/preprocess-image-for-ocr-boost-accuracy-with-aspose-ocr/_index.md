@@ -25,10 +25,6 @@ title: Afbeelding voor OCR voorbewerken – Verhoog de nauwkeurigheid met Aspose
 url: /nl/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – Een volledige C#‑tutorial
 
 Heb je ooit **een afbeelding moeten voorbewerken voor OCR** maar wist je niet welke filters echt een verschil maken? Je bent niet de enige—gescande pagina’s zijn vaak scheef, vlekkerig of gewoon erg ruisig, en dat verstoort elke OCR‑engine.  
@@ -175,8 +171,3 @@ Je hebt nu een volledig, kant‑en‑klaar voorbeeld dat **een afbeelding voor b
 Klaar voor de volgende stap? Probeer de output te voeren naar een CSV‑schrijver, voeg het toe aan een zoekindex, of experimenteer met andere Aspose‑filters zoals `ContrastFilter` of `SharpenFilter`. De mogelijkheden zijn eindeloos wanneer je solide voorbewerking combineert met een krachtige OCR‑engine.
 
 Veel programmeerplezier, en moge je scans altijd scherp blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

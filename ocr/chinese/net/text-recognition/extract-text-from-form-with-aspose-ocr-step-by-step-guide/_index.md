@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 从表单中提取文本 – 步骤指南
 url: /zh/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从表单提取文本 – 步骤指南
 
 是否曾经需要**从表单中提取文本**，但整页都是噪声？你并不是唯一遇到这种情况的人——开发者经常要处理 PDF、扫描的发票或手写调查表，而其中只有单个字段是关键。好消息是？你可以让 Aspose OCR 只关注你关心的那一块，忽略其余部分。  
@@ -244,8 +240,3 @@ If you plan to run this as a background service, wrap the logic in an `async` me
 ## Conclusion
 
 You now have a solid, production‑ready way to **extract text from form** images using Aspose OCR. By focusing on a specific rectangle
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

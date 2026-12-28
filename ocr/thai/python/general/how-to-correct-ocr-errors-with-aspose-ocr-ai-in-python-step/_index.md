@@ -23,10 +23,6 @@ title: วิธีแก้ไขข้อผิดพลาด OCR ด้ว�
 url: /th/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขข้อผิดพลาด OCR ด้วย Aspose OCR AI ใน Python
 
 เคยสงสัยไหมว่า **วิธีแก้ไข OCR** อย่างไรโดยไม่ต้องใช้เวลาหลายชั่วโมงในการแก้ไขด้วยมือ? คุณไม่ได้เป็นคนเดียว ในประสบการณ์ของผม นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกัน: เครื่อง OCR ส่งออกข้อความที่เต็มไปด้วยข้อผิดพลาด และตรรกะต่อมาหยุดทำงาน  
@@ -229,8 +225,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

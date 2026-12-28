@@ -61,10 +61,6 @@ title: C#'de Aspose lisansını nasıl ayarlarsınız – adım adım rehber
 url: /tr/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'da Aspose lisansını ayarlama – adım adım kılavuz
 
 Eğer **C#'da Aspose lisansını ayarlamak** istiyor ve çalıştırılabilir dosyanızın yanına ayrı bir `.lic` dosyası bırakmak istemiyorsanız, doğru yerdesiniz. Lisansı derlemenize gömmek dağıtımları düzenli tutar, lisansı kazara kaybolmaya karşı korur ve OCR motorunun her seferinde tam lisanslı modda çalışmasını garanti eder. Bu öğreticide lisans dosyasını nasıl gömeceğinizi, manifest kaynak akışını nasıl alacağınızı ve lisansı `OcrEngine`'e nasıl uygulayacağınızı öğreneceksiniz – hepsi saf C# içinde.
@@ -290,8 +286,3 @@ License active: True
 - [Net'te Gömülü Kaynağı Okuma – Aspose L Ayarlama Tam Kılavuzu](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Aspose OCR'da Lisans Uygulama – Adım Adım C Rehberi](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose OCR Motoru ile C'de Toplu OCR](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

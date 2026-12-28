@@ -52,10 +52,6 @@ title: Como pré-processar imagens para OCR – Guia completo em Python
 url: /pt/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Pré‑processar Imagens para OCR – Guia Completo em Python
 
 Já se perguntou **como pré‑processar imagens para OCR** para que o texto saia nítido como cristal? Você não está sozinho. Documentos escaneados — especialmente páginas alemãs ruidosas — podem ser um pesadelo para qualquer motor de OCR. A boa notícia? Alguns passos inteligentes de pré‑processamento podem transformar um escaneamento borrado e pontilhado em uma imagem limpa e legível por máquina.
@@ -220,17 +216,10 @@ Teste o script com seus próprios escaneamentos, experimente os parâmetros e de
 
 Feliz codificação, e que seu OCR seja sempre preciso!
 
-
 ## O Que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

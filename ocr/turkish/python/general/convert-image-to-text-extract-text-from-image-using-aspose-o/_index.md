@@ -25,10 +25,6 @@ title: 'Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görün
 url: /tr/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Metne Dönüştür – Tam Python Rehberi
 
 Hiç **convert image to text** yapmanız gerektiğinde hangi kütüphaneye güveneceğinizi bilemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle kaynak bir PNG ya da taranmış bir belge olduğunda, görüntü dosyalarından metin çıkarmakla uğraşıyor. İyi haber şu ki Aspose OCR tüm süreci çocuk oyuncağı haline getiriyor.
@@ -242,8 +238,3 @@ Aspose OCR ile Python’da **convert image to text** işlemini baştan sona nas�
 Bir sonraki adıma hazır mısınız? Betiği taranmış makbuz klasörüne uygulamayı deneyin ya da OCR çıktısını aranabilir bir SQLite veritabanına entegre edin. Olanaklar sınırsız ve Aspose OCR sayesinde motorunuz her zaman güvenilir.
 
 Herhangi bir sorunla karşılaşırsanız aşağıya yorum bırakın ya da gelişmiş yapılandırma seçenekleri için Aspose OCR belgelerine göz atın. İyi kodlamalar ve resimleri aranabilir metne dönüştürmenin keyfini çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

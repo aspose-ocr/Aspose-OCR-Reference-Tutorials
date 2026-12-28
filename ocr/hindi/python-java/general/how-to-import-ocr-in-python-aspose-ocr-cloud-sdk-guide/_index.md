@@ -45,10 +45,6 @@ title: Python में OCR को कैसे इम्पोर्ट कर�
 url: /hi/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR को कैसे इम्पोर्ट करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आप कभी यह सोचते रहे हैं कि **OCR को कैसे इम्पोर्ट करें** को Python प्रोजेक्ट में बिना सिरदर्द के कैसे इम्पोर्ट किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब कोड की पहली लाइन `import …` पढ़ती है और इंटरप्रेटर एक रहस्यमयी त्रुटि देता है। अच्छी खबर? **Aspose OCR Cloud SDK** के साथ यह प्रक्रिया लगभग दर्द‑रहित है, और आप एक ही लाइन में इंस्टॉल किया गया संस्करण भी सत्यापित कर सकते हैं।
@@ -179,8 +175,3 @@ A: क्लाउड SDK छवियों को प्रोसेसिं�
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

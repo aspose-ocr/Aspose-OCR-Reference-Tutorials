@@ -22,10 +22,6 @@ title: 如何在 C# 中从扫描图像创建 PDF/A – 步骤指南
 url: /zh/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 从扫描图像创建 PDF/A – 完整教程
 
 是否曾经想过 **如何从扫描图片创建 PDF/A**，却找不到合适的命令行工具？你并不孤单。在许多文档管理项目中，**将图像转换为 PDF** 并保持文件可搜索的需求时常出现，而合规要求（PDF/A‑2b）更像是一个意外的难题。
@@ -218,8 +214,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 随意尝试语言设置、预处理选项，甚至嵌入自定义元数据。唯一的限制是 PDF 规范本身——以及你的想象力。
 
 有什么新想法想分享？在评论区留言，或在 GitHub 上私信我。祝编码愉快，享受全新归档的 PDF 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

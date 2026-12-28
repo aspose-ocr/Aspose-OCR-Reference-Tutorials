@@ -23,10 +23,6 @@ title: Εξαγωγή κειμένου από εικόνα με το Aspose OCR 
 url: /el/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από εικόνα με Aspose OCR – Βήμα‑βήμα επίδειξη
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να σαρώσουν αποδείξεις ή να επαληθεύσουν ταυτότητες. Τα καλά νέα; Με το Aspose OCR μπορείτε να φορτώσετε μια εικόνα, να ορίσετε την ακριβή περιοχή όπου βρίσκεται το κείμενο και να εξάγετε τους χαρακτήρες σε λίγες γραμμές.
@@ -204,8 +200,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **Post‑processing** – εφαρμογή regex ή fuzzy matching για καθαρισμό των ιδιομορφιών του OCR.
 
 Δοκιμάστε αυτές τις ιδέες, προσαρμόστε το ορθογώνιο ώστε να ταιριάζει στα δικά σας έγγραφα, και θα έχετε μια αξιόπιστη αλυσίδα εξαγωγής κειμένου σε ελάχιστο χρόνο. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

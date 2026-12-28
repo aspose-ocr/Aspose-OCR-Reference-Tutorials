@@ -49,10 +49,6 @@ title: Cómo habilitar forms c# y extraer tablas con OCR en C#
 url: /es/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar formularios c# y extraer tablas con OCR en C#
 
 ## Respuestas rápidas
@@ -328,10 +324,3 @@ public class OcrDemo
 - [Cómo aplicar la licencia en Aspose OCR paso a paso guía C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Cómo habilitar GPU para Aspose OCR paso a paso](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

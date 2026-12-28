@@ -24,10 +24,6 @@ title: C# में बैच OCR कैसे करें – PNG से ट�
 url: /hi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – PNG से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **how to batch OCR** कई स्क्रीनशॉट्स को बिना प्रत्येक फ़ाइल के लिए अलग प्रोग्राम लिखे प्रोसेस करने के बारे में? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में हमारे पास दर्जनों PNG फ़ाइलें होती हैं जिनका टेक्स्ट निकालना होता है, और उन्हें एक‑एक करके प्रोसेस करना बहुत झंझट है।  
@@ -223,8 +219,3 @@ lic.SetLicense("Aspose.OCR.lic");
 पैरालेलिज़्म को अपनी मर्ज़ी से बदलें, अपनी इमेज सोर्सेज़ डालें, या परिणामों को सर्च इंडेक्स में प्लग करें। C# में **how to batch OCR** में महारत हासिल करने पर संभावनाएँ असीमित हैं।
 
 हैप्पी कोडिंग, और आपकी OCR रन तेज़ और त्रुटि‑रहित रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

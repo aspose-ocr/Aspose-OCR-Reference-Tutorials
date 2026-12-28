@@ -20,10 +20,6 @@ title: OCRの実行と画像前処理の方法 – スキャンしたフォー�
 url: /ja/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRの実行方法 – 画像からテキストを抽出する完全ガイド
 
 汚れたスキャンフォームで **how to run OCR** を考えたことがありますか？きれいで検索可能なテキストを取得したいですよね。あなただけではありません。実際のプロジェクトでは、生の画像が斑点や不均一な照明、その他の問題でいっぱいで、標準のOCRがうまく機能しないことが多いです。  
@@ -169,8 +165,3 @@ Amount: $123.45
 私たちは **how to run OCR** を最初から最後までカバーし、**how to preprocess image** で **reduce noise** する方法を示し、**how to extract text from image** をクリーンで再現可能なスクリプトで実演しました。重要なポイントは？ 二値化とメディアンブラーというシンプルなフィルタを数個使うだけで、ノイズの多いスキャンを信頼できるデータ源に変え、手作業のクリーンアップにかかる時間を何時間も節約できることです。  
 
 自分の文書でスクリプトを試し、閾値を調整して精度が向上する様子を確認してください。準備ができたら、バッチ処理を検討したり、出力をデータベースに統合して検索可能なアーカイブを作成しましょう。コーディングを楽しんで、OCRが常に的確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

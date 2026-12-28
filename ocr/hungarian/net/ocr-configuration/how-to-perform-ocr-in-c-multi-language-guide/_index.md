@@ -24,10 +24,6 @@ title: Hogyan hajtsunk végre OCR-t C#-ban – Többnyelvű útmutató
 url: /hu/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#‑ban – Többnyelvű útmutató
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** olyan képeken, amelyek több nyelvet tartalmaznak? Lehet, hogy egy orosz nyugta és egy hindi szórólap van egymás mellett, és mindkettő szövegét szeretnéd kinyerni anélkül, hogy külön eszközökkel kellene bajlódnod. Ez egy gyakori fejfájás mindenki számára, aki nemzetközi dokumentumokkal dolgozik.  
@@ -217,8 +213,3 @@ Futtasd a kódot, cseréld le a mintaképeket a sajátjaidra, és kísérletezz 
 Boldog kódolást, és legyen a szövegkinyerési kalandod hibamentes! 
 
 ![hogyan végezzünk OCR példát](/images/ocr-demo.png "hogyan végezzünk OCR példát")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

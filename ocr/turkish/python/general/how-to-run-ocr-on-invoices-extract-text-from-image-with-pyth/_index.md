@@ -23,10 +23,6 @@ title: Faturalar Üzerinde OCR Nasıl Çalıştırılır – Python ile Görünt
 url: /tr/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Faturalar Üzerinde OCR Nasıl Çalıştırılır – Görüntüden Metin Çıkarma Python ile
 
 Tarama yapılan bir faturada **OCR nasıl çalıştırılır** ve temiz, aranabilir metin elde edilir diye hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, ham OCR çıktısının yazım hataları, bozuk satır sonları ve eksik noktalama işaretleriyle dolu olduğu bir duvara çarpar. Bu öğreticide, yalnızca **görüntüden metin çıkarma** değil, aynı zamanda bir Aspose AI modeliyle post‑işleme yaparak **OCR doğruluğunu artırma** sağlayan tam bir çözümü adım adım inceleyeceğiz.
@@ -303,8 +299,3 @@ Faturalar üzerinde **OCR nasıl çalıştırılır** konusunu, görüntüyü y�
 Farklı fatura düzenleriyle bir deneme yapın—belki el yazısı bir fiş ya da taranmış bir sözleşme. Aynı boru hattı minimal ayarlamalarla uyum sağlar ve iyi yapılandırılmış bir OCR + AI kombinasyonunun her belge‑otomasyon projesi için çok yönlü bir araç olduğunu kanıtlar.
 
 Bu rehberi faydalı bulduysanız, ekip arkadaşlarınızla paylaşmayı veya Aspose paketlerini barındıran depoyu yıldızlamayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Python में PNG से टेक्स्ट पहचानें �
 url: /hi/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG से टेक्स्ट पहचानें Python में – पूर्ण OCR इंजन गाइड
 
 क्या आपको कभी **PNG से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सी Python लाइब्रेरी चुनें? आप अकेले नहीं हैं। चाहे आप स्कैन किए हुए मैनुअल को डिजिटल बना रहे हों, प्रोडक्ट लेबल से सीरियल नंबर निकाल रहे हों, या तकनीकी दस्तावेज़ की इमेज से डेटा निकाल रहे हों, एक भरोसेमंद OCR पाइपलाइन आपके मैनुअल कॉपी‑पेस्टिंग के घंटों को बचा सकती है।
@@ -211,8 +207,6 @@ engine.language = ocr.Language.German
 
 नीचे पूरी, तैयार‑चलाने वाली स्क्रिप्ट है जो सब कुछ जोड़ती है। इसे `ocr_technical_doc.py` के रूप में सेव करें और `YOUR_DIRECTORY/technical_doc.png` को अपने PNG के पाथ से बदलें।
 
-
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन तरीकों का अन्वेषण करने में मदद करेंगे।
@@ -220,8 +214,3 @@ engine.language = ocr.Language.German
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

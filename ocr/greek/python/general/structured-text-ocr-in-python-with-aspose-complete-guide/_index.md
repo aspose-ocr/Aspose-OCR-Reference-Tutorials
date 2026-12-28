@@ -46,10 +46,6 @@ title: OCR δομημένου κειμένου σε Python με το Aspose – 
 url: /el/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Δομημένου Κειμένου σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να κάνετε **OCR δομημένου κειμένου** σε ένα χειρόγραφο σημείωμα χωρίς να ξοδεύετε ώρες ρυθμίζοντας παραμέτρους; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να **φορτώσουν εικόνα OCR** και να διατηρήσουν την αρχική διάταξη. Τα καλά νέα; Το Aspose OCR για Python το κάνει παιχνιδάκι, και μπορείτε ακόμη να προσθέσετε AI‑βασισμένο ορθογραφικό έλεγχο ως καθαρό βήμα **OCR post processing**.
@@ -251,7 +247,6 @@ for ent in doc.ents:
 
 ---
 
-
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -259,8 +254,3 @@ for ent in doc.ents:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

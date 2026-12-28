@@ -25,10 +25,6 @@ title: Skapa sökbar PDF från bild i C# – Fullständig guide
 url: /sv/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från bild i C# – Fullständig guide
 
 Har du någonsin behövt **create searchable PDF**-filer från ett fåtal skannade bilder? Du är inte ensam—juridiska team, revisorer och utvecklare stöter alla på detta problem när de försöker omvandla papperskontrakt till något du kan Ctrl‑F.  
@@ -249,8 +245,3 @@ Vi har gått igenom allt du behöver för att **create searchable PDF**‑filer 
 Prova det med dina egna kontrakt, fakturor eller någon skannad dokument. När du har bemästrat detta flöde blir det enkelt att **convert scanned document**‑batcher, **extract text from scan**, och **perform OCR on image** för alla efterföljande data‑bearbetningsuppgifter.  
 
 Om du stöter på problem eller har idéer för vidare automatisering, lämna en kommentar nedan. Lycka till med kodandet, och njut av att förvandla pappershögarna till searchable digitala tillgångar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

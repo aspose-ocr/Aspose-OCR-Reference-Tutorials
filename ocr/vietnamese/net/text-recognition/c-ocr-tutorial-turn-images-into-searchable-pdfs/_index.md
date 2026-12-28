@@ -23,10 +23,6 @@ title: Hướng dẫn OCR C# – Chuyển hình ảnh thành PDF có thể tìm 
 url: /vi/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Chuyển Hình Ảnh thành PDF có thể Tìm kiếm
 
 Bạn đã bao giờ tự hỏi làm thế nào để **nhận dạng hình ảnh văn bản** trong một dự án C# mà không phải tìm kiếm dịch vụ của bên thứ ba? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét hoá đơn, theo dõi biên lai, hoặc kho lưu trữ tài liệu đa ngôn ngữ—các nhà phát triển cần một công cụ OCR đáng tin cậy, chạy trên máy chủ nội bộ và cũng cung cấp điểm tin cậy.
@@ -225,8 +221,3 @@ Bài **c# ocr tutorial** này cho bạn biết cách:
 Tất cả những điều trên đều có thể thực hiện chỉ với một vài dòng mã, bản dùng thử miễn phí của Aspose.OCR, và đoạn mã ở trên. Hãy thử, điều chỉnh danh sách ngôn ngữ, và bạn sẽ có một quy trình OCR sẵn sàng cho sản xuất trong vài phút.
 
 ![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

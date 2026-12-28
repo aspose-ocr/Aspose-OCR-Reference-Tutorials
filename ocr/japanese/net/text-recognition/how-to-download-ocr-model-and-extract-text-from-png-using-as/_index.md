@@ -34,10 +34,6 @@ title: C#でAspose.OCRを使用してOCRモデルをダウンロードし、PNG�
 url: /ja/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR を使用して C# で OCR モデルをダウンロードし、PNG からテキストを抽出する方法
 
 ## 必要なもの
@@ -232,8 +228,3 @@ dotnet run
 - [C# で画像からテキストを抽出 – Aspose を使用したオフライン OCR（ステップバイステップガイド）](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Lire un fichier binaire Java – Charger les octets de licence pour Aspos
 url: /fr/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire un fichier binaire Java – Charger les octets de licence pour Aspose OCR
 
 Vous avez déjà eu besoin de **lire un fichier binaire Java** en traitant une licence pour une bibliothèque tierce ? Vous n'êtes pas seul. La plupart des développeurs Java rencontrent ce problème lorsqu'ils essaient d'alimenter un fichier `.lic` dans un moteur OCR, et les astuces habituelles pour les fichiers texte ne fonctionnent tout simplement pas.  
@@ -240,8 +236,3 @@ Vous savez maintenant comment **lire un fichier binaire Java** pour charger une 
 À partir d’ici, vous pouvez passer aux tâches OCR réelles — extraction de texte depuis des PDF, des images ou même des documents numérisés—en étant certain que la couche de licence ne vous posera plus de problème. Si vous êtes curieux de sujets connexes, consultez les tutoriels sur **Java FileInputStream**, **binary data handling Java**, et **read license file Java** pour d’autres bibliothèques.
 
 Bon codage, et que vos résultats OCR soient d’une clarté cristalline !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

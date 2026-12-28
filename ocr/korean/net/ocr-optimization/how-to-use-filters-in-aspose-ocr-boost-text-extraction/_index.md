@@ -22,10 +22,6 @@ title: Aspose OCR에서 필터 사용 방법 – 텍스트 추출 강화
 url: /ko/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR에서 필터 사용 방법 – 텍스트 추출 향상
 
 이미지에서 텍스트를 읽을 때 **필터를 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 잡음이 많은 영수증이나 기울어진 스캔 때문에 OCR 결과가 엉망이 되는 상황에 부딪히곤 합니다. 좋은 소식은 Aspose OCR이 맞춤형 이미지 처리 코드를 작성하지 않고도 **OCR 정확도를 크게 향상시킬** 수 있는 여러 전처리 필터를 제공한다는 점입니다.
@@ -193,8 +189,3 @@ Aspose OCR은 PDF 또는 다중 페이지 TIFF를 처리할 수 있습니다. 
 이러한 주제들은 모두 동일한 기반 위에 서 있습니다: **필터 사용 방법**과 **OCR 전처리 단계**를 통해 데이터 파이프라인을 깨끗하고 신뢰할 수 있게 유지합니다.
 
 *코딩 즐겁게! 문제가 발생했거나 멋진 필터 조합을 공유하고 싶다면 아래에 댓글을 남겨 주세요. 대화를 이어갑시다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

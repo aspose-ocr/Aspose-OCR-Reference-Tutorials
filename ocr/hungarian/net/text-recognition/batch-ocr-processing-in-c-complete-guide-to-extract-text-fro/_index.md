@@ -54,10 +54,6 @@ title: Kötegelt OCR feldolgozás C#-ban – Teljes útmutató a képek szöveg�
 url: /hu/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kötegelt OCR feldolgozás C#‑ban – Teljes útmutató a képek szöveggé konvertálásához
 
 Gondolkodtál már azon, hogyan lehet **batch OCR processing** C#‑ban anélkül, hogy minden egyes képre külön ciklust írnál? Nem vagy egyedül. Ha tucatnyi – vagy akár több száz – beolvasott nyugtát, számlát vagy kézzel írott jegyzetet kell kezelni, a fájlok egyenkénti betáplálása egy OCR motorba gyorsan rémálommá válik.  
@@ -273,8 +269,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Képek szöveggé konvertálása OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hogyan batch-elj OCR képeket listával az Aspose.OCR .NET‑hez](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Hogyan nyerj ki szöveget ZIP archívumokból az Aspose.OCR .NET‑hez](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: c# OCR tutorial – Ekstrak Teks dari Gambar dan Ekspor sebagai JSON Beri
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# ocr – Ekstrak Teks dari Gambar dan Ekspor sebagai JSON Berindentasi
 
 Pernah membutuhkan **c# ocr tutorial** yang mengubah gambar teks langsung menjadi file JSON yang rapi? Anda tidak sendirian. Dalam banyak proyek – misalnya pemindaian faktur, parsing struk, atau bahkan ekstraksi teks meme sederhana – Anda berakhir dengan file PNG dan bertanya-tanya bagaimana cara mengambil kata‑kata tersebut tanpa menulis pengenalan khusus.  
@@ -242,8 +238,3 @@ Selamat coding, semoga pipeline OCR Anda selalu akurat!
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

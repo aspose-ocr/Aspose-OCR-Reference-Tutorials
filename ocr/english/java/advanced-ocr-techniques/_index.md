@@ -8,12 +8,6 @@ url: /java/advanced-ocr-techniques/
 date: 2025-12-10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR: Advanced Techniques with Aspose.OCR for Java
 
 ## Introduction
@@ -279,7 +273,6 @@ Learn how to decrypt PDF files and extract text using Aspose.OCR for Java in thi
 Boost OCR accuracy by preprocessing images before recognition with Aspose.OCR for Java.
 ### [How to Enable GPU for OCR in Java – Recognize Text from Image Fast](./how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
 
-
 ### [How to enable GPU and extract text from images in Java](./how-to-enable-gpu-and-extract-text-from-images-in-java/)
 Enable GPU acceleration for Aspose.OCR in Java to quickly extract text from images, boosting OCR performance.
 
@@ -326,10 +319,3 @@ Learn how to efficiently process large documents with Aspose.OCR for Java, handl
 ### [Preprocess image OCR in java – boost accuracy & extract text](./preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 Improve OCR results by preprocessing images in Java with Aspose.OCR, enhancing accuracy and extracting text efficiently.
 ### [How to recognize text from image in Java using Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

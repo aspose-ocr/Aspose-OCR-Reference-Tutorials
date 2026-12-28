@@ -22,10 +22,6 @@ title: C#에서 이미지 기울기 보정 방법 – 완전한 OCR 가이드
 url: /ko/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 기울기 보정 방법 – 완전한 OCR 가이드
 
 OCR을 실행하기 전에 **이미지 기울기 보정 방법**이 필요했지만 어떤 필터를 적용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 원본 사진이 약간 기울어졌거나 노이즈가 있을 때 같은 문제에 직면합니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.OCR만 있으면 이미지를 바로잡고, 정리하고, 최종적으로 텍스트를 놀라운 정확도로 추출할 수 있습니다.
@@ -235,8 +231,3 @@ Aspose.OCR은 PDF 페이지를 이미지로 읽을 수 있지만, 각 페이지�
 --- 
 
 ![이미지 기울기 보정 예시](/images/deskew-example.png "이미지 기울기 보정")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

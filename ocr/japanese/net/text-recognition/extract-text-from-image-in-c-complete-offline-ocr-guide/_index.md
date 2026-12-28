@@ -21,10 +21,6 @@ title: C#で画像からテキストを抽出 – 完全オフラインOCRガイ
 url: /ja/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – 完全オフライン OCR ガイド
 
 画像からテキストを**抽出する必要があった**が、ネットワーク遅延やライセンス制限が心配だったことはありませんか？ あなただけではありません。サンドボックス環境で動作しなければならず、かつ信頼できる OCR が必要な開発者は多く壁にぶつかります。良いニュースは、Aspose OCR を使用すれば、パイプライン全体をローカルで実行でき、**画像からテキストを抽出**する際にインターネットに接続する必要がありません。
@@ -198,8 +194,3 @@ NuGet パッケージの設定から言語パックが見つからないとい�
 次は何をしますか？ PDF を入力にしたり、複数ページをスキャンしたり、出力を検索インデックスに統合したりしてみてください。オフライン OCR をマスターすれば、可能性は無限です。
 
 Happy coding, and may your images always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

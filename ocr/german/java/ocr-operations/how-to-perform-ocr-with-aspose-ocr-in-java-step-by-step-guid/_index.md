@@ -72,10 +72,6 @@ title: Wie man OCR mit Aspose OCR in Java durchführt – Schritt‑für‑Schri
 url: /de/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR mit Aspose OCR in Java durchführt – Vollständiger Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man OCR** auf ein Bild anwendet, das Sie gerade mit Ihrem Handy aufgenommen haben? Vielleicht müssen Sie Hindi‑Sätze aus einem gescannten Kassenbon extrahieren oder eine handschriftliche Notiz digitalisieren. Die gute Nachricht: Sie müssen kein neuronales Netzwerk von Grund auf neu schreiben. Mit Aspose OCR für Java können Sie **Text aus Bild**‑Dateien in nur wenigen Code‑Zeilen **extrahieren**.
@@ -282,8 +278,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Jak zwolnić zasoby OCR w Pythonie – Przewodnik krok po kroku
 url: /pl/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zwolnić zasoby OCR w Pythonie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **how to free ocr** zasobów po zakończeniu przetwarzania obrazów? Nie jesteś sam; wielu programistów napotyka problem, gdy silnik OCR utrzymuje pamięć lub uchwyty plików otwarte długo po zakończeniu zadania. W tym samouczku od razu odpowiemy na to pytanie, a także pokażemy **how to list ai** modele znajdujące się na dysku, plus szybka wskazówka o **how to get ocr** ścieżki modeli i **list ocr models** dla utrzymania.
@@ -257,8 +253,3 @@ Gotowy na kolejne wyzwanie? Spróbuj zamienić domyślny model Aspose na własny
 Masz pytania lub własną sprytną wskazówkę? Dodaj komentarz, podziel się doświadczeniem i utrzymujmy społeczność OCR w ruchu. Szczęśliwego kodowania! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

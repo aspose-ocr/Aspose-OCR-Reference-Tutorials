@@ -27,10 +27,6 @@ title: Liệt kê các mô hình đã lưu trong bộ nhớ đệm – cách xem
 url: /vi/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # liệt kê các mô hình đã lưu trong bộ nhớ đệm – hướng dẫn nhanh để xem thư mục bộ nhớ đệm
 
 Bạn đã bao giờ tự hỏi làm thế nào để **list cached models** trên máy làm việc của mình mà không phải đào bới qua các thư mục khó tìm? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần xác minh những mô hình AI nào đã được lưu trữ cục bộ, đặc biệt khi không gian đĩa còn hạn chế. Tin tốt? Chỉ trong vài dòng mã, bạn có thể vừa **list cached models** vừa **show cache directory**, cung cấp cho bạn khả năng nhìn thấy toàn bộ thư mục bộ nhớ đệm.
@@ -215,8 +211,3 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **list cached models**,
 Tiếp theo, bạn có thể khám phá **cách xóa bộ nhớ đệm** một cách lập trình, hoặc tích hợp các lời gọi này vào một pipeline triển khai lớn hơn để xác thực tính sẵn có của mô hình trước khi khởi chạy các job suy luận. Dù sao, bạn đã có nền tảng để quản lý lưu trữ mô hình AI cục bộ một cách tự tin.
 
 Có câu hỏi về một SDK AI cụ thể? Hãy để lại bình luận bên dưới, và chúc bạn caching vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

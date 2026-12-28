@@ -23,10 +23,6 @@ title: Jak provést OCR PDF v C# – Kompletní průvodce extrakcí textu z PDF
 url: /cs/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR PDF v C# – Kompletní průvodce extrakcí textu z PDF
 
 Už jste se někdy ptali, **jak OCR PDF v C#** když máte naskenovanou smlouvu, kterou nejde zkopírovat – vložit? Nejste jediní; mnoho vývojářů narazí na tuto překážku, když se snaží převést PDF založené na obrázcích na prohledávatelný text. V tomto průvodci projdeme celý proces – žádné vágní odkazy, jen konkrétní kód, který můžete dnes vložit do .NET projektu. Ať už chcete **extrahovat text z pdf**, **převést pdf na text**, nebo jednoduše **rozpoznat pdf stránky**, máme pro vás řešení.
@@ -210,8 +206,3 @@ Všechny tyto nápady se vážou k našim klíčovým slovům – **extract 
 ### TL;DR
 
 Máte nyní jasný, end‑to‑end příklad **jak OCR PDF v C#** pomocí Aspose OCR. Kód rozpozná každou stránku, extrahuje text a zapíše jej do úhledného souboru `.txt` – ideální pro archivaci, indexování nebo napájení vyhledávače. Klidně upravte nastavení jazyka, ošetřete hesla nebo škálujte přístup pro hromadné zpracování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

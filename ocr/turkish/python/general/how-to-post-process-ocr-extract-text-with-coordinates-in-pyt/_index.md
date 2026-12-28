@@ -23,10 +23,6 @@ title: OCR'yi Nasıl Son İşlemeye Alırsınız – Python'da Koordinatlarla Me
 url: /tr/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Sonrası Nasıl İşlenir – Python'da Koordinatlarla Metin Çıkarma
 
 Ever needed to **OCR sonrası nasıl işlenir** results because the raw output was noisy or mis‑aligned? You’re not the only one. In many real‑world projects—invoice scanning, receipt digitization, or even augmenting AR experiences—the OCR engine gives you raw words, but you still have to clean them up and keep track of where each word lives on the page. That’s where a structured output mode combined with an AI‑driven post‑processor shines.
@@ -259,8 +255,3 @@ If you have the real libraries installed, the script will process your `input.pn
 You now have a solid, end‑to‑end recipe for **how to post‑process OCR** and reliably **extract text with coordinates**. By enabling structured output, feeding the result through an AI correction layer, and preserving the original bounding boxes, you can turn noisy OCR scans into clean, spatially‑aware text ready for downstream tasks like PDF generation, data entry automation, or augmented‑reality overlays.
 
 Ready for the next step? Try swapping the stub AI with an OpenAI `gpt‑4o‑mini` call, or integrate the pipeline into a FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

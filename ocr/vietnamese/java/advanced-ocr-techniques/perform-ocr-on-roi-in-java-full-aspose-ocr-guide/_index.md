@@ -52,10 +52,6 @@ title: Thực hiện OCR trên ROI trong Java – Hướng dẫn đầy đủ As
 url: /vi/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên ROI trong Java – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thực hiện OCR trên ROI** trong Java chưa? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, *“Làm sao tôi có thể trích xuất chỉ phần bảng của một hoá đơn mà không phải quét toàn bộ hình ảnh?”* Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **thực hiện OCR trên ROI** bằng Aspose OCR, và cũng sẽ cho bạn biết cách **nhận dạng văn bản trong vùng** khi có nhiều ngôn ngữ xuất hiện cạnh nhau.
@@ -257,8 +253,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Cách Nhận Dạng Các Hình Chữ Nhật Trang cho Nhận Diện Văn Bản OCR trong Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng trong Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

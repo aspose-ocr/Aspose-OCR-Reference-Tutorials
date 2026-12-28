@@ -25,10 +25,6 @@ title: Détecter la langue d’une image en C# – Guide complet de l’OCR et d
 url: /fr/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # détecter la langue d'image en C# – Guide complet de l'OCR & extraction de texte
 
 Vous avez déjà eu besoin de détecter la langue d'une image avant d'en extraire le texte ? Vous n'êtes pas le seul. Dans de nombreuses applications réelles—pensez aux scanners de reçus ou aux lecteurs de panneaux multilingues—vous devez d'abord connaître *quelle* langue l'image contient, puis vous pouvez extraire les caractères en toute sécurité.  
@@ -242,8 +238,3 @@ Vous disposez maintenant d'un exemple complet, de bout en bout, qui **détecte l
 Ensuite, essayez de remplacer `Language.Ukrainian` par d'autres langues prises en charge ou alimentez la sortie OCR dans une API de traduction. Vous souhaitez traiter des PDF ou des documents numérisés ? Le même schéma s'applique—il suffit de fournir un bitmap extrait de la page PDF.  
 
 N'hésitez pas à expérimenter, partager vos découvertes ou poser des questions dans les commentaires. Bon codage, et que vos projets OCR soient toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

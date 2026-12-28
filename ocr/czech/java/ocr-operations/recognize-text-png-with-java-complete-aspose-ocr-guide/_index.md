@@ -51,10 +51,6 @@ title: Rozpoznání textu PNG v Javě – kompletní průvodce Aspose OCR
 url: /cs/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text png v Javě – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **recognize text png** soubory, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami — vývojáři se neustále ptají, *jak převést obrázek na text* bez toho, aby si trhali vlasy. V tomto tutoriálu uvidíte praktické řešení, které nejen **recognize text png**, ale také vám ukáže, jak **get OCR text**, **extract text image java** a **read image text java** čistým, reprodukovatelným způsobem.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod obrázku na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Jak provést OCR textu obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR Detekcí oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

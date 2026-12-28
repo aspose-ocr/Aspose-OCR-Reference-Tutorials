@@ -24,10 +24,6 @@ title: Hoe OCR in Python uit te voeren – Complete stap‑voor‑stap tutorial
 url: /nl/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in Python – Complete stap‑voor‑stap tutorial  
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een foto die je net met je telefoon hebt gemaakt? Je bent niet de enige—ontwikkelaars overal hebben een betrouwbare manier nodig om tekst uit afbeeldingsbestanden te herkennen zonder te worstelen met complexe native bibliotheken.  
@@ -178,8 +174,3 @@ Elk van deze bouwt voort op het kernidee van **convert image to text** en vergro
 We hebben alles behandeld wat je moet weten om **how to perform OCR** in Python: activeer een proeflicentie, maak een engine, laad een PNG, voer de herkenning uit, en print het resultaat. Met slechts een handvol regels kun je **recognize text from image**, **extract text from PNG**, en **convert image to text** voor elke downstream‑applicatie.  
 
 Probeer het, pas de DPI‑ of taalinstellingen aan, en laat de engine het zware werk doen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

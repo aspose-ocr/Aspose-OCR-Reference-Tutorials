@@ -23,10 +23,6 @@ title: Φόρτωση εικόνας από bytes – Πλήρης οδηγός 
 url: /el/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Εικόνας από Bytes – Πλήρης Οδηγός OCR σε Python
 
 Έχετε χρειαστεί ποτέ να **load image from bytes** σε Python αλλά δεν ήσασταν σίγουροι πώς να εξάγετε το κείμενο από αυτήν; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα λαμβάνετε εικόνες ως ακατέργαστα ρεύματα bytes—σκεφτείτε απαντήσεις API, ουρές μηνυμάτων ή blobs βάσεων δεδομένων—και το επόμενο βήμα είναι συνήθως να **extract text from image**.
@@ -211,8 +207,3 @@ for txt in texts:
 --- 
 
 *Καλό προγραμματισμό, και εύχομαι τα bytes σας να μετατρέπονται πάντα σε αναγνώσιμο κείμενο!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

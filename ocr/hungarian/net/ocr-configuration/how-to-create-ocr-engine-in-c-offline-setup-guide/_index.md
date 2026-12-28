@@ -24,10 +24,6 @@ title: Hogyan hozzunk létre OCR motor C#-ban – Offline telepítési útmutat�
 url: /hu/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre OCR motor C#‑ban – Offline beállítási útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre OCR‑t**, amely soha nem lép kapcsolatba az internettel? Lehet, hogy egy biztonságos asztali alkalmazást építesz, vagy egyszerűen csak nem szereted a megbízhatatlan hálózati hívásokat. Bármelyik esetben is, egy olyan OCR motorra lesz szükséged, amely teljesen a kliens gépen fut.  
@@ -231,8 +227,3 @@ Mindent áttekintettünk, ami a **hogyan hozzunk létre OCR‑t** egy C# projekt
 Készen állsz a következő kihívásra? Próbáld ki egy másik nyelvi modellre cserélni az angolt, vagy kísérletezz különböző képelőfeldolgozási lépésekkel (szürkeárnyalatos átalakítás, kiegyenesítés) a pontosság növelése érdekében. Ugyanez a minta alkalmazható – csak irányítsd a motort egy másik erőforrás mappára.
 
 Ha elakadsz, nézd meg újra a fenti szélsőséges esetek táblázatát, vagy hagyj egy megjegyzést; jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

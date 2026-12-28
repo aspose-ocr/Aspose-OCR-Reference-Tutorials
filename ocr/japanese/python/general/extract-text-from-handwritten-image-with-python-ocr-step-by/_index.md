@@ -26,10 +26,6 @@ title: Python OCRで手書き画像からテキストを抽出する – ステ�
 url: /ja/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 手書き画像からテキストを抽出する Python OCR – ステップバイステップガイド
 
 スマートフォンで撮影した写真の中の**手書きテキストを認識する方法**を考えたことはありませんか？ あなただけではありません。講義ノートのデジタル化や署名済みフォームからのデータ抽出など、さまざまなプロジェクトで**手書き画像からテキストを抽出**する必要があり、迅速かつ手間なく行いたいものです。  
@@ -203,8 +199,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

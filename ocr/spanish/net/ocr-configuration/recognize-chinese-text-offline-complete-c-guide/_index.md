@@ -26,10 +26,6 @@ title: Reconocer texto chino sin conexión – Guía completa de C#
 url: /es/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto chino sin conexión – Guía completa de C#  
 
 ¿Alguna vez necesitaste **reconocer texto chino** de un documento escaneado pero tu aplicación se ejecuta en una máquina sin internet? No eres el único que se topa con ese problema. En muchos escenarios corporativos o de dispositivos edge, la red está bloqueada por firewall o simplemente no está disponible, por lo que debes hacer que el motor OCR funcione completamente sin conexión.  
@@ -208,8 +204,3 @@ Toma este esqueleto, reemplaza con tus propias fuentes de imágenes y tendrás u
 ---  
 
 ![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

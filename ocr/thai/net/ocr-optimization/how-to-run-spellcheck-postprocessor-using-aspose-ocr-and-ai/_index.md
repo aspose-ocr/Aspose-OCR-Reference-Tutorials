@@ -49,10 +49,6 @@ title: วิธีรัน postprocessor ตรวจสอบการสะ�
 url: /th/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเรียกใช้ postprocessor ตรวจสอบการสะกดด้วย Aspose OCR และ AI
 
 หากคุณต้องการ **run spellcheck postprocessor** บนผลลัพธ์ OCR คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน ไม่ว่าคุณจะทำความสะอาดใบแจ้งหนี้ที่สแกน, ประมวลผลแบบฟอร์ม, หรือปรับปรุงข้อความที่ดึงจากภาพถ่าย ขั้นตอนต่อไปนี้จะช่วยให้คุณผนวก spell‑check processor ที่ขับเคลื่อนด้วย AI ของ Aspose เข้ากับอ็อบเจกต์ `OcrResult` ใด ๆ
@@ -296,8 +292,3 @@ class Program
 - [สร้าง Spell Check Processor ด้วย Aspose OCR AI – คู่มือเต็ม](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [วิธีการรัน OCR ด้วย Aspose – คู่มือครบถ้วนสำหรับการเพิ่ม Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [วิธีการรัน OCR ด้วย Aspose AI – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

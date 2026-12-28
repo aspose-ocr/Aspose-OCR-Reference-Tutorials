@@ -22,10 +22,6 @@ title: C# में स्कैन किए गए इमेजेज़ स�
 url: /hi/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में स्कैन की गई इमेज से PDF/A कैसे बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी **स्कैन की गई तस्वीर से PDF/A** बनाने के बारे में सोचा है बिना किसी अजीब कमांड‑लाइन टूल की तलाश किए? आप अकेले नहीं हैं। कई दस्तावेज़‑प्रबंधन प्रोजेक्ट्स में **इमेज को PDF में बदलना** और फ़ाइल को सर्चेबल बनाना आवश्यक होता है, और अनुपालन आवश्यकता (PDF/A‑2b) कभी‑कभी एक चौंकाने वाला मोड़ लग सकता है।  
@@ -218,8 +214,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 भाषा सेटिंग्स, प्री‑प्रोसेसिंग विकल्प, या कस्टम मेटाडेटा एम्बेड करने के साथ प्रयोग करने में संकोच न करें। सीमा केवल PDF स्पेसिफ़िकेशन और आपकी कल्पना है।
 
 कोई नया ट्विस्ट शेयर करना है? कमेंट करें, या GitHub पर मुझे ping करें। हैप्पी कोडिंग, और अपने नए‑आर्काइव्ड PDFs का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

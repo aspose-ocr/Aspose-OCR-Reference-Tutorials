@@ -24,10 +24,6 @@ title: Πώς να εξάγετε κείμενο PDF με OCR – Πλήρης �
 url: /el/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Κείμενο από PDF με OCR – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε PDF** αρχεία που στην πραγματικότητα είναι μόνο σαρωμένες εικόνες; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζονται αναζητήσιμο περιεχόμενο αλλά έχουν μόνο PDF που περιέχουν εικόνες. Τα καλά νέα; Μερικές γραμμές κώδικα και μια αξιόπιστη βιβλιοθήκη OCR μπορούν να μετατρέψουν αυτά τα PDF‑εικόνα σε απλό κείμενο σε μια στιγμή.  
@@ -218,8 +214,3 @@ python extract_pdf_ocr.py
 ![how to extract pdf example](images/ocr_flowchart.png){alt="διάγραμμα ροής εξαγωγής pdf"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

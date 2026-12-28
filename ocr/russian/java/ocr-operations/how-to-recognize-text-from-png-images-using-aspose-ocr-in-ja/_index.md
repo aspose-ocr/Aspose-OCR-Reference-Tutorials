@@ -57,10 +57,6 @@ title: Как распознать текст из PNG‑изображений 
 url: /ru/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознавать текст из PNG‑изображений с помощью Aspose OCR в Java
 
 Если вам нужно **распознавать текст из PNG** файлов в Java‑приложении, этот учебник покажет, как это сделать. К концу руководства вы сможете **извлекать текст из изображения**, преобразовать изображение в обычный текст и вывести результат в консоль.
@@ -211,8 +207,3 @@ Recognized text: Hello, world! This is a sample PNG image.
 - [Распознавание текста из изображения с Aspose OCR – Полное руководство по Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Пакетное OCR изображений в Java – Быстрое извлечение текста из PNG‑файлов](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [распознавание текстового изображения с использованием Aspose OCR GPU – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

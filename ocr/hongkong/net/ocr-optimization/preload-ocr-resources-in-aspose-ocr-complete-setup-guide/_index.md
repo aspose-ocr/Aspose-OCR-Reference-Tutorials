@@ -44,10 +44,6 @@ title: 在 Aspose.OCR 中預先載入 OCR 資源 – 完整設定指南
 url: /zh-hant/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.OCR 中預先載入 OCR 資源 – 完整設定指南
 
 有沒有想過如何 **預先載入 OCR 資源**，讓您的應用程式即時辨識文字，甚至在離線狀態下也能運作？您並不孤單。許多開發者在第一次呼叫 OCR 時，會即時下載語言套件，導致不必要的延遲。本教學將逐步說明如何使用 Aspose.OCR **設定 OCR 引擎**，以及在需要時 **下載 OCR 資料** 以支援其他語言。
@@ -261,8 +257,3 @@ A: 必須，該引擎實作了 `IDisposable`。在實際應用中，請將其包
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose.OCR for Java 從 URL 取得影像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

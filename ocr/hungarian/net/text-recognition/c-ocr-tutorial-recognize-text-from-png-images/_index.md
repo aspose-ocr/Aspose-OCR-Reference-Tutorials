@@ -24,10 +24,6 @@ title: 'c# OCR útmutató: Szöveg felismerése PNG képekből'
 url: /hu/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Szöveg felismerése PNG képekből
 
 Szükséged volt már egy **c# ocr tutorial**-ra, amely néhány kódsorral átalakítja a beolvasott számlát szerkeszthető szöveggé? Nem vagy egyedül. Akár egy számlázási automatizációs eszközt építesz, akár csak egy képernyőképről szeretnél adatot kinyerni, a PNG képek szövegfelismerése gyakori fájdalompont. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan *hogyan nyerjünk ki szöveget a képből* fájlokból, automatikusan betölti a cirill nyelvi modult, és kiírja az eredményt a konzolra.
@@ -211,8 +207,3 @@ Innen továbbágazhat: integrálhatod az OCR kimenetet egy adatbázisba, átadha
 Ha bármilyen problémába ütközöl – legyen az hiányzó DLL, hálózati időtúllépés a cirill modul lekérésekor, vagy váratlan karakterek – nézd meg újra a “Common Variations & Edge Cases” táblázatot. És természetesen az Aspose dokumentáció (a kódban lévő megjegyzésekben linkelve) egy jó következő lépés a mélyebb testreszabáshoz.  
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: 取得 Java 絕對路徑 – 完整指南
 url: /zh-hant/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得絕對路徑 Java – 完整指南
 
 如果你需要為儲存 OCR 資源的資料夾 **取得絕對路徑 java**，本指南會示範如何設定與讀取該位置的完整程式碼。閱讀完前兩句後，你將了解 Resources API 如何將路徑解析為絕對檔案系統位置。
@@ -255,8 +251,3 @@ Verified: directory exists.
 - [如何在 Java 中設定 Aspose OCR 授權並驗證](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR for Java 進行 PDF 文件的 OCR](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [如何使用 Aspose.OCR for Java 從 URL 的影像提取文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

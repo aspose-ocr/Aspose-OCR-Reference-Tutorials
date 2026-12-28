@@ -25,10 +25,6 @@ title: Proveďte OCR na obrázku – čisté výsledky a zobrazte souřadnice oh
 url: /cs/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proveďte OCR na obrázku – Vyčistěte výsledek a zobrazte souřadnice ohraničujícího rámečku
 
 Už jste někdy potřebovali **provést OCR na obrázku**, ale dostávali jste nečistý text a nevedeli, kde se každé slovo nachází na obrázku? Nejste v tom sami. V mnoha projektech – digitalizace faktur, skenování účtenek nebo jednoduché získávání textu – je získání surového výstupu OCR jen první překážkou. Dobrá zpráva? Ten výstup můžete vyčistit a okamžitě vidět souřadnice ohraničujících rámečků každého regionu, aniž byste museli psát spoustu boilerplate kódu.
@@ -180,8 +176,3 @@ Právě jste se naučili **jak provést OCR na obrázku**, vyčistit surový vý
 Pokud narazíte na podivnosti, pamatujte, že největší výhoda pochází ze solidního post‑processing kroku; čistý řetězec je mnohem snazší pracovat než surový výpis znaků.
 
 Šťastné kódování a ať jsou vaše OCR pipeline vždy úhledné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Python ile Görüntüyü Metne Dönüştür – Tam Adım Adım Rehber
 url: /tr/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Metne Dönüştür – Tam Python Öğreticisi
 
 Hiç **görüntüyü metne dönüştür**mek istediniz ama dağınık sonuçlar aldınız mı? Yalnız değilsiniz. Birçok geliştirici, OCR çıktısının yazım hataları, rastgele semboller veya hatalı satır sonlarıyla dolu olduğunda takılıp kalıyor. İyi haber? Birkaç satır Python ve Aspose OCR ile herhangi bir görüntüden doğrudan metin alabilir **ve** bunu otomatik olarak temizleyebilirsiniz.
@@ -267,8 +263,3 @@ Bir sonraki adım için şunları düşünebilirsiniz:
 * Sonuçları anlamsal arama için bir vektör veritabanında saklamak.
 
 Deneyin, model parametreleriyle oynayın ve OCR‑to‑text hattının veri alım aracınızın temel bir parçası olmasına izin verin. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

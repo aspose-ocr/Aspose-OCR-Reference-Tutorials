@@ -49,10 +49,6 @@ title: Cách bật forms c# và trích xuất bảng bằng OCR trong C#
 url: /vi/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật biểu mẫu c# và trích xuất bảng với OCR trong C#
 
 Nếu bạn cần **enable forms c#** khi xử lý hoá đơn, biên lai, hoặc bất kỳ bản quét có cấu trúc nào, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác. Bạn cũng sẽ học **how to extract tables c#** từ cùng một hình ảnh và chạy OCR trên ảnh trong một lần gọi. Khi kết thúc tutorial, bạn sẽ có một chương trình console C# sẵn sàng chạy, phát hiện bảng, trích xuất các cặp khóa‑giá trị, và in mọi thứ ra console.
@@ -321,10 +317,3 @@ public class OcrDemo
 - [Cách áp dụng giấy phép trong Aspose OCR Bước từng bước Hướng dẫn C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Cách bật GPU cho Aspose OCR Bước từng bước Hướng dẫn](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

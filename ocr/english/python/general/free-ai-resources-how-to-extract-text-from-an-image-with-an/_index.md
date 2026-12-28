@@ -56,10 +56,6 @@ title: 'Free AI Resources: How to Extract Text from an Image with an OCR Engine 
 url: /python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Free AI Resources: Extract Text from an Image Using an OCR Engine in Python
 
 Ever wondered how to **extract text image** files without paying for pricey SaaS platforms? You’re not alone. In many projects—receipts, ID cards, handwritten notes—you need a reliable way to read text from pictures, and you want to keep the pipeline lean.  
@@ -296,17 +292,10 @@ What’s next? Try swapping the stub AI with a real TensorFlow Lite model, exper
 
 Happy coding, and may your OCR pipelines be ever accurate and resource‑light!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Python के साथ Aspose OCR में भाषा कैसे �
 url: /hi/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Language in Aspose OCR with Python – Full Guide
 
 Python का उपयोग करके Aspose OCR में भाषा सेट करना अक्सर सटीक परिणाम प्राप्त करने का पहला कदम होता है। इस ट्यूटोरियल में हम आपको दिखाएंगे कि भाषा कैसे सेट करें, OCR कैसे उपयोग करें, और PNG इमेज से टेक्स्ट कैसे निकालें—सभी एक ही चलाने योग्य स्क्रिप्ट में।
@@ -263,8 +259,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /hu/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Oktató – Átfogó útmutatók és példák
 
 ## Bevezetés
@@ -148,11 +144,3 @@ A: Előfeldolgozd a képet (binarizálás, zajeltávolítás), számold ki és k
 - [Képszöveg felismerése Aspose OCR teljes Java OCR oktatóval](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/java/ocr-basics/set-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

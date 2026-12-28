@@ -46,10 +46,6 @@ title: AsposeAI'de Model Dizinini Ayarlama – Tam Rehber
 url: /tr/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI'de Model Dizini Ayarlama – Tam Kılavuz
 
 AsposeAI için **model dizini ayarlamayı** dosyaları manuel olarak aramadan nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Otomatik indirmeleri etkinleştirdiğinizde, kütüphane en yeni modelleri anında çekebilir, ancak yine de bu dosyaların saklanacağı düzenli bir yere ihtiyacınız var. Bu öğreticide, AsposeAI'yi **modelleri otomatik olarak indirmesi** ve **istediğiniz yerde önbelleğe alması** için nasıl yapılandıracağınızı adım adım göstereceğiz.
@@ -248,17 +244,10 @@ Sonraki adımlarınız şunlar olabilir:
 
 Deneyin, hatalar yapın ve ardından yukarıdaki temizlik ipuçlarını uygulayın. Sorun yaşarsanız, topluluk forumları ve AsposeAI GitHub issue'ları sorularınız için iyi birer kaynak. Mutlu modelleme!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

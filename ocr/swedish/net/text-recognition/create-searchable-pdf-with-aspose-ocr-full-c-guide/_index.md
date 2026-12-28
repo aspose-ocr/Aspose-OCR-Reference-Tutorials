@@ -45,10 +45,6 @@ title: Skapa sökbar PDF med Aspose OCR – Fullständig C#‑guide
 url: /sv/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF med Aspose OCR – Fullständig C#-guide
 
 Har du någonsin behövt **create searchable PDF** från ett skannat dokument men stött på ett vattenstämpel? I den här handledningen visar vi hur du **create searchable PDF** med Aspose OCR i C# och **remove evaluation watermark** i ett enda, snyggt arbetsflöde.  
@@ -208,8 +204,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

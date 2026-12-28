@@ -9,10 +9,6 @@ url: /tr/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma
 
 ## Giriş
@@ -155,10 +151,3 @@ Bu adımları izleyerek Aspose.OCR for .NET kullanarak **extract text from image
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

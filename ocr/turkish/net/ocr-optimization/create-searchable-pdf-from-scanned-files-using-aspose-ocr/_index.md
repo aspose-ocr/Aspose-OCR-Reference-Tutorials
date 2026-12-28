@@ -23,10 +23,6 @@ title: Aspose OCR Kullanarak Tarama Dosyalarından Aranabilir PDF Oluşturma
 url: /tr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Kullanarak Tarama Dosyalarından Aranabilir PDF Oluşturma
 
 Hiç **aranabilir PDF** oluşturmanız gereken bir yığın taranmış belgeyle karşılaştınız mı ve nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici belge‑yönetim hatları oluştururken bu engelle karşılaşıyor. İyi haber? Aspose OCR ile **taranmış PDF**'yi **dönüştürebilir**, OCR ekleyebilir ve sadece birkaç C# satırıyla görüntü kalitesini ince ayar yapabilirsiniz.
@@ -230,8 +226,3 @@ Sıradaki adım? Şunları deneyin:
 Herhangi bir sorunla karşılaşırsanız veya akıllı bir ayar keşfettiyseniz yorum bırakın. İyi kodlamalar ve anında aranabilir PDF'lerin tadını çıkarın!
 
 ![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

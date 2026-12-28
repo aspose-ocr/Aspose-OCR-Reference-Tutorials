@@ -22,10 +22,6 @@ title: Extrahování textu z obrázku pomocí Aspose OCR – krok za krokem uká
 url: /cs/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR – krok za krokem ukázka
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když poprvé řeší skenování účtenek nebo ověřování ID. Dobrá zpráva? S Aspose OCR můžete načíst obrázek, definovat přesnou oblast, kde se text nachází, a získat znaky během několika řádků.
@@ -203,8 +199,3 @@ Odtud můžete zkoumat:
 * **Post‑processing** – aplikovat regex nebo fuzzy matching k vyčištění OCR nedostatků.
 
 Vyzkoušejte tyto nápady, upravte obdélník podle svých dokumentů a během chvilky budete mít robustní pipeline pro extrakci textu. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

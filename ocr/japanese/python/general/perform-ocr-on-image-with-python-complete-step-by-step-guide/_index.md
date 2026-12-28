@@ -27,10 +27,6 @@ title: Pythonで画像のOCRを実行する – 完全ステップバイステ�
 url: /ja/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Python – Complete Step‑by‑Step Guide
 
 画像ファイルから **OCR を実行** したいが、サードパーティのサービスに渡したくない、と思ったことはありませんか？ パスポートスキャナ、レシートのデジタル化、アーカイブツールなど、多くのプロジェクトで画像から生のテキストを取得することが最初のハードルです。  
@@ -237,8 +233,3 @@ Happy coding, and may your images always be legible!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

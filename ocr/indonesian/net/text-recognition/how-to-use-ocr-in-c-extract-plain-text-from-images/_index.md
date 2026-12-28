@@ -25,10 +25,6 @@ title: Cara Menggunakan OCR di C# – Ekstrak Teks Polos dari Gambar
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Mengekstrak Teks Biasa dari Gambar
 
 Pernah bertanya-tanya **cara menggunakan OCR** dalam proyek .NET tanpa harus berurusan dengan pustaka native? Mungkin Anda memiliki folder berisi kuitansi yang dipindai, beberapa tangkapan layar dengan keterangan Cyrillic, atau hanya perlu mengambil teks dari sebuah JPEG untuk analisis cepat. Kabar baiknya, Aspose OCR membuat seluruh proses itu menjadi sangat mudah.
@@ -224,8 +220,3 @@ foreach (var line in ocrResult.Lines)
 Kami baru saja membahas **cara menggunakan OCR** di C# untuk **mengekstrak teks biasa** dari JPEG, menunjukkan langkah‑langkah **memuat gambar untuk OCR**, memperlihatkan cara **mengenali teks jpg**, dan bahkan mengekstrak **teks Cyrillic** dari gambar. Contoh ini sepenuhnya fungsional, hanya memerlukan satu paket NuGet, dan dapat diperluas untuk menangani dokumen multibahasa, pekerjaan batch, atau skenario pemindaian waktu nyata.
 
 Siap untuk tantangan berikutnya? Coba ganti bahasa Cyrillic dengan Arab, eksperimen dengan flag `AutoRotate`, atau integrasikan output ke dalam indeks pencarian. Kemungkinannya tidak terbatas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

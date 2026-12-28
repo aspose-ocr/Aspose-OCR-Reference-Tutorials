@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน OCR ใน Java ด้วย A
 url: /th/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน OCR ใน Java ด้วย Aspose – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งาน OCR** ในโปรเจกต์ Java โดยไม่ต้องดึงเข้ามากับ dependency จำนวนมหาศาลหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องสแกนภาพที่มีเสียงรบกวน, ดึงข้อความออกมา, และยังต้องการการสะกดที่ดี ในคู่มือนี้เราจะพาคุณผ่านขั้นตอน **วิธีเปิดใช้งาน OCR** ด้วยไลบรารี Aspose OCR, โหลดภาพสำหรับ OCR, และทำให้ spell corrector ในตัวทำงานอย่างมหัศจรรย์
@@ -223,8 +219,3 @@ System.out.println(fullText);
 ---
 
 *Happy coding! หากคุณเจอปัญหาใด ๆ, แสดงความคิดเห็นด้านล่างและเราจะช่วยกันแก้ไข*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

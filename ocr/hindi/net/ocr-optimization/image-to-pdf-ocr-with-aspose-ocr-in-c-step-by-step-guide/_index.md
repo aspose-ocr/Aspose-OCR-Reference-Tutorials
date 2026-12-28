@@ -38,10 +38,6 @@ title: 'C# में Aspose OCR के साथ इमेज से PDF OCR: �
 url: /hi/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज से PDF OCR C# में: चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन में **इमेज से PDF OCR** की आवश्यकता है, तो यह गाइड आपको दिखाता है कि OCR के लिए इमेज कैसे लोड करें, उसे प्री‑प्रोसेस करें, और पहचाने गए टेक्स्ट को सर्चेबल PDF के रूप में एक्सपोर्ट करें। आप एक पूर्ण *Aspose OCR C# उदाहरण* देखेंगे जो इमेज से सिरिलिक टेक्स्ट निकालता है और परिणाम को PDF फ़ाइल के रूप में सहेजता है।
@@ -235,8 +231,3 @@ namespace ImageToPdfOcrDemo
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [C# में OCR कैसे करें – Aspose OCR का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

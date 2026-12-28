@@ -57,10 +57,6 @@ title: πώς να κάνετε OCR πίνακα σε Java – Πλήρης Οδ
 url: /el/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR πίνακα σε Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **how to ocr table** από ένα σαρωμένο έγγραφο χωρίς να φορτώνετε ολόκληρη τη σελίδα στη μνήμη; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα—π.χ. επεξεργασία τιμολογίων ή μεταφορά δεδομένων από παλαιά PDF—μόνο η περιοχή του πίνακα έχει σημασία, ενώ το υπόλοιπο είναι απλώς θόρυβος.  
@@ -238,7 +234,6 @@ public class TableOcrDemo {
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -246,8 +241,3 @@ public class TableOcrDemo {
 - [Πώς να Αναγνωρίζετε Πλαίσια Σελίδας για OCR Αναγνώριση Κειμένου στο Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Αναγνώριση εικόνας κειμένου με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

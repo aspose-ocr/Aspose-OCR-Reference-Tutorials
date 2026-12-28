@@ -32,10 +32,6 @@ title: Konwertuj obraz na tekst w Pythonie – Kompletny tutorial silnika OCR w 
 url: /pl/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie obrazu na tekst w Pythonie – Kompletny samouczek silnika OCR w Pythonie
 
 Kiedykolwiek potrzebowałeś **convert image to text**, ale nie byłeś pewien, której biblioteki zaufać? Nie jesteś jedyny — wielu programistów napotyka tę barierę, gdy po raz pierwszy próbują wyodrębnić znaki ze zeskanowanego paragonu lub zdjęcia znaku. Dobra wiadomość? Ekosystem OCR w Pythonie sprawia, że zadanie jest prawie bezbolesne.
@@ -174,8 +170,6 @@ Te drobne poprawki często zamieniają przeciętny **python ocr example** w kod 
 
 Poniżej znajduje się kompletny, gotowy do uruchomienia skrypt, który łączy wszystkie elementy. Zapisz go jako `convert_image_to_text.py` i uruchom `python convert_image_to_text.py`.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -183,8 +177,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak wyodrębnić tekst z obrazu, przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

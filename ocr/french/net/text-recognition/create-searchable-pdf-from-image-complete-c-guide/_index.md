@@ -25,10 +25,6 @@ title: Créer un PDF interrogeable à partir d'une image – Guide complet C#
 url: /fr/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable à partir d'une image – Guide complet C#
 
 Vous avez déjà eu besoin de **créer un PDF interrogeable** à partir d'un PNG numérisé sans savoir par où commencer ? Vous n'êtes pas seul. Dans de nombreux projets—par exemple la numérisation de factures ou l'archivage d'anciens manuels—pouvoir transformer une image en PDF que l’on peut réellement rechercher change la donne.  
@@ -239,8 +235,3 @@ Vous venez d’apprendre comment **créer un PDF interrogeable** à partir d’u
 À partir d’ici, n’hésitez pas à expérimenter avec des conversions par lots, d’autres langues ou une compression plus poussée—selon ce qui convient à votre flux de travail. Si vous rencontrez des particularités, les forums Aspose et la documentation API sont d’excellentes ressources, mais les étapes essentielles présentées ci‑dessus couvriront 90 % des cas d’usage typiques.
 
 Bon codage, et que vos PDF restent toujours interrogeables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

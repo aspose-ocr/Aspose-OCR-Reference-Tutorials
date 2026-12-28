@@ -25,10 +25,6 @@ title: Thiết lập thiết bị GPU cho OCR trong C# – Hướng dẫn lập 
 url: /vi/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Thiết Bị GPU cho OCR trong C# – Hướng Dẫn Lập Trình Đầy Đủ
 
 Cần **đặt thiết bị GPU** để xử lý OCR nhanh hơn? Trong hướng dẫn này chúng tôi sẽ chỉ cho bạn cách thiết lập thiết bị GPU bằng Aspose OCR, sau đó trích xuất văn bản từ ảnh biên lai chỉ trong vài dòng mã.  
@@ -236,8 +232,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử:
 Nếu gặp khó khăn, hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
 
 ![Sơ đồ minh họa cách đặt thiết bị GPU cho quá trình xử lý OCR](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

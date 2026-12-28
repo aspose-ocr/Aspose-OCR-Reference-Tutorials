@@ -24,10 +24,6 @@ title: Hogyan naplózzuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa
 url: /hu/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan naplózzuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa
 
 Gondolkodtál már azon, **hogyan naplózzuk az AI-t**, amikor az Aspose OCR-rel játszol? Lehet, hogy kipróbáltad az alapértelmezett konzol naplózót, és azt gondoltad: „Ez rendben van, de lehetne szebbé tenni, vagy a naplókat fájlba küldeni?” Nem vagy egyedül. Ebben az útmutatóban végigvezetünk egy teljes **egyedi naplózó példán**, megmutatjuk a szükséges pontos kódot, és elmagyarázzuk, *miért* fontos minden rész.
@@ -230,8 +226,3 @@ Boldog kódolást, és legyenek a naplóid mindig olyan tiszták, mint az OCR er
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

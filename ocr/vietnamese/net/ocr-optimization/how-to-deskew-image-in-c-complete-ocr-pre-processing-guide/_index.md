@@ -44,10 +44,6 @@ title: Cách loại bỏ nghiêng ảnh trong C# – Hướng dẫn xử lý tr�
 url: /vi/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Khử (Deskew) Ảnh trong C# – Hướng Dẫn Xử Lý Trước OCR Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách định khử (deskew) ảnh** trước khi đưa chúng vào engine OCR chưa? Có thể bạn đã cố gắng nhận dạng văn bản từ ảnh mà chỉ nhận được kết quả rối rắm vì bức ảnh được chụp ở góc độ. Đó là một vấn đề phổ biến, đặc biệt khi bạn làm việc với biên lai, mẫu đơn hoặc bất kỳ tài liệu nào không hoàn toàn phẳng.
@@ -226,14 +222,8 @@ Hãy thoải mái tùy chỉnh sự kết hợp bộ lọc, chơi với độ ph
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt như pha lê!
 
-
 ## Các Tutorial Liên Quan
 
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

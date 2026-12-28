@@ -25,10 +25,6 @@ title: Hoe OCR-fouten te corrigeren – Tekst extraheren uit afbeelding met Aspo
 url: /nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-fouten te corrigeren – Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleiding
 
 Als je ooit **tekst uit een afbeelding** moest extraheren in een Python‑project en je eindigde met rommelige OCR‑output, ben je hier aan het juiste adres. In veel automatiseringsscenario’s—factuurverwerking, kassabon‑scannen of het digitaliseren van historische documenten—ligt de eerste uitdaging in het omzetten van een foto naar schone, doorzoekbare tekst. Deze tutorial laat zien **hoe OCR-fouten te corrigeren** met de AI‑aangedreven spell‑check van Aspose, en behandelt tevens de essentiële stappen om **afbeelding te laden voor OCR** en betrouwbare resultaten te krijgen.
@@ -202,11 +198,6 @@ A: Ja. Gebruik `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"
 ---
 
 ![Voorbeeld van tekst extraheren uit afbeelding](extract_text_image.png "Extract text from image with Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

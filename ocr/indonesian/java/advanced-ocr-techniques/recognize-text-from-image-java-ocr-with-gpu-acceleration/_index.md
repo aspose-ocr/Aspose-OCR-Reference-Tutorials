@@ -25,10 +25,6 @@ title: Mengenali teks dari gambar – OCR Java dengan Akselerasi GPU
 url: /id/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar – Java OCR dengan Akselerasi GPU
 
 Pernah mencoba mengenali teks dari gambar dan berakhir dengan output yang berantakan? Anda tidak sendirian. Dalam banyak proyek—baik Anda mendigitalkan kwitansi, memindai paspor, atau mengambil data dari label produk—kualitas OCR dapat menentukan keberhasilan atau kegagalan seluruh alur.
@@ -204,8 +200,3 @@ Kami baru saja membahas semua yang Anda perlukan untuk **mengenali teks dari gam
 Siap untuk tantangan berikutnya? Coba rangkaikan pipeline OCR ini dengan penyisipan ke database, atau alirkan hasilnya ke model pemrosesan bahasa alami untuk pengkategorian otomatis. Kemungkinannya tak terbatas, dan pola inti—**load image for OCR → enable GPU → recognize → extract**—tetap sama.
 
 Jika Anda menemui kendala, periksa kembali versi driver CUDA Anda, pastikan JAR Aspose OCR cocok dengan JDK Anda, dan ingat untuk membuang (dispose) engine setelah setiap batch. Selamat coding, dan semoga OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

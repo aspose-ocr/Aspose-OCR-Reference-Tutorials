@@ -33,10 +33,6 @@ title: Извлечение текста из изображения – чте
 url: /ru/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения – чтение текста из области с помощью OCR
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но важна только определённая часть — например, общая сумма в счёте? Вы не одиноки. Во многих реальных проектах вам придётся **читать текст из области**, а не разбирать всё изображение. К счастью, с несколькими строками кода на Python вы можете загрузить изображение для OCR, определить область интереса (ROI) и получить именно те символы, которые нужны.
@@ -236,8 +232,3 @@ for name, rect in fields.items():
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

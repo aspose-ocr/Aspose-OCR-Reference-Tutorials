@@ -20,10 +20,6 @@ title: OCRの実行方法 – Pythonで画像からテキストを抽出する
 url: /ja/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の実行方法 – Python で画像からテキストを抽出する
 
 スキャンした請求書やスクリーンショットで **OCR の実行方法** を考えたことがありますか？きれいで検索可能なテキストを取得したいですよね。あなたは一人ではありません。多くのプロジェクトでボトルネックになるのは、単に画像を OCR 用に読み込んで、エンジンにドメイン固有の単語を理解させることです。
@@ -249,8 +245,3 @@ PNG に対して **OCR の実行方法**、**画像からテキストを抽出**
 `invoice_terms.txt` を医療用語リストに差し替えたり、ギリシャ文字を追加したり、低解像度の写真をエンジンに入力して精度がどこまで伸びるか試してみてください。試行回数が増えるほど、前処理、カスタム語彙、エンジン設定間のトレードオフを深く理解できるようになります。
 
 コーディングを楽しんで、OCR の結果が常に鮮明でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

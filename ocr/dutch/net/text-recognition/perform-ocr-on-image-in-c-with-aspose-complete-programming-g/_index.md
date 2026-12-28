@@ -47,10 +47,6 @@ title: Voer OCR uit op afbeelding in C# met Aspose – Complete programmeergids
 url: /nl/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding in C# – Complete programmeergids
 
 Heb je ooit **OCR op afbeelding** moeten uitvoeren maar wist je niet hoe je de ruwe pixels omzette naar bruikbare tekst? Je bent niet de enige. Of je nu bonnetjes scant, gegevens uit paspoorten haalt, of oude documenten digitaliseert, de mogelijkheid om **OCR op afbeelding** programmatisch uit te voeren is een echte game‑changer voor elke .NET‑ontwikkelaar.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: كيفية التعرف على الخط اليدوي في بايثون �
 url: /ar/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف على الخط اليدوي في بايثون – دليل OCR كامل
 
 هل تساءلت يوماً **كيف تتعرف على الخط اليدوي** في صورة التقطتها بهاتفك؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحتاجون لاستخراج الملاحظات المكتوبة بخط اليد أو التوقيعات أو الخربشات لإدخال البيانات. الخبر السار؟ ببضع أسطر من بايثون يمكنك تحويل مسح ضوئي فوضوي إلى نص نظيف قابل للبحث.
@@ -213,8 +209,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

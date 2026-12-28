@@ -24,10 +24,6 @@ title: Předzpracování obrázku pro OCR – Zvyšte přesnost s Aspose OCR
 url: /cs/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **preprocess image for OCR**, ale nebyli jste si jisti, které filtry skutečně dělají rozdíl? Nejste v tom sami – naskenované stránky jsou často šikmé, poseté skvrnami nebo prostě hlučné, a to ruší jakýkoli OCR engine. Dobrou zprávou je, že několik dobře zvolených kroků může **convert scan to text** spolehlivě, a uvidíte znatelný nárůst kvality rozpoznávání. V tomto průvodci vás provedeme načtením šikmého TIFF, odstraněním vizuálního nepořádku a nakonec extrahováním čistého textu – takže můžete **remove noise from scan** soubory a **improve OCR accuracy** bez prohledávání nekonečné dokumentace.
@@ -168,8 +164,3 @@ Filtry fungují i na barevných obrázcích; interně převádějí na odstíny 
 Nyní máte kompletní, připravený příklad, který **preprocess image for OCR**, **remove noise from scan** a **convert scan to text** s Aspose OCR. Řetězením filtrů Deskew, Denoise a Binarization budete konzistentně **improve OCR accuracy**, což zajišťuje spolehlivější následné získávání dat. Připraveni na další krok? Zkuste výstup předat CSV zapisovači, vložit ho do vyhledávacího indexu nebo experimentovat s dalšími Aspose filtry jako `ContrastFilter` nebo `SharpenFilter`. Možnosti jsou neomezené, když spojíte solidní předzpracování s výkonným OCR engine.
 
 Šťastné programování a ať jsou vaše skeny vždy ostré!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

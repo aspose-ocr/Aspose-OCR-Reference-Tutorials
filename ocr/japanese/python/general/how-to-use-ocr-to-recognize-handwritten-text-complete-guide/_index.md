@@ -20,10 +20,6 @@ title: OCRを使って手書き文字を認識する方法 – 完全ガイド
 url: /ja/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 手書きテキストを認識するための OCR の使い方 – 完全ガイド
 
 手書きメモに OCR を使用する方法は、スケッチや会議の議事録、または簡単なアイデアを書き留めたものをデジタル化する必要がある開発者がよく抱く質問です。このガイドでは、手書きテキストを認識し、抽出し、手書き画像をクリーンで検索可能な文字列に変換する正確な手順を順に解説します。  
@@ -214,8 +210,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 私たちは **how to use OCR**（OCR の使い方）で手書きテキストを認識し、抽出し、結果を使える文字列に整形する方法を示しました。完全なスクリプトはすぐに実行可能で、ワークフローはステップバイステップで説明され、一般的なエッジケースのチェックリストも用意しました。次の会議ノートの写真を撮り、スクリプトに投入すれば、機械が代わりに入力してくれます。  
 
 コーディングを楽しんで、ノートが常に読めますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

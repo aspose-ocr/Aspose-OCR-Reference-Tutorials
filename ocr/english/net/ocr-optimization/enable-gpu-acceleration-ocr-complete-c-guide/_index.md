@@ -50,10 +50,6 @@ title: Enable GPU Acceleration OCR – Complete C# Guide
 url: /net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable GPU Acceleration OCR – Complete C# Guide
 
 Ever wondered how to **enable GPU acceleration OCR** in a C# project without pulling your hair out? You're not alone. Many developers hit a wall when they need high‑throughput text extraction from large scans, especially TIF files. The good news? With Aspose.OCR you can **enable GPU acceleration OCR**, **set OCR language**, and **recognize text from TIF** images in just a handful of lines.
@@ -244,17 +240,10 @@ Each of these topics ties back to the secondary keywords, so you’ll continue t
 
 You’ve just learned a concise, production‑ready way to **enable GPU acceleration OCR** in C#, **set OCR language**, and **recognize text from TIF** images. The example shows how to configure the engine, measure performance, and handle typical edge cases—all in under 60 lines of code. Feel free to tweak the language, feed different image formats, or scale it up with parallel processing. Happy coding, and may your GPU stay cool!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

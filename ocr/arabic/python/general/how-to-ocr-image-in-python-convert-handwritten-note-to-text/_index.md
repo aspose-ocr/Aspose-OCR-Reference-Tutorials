@@ -25,10 +25,6 @@ title: كيفية التعرف الضوئي على الحروف في صورة ب
 url: /ar/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الأحرف (OCR) في صورة باستخدام بايثون – تحويل ملاحظة مكتوبة بخط اليد إلى نص
 
 هل تساءلت يومًا **how to OCR image** عن ملفات الصور التي تحتوي على خط يد فوضوي؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل ملاحظة ممسوحة ضوئيًا إلى نص قابل للتحرير، خاصةً عندما تكون الملاحظة مكتوبة بخط عشوائي بدلاً من طباعتها. الخبر السار؟ باستخدام بضع أسطر من بايثون يمكنك استخراج النص من ملفات الصورة، تحويل الملاحظة إلى نص، وحتى ضبط المحرك بدقة للتعامل مع الأحرف المكتوبة بخط اليد.
@@ -283,8 +279,3 @@ print(result.text)
 ## الخلاصة
 
 لقد أجبنا على السؤال الأساسي **how to OCR image** في بايثون، وأظهرنا كيفية **extract text from image**، وعرضنا طريقة عملية لـ **convert note to text** باستخدام **python OCR example** مختصر. من خلال تبديل المحرك إلى
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

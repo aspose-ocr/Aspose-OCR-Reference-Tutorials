@@ -27,10 +27,6 @@ title: Incorporer les polices dans le PDF – Créer des PDF recherchables à pa
 url: /fr/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporer des polices dans un PDF – Créer des PDF recherchables à partir de JPEG
 
 Vous avez déjà eu besoin **d’incorporer des polices dans des fichiers PDF** générés à partir d’images numérisées ? Vous n’êtes pas le seul. La plupart des développeurs rencontrent le problème où le PDF résultant s’affiche correctement sur leur machine mais montre du texte manquant lorsqu’il est ouvert ailleurs parce que les polices n’ont pas été incorporées.  
@@ -256,8 +252,3 @@ Nous avons couvert l’ensemble du pipeline pour **incorporer des polices dans u
 5. Enregistrer avec les options configurées.
 
 Vous pouvez maintenant intégrer ce flux dans des services web, des utilitaires de bureau ou des jobs batch qui doivent **convertir une image en PDF recherchable** à la volée. Prochaine étape : explorer **comment créer un PDF recherchable** à partir de PDFs multi‑pages ou de PDFs générés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

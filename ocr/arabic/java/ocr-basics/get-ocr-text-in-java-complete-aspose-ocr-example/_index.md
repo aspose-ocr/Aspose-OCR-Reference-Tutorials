@@ -61,10 +61,6 @@ title: كيفية استخدام OCR في Java – مثال كامل لـ Aspose
 url: /ar/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في جافا – مثال كامل لـ Aspose OCR
 
 إذا كنت بحاجة إلى **get OCR text** من مستند ممسوح وتتساءل **how to use OCR** في مشروع جافا، فقد وصلت إلى المكان الصحيح. سواءً كنت تقوم بأتمتة معالجة الفواتير، أو استخراج البيانات من إيصالات متعددة اللغات، أو تحويل النماذج المكتوبة يدويًا إلى نص قابل للبحث، فإن الخطوة الأولى هي تحويل الصورة إلى أحرف قابلة للتحرير. يشرح هذا الدليل مثال **java OCR example** مبني باستخدام Aspose OCR for Java، موضحًا لك كيفية **load image OCR**، وتكوين إعدادات اللغة، و**extract text scanned image** ببضع أسطر من الشيفرة.
@@ -267,10 +263,3 @@ A: نعم، Aspose OCR for Java مستقل عن المنصة ويعمل في ح�
 - [تحويل الصورة إلى نص جافا مثال كامل لـ Aspose OCR](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [تحميل صورة لـ OCR باستخدام Aspose OCR جافا دليل كامل](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR لجافا](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

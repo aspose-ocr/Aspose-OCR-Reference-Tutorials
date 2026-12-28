@@ -10,10 +10,6 @@ url: /el/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση OCR
 
 ## Εισαγωγή
@@ -125,10 +121,3 @@ weight: 24
 Μάθετε πώς να κατεβάσετε πακέτο γλώσσας OCR και να εξάγετε κείμενο από εικόνα σε .NET.
 ### [Πώς να Ελέγξετε την Υποστήριξη Γλώσσας OCR σε C# – Πλήρης Οδηγός](./how-to-check-ocr-language-support-in-c-complete-guide/)
 Μάθετε πώς να ελέγξετε ποιες γλώσσες υποστηρίζει το Aspose.OCR σε εφαρμογές C#, βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# ocr öğretici – görüntüden metin çıkarma
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Eğitimi – Görüntüden Metin Çıkarma
 
 C# kullanarak bir resimden kelimeleri nasıl çıkaracağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Bu **c# OCR eğitimi** içinde, **görüntüden metin çıkarma** dosyalarından – JPEG, PNG ya da taranmış PDF'lerden – metin çıkarmak için gereken adımları adım adım göstereceğiz.  
@@ -159,8 +155,3 @@ Unutmayın, temel fikir aynı kalır: **OCR için görüntü yükleme**, doğru 
 Bu **c# OCR eğitimi**'nde Aspose.OCR kurulumundan bir JPEG dosyasından okunabilir metin dizgileri çıkarmaya kadar her şeyi ele aldık. Artık sadece birkaç satır kodla **görüntüden metin çıkarma**, **jpg dosyalarından metin tanıma** ve **görüntüyü metne dönüştürme** nasıl yapılır biliyorsunuz.  
 
 Örneği çalıştırın, dili ayarlayın, farklı bir dosya türü deneyin ve OCR'un modern C# uygulamalarında neden bu kadar güçlü bir araç olduğunu çabucak göreceksiniz. Sorularınız veya işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya bir yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

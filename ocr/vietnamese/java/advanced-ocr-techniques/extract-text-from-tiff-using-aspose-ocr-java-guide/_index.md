@@ -32,10 +32,6 @@ title: Trích xuất văn bản từ tiff bằng Aspose OCR Java – Hướng d�
 url: /vi/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ tiff bằng Aspose OCR Java – Hướng dẫn
 
 Bạn đã bao giờ cần **trích xuất văn bản từ tiff** nhưng lại thấy quá trình chậm như rùa? Bạn không phải là người duy nhất. Khi bạn đưa một tệp TIFF đa trang vào một engine OCR đơn luồng, thời gian chờ có thể cảm thấy vô tận—đặc biệt trong kịch bản xử lý hàng loạt.
@@ -160,8 +156,6 @@ Sau khi chạy demo, bạn sẽ thấy văn bản đã trích xuất được ba
 
 Demo một tệp là tuyệt vời để học, nhưng trong môi trường thực tế thường cần xử lý batch. Dưới đây là một phần mở rộng nhẹ nhàng, duyệt qua một thư mục, tạo pool luồng, và chạy engine OCR trên mỗi tệp đồng thời. Điều này minh họa **xử lý OCR song song** ở mức ứng dụng.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -169,8 +163,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất hình ảnh văn bản – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Trích xuất văn bản từ hình ảnh Java với chế độ Phát hiện khu vực của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

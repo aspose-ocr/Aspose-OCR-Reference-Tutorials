@@ -42,10 +42,6 @@ title: 'Cách sử dụng OCR Python: Tải ảnh và trích xuất văn bản v
 url: /vi/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR Python: Tải Ảnh và Trích Xuất Văn Bản Vùng
 
 **Cách sử dụng OCR trong Python** đơn giản hơn bạn nghĩ. Đã bao giờ bạn nhìn vào một hoá đơn đã quét và tự hỏi làm sao lấy được chỉ số hoá đơn mà không phải phân tích toàn bộ trang? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi mới bắt đầu với nhận dạng ký tự quang học. Trong hướng dẫn này, chúng ta sẽ đi qua các bước tải ảnh cho OCR, định nghĩa một hình chữ nhật, nhận dạng văn bản trong vùng đó, và cuối cùng trích xuất văn bản vùng. Khi hoàn thành, bạn sẽ có một script sẵn sàng chạy để cô lập bất kỳ đoạn văn bản nào bạn cần.
@@ -231,14 +227,8 @@ Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy để l�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

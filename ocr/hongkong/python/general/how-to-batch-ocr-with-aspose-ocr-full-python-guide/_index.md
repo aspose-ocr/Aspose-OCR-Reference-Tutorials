@@ -22,10 +22,6 @@ title: 如何使用 Aspose OCR 進行批次 OCR – 完整 Python 指南
 url: /zh-hant/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 進行批次 OCR – 完整 Python 教學
 
 有沒有想過 **如何批次 OCR** 整個資料夾的掃描 PDF 或相片，而不必為每個檔案寫一個獨立腳本？你並不孤單。在許多實務工作流程中，你需要 **從影像中擷取文字**、修正拼寫錯誤，最後釋放已分配的 AI 資源。本教學將一步步示範如何使用 Aspose OCR（輕量級 AI 後處理器）以及幾行 Python 程式碼完成這些工作。
@@ -205,8 +201,3 @@ ai_processor.free_resources()
 批次 OCR 不必是繁重的工作。結合 Aspose OCR 與輕量級 AI 模型，你即可得到一個 **一站式解決方案**，同時 **擷取影像文字**、**套用拼寫檢查**、**校正 OCR 錯誤**，並 **乾淨地釋放 AI 資源**。先在測試資料夾上跑跑腳本，依硬體調整 GPU 層數，即可在數分鐘內建置上線級別的流水線。
 
 對模型微調、PDF 處理或整合至 Web 服務有任何疑問？歡迎在下方留言或於 GitHub 私訊我。祝開發順利，願你的 OCR 永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

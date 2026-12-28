@@ -23,10 +23,6 @@ title: ทำ OCR บนภาพ – ทำความสะอาดผลล
 url: /th/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพ – ทำความสะอาดผลลัพธ์และแสดงพิกัด Bounding Box
 
 เคยต้อง **perform OCR on image** แต่ผลลัพธ์เป็นข้อความที่ยุ่งยากและไม่แน่ใจว่าคำแต่ละคำอยู่ที่ไหนบนรูปหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—การแปลงใบแจ้งหนี้เป็นดิจิทัล, การสแกนใบเสร็จ, หรือการดึงข้อความอย่างง่าย—การได้ผลลัพธ์ OCR ดิบเป็นเพียงอุปสรรคแรก ข่าวดีคือ คุณสามารถทำความสะอาดผลลัพธ์นั้นและดูพิกัด Bounding Box ของแต่ละพื้นที่ได้ทันทีโดยไม่ต้องเขียนโค้ดซ้ำซ้อนมาก
@@ -176,8 +172,3 @@ python perform_ocr.py sample_invoice.jpg
 หากคุณเจอข้อผิดพลาด, จำไว้ว่าการชนะใหญ่ที่สุดมาจากขั้นตอน post‑processing ที่แข็งแรง; สตริงที่สะอาดง่ายต่อการทำงานมากกว่าการดัมพ์อักขระดิบ.
 
 ขอให้สนุกกับการเขียนโค้ด, และขอให้ pipeline OCR ของคุณเป็นระเบียบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

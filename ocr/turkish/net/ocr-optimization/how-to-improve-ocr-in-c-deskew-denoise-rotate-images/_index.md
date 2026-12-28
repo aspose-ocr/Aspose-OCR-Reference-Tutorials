@@ -26,10 +26,6 @@ title: C#'ta OCR'ı Nasıl İyileştirirsiniz – Eğriltmeyi Düzeltme, Gürül
 url: /tr/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR'ı Nasıl İyileştiririz – Eğikliği Düzeltme, Gürültü Azaltma ve Görüntü Döndürme
 
 Kırık, grenli taramalarla uğraşırken **how to improve OCR** sonuçlarını merak ettiniz mi? Yalnız değilsiniz. Çoğu geliştirici, OCR motoru kaydırılmış veya lekelerle dolu olduğu için anlamsız karakterler döndürdüğünde bir duvara çarpar. İyi haber? Sadece birkaç C# satırıyla sayfayı otomatik olarak düzeltebilir, gürültüyü temizleyebilir ve tanıma doğruluğunu artırabilirsiniz.
@@ -212,8 +208,3 @@ Aspose dışındaki **c# deskew image** teknikleriyle ilgileniyorsanız, açık 
 ---  
 
 Hepsi bu! Artık C#'ta **how to improve OCR** için sağlam, üretime hazır bir yaklaşımınız var. Ayarlarla oynayın, birkaç görüntü daha ekleyin ve tanıma kalitesinin yükseldiğini izleyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

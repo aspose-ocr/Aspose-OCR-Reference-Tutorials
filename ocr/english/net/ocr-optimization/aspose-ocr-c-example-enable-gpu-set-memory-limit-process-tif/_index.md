@@ -57,10 +57,6 @@ title: Aspose OCR C# Example – Enable GPU, Set Memory Limit & Process TIF Imag
 url: /net/ocr-optimization/aspose-ocr-c-example-enable-gpu-set-memory-limit-process-tif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# Example – Enable GPU, Set Memory Limit & Process TIF Images
 
 Ever wondered how to squeeze the most performance out of **Aspose OCR C# example** code when dealing with massive TIFF scans? You’re not alone. In many real‑world projects—think digitizing archives or extracting data from high‑resolution receipts—the bottleneck isn’t the OCR algorithm itself, it’s the hardware utilization.
@@ -270,17 +266,10 @@ Now that you have a solid **aspose ocr c# example**, you might want to explore:
 
 These extensions keep the core pattern intact while adding value for specific use‑
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

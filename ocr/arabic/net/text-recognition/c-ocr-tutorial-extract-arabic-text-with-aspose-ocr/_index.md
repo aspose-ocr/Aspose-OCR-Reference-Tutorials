@@ -23,10 +23,6 @@ title: دليل OCR بلغة C# – استخراج النص العربي باس�
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل c# OCR – استخراج النص العربي باستخدام Aspose OCR
 
 هل احتجت يومًا إلى **c# ocr tutorial** ينجح فعلاً في استخراج العلامات العربية من صورة دون أن يسبب لك صداعًا؟ لست وحدك. في كثير من المشاريع العائق الأكبر ليس المكتبة—بل الحصول على صورة نظيفة بما يكفي لتتمكن المحرك من قراءة النص من اليمين إلى اليسار. يقدم هذا الدليل حلاً جاهزًا للتنفيذ، يوضح لماذا كل إعداد مهم، ويظهر لك كيفية **extract arabic text** بشكل موثوق.
@@ -218,8 +214,3 @@ class ArabicDemo
 لا تتردد في التجربة: جرّب مستويات إزالة الضوضاء المختلفة، استخدم مسحات عالية الدقة، أو اجمع ذلك مع واجهة برمجة تطبيقات ترجمة. النمط الأساسي—التهيئة، المعالجة المسبقة، التعرف، العرض—يبقى ثابتًا مهما كانت اللغة أو المصدر.
 
 هل لديك أسئلة حول التعامل مع مستندات مختلطة اللغات، أو تحتاج نصيحة حول الترخيص؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

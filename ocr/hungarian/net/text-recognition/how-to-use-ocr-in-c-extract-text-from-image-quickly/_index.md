@@ -24,10 +24,6 @@ title: Hogyan használjunk OCR-t C#‑ban – Szöveg gyors kinyerése képből
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t C#‑ban – Szöveg gyors kinyerése képből
 
 Gondoltad már valaha, **hogyan használjuk az OCR-t**, amikor egy képről kell szavakat kinyerni? Lehet, hogy van egy beolvasott nyugta, egy jelzés képernyőképe, vagy egy hindi újságoldal, és egyszerűen nem tudod másolni‑beilleszteni a szöveget. Ez egy klasszikus *szöveg kinyerése képből* helyzet, és a jó hír, hogy nincs szükség felhőszolgáltatásra vagy PhD‑re a számítógépes látás területén.
@@ -228,8 +224,3 @@ Próbáld ki egy másik nyelvi csomaggal, használj nagy felbontású fotót, va
 ---
 
 ![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

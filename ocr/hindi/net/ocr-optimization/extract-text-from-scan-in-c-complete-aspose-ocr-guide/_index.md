@@ -20,10 +20,6 @@ title: C# में स्कैन से टेक्स्ट निकाल
 url: /hi/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन से टेक्स्ट निकालें – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **स्कैन से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन आउटपुट गड़बड़ ही आया? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे इनवॉइस डिजिटाइज़ेशन या पुराने दस्तावेज़ों का अभिलेख—में स्कैन की गई इमेज से साफ़ टेक्स्ट निकालना पहला बड़ा बाधा होता है। अच्छी खबर? कुछ ही लाइनों के C# कोड और Aspose OCR के साथ आप एक शोरभरी JPEG को पढ़ने योग्य अक्षरों में बदल सकते हैं, और थोड़ा प्री‑प्रोसेसिंग “meh” और “wow” के बीच का अंतर बना देता है।
@@ -192,8 +188,3 @@ if (ocrResult.Confidence < 0.75)
 - OCR आउटपुट को Natural Language Processing के साथ जोड़ें ताकि की फ़ील्ड्स ऑटोमैटिकली निकाले जा सकें।
 
 यदि आपको कोई समस्या आती है या कोई चतुर ट्रिक मिलती है तो कमेंट करें। Happy coding, और आपकी स्कैन हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

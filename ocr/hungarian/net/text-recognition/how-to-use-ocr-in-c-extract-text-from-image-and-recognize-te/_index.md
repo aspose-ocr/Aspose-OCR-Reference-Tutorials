@@ -24,10 +24,6 @@ title: Hogyan használjuk az OCR-t C#-ban – Szöveg kinyerése képből és sz
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-recognize-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#‑ban – Szöveg kinyerése képből és szöveg felismerése fényképről
 
 Gondolkodtál már azon, **hogyan használjunk OCR-t**, hogy szavakat nyerjünk ki egy képernyőképből, egy beolvasott nyugtából vagy egy véletlenszerű fényképből, amit a telefonoddal készítettél? Nem vagy egyedül. Sok valós alkalmazásban képeket kell kereshető szöveggé alakítanunk, és ha ezt helyben, internetkapcsolat nélkül csináljuk, az igazi fejtörő lehet.
@@ -272,8 +268,3 @@ A tényleges szöveg a kép tartalmától függ, de a konzolon egy Unicode karak
 Végigvezettünk a **hogyan használjunk OCR‑t** C#‑ban a kezdetektől a befejezésig – a motor konfigurálását, a nyelvi erőforrások betöltését, és végül a **szöveg felismerését fényképről** vagy **JPG‑ról** anélkül, hogy valaha is az internetet érintettük volna. A fenti lépéseket követve **szöveget nyerhetsz ki képfájlokból**, **futtathatsz OCR‑t képi eszközökön**, és kezelheted a leggyakoribb buktatókat, amelyek a kezdőket gyakran meglepik.
 
 Készen állsz a következő kihívásra? Próbáld meg a motort egy PDF‑oldalra konvertált képpel táplálni, vagy kísérletezz egy másik nyelvi csomaggal, hogy lásd, hogyan változnak a biztonsági pontszámok. You might
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

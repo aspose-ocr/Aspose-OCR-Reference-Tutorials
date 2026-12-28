@@ -23,10 +23,6 @@ title: C# में बैच OCR कैसे करें – PNG फ़ाइ
 url: /hi/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – PNG फ़ाइलों से टेक्स्ट निकालने का तेज़ तरीका
 
 क्या आपने कभी सोचा है **कैसे बैच OCR** के ज़रिए स्क्रीनशॉट्स के पूरे फ़ोल्डर को बिना प्रत्येक फ़ाइल के लिए लूप लिखे प्रोसेस किया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस डिजिटाइज़ेशन या स्कैन किए गए रसीदों का अभिलेख—आपके पास दर्जनों, कभी‑कभी सैकड़ों PNG फ़ाइलें होती हैं जिनका टेक्स्ट निकालना होता है। अच्छी खबर? Aspose.OCR के साथ आप **extract text PNG** इमेजेज़ को समानांतर (parallel) रूप से निकाल सकते हैं, और पूरा प्रोसेस कुछ ही लाइनों के C# कोड में समेटा जा सकता है।
@@ -243,8 +239,3 @@ Aspose कई भाषाओं को सपोर्ट करता है; 
 अगला कदम क्या है? कॉलबैक को बदलकर परिणाम को डेटाबेस में पुश करें, या OCR से पहले इमेज प्री‑प्रोसेसिंग (जैसे डेस्क्यू) जोड़ें। यह पैटर्न आसानी से स्केल होता है, इसलिए आप इसे किसी भी बैच‑प्रोसेसिंग परिदृश्य में अपनाएँ।
 
 Happy coding, and may your OCR pipelines be fast and error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

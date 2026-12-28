@@ -24,10 +24,6 @@ title: Načíst obrázek pro OCR v C# – Kompletní průvodce Aspose OCR a kont
 url: /cs/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # načíst obrázek pro OCR v C# – Kompletní tutoriál Aspose OCR & Spell‑Check
 
 Už jste se někdy ptali, jak **načíst obrázek pro OCR** v konzolové aplikaci C# bez toho, aby vám to roztrhalo vlasy? Nejste jediní. Většina vývojářů narazí na problém, když se snaží zkombinovat surový výstup OCR s inteligentní kontrolou pravopisu, zejména při použití knihoven třetích stran jako **Aspose OCR**.
@@ -242,8 +238,3 @@ Když spustíte program na typickém obrázku účtenky, měli byste vidět úhl
 |----------|--------|
 | **Co když je obrázek ve streamu místo souboru?** | Použijte `OcrImage.FromStream(yourStream)` — zbytek pipeline zůstane stejný. |
 | **Mohu zpracovávat více obrázků v cyklu?** | Rozhodně. Vytvořte jeden `OcrEngine` a jeden `Aspose…` (pokračování textu) |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

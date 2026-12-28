@@ -24,10 +24,6 @@ title: Cách OCR tiếng Nhật với Aspose OCR trong C# – Hướng dẫn đ�
 url: /vi/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR tiếng Nhật với Aspose OCR trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách OCR tiếng Nhật** khi một biển hiệu, hoá đơn, hoặc ảnh chụp màn hình xuất hiện trên bàn làm việc của mình chưa? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp phải rào cản này khi xây dựng các ứng dụng đa ngôn ngữ. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách OCR tiếng Nhật** một cách chi tiết, trích xuất văn bản tiếng Nhật từ ảnh và chuyển đổi hình ảnh thành các chuỗi có thể tìm kiếm — chỉ với vài dòng C#.
@@ -164,8 +160,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 Bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho môi trường production để **cách OCR tiếng Nhật** bằng Aspose OCR trong C#. Bằng cách thực hiện năm bước—tạo engine, bật tiếng Nhật, tải ảnh, chạy OCR, và hiển thị văn bản—bạn có thể **trích xuất văn bản tiếng Nhật**, **chuyển đổi ảnh thành văn bản**, và **đọc ký tự tiếng Nhật** chỉ với vài dòng code. Hãy tự do thử nghiệm xử lý hàng loạt, các kỹ thuật tiền xử lý, hoặc hỗ trợ đa ngôn ngữ để tùy chỉnh giải pháp cho dự án của mình.
 
 Chúc lập trình vui vẻ, và hy vọng ứng dụng tiếp theo của bạn sẽ nhận dạng mọi biển hiệu tiếng Nhật một cách hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

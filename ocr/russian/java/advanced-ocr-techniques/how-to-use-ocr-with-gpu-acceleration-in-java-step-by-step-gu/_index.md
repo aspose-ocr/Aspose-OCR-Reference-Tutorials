@@ -52,10 +52,6 @@ title: Как распознавать изображение с текстом 
 url: /ru/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознать текст на изображении с помощью OCR и GPU в Java
 
 Когда‑нибудь задавались вопросом, **как использовать OCR**, чтобы извлечь текст из изображения без написания миллионов строк кода? Вы не одиноки. Во многих проектах — сканирование счетов, обработка чеков или просто оцифровка старых документов — разработчикам нужен надёжный способ **распознавать текст на изображении** файлов, особенно PNG, которые часто содержат чистую графику высокого разрешения.  
@@ -253,11 +249,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Извлечение текста из изображения Java с Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Как выполнить OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Предобработка изображения OCR в Java для повышения точности извлечения текста](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

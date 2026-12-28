@@ -24,10 +24,6 @@ title: C#'ta görüntüden metin tanıma – Tam Aspose OCR Rehberi
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam C# Aspose OCR Öğreticisi
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz ama hangi kütüphanenin güvenilir sonuçlar vereceğinden emin değildiniz? Yalnız değilsiniz. Tarama faturaları, tarihi DJVU dosyaları ya da basit bir PNG ekran görüntüsüyle uğraşıyor olun, tam karakterleri çıkarmak eski bir metni çözmek gibi hissettirebilir.
@@ -220,8 +216,3 @@ Sonra şunları keşfedebilirsiniz:
 - Aspose'un PDF dönüşümünü kullanarak çıkarılan metni aranabilir PDF'lere dönüştürmek.
 
 Deneyin, DPI'yi ayarlayın, farklı görüntü formatlarıyla denemeler yapın ve OCR motorunun ağır işi sizin yerinize yapmasına izin verin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

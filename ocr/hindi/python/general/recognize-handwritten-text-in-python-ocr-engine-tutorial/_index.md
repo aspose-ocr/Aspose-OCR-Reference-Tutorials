@@ -24,10 +24,6 @@ title: Python में हस्तलिखित पाठ को पहच�
 url: /hi/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में हस्तलिखित पाठ को पहचानें – OCR इंजन ट्यूटोरियल
 
 क्या आपको कभी **हस्तलिखित पाठ को पहचानने** की ज़रूरत पड़ी, लेकिन “मैं कहाँ से शुरू करूँ?” पर अटक गए? आप अकेले नहीं हैं। चाहे आप मीटिंग के नोट्स को डिजिटल बना रहे हों या स्कैन किए हुए फ़ॉर्म से डेटा निकाल रहे हों, भरोसेमंद OCR परिणाम प्राप्त करना कभी‑कभी यूनिकॉर्न पकड़ने जैसा लग सकता है।  
@@ -199,8 +195,3 @@ python handwriting_ocr.py
 - **UI integration:** Flask या FastAPI के साथ मिलाकर वेब‑आधारित अपलोड सर्विस बनाएं।
 
 क्या आपके पास किसी विशेष **image format** के बारे में सवाल है या मॉडल ट्यून करने में मदद चाहिए? नीचे कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

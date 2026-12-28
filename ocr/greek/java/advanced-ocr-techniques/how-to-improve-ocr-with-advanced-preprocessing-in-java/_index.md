@@ -24,10 +24,6 @@ title: Πώς να βελτιώσετε το OCR με προχωρημένη π�
 url: /el/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Βελτιώσετε το OCR με Προηγμένη Προεπεξεργασία σε Java
 
 Έχετε αναρωτηθεί **πώς να βελτιώσετε τα αποτελέσματα του OCR** όταν οι σαρώσεις σας φαίνονται ακατάστατες; Ίσως το έγγραφο είναι περιστραμμένο, γεμάτο σπόρια ή απλώς χαμηλής αντίθεσης για ανάγνωση. Τα καλά νέα είναι ότι μερικά βήματα προεπεξεργασίας μπορούν να μετατρέψουν μια ασταθή εικόνα σε καθαρό, μηχανικά αναγνώσιμο κείμενο — χωρίς μαγεία.
@@ -209,8 +205,3 @@ public class PreprocessDemo {
 ![Πώς να βελτιώσετε την προεπεξεργασία OCR](/images/ocr-preprocess-example.png "πώς να βελτιώσετε το ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Tambahkan pemeriksa ejaan ke pipeline AI – panduan langkah demi langkah
 url: /id/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan pemeriksa ejaan ke pipeline AI – panduan langkah demi langkah
 
 Jika Anda perlu **menambahkan pemeriksa ejaan** ke pipeline AI, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara mengatur post processor, menambahkan post processing, dan menerapkan pemeriksaan ejaan dengan kode yang minimal.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Tingkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Dapatkan Pilihan Karakter](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cara Menggunakan AspOCR: Praproses Filter OCR Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Meertalige tekstherkenning in C# met Aspose OCR – Complete gids
 url: /nl/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meertalige Tekstherkenning in C# met Aspose OCR – Complete Gids
 
 Heb je ooit **meertalige tekstherkenning** nodig gehad in een .NET‑app maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars vragen voortdurend hoe ze *extract text from image* bestanden kunnen extraheren die zowel Latijnse als Cyrillische scripts bevatten. In deze tutorial lopen we een hands‑on‑oplossing door met Aspose OCR, en behandelen we alles van **load image for OCR** tot **run OCR recognition** en uiteindelijk **recognize Cyrillic characters** betrouwbaar.
@@ -227,8 +223,3 @@ Wat is het volgende? Probeer het taalmasker te wijzigen om extra pakketten toe t
 Veel plezier met coderen, en moge je OCR‑resultaten altijd kristalhelder zijn!
 
 ![Diagram dat de stroom van meertalige tekstherkenning toont – afbeelding laden, talen instellen, OCR uitvoeren, tekst verkrijgen](/images/multilingual-ocr-flow.png "Diagram van meertalige tekstherkenningsstroom")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

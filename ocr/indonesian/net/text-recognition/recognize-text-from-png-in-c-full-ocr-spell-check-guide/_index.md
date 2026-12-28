@@ -22,10 +22,6 @@ title: Mengenali teks dari PNG di C# – Panduan Lengkap OCR & Pemeriksaan Ejaan
 url: /id/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari png – Tutorial Lengkap C# OCR & Spell‑Check
 
 Pernah membutuhkan untuk **recognize text from png** file tetapi tidak yakin perpustakaan mana yang dipilih? Anda tidak sendirian; banyak pengembang mengalami hal itu ketika pertama kali menangani ekstraksi data berbasis gambar. Kabar baik? Dengan Aspose OCR Anda dapat memuat file gambar di C#, mengekstrak teks, dan bahkan menjalankan pemeriksa ejaan bawaan—semua dalam beberapa baris kode.
@@ -217,8 +213,3 @@ Masing‑masing dari ini dibangun di atas langkah inti yang kami bahas, memungki
 Kami telah membahas contoh lengkap end‑to-end yang menunjukkan cara **recognize text from png** di C#, **load image file C#** dengan benar, dan kemudian **extract text from image C#** sambil menangkap kesalahan ejaan. Kodenya mandiri, penjelasannya mencakup baik “bagaimana” maupun “mengapa”, dan kini Anda memiliki fondasi kuat untuk fitur berbasis OCR apa pun yang Anda perlukan.
 
 Cobalah, sesuaikan opsi pra‑pemrosesan, dan lihat seberapa bersih teks yang diekstrak dapat menjadi. Jika Anda menemukan kejanggalan, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

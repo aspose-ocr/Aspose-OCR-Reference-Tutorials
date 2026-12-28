@@ -51,10 +51,6 @@ title: Vytvořte prohledávatelný PDF pomocí Pythonu – krok za krokem
 url: /cs/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF pomocí Pythonu – krok za krokem
 
 Už jste se někdy zamýšleli, jak **vytvořit prohledávatelné PDF** ze skenované stránky, aniž byste museli balit desítky nástrojů? Nejste v tom sami. V mnoha kancelářských pracovních postupech se naskenovaný TIFF nebo JPEG uloží na sdílený disk a další osoba musí text ručně kopírovat a vkládat – bolestivé, náchylné k chybám a ztrátě času.  
@@ -229,14 +225,8 @@ Máte další otázky ohledně **how to run OCR** v jiných jazycích nebo rámc
 
 ![Diagram showing the flow from scanned image → OCR engine → searchable PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
 
-
 ## Co byste se měli naučit dál?
 
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Převod obrázků do PDF C# – Uložení vícestránkového OCR výsledku](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

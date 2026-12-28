@@ -27,10 +27,6 @@ title: télécharger le modèle HuggingFace Python – Guide étape par étape p
 url: /fr/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # télécharger modèle huggingface python – Tutoriel complet d'amélioration OCR
 
 Vous avez déjà essayé de **télécharger modèle huggingface python** et vous êtes senti un peu perdu ? Vous n'êtes pas le seul. Dans de nombreux projets, le principal goulot d'étranglement est d'obtenir un bon modèle sur votre machine, puis de rendre les résultats OCR réellement utiles.  
@@ -186,8 +182,3 @@ Nous venons de parcourir un exemple complet, de bout en bout, qui montre comment
 Et après ? Essayez de remplacer le modèle HuggingFace par un autre, expérimentez avec d’autres packs de langue, ou alimentez le texte nettoyé dans un pipeline NLP en aval (par ex., extraction d’entités pour les lignes de facture). Le ciel est la limite, et les bases que vous venez de construire sont solides.
 
 Des questions ou une image difficile qui fait encore échouer l’OCR ? Laissez un commentaire ci‑dessous, et résolvons le problème ensemble. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

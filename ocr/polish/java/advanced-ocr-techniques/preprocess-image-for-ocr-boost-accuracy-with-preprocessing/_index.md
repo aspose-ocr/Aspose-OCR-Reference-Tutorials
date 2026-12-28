@@ -38,10 +38,6 @@ title: Przetwarzanie obrazu pod OCR – zwiększ dokładność dzięki wstępnem
 url: /pl/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – Zwiększ dokładność dzięki wstępnemu przetwarzaniu
 
 Zastanawiałeś się kiedyś, dlaczego wyniki OCR wyglądają jak chaotyczny bałagan, mimo że źródłowe zdjęcie wydaje się w porządku? W większości przypadków winowajcą jest coś ukrytego w obrazie — pochylenie, szum, niski kontrast — rzeczy, które mylą nawet najinteligentniejsze rozpoznawacze. **Preprocess image for OCR** i zobaczysz dramatyczny wzrost jakości.  
@@ -228,15 +224,8 @@ public class PreprocessDemo {
 
 Save this as `PreprocessDemo.java`, add the Aspose OCR JAR to your classpath (or declare it in Maven), and run:
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wyodrębnij tekst z obrazu w Javie przy użyciu Aspose.OCR tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak obliczyć kąt pochylenia w Javie przy użyciu Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

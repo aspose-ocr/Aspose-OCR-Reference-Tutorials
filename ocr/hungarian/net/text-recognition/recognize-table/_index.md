@@ -53,12 +53,6 @@ url: /hu/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat felismerése OCR képfelismerésben
 
 ## Bevezetés
@@ -203,10 +197,3 @@ V: A `result.RecognitionText` megszerzése után feldolgozhatja a sorokat és os
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET használatával](/ocr/net/text-recognition/get-recognition-result/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ban](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Hogyan OCR-eljünk képet – OCR végrehajtása képen OCR képfelismerésben](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: 使用 Python OCR 引擎将手写笔记转换为文本
 url: /zh/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 引擎将手写笔记转换为文本
 
 是否曾想过 **将手写笔记转换为文本** 而不需要花费数小时敲键盘？你并不是唯一有此需求的人——学生、研究人员以及办公室职员都在问同样的问题。好消息是？只需几行 Python 代码，配合强大的 OCR 引擎，就能帮你完成繁重的工作。
@@ -250,7 +246,6 @@ for file, txt in batch_results.items():
 
 祝编码愉快，让你的笔记瞬间可搜索！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并尝试替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -258,8 +253,3 @@ for file, txt in batch_results.items():
 - [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

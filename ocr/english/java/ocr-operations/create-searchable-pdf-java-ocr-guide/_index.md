@@ -23,10 +23,6 @@ title: Create Searchable PDF – Java OCR Guide
 url: /java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF – Java OCR Guide
 
 Ever needed to **create searchable PDF** files from a stack of scanned books but felt stuck at the first hurdle? You're not the only one. Most developers hit the same wall when their PDFs look like static images and can't be indexed by search tools. The good news? With a few lines of Java and an OCR engine that can tap into your GPU, you can turn those image‑only PDFs into fully searchable documents in a snap.
@@ -241,8 +237,3 @@ Give it a try, tweak the settings to match your hardware, and let the searchable
 ---
 
 ![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="create searchable pdf workflow diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

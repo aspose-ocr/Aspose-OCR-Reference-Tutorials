@@ -53,10 +53,6 @@ title: 免費 AI 資源：如何在 Python 中使用 OCR 引擎從圖片擷取�
 url: /zh-hant/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 免費 AI 資源：使用 Python 中的 OCR 引擎從圖像提取文字
 
 有沒有想過如何在不支付昂貴 SaaS 平台費用的情況下 **extract text image** 檔案？你並不孤單。在許多專案中——收據、身分證、手寫筆記——你需要一種可靠的方式從圖片讀取文字，且希望保持流程精簡。  
@@ -300,8 +296,3 @@ Hello World On 2026
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

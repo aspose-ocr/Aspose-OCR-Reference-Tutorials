@@ -45,10 +45,6 @@ title: OCR futtatása PDF-en – Teljes útmutató a pontosság növeléséhez
 url: /hu/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása PDF-en – Teljes útmutató a pontosság növeléséhez
 
 Gondolkodtál már azon, hogyan **run OCR on PDF** fájlokat lehet futtatni anélkül, hogy hatalmas összeget költenél kereskedelmi SDK-kra? Nem vagy egyedül. Legyen szó számlák digitalizálásáról, beolvasott jelentések adatainak kinyeréséről, vagy egyszerűen csak az AI‑fejlesztett szövegkinyerés iránti kíváncsiságról, a **run OCR on PDF** hatékony végrehajtása elengedhetetlen képesség minden modern fejlesztő számára.
@@ -258,8 +254,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 进行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

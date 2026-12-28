@@ -23,10 +23,6 @@ title: Xoay ảnh chính xác trong C# – Hướng dẫn toàn diện về đ�
 url: /vi/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa Xoay Ảnh – Tăng Độ Chính Xác OCR trong C#
 
 Bạn đã bao giờ cần **correct image rotation** trước khi trích xuất văn bản từ tài liệu quét chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi một bức ảnh lệch vài độ hoặc đầy các đốm, và engine OCR lại trả về những ký tự vô nghĩa.  
@@ -234,8 +230,3 @@ Bây giờ bạn đã có một công thức toàn diện, từ đầu đến cu
 Bước tiếp theo? Hãy thử nghiệm với `DenoiseStrength` cao hơn, chơi với các ngưỡng binarize khác nhau, hoặc tích hợp mã vào một endpoint ASP.NET Core nhận tải lên. Các nguyên tắc này áp dụng cho việc xử lý hóa đơn, hộ chiếu, hay ghi chú viết tay.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn rõ ràng như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

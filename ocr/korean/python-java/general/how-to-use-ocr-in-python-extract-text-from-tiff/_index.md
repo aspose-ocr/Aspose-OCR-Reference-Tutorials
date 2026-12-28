@@ -49,10 +49,6 @@ title: Python에서 OCR 사용 방법 – TIFF에서 텍스트 추출
 url: /ko/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 사용 방법 – TIFF에서 텍스트 추출
 
 스캔한 책을 편집 가능한 텍스트로 변환하기 위해 **Python에서 OCR을 어떻게 사용하는지** 궁금해 본 적 있나요? 여러분만 그런 것이 아닙니다—개발자, 연구자, 취미 개발자 모두 다중 페이지 TIFF 이미지를 다룰 때 이 문제에 부딪힙니다. 좋은 소식은? **ocr library python**을 사용하면 작은 OCR 엔진을 바로 실행하고, TIFF 파일을 지정하여 몇 초 만에 깨끗하고 검색 가능한 텍스트를 얻을 수 있습니다.
@@ -243,8 +239,3 @@ for page, result in zip(tiff_image.pages, page_results):
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for Java로 tiff에서 텍스트 추출하는 방법](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Aspose OCR을 사용해 스트림에서 이미지 텍스트 추출 수행하기](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

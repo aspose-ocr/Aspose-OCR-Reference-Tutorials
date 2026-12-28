@@ -24,10 +24,6 @@ title: Come usare Aspose – Estrarre testo da PDF in C# – Guida completa
 url: /it/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Aspose – Estrarre testo da PDF in C# – Guida completa
 
 Ti è mai capitato di **come usare Aspose** per estrarre testo da un PDF ma non sapevi da dove cominciare? Nella mia esperienza, l'ostacolo più grande non è la libreria stessa, ma capire la sequenza corretta di chiamate per ottenere testo pulito e ricercabile da ogni pagina. Questo tutorial ti mostra esattamente come usare il motore OCR di Aspose per **estrarre testo da PDF**, poi **convertire PDF in txt** con poche righe di C#.
@@ -220,8 +216,3 @@ Da qui puoi sperimentare con l'elaborazione batch, le impostazioni della lingua 
 Hai domande su come gestire PDF criptati o integrare Aspose.PDF per file a contenuto misto? Lascia un commento, e buona programmazione! 
 
 ![Diagramma del flusso di lavoro Aspose OCR](https://example.com/images/aspose-ocr-workflow.png "Diagramma che mostra come usare Aspose OCR per estrarre testo da PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

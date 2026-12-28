@@ -21,10 +21,6 @@ title: 画像でOCRを実行する – 構造化テキスト抽出の完全ガ�
 url: /ja/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像で OCR を実行する – 構造化テキスト抽出の完全ガイド
 
 画像ファイルに対して **OCR を実行** したいけれど、各単語の正確な位置を保持する方法が分からない、ということはありませんか？レシートのスキャン、フォームのデジタル化、UI テストなど、多くのプロジェクトで、生のテキストだけでなく、各行が画像上のどこにあるかを示すバウンディングボックスが必要になります。
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 次のステップは？ `aocr` エンジンを別のライブラリ（Tesseract、EasyOCR など）に置き換えて、構造化出力の違いを比較してみましょう。ドメイン固有のスペルチェックや正規表現フィルタを組み合わせて精度をさらに向上させることも可能です。大規模パイプラインを構築する場合は、`(text, bounds)` ペアをデータベースに保存して後で分析に活用してください。
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

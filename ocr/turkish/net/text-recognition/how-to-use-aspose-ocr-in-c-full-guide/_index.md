@@ -49,10 +49,6 @@ title: Aspose OCR'ı C#'da Nasıl Kullanılır – Tam Kılavuz
 url: /tr/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'ı C#'ta Nasıl Kullanılır – Tam Kılavuz
 
 Hiç **aspose'ı nasıl kullanılır** sorusunu, bir yığın PNG ekran görüntüsünden metin çekmek için aklınıza getirdiniz mi? Yalnız değilsiniz. İster eski makbuzları dijitalleştiriyor olun, ister taranmış raporlardan veri kazıyor olun, ya da sadece görüntüleri aranabilir PDF'lere dönüştürüyor olun, C#'ta Aspose OCR'ı ustalaşmak gerçek bir verimlilik artışı sağlar.
@@ -287,8 +283,3 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum
 - [Dil seçimiyle C#'ta Görüntü Metni Çıkarma – Aspose.OCR Kullanarak](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Klasörlerde OCR İşlemi ile Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Görüntü Optimizasyonu – Aspose.OCR ile .NET'te OCR İyileştirme](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Durchsuchbare PDF mit Java OCR erstellen – Schritt‑für‑Schritt‑A
 url: /de/java/ocr-operations/create-searchable-pdf-with-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle durchsuchbare PDF mit Java OCR – Schritt‑für‑Schritt‑Anleitung
 
 Hast du jemals **searchable PDF** aus einem Stapel gescannter Bilder erstellen wollen, wusstest aber nicht, wo du anfangen sollst? Du bist nicht allein – viele Entwickler stoßen an diese Hürde, wenn sie erstmals Papierarchive digitalisieren. Die gute Nachricht: Mit ein paar Zeilen Java und Aspose OCR kannst du **scanned PDF** in ein vollständig durchsuchbares Dokument verwandeln – und das in wenigen Minuten.
@@ -217,8 +213,3 @@ Jetzt, wo du **convert scanned PDF** für eine einzelne Datei durchführen kanns
 
 * **Batch‑Verarbeitung** – Durchlaufe ein Verzeichnis mit PDFs und verwende eine einzige `PdfOcrConverter`‑Instanz, um den Start‑Overhead zu reduzieren.  
 * **Benutzerdefinierte OCR‑Einstellungen** – DPI anpassen, Rauschunterdrückung aktivieren oder
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

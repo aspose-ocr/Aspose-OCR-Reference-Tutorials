@@ -31,10 +31,6 @@ title: 如何使用 Python OCR 从 JPG 图像中提取文本
 url: /zh/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 从 JPG 图像中提取文本
 
 如果您需要快速 **从 JPG 图像中提取文本**，本指南将展示一个完整的 Python 工作流，结合基础 OCR 与 AI 驱动的校正。教程结束时，您将拥有一个可直接运行的脚本，能够从任何 JPG 照片中输出干净、可搜索的文本。
@@ -216,8 +212,3 @@ python extract_text_from_jpg.py YOUR_DIRECTORY/sample.jpg
 
 - [将图像转换为文本：使用 Aspose OCR (Python) 提取图像文本](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [如何在发票上运行 OCR – 使用 Python 提取图像文本](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

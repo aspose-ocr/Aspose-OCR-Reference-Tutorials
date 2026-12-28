@@ -23,10 +23,6 @@ title: كيفية تحسين دقة التعرف الضوئي على الأحر�
 url: /ar/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين دقة OCR في C# – دليل كامل
 
 هل تساءلت يومًا **كيف تحسن OCR** عندما يكون النص الذي تحتاجه غير واضح، مائل، أو مجرد ضوضائي؟ لست وحدك. في المشاريع الواقعية، غالبًا ما تؤدي صورة مرتجفة لإيصال أو عقد ممسوح ضوئيًا إلى أحرف مشوشة ما لم تتخذ بعض الخطوات الإضافية.  
@@ -170,8 +166,3 @@ ocrEngine.Options.Preprocessing.Filters.Add(new BrightnessAdjustmentFilter(20));
 من هنا يمكنك استكشاف مواضيع أكثر تقدمًا مثل القواميس المخصصة، المعالجة الدفعية، أو دمج خط أنابيب OCR في دالة سحابية. لا تتردد في التجربة—ربما تجرب مجموعة فلاتر مختلفة أو تستبدل Aspose بمكتبة أخرى لترى كيف تختلف النتائج.
 
 **برمجة سعيدة، ولتقرأ OCR دائمًا بنص نظيف!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

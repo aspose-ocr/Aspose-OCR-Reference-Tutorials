@@ -45,10 +45,6 @@ title: สกัดข้อความจากรูปภาพด้วย 
 url: /th/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพ Java – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้องการ **ดึงข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพยายามอ่านภาษามลยาลัม, ฮินดี, หรือสคริปต์ที่ไม่ใช่ละตินจากรูปภาพ ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถทำได้ในไม่กี่บรรทัด และบทเรียนนี้จะแสดงให้คุณเห็นอย่างชัดเจน
@@ -216,11 +212,6 @@ public class LanguageOcrExample {
 **ทดสอบด้วย:** Aspose.OCR 23.10 for Java  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -257,11 +248,3 @@ System.out.println(ocrResult.getText());
 - [ตัวอย่าง Aspose Ocr Java ดึงข้อความจากรูปภาพด้วย GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [ตรวจจับภาษาภาพด้วย Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [ดึงข้อความจากฟอร์มด้วย Aspose Ocr Java คู่มือฉบับสมบูรณ์](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

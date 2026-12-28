@@ -25,12 +25,6 @@ title: C# के साथ PNG से टेक्स्ट इमेज नि�
 url: /hi/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNGs से टेक्स्ट इमेज निकालें C# में – Aspose OCR के साथ बैच OCR
 
 क्या आपको कभी **टेक्स्ट इमेज निकालने** की ज़रूरत पड़ी है किसी स्कैन किए हुए PNG फ़ोल्डर से, लेकिन “मैं इसे तेज़ कैसे बनाऊँ?” सवाल पर अटक गए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, डेवलपर्स को **मैक्स पैरललिज़्म सेट** करना पड़ता है ताकि दर्जनों पेज सेकंड में प्रोसेस हो सकें, मिनटों की बजाय।  
@@ -218,8 +212,3 @@ class BatchExample
 अगला क्या? PNG लिस्ट को डायनामिक `Directory.GetFiles` लूप से बदलें, विभिन्न थ्रेड काउंट के साथ प्रयोग करें, या आउटपुट को सर्चेबल PDF में फीड करें। वही पैटर्न सैकड़ों पेजेज को न्यूनतम कोड बदलाव के साथ स्केल कर सकता है।
 
 कोई सवाल या कठिन एज़ केस है? नीचे कमेंट करें, और हैप्पी कोडिंग!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

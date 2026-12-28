@@ -23,10 +23,6 @@ title: التعرف على النص من الصورة – دليل OCR خطوة 
 url: /ar/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة – دليل Python OCR كامل
 
 هل احتجت يوماً إلى **التعرف على النص من الصورة** لكن لم تعرف من أين تبدأ؟ ربما لديك نموذج ممسوح ضوئياً، أو إيصال، أو لقطة شاشة وتريد فقط الكلمات داخل صندوق معين. الخبر السار هو أنه ببضع أسطر من Python يمكنك تحميل الصورة للـ OCR، التركيز على منطقة واحدة، واستخراج النص الدقيق الذي تحتاجه—دون الحاجة إلى النسخ اليدوي.
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - الانتقال إلى خدمة OCR سحابية (Google Vision، Azure Computer Vision) عندما تحتاج إلى موثوقية أعلى على نطاق واسع.
 
 جرّبه، عدّل إحداثيات المستطيل لتتناسب مع نماذجك، وشاهد الأتمتة تعمل. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

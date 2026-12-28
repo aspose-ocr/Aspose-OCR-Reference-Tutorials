@@ -22,10 +22,6 @@ title: छवि पर OCR करें – हस्तलिखित छव�
 url: /hi/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें – फुल‑स्टैक हैंडरिटन टेक्स्ट एक्सट्रैक्शन
 
 क्या आपको कभी **perform OCR on image** फ़ाइलों को प्रोसेस करना पड़ा लेकिन यह नहीं पता था कि इंजन गंदे हाथ‑लिखे टेक्स्ट को पढ़ पाएगा या नहीं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स में—जैसे खर्च‑रसीद स्कैनर या नोट‑टेकिंग यूटिलिटीज़—आपको ऐसे फ़ोटो मिलेंगे जिनमें लिखावट है और जिन्हें साधारण टेक्स्ट में बदलना होगा।  
@@ -221,8 +217,3 @@ Meeting notes:
 अब आप **extract text from jpg** फ़ाइलों को बैच में प्रोसेस कर सकते हैं, आउटपुट को नोट‑टेकिंग ऐप में फीड कर सकते हैं, या एक्सेसिबिलिटी के लिए स्पीच सिंथेसिस के साथ जोड़ सकते हैं। संभावनाएँ असीम हैं, और ऊपर दिया गया कोड आपको प्रयोग करने के लिए एक मजबूत आधार देता है।
 
 क्या आपके पास कोई ट्विस्ट है—शायद अलग फ़ाइल फ़ॉर्मेट या कोई मज़ेदार प्री‑प्रोसेसिंग ट्रिक? कमेंट में शेयर करें, और बातचीत जारी रखें। Happy coding, और उन स्क्रिबल्स को डिजिटल गोल्ड में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

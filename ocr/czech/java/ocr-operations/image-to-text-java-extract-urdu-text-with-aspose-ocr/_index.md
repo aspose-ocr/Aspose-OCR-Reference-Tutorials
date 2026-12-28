@@ -22,10 +22,6 @@ title: 'Obrázek na text v Javě: Extrahujte urdský text pomocí Aspose OCR'
 url: /cs/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java: Extrahujte text v urdštině pomocí Aspose OCR
 
 Pokud potřebujete provést **image to text java** konverzi pro dokumenty v urdštině, jste na správném místě. Už jste se někdy zamýšleli, *jak extrahovat text* z obrázku ručně psané poznámky nebo naskenované novinové stránky? Tento průvodce vás provede **java ocr example**, který vytáhne urdské znaky přímo z obrázku pomocí Aspose OCR.
@@ -173,8 +169,3 @@ Všechny tyto nápady staví na **java ocr example**, který jsme právě vytvo�
 Nyní máte solidní **image to text java** workflow, který extrahuje urdské znaky z obrázku pomocí Aspose OCR. Tutoriál pokryl každý krok — od licencování a výběru jazyka po načtení obrázku a výpis výsledku — takže můžete kód vložit do libovolného Java projektu a sledovat, jak funguje.
 
 Dále zkuste experimentovat s většími PDF, různými skripty nebo dokonce integrovat OCR krok do Spring Boot REST endpointu. Stejné principy — **how to extract text**, **load image o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

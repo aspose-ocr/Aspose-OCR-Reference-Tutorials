@@ -32,10 +32,6 @@ title: 使用 Python 对图像进行 OCR – 逐步指南
 url: /zh/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中对图像进行 OCR – 步骤指南
 
 如果您需要在 Python 中**对图像运行 OCR**，本指南将带您完成整个工作流程。您将学习如何**从图像中提取文本**，应用**OCR 文本校正**，以及仅用几行代码**提升 OCR 准确率**。
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [将图像转换为文本：使用 Aspose OCR（Python）提取图像文本](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

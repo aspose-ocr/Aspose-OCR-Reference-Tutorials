@@ -26,10 +26,6 @@ title: Διενέργεια OCR σε εικόνα με Java – Αναγνώρι
 url: /el/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με Java – Αναγνώριση κειμένου από PNG
 
 Έχετε ποτέ χρειαστεί να **perform OCR on image** αρχεία αλλά να λαμβάνετε ακατάστατα αποτελέσματα; Δεν είστε μόνοι—θορυβώδεις σαρώσεις, PNG με χαμηλή αντίθεση και παράξενες γραμματοσειρές μπορούν να μετατρέψουν ένα καθαρό έγγραφο σε μια μπάστα χαρακτήρων.  
@@ -213,8 +209,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 ## Συμπέρασμα
 
 Μόλις περάσαμε από μια πλήρη, ολοκληρωμένη λύση για το πώς να **perform OCR on image** αρχεία χρησιμοποιώντας το Aspose OCR για Java. Ενεργοποιώντας τη ενσωματωμένη σημαία διόρθωσης ορθογραφίας, μπορείτε να **improve
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

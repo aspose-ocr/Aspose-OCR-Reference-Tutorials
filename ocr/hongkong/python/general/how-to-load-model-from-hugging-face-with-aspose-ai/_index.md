@@ -49,10 +49,6 @@ title: 如何使用 Aspose AI 從 Hugging Face 載入模型
 url: /zh-hant/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose AI 從 Hugging Face 載入模型
 
 有沒有想過在使用 Aspose AI 時 **如何從 Hugging Face 載入模型**？你並不是唯一有此疑問的人。在許多專案中，最大的阻礙往往是把遠端模型搬到本機 GPU 上，卻又不想抓狂。  
@@ -254,8 +250,3 @@ Aspose AI 目前支援 GGUF 與 ONNX 格式。其他格式需先轉換或使用�
 - [使用 Aspose OCR 從影像擷取文字 – 步驟教學](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在 Java 中設定 Aspose OCR 授權並驗證](/ocr/english/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

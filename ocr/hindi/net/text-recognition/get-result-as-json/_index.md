@@ -9,10 +9,6 @@ url: /hi/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR इमेज रिकग्निशन में JSON के रूप में परिणाम प्राप्त करें
 
 ## परिचय
@@ -124,10 +120,3 @@ A: हाँ, आप एक लाइसेंस [यहाँ](https://purchas
 **अंतिम अपडेट:** 2026-01-02  
 **परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Pré-carregue os recursos de OCR no Aspose.OCR – Guia completo de confi
 url: /pt/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pré‑carregar Recursos OCR no Aspose.OCR – Guia de Configuração Completo
 
 Já se perguntou como **pré‑carregar recursos OCR** para que sua aplicação reconheça texto instantaneamente, mesmo offline? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando a primeira chamada OCR tenta buscar pacotes de idioma em tempo real, causando latência desnecessária. Neste tutorial, vamos percorrer os passos exatos para **configurar o motor OCR** com Aspose.OCR e também mostrar como **baixar dados OCR** para idiomas adicionais quando necessário.
@@ -278,8 +274,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem a
 - [Como fazer OCR de texto em imagem com idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Como extrair texto de imagem a partir de URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Como realizar extração de texto de imagem a partir de stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

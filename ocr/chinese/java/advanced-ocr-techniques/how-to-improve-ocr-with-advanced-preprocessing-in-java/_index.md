@@ -20,10 +20,6 @@ title: 如何在 Java 中通过高级预处理提升 OCR
 url: /zh/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中通过高级预处理提升 OCR
 
 有没有想过 **how to improve OCR** 的结果在扫描件一团糟时会怎样？也许文档被旋转了，充满了颗粒噪点，或者对比度太低而难以阅读。好消息是，只需几个预处理步骤，就能把模糊的图像转化为干净、机器可读的文本——无需魔法。
@@ -201,8 +197,3 @@ public class PreprocessDemo {
 ![How to improve OCR preprocessing](/images/ocr-preprocess-example.png "how to improve ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

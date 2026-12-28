@@ -43,10 +43,6 @@ title: 從圖片提取表格 – 使用 Python 將圖片轉換為 TSV
 url: /zh-hant/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖片提取表格 – 在 Python 中將圖片轉換為 TSV
 
 有沒有想過如何在不抓狂的情況下從圖片中提取表格？在本教學中，我們將使用 `aocr` 套件一步步說明 **如何提取表格** 資料，然後將其轉換為整齊的 TSV 檔案。沒有魔法，只需要幾行 Python 程式碼加上一點 AI 後處理。
@@ -194,8 +190,6 @@ Banana	5	0.30	1.50
 
 以下是完整、可直接執行的腳本，整合了上述所有步驟。將其儲存為 `extract_table.py`，然後執行 `python extract_table.py`。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -203,8 +197,3 @@ Banana	5	0.30	1.50
 - [使用 Aspose OCR 從影像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose.OCR for .NET 從影像提取表格](/ocr/english/net/text-recognition/recognize-table/)
 - [如何透過在 OCR 中預備矩形來提取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

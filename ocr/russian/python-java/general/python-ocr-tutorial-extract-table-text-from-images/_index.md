@@ -23,10 +23,6 @@ title: 'Учебник по OCR в Python: извлечение текста т�
 url: /ru/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial: Извлечение текста таблицы из изображений
 
 Когда‑нибудь вам нужен был **python ocr tutorial**, который действительно показывает, как извлечь таблицу из отсканированной формы? Вы не одиноки. Большинство руководств останавливаются на общем извлечении текста, оставляя вас гадать, как изолировать аккуратную сетку данных, которая вам нужна.  
@@ -231,8 +227,3 @@ Each of these extensions builds on the core concepts covered in this **python oc
 ---
 
 *Happy coding! If you hit any snags, drop a comment below—I'll be glad to help you fine‑tune the extraction.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Конвертация TIFF в текст на C# – Полное ру�
 url: /ru/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация TIFF в текст на C# – Полное руководство по пакетному OCR
 
 Когда‑нибудь вам нужно было **конвертировать TIFF в текст**, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с пакетным OCR при работе со сканированными документами. В этом руководстве мы пройдем практическое решение, которое **извлекает текст из TIFF** файлов с помощью Aspose.OCR, и сделаем это параллельно, чтобы большие папки обрабатывались за секунды.
@@ -196,8 +192,3 @@ Aspose.OCR поддерживает десятки языков. Если вы �
 - [Извлечение текста из изображений с помощью OCR‑операции в папках](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

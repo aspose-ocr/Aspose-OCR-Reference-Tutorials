@@ -63,10 +63,6 @@ title: OCR'yi Nasıl Geliştirirsiniz – Java'da Aspose ile OCR için Görünt�
 url: /tr/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü OCR için Ön İşleme – Tam Java Rehberi
 
 Hiç **görüntüyü OCR için ön işleme** yapmanız gerekti ama hangi ayarların gerçekten fark yarattığından emin olmadınız mı? Yalnız değilsiniz. Çoğu geliştirici bir görüntüyü OCR motoruna atar ve sihrin gerçekleşmesini umar, ancak bozuk bir çıktı alır. Bu öğreticide, Aspose OCR for Java kullanarak **görüntü kontrastını artıran**, **kontrast seviyesini** ayarlayan ve sonunda **görüntüden metin tanıyan** pratik, uçtan uca bir örnek üzerinden ilerleyeceğiz.
@@ -252,10 +248,3 @@ Kodu çalıştırın, **kontrast seviyesini** ayarlayın ve doğruluğun nasıl 
 - [Aspose Ocr Java Rehberi ile Görüntüden Metin Çıkarma](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose Ocr Gpu Java Kullanarak Metin Görüntüsü Tanıma](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Ocr Engine Java Oluşturma – Büyük Görüntülerden Metin Tanıma](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

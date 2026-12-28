@@ -52,10 +52,6 @@ title: Java에서 OCR 텍스트 읽기 – 병렬 이미지 처리 완전 가이
 url: /ko/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 텍스트 읽기 – 병렬 이미지 처리 완전 가이드
 
 사진이 가득한 폴더에서 **OCR 텍스트를 읽어야** 했지만, 처리 속도가 영원히 느릴 것만 같았던 적이 있나요? Java가 한 번에 수십 장의 사진을 처리할 수 있을지 궁금해한 사람은 당신만이 아닙니다. 좋은 소식은? Aspose OCR을 사용하면 **이미지에서 텍스트를 추출**하고, **이미지를 텍스트로 변환**하며, 몇 줄의 코드만으로 **병렬 OCR 처리**를 시작할 수 있다는 것입니다.  
@@ -311,8 +307,3 @@ public class BatchOcrDemo {
 - [이미지에서 텍스트 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

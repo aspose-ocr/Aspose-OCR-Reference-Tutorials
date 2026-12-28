@@ -20,10 +20,6 @@ title: Pythonで画像をOCRする方法 – 手書きメモをテキストに�
 url: /ja/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで画像をOCRする方法 – 手書きメモをテキストに変換
 
 乱雑な手書き文字が含まれる **how to OCR image** ファイルについて考えたことはありますか？ あなただけではありません。スキャンしたメモを編集可能なテキストに変換する必要があるとき、多くの開発者が壁にぶつかります。特にメモがタイプされたものではなく、走り書きの場合はなおさらです。良いニュースは、数行のPythonコードで画像ファイルからテキストを抽出し、メモをテキストに変換し、手書き文字用にエンジンを微調整することもできるということです。
@@ -282,8 +278,3 @@ print(result.text)
 ## 結論
 
 Python における **how to OCR image** の核心的な質問に答え、**extract text from image** の方法を示し、簡潔な **python OCR example** を用いた **convert note to text** の実用的な手段を提示しました。エンジンを切り替えることで
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

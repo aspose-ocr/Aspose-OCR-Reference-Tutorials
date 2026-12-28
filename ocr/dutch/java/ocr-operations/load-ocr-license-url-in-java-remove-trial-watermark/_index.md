@@ -53,10 +53,6 @@ title: Laad OCR-licentie-URL in Java – Verwijder proefwatermerk
 url: /nl/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laad OCR‑licentie‑URL in Java – Verwijder proefwatermerk
 
 Heb je ooit de **OCR‑licentie‑URL** moeten **laden** in een Java‑project, maar bleef je dat vervelende proefwatermerk op elke output zien? Je bent niet de enige. In veel enterprise‑scenario's ziet het watermerk er niet alleen onprofessioneel uit – het kan zelfs downstream‑workflows verstoren.
@@ -224,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je licentie instelt en Aspose.OCR‑licentie verifieert in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Hoe je tekst uit een afbeelding via URL extraheert met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Bereken schuine hoek met Aspose OCR Java – Volledige gids](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

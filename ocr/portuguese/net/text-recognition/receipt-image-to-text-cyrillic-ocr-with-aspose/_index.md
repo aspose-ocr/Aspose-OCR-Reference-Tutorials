@@ -25,10 +25,6 @@ title: imagem de recibo para texto – OCR cirílico com Aspose
 url: /pt/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # imagem de recibo para texto – OCR Cirílico com Aspose
 
 Já precisou transformar uma **imagem de recibo em texto** mas os caracteres são todos cirílicos? Você não é o único a ficar coçando a cabeça com isso. Em muitos aplicativos de varejo ou contabilidade, os recibos vêm em scripts russo, búlgaro ou sérvio, e você ainda quer uma string limpa e pesquisável.  
@@ -216,8 +212,3 @@ Execute o programa (`dotnet run` a partir da pasta do projeto) e você obterá u
 Agora você tem uma solução sólida, de ponta a ponta, para transformar uma **imagem de recibo em texto** — especificamente para scripts cirílicos — usando Aspose OCR. Cobriramos como **criar OCR engine**, **carregar a imagem para OCR**, **extrair texto cirílico**, e **reconhecer caracteres cirílicos** em apenas algumas linhas de C#.  
 
 Próximos passos? Tente processar uma pasta de recibos, experimente o `ImagePreprocessor` para melhorar a precisão, ou combine a saída do OCR com um banco de dados para contabilidade automatizada. Se precisar lidar com outros alfabetos, troque `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: C#'ta Aspose OCR Sürümünü Edinin – Tam Rehber
 url: /tr/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Sürümünü C#'ta Alın – Tam Kılavuz
 
 Hiç .NET projeniz içinde **Aspose OCR sürümünü** nasıl alacağınızı merak ettiniz mi? Belki bir uyumsuzluğu gideriyorsunuzdur ya da üretimde çalışan kütüphanenin tam sürümünü kaydetmek istiyorsunuzdur. Nedeni ne olursa olsun, doğru yere geldiniz.
@@ -285,8 +281,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.OCR for .NET ile OCR Sonuçlarını Nasıl Alırsınız](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle C#’ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET’te Liste Kullanarak Toplu OCR Görüntü İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

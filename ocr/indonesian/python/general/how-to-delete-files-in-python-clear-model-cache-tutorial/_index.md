@@ -24,10 +24,6 @@ title: cara menghapus file di Python – tutorial menghapus cache model
 url: /id/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menghapus file di Python – tutorial membersihkan cache model
 
 Pernah bertanya-tanya **how to delete files** yang tidak lagi Anda perlukan, terutama ketika mereka memenuhi direktori cache model? Anda tidak sendirian; banyak pengembang mengalami masalah ini saat bereksperimen dengan model bahasa besar dan berakhir dengan tumpukan file *.gguf*.
@@ -203,8 +199,3 @@ Kami telah membahas **how to delete files** di Python dengan fokus pada pembersi
 Langkah selanjutnya? Coba sesuaikan skrip untuk ekstensi lain (mis., `.bin` atau `.ckpt`) atau integrasikan ke dalam rutinitas pembersihan yang lebih besar yang dijalankan setelah setiap unduhan model. Anda juga dapat mengeksplorasi `pathlib` untuk nuansa yang lebih berorientasi objek, atau menjadwalkan skrip dengan `cron`/`Task Scheduler` agar ruang kerja Anda tetap rapi secara otomatis.
 
 Ada pertanyaan tentang kasus tepi, atau ingin melihat cara kerja ini di Windows vs. Linux? Tinggalkan komentar di bawah, dan selamat membersihkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Como Detectar o Idioma a partir de Imagens com OCR – Guia Completo em P
 url: /pt/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Detectar Idioma em Imagens com OCR – Guia Completo em Python
 
 Já se perguntou **como detectar idioma** em uma foto sem abri‑la manualmente? Você não está sozinho. Em muitos projetos—pense em scanners de recibos, arquivos de documentos multilíngues ou um simples app foto‑para‑texto—você precisa saber a *qual* idioma o texto pertence antes de processá‑lo.  
@@ -293,8 +289,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair texto de imagem em C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Como Usar AspOCR: Filtros de Pré‑Processamento de Imagem OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

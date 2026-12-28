@@ -22,10 +22,6 @@ title: Skapa sökbar PDF från TIF – Konvertera bild till PDF, lägg till PDF�
 url: /sv/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från TIF – Fullständig C#‑genomgång
 
 Har du någonsin behövt **skapa sökbar PDF** från en skannad faktura men varit osäker på hur du behåller texten sökbar och filmetadata organiserade? Du är inte ensam. I många automatiseringsprojekt måste PDF‑filen både vara maskinläsbar och korrekt märkt med information som titel, författare och förtroendegränser.  
@@ -191,8 +187,3 @@ Kör programmet (`dotnet run` eller tryck **F5** i Visual Studio) så ser du bek
 Alla dessa tillägg bygger på det grundmönster vi just gått igenom: **skapa sökbar PDF**, **konvertera bild till PDF** och **lägga till PDF‑metadata**.
 
 *Lycka till med kodandet! Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.OCR‑dokumentationen för de senaste API‑uppdateringarna.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

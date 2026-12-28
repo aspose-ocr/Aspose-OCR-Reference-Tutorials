@@ -32,10 +32,6 @@ title: OCR-bounding box in Java – Tekst uit afbeelding halen
 url: /nl/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-boundingbox in Java – Tekst extraheren uit afbeelding
 
 Heb je je ooit afgevraagd hoe je de **ocr bounding box** voor elk stuk tekst in een Java‑afbeelding kunt krijgen? In deze tutorial laten we je zien hoe je **extract text from image** bestanden kunt **read text from image**, en zelfs de **ocr confidence score** kunt zien terwijl je **recognize text from jpg** bestanden. Het korte antwoord? Een paar regels code met een moderne OCR‑bibliotheek, plus een beetje uitleg over waarom elke aanroep belangrijk is.
@@ -185,7 +181,6 @@ public class OcrBoundingBoxDemo {
         File imageFile = new File("YOUR_DIRECTORY
 ```
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -193,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Tekstafbeeldingen extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
 - [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

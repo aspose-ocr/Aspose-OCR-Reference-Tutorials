@@ -24,10 +24,6 @@ title: Hur man aktiverar OCR i Java med Aspose – Komplett steg‑för‑steg�
 url: /sv/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar OCR i Java – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man aktiverar OCR** i din Java‑app utan att spendera dagar på att gräva i API‑dokumentationen? Du är inte ensam. De flesta utvecklare stöter på problem när de behöver **identifiera text från bild**‑filer—särskilt stora PNG‑filer—och samtidigt hålla prestandan acceptabel.  
@@ -228,8 +224,3 @@ Redo för nästa steg? Prova att bearbeta en hel mapp med PNG‑filer, experimen
 Har du frågor eller stöter på problem? Lämna en kommentar så felsöker vi tillsammans. Lycka till med kodandet!  
 
 ![illustration för hur man aktiverar OCR](https://example.com/placeholder-image.png "hur man aktiverar OCR i Java med Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

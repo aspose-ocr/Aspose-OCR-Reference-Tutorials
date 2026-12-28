@@ -25,10 +25,6 @@ title: Durchsuchbares PDF aus Bildern in C# erzeugen – Schritt‑für‑Schrit
 url: /de/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF aus Bildern in C# generieren – Vollständiges Tutorial
 
 Haben Sie jemals **durchsuchbares PDF** aus einem gescannten Bild erzeugen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – die meisten Entwickler stoßen an diese Hürde, wenn sie das erste Mal mit OCR arbeiten. Die gute Nachricht? Mit Aspose OCR können Sie **Text aus Bild extrahieren**, **reinen Text ausgeben** und **Bild in PDF konvertieren** in nur wenigen Zeilen C#.
@@ -217,8 +213,3 @@ Feel free to experiment with different image resolutions, color modes, and OCR s
 ---
 
 **Happy coding!** If you run into any quirks, drop a comment below or check the Aspose OCR documentation for deeper dives. Your next project—whether it’s invoicing, archiving, or building a searchable knowledge base—just got a lot easier.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

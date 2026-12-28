@@ -73,10 +73,6 @@ title: Предобработка изображения для OCR в C# – �
 url: /ru/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображения для OCR в C# – Полное руководство по программированию
 
 Когда‑то задавались вопросом, как **предобработать изображение для OCR**, если исходная картинка имеет низкий контраст или шум? Вы не одиноки. Во многих реальных проектах — будь то сканированные счета, размытые чеки или старые документы — исходное изображение просто недостаточно хорошее для надёжного извлечения текста.
@@ -342,8 +338,3 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

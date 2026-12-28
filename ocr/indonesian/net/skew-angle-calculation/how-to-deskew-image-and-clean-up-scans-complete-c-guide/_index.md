@@ -25,10 +25,6 @@ title: Cara Mengoreksi Kemiringan Gambar dan Membersihkan Hasil Pindai – Pandu
 url: /id/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Tutorial OCR C# Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** yang tampak seperti diambil dari pemindai yang goyah? Anda tidak sendirian. Sebagian besar pengembang mengalami masalah ini ketika file TIFF sumber sedikit miring, dan hasil OCR menjadi berantakan. Kabar baiknya? Dengan beberapa baris C# Anda dapat meluruskan gambar, menghilangkan latar belakang berbutir, dan mengambil teks bersih yang dapat dicari langsung dari file.
@@ -205,8 +201,3 @@ Kami telah membahas **cara mengoreksi kemiringan gambar**, **cara mengurangi noi
 Siap untuk langkah selanjutnya? Coba ganti `AutoDeskewFilter` dengan `AutoRotateFilter` jika dokumen Anda terbalik, atau bereksperimen dengan `ContrastEnhancementFilter` untuk cetakan yang pudar. Pola yang sama—engine → filter → load → recognize—berlaku untuk semua skenario Aspose OCR, sehingga Anda dapat menggunakan kembali kerangka ini untuk PDF, PNG, atau bahkan foto kamera.
 
 Selamat coding, semoga OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR ile Görüntüyü Metne Dönüştür – C# Rehberi
 url: /tr/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile görüntüyü metne dönüştürme – C# rehberi
 
 C# uygulamasında **görüntüyü metne dönüştürmek** ister misiniz? Görüntüyü metne dönüştürmek yaygın bir görevdir, özellikle Latin dışı betikler içeren **resim dosyalarından metin çıkarma** ihtiyacınız olduğunda. Bu öğreticide, **Arapça metin çıkarma**, **OCR için görüntü yükleme** ve Aspose.OCR kütüphanesini kullanarak **Arapça karakterleri tanıma** için gereken adımları gösteren tam, çalıştırmaya hazır bir örnek üzerinden ilerleyeceğiz.
@@ -227,8 +223,3 @@ Bu bilgiyle, OCR'ı artık herhangi bir .NET projesine entegre edebilirsiniz—i
 - `ocrResult.Confidence` özelliğini kullanarak düşük güvenli satırları kalıcı hale getirmeden önce filtreleyin.
 
 Kenar durumları veya performans ayarlamalarıyla ilgili sorularınız mı var? Yorum bırakın ya da tartışma başlığında sorun. Kodlamanız keyifli olsun ve görüntüleriniz her zaman temiz, aranabilir metinler üretsin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

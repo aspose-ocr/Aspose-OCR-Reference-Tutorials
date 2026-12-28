@@ -30,10 +30,6 @@ title: تمكين طبقات GPU في Aspose AI OCR – دليل البرمجة 
 url: /ar/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين طبقات GPU في Aspose AI OCR – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **تمكن من تفعيل طبقات GPU** عند تشغيل OCR المدعوم بـ Aspose AI؟ باختصار، يمكنك نقل أول few طبقات المحول إلى بطاقة الرسومات، مما يقلل غالبًا من زمن الاستدلال إلى النصف. يشرح هذا الدليل العملية بالكامل—من سحب النموذج **download model HuggingFace**، إلى **configure LLM model**، وأخيرًا إلى **improve OCR accuracy** باستخدام معالج تصحيح إملائي بسيط بعد المعالجة.
@@ -241,8 +237,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [تحسين دقة OCR باستخدام التدقيق الإملائي في الصور](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

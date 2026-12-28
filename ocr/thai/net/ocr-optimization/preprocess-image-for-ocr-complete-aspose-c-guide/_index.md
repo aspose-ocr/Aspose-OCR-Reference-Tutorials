@@ -44,10 +44,6 @@ title: การเตรียมภาพสำหรับ OCR – คู่�
 url: /th/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพสำหรับ OCR – คู่มือ Aspose C# ฉบับสมบูรณ์
 
 เคยสงสัยว่าจะแก้ไขภาพสำหรับ OCR อย่างไรให้ข้อความออกมาสะอาดทุกครั้ง? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องต่อสู้กับสแกนที่มีเสียงรบกวน, JPEG ที่คอนทราสต์ต่ำ, และแสงที่ไม่คงที่อย่างต่อเนื่อง. ข่าวดีคือ? ด้วยการปรับแต่งเล็กน้อยคุณสามารถ **ปรับปรุงความแม่นยำของ OCR** อย่างมาก และ Aspose ทำให้เป็นเรื่องง่าย.
@@ -224,8 +220,3 @@ class Program
 - [การเตรียมภาพ OCR ด้วยฟิลเตอร์ Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

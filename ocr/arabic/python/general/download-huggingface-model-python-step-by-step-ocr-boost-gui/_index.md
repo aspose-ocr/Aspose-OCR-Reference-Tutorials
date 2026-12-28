@@ -23,10 +23,6 @@ title: تحميل نموذج HuggingFace بايثون – دليل خطوة بخ
 url: /ar/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل نموذج HuggingFace بايثون – دليل تحسين OCR الكامل
 
 هل حاولت **تحميل نموذج HuggingFace بايثون** وشعرت ببعض الضياع؟ لست وحدك. في العديد من المشاريع، تكون العقبة الأكبر هي الحصول على نموذج جيد على جهازك ثم جعل نتائج OCR مفيدة فعلاً.  
@@ -182,8 +178,3 @@ for filename in os.listdir(image_folder):
 ما الخطوة التالية؟ جرّب استبدال نموذج HuggingFace بنموذج آخر، جرب حزم لغات مختلفة، أو أدخل النص المنقح في خط أنابيب NLP لاحق (مثل استخراج الكيانات لعناصر الفاتورة). السماء هي الحد، والأساس الذي بنيته الآن صلب.
 
 هل لديك أسئلة أو صورة معقدة لا يزال OCR يخطئ فيها؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

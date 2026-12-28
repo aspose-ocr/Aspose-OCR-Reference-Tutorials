@@ -25,10 +25,6 @@ title: Jak wykonywać OCR wsadowo w C# – Kompletny przewodnik po masowym wyodr
 url: /pl/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonywać OCR wsadowo – Pełny samouczek C#
 
 Zastanawiałeś się kiedyś **jak wykonywać OCR wsadowo** na całym folderze zdjęć bez pisania osobnej procedury dla każdego pliku? Nie jesteś jedyny. W wielu rzeczywistych projektach — pomyśl o przetwarzaniu faktur, archiwizacji zeskanowanych książek lub masowym digitalizowaniu paragonów — programiści potrzebują szybkiego, niezawodnego sposobu na wyodrębnienie tekstu z dziesiątek, a nawet tysięcy obrazów.  
@@ -309,8 +305,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Podsumowanie
 
 Masz teraz **kompletne, gotowe do produkcji rozwiązanie, jak wykonywać OCR wsadowo** przy użyciu C#. Samouczek obejmował wszystko od instalacji Aspose.OCR, inicjalizacji silnika, przetwarzania całego folderu, po eksport podsumowania CSV
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

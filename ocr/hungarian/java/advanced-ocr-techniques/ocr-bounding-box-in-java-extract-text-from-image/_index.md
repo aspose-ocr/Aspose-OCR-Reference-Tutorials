@@ -32,10 +32,6 @@ title: OCR körülhatároló doboz Java-ban – Szöveg kinyerése a képből
 url: /hu/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bounding Box in Java – Extract Text from Image
 
 Valaha is elgondolkodtál, hogyan lehet megkapni az **ocr bounding box**-ot minden egyes szövegrészlethez egy Java‑os képen? Ebben az útmutatóban megmutatjuk, hogyan **extract text from image** fájlokból, hogyan **read text from image**, és még az **ocr confidence score**‑t is megtekintheted, miközben **recognize text from jpg** fájlokból dolgozol. A rövid válasz? Néhány sor kód egy modern OCR könyvtárral, valamint egy kis magyarázat arról, hogy miért fontos minden hívás.
@@ -185,17 +181,10 @@ public class OcrBoundingBoxDemo {
         File imageFile = new File("YOUR_DIRECTORY
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: Εξαγωγή κειμένου από TIFF – Πλήρης οδηγός
 url: /el/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από TIFF – Πλήρης Οδηγός Python
 
 Χρειάζεστε **εξαγωγή κειμένου από TIFF** εικόνες στο Python project σας; Αυτός ο οδηγός σας δείχνει πώς να **μετατρέψετε TIFF σε κείμενο** χρησιμοποιώντας τη βιβλιοθήκη Aspose OCR, και το κάνει με τρόπο που μπορεί να ακολουθήσει ακόμη και ένας αρχάριος.
@@ -241,8 +237,3 @@ python extract_tiff_text.py /path/to/your/input.tif
 ![Διάγραμμα που δείχνει τη ροή OCR από αρχείο TIFF σε εξαγόμενο κείμενο](https://example.com/placeholder-image.png "Εξαγωγή κειμένου από TIFF χρησιμοποιώντας Python")
 
 *Κείμενο alt εικόνας: Εξαγωγή κειμένου από TIFF χρησιμοποιώντας Python*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

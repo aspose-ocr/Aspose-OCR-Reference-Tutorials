@@ -22,10 +22,6 @@ title: Convert Images to Text with Aspose OCR – Complete Batch OCR Guide for C
 url: /net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Images to Text with Aspose OCR – Complete Batch OCR Guide for C# Developers
 
 Ever needed to **convert images to text** but felt stuck at the “how do I process a whole folder?” question? You’re not alone. In many real‑world projects—think invoice digitization, receipt archiving, or even scanning handwritten notes—developers must **extract text from images** en masse, not one file at a time.  
@@ -206,8 +202,3 @@ We’ve covered everything you need to **convert images to text** using Aspose�
 Next steps? Try chaining the generated `.txt` files into a full‑text search engine like **Lucene.NET**, or feed them into a machine‑learning pipeline for sentiment analysis. You could also explore **save OCR as text** in other formats (CSV, JSON) to better fit downstream data models.
 
 Happy coding, and may your images always turn into clean, searchable text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

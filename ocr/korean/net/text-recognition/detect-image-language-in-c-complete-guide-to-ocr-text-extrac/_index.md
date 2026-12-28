@@ -22,10 +22,6 @@ title: C#에서 이미지 언어 감지 – OCR 및 텍스트 추출 완전 가�
 url: /ko/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 언어 감지 – OCR 및 텍스트 추출 완전 가이드
 
 텍스트를 추출하기 전에 이미지 언어를 감지해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 앱에서는 영수증 스캐너나 다국어 표지판 리더와 같이 먼저 사진에 어떤 언어가 포함되어 있는지 알아야 안전하게 문자를 추출할 수 있습니다.
@@ -239,8 +235,3 @@ All done! You've successfully detected image language and extracted text.
 다음 단계로 `Language.Ukrainian`을 다른 지원 언어로 교체하거나 OCR 출력을 번역 API에 전달해 보세요. PDF나 스캔 문서를 처리하고 싶나요? 동일한 패턴을 적용하면 됩니다—PDF 페이지에서 추출한 비트맵을 전달하기만 하면 됩니다.
 
 실험해 보고, 결과를 공유하거나 댓글로 질문을 남겨 주세요. 즐거운 코딩 되시고, OCR 프로젝트가 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

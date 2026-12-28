@@ -27,10 +27,6 @@ title: طباعة منسقة لملف JSON في بايثون – دليل كام
 url: /ar/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pretty Print JSON Python – دليل كامل للتنسيق والتحويل
 
 هل احتجت يومًا إلى **pretty print JSON Python** وتساءلت لماذا يكون الإخراج دائمًا في سطر واحد غير قابل للقراءة؟ لست وحدك. في العديد من المشاريع تكون سلسلة JSON الخام فوضى متشابكة، مما يجعل عملية تصحيح الأخطاء تشبه البحث عن إبرة في كومة قش.  
@@ -302,8 +298,3 @@ python pretty_json_demo.py
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
 - [كيفية استخدام Aspose OCR للحصول على نتائج JSON في التعرف على الصور](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [كيفية استخدام Aspose OCR لنتائج JSON في التعرف على الصور](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

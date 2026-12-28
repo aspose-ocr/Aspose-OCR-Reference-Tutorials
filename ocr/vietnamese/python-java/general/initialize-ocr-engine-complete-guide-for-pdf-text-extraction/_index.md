@@ -46,10 +46,6 @@ title: Khởi tạo Engine OCR – Hướng dẫn toàn diện để trích xu�
 url: /vi/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khởi tạo Engine OCR – Hướng dẫn đầy đủ để trích xuất văn bản PDF
 
 Bạn đã bao giờ cần **khởi tạo engine OCR** cho một loạt hoá đơn tiếng Việt nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, rào cản đầu tiên là làm cho thư viện OCR giao tiếp với các file PDF của bạn, đặc biệt khi bạn phải điều chỉnh ngôn ngữ, tiền xử lý hoặc từ điển tùy chỉnh.
@@ -289,8 +285,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
 - [Nhận dạng hình ảnh văn bản với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

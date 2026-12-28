@@ -39,10 +39,6 @@ url: /id/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF di .NET dengan Aspose.OCR (cara ocr pdf)
 
 ## Pendahuluan
@@ -176,14 +172,8 @@ A: Anda dapat membuat PDF yang dapat dicari baru dengan menimpa teks OCR di atas
 **Diuji Dengan:** Aspose.OCR 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cara mengekstrak tabel dari gambar menggunakan Aspose.OCR untuk .NET](/ocr/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

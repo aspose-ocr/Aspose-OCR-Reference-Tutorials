@@ -52,10 +52,6 @@ title: 如何在 Python 中執行 OCR – 完整的 Aspose OCR 與 AI 指南
 url: /zh-hant/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中執行 OCR – 完整的 Aspose OCR 與 AI 指南
 
 有沒有想過 **如何在 Python 中執行 OCR**，卻不想與低階的影像技巧糾纏？你並不孤單。在本教學中，我們將逐步說明如何載入影像以進行 OCR、執行純文字擷取，然後使用 Aspose 的 AI 後處理器來潤飾輸出。完成後，你將擁有一個即用的腳本，能將雜訊掃描檔轉換為乾淨、可搜尋的文字——不需要額外的服務。
@@ -283,8 +279,3 @@ for filename in os.listdir("invoices"):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

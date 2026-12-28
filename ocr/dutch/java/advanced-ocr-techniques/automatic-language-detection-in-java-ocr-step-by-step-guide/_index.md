@@ -65,10 +65,6 @@ title: Voeg java ocr maven dependency toe voor automatische detectie
 url: /nl/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg java ocr maven‑dependency toe voor automatische detectie
 
 Automatische taaldetectie is een echte game‑changer wanneer je tekst uit afbeeldingen moet halen die meer dan één schrift bevatten — denk aan kassabonnen die Engels en Russisch combineren, of social‑media memes die Latijnse en Cyrillische tekens mengen. In Java kan Aspose OCR for Java automatisch de taal of talen in een afbeelding herkennen, zodat je nooit zelf een taalinvoer hoeft te hard‑coderen. Deze tutorial toont een **java ocr example** die laat zien hoe je de **java ocr maven dependency** toevoegt, **automatische taaldetectie** inschakelt, een gemengde‑taal PNG verwerkt, en de geëxtraheerde tekst naar de console print. Aan het einde kun je **png naar tekst converteren** in slechts een paar regels code.
@@ -264,11 +260,6 @@ Als je detectie‑problemen ondervindt, controleer dan of de afbeelding duidelij
 **Tested With:** Aspose OCR for Java 24.12  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -282,11 +273,3 @@ Als je detectie‑problemen ondervindt, controleer dan of de afbeelding duidelij
 - [Detecteer taal in afbeelding met Aspose Ocr Java tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Tekst extraheren uit afbeelding in Java compleet Ocr voorbeeld](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Batch afbeelding Ocr in Java tekst extraheren uit PNG‑bestanden snel](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

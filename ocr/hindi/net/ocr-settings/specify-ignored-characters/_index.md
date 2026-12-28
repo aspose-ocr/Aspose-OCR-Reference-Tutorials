@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR छवि पहचान में उपेक्षित वर्ण निर्दिष्ट करें
 
 ## परिचय
@@ -106,9 +102,3 @@ A4: Aspose.OCR भाषाओं की एक विस्तृत श्र�
 ### Q5: क्या मैं Aspose.OCR के लिए अस्थायी लाइसेंस खरीद सकता हूँ?
 
  A5: हाँ, यदि आपको अस्थायी लाइसेंस की आवश्यकता है, तो आप इसे प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/) अल्पकालिक उपयोग के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

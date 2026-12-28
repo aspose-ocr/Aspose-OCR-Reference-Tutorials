@@ -51,10 +51,6 @@ title: AsposeAI 모델 구성 만들기 – 단계별 가이드
 url: /ko/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI 모델 구성 만들기 – 전체 워크스루
 
 끝없는 문서를 뒤져보지 않고도 **AsposeAI 모델 구성**을 만드는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 OCR 프로젝트에서 모델 파일이 없거나 직접 복사해야 하는 경우가 많아 곧 번거로운 문제가 됩니다.  
@@ -295,8 +291,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

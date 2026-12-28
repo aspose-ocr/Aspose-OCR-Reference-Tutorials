@@ -36,10 +36,6 @@ title: Alle Ressourcen und Sprachpakete in C# herunterladen – vollständige An
 url: /de/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Ressourcen und Sprachpakete in C# herunterladen – vollständige Anleitung
 
 Wenn Sie **alle Ressourcen** für eine Bibliothek, die mit Sprachdaten arbeitet, herunterladen müssen, zeigt Ihnen diese Anleitung genau, wie Sie das in C# erledigen. Egal, ob Sie ein **Sprachpaket** für OCR herunterladen, **automatisches Herunterladen von Ressourcen** einrichten oder bestimmte Dateien abrufen möchten – die nachfolgenden Schritte decken jedes Szenario ab.
@@ -267,14 +263,8 @@ Das Programm demonstriert **download all resources**, **how to bulk
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: OCR használata Java-ban – Teljes lépésről lépésre útmutató
 url: /hu/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t Java-ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **how to use OCR**-re egy remegő képernyőképen, és elgondolkodtál, miért néz ki a kimenet úgy, mint egy kusza szöveg? Nem vagy egyedül. Sok valós alkalmazásban—számlák beolvasása, űrlapok digitalizálása vagy szöveg kinyerése mémekből—megbízható eredmény eléréséhez néhány egyszerű beállításra van szükség.
@@ -199,8 +195,3 @@ Készen állsz a következő lépésre? Próbáld ki a ROI téglalap cseréjét,
 További kérdéseid vannak az OCR-rel, a kép előfeldolgozással vagy a Java integrációval kapcsolatban? Hagyj egy megjegyzést, és jó kódolást! 
 
 ![Hogyan használjunk OCR-t példa](/images/ocr-demo.png "hogyan használjunk OCR – Java példa az előfeldolgozás és az eredmény bemutatásával")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 OCR 수행 방법 – 전처리를 포함한 완전 가이드
 url: /ko/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 전처리를 포함한 완전 가이드
 
 흐릿하고 기울어진 스캔에서 **OCR 수행 방법**을 고민해 본 적 있나요? 설정을 조정하는 데 시간을 들이지 않고도요. 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 소스 이미지가 잡음이 많거나, 기울어져 있거나, 단순히 대비가 낮은 경우가 많으며, 이를 바로 OCR 엔진에 넣으면 보통 쓰레기 같은 결과가 나옵니다.  
@@ -216,8 +212,3 @@ A: 페이지당 하나씩 처리하고 각 OCR 호출 후 비트맵(`bitmap.Disp
 다음 도전에 준비되셨나요? 다양한 필터 레벨을 실험해 보고, 이진화 단계를 추가하거나 다국어 영수증을 처리하기 위해 언어 감지를 통합해 보세요. 동일한 패턴이 신분증, 여권, 손글씨 메모에도 적용됩니다—발견한 시각적 특성에 맞는 필터만 교체하면 됩니다.
 
 이 가이드가 도움이 되었다면 GitHub에 별을 달고, 팀원과 공유하거나 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, OCR이 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

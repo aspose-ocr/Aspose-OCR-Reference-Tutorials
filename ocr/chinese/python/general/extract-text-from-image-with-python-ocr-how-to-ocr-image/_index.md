@@ -53,10 +53,6 @@ title: 使用 Python OCR 从图像提取文本 – 如何对图像进行 OCR
 url: /zh/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 从图像提取文本 – 如何进行 OCR
 
 是否曾经需要**从图像中提取文本**，但不确定哪个库能够处理诸如 “Ł”、 “Ž” 或 “ß” 之类的特殊符号？你并不孤单。在许多真实项目中——比如扫描收据、多语言标识或历史文档——**识别特殊字符**的能力可能决定数据集是可用还是无路可走。
@@ -290,8 +286,3 @@ A: 完全可以。将 `main` 函数包装在 `Path(folder).glob("*.png")` 循环
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 通过语言选择在 C# 中提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose.OCR for .NET 优化图像文本提取](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

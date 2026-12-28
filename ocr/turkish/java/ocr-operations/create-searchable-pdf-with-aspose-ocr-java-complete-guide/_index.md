@@ -56,10 +56,6 @@ title: Aspose OCR Java ile Aranabilir PDF Oluşturma – Tam Kılavuz
 url: /tr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java ile Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Hiç taranmış bir makbuzdan **searchable PDF** oluşturmanız gerekti, ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Statik bir görüntüyü, içinde gerçekten arama yapabileceğiniz bir PDF'ye dönüştürmek, faturalar, sözleşmeler veya herhangi bir kağıt‑temelli iş akışıyla uğraşan herkes için oyunu değiştiren bir beceridir.
@@ -241,8 +237,3 @@ Buradan **convert scanned image PDF** toplu işlemlerini yapabilir, dil ayarlar�
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

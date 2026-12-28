@@ -60,10 +60,6 @@ title: Thực hiện OCR trên hình ảnh với Aspose – Hướng dẫn C# đ
 url: /vi/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên Hình ảnh với Aspose – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **perform OCR on image** trên các tệp hình ảnh nhưng kết quả mờ nhạt, thiếu ký tự, hoặc hoàn toàn sai? Bạn không phải là người duy nhất—việc quét biên lai, hoá đơn, hoặc ghi chú viết tay thường trở thành một trò đoán. Trong hướng dẫn này, chúng tôi sẽ trình bày cách thực tế để **load image for OCR**, làm sạch nó, và cuối cùng **extract text from receipt** với việc **improve OCR accuracy** đáng chú ý. 
@@ -279,8 +275,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)  
 - [Cách sử dụng AspOCR: Bộ lọc OCR tiền xử lý hình ảnh cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)  
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR &
 url: /th/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR & AI – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่า **ดึงข้อความจากรูปภาพ** ได้อย่างไรโดยไม่ต้องจ่ายค่าใช้จ่ายสูงกับบริการคลาวด์? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อผลลัพธ์ OCR ดิบดูเหมือนเป็นกองอักขระสับสน โดยเฉพาะกับสแกนที่มีสัญญาณรบกวน  
@@ -283,8 +279,3 @@ def fix_with_formatting(text, _):
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

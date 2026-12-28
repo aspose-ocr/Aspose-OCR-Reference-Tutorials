@@ -24,10 +24,6 @@ title: Cómo enderezar la imagen – Guía de preprocesamiento OCR de Aspose
 url: /es/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo enderezar una imagen – Guía completa de Aspose OCR
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** antes de enviarla a un motor OCR? No eres el único. Un escaneo torcido o una foto tomada en ángulo puede afectar el reconocimiento de texto, dejándote con una salida confusa.  
@@ -218,8 +214,3 @@ Hemos cubierto **cómo enderezar una imagen**, cómo **eliminar ruido de la imag
 ¿Tienes preguntas o un caso raro? Deja un comentario y solucionemos juntos. ¡Feliz codificación!  
 
 ![ejemplo de cómo enderezar una imagen](deskew-example.png "ejemplo de cómo enderezar una imagen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

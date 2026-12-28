@@ -24,10 +24,6 @@ title: 'Как использовать Aspose: распознавание ру�
 url: /ru/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose: распознавание рукописного текста на изображениях
 
 Когда‑то вам нужно было **прочитать рукописные заметки**, находящиеся на фотографии, но вы не знали, с чего начать? Вы не одиноки — разработчики постоянно пытаются превратить размытый набросок встречи в поисковый текст. Хорошая новость? **Как использовать Aspose** для этой задачи довольно проста, особенно с библиотекой Aspose OCR для Python.
@@ -182,8 +178,3 @@ if __name__ == "__main__":
 ---
 
 ![пример использования aspose OCR](/images/aspose-ocr-handwriting.png "как использовать aspose OCR для чтения рукописных заметок")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

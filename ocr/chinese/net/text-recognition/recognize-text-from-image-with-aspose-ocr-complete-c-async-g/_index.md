@@ -22,10 +22,6 @@ title: 使用 Aspose OCR 从图像识别文本 – 完整的 C# 异步指南
 url: /zh/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像识别文本 – 完整的 C# 异步指南
 
 是否曾需要**从图像识别文本**但不确定该选哪个 API？你并不孤单。许多开发者在面对巨大的 TIFF 或扫描的 PDF 并想快速提取文字时会卡住。好消息是？使用 Aspose OCR，你可以在几行 C# 代码中**从图像识别文本**，而且可以异步执行，使 UI 保持响应。
@@ -200,8 +196,3 @@ THIS AGREEMENT is made on the 1st day of January 2026...
 - 学习如何使用 Aspose.PDF **从文档 PDF 中提取文本**。  
 - 探索多语言扫描的语言特定 OCR 设置。  
 - 将异步 OCR 流程集成到 ASP.NET Core Web API，实现即时文档处理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

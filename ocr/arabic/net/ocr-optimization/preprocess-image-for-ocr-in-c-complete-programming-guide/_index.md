@@ -73,10 +73,6 @@ title: معالجة مسبقة للصورة للتعرف الضوئي على ا�
 url: /ar/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصورة قبل OCR في C# – دليل برمجة شامل
 
 هل تساءلت يوماً كيف **تُعالج الصورة قبل OCR** عندما تكون الصورة المصدر منخفضة التباين أو مشوشة؟ لست وحدك. في العديد من المشاريع الواقعية—مثل الفواتير الممسوحة، الإيصالات الضبابية، أو المستندات القديمة—الصورة الخام ليست كافية لاستخراج النص بدقة.
@@ -342,8 +338,3 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

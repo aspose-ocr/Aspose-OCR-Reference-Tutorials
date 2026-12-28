@@ -20,10 +20,6 @@ title: 检查 Aspose OCR 中的许可证标志 – 验证授权的快速指南
 url: /zh/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查许可证标志 – 在 C# 中验证 Aspose OCR 许可
 
 有没有想过如何 **检查许可证标志** 而不必在海量文档中翻找？你并不孤单。许多开发者在弄清楚自己的应用是使用完整许可证还是卡在评估模式时会遇到障碍。好消息是？在 C# 中只需一行代码，就能立即看到结果。
@@ -225,8 +221,3 @@ Press any key to exit...
 如果遇到任何问题，请在下方留言。祝编码愉快，愿你的 OCR 运行始终拥有完整许可证！
 
 ![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

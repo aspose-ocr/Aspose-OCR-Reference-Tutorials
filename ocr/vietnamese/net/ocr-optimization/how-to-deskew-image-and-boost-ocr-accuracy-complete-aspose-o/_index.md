@@ -72,10 +72,6 @@ title: Cách chỉnh nghiêng ảnh và tăng độ chính xác OCR – Hướng
 url: /vi/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh nghiêng ảnh và nâng cao độ chính xác OCR – Hướng dẫn đầy đủ Aspose OCR
 
 Việc chỉnh nghiêng ảnh thường là rào cản đầu tiên khi bạn cần kết quả OCR đáng tin cậy. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách tiền xử lý ảnh cho OCR bằng thư viện Aspose.OCR, bao gồm mọi thứ từ tải ảnh cho OCR, nhận dạng văn bản từ ảnh và cuối cùng là cách cải thiện độ chính xác OCR với một pipeline bộ lọc thông minh.
@@ -299,8 +295,3 @@ Hãy thử nghiệm, thêm các bộ lọc khác, và quan sát kết quả OCR 
 - [Tiền xử lý OCR ảnh với bộ lọc Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cách OCR ảnh – Thực hiện OCR trên ảnh trong nhận dạng ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

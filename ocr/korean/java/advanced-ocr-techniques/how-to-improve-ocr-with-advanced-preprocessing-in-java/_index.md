@@ -22,10 +22,6 @@ title: Java에서 고급 전처리를 통한 OCR 개선 방법
 url: /ko/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 고급 전처리를 통한 OCR 개선 방법
 
 스캔 이미지가 엉망이라서 **OCR 결과를 어떻게 개선할 수 있을까** 고민해 본 적 있나요? 문서가 회전돼 있거나, 거친 잡음이 섞여 있거나, 대비가 너무 낮아 읽기 힘든 경우 말이죠. 좋은 소식은, 몇 가지 전처리 단계만으로 흔들리는 이미지를 깔끔하고 기계가 읽을 수 있는 텍스트로 바꿀 수 있다는 점입니다—마법은 필요 없습니다.
@@ -207,8 +203,3 @@ OCR 팁에 대해 더 궁금한 점이 있거나 대규모 애플리케이션에
 ![OCR 전처리 개선 방법](/images/ocr-preprocess-example.png "ocr 개선 방법")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

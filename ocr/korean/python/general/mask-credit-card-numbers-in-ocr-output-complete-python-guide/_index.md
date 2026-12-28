@@ -23,10 +23,6 @@ title: OCR 출력에서 신용카드 번호 마스킹 – 완전 파이썬 가�
 url: /ko/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마스크된 신용카드 번호 – 완전 Python 가이드
 
 OCR 엔진에서 바로 추출한 텍스트에서 **신용카드 번호를 마스크**해야 할 때가 있나요? 당신만 그런 것이 아닙니다. 규제 산업에서는 전체 PAN(Primary Account Number)을 노출하면 PCI 컴플라이언스 감사에서 큰 문제가 될 수 있습니다. 좋은 소식은? 몇 줄의 Python 코드와 AsposeAI의 후처리 훅을 사용하면 중간 8자리 숫자를 자동으로 숨겨 안전하게 처리할 수 있다는 것입니다.
@@ -260,8 +256,3 @@ Date: 2026-04-26
 엣지 케이스, 성능, 혹은 다른 OCR 라이브러리로 코드를 옮기는 방법에 대한 질문이 있나요? 아래 댓글로 남겨 주세요. 함께 이야기를 이어가며 더 안전하고 효율적인 코딩을 즐기시길 바랍니다. Happy coding, and stay secure!  
 
 ![신용카드 번호 마스크가 OCR 파이프라인에서 작동하는 방식을 보여주는 다이어그램](https://example.com/images/ocr-mask-flow.png "OCR 후처리 마스크 흐름도")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

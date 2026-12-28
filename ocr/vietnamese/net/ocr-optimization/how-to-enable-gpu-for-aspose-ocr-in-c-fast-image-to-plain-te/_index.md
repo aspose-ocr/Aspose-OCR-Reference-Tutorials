@@ -24,10 +24,6 @@ title: Cách bật GPU cho Aspose OCR trong C# – Chuyển ảnh nhanh sang vă
 url: /vi/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật GPU cho Aspose OCR trong C# – Chuyển ảnh nhanh sang văn bản thuần
 
 Bạn đã bao giờ tự hỏi **cách bật GPU** khi sử dụng Aspose OCR để chuyển một bức ảnh thành văn bản có thể chỉnh sửa chưa? Bạn không đơn độc—nhiều nhà phát triển gặp rào cản hiệu năng khi xử lý các hoá đơn lớn hoặc hợp đồng đã quét. Tin tốt? Chuyển ảnh thành văn bản thuần có thể cực nhanh một khi bạn khai thác card đồ họa của mình.
@@ -229,8 +225,3 @@ Hãy thoải mái thử nghiệm: thử các định dạng ảnh khác nhau, đ
 <img src="gpu-ocr.png" alt="cách bật gpu với Aspose OCR trong C# – chuyển ảnh sang văn bản nhanh">
 
 *Chúc lập trình vui vẻ! Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới hoặc truy cập diễn đàn chính thức của Aspose để tìm hiểu sâu hơn.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

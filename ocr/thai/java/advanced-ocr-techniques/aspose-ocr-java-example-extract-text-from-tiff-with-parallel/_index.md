@@ -42,10 +42,6 @@ title: ตัวอย่าง Aspose OCR Java – ดึงข้อควา�
 url: /th/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Aspose OCR Java – ดึงข้อความจาก TIFF ด้วยการประมวลผลแบบขนาน
 
 เคยสงสัย **วิธีดึงข้อความ** จากเอกสารสแกนขนาดใหญ่โดยไม่ทำให้แอปของคุณหยุดทำงานหรือไม่? คุณไม่ได้เป็นคนเดียว ใน **ตัวอย่าง Aspose OCR Java** นี้เราจะอธิบายการตั้งค่า OCR engine, เปิดใช้งานการประมวลผลแบบขนาน, และดึงข้อความ Unicode ที่สะอาดจากไฟล์ TIFF ขนาดหลายเมกะไบต์—ทั้งหมดในไม่กี่บรรทัด
@@ -237,8 +233,3 @@ String cleaned = result.getText().trim();
 - [ดึงข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [วิธีจดจำ TIFF ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [วิธีใช้ OCR - เทคนิคขั้นสูงด้วย Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

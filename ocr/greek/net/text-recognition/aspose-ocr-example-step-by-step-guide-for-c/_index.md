@@ -49,10 +49,6 @@ title: Παράδειγμα Aspose OCR – Οδηγός βήμα‑προς‑β
 url: /el/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα Aspose OCR – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ πώς λειτουργεί το **aspose ocr example** όταν χρειάζεται να εξάγετε κείμενο από μια σαρωμένη τιμολόγηση; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα, οι προγραμματιστές αντιμετωπίζουν το ίδιο εμπόδιο: η μετατροπή μιας εικόνας εγγράφου σε αναζητήσιμο, επεξεργάσιμο κείμενο χωρίς να γράψουν μια προσαρμοσμένη μηχανή αναγνώρισης.
@@ -259,8 +255,3 @@ namespace AsposeOcrDemo
 - [Πώς να εξάγετε πίνακα από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Πώς να χρησιμοποιήσετε Aspose OCR για αποτέλεσμα JSON στην αναγνώριση εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

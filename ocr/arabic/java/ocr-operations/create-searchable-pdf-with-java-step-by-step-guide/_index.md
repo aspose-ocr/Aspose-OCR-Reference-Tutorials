@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام Java – دل�
 url: /ar/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث باستخدام Java – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من مسح ضوئي للورق لكن لم تعرف من أين تبدأ؟ لست وحدك؛ فالكثير من المطورين يواجهون هذه المشكلة عندما يتطلب سير العمل لديهم مستندات قابلة للبحث نصيًا بدلاً من صور ثابتة. الخبر السار؟ ببضع أسطر من Java وAspose OCR يمكنك تحويل أي PDF ممسوح ضوئيًا إلى PDF قابل للبحث بالكامل—دون الحاجة إلى أدوات OCR يدوية.
@@ -197,8 +193,3 @@ ocrEngine.getImageProcessingOptions().setResolution(300); // 300 DPI is a good b
 هل أنت مستعد للخطوة التالية؟ استكشف **كيفية تحويل PDF** إلى صيغ أخرى (DOCX، HTML) باستخدام Aspose PDF، أو تعمق أكثر في **استخراج النص من PDF** لمهام معالجة اللغة الطبيعية. ملفات PDF القابلة للبحث التي تنشئها اليوم ستصبح أساسًا لمحركات بحث قوية، سكريبتات استخراج البيانات، وأرشيفات مستندات قابلة للوصول في المستقبل.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

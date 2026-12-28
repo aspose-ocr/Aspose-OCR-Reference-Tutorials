@@ -45,10 +45,6 @@ title: تهيئة محرك التعرف الضوئي على الأحرف – د�
 url: /ar/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تهيئة محرك OCR – دليل كامل لاستخراج النص من ملفات PDF
 
 هل احتجت يومًا إلى **تهيئة محرك OCR** لمجموعة من الفواتير الفيتنامية ولم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع الواقعية، العقبة الأولى هي جعل مكتبة OCR تتواصل مع ملفات PDF الخاصة بك، خاصةً عندما تحتاج إلى تعديل اللغة أو المعالجة المسبقة أو القاموس المخصص.  
@@ -288,8 +284,3 @@ for page_index, page in enumerate(pages, start=1):
 - [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [التعرف على نص الصورة مع Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR للـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

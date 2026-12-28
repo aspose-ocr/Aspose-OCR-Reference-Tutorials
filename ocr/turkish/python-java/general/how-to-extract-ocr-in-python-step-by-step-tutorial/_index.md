@@ -24,10 +24,6 @@ title: Python'da OCR nasıl çıkarılır – Adım adım öğretici
 url: /tr/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Çıkarılır – Tam Kılavuz
 
 Hiç **how to extract ocr** ifadesini bulanık bir makbuz ya da taranmış bir faturadan merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, temiz, makine‑okunabilir metne ihtiyaç duyduklarında sık sık bir engelle karşılaşıyorlar. İyi haber? Sadece birkaç Python satırıyla bir makbuzun resmini yüksek‑güvenilir, aranabilir metne dönüştürebilirsiniz.
@@ -205,8 +201,3 @@ Bu konular doğal olarak ikincil anahtar kelimelerimizi içerir: *python ocr exa
 Tam bir **python ocr example** üzerinden **how to extract ocr** metninin bir makbuz görüntüsünden nasıl çıkarılacağını, düşük‑güvenilir sembollerin nasıl filtreleneceğini ve temiz sonuçların nasıl çıktılanacağını gösterdik. Adımlar basit, kod bağımsız ve yaklaşım daha büyük projelere uyacak kadar esnek.
 
 Kendi makbuzlarınızla deneyin, güven eşiğini ayarlayın ve ardından toplu işleme geçin. Eğer ince bir logo ya da alışılmadık bir font gibi tuhaflıklarla karşılaşırsanız, yukarıdaki kenar‑durum ipuçlarını hatırlayın. İyi kodlamalar, OCR boru hatlarınız her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

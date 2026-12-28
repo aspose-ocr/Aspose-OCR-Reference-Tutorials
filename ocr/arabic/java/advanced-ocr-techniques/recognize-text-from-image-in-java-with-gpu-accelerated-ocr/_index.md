@@ -50,10 +50,6 @@ title: التعرف على النص من الصورة في جافا باستخد
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-in-java-with-gpu-accelerated-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في Java مع OCR معزز بالـ GPU
 
 هل تساءلت يومًا كيف **تتعرف على النص من صورة** دون كتابة آلاف السطور من الشيفرة؟ لست وحدك—المطورون يسألون باستمرار، *“كيف يمكن التعرف على النص* في صورة بكفاءة؟* الخبر السار هو أن Aspose OCR يوفر لك محركًا جاهزًا يمكنه حتى الاستفادة من وحدة معالجة الرسومات الخاصة بك، محولًا مهمة المعالج البطيئة إلى عملية سريعة كالبرق.  
@@ -254,8 +250,3 @@ for (OcrRegion region : result.getRegions()) {
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لـ Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

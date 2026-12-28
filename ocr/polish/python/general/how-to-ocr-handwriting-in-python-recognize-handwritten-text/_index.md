@@ -32,10 +32,6 @@ title: Jak wykonać OCR odręcznego pisma w Pythonie – Rozpoznawanie tekstu od
 url: /pl/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznawać odręczny tekst w Pythonie – Rozpoznawanie odręcznego tekstu
 
 Zastanawiałeś się kiedyś **jak rozpoznawać odręczny tekst** bezpośrednio ze zdjęcia swojego notatnika? Nie jesteś sam. W wielu projektach — czy to digitalizujesz protokoły spotkań, czy tworzysz aplikację do notowania — **rozpoznawanie odręcznego tekstu** jest brakującym elementem, który zamienia nieczytelny obraz w dane możliwe do przeszukiwania.
@@ -227,8 +223,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
 - [Jak rozpoznawać tekst na obrazie z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

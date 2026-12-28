@@ -70,10 +70,6 @@ url: /es/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar la conversión de imagen a texto desde un flujo con Aspose OCR
 
 En este tutorial aprenderás cómo convertir un flujo de imagen sin procesar en texto buscable y editable usando **Aspose.OCR for .NET**. Ya sea que estés construyendo una canalización de procesamiento de documentos, automatizando la entrada de datos o simplemente experimentando con OCR, los pasos a continuación te guiarán desde un flujo PNG hasta una cadena limpia en solo unas pocas líneas de código C#.
@@ -190,15 +186,8 @@ Ahora dominas la **conversión de imagen a texto** desde un flujo usando Aspose 
 **Probado con:** Aspose.OCR 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -25,10 +25,6 @@ title: Tutoriel OCR en C# – Extraire du texte arabe avec Aspose OCR
 url: /fr/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel c# ocr – Extraire du texte arabe avec Aspose OCR
 
 Vous avez déjà eu besoin d’un **c# ocr tutorial** qui extrait réellement des panneaux arabes d’une photo sans perdre patience ? Vous n’êtes pas seul. Dans de nombreux projets, le principal obstacle n’est pas la bibliothèque — c’est d’obtenir une image suffisamment propre pour que le moteur puisse lire le script de droite à gauche. Ce guide vous fournit une solution prête à l’emploi, explique pourquoi chaque paramètre est important, et montre comment **extract arabic text** de manière fiable.
@@ -224,8 +220,3 @@ Vous disposez maintenant d’un solide **c# ocr tutorial** qui montre comment **
 N’hésitez pas à expérimenter : essayez différents niveaux de débruitage, fournissez des scans haute résolution, ou combinez cela avec une API de traduction. Le schéma de base—initialiser, prétraiter, reconnaître, afficher—reste le même, quelle que soit la langue ou la source.
 
 Des questions sur la gestion de documents à script mixte, ou besoin de conseils sur la licence ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

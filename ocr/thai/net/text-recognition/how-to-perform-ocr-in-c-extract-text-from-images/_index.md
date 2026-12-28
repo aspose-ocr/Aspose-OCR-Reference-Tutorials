@@ -56,10 +56,6 @@ title: วิธีทำ OCR ใน C# – แยกข้อความจา
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – แยกข้อความจากรูปภาพ
 
 หากคุณต้องการ **how to perform OCR** ในแอปพลิเคชัน .NET นี้ จะให้คำแนะนำที่สมบูรณ์พร้อมใช้งานโดยตรง ด้วย Aspose.OCR คุณสามารถ **extract text from image** ไฟล์, **convert image to text**, และ **recognize text from JPEG** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -241,8 +237,3 @@ catch (Exception ex)
 - [วิธีใช้ OCR ใน C# – แยกข้อความจากไฟล์รูปภาพ](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [แปลงรูปภาพเป็นข้อความใน C# ด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [วิธีทำ OCR ใน C# – แยกข้อความและเขียนเป็น JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# ile Aranabilir PDF Oluşturma – Görüntüden PDF'ye OCR
 url: /tr/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aranabilir PDF Oluşturma – Görüntüden PDF OCR
 
 Tarama belgesinden **aranabilir PDF** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Tek başınıza değilsiniz. Birçok ofis iş akışında aranabilir PDF, bir çıkmaz dosya ile aranabilir bir arşiv arasındaki farktır.  
@@ -237,8 +233,3 @@ Daha ileri gitmeye hazırsanız, şunları deneyin:
 
 * **Convert TIFF to PDF** – aranabilir olmayan arşivler için (sadece OCR adımını atlayın).  
 * **image to searchable pdf** ile deneyler yapın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

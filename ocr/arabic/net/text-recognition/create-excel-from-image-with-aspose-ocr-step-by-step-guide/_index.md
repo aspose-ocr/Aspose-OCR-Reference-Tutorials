@@ -24,10 +24,6 @@ title: إنشاء ملف إكسل من صورة باستخدام Aspose OCR – 
 url: /ar/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Excel من صورة باستخدام Aspose OCR – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء Excel من صورة** لكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل مع الجداول بشكل موثوق؟ لست وحدك—فالعديد من المطورين يواجهون صعوبة عندما يحاولون تحويل إيصال ممسوح ضوئيًا أو مخطط تم تصديره من PDF إلى جدول بيانات مرتب.  
@@ -242,8 +238,3 @@ wb.Save(@"C:\Output\styled_table.xlsx");
 ![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
 
 *تسمية الصورة: ملف Excel المُنشأ يعكس الجدول الأصلي الملتقط في ملف PNG.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – ดึงข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – ดึงข้อความจากใบเสร็จอย่างรวดเร็ว
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อดึงข้อมูลโดยตรงจากรูปถ่ายใบเสร็จของร้านขายของชำหรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปธุรกิจขนาดเล็กหลาย ๆ แห่ง ปัญหาคอขวดคือการแปลงไฟล์ PNG ที่เบลอให้เป็นข้อความที่มีโครงสร้างและสามารถนำไปใช้งานได้จริง  
@@ -221,8 +217,3 @@ foreach (var word in layout["Words"])
 
 **ถาม: วิธีนี้ทำงานกับรูปถ่ายจากมือถือที่ถ่ายเอียงได้หรือไม่?**  
 ตอบ: เอนจินมีฟังก์ชัน deskew พื้นฐาน แต่สำหรับภาพที่เอียงมาก คุณอาจต้องทำการประมวลผลล่วงหน้าด้วยไลบรารีประมวลผลภาพ (เช่น OpenCV) เพื่อทำให้ใบเสร็จตรงก่อน.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

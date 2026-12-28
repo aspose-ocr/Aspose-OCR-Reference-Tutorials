@@ -22,10 +22,6 @@ title: Python에서 파일 삭제 방법 – 모델 캐시 정리 튜토리얼
 url: /ko/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 파일 삭제 – 모델 캐시 정리 튜토리얼
 
 필요하지 않은 파일을 **how to delete files**하고 싶어 본 적이 있나요, 특히 모델 캐시 디렉터리를 어지럽히고 있을 때? 혼자가 아닙니다; 많은 개발자들이 대형 언어 모델을 실험하면서 *.gguf* 파일이 산처럼 쌓이는 문제에 직면합니다.  
@@ -201,8 +197,3 @@ print("\nOld model files removed.")
 다음 단계는 무엇인가요? 스크립트를 다른 확장자(e.g., `.bin` 또는 `.ckpt`)에 맞게 조정하거나, 모델 다운로드 후마다 실행되는 더 큰 정리 루틴에 통합해 보세요. `pathlib`을 사용해 객체 지향적인 느낌을 탐색하거나, `cron`/`Task Scheduler`와 함께 스케줄링해 작업 공간을 자동으로 깔끔하게 유지할 수도 있습니다.
 
 윈도우와 리눅스에서의 동작 차이 등 엣지 케이스에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 정리 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีเพิ่มความคอนทราสต์ใน 
 url: /th/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มความคอนทราสต์ใน OCR – คู่มือการเตรียมการล่วงหน้าด้วย Java อย่างครบถ้วน
 
 เคยสงสัย **วิธีเพิ่มความคอนทราสต์** เพื่อให้เครื่อง OCR ของคุณอ่านข้อความได้จริง ๆ แทนที่จะออกเป็นตัวอักษรไร้สาระหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อภาพต้นแบบมืด, เอียง, หรือเต็มไปด้วยจุดรบกวน ทำให้ผลลัพธ์เป็นการล้มเหลวในการ “recognize text from image” ที่น่าหงุดหงิด  
@@ -206,8 +202,3 @@ Thank you for your business!
 ### โค้ดอย่างสนุก!
 
 ตอนนี้คุณรู้ **how to enhance contrast** และเรื่องราวการเตรียมการล่วงหน้าทั้งหมดที่ทำให้สแกนที่ยุ่งเหยิงกลายเป็นข้อความที่สะอาดและค้นหาได้. แสดงความคิดเห็นหากคุณเจออุปสรรค, หรือแบ่งปันว่าคุณปรับแต่ง pipeline อย่างไรสำหรับโปรเจกต์ของคุณ. มาต่อยอดการสนทนาเกี่ยวกับ OCR กันต่อ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

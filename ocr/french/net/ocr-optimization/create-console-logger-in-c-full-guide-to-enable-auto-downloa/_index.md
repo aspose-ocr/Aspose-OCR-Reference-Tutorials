@@ -63,10 +63,6 @@ title: Créer un journal console en C# – Guide complet pour activer le téléc
 url: /fr/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un logger console en C# – Guide complet pour activer le téléchargement automatique et corriger le texte OCR
 
 Vous êtes‑vous déjà demandé comment **create console logger** dans une application console .NET tout en laissant le moteur IA d'Aspose télécharger son modèle automatiquement ? Si vous luttez avec des résultats OCR instables, vous n'êtes pas seul. Dans ce tutoriel, nous allons configurer un logger simple, activer **enable auto download** pour le modèle IA, et enfin **correct OCR text** avec le post‑processeur de correction orthographique d'Aspose. À la fin, vous disposerez d'un exemple prêt à l'emploi qui fait les trois sans étapes mystérieuses.
@@ -333,8 +329,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extraire le texte d'image C# avec sélection de langue utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire le texte d'une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extraire le texte des images – paramètres OCR avec Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

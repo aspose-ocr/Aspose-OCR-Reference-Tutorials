@@ -24,10 +24,6 @@ title: วิธีทำ OCR บนภาพใบแจ้งหนี้ – 
 url: /th/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน OCR บนภาพใบแจ้งหนี้ – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีการรัน OCR** บนใบแจ้งหนี้ที่สแกนแล้วและได้ข้อความที่สะอาด สามารถค้นหาได้โดยไม่ต้องใช้เวลานานในการทำความสะอาดหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลายโครงการจริง ๆ ผลลัพธ์ OCR ดิบมักเต็มไปด้วยการรับรู้ผิดพลาด—เช่น “O” แทน “0”, “l” แทน “1”, หรือแม้กระทั่งคำทั้งหมดที่สับสน ข่าวดีคือ ด้วยไม่กี่บรรทัดของ Python คุณสามารถ **perform OCR on image** ได้และยังสามารถ **correct OCR errors** อัตโนมัติด้วยโมเดลขนาดเล็กจาก Hugging Face
@@ -260,8 +256,3 @@ model_cfg = AsposeAIModelConfig(
 Happy coding, and may your OCR results always be crystal‑clear! 
 
 ![วิธีการรัน OCR บนภาพใบแจ้งหนี้](ocr_invoice_example.png "วิธีการรัน OCR บนใบแจ้งหนี้")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

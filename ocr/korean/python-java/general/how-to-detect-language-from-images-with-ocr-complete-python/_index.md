@@ -50,10 +50,6 @@ title: OCR을 사용해 이미지에서 언어 감지하는 방법 – 완전한
 url: /ko/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR을 사용해 언어 감지하기 – 완전한 Python 가이드
 
 사진을 직접 열어보지 않고 **언어를 감지**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 영수증 스캐너, 다국어 문서 아카이브, 혹은 간단한 사진‑텍스트 변환 앱 등 많은 프로젝트에서 텍스트가 어느 언어에 속하는지 알아야만 다음 단계로 진행할 수 있습니다.  
@@ -285,17 +281,10 @@ if __name__ == "__main__":
 
 ![이미지에서 언어 감지 방법](ocr-demo.png "Python OCR을 사용해 이미지에서 언어를 감지하는 화면 캡처")
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 이용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

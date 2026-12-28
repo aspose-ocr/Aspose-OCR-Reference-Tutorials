@@ -50,10 +50,6 @@ title: Hur man aktiverar OCR i Java – Komplett handledning
 url: /sv/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar OCR i Java – Komplett handledning
 
 Har du någonsin undrat **hur man aktiverar OCR** i ett Java‑projekt utan att rycka ur håret? Du är inte ensam. Utvecklare som bygger fakturabehandlings‑pipelines eller skanningsappar stöter ständigt på samma problem: OCR‑motorn fungerar, men texten är full av stavfel, särskilt för icke‑engelska språk.
@@ -244,10 +240,3 @@ Har du frågor eller vill dela dina egna justeringar? Lämna en kommentar nedan,
 - [Känn igen text i bild med Aspose Ocr Full Java Ocr Handledning](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Läs text från bild i Java – Komplett Aspose Ocr Guide](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Hur man aktiverar GPU för OCR i Java – Känn igen text från bild](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

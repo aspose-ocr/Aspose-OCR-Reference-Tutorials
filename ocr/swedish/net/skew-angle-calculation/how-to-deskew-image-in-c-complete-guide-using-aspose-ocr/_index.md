@@ -23,10 +23,6 @@ title: Hur man räta upp en bild i C# – Komplett guide med Aspose OCR
 url: /sv/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild i C# – Komplett guide med Aspose OCR
 
 Har du någonsin undrat **hur man räta upp bild** filer som kom ut från en scanner snett? Du är inte ensam—många utvecklare stöter på detta problem när de försöker extrahera text från kvitton, fakturor eller handskrivna anteckningar. Den goda nyheten är att med Aspose OCR kan du korrigera bildrotation och hämta ren, sökbar text på bara några rader.
@@ -213,8 +209,3 @@ Nästa steg du kan utforska:
 - Experimentera med olika OCR‑inställningar som `ocrEngine.Settings.Language` eller `ocrEngine.Settings.RecognitionMode` för att förbättra noggrannheten för icke‑engelska dokument.  
 
 Prova det, justera inställningarna och låt motorn göra det tunga arbetet. Som alltid, om du stöter på ett problem eller har en smart optimering att dela, lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

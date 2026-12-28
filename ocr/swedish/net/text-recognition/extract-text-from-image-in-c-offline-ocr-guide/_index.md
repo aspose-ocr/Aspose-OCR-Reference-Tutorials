@@ -21,10 +21,6 @@ title: Extrahera text från bild i C# – Offline OCR-guide
 url: /sv/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i C# – Offline OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men hatar tanken på att skicka filer över internet? Du är inte ensam. I många reglerade branscher får data inte lämna lokalerna, så en offline OCR-lösning blir nödvändig. Den här handledningen visar exakt hur du extraherar text från bild i C# med Aspose OCR:s offline‑läge – inga nätverksanrop, bara ren lokal bearbetning.
@@ -187,8 +183,3 @@ Var och en av dessa utökningar kommer också att involvera att ladda bildfiler 
 - Ladda bilden med `Image.FromFile` (**ladda bildfil C#**).  
 - Ange språk med `ocrEngine.Language` (**ange OCR‑språk**).  
 - Anropa `Recognize()` så har du lyckats **extrahera text från bild**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

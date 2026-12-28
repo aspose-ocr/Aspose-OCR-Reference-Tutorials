@@ -60,10 +60,6 @@ title: كيفية تمكين GPU لـ Aspose OCR – دليل كامل
 url: /ar/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU لـ Aspose OCR – دليل كامل
 
 هل تساءلت يومًا **كيفية تمكين GPU** عند استخدام Aspose OCR؟ لست وحدك—المطورون الذين يتعاملون مع أحجام هائلة من المستندات غالبًا ما يواجهون جدران أداء لأن محرك OCR عالق على وحدة المعالجة المركزية. الخبر السار؟ تشغيل تسريع GPU سهل إلى حد ما، ويمكنه تقليل الثواني من كل صفحة. في هذا الدليل سنستعرض **كيفية تمكين GPU**، تشغيل **معالجة OCR دفعة**، استخراج النص المعترف به، وحتى اختيار جهاز GPU المناسب. في النهاية ستعرف **كيفية استخدام Aspose** لاستخراج نص OCR بسرعة البرق.
@@ -318,9 +314,3 @@ class Program
 - [كيفية استخدام OCR في C لاستخراج النص من الصور مع تسريع GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [استخراج النص من الصورة باستخدام Aspose OCR GPU دليل C](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [إزالة خلفية OCR باستخدام Aspose OCR دليل GPU كامل](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

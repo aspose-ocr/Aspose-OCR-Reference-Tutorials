@@ -23,10 +23,6 @@ title: C# में OCR कैसे करें – इमेज को JSON �
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – इमेज को JSON में बदलने की गाइड
 
 क्या आपने कभी **how to perform OCR** को रसीद, इनवॉइस, या किसी स्कैन किए गए दस्तावेज़ पर C# का उपयोग करके करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को टेक्स्ट *और* लेआउट को बिना कस्टम पार्सर लिखने में घंटों खर्च किए निकालने की जरूरत पड़ने पर दिक्कत होती है।  
@@ -240,8 +236,3 @@ Console.WriteLine(plainText);
 अगला क्या? JSON को डेटाबेस में डालें, UI पर बाउंडिंग बॉक्स दिखाएँ, या बैच प्रोसेसिंग के लिए कई OCR रन को चेन करें। आप Aspose की अन्य सुविधाओं जैसे हैंडराइटिंग रिकग्निशन या बारकोड डिटेक्शन के साथ भी प्रयोग कर सकते हैं—ये दोनों उसी पाइपलाइन में सहजता से फिट होते हैं।
 
 यदि आपको कोई समस्या आती है, तो “Load Image File C#” सेक्शन में दिए गए ट्रबलशूटिंग टिप्स को देखें, या उन्नत सेटिंग्स के लिए Aspose की विस्तृत डॉक्यूमेंटेशन देखें। कोडिंग का आनंद लें, और इमेज को संरचित डेटा में बदलने का मज़ा उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /zh/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 从流执行图像转文本转换
 
 在本教程中，您将学习如何使用 **Aspose.OCR for .NET** 将原始图像流转换为可搜索、可编辑的文本。无论您是构建文档处理流水线、自动化数据录入，还是仅仅在尝试 OCR，下面的步骤都将指导您仅用几行 C# 代码即可将 PNG 流转换为干净的字符串。
@@ -186,14 +182,8 @@ A: 前往 [Aspose OCR 购买页面](https://purchase.aspose.com/buy) 将 Aspose 
 **测试环境：** Aspose.OCR 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [将图像转换为文本 – 从 URL 对图像执行 OCR](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何对图像进行 OCR – 在 OCR 图像识别中对图像执行 OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

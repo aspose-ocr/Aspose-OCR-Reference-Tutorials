@@ -50,10 +50,6 @@ title: 画像でOCRを実行する – 完全なC#ガイド
 url: /ja/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像で OCR を実行 – 完全 C# ガイド
 
 画像ファイルに **OCR を実行** したいけど、どこから始めればいいか分からないことはありませんか？ 初めて画像データからテキストを読み取ろうとする開発者の多くが同じ壁にぶつかります。朗報は、数行の C# コードでレシートのスキャンや PDF、任意の写真からテキストを抽出できることです。このガイドでは、**OCR 用に画像をロード** し、GPU 加速を活用し、メモリ使用量を安全に制限する方法も示した、すぐに実行できる完全なサンプルを順を追って解説します。
@@ -222,8 +218,3 @@ OCR が特定のレシートレイアウトでうまく認識できない場合�
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET による OCR 最適化 – 画像からテキスト抽出](/ocr/english/net/ocr-optimization/)
 - [OCR で矩形領域を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Créer un PDF interrogeable avec Aspose OCR – Guide complet de programm
 url: /fr/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable avec Aspose OCR – Guide complet de programmation
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une image numérisée mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils abordent leurs premiers projets OCR. La bonne nouvelle, c’est qu’Aspose OCR rend toute la chaîne—chargement de l’image, amélioration de la qualité pour de meilleurs résultats, puis sauvegarde d’un PDF consultable—très simple.
@@ -204,8 +200,3 @@ Des questions ou un problème ? Laissez un commentaire, et bon codage !
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

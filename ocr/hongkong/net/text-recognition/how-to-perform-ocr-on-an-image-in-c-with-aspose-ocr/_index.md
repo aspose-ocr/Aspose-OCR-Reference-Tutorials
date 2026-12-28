@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 Aspose.OCR 進行圖像光學字符辨識
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.OCR 對圖像執行 OCR
 
 如果您需要在 .NET 應用程式中**對圖像執行 OCR**，本指南將為您展示一個完整、可直接執行的解決方案。您將看到如何**載入供 OCR 使用的圖像**、辨識西里爾字元，以及**從 JPG 檔案中提取文字**，而無需編寫任何低階的圖像處理程式碼。
@@ -219,8 +215,3 @@ class Program
 - [使用 Aspose.OCR 以語言選擇方式提取圖像文字 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何使用 Aspose.OCR for .NET 從圖像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

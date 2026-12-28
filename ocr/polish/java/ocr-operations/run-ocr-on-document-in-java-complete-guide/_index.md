@@ -50,10 +50,6 @@ title: Uruchom OCR na dokumencie w Javie – Kompletny przewodnik
 url: /pl/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchamianie OCR na dokumentach w Javie – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **uruchomić OCR na plikach dokumentów**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz stare archiwa, czy wyciągasz dane ze skanowanych formularzy, uzyskanie wiarygodnego tekstu z obrazów to powszechny problem.
@@ -232,8 +228,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

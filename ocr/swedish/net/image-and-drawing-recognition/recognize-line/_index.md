@@ -9,10 +9,6 @@ url: /sv/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – känna igen rad med Aspose.OCR
 
 ## Introduktion
@@ -155,10 +151,3 @@ Genom att följa dessa steg har du lärt dig hur man **extraherar text från bil
 **Senast uppdaterad:** 2026-02-22  
 **Testad med:** Aspose.OCR 24.12 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Java로 이미지에서 언어 감지하는 방법 – 완전한 Aspose O
 url: /ko/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 언어 감지하기 (Java) – 완전한 Aspose OCR 가이드
 
 사진 안에 있는 **언어 감지 방법**을 수동으로 지정하지 않고도 알아볼 수 있다면 궁금하지 않으셨나요? 여러분만 그런 것이 아닙니다. 실제 애플리케이션—예를 들어 영수증 스캐너, 다국어 표지판 판독기, 소셜 미디어 이미지 분석 등—에서 언어를 자동으로 식별하고 텍스트를 추출할 수 있다면 큰 변화를 가져옵니다.  
@@ -309,8 +305,3 @@ A: 먼저 PDF 페이지를 이미지(PNG/JPEG)로 변환한 뒤 OCR 엔진에 �
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [텍스트 이미지 추출 – Java용 Aspose.OCR OCR 기본](/ocr/english/java/ocr-basics/)
 - [OCR 사용 방법 - Java용 Aspose.OCR 고급 기술](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

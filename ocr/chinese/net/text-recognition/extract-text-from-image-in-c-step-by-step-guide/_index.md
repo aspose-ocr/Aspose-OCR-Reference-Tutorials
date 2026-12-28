@@ -20,10 +20,6 @@ title: 在 C# 中从图像提取文本 – 步骤指南
 url: /zh/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本（C#）– 完整编程演练
 
 是否曾经需要**从图像中提取文本**却不确定该选哪个库？你并不孤单——开发者们经常会问：“如何在不将数据发送到云端的情况下将 JPG 转换为文本？”好消息是，Aspose OCR 为你提供了一个完全离线的解决方案，直接在你的 .NET 应用中运行。
@@ -224,8 +220,3 @@ class Program
         try
         {
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

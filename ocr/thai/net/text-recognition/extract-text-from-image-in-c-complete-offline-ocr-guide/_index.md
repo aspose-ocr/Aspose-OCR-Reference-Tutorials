@@ -23,10 +23,6 @@ title: ดึงข้อความจากภาพใน C# – คู่�
 url: /th/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพ – คู่มือ OCR แบบออฟไลน์เต็มรูปแบบ
 
 เคยต้องการ **สกัดข้อความจากรูปภาพ** แต่กังวลเรื่องความหน่วงของเครือข่ายหรือข้อจำกัดด้านลิขสิทธิ์หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อแอปของพวกเขาต้องทำงานในสภาพแวดล้อมแบบแซนด์บ็อกซ์ แต่ยังต้องการ OCR ที่เชื่อถือได้ ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถรันกระบวนการทั้งหมดบนเครื่องท้องถิ่น, **สกัดข้อความจากรูปภาพ** โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตเลย
@@ -200,8 +196,3 @@ class OfflineDemo
 ต่อไปทำอะไร? ลองป้อน PDF, สแกนหลายหน้า, หรือเชื่อมต่อผลลัพธ์กับดัชนีการค้นหา. ท้องฟ้าเป็นขีดจำกัดเมื่อคุณเชี่ยวชาญ OCR แบบออฟไลน์
 
 ขอให้เขียนโค้ดสนุกสนาน, และขอให้ภาพของคุณใสสะอาดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

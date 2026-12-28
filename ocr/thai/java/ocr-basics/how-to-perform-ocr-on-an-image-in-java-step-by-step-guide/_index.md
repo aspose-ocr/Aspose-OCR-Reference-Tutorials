@@ -34,10 +34,6 @@ title: วิธีทำ OCR บนภาพใน Java – คู่มือ�
 url: /th/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนรูปภาพใน Java – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **วิธีทำ OCR** บนรูปภาพ คู่มือนี้จะแสดงวิธีแก้ปัญหาที่สมบูรณ์และสามารถรันได้ใน Java คุณจะได้เห็นวิธีอ่านไฟล์รูปภาพ, ตั้งค่าเครื่องมือ OCR, และดึงข้อความที่เครื่องมือจดจำได้
@@ -222,8 +218,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Python'da Önbelleğe Alınmış AI Modellerini Listeleme – Tam Rehber
 url: /tr/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Önbelleğe Alınmış AI Modellerini Listeleme – Tam Kılavuz
 
 Çalışma istasyonunuzda **önbelleğe alınmış AI modellerini** gizli klasörlerde dolaşmadan listeleyebileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle sınırlı bant genişliği veya çevrim dışı dağıtımlar söz konusu olduğunda, hangi modellerin yerel olarak depolandığını doğrulamak zorunda kaldığında bir çıkmaza giriyor. Bu öğreticide, AI SDK’sını sorgulamanın, önbellek içeriğini yazdırmanın ve bu dosyaların tam olarak nerede bulunduğunu keşfetmenin hızlı, süssüz bir yolunu göreceksiniz.
@@ -312,8 +308,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konular�
 - [Aspose.OCR for .NET ile List Kullanarak OCR Görüntülerini Toplu İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Process Handwritten Notes with Python – Handwritten OCR Guide
 url: /python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Process Handwritten Notes with Python – Handwritten OCR Guide
 
 If you need to **process handwritten notes** in Python, this guide shows you exactly how. Whether the notes are on a scanned receipt, a classroom whiteboard photo, or a quick selfie of a to‑do list, you’ll learn **how to extract text** from those images without breaking a sweat.
@@ -202,8 +198,3 @@ You now have a solid, end‑to‑end solution for **process handwritten notes** 
 From here, experiment with different image preprocessing techniques, raise the confidence threshold, or scale the solution to batch‑process hundreds of notes. The sky’s the limit, and the code you just learned is your launchpad.
 
 *Happy coding, and may your handwritten notes finally become searchable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

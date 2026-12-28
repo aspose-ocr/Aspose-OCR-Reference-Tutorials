@@ -23,10 +23,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – OCR के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि सस्ते स्कैनर से निकली **how to deskew image** को कैसे डेस्क्यू किया जाए? आप अकेले नहीं हैं। एक तिरछा पृष्ठ अनपेशेवर दिखता है, और सबसे महत्वपूर्ण बात, झुकाव किसी भी OCR इंजन को **recognize text from image** करने में बाधा डाल सकता है।  
@@ -201,8 +197,3 @@ print(recognized_text)
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट छोड़ें—मैं पाइपलाइन को फाइन‑ट्यून करने में मदद करने के लिए खुश रहूँगा।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

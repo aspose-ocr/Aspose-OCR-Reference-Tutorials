@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t arab képeken – Szöveg kinyerése C#-ban
 url: /hu/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t arab nyelvű képeken – Szöveg kinyerése C#‑ban  
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** arab nyelvű képeken anélkül, hogy a hajadba ragadnál? Nem vagy egyedül – a fejlesztők gyakran ütköznek akadályba, amikor jobbról balra írott szövegeket kell beolvasniuk.  
@@ -222,8 +218,3 @@ Most már tudod, **hogyan végezzünk OCR‑t** arab nyelvű képeken, hogyan **
 Készen állsz a következő kihívásra? Próbáld ki az angol nyelvet, dolgozz PDF‑el, vagy integráld a kimenetet egy fordító API‑val. Felfedezheted a **extract text jpg** fájlok párhuzamos feldolgozását a `Parallel.ForEach` segítségével nagy adathalmazokhoz.
 
 Van kérdésed a szélső esetekkel, teljesítményhangolással vagy alternatív könyvtárakkal kapcsolatban? Írj egy megjegyzést lent – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

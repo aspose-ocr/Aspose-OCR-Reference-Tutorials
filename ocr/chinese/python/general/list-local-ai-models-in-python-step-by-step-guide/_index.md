@@ -33,10 +33,6 @@ title: 在 Python 中列出本地 AI 模型——一步步指南
 url: /zh/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中列出本地 AI 模型 – 步骤指南
 
 如果您需要在开发机器上**列出本地 AI 模型**，本教程将准确演示如何操作。您将看到如何验证 AI 模型是否已初始化、在模型缺失时触发自动下载，最后显示存放模型的目录。
@@ -249,8 +245,3 @@ Model directory: /home/user/.ai/models
 - [在 Python 中列出机器学习模型 – 快速指南](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak wyłączyć OCR w C# – Przewodnik po offline OCR Aspose
 url: /pl/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyłączyć OCR w C# – Przewodnik po offline Aspose OCR
 
 Zastanawiałeś się kiedyś **jak wyłączyć OCR**, gdy potrzebujesz naprawdę offline rozwiązania? Może tworzysz bezpieczną aplikację desktopową, która nie może polegać na połączeniu sieciowym, albo po prostu chcesz uniknąć nieoczekiwanych pobrań. Tak czy inaczej, dobra wiadomość jest taka, że Aspose OCR pozwala wyłączyć automatyczne pobieranie zasobów, wskazać lokalny folder i trzymać wszystko na miejscu. W tym samouczku zobaczysz także, jak **wyodrębnić tekst z obrazu** oraz poprawnie **załadować obraz do OCR** bez żadnych problemów.
@@ -162,8 +158,3 @@ Teraz wiesz **jak wyłączyć OCR** w Aspose OCR dla C# i uruchomić go całkowi
 Gotowy na kolejny krok? Spróbuj przetworzyć cały folder zeskanowanych PDF‑ów, eksperymentuj z różnymi pakietami językowymi lub zintegrować wynik OCR z przeszukiwalną bazą danych. Offline konfiguracja, którą dziś stworzyłeś, jest solidną podstawą dla każdego lokalnego przepływu przetwarzania dokumentów.
 
 Miłego kodowania i nie wahaj się zostawić komentarza, jeśli napotkasz jakiekolwiek problemy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

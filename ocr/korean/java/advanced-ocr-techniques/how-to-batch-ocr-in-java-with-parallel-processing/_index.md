@@ -23,10 +23,6 @@ title: Java에서 병렬 처리를 활용한 배치 OCR 방법
 url: /ko/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 배치 OCR 수행하기 – 완전 가이드
 
 수십 개의 PNG 스크린샷이 눈앞에 있을 때 **배치 OCR을 어떻게 할까** 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 단일 이미지 데모가 작동하고 실제 작업량—수백 개의 파일—이 CPU를 압박하기 시작하면 벽에 부딪히게 됩니다.  
@@ -234,8 +230,3 @@ public class ParallelOcrDemo {
 ---
 
 ![다중 CPU 코어를 활용한 병렬 OCR 워크플로우 – 배치 OCR 방법을 보여주는 다이어그램]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: แยกข้อความจากรูปภาพ – บทแ�
 url: /th/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพ – คู่มือ Python OCR ฉบับเต็ม
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรไหม? บางทีคุณอาจมีแบบฟอร์มสแกน, ใบเสร็จ, หรือภาพหน้าจอและต้องการข้อความภายในกล่องเฉพาะ ข่าวดีคือด้วยไม่กี่บรรทัดของ Python คุณสามารถ **load image for OCR**, โฟกัสที่พื้นที่เดียว, แล้วดึงข้อความที่ต้องการออกมาได้โดยไม่ต้องคัดลอกด้วยมือ
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - เปลี่ยนไปใช้บริการ OCR บนคลาวด์ (Google Vision, Azure Computer Vision) เมื่อคุณต้องการความน่าเชื่อถือสูงในระดับสเกล
 
 ลองใช้งาน ปรับพิกัดสี่เหลี่ยมให้ตรงกับฟอร์มของคุณเอง แล้วดูการทำงานอัตโนมัติของคุณทำงานอย่างไร ขอให้เขียนโค้ดสนุกนะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

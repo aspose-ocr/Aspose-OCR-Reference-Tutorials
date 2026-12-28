@@ -23,10 +23,6 @@ title: Kereshető PDF létrehozása C#-ban – Képek függőleges egyesítése
 url: /hu/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ban – Képek függőleges egyesítése
 
 Valaha is szükséged volt **kereshető PDF** létrehozására néhány beolvasott PNG‑ből, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok dokumentum‑automatizálási projektben a legnagyobb gond az, hogy egy halom képfájlt egy rendezett, kereshető PDF‑vé alakítsunk, amelyet indexelhetsz és megoszthatsz.  
@@ -221,8 +217,3 @@ Mindezt lefedtük, ami szükséges a **kereshető PDF** létrehozásához beolva
 Próbáld ki, kísérletezz különböző szűrőkkel, és figyeld, ahogy a dokumentum‑automatizálási folyamat sokkal simábbá válik. Ha bármilyen furcsasággal találkozol, írj egy megjegyzést – jó kódolást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

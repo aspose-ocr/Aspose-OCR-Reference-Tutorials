@@ -52,10 +52,6 @@ title: Aplicar licencia OCR de Aspose en Java – Eliminar marca de agua OCR
 url: /es/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar licencia Aspose OCR en Java – Eliminar marca de agua OCR
 
 ¿Alguna vez te has preguntado cómo **aplicar la licencia Aspose OCR** en un proyecto Java sin encontrarte con la temida marca de agua de evaluación? No eres el único. En el momento en que pruebas la versión gratuita, cada imagen escaneada lleva el superpuesto gris “Aspose Evaluation”, y puede hacer que incluso el documento más limpio parezca poco profesional.  
@@ -258,8 +254,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo establecer la licencia y verificar la licencia Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Reconocer texto en imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calcular ángulo de sesgo con Aspose OCR Java – Guía completa](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

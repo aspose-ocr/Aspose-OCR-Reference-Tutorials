@@ -23,10 +23,6 @@ title: Görüntüden Metin Tanıma – Tam Aspose OCR Java Öğreticisi
 url: /tr/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image – Complete Aspose OCR Java Tutorial
 
 Hiç **görselden metin tanıma** ihtiyacı duydunuz mu, ama “nasıl‑yapılır” kısmında takıldınız mı? Tek başınıza değilsiniz. Birçok projede—fatura tarama, kimlik doğrulama ya da fotoğraflardan altyazı çekme gibi—bir JPEG’den güvenilir metin elde etmek bir unicorn kovalamak gibi hissettirebilir.  
@@ -196,8 +192,3 @@ Bir sonraki adımları merak ediyorsanız, şu konuları inceleyebilirsiniz:
 - **Post‑processing** ile yaygın OCR hatalarını (ör. “0” vs “O”) temizlemek için düzenli ifadeler.
 
 İyi kodlamalar, OCR sonuçlarınız her zaman kristal‑net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: OCR végrehajtása képen és szöveg kinyerése a képből az Aspose seg
 url: /hu/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR végrehajtása és szöveg kinyerése a képről Aspose-szal
 
 Ha **képfájlokon OCR-t** szeretnél végrehajtani Pythonban, ez az útmutató egy teljes, vég‑től‑végig megoldást mutat be. Az Aspose OCR és az Aspose AI utófeldolgozó kombinációjával megbízhatóan **kinyerheted a szöveget a képről**, és egy könnyű nyelvi modellel javíthatod a nyers OCR kimenetet.
@@ -242,17 +238,10 @@ Most már tudod, hogyan **perform OCR on image** fájlokon az Aspose OCR segí
 * (Opcionálisan) egy könnyű Hugging Face modell konfigurálását.
 * Egy
 
-
 ## Mit érdemes legközelebb megtanulnod?
-
 
 A következő tutorialok szorosan kapcsolódó témákat dolgoznak fel, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
 - [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Mengenali Teks dalam JPG dengan Aspose OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dalam jpg – Panduan Lengkap C#
 
 Pernah perlu **mengenali teks dalam file jpg** tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika pertama kali mencoba mengekstrak kata‑kata dari foto atau dokumen yang dipindai.  
@@ -233,8 +229,3 @@ Cobalah, eksperimen dengan kualitas gambar yang berbeda, dan biarkan mesin OCR m
 ---
 
 ![tangkapan layar output mengenali teks dalam jpg](placeholder-image.png "contoh output mengenali teks dalam jpg")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

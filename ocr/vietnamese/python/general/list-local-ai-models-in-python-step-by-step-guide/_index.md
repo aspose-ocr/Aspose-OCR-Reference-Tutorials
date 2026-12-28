@@ -37,10 +37,6 @@ title: Liệt kê các mô hình AI cục bộ trong Python – hướng dẫn t
 url: /vi/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liệt kê các mô hình AI cục bộ trong Python – hướng dẫn từng bước
 
 Nếu bạn cần **liệt kê các mô hình AI cục bộ** trên máy phát triển, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách kiểm tra mô hình AI đã được khởi tạo, kích hoạt tải xuống tự động khi mô hình thiếu, và cuối cùng hiển thị thư mục lưu trữ các mô hình.
@@ -253,8 +249,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [liệt kê các mô hình học máy với Python – Hướng dẫn nhanh](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Liệt kê các mô hình học máy trong Python – Hướng dẫn nhanh](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Danh sách các mô hình học máy với Python – Hướng dẫn nhanh](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

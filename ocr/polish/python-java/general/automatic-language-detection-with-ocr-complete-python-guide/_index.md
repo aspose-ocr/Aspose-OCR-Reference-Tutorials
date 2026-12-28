@@ -53,10 +53,6 @@ title: Automatyczne wykrywanie języka przy użyciu OCR – Kompletny przewodnik
 url: /pl/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne wykrywanie języka przy użyciu OCR – Kompletny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś, jak sprawić, by silnik OCR *zgadł* język zeskanowanego dokumentu, nie podając mu, czego ma szukać? To właśnie robi **automatic language detection**, i jest to prawdziwy przełom, gdy masz do czynienia z wielojęzycznymi PDF‑ami, zdjęciami znaków drogowych czy dowolnym obrazem łączącym różne skrypty.
@@ -222,8 +218,3 @@ Jeśli jesteś gotów pójść dalej, rozważ:
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

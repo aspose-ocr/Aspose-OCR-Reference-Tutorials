@@ -22,10 +22,6 @@ title: OCR에서 대비를 향상시키는 방법 – 완전한 C# 튜토리얼
 url: /ko/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR에서 대비 향상하기 – 완전한 C# 튜토리얼
 
 흐릿한 스캔이 갑자기 선명해지도록 OCR에서 **대비를 향상시키는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 약간의 대비 향상이 뒤섞인 문자열과 완벽하게 읽을 수 있는 텍스트 사이의 차이를 만들 수 있습니다.  
@@ -233,8 +229,3 @@ ocrEngine.LoadImage("temp.png");
 필터 매개변수를 조정하거나 다른 Aspose 필터로 교체하거나 이 코드를 더 큰 문서 수집 서비스에 통합하는 등 자유롭게 실험해 보세요. 여기서 배운 개념은 영수증 스캔, 여권 처리, 검색 가능한 아카이브 구축 등 모든 .NET OCR 시나리오에 적용할 수 있습니다.
 
 추가 질문이 있나요? 댓글을 남기거나 “Aspose와 함께하는 배치 OCR” 다음 튜토리얼을 시도해 보세요. 또는 언어 팩 및 사용자 정의 사전과 같은 고급 기능을 위해 공식 Aspose.OCR 문서를 살펴보세요. 즐거운 코딩 되시고, OCR 결과의 새로운 선명함을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

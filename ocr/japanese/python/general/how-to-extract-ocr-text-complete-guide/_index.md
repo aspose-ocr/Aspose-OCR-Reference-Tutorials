@@ -20,14 +20,6 @@ title: OCRテキストの抽出方法 – 完全ガイド
 url: /ja/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRテキストの抽出方法 – 完全プログラミングチュートリアル
 
 スキャンした文書から **OCRを抽出する方法** について考えたことはありますか？ あなただけではありません。実際のプロジェクトでは、OCRエンジンの生データが乱れた段落のように見え、クリーニングが面倒に感じられます。  
@@ -275,8 +267,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

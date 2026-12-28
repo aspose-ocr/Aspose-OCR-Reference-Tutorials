@@ -20,10 +20,6 @@ title: 如何校正影像傾斜 – 完整 C# OCR 前處理指南
 url: /zh-hant/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正影像傾斜 – 完整的 C# 前置處理指南（OCR）
 
 有沒有想過 **如何校正影像傾斜** 後再送入 OCR 引擎？你並不孤單。在許多實務情境──掃描合約、收據或舊的影印件──文字往往呈現輕微斜角，畫面顆粒感強，對比度參差不齊。好消息是，只要幾行 C# 程式碼就能把斜角校正、去除雜訊、提升對比度，為你的 OCR 打下堅實基礎。
@@ -218,8 +214,3 @@ class PreprocessDemo
 想更進一步嗎？試著把 `ContrastFilter` 換成 `BinarizeFilter`，觀察二值化（黑白）轉換對結果的影響；或是加入 `ResizeFilter`，將更高解析度的影像送入引擎。無論選擇哪種濾鏡，模式皆相同，讓你在未來的 OCR 專案中擁有彈性且可擴充的基礎。
 
 對於 PDF 處理、多語言 OCR，或是將此功能整合到 ASP.NET API 有任何疑問，歡迎在下方留言。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

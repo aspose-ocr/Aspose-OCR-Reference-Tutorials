@@ -32,10 +32,6 @@ title: Extrahera text från bild‑PDF – Python‑guide för att konvertera sk
 url: /sv/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild‑PDF – Python‑guide för att konvertera skannade dokument till text
 
 Har du någonsin behövt **extrahera text från bild‑pdf** utan att spendera timmar på att skriva om? I den här guiden visar vi hur du **konverterar skannade dokument till text** med ett enkelt asynkront OCR‑arbetsflöde i Python.  
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrahera text från bilder med Aspose.OCR – Tillåtna tecken](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Convertir une image en ePub en C# – Guide étape par étape
 url: /fr/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une image en ePub en C# – Guide complet de programmation
 
 Vous souhaitez **convert image to epub** sans quitter votre projet C# ? Dans ce tutoriel, nous vous montrerons comment **convert image to epub** en extrayant le texte d’un JPG grâce à l’OCR. Si vous avez déjà eu besoin d’**extract text from image** pour un e‑book, vous êtes au bon endroit.
@@ -155,8 +151,3 @@ Vous savez maintenant comment **convert image to epub** de bout en bout en C#. D
 Prêt pour le prochain défi ? Essayez de traiter un dossier complet de chapitres numérisés, ajoutez des titres de chapitres, et générez un ePub multi‑chapitres. Ou expérimentez différents paramètres OCR pour améliorer la précision sur des documents historiques. Le ciel est la limite, et les outils sont à portée de main.
 
 Bon codage, et profitez de la transformation de ces images récalcitrantes en élégants livres ePub !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

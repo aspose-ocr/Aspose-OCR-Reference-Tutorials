@@ -23,10 +23,6 @@ title: 'Aspose OCR GPU: C# ile Hızlı Metin Tanıma'
 url: /tr/net/ocr-optimization/aspose-ocr-gpu-fast-text-recognition-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU: C# ile Hızlı Metin Tanıma
 
 OCR boru hattınızı GPU hızında çalıştırmak istediğiniz oldu mu? **Aspose OCR GPU**, yüksek verimli *gpu text recognition* işlemini .NET geliştiricileri için çocuk oyuncağı hâline getiriyor. Bu öğreticide Aspose OCR motorunu başlatacak, GPU hızlandırmasını etkinleştirecek ve devasa bir taranmış TIFF dosyasından metni çıkaracağız—hepsi birkaç özlü adımda.
@@ -217,8 +213,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 - **GPU bellek ayarı**: `OcrEngine.GpuOptions` ile çok büyük taramaları optimize edin.  
 
 Kodu çalıştırın, seçenekleri ayarlayın ve OCR verimliliğinizin nasıl yükseldiğini izleyin. İyi kodlamalar, ve takıldığınız bir nokta olursa yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Extrahera text från bild i C# – c# bild till text med Aspose OCR
 url: /sv/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i C# – Komplett Aspose OCR‑guide
 
 Har du någonsin behövt **extrahera text från en bild** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. Många utvecklare stöter på detta när de har en PNG‑skärmdump, en skannad faktura eller ett flerspråkigt skylt och vill omvandla pixlarna till sökbar text.  
@@ -221,8 +217,3 @@ Du har precis lärt dig hur du **extraherar text från bild** i C# med Aspose 
 Redo för nästa utmaning? Prova att skicka den extraherade strängen till ett sökindex, översätt den med Azure Cognitive Services, eller generera en sökbar PDF med samma textlager. Möjligheterna är oändliga, och du har nu en solid grund för alla **c# image to text**‑projekt.
 
 Känn dig fri att experimentera, justera språkinställningarna eller integrera detta kodstycke i en större applikation. Om du stöter på problem, lämna en kommentar nedan – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

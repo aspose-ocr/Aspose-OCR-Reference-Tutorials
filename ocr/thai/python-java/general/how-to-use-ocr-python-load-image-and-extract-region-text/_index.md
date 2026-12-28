@@ -42,10 +42,6 @@ title: 'วิธีใช้ OCR Python: โหลดภาพและดึ�
 url: /th/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Python: โหลดรูปภาพและดึงข้อความจากพื้นที่
 
 **วิธีใช้ OCR ใน Python** นั้นง่ายกว่าที่คุณคิด เคยมองใบแจ้งหนี้ที่สแกนแล้วสงสัยว่าจะดึงเลขที่ใบแจ้งหนี้ออกมาโดยไม่ต้องอ่านทั้งหน้าไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อลองใช้การจดจำอักขระด้วยแสง (OCR) ครั้งแรก ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนการโหลดรูปภาพสำหรับ OCR, กำหนดสี่เหลี่ยม, จดจำข้อความในพื้นที่นั้น, และสุดท้ายดึงข้อความจากพื้นที่ออกมา เมื่อเสร็จคุณจะมีสคริปต์พร้อมรันที่สามารถแยกข้อความใด ๆ ที่คุณต้องการได้
@@ -236,8 +232,3 @@ python extract_invoice.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

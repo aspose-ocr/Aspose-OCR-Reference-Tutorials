@@ -25,10 +25,6 @@ title: खोज योग्य PDF बनाएं – इमेज को EPU
 url: /hi/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # खोज योग्य PDF बनाएं – इमेज को EPUB में बदलें और टेक्स्ट जोड़ें
 
 क्या आप स्कैन किए गए रसीद या किसी भी इमेज से **searchable PDF** बनाना चाहते हैं? इस ट्यूटोरियल में हम आपको दिखाएंगे कि Aspose OCR का उपयोग करके searchable PDF कैसे बनाएं, साथ ही **इमेज को EPUB में बदलें** और **searchable text** लेयर जोड़ें—सभी एक ही C# प्रोजेक्ट में।
@@ -179,8 +175,3 @@ namespace OcrToPdfAndEpub
 ## सामान्य प्रश्न और किनारी स्थितियाँ
 
 **Q: क्या यह गैर‑अंग्रेज़ी भाषाओं के साथ काम करता है?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

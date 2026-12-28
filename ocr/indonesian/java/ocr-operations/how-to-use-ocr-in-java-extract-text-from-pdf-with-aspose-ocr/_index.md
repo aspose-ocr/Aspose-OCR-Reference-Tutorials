@@ -23,10 +23,6 @@ title: Cara Menggunakan OCR di Java – Ekstrak Teks dari PDF dengan Aspose.OCR
 url: /id/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di Java – Ekstrak Teks dari PDF dengan Aspose.OCR
 
 Pernah bertanya‑tanya **cara menggunakan OCR** untuk mengubah PDF yang dipindai menjadi teks yang dapat dicari? Anda tidak sendirian. Kebanyakan pengembang menemui kebuntuan ketika PDF datang sebagai sekumpulan gambar, dan pengekstrak teks biasa hanya mengembalikan kosong. Kabar baik? Dengan beberapa baris Java dan Aspose.OCR Anda dapat **mengekstrak teks dari PDF**, **mengonversi PDF ke gambar**, dan **mengenali PDF yang dipindai** dalam satu alur kerja yang mudah.
@@ -226,8 +222,3 @@ Setiap topik ini membangun di atas konsep inti yang telah kita bahas, jadi silak
 ---
 
 *Selamat coding! Jika Anda mengalami kendala—seperti kesalahan lisensi atau hasil null yang tidak terduga—tinggalkan komentar di bawah. Saya selalu siap untuk sesi debugging.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

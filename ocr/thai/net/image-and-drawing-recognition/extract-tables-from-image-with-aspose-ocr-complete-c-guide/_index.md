@@ -66,10 +66,6 @@ title: ดึงตารางจากภาพด้วย Aspose OCR – ค
 url: /th/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกตารางจากรูปภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **แยกตารางจากรูปภาพ** แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องแปลงใบแจ้งหนี้หรือใบเสร็จสแกนเป็นข้อมูลที่ใช้ได้ ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถ **แปลงรูปภาพเป็นตาราง** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด C#.
@@ -333,14 +329,8 @@ class Program
 
 เราเพิ่งแสดงให้คุณเห็นวิธีการ
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 - [วิธีแยกตารางจากรูปภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [แยกข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [วิธีแยกข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Run OCR on Image with Python – Complete Step‑by‑Step Guide
 url: /python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on Image with Python – Complete Step‑by‑Step Guide
 
 Ever needed to **run OCR on image** files but weren’t sure how to get reliable text out of them? You’re not alone—many developers hit the same wall when the extracted words look shaky and the confidence score is a mystery.  
@@ -323,17 +319,10 @@ A: EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed
 
 We’ve just **run OCR on image** using Python, inspected the overall confidence, and isolated any low‑confidence words that need a
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

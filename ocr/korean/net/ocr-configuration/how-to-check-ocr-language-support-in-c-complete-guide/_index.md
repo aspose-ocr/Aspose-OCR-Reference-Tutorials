@@ -84,10 +84,6 @@ title: C#에서 OCR 언어 지원 확인 – 단계별 가이드
 url: /ko/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 언어 지원 확인 – 완전 가이드
 
 많은 실제 프로젝트에서 OCR 엔진은 백그라운드에서 작동하여 스캔된 이미지를 검색 가능한 텍스트로 변환합니다. 솔루션을 배포하기 전에 **OCR 언어** 모듈을 신뢰할 수 있게 확인하는 방법이 필요합니다. 이 가이드에서는 Aspose.OCR을 사용하여 C#에서 OCR 언어 지원을 단계별로 확인하는 방법, 검증이 중요한 이유, 그리고 필요한 언어 팩이 없을 때 어떻게 대응해야 하는지를 보여줍니다.
@@ -329,11 +325,3 @@ Press any key to exit...
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR 단계별 C 가이드에서 라이선스 적용 방법](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose OCR 단계별 가이드에서 GPU 활성화 방법](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

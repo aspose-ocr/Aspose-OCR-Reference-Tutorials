@@ -21,10 +21,6 @@ title: 使用 Aspose OCR AI 在 Python 中纠正 OCR 错误——一步步指南
 url: /zh/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR AI 在 Python 中纠正 OCR 错误
 
 是否曾经想过 **如何纠正 OCR** 输出而无需花费数小时手动编辑？你并不孤单。根据我的经验，大多数开发者都会遇到同样的障碍：OCR 引擎输出充满拼写错误的文本，导致下游逻辑停滞不前。
@@ -247,8 +243,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

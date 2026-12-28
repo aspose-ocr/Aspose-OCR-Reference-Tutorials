@@ -53,10 +53,6 @@ title: การเตรียมภาพสำหรับ OCR – คู่�
 url: /th/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – คู่มือ Python ฉบับสมบูรณ์
 
 Ever wondered how to **preprocess image for OCR** so the engine actually reads what you see? You’re not alone—most developers hit the same wall when their scanned documents come out garbled. The good news? A few well‑placed steps—auto‑rotate, binarization, and denoising—can turn a messy photo into clean, machine‑readable text.
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [วิธีตั้งค่า Threshold Value ในการจดจำภาพ OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

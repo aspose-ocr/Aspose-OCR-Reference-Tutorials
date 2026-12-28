@@ -24,10 +24,6 @@ title: Come utilizzare l'OCR per riconoscere il testo scritto a mano – Guida c
 url: /it/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare OCR per riconoscere il testo scritto a mano – Guida completa
 
 Come usare OCR per appunti scritti a mano è una domanda che molti sviluppatori si pongono quando hanno bisogno di digitalizzare schizzi, verbali di riunioni o idee annotate rapidamente. In questa guida percorreremo i passaggi esatti per riconoscere il testo scritto a mano, estrarre il testo scritto a mano e trasformare un'immagine scritta a mano in stringhe pulite e ricercabili.  
@@ -218,8 +214,3 @@ All of these ideas still revolve around the core concepts of **recognize handwri
 We showed you **how to use OCR** to recognize handwritten text, extract it, and polish the result into a usable string. The full script is ready to run, the workflow is explained step‑by‑step, and you now have a checklist for common edge cases. Grab a photo of your next meeting note, plug it into the script, and let the machine do the typing for you.  
 
 Happy coding, and may your notes always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

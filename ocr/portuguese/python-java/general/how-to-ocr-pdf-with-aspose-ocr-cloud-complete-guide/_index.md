@@ -30,10 +30,6 @@ title: Como fazer OCR de PDF com Aspose OCR Cloud – Guia Completo
 url: /pt/python-java/general/how-to-ocr-pdf-with-aspose-ocr-cloud-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em PDF com Aspose OCR Cloud – Guia Completo
 
 Já se perguntou **como fazer OCR em PDF** sem precisar lidar com ferramentas pesadas de desktop? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo quando precisam de uma maneira rápida e programática de extrair texto de documentos escaneados. A boa notícia? Com o Aspose OCR Cloud você pode **extrair texto de PDF**, transformar cada página em PNG e até **salvar imagens de páginas PDF** para uso posterior, tudo a partir de um script Python organizado.
@@ -189,17 +185,10 @@ python ocr_pdf.py
 
 Você deverá ver a impressão no console do texto de cada página e uma série de arquivos PNG.
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

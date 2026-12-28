@@ -25,10 +25,6 @@ title: C# में इमेज पर OCR करें – पूर्ण Asp
 url: /hi/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें C# में – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **इमेज फ़ाइलों पर OCR करना** पड़ा है लेकिन C# प्रोजेक्ट के लिए कौन‑सी लाइब्रेरी चुनें, यह नहीं पता था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे रसीद स्कैनर, बहुभाषी संकेत पढ़ने वाले, या अभिलेखों का डिजिटलीकरण—में **इमेज से टेक्स्ट निकालना** बहुत महत्वपूर्ण है।  
@@ -197,8 +193,3 @@ ocrEngine.Settings.Language = Language.English; // or Language.Hindi, etc.
 अब आप बैच प्रोसेसिंग, OCR आउटपुट को ट्रांसलेशन API के साथ इंटीग्रेट करना, या परिणामों को सर्चेबल डेटाबेस में स्टोर करना एक्सप्लोर कर सकते हैं। अगला कदम चाहे जो भी हो, मूल पैटर्न वही रहता है: इंजन इनिशियलाइज़ करें, भाषा कॉन्फ़िगर करें, इमेज फीड करें, और टेक्स्ट पढ़ें।
 
 OCR, बहुभाषी सपोर्ट, या परफ़ॉर्मेंस ट्यूनिंग के बारे में और सवाल हैं? नीचे कमेंट करें, और खुशहाल कोडिंग!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

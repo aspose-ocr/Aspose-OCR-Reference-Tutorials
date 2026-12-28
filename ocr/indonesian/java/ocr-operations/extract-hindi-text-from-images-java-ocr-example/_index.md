@@ -23,10 +23,6 @@ title: Ekstrak Teks Hindi dari Gambar – Contoh OCR Java
 url: /id/java/ocr-operations/extract-hindi-text-from-images-java-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks Hindi dari Gambar – Contoh Java OCR
 
 Pernah membutuhkan untuk **extract Hindi text** dari dokumen yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hambatan itu saat menangani gambar multibahasa. Dalam tutorial ini kami akan membahas contoh **java ocr example** lengkap yang menunjukkan cara **convert image to text** dan, yang lebih penting, cara secara andal **extract Hindi text** menggunakan Aspose OCR.
@@ -187,8 +183,3 @@ Kami baru saja melewati contoh **java ocr example** yang sederhana yang memungki
 Silakan bereksperimen—ganti gambar contoh, coba kode bahasa lain, atau hubungkan output ke layanan terjemahan. Tidak ada batasan ketika Anda menggabungkan Aspose OCR dengan ekosistem Java. Jika Anda menemukan masalah, tinggalkan komentar di bawah atau periksa dokumentasi Aspose Java OCR untuk opsi konfigurasi yang lebih mendalam.
 
 Selamat coding, dan nikmati mengubah screenshot Hindi tersebut menjadi teks yang dapat dicari dan diedit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

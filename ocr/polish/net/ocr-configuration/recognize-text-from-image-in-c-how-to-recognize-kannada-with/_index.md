@@ -24,10 +24,6 @@ title: Rozpoznawanie tekstu z obrazu w C# – jak rozpoznać język kannada przy
 url: /pl/net/ocr-configuration/recognize-text-from-image-in-c-how-to-recognize-kannada-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu w C# – jak rozpoznać język Kannada przy użyciu Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać tekst z obrazu**, ale język był czymś egzotycznym, jak Kannada? Nie jesteś jedyny — wielu programistów napotyka ten problem przy tworzeniu wielojęzycznych aplikacji skanujących. Dobra wiadomość? Z Aspose.OCR możesz pobrać pakiet językowy Kannada raz, a następnie uruchamiać OCR całkowicie offline. W tym tutorialu przeprowadzimy Cię przez cały proces, od pobrania zasobów językowych po wyodrębnienie tekstu w języku Kannada z obrazu.
@@ -208,8 +204,3 @@ Teraz wiesz, jak **rozpoznawać tekst z obrazu** w C# przy użyciu Aspose.OCR, k
 Kolejne kroki? Spróbuj **extract Kannada text from image** w zadaniu wsadowym, zintegrować silnik z endpointem ASP.NET Core lub eksperymentować z opcjami przetwarzania wstępnego, aby zwiększyć dokładność przy niskiej jakości skanach. Nie ma granic, gdy połączysz solidną bibliotekę OCR z odrobiną pomysłowości w C#.
 
 Miłego kodowania i niech Twoje obrazy zawsze będą krystalicznie czyste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

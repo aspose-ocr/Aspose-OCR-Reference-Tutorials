@@ -23,10 +23,6 @@ title: hur man använder OCR – Extrahera text från PDF med Python
 url: /sv/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man använder OCR – Extrahera text från PDF med Python
 
 Har du någonsin funderat **hur man använder OCR** för att dra ut text ur ett skannat kontrakt, kvitto eller e‑bok? Du är inte ensam. I många verkliga projekt är PDF‑filen du får bara en bild, och utan OCR kan du varken söka, indexera eller analysera innehållet.  
@@ -224,8 +220,3 @@ Lycklig kodning, och må dina PDF:er alltid vara sökbara!
 ![exempel på hur man använder OCR](/images/ocr_workflow.png "how to use OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

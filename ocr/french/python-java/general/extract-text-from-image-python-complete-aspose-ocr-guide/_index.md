@@ -23,10 +23,6 @@ title: Extraire du texte d’une image avec Python – Guide complet Aspose OCR
 url: /fr/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image Python – Guide complet Aspose OCR
 
 Vous avez déjà eu besoin de **extract text from image python** mais vous n'étiez pas sûr de la bibliothèque capable de gérer un mélange de caractères latins et cyrilliques ? Vous n'êtes pas le seul — les développeurs rencontrent constamment ce problème lorsqu'ils effectuent de l'OCR sur des captures d'écran multilingues.  
@@ -203,8 +199,3 @@ Vous avez un autre cas d'utilisation ou vous êtes tombé sur un problème ? L
 ![Exemple d'extraction de texte d'une image Python](/images/extract-text-from-image-python.png "Capture d'écran montrant la sortie OCR – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

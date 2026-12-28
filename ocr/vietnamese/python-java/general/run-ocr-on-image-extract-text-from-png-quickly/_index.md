@@ -23,10 +23,6 @@ title: Chạy OCR trên hình ảnh – Trích xuất văn bản từ PNG nhanh 
 url: /vi/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Ảnh – Trích Xuất Văn Bản từ PNG Nhanh Chóng
 
 Bạn đã bao giờ cần **chạy OCR trên file ảnh** nhưng không biết bắt đầu từ đâu? Có thể bạn có một bài viết đã quét lưu dưới dạng `article.png` và chỉ muốn lấy văn bản thuần, hoặc bạn cần một PDF có thể tìm kiếm để lưu trữ. Dù sao, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng ta sẽ đi qua việc trích xuất văn bản từ PNG, nhận dạng hình ảnh văn bản, và thậm chí chuyển PNG thành PDF có thể tìm kiếm — tất cả chỉ với một vài dòng code.
@@ -208,8 +204,3 @@ Kết hợp đoạn này với bước OCR nếu bạn cần phiên bản có th
 Bây giờ bạn đã biết **cách chạy OCR trên file ảnh**, **cách trích xuất văn bản từ PNG**, **cách nhận dạng hình ảnh văn bản** cho các tác vụ downstream, **cách tạo PDF có thể tìm kiếm**, và **cách chuyển PNG sang PDF** khi bạn chỉ cần một bản lưu trữ đơn giản. Script được cung cấp là một giải pháp hoàn chỉnh, sao chép‑dán, hoạt động ngay, và các phần tùy chọn cho phép bạn tùy chỉnh đầu ra cho quy trình làm việc của mình.
 
 ### Tiếp theo là gì?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

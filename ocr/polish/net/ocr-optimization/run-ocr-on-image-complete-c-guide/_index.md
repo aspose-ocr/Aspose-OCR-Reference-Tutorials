@@ -52,10 +52,6 @@ title: Uruchom OCR na obrazie – Kompletny przewodnik C#
 url: /pl/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom OCR na obrazie – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **uruchomić OCR na obrazie** i nie wiedziałeś, od czego zacząć? Nie jesteś sam; wielu programistów napotyka tę barierę, gdy po raz pierwszy próbują odczytać tekst z danych obrazu. Dobrą wiadomością jest to, że kilkoma liniami C# możesz wyodrębnić tekst z zeskanowanych paragonów, PDF‑ów lub dowolnego zdjęcia, które podasz. W tym przewodniku przejdziemy przez kompletny, gotowy do uruchomienia przykład, który pokazuje także, jak **załadować obraz do OCR**, skorzystać z przyspieszenia GPU i bezpiecznie ograniczyć zużycie pamięci.
@@ -222,8 +218,3 @@ Wypróbuj to na kilku różnych układach paragonów, dopasuj konfigurację i zo
 - [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

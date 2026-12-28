@@ -69,10 +69,6 @@ title: 使用 Python 在圖片上執行 OCR – 完整逐步教學
 url: /zh-hant/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 進行圖像 OCR – 完整步驟指南
 
 曾經需要 **對圖像執行 OCR**，卻不確定如何取得可靠的文字嗎？你並不孤單——許多開發者在抽取出的文字顯得搖晃且信心分數成謎時，都會卡在同一個問題上。
@@ -328,8 +324,3 @@ A: 若安裝了相容的 GPU 與 PyTorch，EasyOCR 會自動使用 CUDA。執行
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

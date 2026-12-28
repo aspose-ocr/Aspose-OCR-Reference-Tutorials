@@ -28,10 +28,6 @@ title: 在 C# 中识别手写文本 – 完整逐步指南
 url: /zh/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别手写文本 – 完整分步指南
 
 是否曾经需要**识别手写文本**却不确定该选用哪个 API？你并不孤单——手写笔记随处可见，从会议记录到课堂白板，将它们转换为可搜索的字符串常常像魔法一样。
@@ -237,8 +233,3 @@ class Program
 - [使用 Aspose.OCR 识别行 – 从图像中提取文本](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

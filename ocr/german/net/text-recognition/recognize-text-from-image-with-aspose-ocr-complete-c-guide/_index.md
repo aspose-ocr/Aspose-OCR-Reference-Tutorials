@@ -24,10 +24,6 @@ title: Text aus Bild mit Aspose OCR erkennen – Vollständiger C#‑Leitfaden
 url: /de/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild erkennen – Vollständiges C#‑Tutorial
 
 Haben Sie jemals **recognize text from image** müssen, aber die Ergebnisse fehlten domain‑spezifische Wörter? Sie sind nicht allein. In vielen Projekten – Rechnungs‑Scanning, Ausweis‑Lesen oder einfach das Extrahieren von Bildunterschriften aus Screenshots – ist die Standard‑OCR‑Engine einfach nicht intelligent genug für Ihren Wortschatz.  
@@ -199,8 +195,3 @@ Jeder dieser Punkte baut auf dem in diesem Leitfaden gelegten Fundament auf und 
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf ein Problem stoßen, hinterlassen Sie unten einen Kommentar oder prüfen Sie die Aspose.OCR‑Dokumentation für tiefere Konfigurationsoptionen. Denken Sie daran, ein gut gestaltetes custom dictionary ist oft das Geheimrezept, das mittelmäßige OCR in messerscharfe Textextraktion verwandelt.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

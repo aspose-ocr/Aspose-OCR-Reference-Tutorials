@@ -25,10 +25,6 @@ title: Criar PDF pesquisável com OCR em lote – Guia C#
 url: /pt/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável com OCR em lote – Guia C#  
 
 Já precisou **criar arquivos PDF pesquisáveis** a partir de uma montanha de imagens digitalizadas, mas ficou travado na primeira etapa? Você não está sozinho—a maioria dos desenvolvedores encontra o mesmo obstáculo ao lidar com digitalizações bagunçadas, páginas irregulares ou simplesmente conversão em massa.  
@@ -226,8 +222,3 @@ Agora você tem uma solução **completa e pronta para produção** para **criar
 Próximos passos? Experimente adicionar um esquema de nomenclatura personalizado, conectar um framework de logging para capturar pontuações de confiança do OCR, ou experimentar outros `ImageFilters` como `Sharpen()` para texto fraco. A API Aspose OCR é flexível o suficiente para crescer com suas necessidades.
 
 Feliz codificação, e que seus PDFs estejam sempre pesquisáveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

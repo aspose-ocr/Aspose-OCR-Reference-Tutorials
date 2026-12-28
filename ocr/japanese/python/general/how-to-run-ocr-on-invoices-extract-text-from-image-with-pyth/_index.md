@@ -20,10 +20,6 @@ title: 請求書でOCRを実行する方法 – Pythonで画像からテキス�
 url: /ja/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 請求書で OCR を実行する方法 – Python で画像からテキストを抽出
 
 スキャンした請求書で **OCR を実行** し、クリーンで検索可能なテキストを取得したいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者は、生の OCR 出力が綴りミスや乱れた改行、句読点の欠落でいっぱいになる壁にぶつかります。このチュートリアルでは、**画像からテキストを抽出** するだけでなく、Aspose AI モデルによるポストプロセッシングで **OCR の精度を向上** させるフルスタックソリューションを順に解説します。
@@ -278,8 +274,3 @@ ai.set_post_processor([simple_spell_check, extract_totals], None)
 いくつか異なる請求書レイアウト（手書きのレシートやスキャンした契約書など）で試してみてください。同じパイプラインは最小限の調整で適応でき、構造化された OCR + AI の組み合わせがあらゆる文書自動化プロジェクトに汎用的なツールであることを実証します。
 
 このガイドが役立ったと思ったら、チームメンバーと共有したり、Aspose パッケージをホストしているリポジトリにスターを付けてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

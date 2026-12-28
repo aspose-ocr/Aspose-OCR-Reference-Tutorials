@@ -24,10 +24,6 @@ title: Wykonaj OCR na obrazie – przekształć odręczny obraz w tekst
 url: /pl/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie – Pełnostackowe wyodrębnianie odręcznego tekstu
 
 Kiedykolwiek potrzebowałeś **wykonać OCR na obrazie**, ale nie byłeś pewien, czy silnik poradzi sobie z niechlujnym pismem ręcznym? Nie jesteś sam. W wielu rzeczywistych aplikacjach — pomyśl o skanerach paragonów czy narzędziach do notatek — natrafisz na zdjęcia bazgrołów, które trzeba przekształcić w zwykły tekst.  
@@ -223,8 +219,3 @@ Przeszliśmy razem przez konkretny przykład, jak **wykonać OCR na obrazie**, s
 Od tego momentu możesz **wyodrębniać tekst z jpg** w trybie masowym, podsyłać wynik do aplikacji do notatek lub połączyć go z syntezą mowy dla dostępności. Możliwości są nieograniczone, a powyższy kod daje solidną bazę do dalszych eksperymentów.
 
 Masz własny pomysł — może inny format pliku lub ciekawy trik przetwarzania wstępnego? Dodaj komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania i miłego przekształcania bazgrołów w cyfrowe złoto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

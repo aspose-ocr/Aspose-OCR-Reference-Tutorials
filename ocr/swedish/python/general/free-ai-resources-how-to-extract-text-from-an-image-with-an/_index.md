@@ -58,10 +58,6 @@ title: 'Gratis AI-resurser: Så extraherar du text från en bild med en OCR-moto
 url: /sv/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gratis AI-resurser: Extrahera text från en bild med en OCR-motor i Python
 
 Har du någonsin undrat hur man **extract text image** filer utan att betala för dyra SaaS-plattformar? Du är inte ensam. I många projekt—kvitton, ID-kort, handskrivna anteckningar—behöver du ett pålitligt sätt att läsa text från bilder, och du vill hålla pipeline'n slank.  
@@ -297,8 +293,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

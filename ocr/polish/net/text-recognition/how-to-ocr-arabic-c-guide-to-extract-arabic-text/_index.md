@@ -24,10 +24,6 @@ title: Jak zrobić OCR arabskiego – przewodnik C# do wyodrębniania arabskiego
 url: /pl/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR arabskiego – kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak wykonać OCR arabskiego** tekstu bezpośrednio ze zeskanowanego kontraktu lub zrzutu ekranu? Nie jesteś jedyny — programiści ciągle pytają: „Czy naprawdę mogę wyodrębnić arabskie znaki z pliku PNG bez utraty kierunkowości?” Krótką odpowiedzią jest tak, a ten przewodnik przeprowadzi Cię przez cały proces, od wczytania obrazu po wyświetlenie wyniku.
@@ -198,8 +194,3 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć to z **extract text from PNG** 
 Jeśli napotkasz problem lub masz sprytną optymalizację do podzielenia się, zostaw komentarz poniżej. Szczęśliwego kodowania!  
 
 ![przykład jak wykonać OCR arabskiego](arabic-ocr-example.png){alt="przykład jak wykonać OCR arabskiego"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

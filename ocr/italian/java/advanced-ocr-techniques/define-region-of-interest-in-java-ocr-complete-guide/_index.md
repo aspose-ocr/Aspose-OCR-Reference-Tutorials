@@ -51,10 +51,6 @@ title: Come aggiungere la dipendenza Maven per Java OCR e definire la ROI
 url: /it/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere la dipendenza Maven per Java OCR e definire ROI
 
 Se hai bisogno di **riconoscere testo in Java** ma vuoi limitare la scansione a una parte specifica di un'immagine, il primo passo è aggiungere la **dipendenza Maven per Java OCR** per Aspose OCR. Questo tutorial ti guida nell'aggiungere l'artifact Maven, configurare una regione di interesse (ROI) e estrarre il testo desiderato—perfetto per elaborare ricevute, fatture o qualsiasi documento in cui il testo rilevante si trovi in una posizione prevedibile.
@@ -200,11 +196,3 @@ ROI text: TOTAL $12.34
 - [Estrai testo da immagine con Aspose Ocr Java Guida rapida](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Esempio Aspose Ocr Java: estrarre testo da una regione](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [Carica immagine per OCR: estrarre testo da regione Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

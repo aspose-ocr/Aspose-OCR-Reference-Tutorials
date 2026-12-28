@@ -58,10 +58,6 @@ title: 如何 deskew 图像以进行 OCR – 完整的 Java 预处理指南
 url: /zh/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何对图像进行去倾斜以用于 OCR – 完整的 Java 预处理指南
 
 是否曾想过在将图像文件送入 OCR 引擎之前 **how to deskew image**？你并不孤单。在许多真实项目中——比如扫描的发票、手写表单或旧报纸档案——倾斜的扫描会严重削弱识别准确率。好消息是，只需几行 Java 代码和 Aspose OCR 库，你就可以把图片矫正、清理并二值化，让 OCR 引擎像专业人士一样读取它们。
@@ -236,11 +232,6 @@ Total                $6.50
 **测试环境：** Aspose.OCR 23.12 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -254,11 +245,3 @@ Total                $6.50
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Reduce Image Noise In Ocr With Aspose Full Java Guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: AI által generált szöveg javítása egy egyedi helyesírás‑ellenőr
 url: /hu/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyes AI által generált szöveg egy egyedi helyesírás‑ellenőrző post‑processzorral
 
 Ha **helyes AI által generált szöveget** kell javítania, ez az útmutató egy tömör módot mutat be Pythonban. A **spell checking text** alkalmazásával post‑processzorként automatikusan megtisztíthatja a nyelvi modell által előállított elütéseket vagy nyelvtani hibákat.
@@ -226,8 +222,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

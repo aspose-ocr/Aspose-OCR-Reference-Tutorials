@@ -46,10 +46,6 @@ title: Распознавание текста на изображении в C#
 url: /ru/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста на изображении в C# – Полный учебник по OCR
 
 Когда‑нибудь задумывались, как **распознавать текст на изображении** напрямую со сканированной фотографии с помощью C#? Вы не одиноки. Будь то оцифровка старых чеков, извлечение данных из визитной карточки или просто преобразование низкокачественного скана в редактируемый текст — возможность извлекать текст из изображения — полезный навык, который должен быть у каждого разработчика.
@@ -239,8 +235,3 @@ Console.WriteLine(text);
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

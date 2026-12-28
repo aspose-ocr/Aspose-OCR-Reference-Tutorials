@@ -22,10 +22,6 @@ title: مثال جافا OCR – التعرف على صورة النص باست�
 url: /ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال java ocr – التعرف على نص الصورة – دليل Aspose OCR Java الكامل
 
 إذا كنت تبحث عن **مثال java ocr** يتيح لك **استخراج النص من صورة** بسرعة وموثوقية، فأنت في المكان الصحيح. في العديد من المشاريع الواقعية، أكبر عائق ليس محرك OCR نفسه بل الحصول على الإعدادات الصحيحة—خاصة عندما تريد تسريعًا باستخدام GPU ودقة عالية. يشرح هذا الدليل برنامج Java كامل قابل للتنفيذ يُظهر **كيفية ما قبل معالجة OCR**، ويستفيد من الباني السلس لـ Aspose OCR، ويشير أيضًا إلى إنشاء **PDF قابل للبحث باستخدام OCR** لاحقًا.
@@ -203,8 +199,3 @@ public class GpuOcrDemo {
 **آخر تحديث:** 2026-02-27  
 **تم الاختبار مع:** Aspose.OCR 23.10 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

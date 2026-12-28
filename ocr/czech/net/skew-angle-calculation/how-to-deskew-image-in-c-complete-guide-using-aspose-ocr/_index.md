@@ -24,10 +24,6 @@ title: Jak vyrovnat zkosení obrázku v C# – Kompletní průvodce s využitím
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narovnat obrázek v C# – Kompletní průvodce s použitím Aspose OCR
 
 Už jste se někdy zamýšleli **jak narovnat obrázek** soubory, které vyšli ze skeneru nakloněné pod podivným úhlem? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když se snaží extrahovat text z účtenek, faktur nebo ručně psaných poznámek. Dobrou zprávou je, že s Aspose OCR můžete opravit otočení obrázku a získat čistý, prohledávatelný text během několika řádků.
@@ -214,8 +210,3 @@ Další kroky, které můžete prozkoumat:
 - Experimentování s různými OCR nastaveními, jako `ocrEngine.Settings.Language` nebo `ocrEngine.Settings.RecognitionMode`, pro zlepšení přesnosti u dokumentů v jiných jazycích než angličtině.  
 
 Vyzkoušejte to, upravte nastavení a nechte engine udělat těžkou práci. Jako vždy, pokud narazíte na problém nebo máte chytrou optimalizaci, podělte se o ni v komentáři níže. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

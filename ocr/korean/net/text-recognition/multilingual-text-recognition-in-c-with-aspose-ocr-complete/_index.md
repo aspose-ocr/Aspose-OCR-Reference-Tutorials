@@ -22,10 +22,6 @@ title: C#와 Aspose OCR을 이용한 다국어 텍스트 인식 – 완전 가�
 url: /ko/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR을 이용한 다국어 텍스트 인식 – 완전 가이드
 
 .NET 앱에서 **다국어 텍스트 인식**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 라틴 문자와 키릴 문자가 모두 포함된 이미지 파일에서 *extract text from image* 하는 방법을 지속적으로 묻습니다. 이 튜토리얼에서는 Aspose OCR을 사용한 실전 솔루션을 단계별로 살펴보며 **load image for OCR**부터 **run OCR recognition**, 그리고 최종적으로 **recognize Cyrillic characters**까지 모두 다룹니다.
@@ -243,8 +239,3 @@ class Program
 ---
 
 ![다국어 텍스트 인식 흐름을 보여주는 다이어그램 – 이미지 로드, 언어 설정, OCR 실행, 텍스트 얻기](/images/multilingual-ocr-flow.png "다국어 텍스트 인식 흐름 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

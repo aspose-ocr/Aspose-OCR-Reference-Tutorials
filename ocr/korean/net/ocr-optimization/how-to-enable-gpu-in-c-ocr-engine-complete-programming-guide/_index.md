@@ -30,10 +30,6 @@ title: C# OCR 엔진에서 GPU 활성화 방법 – 완전한 프로그래밍 �
 url: /ko/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR 엔진에서 GPU 활성화 방법 – 완전 프로그래밍 가이드
 
 OCR 작업을 C#에서 실행할 때 **GPU를 어떻게 활성화하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—특히 고해상도 스캔을 처리할 때 CPU 전용 처리 속도가 느려지는 문제에 많은 개발자가 부딪히고 있습니다.  
@@ -216,17 +212,10 @@ Console.ReadKey();
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

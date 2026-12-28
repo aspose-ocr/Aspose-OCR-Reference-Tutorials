@@ -24,10 +24,6 @@ title: OCR gambar ke JSON dalam C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/text-recognition/ocr-image-to-json-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr image ke json di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan **ocr image ke json** tetapi tidak yakin pustaka mana yang harus dipilih atau bagaimana mendapatkan hasil yang terformat rapi? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—pemindaian struk, verifikasi ID, atau pengarsipan dokumen sederhana—Anda ingin mengekstrak teks dari gambar dan menghasilkan payload JSON bersih yang dapat dikonsumsi layanan hilir.
@@ -221,8 +217,3 @@ Anda kini memiliki **solusi lengkap, mandiri untuk ocr image ke json** di C#. De
 Selanjutnya Anda dapat menjelajahi **extract text from image** untuk tipe file lain (PDF, TIFF multi‑halaman), bereksperimen dengan bahasa berbeda, atau mengalirkan JSON ke penyimpanan NoSQL untuk analitik. Langit adalah batasnya—ingatlah untuk menangani error dengan elegan dan perhatikan lisensi saat skala meningkat.
 
 Selamat coding, semoga pipeline OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

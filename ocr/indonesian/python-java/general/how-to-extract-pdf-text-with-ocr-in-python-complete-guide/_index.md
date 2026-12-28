@@ -53,10 +53,6 @@ title: Cara Mengekstrak Teks PDF dengan OCR di Python – Panduan Lengkap
 url: /id/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Teks PDF dengan OCR di Python – Panduan Lengkap
 
 Pernah bertanya-tanya **cara mengekstrak PDF** ketika file hanya berupa gambar yang dipindai? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata—seperti kontrak, faktur, atau arsip bersejarah—PDF yang Anda terima tidak memiliki teks yang dapat dipilih. Kabar baik? Beberapa baris Python dapat mengubah halaman yang hanya berupa gambar menjadi teks yang dapat dicari dan diedit.
@@ -229,17 +225,10 @@ Ada pertanyaan atau menemukan PDF yang aneh? Tinggalkan komentar, dan selamat co
 
 ![Cara mengekstrak PDF menggunakan OCR di Python](image.png "Cara mengekstrak PDF menggunakan OCR di Python")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah-demi-Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Αναγνώριση κινεζικού κειμένου με .NET OCR �
 url: /el/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κινεζικού κειμένου με .NET OCR – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κινεζικό κείμενο** από ένα σαρωμένο έγγραφο αλλά δεν θέλετε καθυστέρηση δικτύου; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν πολυγλωσσικό σαρωτή αποδείξεων είτε ένα εργαλείο διατήρησης κληρονομιάς, η δυνατότητα **εξαγωγής κειμένου από εικόνα** τοπικά είναι πραγματικός παράγοντας αλλαγής.
@@ -234,8 +230,3 @@ Arabic OCR Output:
 - [αναγνώριση κειμένου σε εικόνα με Aspose OCR για πολλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Εξαγωγή Κειμένου από Εικόνα – Αναγνώριση Γραμμής με Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

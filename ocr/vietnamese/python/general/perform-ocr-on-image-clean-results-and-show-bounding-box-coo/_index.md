@@ -23,10 +23,6 @@ title: Thực hiện OCR trên hình ảnh – Làm sạch kết quả và hiể
 url: /vi/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh – Làm sạch kết quả và hiển thị tọa độ Bounding Box
 
 Bạn đã bao giờ cần **perform OCR on image** nhưng luôn nhận được văn bản lộn xộn và không chắc mỗi từ nằm ở đâu trên ảnh? Bạn không phải là người duy nhất. Trong nhiều dự án—số hoá hoá đơn, quét biên lai, hay chỉ đơn giản là trích xuất văn bản—việc có được đầu ra OCR thô chỉ là rào cản đầu tiên. Tin tốt là gì? Bạn có thể làm sạch đầu ra đó và ngay lập tức xem tọa độ bounding box của mỗi vùng mà không cần viết một loạt mã lặp lại.
@@ -178,8 +174,3 @@ Bạn vừa học được **cách thực hiện OCR trên hình ảnh**, làm s
 Nếu gặp bất kỳ vấn đề nào, hãy nhớ rằng lợi thế lớn nhất đến từ một bước post‑processing vững chắc; một chuỗi sạch sẽ dễ làm việc hơn rất nhiều so với một đống ký tự thô.
 
 Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn gọn gàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

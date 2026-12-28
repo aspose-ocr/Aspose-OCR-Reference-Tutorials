@@ -24,10 +24,6 @@ title: Cách OCR văn bản tiếng Ả Rập và Hindi bằng Aspose OCR
 url: /vi/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách nhận dạng OCR tiếng Ả Rập và Hindi bằng Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách nhận dạng OCR tiếng Ả Rập** với các ký tự viết từ phải‑sang‑trái, đồng thời trích xuất các glyph Hindi từ một biên lai chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề tương tự khi họ cần **nhận dạng văn bản tiếng Ả Rập** và **nhận dạng văn bản tiếng Hindi** trong cùng một quy trình.  
@@ -191,8 +187,3 @@ Từ đây bạn có thể khám phá:
 * **Phát hiện ngôn ngữ hỗn hợp** – đưa bitmap thô vào mô hình nhận dạng ngôn ngữ trước khi chọn enum.  
 
 Hãy thử, điều chỉnh các bước tiền xử lý, và bạn sẽ thấy độ chính xác OCR tăng nhanh. Nếu bạn gặp bất kỳ vấn đề nào, hãy gửi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

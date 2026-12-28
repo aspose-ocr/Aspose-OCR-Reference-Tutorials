@@ -32,10 +32,6 @@ title: Szövegkép felismerése az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szövegkép felismerése Aspose OCR-rel – Teljes C# útmutató
 
 Valaha szükséged volt **szövegkép felismerésére**, de nem tudtad, melyik könyvtár ad tiszta eredményeket a bonyolult beállítások nélkül? Nem vagy egyedül. Sok projektben—számlafeldolgozás, beolvasott könyvek archiválása vagy gyors adatbevitel—a kép szövegének kinyerése mindennapi problémát jelent.  
@@ -211,8 +207,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan vonjunk ki szöveget képből Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

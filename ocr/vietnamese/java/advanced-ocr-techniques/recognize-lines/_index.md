@@ -67,12 +67,6 @@ url: /vi/java/advanced-ocr-techniques/recognize-lines/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Aspose OCR Java – Nhận dạng các dòng trong hình ảnh
 
 ## Giới thiệu
@@ -209,10 +203,3 @@ Sử dụng **aspose ocr java example** để trích xuất văn bản từ hìn
 - [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ phát hiện vùng](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Trích xuất văn bản từ hình ảnh bằng Aspose.OCR – Ký tự cho phép](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Chuyển đổi hình ảnh thành văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

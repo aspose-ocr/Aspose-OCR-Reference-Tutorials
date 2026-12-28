@@ -69,10 +69,6 @@ title: Javaで手書きメモを含む画像をOCRでテキストに変換する
 url: /ja/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 手書きメモを含むJavaで画像をテキストにOCRする方法
 
 ソースが書き込みのある買い物リストや会議のメモだったら、**画像をテキストにOCRする方法**を知りたくなりますよね。実は多くの実装で、開発者は手書きメモを読み取り、手動で再入力することなく検索可能なテキストに変換する必要があります。
@@ -327,11 +323,3 @@ Java で **画像をテキストにOCRする方法** を最初から最後まで
 - [How To Ocr Image In Java Handwritten Notes With Spell Check](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

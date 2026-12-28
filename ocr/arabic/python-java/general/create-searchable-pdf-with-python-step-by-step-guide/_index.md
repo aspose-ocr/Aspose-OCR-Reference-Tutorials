@@ -50,10 +50,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام بايثون �
 url: /ar/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث باستخدام بايثون – دليل خطوة بخطوة
 
 هل تساءلت يومًا كيف تُنشئ **PDF قابل للبحث** من صفحة ممسوحة ضوئيًا دون الحاجة إلى التعامل مع عشرات الأدوات؟ لست وحدك. في العديد من سير عمل المكاتب، يتم وضع ملف TIFF أو JPEG ممسوح على محرك مشاركة، ويتعين على الشخص التالي نسخ‑لصق النص يدويًا—مما يسبب الألم، الأخطاء، وإضاعة الوقت.  
@@ -233,8 +229,3 @@ pdf_save_options.compression = "None"
 - [كيفية التعرف الضوئي على النص في PDF باستخدام .NET مع Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何使用 Aspose OCR 记录 AI – 自定义日志记录器示例
 url: /zh/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 记录 AI – 自定义日志记录器示例
 
 有没有想过 **如何记录 AI**，在使用 Aspose OCR 时？也许你尝试过默认的控制台日志记录器，然后想，“这样可以，但能不能更美观一点或把日志写入文件？”你并不孤单。在本教程中，我们将完整演示 **自定义日志记录器示例**，展示所需的代码，并解释每一步为何重要。
@@ -228,8 +224,3 @@ def file_logger(message: str):
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Tekst extraheren uit afbeelding met Python OCR – Complete gids
 url: /nl/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren met Python OCR – Complete gids
 
 Heb je ooit **tekst uit een afbeelding** moeten extraheren, maar wist je niet welke bibliotheek meerdere talen automatisch aankon? Je bent niet de enige—ontwikkelaars vragen voortdurend *hoe OCR‑tekst te extraheren* bij internationale documenten, bonnetjes of gescande flyers. In deze tutorial lopen we een praktisch Python‑voorbeeld door dat niet alleen tekst uit een afbeelding haalt, maar ook **de taal detecteert** tijdens het proces, waardoor meertalige afbeelding‑OCR een fluitje van een cent wordt.
@@ -210,8 +206,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeelding omzetten naar tekst – OCR uitvoeren op afbeelding vanuit URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

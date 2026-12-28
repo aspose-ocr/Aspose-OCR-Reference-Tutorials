@@ -51,10 +51,6 @@ title: Python ile Aranabilir PDF Oluşturma – Adım Adım Kılavuz
 url: /tr/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Aranabilir PDF Oluşturma – Adım Adım Kılavuz
 
 Hiç bir taranmış sayfadan **aranabilir PDF** oluşturmanın, onlarca aracı bir arada kullanmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok ofis iş akışında taranmış bir TIFF veya JPEG ortak bir sürücüye düşer ve bir sonraki kişi metni elle kopyala‑yapıştırmak zorunda kalır—acı verici, hataya açık ve zaman kaybettirici.  
@@ -229,14 +225,8 @@ Sonraki adımlar? Bu betiği bir dosya izleyiciyle zincirleyerek, bir klasöre d
 
 ![Taranmış görüntü → OCR motoru → aranabilir PDF (create searchable pdf) akışını gösteren diyagram](searchable-pdf-flow.png "Aranabilir pdf akış diyagramı")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 - [Aspose.OCR ile .NET'te PDF'yi OCR'lamak](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

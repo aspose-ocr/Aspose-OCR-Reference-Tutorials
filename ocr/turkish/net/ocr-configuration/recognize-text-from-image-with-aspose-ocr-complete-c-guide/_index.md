@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüden Metin Tanıma – Tam C# Rehberi
 url: /tr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden metin tanıma Aspose OCR ile – Tam C# Kılavuzu
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz mu ama yapılandırma detayları yüzünden takıldınız mı? Yalnız değilsiniz. Birçok geliştirici, OCR motoru çalışma zamanında dil paketlerini indirmeye çalıştığında ya da bir işaret fotoğrafındaki Çince karakterleri çıkaramadığında bir duvara çarpar.  
@@ -201,8 +197,3 @@ Aspose OCR kullanarak C# içinde **görüntüden metin tanıma**yı nasıl yapac
 Yukarıdaki tam, çalıştırılabilir kod, gerçek projelere kolayca entegre edebileceğiniz pratik bir iş akışı gösteriyor. Bundan sonra farklı görüntü kaliteleriyle deney yapın, hata yönetimi ekleyin veya çıktıyı daha büyük bir sisteme entegre edin. Olanaklar neredeyse sınırsız.
 
 Diğer diller, performans ayarlamaları veya bulut dağıtımı hakkında sorularınız mı var? Yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

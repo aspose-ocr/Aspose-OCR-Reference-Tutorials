@@ -21,10 +21,6 @@ title: JavaでOCRを使用する方法 – 画像からテキストを抽出し�
 url: /ja/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRを使用する方法 – 画像からテキストを抽出し、スペル補正を行う
 
 ぼやけたレシートの写真をきれいで検索可能なテキストに変換する **OCRの使い方** を疑問に思ったことはありませんか？ あなただけではありません。経費管理アプリ、請求書デジタル化パイプライン、あるいは簡単なメモ取りスクリプトなど、多くのプロジェクトで画像から信頼できるテキストを取得することが最初のハードルです。
@@ -209,8 +205,3 @@ A: もちろんです。下流処理で生の OCR 出力が必要な場合は `s
 コーディングを楽しんでください。そして、OCR の結果がコーヒーで汚れたレシートよりも常にクリアでありますように！
 
 ![OCRの使用方法を示す図：画像 → OCRエンジン → 補正されたテキストのフロー]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

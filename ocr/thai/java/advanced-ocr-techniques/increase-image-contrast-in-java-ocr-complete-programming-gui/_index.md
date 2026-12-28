@@ -68,8 +68,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -80,10 +80,6 @@ tags:
 title: เพิ่มความคมชัดของภาพใน Java OCR – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 url: /th/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # เพิ่มคอนทราสต์ของภาพใน Java OCR – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
@@ -335,8 +331,3 @@ Builder ของ Aspose รองรับ `addGrayscale()` – เพิ่ม
 
 **ถาม: การลดสัญญาณรบกวนต่างจากการเพิ่มคมอย่างไร?**  
 ตอบ: การลดสัญญาณรบกวนทำให้พิกเซลสุ่มที่ไม่ต้องการเรียบลง, ส่วนการเพิ่มคมทำให้ขอบเส้นชัดเจนขึ้น การทำตามลำดับนี้ (ลดสัญญาณรบกวน → เพิ่มคม) ให้ผลลัพธ์ที่ดีที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

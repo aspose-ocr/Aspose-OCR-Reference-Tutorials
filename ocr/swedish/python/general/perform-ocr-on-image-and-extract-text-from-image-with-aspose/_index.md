@@ -33,10 +33,6 @@ title: Utför OCR på bild och extrahera text från bild med Aspose
 url: /sv/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild och extrahera text från bild med Aspose
 
 Om du behöver **utföra OCR på bild**‑filer i Python visar den här guiden en komplett end‑to‑end‑lösning. Genom att använda Aspose OCR tillsammans med Aspose AI‑postprocessorn kan du på ett pålitligt sätt **extrahera text från bild**‑filer och förbättra rå OCR‑utdata med en lättviktig språkmodell.
@@ -249,8 +245,3 @@ Följande handledningar behandlar närliggande ämnen som bygger på teknikerna 
 - [Extrahera text från bild med Aspose OCR & AI – Full steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
 - [Hur man korrigerar OCR‑fel – Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bild Python – Komplett Aspose OCR‑guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

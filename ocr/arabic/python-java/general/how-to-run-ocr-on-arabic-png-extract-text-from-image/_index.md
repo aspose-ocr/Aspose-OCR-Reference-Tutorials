@@ -22,10 +22,6 @@ title: كيفية تشغيل OCR على صورة PNG عربية – استخرا
 url: /ar/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على PNG عربي – استخراج النص من الصورة
 
 هل تساءلت يومًا **كيف تشغّل OCR** على صورة تحتوي على نص عربي؟ ربما لديك إيصالًا ممسوحًا، مخطوطة تاريخية، أو مجرد لقطة شاشة لمنشور على وسائل التواصل الاجتماعي وتحتاج النص بصيغة قابلة للبحث. لست وحدك—المطورون حول العالم يواجهون هذه المشكلة عند التعامل مع اللغات من اليمين إلى اليسار.
@@ -222,8 +218,3 @@ ocr_engine.set_image(Imaging.Image.from_pil(prepped))
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

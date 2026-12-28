@@ -70,10 +70,6 @@ url: /cs/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést převod obrazu na text ze streamu s Aspose OCR
 
 V tomto tutoriálu se naučíte, jak převést surový image stream na prohledávatelný, editovatelný text pomocí **Aspose.OCR for .NET**. Ať už budujete pipeline pro zpracování dokumentů, automatizujete zadávání dat, nebo jen experimentujete s OCR, níže uvedené kroky vás provedou od PNG streamu k čistému řetězci během několika řádků C# kódu.
@@ -188,14 +184,8 @@ Nyní ovládáte **image to text conversion** ze streamu pomocí Aspose OCR pro 
 **Testováno s:** Aspose.OCR 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak OCR obrázek – provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

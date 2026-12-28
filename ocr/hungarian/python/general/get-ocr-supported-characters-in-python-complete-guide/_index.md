@@ -61,10 +61,6 @@ title: OCR által támogatott karakterek lekérése Pythonban – Teljes útmuta
 url: /hu/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR által támogatott karakterek lekérése Pythonban – Teljes útmutató
 
 Gondoltad már, hogyan **kaphatod meg az OCR által támogatott karaktereket** egy adott nyelvre, amikor egy OCR motorral kísérletezel? Nem vagy egyedül. Legyen szó nyugtavásárló szkenner vagy többnyelvű dokumentumfeldolgozó építéséről, a motor által felismert glifek pontos ismerete igazi életmentő. Ebben a tutorialban végigvezetünk a teljes folyamaton – a könyvtár telepítése, a nyelv beállítása, majd a karakterek listázása – hogy percek alatt hibakeresni és finomhangolni tudd az OCR pipeline‑odat.
@@ -286,8 +282,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

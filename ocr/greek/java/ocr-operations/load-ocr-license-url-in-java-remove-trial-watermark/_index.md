@@ -54,10 +54,6 @@ title: Φόρτωση URL άδειας OCR σε Java – Αφαίρεση υδα
 url: /el/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση URL Άδειας OCR σε Java – Αφαίρεση Υδατογράφησης Δοκιμής
 
 Έχετε ποτέ χρειαστεί να **φορτώσετε το URL άδειας OCR** σε ένα έργο Java, αλλά συνεχίζετε να βλέπετε εκείνη την ενοχλητική υδατογράφημα δοκιμής σε κάθε έξοδο; Δεν είστε ο μόνος. Σε πολλές επιχειρηματικές περιπτώσεις η υδατογράφημα δεν φαίνεται μόνο μη επαγγελματική—μπορεί ακόμη και να διακόψει τις επόμενες διαδικασίες.
@@ -235,8 +231,3 @@ public class CloudLicenseDemo {
 - [Πώς να Ορίσετε Άδεια και να Επαληθεύσετε την Άδεια Aspose.OCR σε Java](/ocr/english/java/ocr-basics/set-license/)
 - [Πώς να εξάγετε κείμενο από εικόνα μέσω URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Υπολογισμός κλίσης με Aspose OCR Java – Πλήρης οδηγός](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

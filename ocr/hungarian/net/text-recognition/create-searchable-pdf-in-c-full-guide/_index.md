@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ban – Teljes útmutató
 
 Valaha szükséged volt **kereshető PDF** létrehozására egy beolvasott könyvből, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok projektben—jogi archívumokban, kutatási könyvtárakban vagy egyszerűen személyes jegyzetelésnél—egy raszteres PDF kereshetővé alakítása elengedhetetlen készség.  
@@ -205,8 +201,3 @@ Most bemutattuk, hogyan **hozhatsz létre kereshető PDF** fájlokat C#‑ban a 
 Következő lépések? Próbálj meg egyedi betűtípusokat hozzáadni az OCR pontosságának javításához, vagy integráld a munkafolyamatot egy web‑API‑ba, hogy a felhasználók feltölthessék a beolvasásokat és azonnal megkapják a kereshető PDF‑eket. Érdemes továbbá felfedezni más Aspose komponenseket, például az `Aspose.PDF`‑t a PDF‑ek egyesítéséhez, szétválasztásához vagy pecsételéséhez OCR után.  
 
 Boldog kódolást, és legyenek a PDF‑eid mindig kereshetők!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

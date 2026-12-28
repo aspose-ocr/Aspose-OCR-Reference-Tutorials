@@ -32,10 +32,6 @@ title: ตัวอย่าง Aspose OCR ด้วย Java – คู่มื
 url: /th/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Aspose OCR Java – คู่มือฉบับสมบูรณ์สำหรับโหลดภาพ, แก้ไขการสะกด, และประมวลผล OCR
 
 เคยต้องการ **ตัวอย่าง Aspose OCR Java** ที่ทำงานได้ทันทีหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักมองภาพหน้าจอที่เบลอและสงสัยว่าทำไมข้อความที่สกัดออกมาถูกทำให้ยุ่งเหยิง ข่าวดีคือเอนจิน OCR ของ Aspose มีการแก้ไขการสะกดในตัวแล้ว และคุณยังสามารถต่อเติมด้วยรายการคำของคุณเองได้ ในบทแนะนำนี้เราจะเดินผ่านการโหลดภาพ OCR, เปิดใช้งานฟีเจอร์การแก้ไข, ตั้งค่าพจนานุกรมแบบกำหนดเอง (ถ้าต้องการ) และสุดท้ายประมวลผลภาพ OCR เพื่อให้ได้ข้อความที่สะอาดและอ่านง่าย  
@@ -185,8 +181,3 @@ The OCR engine has successfully recognized and corrected the content.
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

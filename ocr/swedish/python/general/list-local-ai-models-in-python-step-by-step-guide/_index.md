@@ -37,10 +37,6 @@ title: Lista lokala AI-modeller i Python – steg‑för‑steg guide
 url: /sv/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista lokala AI-modeller i Python – steg‑för‑steg guide
 
 Om du behöver **lista lokala AI-modeller** på en utvecklingsmaskin visar den här handledningen exakt hur du gör det. Du kommer att se hur du verifierar att AI-modellen har initierats, triggar en automatisk nedladdning när modellen saknas, och slutligen visar katalogen som lagrar modellerna.
@@ -251,8 +247,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [lista maskininlärningsmodeller med Python – Snabbguide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista maskininlärningsmodeller i Python – Snabbguide](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista över maskininlärningsmodeller med Python – Snabbguide](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

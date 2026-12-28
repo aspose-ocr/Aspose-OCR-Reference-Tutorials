@@ -53,10 +53,6 @@ title: Αυτόματη Ανίχνευση Γλώσσας με OCR – Πλήρ�
 url: /el/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη Ανίχνευση Γλώσσας με OCR – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να κάνετε μια μηχανή OCR *να μαντέψει* τη γλώσσα ενός σαρωμένου εγγράφου χωρίς να της λέτε τι να ψάξει; Αυτό ακριβώς κάνει η **αυτόματη ανίχνευση γλώσσας**, και είναι πραγματικά αλλαγή παιχνιδιού όταν εργάζεστε με πολυγλωσσικά PDF, φωτογραφίες πινακίδων δρόμου ή οποιαδήποτε εικόνα που συνδυάζει διαφορετικά αλφάβητα.
@@ -236,8 +232,3 @@ python automatic_language_detection_ocr.py
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

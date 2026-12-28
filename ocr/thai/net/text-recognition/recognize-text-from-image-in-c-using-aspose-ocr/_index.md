@@ -22,10 +22,6 @@ title: จดจำข้อความจากรูปภาพใน C# ด
 url: /th/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพใน C# ด้วย Aspose OCR
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการกับฟอนต์ที่กำหนดเอง? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อ PNG มีแบบอักษรที่เป็นกรรมสิทธิ์ซึ่งเครื่อง OCR เริ่มต้นไม่สามารถอ่านได้  
@@ -226,8 +222,3 @@ dotnet run
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยนโมเดล ONNX เป็นภาษาอื่น, ทดลองกับ TIFF หลายหน้า, หรือรวมการเรียก OCR เข้าใน Web API เพื่อให้สามารถประมวลผลการอัปโหลดได้แบบเรียลไทม์. รูปแบบเดียวกัน—สร้าง engine, ตั้งค่า `CustomModelPath`, เรียก `RecognizeImage`—ใช้ได้กับทุกสถานการณ์เหล่านั้น  
 
 มีคำถามเกี่ยวกับการแปลงโมเดล, การปรับประสิทธิภาพ, หรือการให้สิทธิ์? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

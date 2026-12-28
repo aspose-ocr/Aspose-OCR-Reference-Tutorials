@@ -49,10 +49,6 @@ title: Java OCR で GPU を有効にする方法 – 画像からテキストを
 url: /ja/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCRでGPUを有効にする方法 – 画像からテキストを認識する
 
 Ever wondered **GPUを有効にする方法** when doing OCR in Java? You’re not alone—many developers hit a performance wall when processing large, high‑resolution documents like invoices. The good news? With Aspose OCR you can flip a single switch and let the graphics card do the heavy lifting. In this tutorial we’ll walk through a **Java OCRサンプル** that loads an image, enables GPU processing, and extracts the text from an invoice in a flash.
@@ -278,10 +274,3 @@ A: There is no hard limit, but processing extremely large batches may require st
 - [画像からテキスト抽出 Java 完全OCRガイド](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [画像からテキスト抽出 Aspose Ocr Java クイックガイド](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [URLから画像のテキストを抽出する方法 Aspose.OCR for Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Chạy OCR trên hình ảnh bằng Java – Hướng dẫn đầy đủ 
 url: /vi/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh với Java – Hướng dẫn Aspose OCR toàn diện
 
 Bạn đã bao giờ cần **chạy OCR trên hình ảnh** nhưng không biết bắt đầu từ đâu? Có thể bạn có một vài ảnh PNG chứa văn bản Hindi, và tự hỏi liệu Java có thể trích xuất các từ mà không cần một hệ thống machine‑learning khổng lồ không. Tin tốt là: bạn có thể, và nó thực sự đơn giản với Aspose OCR.
@@ -201,8 +197,3 @@ Chúng ta vừa trình diễn cách **chạy OCR trên hình ảnh** bằng Aspo
 Sẵn sàng cho thử thách tiếp theo? Thử thay `Language.HINDI` bằng `Language.AUTO` và đưa vào tài liệu hỗn hợp script, hoặc thử nghiệm với đầu vào PDF (Aspose OCR cũng hỗ trợ PDF). Bạn cũng có thể tích hợp đoạn mã này vào một endpoint REST Spring Boot để cung cấp OCR như một dịch vụ web.
 
 Chúc lập trình vui vẻ, và hy vọng các ảnh của bạn luôn có thể đọc được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

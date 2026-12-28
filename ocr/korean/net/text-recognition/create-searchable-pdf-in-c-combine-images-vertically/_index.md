@@ -21,10 +21,6 @@ title: C#에서 검색 가능한 PDF 만들기 – 이미지를 수직으로 결
 url: /ko/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 검색 가능한 PDF 만들기 – 이미지를 수직으로 결합
 
 스캔한 PNG 몇 장으로 **검색 가능한 PDF**를 만들어야 할 때, 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 문서 자동화 프로젝트에서 가장 큰 어려움은 이미지 파일들을 하나의 깔끔하고 검색 가능한 PDF로 변환하여 인덱싱하고 공유할 수 있게 만드는 것입니다.  
@@ -215,8 +211,3 @@ canvas.Save("combined_manual.png");
 C#에서 스캔 이미지 컬렉션을 사용해 **검색 가능한 PDF 만들기**에 필요한 모든 내용을 다루었습니다. GPU 지원 `OcrEngine`을 초기화하고 `OcrBatchProcessor`로 병렬 배치를 실행한 뒤 **이미지를 수직으로 결합**하고 마지막으로 `RecognizeToPdf`를 호출하면 보관이나 인덱싱에 적합한 깔끔한 검색 가능한 문서를 얻을 수 있습니다. 추가적인 JSON 내보내기를 통해 OCR 결과를 완전히 파악할 수 있어 분석이나 맞춤형 워크플로에 활용할 수 있습니다.
 
 한 번 실행해 보고 다양한 필터를 실험해 보세요. 그러면 문서 자동화 파이프라인이 훨씬 매끄러워지는 것을 느낄 수 있습니다. 문제가 발생하면 댓글을 남겨 주세요—코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Kép előfeldolgozása OCR-hez C#-ban – Teljes Aspose OCR útmutató
 url: /hu/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép előfeldolgozása OCR-hez C#-ban – Teljes Aspose OCR útmutató
 
 Gondolkodtál már azon, hogyan **preprocess image for OCR** úgy, hogy a motor hibátlanul olvassa minden karaktert? Nem vagy egyedül. Sok valós projektben—például beolvasott nyugták, homályos személyi igazolvány fotók vagy elforgatott számlák—az eredeti kép egyszerűen nem elegendő. A jó hír? Az Aspose OCR könyvtárral néhány sorban megtisztíthatod, kiegyenesítheted és zajcsökkentheted a képet, majd átadhatod az OCR motornak a tökéletes eredmény érdekében.
@@ -219,8 +215,3 @@ Ezeknek a finomságoknak a megértése segít eldönteni, **when to preprocess i
 ## Összegzés
 
 Most már tudod, hogyan **preprocess image for OCR** C#-ban az Aspose 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: GPUアクセラレーションで画像のOCRを実行する – 完全C#
 url: /ja/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPUアクセラレーションで画像のOCRを実行 – 完全なC#ガイド
 
 大きなTIFFファイルでCPUが苦しんでいるときに **画像のOCRを実行** したことがありますか？ あなたは一人ではありません。実際のプロジェクトでは、大きなドキュメントの処理が数秒を数分に変えてしまい、その遅延はユーザーと予算の両方に悪影響を与えます。  
@@ -196,8 +192,3 @@ namespace GpuOcrDemo
 自由に実験してください—`OcrLanguage.English` を別の言語に置き換えたり、異なる画像形式を試したり、エンジンを ASP.NET API に統合したりできます。**GPU OCR を適切に使用** すれば、可能性は無限です。
 
 コーディングを楽しんで、OCR ジョブが閃光のような速度で実行されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

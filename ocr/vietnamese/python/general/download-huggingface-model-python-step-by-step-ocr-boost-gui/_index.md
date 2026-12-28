@@ -25,10 +25,6 @@ title: tải mô hình huggingface python – Hướng dẫn tăng cường OCR 
 url: /vi/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tải mô hình huggingface python – Hướng dẫn nâng cao OCR toàn diện
 
 Bạn đã bao giờ **tải mô hình HuggingFace python** và cảm thấy hơi bối rối chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, khó khăn lớn nhất là đưa một mô hình tốt lên máy của bạn và sau đó làm cho kết quả OCR thực sự hữu ích.  
@@ -184,8 +180,3 @@ Chúng ta vừa đi qua một ví dụ hoàn chỉnh, từ đầu đến cuối,
 Tiếp theo bạn muốn làm gì? Thử thay mô hình HuggingFace khác, khám phá các gói ngôn ngữ khác, hoặc đưa văn bản đã làm sạch vào pipeline NLP tiếp theo (ví dụ: trích xuất thực thể cho các mục hoá đơn). Không giới hạn, và nền tảng bạn vừa xây dựng đã vững chắc.
 
 Có câu hỏi hoặc ảnh khó mà OCR vẫn gặp khó khăn? Để lại bình luận bên dưới, chúng ta cùng khắc phục. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

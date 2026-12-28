@@ -19,10 +19,6 @@ title: Ekstrak Teks dari Gambar Python – Panduan OCR Asinkron
 url: /id/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar Python – Panduan OCR Asinkron
 
 Pernah perlu **ekstrak teks dari gambar Python** dalam skrip tetapi terhambat pada bagian OCR? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika memiliki dokumen yang dipindai dan ingin mengubahnya menjadi teks yang dapat dicari tanpa harus menggaruk kepala.
@@ -187,8 +183,3 @@ Silakan sesuaikan kode dengan alur kerja Anda—apakah Anda membangun sistem man
 - Mengintegrasikan dengan kerangka kerja web seperti FastAPI untuk layanan OCR berbasis REST.
 
 Selamat coding, dan nikmati mengubah gambar yang dipindai menjadi teks yang dapat dicari dan diedit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Proveďte OCR na obrázku pomocí Pythonu – Kompletní krok‑za‑krok
 url: /cs/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provést OCR na obrázku s Pythonem – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **provést OCR na obrázku** souborů, aniž byste je předávali třetí straně? Nejste sami. V mnoha projektech—skenery pasů, digitalizátory účtenek nebo archivní nástroje—získání surového textu z obrázku je první překážkou.  
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – Krok‑za‑krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Převést obrázek na text – Provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

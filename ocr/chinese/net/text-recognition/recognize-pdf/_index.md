@@ -38,10 +38,6 @@ url: /zh/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR（如何 OCR PDF）
 
 ## 介绍
@@ -175,15 +171,8 @@ foreach (var result in results)
 **测试环境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [将图像转换为文本 – 对来自 URL 的图像执行 OCR](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -42,10 +42,6 @@ title: 'Jak používat OCR v Pythonu: Načíst obrázek a extrahovat text z obla
 url: /cs/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít OCR v Pythonu: Načíst obrázek a extrahovat text z oblasti
 
 **Jak používat OCR v Pythonu** je jednodušší, než si myslíte. Už jste někdy zírali na naskenovanou fakturu a přemýšleli, jak získat jen číslo faktury, aniž byste museli parsovat celou stránku? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když poprvé experimentují s optickým rozpoznáváním znaků. V tomto průvodci si ukážeme, jak načíst obrázek pro OCR, definovat obdélník, rozpoznat text v této oblasti a nakonec extrahovat text z oblasti. Na konci budete mít připravený skript, který izoluje libovolný kus textu, který potřebujete.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

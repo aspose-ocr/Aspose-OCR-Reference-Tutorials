@@ -49,10 +49,6 @@ title: Extract Text from Image Using Python OCR – Complete Guide
 url: /python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image Using Python OCR – Complete Guide
 
 Ever needed to **extract text from image** but weren’t sure which library could handle multiple languages automatically? You’re not alone—developers constantly ask *how to extract OCR text* when dealing with international documents, receipts, or scanned flyers. In this tutorial we’ll walk through a practical Python example that not only extracts text from an image but also **detects the language** on the fly, making multilingual image OCR a breeze.
@@ -202,17 +198,10 @@ What’s next? Try feeding the extracted strings into a translation API, store t
 
 If you run into any quirks, revisit the “Common Pitfalls” section or tweak the image preprocessing steps. Happy coding, and may your next project be full of correctly‑detected, perfectly‑extracted text!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

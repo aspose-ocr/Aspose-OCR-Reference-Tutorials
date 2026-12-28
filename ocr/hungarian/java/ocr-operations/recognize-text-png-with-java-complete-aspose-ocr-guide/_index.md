@@ -52,10 +52,6 @@ title: szöveg felismerése PNG-ben Java-val – Teljes Aspose OCR útmutató
 url: /hu/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text png with Java – Teljes Aspose OCR útmutató
 
 Valaha szükséged volt **recognize text png** fájlok felismerésére, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – a fejlesztők állandóan kérdezik, *how do I convert image to text*, anélkül, hogy a hajukat kihúznák. Ebben az útmutatóban egy gyakorlati megoldást láthatsz, amely nem csak **recognize text png**, hanem megmutatja, hogyan **get OCR text**, **extract text image java**, és **read image text java** tiszta, reprodukálható módon.
@@ -213,8 +209,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

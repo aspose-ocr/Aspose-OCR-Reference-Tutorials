@@ -25,10 +25,6 @@ title: C# में टेबल को CSV के रूप में सहे
 url: /hi/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टेबल को CSV के रूप में सहेजें – पूर्ण Aspose OCR गाइड
 
 क्या आपने कभी सोचा है कि **टेबल को CSV के रूप में सहेजें** जब आपके पास केवल एक स्कैन किया हुआ इनवॉइस या स्प्रेडशीट की स्क्रीनशॉट है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में स्रोत डेटा इमेजेज़ में रहता है, और उस डेटा को मशीन‑रीडेबल फ़ॉर्मेट में बदलना दाँत निकालने जैसा महसूस हो सकता है।  
@@ -262,8 +258,3 @@ class Program
 इसे आज़माएँ—डिलिमिटर बदलें, लॉगिंग जोड़ें, या वेब API के साथ इंटीग्रेट करें जो रीयल‑टाइम में इमेज रिसीव करता है। संभावनाएँ असीम हैं, और अब आपके पास किसी भी **टेबल को CSV के रूप में सहेजने** वर्कफ़्लो के लिए एक ठोस आधार है।
 
 हैप्पी कोडिंग, और आपके CSV हमेशा परफ़ेक्टली अलाइन्ड रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

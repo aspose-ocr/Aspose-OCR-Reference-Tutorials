@@ -46,10 +46,6 @@ title: Aspose OCR kullanarak java ile görüntüden metin çıkarma – rehber
 url: /tr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden metin çıkarma java Aspose OCR ile – rehber
 
 Hiç **extract text from image** yapmak zorunda kaldınız mı, ama bütün resmi ayrıştırıp CPU döngülerini boşa harcayıp gürültülü sonuçlar aldınız? Tek başınıza değilsiniz. Birçok gerçek‑dünya uygulamasında—fatura tarayıcıları, pasaport okuyucular veya veri giriş formları gibi—yalnızca birkaç alana ihtiyacınız olur, tüm tuvale değil.  
@@ -298,9 +294,3 @@ C: Evet. Aspose OCR ücretsiz deneme sunar, ancak dağıtım için ticari lisans
 - [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java'da Görüntü OCR Ön İşleme ile Doğruluğu Artırma ve Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose OCR Java ile Görüntü Dilini Algılama Öğreticisi](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

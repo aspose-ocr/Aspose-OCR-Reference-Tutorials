@@ -23,10 +23,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất nhanh văn bản từ �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong C# – Trích Xuất Văn Bản từ Ảnh Quét Nhanh Chóng
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy văn bản có thể đọc được từ một đống file TIFF đã quét chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như số hoá hoá đơn, lưu trữ tài liệu lịch sử, hoặc chỉ đơn giản là làm cho PDF có thể tìm kiếm—các nhà phát triển cần một cách đáng tin cậy để **trích xuất văn bản từ ảnh quét** mà không gặp khó khăn.
@@ -259,8 +255,3 @@ class Program
 | **GPU không được phát hiện** nhưng `UseGpu = true` | Engine sẽ tự động chuyển về CPU, nhưng bạn có thể kiểm tra `ocrEngine.IsGpuAvailable` sau khi khởi tạo. |
 | **Gói ngôn ngữ sai** gây ra kết quả rối | Luôn đặt `ocrEngine.Language` một cách rõ ràng; mặc định có thể là `Language.Unknown`. |
 | **Đường dẫn file chứa ký tự Unicode** | Dùng `Path.GetFullPath` để chuẩn hoá, hoặc thêm tiền tố `@"\\?\"` trên Windows nếu đường dẫn quá dài |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

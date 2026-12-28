@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 從表單提取文字 – 步驟指南
 url: /zh-hant/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從表單提取文字 – 步驟指南
 
 是否曾經需要 **從表單提取文字**，卻發現整頁雜訊太多？您並非唯一的開發者——大家常常要處理 PDF、掃描發票或手寫問卷，而實際上只關心其中一個欄位。好消息是，您可以指示 Aspose OCR 只看您在意的區塊，忽略其餘部分。
@@ -252,8 +248,3 @@ using (var conn = new SqlConnection(connectionString))
 ## 結論
 
 現在您已掌握使用 Aspose OCR 從表單圖像 **提取文字** 的完整、可投入生產環境的解決方案。只要聚焦於特定矩形區域，即可有效降低資源消耗、提升辨識正確率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

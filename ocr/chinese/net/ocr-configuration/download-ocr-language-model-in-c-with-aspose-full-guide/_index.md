@@ -20,10 +20,6 @@ title: 使用 Aspose 在 C# 中下载 OCR 语言模型 – 完整指南
 url: /zh/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 下载 OCR 语言模型 – 完整 Aspose OCR 指南
 
 是否曾经需要**下载 OCR 语言模型**文件并即时使用，却不确定如何自动化此过程？你并不孤单。许多开发者在尝试支持阿拉伯语、印地语、俄语或其他任何脚本时，若不手动寻找资源包，就会碰壁。
@@ -234,8 +230,3 @@ namespace AsposeOcrDemo
 - **与 Azure Blob Storage 集成**，在多台服务器间共享缓存模型。  
 
 欢迎尝试、添加自己的错误处理，甚至贡献一个封装库，将下载和缓存逻辑抽象给整个团队。祝编码愉快，享受流畅的 OCR 体验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

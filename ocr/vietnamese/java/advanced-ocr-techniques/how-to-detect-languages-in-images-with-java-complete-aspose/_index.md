@@ -76,10 +76,6 @@ title: Cách phát hiện ngôn ngữ trong hình ảnh bằng Java – Hướng
 url: /vi/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phát hiện ngôn ngữ trong hình ảnh bằng Java – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách phát hiện ngôn ngữ** trong một bức ảnh mà không cần chỉ định từng ngôn ngữ một không? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét biên lai, trình đọc biển hiệu đa ngôn ngữ, hoặc phân tích hình ảnh trên mạng xã hội—khả năng tự động nhận diện ngôn ngữ và trích xuất văn bản là một bước đột phá.  
@@ -292,8 +288,3 @@ Bây giờ bạn đã biết **cách phát hiện ngôn ngữ** và **cách trí
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách Sử dụng OCR - Kỹ thuật nâng cao với Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

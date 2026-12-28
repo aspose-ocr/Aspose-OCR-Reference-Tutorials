@@ -22,10 +22,6 @@ title: إزالة علامة التقييم المائية في Aspose OCR – �
 url: /ar/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة علامة التقييم – دليل ترخيص جافا الكامل
 
 هل تساءلت يومًا كيف **إزالة علامة التقييم** من مخرجات Aspose OCR دون القتال مع شاشة إظهار لا تنتهي؟ لست الوحيد. في العديد من مشاريع جافا، أول شيء يظهر بعد تشغيل النسخة التجريبية هو تلك العلامة المزعجة، ويمكن أن تجعل العرض التقديمي يبدو غير احترافي بسرعة.  
@@ -202,8 +198,3 @@ try {
 بعد ذلك، فكر في استكشاف **how to load license** لمنتجات Aspose الأخرى (PDF، Words، Slides) باستخدام نفس النمط، أو الغوص في إعدادات OCR المتقدمة مثل حزم اللغات والمعالجات المسبقة المخصصة. كلا الموضوعين يوسّعان المفاهيم التي أتممتها للتو.
 
 برمجة سعيدة، واستمتع بنتائج OCR خالية من العلامة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

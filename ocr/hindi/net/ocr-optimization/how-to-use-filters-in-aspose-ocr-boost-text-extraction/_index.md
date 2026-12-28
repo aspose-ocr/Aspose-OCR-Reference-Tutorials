@@ -23,10 +23,6 @@ title: Aspose OCR में फ़िल्टर कैसे उपयोग �
 url: /hi/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR में फ़िल्टर कैसे उपयोग करें – टेक्स्ट एक्सट्रैक्शन को बूस्ट करें
 
 क्या आपने कभी **फ़िल्टर कैसे उपयोग करें** इस बारे में सोचा है ताकि जब आप किसी इमेज से टेक्स्ट पढ़ें तो परिणाम साफ़ मिलें? आप अकेले नहीं हैं—कई डेवलपर्स को शोरयुक्त रसीदें या तिरछी स्कैनिंग के कारण OCR आउटपुट में समस्या आती है। अच्छी खबर यह है कि Aspose OCR आपको कुछ प्री‑प्रोसेसिंग फ़िल्टर देता है जो बिना कोई कस्टम इमेज‑प्रोसेसिंग कोड लिखे **OCR की सटीकता को काफी सुधार** सकते हैं।
@@ -218,8 +214,3 @@ Aspose OCR PDFs या मल्टी‑पेज TIFFs को प्रो�
 ---
 
 *हैप्पी कोडिंग! अगर आपको कोई दिक्कत आई या आपके पास कोई कूल फ़िल्टर कॉम्बो शेयर करने को है, तो नीचे कमेंट करें। चलिए बातचीत जारी रखें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

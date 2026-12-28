@@ -50,10 +50,6 @@ title: Jak povolit GPU pro Java OCR – průvodce krok za krokem
 url: /cs/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro Java OCR – krok za krokem průvodce
 
 Pokud hledáte **jak povolit GPU** při extrahování textu z obrázků v Javě, jste na správném místě. Akcelerace pomocí GPU může zkrátit dobu zpracování OCR z několika sekund na zlomek sekundy, zejména u vysoce rozlišených skenů. V tomto průvodci vás provedeme instalací Aspose OCR, konfigurací GPU zařízení a spuštěním kompletního programu pro extrakci textu, který funguje spolehlivě jak na strojích s GPU, tak jen s CPU.
@@ -251,11 +247,6 @@ A: Pro produkční nasazení je vyžadována komerční licence Aspose OCR; bezp
 **Testováno s:** Aspose OCR 24.11 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -273,11 +264,3 @@ implementation 'com.aspose:aspose-ocr:23.9'
 - [Aspose OCR Java Příklad Extrahování Textu z Obrázku s GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Rozpoznat Text z Obrázku Java OCR s Akcelerací GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [GPU Akcelerovaný OCR Tutoriál Java Průvodce pro Rychlý Obrázek na Text](/ocr/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

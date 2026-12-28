@@ -45,10 +45,6 @@ title: ปรับปรุงความแม่นยำของ OCR ใ�
 url: /th/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **ปรับปรุงความแม่นยำของ OCR** อย่างไรเมื่อคุณต้องจัดการกับการสแกนหนังสือเก่าหรือใบเสร็จที่เบลอ? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง ๆ ผลลัพธ์ดิบจากเครื่องมือ OCR จะดูเหมือนข้อความที่สับสน ซึ่งมักเกิดจากภาพไม่ได้รับการเตรียมล่วงหน้าอย่างถูกต้องก่อนที่คุณจะ **perform OCR image**  
@@ -257,8 +253,3 @@ A: แปลงแต่ละหน้าเป็นภาพ (เช่น �
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

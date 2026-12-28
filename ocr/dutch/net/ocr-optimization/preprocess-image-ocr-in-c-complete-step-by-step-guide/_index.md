@@ -22,10 +22,6 @@ title: Voorverwerking van afbeelding‑OCR in C# – Complete stap‑voor‑stap
 url: /nl/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorverwerking van afbeelding OCR in C# – Complete stapsgewijze gids
 
 Heb je ooit **preprocess image OCR** nodig gehad omdat je gescande foto’s steeds onsamenhangende tekst opleveren? Je bent niet de enige. In veel real‑world projecten—denk aan bonnetjes, ID‑kaarten of handgeschreven notities— is de ruwe afbeelding zelden direct klaar voor herkenning. Het goede nieuws? Een paar eenvoudige voorverwerkingstappen kunnen de nauwkeurigheid enorm verbeteren, en je kunt het allemaal doen in C# met Aspose.OCR.
@@ -247,8 +243,3 @@ Probeer het met een paar verschillende foto’s, speel met de filterradius, en z
 Veel programmeerplezier, en moge je OCR altijd schoon lezen! 
 
 ![voorbeeld van preprocess image OCR](/images/preprocess-image-ocr.png "preprocess image OCR – voor en na verwerking")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Utwórz przeszukiwalny PDF z OCR – pełny przewodnik
 url: /pl/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z OCR – Pełny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z serii zeskanowanych obrazów, ale nie wiedziałeś, które ustawienia zmienić? Nie jesteś jedyny — większość programistów napotyka ten sam problem, gdy wynik końcowy jest ogromną, nieczytelną masą.  
@@ -215,8 +211,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

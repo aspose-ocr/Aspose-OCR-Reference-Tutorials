@@ -25,10 +25,6 @@ title: كيفية استخدام Aspose للتعرف الضوئي على الأ�
 url: /ar/net/text-recognition/how-to-use-aspose-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose للتعرف الضوئي على الأحرف (OCR) في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تستخدم Aspose** لمهام OCR في مشروع C#؟ لست وحدك—المطورون يسألون باستمرار كيف يحولون صورة لعلامة سيليزية إلى نص عادي قابل للبحث. الخبر السار هو أن Aspose.OCR يجعل ذلك سهلًا للغاية، حتى إذا لم تتعامل من قبل مع حزم اللغات.
@@ -210,8 +206,3 @@ Extracted Russian text:
 لقد غطينا كل ما تحتاج معرفته حول **how to use aspose** للتعرف الضوئي على الأحرف (OCR) في C#: تثبيت الحزمة، تهيئة المحرك، تحميل صورة، اختيار حزمة اللغة الروسية، تشغيل التعرف، وأخيرًا طباعة السلسلة المستخرجة. هذا **c# ocr example** هو أساس قوي يمكنك تكييفه مع لغات أخرى، مجموعات بيانات أكبر، أو حتى تدفقات كاميرا في الوقت الحقيقي.
 
 جرّبه، عدّل مصدر الصورة، وشاهد Aspose يحول الصور إلى نص قابل للبحث. إذا واجهت أي مشاكل، راجع جدول استكشاف الأخطاء أعلاه أو اترك تعليقًا—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

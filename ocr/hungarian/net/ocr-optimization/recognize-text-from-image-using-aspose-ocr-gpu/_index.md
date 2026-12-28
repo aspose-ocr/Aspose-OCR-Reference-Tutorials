@@ -55,10 +55,6 @@ title: Szöveg felismerése képből az Aspose OCR GPU használatával
 url: /hu/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről az Aspose OCR GPU segítségével
 
 Gondolkodtál már azon, hogyan **szöveget ismerjünk fel képről** anélkül, hogy ezer sor kódot kellene írni? Nem vagy egyedül. Akár számlákat szkennelsz ki költségjelentésekhez, akár kézírásos jegyzeteket alakítasz kereshető PDF‑ekbe, egy tiszta egyszerű szöveg kinyerése a képből gyakori igény.
@@ -252,8 +248,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan vonjunk ki szöveget képről az Aspose.OCR .NET-hez használva](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Szöveg kinyerése képről – OCR optimalizálás az Aspose.OCR .NET-hez](/ocr/english/net/ocr-optimization/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

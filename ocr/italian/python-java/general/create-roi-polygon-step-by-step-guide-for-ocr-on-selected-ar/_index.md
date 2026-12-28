@@ -22,10 +22,6 @@ title: Crea Poligono ROI – Guida passo‑passo per OCR sull'area selezionata
 url: /it/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Poligono ROI – Tutorial Completo per OCR su Area Selezionata
 
 Hai mai avuto bisogno di **creare un poligono ROI** così da poter eseguire OCR solo sulla parte dell'immagine che interessa? Forse stai scansionando ricevute e ti interessano solo i totali, o hai un modulo in cui è necessario leggere solo il campo della firma. In questi casi, **ocr su area selezionata** fa risparmiare tempo e aumenta la precisione.  
@@ -215,8 +211,3 @@ Abbiamo appena **creato oggetti poligono ROI**, li abbiamo registrati con un mot
 Provalo con le tue immagini—modifica le coordinate, aggiungi altri poligoni o collega l'output a un database. Il cielo è il limite una volta che padroneggi l'OCR basato su regioni.  
 
 Hai domande o vuoi condividere un caso d'uso interessante? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

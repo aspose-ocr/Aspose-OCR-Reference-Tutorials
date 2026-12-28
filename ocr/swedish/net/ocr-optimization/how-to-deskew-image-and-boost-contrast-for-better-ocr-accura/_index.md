@@ -22,10 +22,6 @@ title: Hur man räta upp bilden och öka kontrasten för bättre OCR‑noggrannh
 url: /sv/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild och ökar kontrast för bättre OCR‑noggrannhet
 
 Har du någonsin funderat på **hur man räta upp bild**‑filer som kommer från en skanner eller en smartphone?  
@@ -253,8 +249,3 @@ Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara!
 --- 
 
 ![exempel på hur man räta upp bild](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Exécuter l'OCR sur une image avec Java – Guide complet Aspose OCR
 url: /fr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter l'OCR sur une image avec Java – Guide complet Aspose OCR
 
 Vous avez déjà eu besoin d'**exécuter l'OCR sur une image** mais vous ne saviez pas par où commencer ? Peut‑être avez‑vous quelques captures d'écran PNG contenant du texte hindi, et vous vous demandez si Java peut extraire les mots sans une configuration d'apprentissage automatique massive. La bonne nouvelle est : vous le pouvez, et c'est étonnamment simple avec Aspose OCR.
@@ -202,8 +198,3 @@ Nous venons de démontrer comment **exécuter l'OCR sur une image** avec Aspose�
 Prêt pour le prochain défi ? Essayez de remplacer `Language.HINDI` par `Language.AUTO` et fournissez un document à script mixte, ou expérimentez avec l'entrée PDF (Aspose OCR prend également en charge le PDF). Vous pourriez aussi intégrer cet extrait dans un point de terminaison REST Spring Boot pour exposer l'OCR en tant que service web.
 
 Bon codage, et que vos images soient toujours lisibles !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Εξαγωγή κειμένου από εικόνα java χρησιμοπ
 url: /el/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπαση κειμένου από εικόνα java χρησιμοποιώντας Aspose OCR – οδηγός
 
 Έχετε ποτέ χρειαστεί να **αποσπάσετε κείμενο από εικόνα** αλλά καταλήξατε στο να αναλύετε ολόκληρη τη φωτογραφία, σπαταλώντας κύκλους CPU και λαμβάνοντας θορυβώδη αποτελέσματα; Δεν είστε ο μόνος. Σε πολλές πραγματικές εφαρμογές—σκεφτείτε σαρωτές τιμολογίων, αναγνώστες διαβατηρίων ή φόρμες εισαγωγής δεδομένων—σας ενδιαφέρουν μόνο μερικά πεδία, όχι ολόκληρος ο καμβάς.  
@@ -299,8 +295,3 @@ A: Ναι. Το Aspose OCR προσφέρει δωρεάν δοκιμή, αλλ�
 - [Απόσπαση Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Προεπεξεργασία Εικόνας Ocr σε Java για Βελτίωση Ακρίβειας Απόσπασης Κειμένου](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Ανίχνευση Γλώσσας Εικόνας με Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

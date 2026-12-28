@@ -45,10 +45,6 @@ title: วิธีปรับปรุงความแม่นยำขอ�
 url: /th/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุงความแม่นยำของ OCR ด้วย Aspose AI post‑processor
 
 หากคุณต้องการ **ปรับปรุงความแม่นยำของ OCR** คู่มือนี้จะแสดงวิธีใช้ Aspose AI post‑processor เพื่อแปลงผลลัพธ์ OCR ดิบให้เป็นข้อความธรรมดาที่สะอาดและ **structured OCR output** คุณจะได้เห็นตัวอย่าง Python ที่ทำงานได้ครบถ้วน เรียนรู้ว่าทำไมแต่ละขั้นตอนจึงสำคัญ และรับเคล็ดลับสำหรับการจัดการกับกรณีขอบ
@@ -300,8 +296,3 @@ if __name__ == "__main__":
 - [ปรับปรุงความแม่นยำของ OCR ด้วย Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [วิธีปรับปรุง OCR ด้วย Aspose OCR & AI – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [เพิ่มความแม่นยำของ OCR ด้วย Aspose OCR – คู่มือ Python ฉบับสมบูรณ์](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

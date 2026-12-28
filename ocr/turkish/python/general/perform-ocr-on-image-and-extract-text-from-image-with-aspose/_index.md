@@ -33,10 +33,6 @@ title: Aspose ile görüntüde OCR gerçekleştir ve görüntüden metin çıkar
 url: /tr/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Yapma ve Aspose ile Görüntüden Metin Çıkarma
 
 Python’da **perform OCR on image** dosyalarına ihtiyacınız varsa, bu kılavuz size uçtan uca bir çözüm sunar. Aspose OCR’u Aspose AI post‑processor ile birlikte kullanarak **extract text from image** dosyalarını güvenilir bir şekilde çıkarabilir ve ham OCR çıktısını hafif bir dil modeliyle iyileştirebilirsiniz.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Aspose OCR & AI ile Görüntüden Metin Çıkarma – Tam Adım Adım Kılavuz](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
 - [OCR Hatalarını Düzeltme – Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Python ile Görüntüden Metin Çıkarma – Tam Aspose OCR Kılavuzu](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

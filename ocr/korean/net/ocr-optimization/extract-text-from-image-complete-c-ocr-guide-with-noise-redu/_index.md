@@ -22,10 +22,6 @@ title: 이미지에서 텍스트 추출 – 노이즈 감소를 포함한 완전
 url: /ko/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – 완전한 C# OCR 가이드
 
 이미지에서 **텍스트를 추출**해야 했지만 결과에 실수가 많았던 적이 있나요? 사진이 살짝 흔들리거나 배경이 시끄럽거나 텍스트가 약간 기울어져 있었을 수도 있습니다. 제 경험상, 이러한 작은 결함이 OCR 결과가 좋지 않은 가장 큰 원인입니다. 좋은 소식은? 잡음 제거와 기울기 보정 같은 몇 가지 전처리 단계만 적용하면 **OCR 정확도**를 크게 **향상**시킬 수 있으며, 인식 코드를 한 줄도 바꿀 필요가 없습니다.
@@ -248,8 +244,3 @@ Aspose.OCR은 각 페이지를 개별적으로 처리할 수 있습니다. `PdfD
 질문이 있거나 특이한 케이스를 발견하셨나요? 아래에 댓글을 남겨 주세요. 워크플로우를 미세 조정하는 데 기꺼이 도와드리겠습니다. 즐거운 코딩 되시고, OCR이 언제나 선명하길 바랍니다! 
 
 ![노이즈 제거, 적응형 임계값, 기울기 보정 후 이미지에서 텍스트를 추출하는 OCR 전처리 파이프라인을 보여주는 다이어그램](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

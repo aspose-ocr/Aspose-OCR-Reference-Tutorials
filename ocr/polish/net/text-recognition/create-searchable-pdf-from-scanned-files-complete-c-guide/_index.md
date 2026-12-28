@@ -64,10 +64,6 @@ title: Utwórz przeszukiwalny PDF ze skanowanych plików – Kompletny przewodni
 url: /pl/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z zeskanowanych plików – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z stosu zeskanowanych dokumentów, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. W wielu procesach biurowych konwersja zeskanowanego PDF‑a na przeszukiwalny jest brakującym ogniwem, które zamienia statyczne obrazy w edytowalny, indeksowalny tekst.  
@@ -261,17 +257,10 @@ Wypróbuj, zmień DPI, wymień pakiety językowe lub podłącz wyodrębniony tek
 
 ![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

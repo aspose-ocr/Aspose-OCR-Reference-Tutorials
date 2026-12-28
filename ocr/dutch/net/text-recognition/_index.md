@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstherkenning
 
 ## Invoering
@@ -694,10 +690,3 @@ Leer hoe u met Aspose.OCR in C# tekst uit meerdere afbeeldingen kunt extraheren.
 Leer stap voor stap hoe u met Aspose.OCR in C# OCR uitvoert op een afbeelding.
 ### [Hoe OCR te gebruiken in C# met beeldherkenning](./how-to-use-ocr-in-c-with-image-recognition/)
 Leer hoe u OCR in C# kunt toepassen met beeldherkenning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: تكوين مسار نموذج OCR باستخدام Aspose AI – دلي�
 url: /ar/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين مسار نموذج OCR باستخدام Aspose AI – دليل كامل
 
 هل احتجت يومًا إلى **configure OCR model path** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع يكون موقع النموذج مصدرًا خفيًا للأخطاء، خاصةً عندما تريد التنزيل التلقائي ومعالجة ما بعد المعالجة المخصصة. يوضح لك هذا الدليل، خطوة بخطوة، كيفية تعيين دليل النموذج، تمكين التنزيل عند الطلب، وربط معالج ما بعد المعالجة على نمط المدقق الإملائي باستخدام مساعد **Aspose AI OCR**.
@@ -202,8 +198,3 @@ ai.free_resources()
 - [كيفية استخراج نص صورة باستخدام اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج النص من الصور باستخدام Aspose.OCR – الأحرف المسموح بها](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

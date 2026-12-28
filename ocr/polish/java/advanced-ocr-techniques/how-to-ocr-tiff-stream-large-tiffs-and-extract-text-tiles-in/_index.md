@@ -22,10 +22,6 @@ title: Jak zrobić OCR TIFF – strumieniowanie dużych plików TIFF i wyodrębn
 url: /pl/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wykonać OCR TIFF – Strumieniowanie dużych plików TIFF i wyodrębnianie fragmentów tekstu w Javie
 
 Zastanawiałeś się kiedyś **jak wykonać OCR TIFF** dla plików, które są zbyt duże, aby załadować je jednocześnie do pamięci? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy ich obrazy TIFF są podzielone na dziesiątki kafelków, a zwykłe wywołanie `ocrEngine.recognize()` po prostu się zacina.  
@@ -210,8 +206,3 @@ Masz teraz solidne pojęcie o **jak wykonać OCR TIFF** przy użyciu możliwośc
 Kolejne kroki? Spróbuj zamienić `"en"` na inny język lub poeksperymentuj z różnymi formatami obrazów (`.png`, `.jpg`). Możesz także przekazać wynik OCR bezpośrednio do indeksu wyszukiwania lub generatora PDF. Wzorzec pozostaje ten sam: strumieniuj, łącz, rozpoznawaj.
 
 Masz pytania dotyczące skalowania do setek kafelków lub potrzebujesz pomocy z obsługą błędów? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

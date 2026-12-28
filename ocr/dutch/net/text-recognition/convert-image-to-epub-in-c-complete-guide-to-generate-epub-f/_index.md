@@ -25,10 +25,6 @@ title: Afbeelding converteren naar ePub in C# – Complete gids voor het generer
 url: /nl/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar ePub converteren in C# – Complete gids voor het genereren van een ePub‑bestand
 
 Heb je ooit **afbeelding naar ePub converteren** moeten, maar wist je niet waar te beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dit probleem aan wanneer ze gescande boekpagina's hebben (vaak TIF‑bestanden) en een nette ePub voor e‑readers willen.  
@@ -209,8 +205,3 @@ Je hebt nu een solide, productie‑klare handleiding om **afbeelding naar ePub t
 Vervolgens wil je misschien **cover‑afbeeldingen toevoegen**, **de ePub stylen met CSS**, of **een hele gescande boek in batch verwerken**. Al deze uitbreidingen bouwen voort op dezelfde kernstappen die we net hebben behandeld.
 
 Heb je vragen over een specifiek randgeval? Laat een reactie achter, en veel plezier met e‑publiceren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

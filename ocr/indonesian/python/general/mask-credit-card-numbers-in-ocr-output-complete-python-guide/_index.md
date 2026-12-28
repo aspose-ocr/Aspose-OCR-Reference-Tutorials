@@ -25,10 +25,6 @@ title: Menyamarkan Nomor Kartu Kredit dalam Output OCR – Panduan Python Lengka
 url: /id/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyamarkan Nomor Kartu Kredit – Panduan Python Lengkap
 
 Pernahkah Anda perlu **menyamarkan nomor kartu kredit** dalam teks yang berasal langsung dari mesin OCR? Anda bukan satu-satunya. Dalam industri yang diatur, mengungkapkan PAN (Primary Account Number) lengkap dapat menimbulkan masalah dengan auditor kepatuhan PCI. Kabar baik? Dengan beberapa baris Python dan hook post‑processing AsposeAI, Anda dapat secara otomatis menyembunyikan delapan digit tengah dan tetap aman.
@@ -262,8 +258,3 @@ Siap untuk langkah selanjutnya? Cobalah menggabungkan penyamaran ini dengan ruti
 Ada pertanyaan tentang kasus pinggir, kinerja, atau cara menyesuaikan kode untuk perpustakaan OCR lain? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding, dan tetap aman!  
 
 ![Diagram yang menggambarkan cara kerja penyamaran nomor kartu kredit dalam pipeline OCR](https://example.com/images/ocr-mask-flow.png "Diagram alur penyamaran post‑processing OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

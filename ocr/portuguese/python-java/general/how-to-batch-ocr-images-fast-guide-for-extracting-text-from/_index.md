@@ -21,10 +21,6 @@ title: Como fazer OCR em lote de imagens – Guia rápido para extrair texto de 
 url: /pt/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Processar OCR em Lote de Imagens – Guia Rápido para Extrair Texto de Arquivos JPEG
 
 Já se perguntou **como processar OCR em lote de imagens** sem escrever um script separado para cada arquivo? Você não está sozinho. Em muitos projetos—digitalização de faturas, arquivamento, ou moderação de conteúdo—precisamos extrair texto de dezenas ou centenas de arquivos JPEG de uma só vez. A boa notícia é que isso pode ser feito com apenas algumas linhas de Python, e você terá um motor reutilizável que pode ser inserido em qualquer pipeline.
@@ -209,8 +205,3 @@ Agora você sabe **como processar OCR em lote de imagens** e extrair de forma co
 Pronto para o próximo passo? Experimente trocar a biblioteca `ocr` por Tesseract, teste diferentes pré‑processamentos de imagem (limiarização, redimensionamento) ou alimente o texto extraído a um modelo de processamento de linguagem natural para categorização automática. O céu é o limite, e você tem uma base sólida para construir.
 
 Bom código, e que seus lotes de OCR estejam sempre livres de erros!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

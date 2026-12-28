@@ -23,10 +23,6 @@ title: Hur man utför OCR och skapar en sökbar PDF i C#
 url: /sv/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR och skapar en sökbar PDF i C#
 
 Har du någonsin behövt **utföra OCR** på ett skannat dokument men varit osäker på hur du omvandlar resultatet till en sökbar PDF? Du är inte ensam – många utvecklare stöter på detta hinder när de arbetar med äldre TIFF‑arkiv eller PDF‑filer som bara innehåller bilder. Den goda nyheten? Med några rader C#‑kod och Aspose.OCR‑biblioteket kan du konvertera en TIFF eller någon annan bild till en fullt sökbar PDF på några sekunder.
@@ -195,8 +191,3 @@ Vi har gått igenom **hur man utför OCR** på en TIFF (eller någon bild) och s
 Därefter kan du experimentera med språkinställningar, stor batch‑bearbetning eller kombinera utdata med andra PDF‑manipuleringsuppgifter. Samma mönster fungerar för **tiff till sökbar pdf**, **sökbar pdf från bild**, och även skannade PDF‑filer.
 
 Klar för nästa utmaning? Prova att bädda in OCR i ett webb‑API så att användare kan ladda upp skanningar och få sökbara PDF‑filer direkt, eller utforska OCR på handskrivna anteckningar med `OcrEngine`‑s avancerade inställningar. Möjligheterna är oändliga – lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

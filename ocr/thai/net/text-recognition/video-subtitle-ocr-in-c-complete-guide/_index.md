@@ -43,10 +43,6 @@ title: การทำ OCR คำบรรยายวิดีโอใน C# �
 url: /th/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR คำบรรยายวิดีโอใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **video subtitle ocr** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังแปลงบันทึกการบรรยายเป็นดิจิทัล, ดึงคำบรรยายจากวิดีโอการฝึกอบรม, หรือแค่สนใจการอ่านข้อความจากวิดีโอ, บทเรียนนี้จะแสดงให้คุณเห็นขั้นตอนการทำด้วย C# และ Aspose.OCR อย่างชัดเจน  
@@ -272,8 +268,3 @@ Frame 2: ...
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

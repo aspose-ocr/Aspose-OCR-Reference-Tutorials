@@ -33,10 +33,6 @@ title: Comment obtenir le chemin des ressources Java et définir le dossier de t
 url: /fr/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to get resources path java and set download folder
 
 Si vous avez besoin de **get resources path java** pour un projet qui télécharge des fichiers, ce guide vous présente une solution complète, prête à l’emploi. Vous apprendrez à configurer le dossier de téléchargement et à stocker l’emplacement des fichiers téléchargés sans laisser de problèmes en suspens.
@@ -182,8 +178,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la licence Aspose OCR et la vérifier en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Comment lire du texte à partir d’une image en Java avec Aspose OCR – Guide complet](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Comment activer l’OCR en Java – Guide étape par étape](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

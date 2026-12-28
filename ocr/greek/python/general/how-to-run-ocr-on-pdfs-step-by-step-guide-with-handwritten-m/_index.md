@@ -24,10 +24,6 @@ title: Πώς να εκτελέσετε OCR σε PDF – Οδηγός βήμα�
 url: /el/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε PDF – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε ένα PDF πολλαπλών γλωσσών που περιέχει ακατάστατη χειρόγραφη γραφή; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε την ψηφιοποίηση τιμολογίων ή την αρχειοθέτηση ιστορικών επιστολών—η εξαγωγή απλού κειμένου δεν αρκεί. Αυτός ο οδηγός σας δείχνει ακριβώς πώς να εκτελέσετε OCR σε PDF, να φορτώσετε PDF OCR, να μεταβείτε σε λειτουργία χειρόγραφου OCR, και στη συνέχεια να τελειοποιήσετε τα αποτελέσματα με ένα **μοντέλο OCR Hugging Face** για διορθώσεις ορθογραφίας και γραμματικής.
@@ -194,8 +190,3 @@ spell_corrector.free_resources()
 - Βυθιστείτε περισσότερο στις τεχνικές ποσοτικοποίησης του Hugging Face για να μειώσετε ακόμη περισσότερο το μέγεθος του μοντέλου.  
 
 Καλή επιτυχία με το OCR!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

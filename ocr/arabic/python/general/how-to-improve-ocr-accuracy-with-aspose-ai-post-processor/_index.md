@@ -45,10 +45,6 @@ title: كيفية تحسين دقة التعرف الضوئي على الأحر�
 url: /ar/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين دقة OCR باستخدام معالج Aspose AI اللاحق
 
 إذا كنت بحاجة إلى **تحسين دقة OCR**، يوضح لك هذا الدليل كيفية استخدام معالج Aspose AI اللاحق لتحويل نتائج OCR الخام إلى نص عادي نظيف و**مخرجات OCR مُهيكلة**. سترى مثالًا كاملاً بلغة Python يمكن تشغيله، وتتعرف على سبب أهمية كل خطوة، وتحصل على نصائح للتعامل مع الحالات الخاصة.
@@ -299,8 +295,3 @@ if __name__ == "__main__":
 - [Improve OCR Accuracy with Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [how to improve ocr with Aspose OCR & AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Boost OCR Accuracy with Aspose OCR – Complete Python Guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

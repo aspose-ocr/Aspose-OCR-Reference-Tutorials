@@ -29,10 +29,6 @@ title: Python에서 PDF OCR 하는 방법 – 완전 단계별 가이드
 url: /ko/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 PDF OCR 하는 방법 – 완전 단계별 가이드
 
 비싼 SaaS 도구에 비용을 지불하지 않고 **PDF를 OCR 하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 오래된 책을 디지털화하거나, 청구서에서 데이터를 추출하거나, 스캔된 보고서에서 검색 가능한 텍스트가 필요할 때, Python으로 PDF OCR을 마스터하면 수작업 복사를 몇 시간씩 절약할 수 있습니다.
@@ -205,17 +201,10 @@ Python에서 **PDF에 OCR을 수행**하는 전체 과정을 다뤘습니다: OC
 
 행복한 코딩 되시고, 스캔된 문서가 마침내 검색 가능해지길 바랍니다!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

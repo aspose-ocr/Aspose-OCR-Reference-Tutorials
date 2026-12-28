@@ -54,10 +54,6 @@ title: 使用 Python OCR 將 PDF 轉換為文字 – 完整指南
 url: /zh-hant/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 轉換 PDF 為文字 – 完整指南
 
 有沒有想過如何 **將 PDF 轉換為文字** 而不費吹灰之力？也許你手頭上有一堆掃描過的合約、發票或研究論文，需要純文字版本來做索引或分析。好消息是，只要幾行 Python 程式碼就能幫你完成繁重的工作。
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

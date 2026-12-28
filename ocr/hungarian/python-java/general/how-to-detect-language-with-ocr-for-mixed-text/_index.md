@@ -24,10 +24,6 @@ title: Hogyan lehet nyelvet felismerni OCR-rel vegyes szöveg esetén
 url: /hu/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet nyelvet felismerni OCR-rel vegyes szöveg esetén
 
 A nyelv felismerése képeken az Aspose OCR segítségével gyakori kihívás a többnyelvű dokumentumok kezelésekor. Kíváncsi vagy **hogyan lehet szöveget kinyerni egy képről**, amely ugyanazon az oldalon angol és francia szöveget is tartalmaz? Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, hogyan használhatod az OCR-t a nyelv azonosítására, a szöveg kinyerésére, és a vegyes nyelvű helyzetek kezelésére gond nélkül.
@@ -140,8 +136,3 @@ Most már tudod, **hogyan lehet nyelvet felismerni** vegyes nyelvű képen az As
 - Merülj el összetettebb **vegyes nyelvű OCR** esetekben, például olyan dokumentumokban, amelyek három vagy több nyelvet váltogatnak.
 
 Nyugodtan módosítsd a kódot, teszteld saját képeiden, és hagyd, hogy a motor végezze a nehéz munkát. Ha elakadsz, írj egy megjegyzést lent – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

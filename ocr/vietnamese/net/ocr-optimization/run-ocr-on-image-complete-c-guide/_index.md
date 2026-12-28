@@ -52,10 +52,6 @@ title: Chạy OCR trên hình ảnh – Hướng dẫn C# đầy đủ
 url: /vi/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **run OCR on image** nhưng không chắc bắt đầu từ đâu? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn này khi lần đầu cố gắng đọc văn bản từ dữ liệu hình ảnh. Tin tốt là chỉ với vài dòng C# bạn có thể trích xuất văn bản từ ảnh biên lai, PDF, hoặc bất kỳ bức ảnh nào. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ, sẵn sàng chạy, đồng thời cho thấy cách **load image for OCR**, tận dụng tăng tốc GPU, và giới hạn bộ nhớ một cách an toàn.
@@ -221,8 +217,3 @@ Hãy thử với một vài bố cục biên lai khác nhau, tinh chỉnh cấu 
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất Văn bản từ Ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

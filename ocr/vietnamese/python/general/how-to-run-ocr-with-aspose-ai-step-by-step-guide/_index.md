@@ -23,10 +23,6 @@ title: Cách chạy OCR với Aspose AI – Hướng dẫn từng bước
 url: /vi/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chạy OCR với Aspose AI – Complete Guide
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một hóa đơn đã quét và nhận được các con số hoàn toàn sạch sẽ mà không phải tốn hàng giờ để sửa lỗi chính tả không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, văn bản thô xuất ra từ một công cụ OCR cổ điển vẫn chứa các ký tự lạ, ký hiệu tiền tệ bị hỏng, hoặc các chữ số rối loạn — đặc biệt khi ảnh nguồn có nhiễu.  
@@ -231,8 +227,3 @@ ai.free_resources()
 Chúng tôi đã trình bày **how to run OCR** với Aspose, tải mô hình Hugging Face theo yêu cầu, tạo một prompt mà **corrects OCR errors**, và cuối cùng **free gpu memory** để workstation của bạn luôn phản hồi nhanh. Toàn bộ quy trình được gói trong một tệp Python duy nhất, tự chứa—không cần script bên ngoài, không cần xử lý mô hình thủ công, và không có bộ nhớ GPU còn lại.
 
 Bước tiếp theo? Hãy thử thay thế `financial_prompt` bằng một
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

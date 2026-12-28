@@ -25,10 +25,6 @@ title: Alap OCR Python – TIFF konvertálása szöveggé
 url: /hu/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – TIFF konvertálása szöveggé AI utófeldolgozással
 
 Keresel egy módot, hogy **basic ocr python**‑t alkalmazz a beolvasott dokumentumaidon? Ebben az útmutatóban végigvezetünk a TIFF fájl tiszta, kereshető szöveggé alakításán az Aspose OCR és egy AI utófeldolgozó segítségével.  
@@ -197,8 +193,3 @@ Nyugodtan kísérletezz: próbálj ki más kvantálást (`float16` a magasabb po
 - Adding a UI with Flask or FastAPI so non‑technical users can upload files and receive cleaned text instantly.  
 
 Happy coding, and may your OCR results always be crisp and zero‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

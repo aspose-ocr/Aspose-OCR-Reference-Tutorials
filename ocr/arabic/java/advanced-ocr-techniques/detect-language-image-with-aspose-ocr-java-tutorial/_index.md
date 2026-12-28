@@ -49,10 +49,6 @@ title: كيفية تحويل الصورة إلى نص باستخدام OCR في 
 url: /ar/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة إلى نص في Java باستخدام Aspose OCR
 
 إذا كنت بحاجة إلى **ocr image to text in Java** وتريد أيضًا اكتشاف اللغة التي تحتويها الصورة، فإن Aspose OCR يجعل الأمر سهلًا. في هذا الدرس ستتعلم كيفية تكوين المحرك، تمكين الكشف التلقائي عن اللغة، استخراج نص قابل للبحث من ملف PNG، واسترجاع رمز اللغة المكتشفة — كل ذلك دون كتابة نموذج تعلم آلي مخصص.
@@ -317,10 +313,3 @@ A: نعم، يلزم وجود ترخيص Aspose OCR صالح للاستخدام 
 - [دليل اكتشاف لغة الصورة باستخدام Aspose Ocr Java]( /ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/ )
 - [قراءة النص من الصورة في Java دليل Aspose Ocr الكامل]( /ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/ )
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR]( /ocr/java/ocr-operations/perform-ocr-detect-areas-mode/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Wie man OCR‑Dateien stapelweise in C# verarbeitet – Vollständiges Co
 url: /de/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR-Dateien stapelweise in C# verarbeitet – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man OCR stapelweise** auf einen Stapel PDFs und Bild‑Scans anwendet, ohne für jede Datei eine separate Schleife zu schreiben? Sie sind nicht allein. Die meisten Entwickler stoßen an diese Grenze, wenn sie Text aus Dutzenden von Seiten auf einmal extrahieren müssen. Die gute Nachricht? Mit Aspose OCR können Sie eine Sammlung von Dateien an eine einzige Engine übergeben und die schwere Arbeit erledigen lassen.  
@@ -217,8 +213,3 @@ Führen Sie `dotnet run` im Projektordner aus und beobachten Sie, wie die Konsol
 - **Alternative Bibliotheken:** Aspose OCR mit Tesseract.NET vergleichen, falls Sie eine Open‑Source‑Option suchen – beide können **Text aus gescanntem PDF** extrahieren, unterscheiden sich jedoch in Lizenzierung und Out‑of‑the‑Box‑Genauigkeit.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

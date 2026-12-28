@@ -22,10 +22,6 @@ title: Správná rotace obrázku v C# – Kompletní průvodce přesností OCR
 url: /cs/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správná rotace obrázku – Zvýšení přesnosti OCR v C#
 
 Už jste někdy potřebovali **správnou rotaci obrázku** před získáním textu ze skenovaného dokumentu? Nejste v tom sami. Většina vývojářů narazí na problém, když je fotografie o několik stupňů nakřivená nebo poseta šmouhami, a OCR engine vrací nesmysly.  
@@ -235,8 +231,3 @@ Nyní máte pevný, end‑to‑end návod na **správnou rotaci obrázku**, kter
 Další kroky? Zkuste experimentovat s vyšším `DenoiseStrength`, pohrát si s různými prahy binarizace, nebo integrovat kód do ASP.NET Core endpointu, který přijímá nahrané soubory. Stejné principy platí, ať už zpracováváte faktury, pasy nebo ručně psané poznámky.
 
 Šťastné programování a ať jsou vaše OCR výsledky vždy naprosto čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

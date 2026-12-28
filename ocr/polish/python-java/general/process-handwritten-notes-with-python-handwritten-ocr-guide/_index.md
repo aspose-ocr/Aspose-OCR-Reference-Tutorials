@@ -23,10 +23,6 @@ title: Przetwarzaj odręczne notatki w Pythonie – Przewodnik po odręcznym OCR
 url: /pl/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie odręcznych notatek w Pythonie – Przewodnik po OCR odręcznym
 
 Jeśli potrzebujesz **przetwarzać odręczne notatki** w Pythonie, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Niezależnie od tego, czy notatki znajdują się na zeskanowanym paragonie, zdjęciu tablicy w klasie, czy szybkim selfie listy rzeczy do zrobienia, nauczysz się **jak wyodrębnić tekst** z tych obrazów bez wysiłku.
@@ -203,8 +199,3 @@ Masz teraz solidne, kompleksowe rozwiązanie do **przetwarzania odręcznych nota
 Od tego momentu eksperymentuj z różnymi technikami wstępnego przetwarzania obrazu, podnieś próg pewności lub skaluj rozwiązanie, aby przetwarzać setki notatek jednocześnie. Nie ma ograniczeń, a kod, którego się nauczyłeś, jest Twoją platformą startową.
 
 *Szczęśliwego kodowania i niech Twoje odręczne notatki w końcu staną się przeszukiwalnym tekstem!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

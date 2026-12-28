@@ -51,10 +51,6 @@ title: Как создать фиксированный пул потоков в
 url: /ru/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать фиксированный пул потоков в Java для параллельного OCR
 
 Если вам нужно **create fixed thread pool java** ускорить задачи OCR, вы попали по адресу. Однопоточный OCR быстро становится узким местом, когда нужно обработать десятки изображений. Запустив пул рабочих потоков, работающих параллельно, вы можете значительно сократить общее время обработки, одновременно контролируя загрузку CPU. Это руководство проведёт вас через извлечение текста из изображений, эффективный запуск OCR и **convert image to text java** без перегрузки системы.
@@ -224,11 +220,6 @@ A: Пример был скомпилирован и запущен с Aspose OC
 **Тестировано с:** Aspose OCR for Java 23.10  
 **Автор:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 import java.util.*;
@@ -276,11 +267,3 @@ public class ParallelOcrTutorial {
 - [Фиксированный пул потоков Java Параллельный OCR для PNG](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Распознать текст из изображения с Java OCR Параллельная обработка](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose OCR Java пример извлечения текста из TIFF с параллельной обработкой](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách chỉnh nghiêng ảnh trong C# – Hướng dẫn toàn diện v�
 url: /vi/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh nghiêng ảnh trong C# – Hướng dẫn tiền xử lý OCR đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to deskew image** những tệp ảnh trông như được chụp bằng một chiếc máy ảnh rung lắc chưa? Có thể bạn đã thử đưa một bản scan lệch vào engine OCR mà chỉ nhận được kết quả rối rắm. Đó là một vấn đề phổ biến—đặc biệt khi ảnh nguồn vừa bị nghiêng vừa có nhiễu.
@@ -227,8 +223,3 @@ Tất cả những điều này đều dựa trên nền tảng **preprocess ima
 Chúng ta đã trình bày một giải pháp C# hoàn chỉnh, minh họa **how to deskew image**, **remove noise from image**, **load image from file**, và cuối cùng **extract text from image** bằng Aspose.OCR. Mã nguồn tự chứa, có chú thích, và giải thích “tại sao” mỗi thao tác được thực hiện—giúp nó vừa thân thiện với SEO vừa đáng tin cậy cho các trợ lý AI.
 
 Hãy thử, tinh chỉnh các bộ lọc, và để engine OCR thực hiện phần việc nặng. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

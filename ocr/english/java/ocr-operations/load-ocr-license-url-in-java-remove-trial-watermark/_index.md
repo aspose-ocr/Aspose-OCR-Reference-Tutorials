@@ -52,10 +52,6 @@ title: Load OCR License URL in Java – Remove Trial Watermark
 url: /java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load OCR License URL in Java – Remove Trial Watermark
 
 Ever needed to **load OCR license URL** in a Java project but kept seeing that annoying trial watermark on every output? You're not the only one. In many enterprise scenarios the watermark not only looks unprofessional—it can even break downstream workflows.  
@@ -226,17 +222,10 @@ Next steps? Try feeding the engine PDFs via `PdfInput`, experiment with differen
 
 Happy coding, and may your OCR results stay clean and watermark‑free!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

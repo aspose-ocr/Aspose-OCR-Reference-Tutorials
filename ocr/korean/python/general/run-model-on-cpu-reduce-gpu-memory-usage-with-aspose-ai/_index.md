@@ -43,10 +43,6 @@ title: CPU에서 모델 실행 – Aspose AI로 GPU 메모리 사용량 감소
 url: /ko/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CPU에서 모델 실행 – Aspose AI로 GPU 메모리 사용량 감소
 
 서버에 GPU가 없을 때 **CPU에서 모델을 실행**하는 방법이 궁금하셨나요? 혹은 보통 수준의 GPU에서 메모리 부족 오류와 싸우면서 **GPU 메모리 사용량을** 크게 감소시키고 싶지만 속도는 크게 포기하고 싶지 않으신가요? 이 가이드에서는 바로 그 방법을 단계별로 안내합니다: 포스트‑프로세서 연결, CPU에서 Aspose AI 초기화, 그리고 메모리 사용량을 최소화하기 위해 GPU 레이어 수를 미세 조정합니다.
@@ -206,8 +202,3 @@ def switch_to_gpu(layers=12):
 - [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/english/)
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

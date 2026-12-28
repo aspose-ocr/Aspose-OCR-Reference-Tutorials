@@ -22,10 +22,6 @@ title: C#에서 배치 OCR 이미지 – 텍스트 추출 완전 가이드
 url: /ko/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 이미지 – 텍스트 추출 전체 가이드
 
 배치 OCR 이미지를 **batch OCR images** 해야 할 때가 있었지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음으로 **extract text from images** 를 대량으로 시도할 때 같은 장벽에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose.OCR만 있으면 사진이 가득한 폴더를 깔끔한 `.txt` 파일로 금방 변환할 수 있다는 것입니다.
@@ -163,8 +159,3 @@ A: 정확도는 이미지 품질, 글꼴, 언어에 따라 달라집니다. 최�
 코딩 즐겁게 하시고, OCR 배치가 오류 없이 진행되길 바랍니다!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: C#'ta Görüntüyü Eğim Düzeltme – Tam Aspose.OCR Rehberi
 url: /tr/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü Düzeltme – Tam Aspose.OCR Rehberi
 
 Bir OCR motoruna beslemeden önce **görüntüyü nasıl düzeltir (deskew) ** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Tarama yoluyla elde edilen belgeler çoğu zaman eğik gelir ve bu küçük dönüşüm tanıma sonuçlarını ciddi şekilde bozabilir. İyi haber? Aspose.OCR ile sadece birkaç C# satırıyla görüntüleri düzeltip (deskew) temizleyebilirsiniz.
@@ -282,8 +278,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

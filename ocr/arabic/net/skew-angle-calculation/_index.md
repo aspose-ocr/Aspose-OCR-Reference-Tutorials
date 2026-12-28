@@ -7,10 +7,6 @@ weight: 20
 url: /ar/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب زاوية الانحراف
 
 ## مقدمة
@@ -62,10 +58,3 @@ url: /ar/net/skew-angle-calculation/
 اكتشف كيفية تصحيح انحراف الصور باستخدام Aspose.OCR لـ .NET في دليل شامل بلغة C#.
 ### [دورة مستند OCR المدور – إصلاح الانحراف التلقائي والدوران في C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 تعلم كيفية معالجة المستندات المدورة باستخدام Aspose.OCR لـ .NET وإصلاح الانحراف والدوران تلقائيًا في C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

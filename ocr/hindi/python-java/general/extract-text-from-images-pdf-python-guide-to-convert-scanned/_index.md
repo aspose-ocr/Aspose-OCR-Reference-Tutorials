@@ -33,10 +33,6 @@ title: इमेज़ PDF से टेक्स्ट निकालें �
 url: /hi/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेजेज़ PDF से टेक्स्ट निकालें – स्कैन किए गए दस्तावेज़ों को टेक्स्ट में बदलने के लिए पाइथन गाइड
 
 क्या आपको कभी **extract text from images pdf** बिना घंटों टाइपिंग किए चाहिए था? इस गाइड में हम आपको दिखाएंगे कि कैसे **convert scanned documents to text** पाइथन में एक सरल असिंक्रोनस OCR वर्कफ़्लो का उपयोग करके किया जाए।  
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

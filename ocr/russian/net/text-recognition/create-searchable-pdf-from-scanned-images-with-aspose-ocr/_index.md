@@ -24,10 +24,6 @@ title: Создать поисковый PDF из отсканированных
 url: /ru/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из отсканированных изображений с помощью Aspose OCR
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из бумажного счета‑фактуры, но вы не знали, с чего начать? С Aspose OCR вы можете **создать поисковый PDF** всего в несколько строк C# — без внешних сервисов, без ручного копирования‑вставки.  
@@ -203,8 +199,3 @@ Console.WriteLine("OCR completed. Extracted text length: " + extracted.Length);
 ## Заключение
 
 Теперь вы знаете, как **create searchable PDF**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: OCR előfeldolgozási lépések C#-ban – Növelje a pontosságot az Asp
 url: /hu/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Előfeldolgozási Lépések C#‑ban – Növelje a Pontosságot az Aspose.OCR-rel
 
 Gondolkodott már azon, hogyan lehet a **ocr preprocessing steps**-et elsőre helyesen elvégezni? Ha valaha is összezavarodott szöveget látott, miután egy ferde fényképet adott egy OCR motorhoz, ismeri a fájdalmat. A jó hír? Néhány előfeldolgozási trükk **drámaian javíthatja az OCR pontosságát**, és csak néhány C#‑sorral megvalósítható.
@@ -232,8 +228,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szálak számának beállítása az OCR pontosság javításához .NET‑ben](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Ferdeség szögének kiszámítása OCR kép előfeldolgozáshoz](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

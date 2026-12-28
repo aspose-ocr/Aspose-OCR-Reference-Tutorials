@@ -66,10 +66,6 @@ title: Aspose.OCR के साथ PDF पर OCR करें – पूर्�
 url: /hi/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on PDF with Aspose.OCR – Complete C# Guide
 
 क्या आपने कभी **PDF पर OCR करने** के बारे में सोचा है बिना दर्जनों कमांड‑लाइन टूल्स के साथ झंझट किए? आप अकेले नहीं हैं। चाहे आप इनवॉइस को डिजिटल बना रहे हों, पुराने रिपोर्ट्स को आर्काइव कर रहे हों, या सिर्फ़ स्कैन किए गए कॉन्ट्रैक्ट का सर्चेबल संस्करण चाहिए, स्थिर PDF को सर्चेबल बनाना एक गेम‑चेंजर है।
@@ -295,8 +291,3 @@ A: सटीकता स्रोत की क्वालिटी पर न
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

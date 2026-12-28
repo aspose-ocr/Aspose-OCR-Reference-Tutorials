@@ -24,10 +24,6 @@ title: 'Hướng dẫn OCR C#: Trích xuất văn bản từ hình ảnh (WebP, 
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn OCR c# – Trích xuất văn bản từ hình ảnh (WebP, Ảnh)
 
 Bạn đã bao giờ cần **trích xuất văn bản từ tệp hình ảnh** nhưng không biết bắt đầu từ đâu trong C#? Có thể bạn có một ảnh chụp màn hình WebP, một file JPEG của biên lai, hoặc một trang PDF đã quét và bạn chỉ muốn lấy các từ bên trong. Trong **hướng dẫn OCR c#** này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, đọc văn bản từ một bức ảnh, xử lý WebP và các định dạng hiện đại khác, và chuyển đổi ảnh thành văn bản thuần – tất cả chỉ trong vài dòng mã.
@@ -242,8 +238,3 @@ API `Windows.Media.Ocr` chỉ hỗ trợ Windows. Trên các nền tảng không
 - **Chuyển đổi ảnh thành văn bản** bằng **Tesseract** cho các dự án đa nền tảng.
 - **Trích xuất văn bản từ PDF** bằng cách render mỗi trang thành ảnh trước.
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

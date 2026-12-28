@@ -50,10 +50,6 @@ title: C#에서 OcrEngine 사용 방법 – 완전한 OCR 가이드
 url: /ko/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OcrEngine 사용 방법 – 완전한 OCR 가이드
 
 스캔한 PDF나 다중 페이지 TIFF에서 텍스트를 추출해야 할 때 **how to use OcrEngine**이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 문서 디지털화를 자동화하려다 자주 막히곤 합니다. 좋은 소식은 C# 몇 줄만으로 OCR 엔진을 시작하고 파일을 지정하면 모든 페이지의 텍스트를 순식간에 얻을 수 있다는 것입니다.
@@ -314,8 +310,3 @@ namespace OcrEngineDemo
 - [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
 - [OCR 추출 방법 – OCR 구성](/ocr/english/net/ocr-configuration/)
 - [Aspose.OCR for .NET을 사용한 아카이브 이미지 OCR 수행 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

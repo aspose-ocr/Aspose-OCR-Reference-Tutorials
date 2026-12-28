@@ -47,10 +47,6 @@ title: Cách thực hiện OCR trên biên lai – Hướng dẫn kiểm tra ch�
 url: /vi/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trên Biên Lai – Hướng Dẫn Kiểm Tra Chính Tả
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một biên lai mà không làm rối bời đầu? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—theo dõi chi phí, công cụ kế toán, hoặc thậm chí một trình quét danh sách mua sắm đơn giản—bạn cần **trích xuất văn bản từ hình ảnh biên lai** và đảm bảo văn bản đó có thể đọc được. Tin tốt? Chỉ với vài dòng Python và Aspose AI, bạn có thể có một chuỗi đã được làm sạch, kiểm tra chính tả trong vài giây.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από PNG – Πλήρης οδηγός 
 url: /el/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από PNG – Πλήρης οδηγός Batch OCR με C#
 
 Κάποτε χρειάστηκε να **εξάγετε κείμενο από PNG** αρχεία αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος—πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά OCR σε φάκελο με στιγμιότυπα. Τα καλά νέα είναι ότι με λίγες γραμμές C# και Aspose OCR μπορείς να μετατρέψεις εικόνες σε κείμενο, να διαβάσεις PNG αρχεία, να κάνεις βρόχο στις εικόνες και να επεξεργαστείς τα πάντα μαζικά σε ένα βήμα.
@@ -274,8 +270,3 @@ class Program
 Αν θέλεις να προχωρήσεις, δοκίμασε:
 
 - **Μετατροπή εικόνων σε κείμενο** για άλλες μορφές (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

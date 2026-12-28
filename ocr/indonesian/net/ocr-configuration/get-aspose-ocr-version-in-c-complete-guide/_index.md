@@ -58,10 +58,6 @@ title: Dapatkan Versi Aspose OCR di C# – Panduan Lengkap
 url: /id/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Versi Aspose OCR di C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **get Aspose OCR version** dari dalam proyek .NET Anda? Mungkin Anda sedang memecahkan masalah ketidakcocokan, atau Anda hanya ingin mencatat build perpustakaan yang tepat yang berjalan di produksi. Apa pun alasannya, Anda berada di tempat yang tepat.
@@ -274,8 +270,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mendapatkan Hasil OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Memproses Batch Gambar OCR dengan List di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

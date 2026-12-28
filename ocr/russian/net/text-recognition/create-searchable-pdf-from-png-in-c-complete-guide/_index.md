@@ -24,10 +24,6 @@ title: Создание PDF с возможностью поиска из PNG в
 url: /ru/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из PNG в C# – Полное руководство
 
 Нужно **создать поисковый pdf** из файла PNG в C#? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда хотят, чтобы отсканированные изображения были одновременно просматриваемыми **и** поддерживали поиск по тексту. В этом руководстве мы пройдем весь процесс: **конвертировать изображение в pdf**, выполнить OCR для **извлечения текста из png**, и, наконец, сохранить всё как документ, соответствующий **PDF/A‑2b**.  
@@ -219,8 +215,3 @@ class Program
 4. Сохраните файл и проверьте наличие поискового слоя.
 
 Попробуйте, поиграйте с параметрами, и у вас скоро будет надёжный конвейер для преобразования любых отсканированных изображений в архивно‑готовый, поисковый PDF. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment exécuter l’OCR avec Aspose AI – Guide étape par étape
 url: /fr/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment exécuter l'OCR avec Aspose AI – Guide complet
 
 Ever wondered **how to run OCR** on a scanned invoice and get perfectly clean numbers without spending hours fixing typos? You're not alone. In many real‑world projects the raw text that comes out of a classic OCR engine still contains stray characters, broken currency symbols, or garbled digits—especially when the source image is noisy.  
@@ -233,8 +229,3 @@ ai.free_resources()
 Nous avons couvert **how to run OCR** avec Aspose, téléchargé un modèle Hugging Face à la demande, créé une invite qui **corrects OCR errors**, et enfin **free gpu memory** afin que votre station de travail reste réactive. L’ensemble du flux de travail tient dans un seul fichier Python autonome — aucun script externe, aucune gestion manuelle du modèle, et aucune allocation GPU persistante.
 
 Next steps? Try swapping the `financial_prompt` for a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

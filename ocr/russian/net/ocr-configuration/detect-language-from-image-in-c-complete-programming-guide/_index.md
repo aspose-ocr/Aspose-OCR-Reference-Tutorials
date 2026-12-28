@@ -67,10 +67,6 @@ title: Определение языка на изображении в C# – 
 url: /ru/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение языка на изображении в C# – Полное руководство по программированию
 
 Когда‑то задумывались, как **определять язык на изображении** без отправки файла во внешнюю службу? Вы не одиноки. Многие разработчики хотят извлечь многоязычный текст прямо из фотографии, а затем действовать в зависимости от языка, который обнаружит движок.  
@@ -309,8 +305,3 @@ class AutoLangDemo
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Распознавание текста на изображении Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

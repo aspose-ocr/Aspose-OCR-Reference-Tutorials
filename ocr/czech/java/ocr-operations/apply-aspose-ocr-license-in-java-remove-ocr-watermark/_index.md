@@ -52,10 +52,6 @@ title: Použití licence Aspose OCR v Javě – Odstranění vodoznaku OCR
 url: /cs/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití licence Aspose OCR v Javě – Odstranění vodoznaku OCR
 
 Už jste se někdy zamýšleli, jak **použít licenci Aspose OCR** v Java projektu, aniž byste narazili na otravný zkušební vodoznak? Nejste v tom sami. Jakmile vyzkoušíte bezplatnou verzi, každá naskenovaná obrázek je opatřen šedým překryvem „Aspose Evaluation“, který může i nejčistší dokument vypadat neprofesionálně.  
@@ -258,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Rozpoznání textu na obrázku pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Výpočet úhlu sklonu s Aspose OCR Java – Kompletní průvodce](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 C# 中进行阿拉伯语 OCR – 完整编程指南
 url: /zh/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR 阿拉伯语 – 完整编程指南
 
 是否曾想过 **如何 OCR 阿拉伯语**，从扫描文档中提取文字而不需要花费数小时调试设置？你并不是唯一遇到这种情况的人——开发者在阿拉伯字符出现乱码或直接消失时常常卡住。好消息是？使用 Aspose OCR，你只需几行代码就能将阿拉伯语图像转换为干净、可搜索的文本。
@@ -208,8 +204,3 @@ class ArabicDemo
 - 将工作流集成到 ASP.NET Core API 中，让客户端上传图像并返回 JSON 编码的文本。
 
 动手尝试一下，你很快就会成为团队中阿拉伯语 OCR 的首选专家。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

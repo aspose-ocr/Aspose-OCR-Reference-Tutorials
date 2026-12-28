@@ -33,10 +33,6 @@ title: 'Mô hình OCR Hugging Face: cấu hình Aspose AI cho Python'
 url: /vi/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mô hình OCR Hugging Face: cấu hình Aspose AI cho Python
 
 Nếu bạn cần làm việc với mô hình OCR Hugging Face trong một dự án Python, hướng dẫn này sẽ chỉ cho bạn cách cấu hình OCR, gắn một bộ xử lý hậu xử lý kiểm tra chính tả, và giải phóng tài nguyên một cách sạch sẽ. Bạn sẽ thấy một ví dụ đầy đủ, có thể chạy được tích hợp Trợ lý Aspose AI với engine OCR.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Bước‑bước](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Hướng dẫn từng bước](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Cách sửa kết quả OCR với Aspose OCR và Hugging Face – Hướng dẫn từng bước](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

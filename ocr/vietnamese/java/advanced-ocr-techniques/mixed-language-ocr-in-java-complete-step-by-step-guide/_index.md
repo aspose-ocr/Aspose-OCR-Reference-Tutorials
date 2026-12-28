@@ -57,10 +57,6 @@ title: OCR đa ngôn ngữ trong Java – Hướng dẫn chi tiết từng bư�
 url: /vi/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Đa Ngôn Ngữ trong Java – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **mixed language OCR** nhưng không chắc làm sao thực hiện trong Java? Bạn không phải là người duy nhất. Dù bạn đang số hoá các tài liệu cũ chuyển đổi giữa tiếng Anh và tiếng Malayalam, hay xây dựng một ứng dụng quét hỗ trợ nhiều chữ viết, thách thức là thực sự. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **get OCR text** từ một bitmap chứa cả hai ngôn ngữ, bằng một quy trình **image to text Java** ngắn gọn.
@@ -263,8 +259,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

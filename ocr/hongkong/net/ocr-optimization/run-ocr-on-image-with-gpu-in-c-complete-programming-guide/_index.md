@@ -22,10 +22,6 @@ title: 在 C# 中使用 GPU 執行影像 OCR – 完整程式設計指南
 url: /zh-hant/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 GPU 執行影像 OCR – 完整程式指南
 
 有沒有曾經需要 **run OCR on image** 檔案，但發現 CPU 版慢得令人痛苦？你並不孤單。在許多實務應用中——例如發票掃描器或大規模文件檔案庫——瓶頸往往就在 OCR 引擎本身。  
@@ -274,8 +270,3 @@ class GpuExample
 ## 結論
 
 你現在擁有一個 **完整、端到端的解決方案** 以 **執行影像 OCR**。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

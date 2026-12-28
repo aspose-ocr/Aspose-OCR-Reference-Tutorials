@@ -25,10 +25,6 @@ title: Générer un PDF interrogeable à partir d'images en C# – Guide étape 
 url: /fr/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un PDF consultable à partir d'images en C# – Tutoriel complet
 
 Vous avez déjà eu besoin de **générer un PDF consultable** à partir d'une image numérisée mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul—la plupart des développeurs rencontrent ce problème lorsqu'ils découvrent l'OCR. La bonne nouvelle ? Avec Aspose OCR vous pouvez **extraire du texte d'une image**, **produire du texte brut**, et **convertir une image en PDF** en quelques lignes de C#.
@@ -215,8 +211,3 @@ N’hésitez pas à expérimenter différentes résolutions d’image, modes cou
 ---
 
 **Bon codage !** Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez la documentation Aspose OCR pour des approfondissements. Votre prochain projet—qu’il s’agisse de facturation, d’archivage ou de création d’une base de connaissances consultable—est maintenant beaucoup plus simple.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

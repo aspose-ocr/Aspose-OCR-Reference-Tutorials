@@ -54,10 +54,6 @@ title: สร้างอินสแตนซ์ AsposeAI ใน Python – ค
 url: /th/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างอินสแตนซ์ AsposeAI ใน Python – คู่มือ OCR แบบสั้น
 
 หากคุณต้องการ **สร้างอินสแตนซ์ AsposeAI** ใน Python, บทแนะนำนี้จะพาคุณผ่านขั้นตอนที่แม่นยำ ไม่ว่าคุณจะกำลังสร้าง pipeline การประมวลผลเอกสารหรือทดลองกับ OCR, คุณจะได้เห็นวิธีการสร้างอ็อบเจ็กต์พร้อมทั้งการตั้งค่าเริ่มต้นและ callback การบันทึกล็อกแบบกำหนดเอง
@@ -203,8 +199,3 @@ OCR succeeded, detected text length: 42
 - [แปลงภาพเป็นข้อความ: ดึงข้อความจากภาพด้วย Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [วิธีบันทึก AI ด้วย Aspose OCR – ตัวอย่าง Custom Logger](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

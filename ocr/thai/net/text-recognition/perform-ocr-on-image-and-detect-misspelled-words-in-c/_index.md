@@ -30,10 +30,6 @@ title: ทำ OCR บนภาพและตรวจจับคำที่�
 url: /th/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพและตรวจหาคำที่สะกดผิดใน C#
 
 เคยสงสัยไหมว่าจะ **ทำ OCR บนรูปภาพ** อย่างไรโดยไม่ต้องบีบหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์จดหมายเก่า สแกนใบเสร็จ หรือสร้างเวิร์กโฟลว์เอกสารอัจฉริยะ การสกัดข้อความที่สะอาดจากรูปภาพเป็นอุปสรรคแรก ข่าวดีคือ ด้วย Aspose.OCR คุณสามารถสร้างโซลูชันได้ในไม่กี่นาที และคุณยังสามารถ **ตรวจหาคำที่สะกดผิด** และ **รับข้อเสนอแนะการสะกด** ในการทำงานเดียวกันได้อีกด้วย
@@ -234,8 +230,3 @@ class SpellCheckDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

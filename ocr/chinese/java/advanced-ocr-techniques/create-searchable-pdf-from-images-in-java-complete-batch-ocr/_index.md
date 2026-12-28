@@ -29,10 +29,6 @@ title: 在 Java 中从图像创建可搜索的 PDF – 完整批量 OCR 指南
 url: /zh/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将图像批量转换为可搜索 PDF – 完整 OCR 指南
 
 是否曾需要 **创建可搜索的 PDF** 文件来处理一堆扫描图片？你并不孤单——公司经常将纸质档案转为可搜索的 PDF，以便数据即时可检索。
@@ -211,7 +207,6 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 
 如果遇到问题，欢迎在下方留言，或查阅 Aspose 官方的 Java OCR 文档获取更深入的 API 细节。祝编码愉快，愿你的 PDF 永远可搜索！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展所示技术。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
@@ -219,8 +214,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

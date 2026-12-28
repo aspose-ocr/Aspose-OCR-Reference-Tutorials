@@ -23,10 +23,6 @@ title: Εκτέλεση OCR σε εικόνα με επιτάχυνση GPU – 
 url: /el/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με επιτάχυνση GPU – Πλήρης οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **εκτελέσετε OCR σε εικόνα** αλλά η CPU σας να κολλάει με τεράστια αρχεία TIFF; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα, η επεξεργασία μεγάλων εγγράφων μπορεί να μετατρέπει μερικά δευτερόλεπτα σε λεπτά, και αυτή η καθυστέρηση επηρεάζει τόσο τους χρήστες όσο και τους προϋπολογισμούς.  
@@ -198,8 +194,3 @@ namespace GpuOcrDemo
 Νιώστε ελεύθεροι να πειραματιστείτε — αντικαταστήστε το `OcrLanguage.English` με άλλη γλώσσα, δοκιμάστε διαφορετικές μορφές εικόνας, ή ενσωματώστε τη μηχανή σε ένα ASP.NET API. Ο ουρανός είναι το όριο όταν **use GPU OCR** υπεύθυνα.
 
 Καλό κώδικα, και εύχομαι οι εργασίες OCR σας να τρέχουν με αστραπιαία ταχύτητα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

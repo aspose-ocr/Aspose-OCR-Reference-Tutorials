@@ -24,10 +24,6 @@ title: Como fazer OCR em lote – Extraia texto de digitalizações de forma efi
 url: /pt/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote – Extrair texto de digitalizações de forma eficiente
 
 Já se perguntou **como fazer OCR em lote** em uma montanha de PDFs digitalizados sem perder a sanidade? Você não está sozinho—desenvolvedores perguntam constantemente: *“Como posso extrair texto de digitalizações de uma só vez?”* A boa notícia é que algumas linhas de Python podem transformar essa tarefa tediosa em um pipeline suave e automatizado.
@@ -228,8 +224,3 @@ Você deverá ver o texto OCR‑extraído bruto impresso no console.
 Acabamos de cobrir **como fazer OCR em lote** em um diretório inteiro de imagens digitalizadas e **extrair texto de digitalizações** em arquivos JSON limpos e legíveis por máquina. A abordagem é deliberadamente simples: configure o motor uma vez, aponte para uma pasta e deixe a biblioteca fazer o trabalho pesado. A partir daqui você pode:
 
 - Conectar o JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

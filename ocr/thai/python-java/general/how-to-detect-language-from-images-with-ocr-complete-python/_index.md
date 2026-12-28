@@ -49,10 +49,6 @@ title: วิธีตรวจจับภาษาจากภาพด้ว�
 url: /th/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับภาษาจากรูปภาพด้วย OCR – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจจับภาษา** ในรูปภาพโดยไม่ต้องเปิดดูด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น ตัวสแกนใบเสร็จ, คลังเอกสารหลายภาษา, หรือแอปแปลงรูปเป็นข้อความ—คุณต้องรู้ว่า *ข้อความนั้นเป็นภาษาอะไร* ก่อนจึงจะดำเนินการต่อได้  
@@ -291,8 +287,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Python में OCR कैसे करें – टेक्स्ट 
 url: /hi/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पायथन में OCR कैसे करें – टेक्स्ट निकालने के लिए बेसिक OCR उदाहरण
 
 क्या आपने कभी सोचा है **पायथन में OCR कैसे करें** जब आपके डेस्क पर एक स्कैन किया हुआ TIFF फ़ाइल पड़ी हो? आप अकेले नहीं हैं जो कई इमेज फ़ाइलों को देख कर पूछ रहे हैं, “इससे शब्द कैसे निकालूँ?” अच्छी खबर यह है कि सही लाइब्रेरी और कुछ स्पष्ट चरणों के साथ तस्वीर को साधारण टेक्स्ट में बदलना बहुत आसान है।
@@ -187,8 +183,3 @@ Your scanned document’s text appears here, line by line.
 कोई सवाल है एज केस, लैंग्वेज पैक्स, या परफ़ॉर्मेंस ट्यूनिंग के बारे में? नीचे कमेंट करें, और हैप्पी कोडिंग! 
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

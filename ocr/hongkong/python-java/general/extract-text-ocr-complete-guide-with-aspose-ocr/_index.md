@@ -22,10 +22,6 @@ title: 提取文字 OCR – Aspose OCR 完整指南
 url: /zh-hant/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – 完整指南（使用 Aspose OCR）
 
 有沒有遇過需要 **extract text ocr** 卻因為掃描圖像晃動而得到一堆亂碼？你並不孤單——當圖像傾斜、雜訊過多或對比度低時，許多開發者都會卡在這裡。好消息是，只要稍作設定調整，就能把雜亂的圖片變成乾淨、可搜尋的文字。本教學將示範完整的端到端範例，說明如何 **improve ocr accuracy**、**load image ocr**、**preprocess image ocr**，最後使用 Aspose OCR for Python 執行 OCR 掃描。
@@ -168,8 +164,3 @@ processed_image.save("processed_debug.png")
 - **Explore batch processing**，一次處理數百張掃描——將步驟封裝成函式，批次讀取資料夾內的圖像。
 
 隨意調整程式碼、加入自己的日誌，或將其整合到更大的文件管理流程中。若遇到任何問題，歡迎在下方留言——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

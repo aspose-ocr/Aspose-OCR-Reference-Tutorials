@@ -25,10 +25,6 @@ title: Maak doorzoekbare PDF – Converteer gescande PDF met Aspose OCR
 url: /nl/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF – Stapsgewijze handleiding  
 
 Heb je ooit **create searchable PDF** moeten maken van een stapel gescande pagina's, maar wist je niet waar te beginnen? Je bent niet alleen—de meeste ontwikkelaars lopen tegen die muur aan wanneer de eerste scan op hun server terechtkomt.  
@@ -235,8 +231,3 @@ Je hebt nu een volledige, end‑to‑end oplossing om **create searchable PDF** 
 Vervolgens wil je misschien **convert image pdf** scenario's verkennen waarbij de bron een reeks JPEG's in een PDF is verpakt, of dieper duiken in taalspecifieke OCR om de nauwkeurigheid voor meertalige documenten te verbeteren. Hoe dan ook, het patroon blijft hetzelfde: stel opties in, voer `recognize()` uit, en sla op.  
 
 Voel je vrij om te experimenteren—verander het paginabereik, pas de DPI aan, of plug een aangepast woordenboek in. Als je tegen problemen aanloopt, laat dan een reactie achter of raadpleeg de officiële documentatie van Aspose voor de nieuwste API‑nuances. Veel plezier met OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C#'de Görüntüden Metin Çıkarma – Tam OCR Rehberi
 url: /tr/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# – Tam OCR Rehberi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama sonuçlar anlamsız çıktı mı? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—makbuz tarama, not dijitalleştirme veya eski belge aktarımı gibi—bir resimden temiz metin elde etmek ilk ve çoğu zaman en zor engeldir.
@@ -254,8 +250,3 @@ Eğer çıkarılan metinleri aranabilir PDF’lere dönüştürmekle ilgileniyor
 ## Sonuç
 
 Aspose OCR kullanarak C#’ta **görüntüden metin çıkarma** işlemini pratik bir şekilde gösterdik; aynı zamanda **OCR için görüntü yükleme**, **OCR doğruluğunu artırma** ve **OCR hatalarını düzeltme** konularını yerleşik yazım denetleyicisi ve küçük bir regex temizliğiyle nasıl yapacağınızı anlattık. Tam örnek, tek bir NuGet paketiyle kutudan çıkar çıkmaz çalışır ve neredeyse her belge dijitalleştirme senaryosuna uyacak şekilde genişletilebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

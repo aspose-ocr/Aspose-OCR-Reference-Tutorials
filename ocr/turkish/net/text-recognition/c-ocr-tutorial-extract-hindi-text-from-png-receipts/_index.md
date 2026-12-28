@@ -23,10 +23,6 @@ title: c# ocr öğretici – PNG makbuzlarından Hintçe metin çıkarma
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – PNG Makbuzlarından Hint Metni Çıkarma
 
 Hiç **PNG dosyalarından metin okuma** konusunda bir C# uygulamasında merak ettiniz mi? Belki bir sürü Hintçe makbuzunuz var ve tutarları otomatik olarak çekmeniz gerekiyor. Bu c# ocr tutorial tam da bunu ele alıyor—bir resmi sadece birkaç satır kodla aranabilir metne dönüştürüyor.
@@ -234,8 +230,3 @@ Bu konular ilginizi çekiyorsa, **C#’ta görseli metne dönüştürme** ve **O
 ### İyi Kodlamalar!
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu **c# ocr tutorial** ı kendi projelerinizde nasıl genişlettiğinizi paylaşın. Unutmayın, OCR sadece ilk adım—temiz veri gerçek sihrin gerçekleştiği yerdir. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

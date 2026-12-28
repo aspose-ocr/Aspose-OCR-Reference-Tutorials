@@ -22,10 +22,6 @@ title: จดจำข้อความจากภาพด้วย Aspose OC
 url: /th/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพด้วย Aspose OCR C# – คู่มือการเตรียมข้อมูลอย่างสมบูรณ์
 
 เคยต้องการ **recognize text image** แต่ผลลัพธ์ดูเหมือนอักขระไร้สาระแทนที่จะเป็นประโยคที่อ่านได้หรือไม่? คุณไม่ได้เป็นคนเดียว—สแกนที่มีเสียงรบกวน, ใบเสร็จที่เอียง, หรือภาพหน้าจอที่คอนทราสต์ต่ำสามารถทำให้ OCR กลายเป็นเกมเดาได้ ข่าวดีคือ? ด้วย Aspose OCR C# คุณสามารถทำความสะอาดรูปภาพที่มีปัญหาเหล่านั้นก่อนที่เอนจินจะประมวลผล และผลลัพธ์จะชัดเจนขึ้นอย่างมาก
@@ -236,8 +232,3 @@ Thank you for your business!
 นำโค้ดนี้ไปใช้กับสแกนของคุณเอง ปรับค่า threshold แล้วคุณจะเห็นการเพิ่มประสิทธิภาพเดียวกันในใบแจ้งหนี้, ใบเสร็จ, หรือบันทึกมือเขียนต่อไป คุณอาจสำรวจคุณลักษณะขั้นสูงของ **aspose ocr c#** เช่น พจนานุกรมกำหนดเอง, OCR แบบโซน, หรือการรวมกับ Azure Blob storage สำหรับ pipeline ขนาดใหญ่
 
 ขอให้สนุกกับการเขียนโค้ด และขอให้ผลลัพธ์ OCR ของคุณใสเหมือนคริสตัล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 'Python toplu OCR öğretici: Birden çok PNG''yi verimli şekilde işley
 url: /tr/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – PNG Görüntüleri için Hızlı Çoklu İşlemci OCR
 
 Ever wondered how to **python batch ocr tutorial** your way through hundreds of PNG screenshots without watching your CPU melt? You're not the only one. Whether you're digitizing scanned forms, extracting text from receipts, or building a searchable archive, a solid batch OCR pipeline saves you hours.
@@ -229,7 +225,6 @@ Got questions? Feel free to comment below, and happy coding!
 
 ---
 
-
 ## Sonraki Öğrenmeniz Gerekenler?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -237,8 +232,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR Eğitimi – Optik Karakter Tanıma](/ocr/english/)
 - [.NET için Aspose.OCR'da Liste ile Toplu OCR Görüntüleri Nasıl Yapılır](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

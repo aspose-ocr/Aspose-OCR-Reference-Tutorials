@@ -46,10 +46,6 @@ title: Cómo extraer texto de imágenes en Java mediante OCR por lotes
 url: /es/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer texto de imágenes en Java mediante OCR por lotes
 
 Si necesitas **extraer texto de imágenes** rápidamente y sin escribir un bucle para cada archivo, el OCR por lotes es la solución. En muchos proyectos del mundo real recibes una carpeta llena de escaneos—recibos PNG, capturas de pantalla JPG o TIFF de varias páginas—y debes convertirlos en texto searchable. Aspose OCR te permite hacer exactamente eso con una única llamada a método que procesa archivos PNG, JPG y TIFF juntos, ahorrando tanto tiempo de desarrollo como ciclos de CPU.
@@ -300,10 +296,3 @@ A: Se admiten archivos de imagen individuales de hasta 200 MB; los archivos m�
 - [Extraer texto de imágenes – Conceptos básicos de OCR para Java](/ocr/java/ocr-basics/)
 - [Cómo hacer OCR por lotes en Java – Guía completa para extraer texto](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Preprocesar imagen OCR en Java – Mejorar precisión al extraer texto](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

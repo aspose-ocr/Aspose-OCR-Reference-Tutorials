@@ -25,10 +25,6 @@ title: Как использовать OCR в C# – быстро извлек�
 url: /ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать OCR в C# – Быстро извлечь текст из изображения
 
 Когда‑нибудь задумывались **как использовать OCR**, когда нужно вытащить слова из картинки? Может, у вас есть отсканированный чек, скриншот вывески или страница хинди‑газеты, и вы просто не можете скопировать‑вставить текст. Это классический сценарий *извлечения текста из изображения*, и хорошая новость — вам не нужен облачный сервис или степень доктора наук в области компьютерного зрения.
@@ -229,8 +225,3 @@ namespace OcrDemo
 ---
 
 ![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

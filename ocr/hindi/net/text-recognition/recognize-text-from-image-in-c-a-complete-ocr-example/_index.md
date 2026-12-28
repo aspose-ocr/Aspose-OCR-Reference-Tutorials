@@ -45,10 +45,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट पहचानें – पूर्ण OCR उदाहरण
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस स्कैनिंग, आईडी वेरिफिकेशन, या सिर्फ फोटो से कैप्शन निकालने—में इमेज फ़ाइल से टेक्स्ट पढ़ने की क्षमता एक वास्तविक उत्पादकता बढ़ाने वाला है।
@@ -218,8 +214,3 @@ A: पहले PDF पेज को इमेज में कन्वर्�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

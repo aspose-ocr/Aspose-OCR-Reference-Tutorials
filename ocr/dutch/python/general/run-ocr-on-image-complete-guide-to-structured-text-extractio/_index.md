@@ -23,10 +23,6 @@ title: OCR uitvoeren op afbeelding – Complete gids voor gestructureerde tekste
 url: /nl/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding – Complete gids voor gestructureerde teksteextractie
 
 Heb je ooit **run OCR on image** bestanden nodig gehad, maar wist je niet hoe je de exacte posities van elk woord kunt behouden? Je bent niet de enige. In veel projecten—bonnen scannen, formulieren digitaliseren of UI-testen—heb je niet alleen de ruwe tekst nodig, maar ook de begrenzingskaders die aangeven waar elke regel zich op de afbeelding bevindt.  
@@ -247,8 +243,3 @@ Je hebt nu een solide, zelfstandige oplossing om **run OCR on image** en **extra
 Wat is de volgende stap? Probeer de `aocr`‑engine te vervangen door een andere bibliotheek (Tesseract, EasyOCR) en kijk hoe hun gestructureerde output verschilt. Experimenteer met verschillende post‑processingstrategieën, zoals spell‑checking of aangepaste regex‑filters, om de nauwkeurigheid voor jouw domein te verhogen. En als je een grotere pipeline bouwt, overweeg dan om de `(text, bounds)`‑paren in een database op te slaan voor latere analyses.
 
 Veel plezier met coderen, en moge je OCR‑projecten altijd nauwkeurig zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

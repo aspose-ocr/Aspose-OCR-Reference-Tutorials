@@ -22,10 +22,6 @@ title: كيفية تشغيل OCR – استخراج النص من الصورة �
 url: /ar/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR – استخراج النص من صورة في بايثون
 
 هل تساءلت يومًا **كيف تشغّل OCR** على فاتورة ممسوحة أو لقطة شاشة وتحصل على نص نظيف وقابل للبحث؟ لست وحدك. في كثير من المشاريع، العائق الأساسي هو ببساطة تحميل الصورة لـ OCR ثم إقناع المحرك بفهم الكلمات الخاصة بالمجال.
@@ -251,8 +247,3 @@ python run_ocr.py
 جرّب استبدال `invoice_terms.txt` بقائمة من المصطلحات الطبية، أضف أحرفًا يونانية، أو قدّم للمحرك صورة منخفضة الدقة لترى إلى أي مدى يمكن أن تمتد الدقة. كلما لعبت أكثر، كلما فهمت أفضل التوازنات بين التمهيد المسبق، القواميس المخصصة، وإعدادات المحرك.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

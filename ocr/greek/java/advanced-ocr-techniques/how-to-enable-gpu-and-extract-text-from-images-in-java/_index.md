@@ -50,10 +50,6 @@ title: Πώς να ενεργοποιήσετε την GPU και να εξάγ�
 url: /el/java/advanced-ocr-techniques/how-to-enable-gpu-and-extract-text-from-images-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το GPU και να εξάγετε κείμενο από εικόνες σε Java
 
 Αν χρειάζεστε **πώς να ενεργοποιήσετε το GPU** για οπτική αναγνώριση χαρακτήρων, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Ενεργοποιώντας την επιτάχυνση GPU μπορείτε να **αναγνωρίσετε κείμενο από εικόνα** αρχεία έως και αρκετές φορές πιο γρήγορα από την επεξεργασία μόνο με CPU. Το παράδειγμα χρησιμοποιεί το Aspose OCR για Java, αλλά οι έννοιες ισχύουν για οποιαδήποτε βιβλιοθήκη OCR συμβατή με GPU.
@@ -240,8 +236,3 @@ public class GpuEnabledOcrExample {
 - [Πώς να Διαβάσετε Κείμενο από Εικόνα σε Java Χρησιμοποιώντας Aspose OCR – Πλήρης Οδηγός](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [εικόνα σε κείμενο java: Μετατροπή Εικόνας σε Κείμενο με Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

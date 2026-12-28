@@ -23,10 +23,6 @@ title: C#で画像からテキストを抽出 – JSONとXMLに変換
 url: /ja/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを抽出 – JSON と XML に変換
 
 .NET プロジェクトで **画像からテキストを抽出** したいと思ったことはありませんか？しかし「実際にデータを取得するにはどうすればいいのか？」で行き詰まっていませんか？あなたは一人ではありません。請求書処理、レシートスキャン、バッジ認証など、実際のアプリケーションでは画像から生の文字を取り出すことが最初で重要なステップです。  
@@ -290,8 +286,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 言語セットを広げすぎると認識精度が低下する可能性があることに注意してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

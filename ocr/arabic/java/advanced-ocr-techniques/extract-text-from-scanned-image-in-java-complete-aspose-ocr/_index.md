@@ -61,10 +61,6 @@ title: استخراج النص من صورة ممسوحة ضوئياً في جا
 url: /ar/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة ممسوحة ضوئياً – دليل Aspose OCR الكامل
 
 هل احتجت يوماً إلى **استخراج النص من صورة ممسوحة ضوئياً** لكنك توقفت عند سؤال “كيف؟”؟ لست وحدك. سواء كنت تقوم برقمنة أرشيفات قديمة، أو استخراج بيانات من الفواتير، أو بناء مكتبة PDF قابلة للبحث، فإن الحصول على نص موثوق من مسح TIFF يمكن أن يكون نقطة ألم.  
@@ -265,8 +261,3 @@ System.out.println("Text saved to output.txt");
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

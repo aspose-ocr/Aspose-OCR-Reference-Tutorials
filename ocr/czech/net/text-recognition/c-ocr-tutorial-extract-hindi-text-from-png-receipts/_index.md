@@ -23,10 +23,6 @@ title: c# OCR tutoriál – Extrahovat hindský text z PNG účtenek
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutoriál – Extrahování hindského textu z PNG účtenek
 
 Už jste se někdy zamysleli, jak **číst text z PNG** souborů v C# aplikaci? Možná máte spoustu hindských účtenek a potřebujete automaticky získat částky. Právě tohle c# ocr tutoriál řeší—převod obrázku na prohledávatelný text pomocí několika řádků kódu.
@@ -210,8 +206,3 @@ Pokud vás některé z nich zajímají, podívejte se na naše tutoriály o **co
 ### Šťastné programování!
 
 Neváhejte zanechat komentář, pokud narazíte na problémy, nebo se podělit, jak jste rozšířili tento **c# OCR tutoriál** ve svých projektech. Pamatujte, OCR je jen první krok—čistá data jsou místem, kde se děje pravá magie. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

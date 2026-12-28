@@ -24,10 +24,6 @@ title: Προεπεξεργασία OCR εικόνας σε C# – Πλήρης 
 url: /el/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία OCR Εικόνας σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Σας έχει συμβεί ποτέ να χρειάζεται να **προεπεξεργαστείτε OCR εικόνας** επειδή οι σαρωμένες φωτογραφίες σας επιστρέφουν ακατάληπτο κείμενο; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—π.χ. αποδείξεις, ταυτότητες ή χειρόγραφα σημειώματα—η ακατέργαστη εικόνα σπάνια είναι έτοιμη για άμεση αναγνώριση. Το καλό νέο; Μερικά απλά βήματα προεπεξεργασίας μπορούν να αυξήσουν δραματικά την ακρίβεια, και μπορείτε να τα κάνετε όλα σε C# με το Aspose.OCR.
@@ -245,8 +241,3 @@ class PreprocessExample
 Καλός κώδικας, και εύχομαι το OCR σας πάντα να διαβάζει καθαρά! 
 
 ![παράδειγμα προεπεξεργασίας OCR εικόνας](/images/preprocess-image-ocr.png "preprocess image OCR – πριν και μετά την επεξεργασία")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

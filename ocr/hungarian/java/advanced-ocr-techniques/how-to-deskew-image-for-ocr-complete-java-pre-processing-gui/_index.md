@@ -62,10 +62,6 @@ title: Hogyan korrigáljuk a kép dőlését OCR-hez – teljes Java előfeldolg
 url: /hu/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a képet OCR-hez – teljes Java előfeldolgozási útmutató
 
 Gondolkodtál már azon, **hogyan korrigáljuk a képet** fájlokat, mielőtt OCR motorba táplálnád őket? Nem vagy egyedül. Sok valós projektben—gondolj beolvasott számlákra, kézzel írott űrlapokra vagy régi újságarchívumokra—egy ferde beolvasás tönkreteheti a felismerés pontosságát. A jó hír? Néhány Java sorral és az Aspose OCR könyvtárral egyenesen, tisztán és binarizálva tudod a képeket, így az OCR motor úgy olvassa őket, mint egy profi.
@@ -251,10 +247,3 @@ Ha bármilyen problémába ütköztél vagy van ötleted a további fejlesztése
 - [Előfeldolgozott Kép OCR Java-ban Pontosság Növelése Szöveg Kinyerése](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Képzaj Csökkentése OCR-ben Aspose Teljes Java Útmutató](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Ferdeség Szög Számítása Aspose OCR Java – Teljes Útmutató](/ocr/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

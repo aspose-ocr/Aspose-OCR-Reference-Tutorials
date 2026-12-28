@@ -31,10 +31,6 @@ title: 在 C# 中下载所有资源——预加载资产指南
 url: /zh/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 下载所有资源（C#）– 预加载资产指南
 
 如果您需要在应用程序启动前 **下载所有资源**，本指南提供完整的解决方案。预加载资产可以减少首次运行的延迟，并确保在用户发起请求时所需的模型（如 OCR 引擎）已经可用。
@@ -220,7 +216,6 @@ All download operations completed.
 
 欢迎随意实验代码、将其适配到自己的资产管线，并与社区分享您的成果。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每个资源均提供完整可运行的代码示例和逐步解释。
@@ -228,8 +223,3 @@ All download operations completed.
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

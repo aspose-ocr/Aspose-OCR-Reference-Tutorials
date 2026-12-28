@@ -25,10 +25,6 @@ title: c# OCR tutoriál – Extrahujte text z obrázků pomocí Aspose OCR
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extrahování textu z obrázků pomocí Aspose OCR
 
 Už jste někdy potřebovali **c# ocr tutorial**, který skutečně funguje na reálném PNG souboru? Možná vytváříte skener účtenek, vícejazyčný zpracovatel formulářů, nebo vás jen zajímá, jak převést obrázek s textem na prohledávatelný řetězec. Ať už je to jakkoli, jste na správném místě.
@@ -222,8 +218,3 @@ Další kroky? Zkuste výstup OCR předat do vyhledávacího indexu, použít p�
 Šťastné programování a nezapomeňte experimentovat s různou kvalitou obrázků – váš OCR engine vám poděkuje!
 
 ![c# ocr tutorial – příklad výstupu OCR na smíšeném skriptu PNG](placeholder-image.png "c# ocr tutorial – OCR result screenshot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

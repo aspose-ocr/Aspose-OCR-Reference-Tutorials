@@ -54,10 +54,6 @@ title: Créer un PDF consultable à partir d'images numérisées – Guide OCR J
 url: /fr/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable à partir d'images numérisées – Guide OCR Java
 
 Vous êtes‑vous déjà demandé comment **créer un PDF interrogeable** à partir d'une pile de pages numérisées sans dépenser une fortune en services tiers ? Vous n'êtes pas seul. De nombreux développeurs rencontrent le même obstacle lorsqu'ils doivent **convertir des PDF numérisés** en quelque chose que leurs utilisateurs peuvent réellement rechercher.
@@ -246,8 +242,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Reconnaissance OCR de documents PDF dans Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Comment OCRiser un PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

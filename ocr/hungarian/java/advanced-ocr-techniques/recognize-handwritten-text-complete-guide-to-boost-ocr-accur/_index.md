@@ -51,10 +51,6 @@ title: Hogyan futtassunk OCR-t képen és ismerjük fel a kézírásos szöveget
 url: /hu/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t képen és ismerjünk fel kézírásos szöveget
 
 Valaha is szükséged volt **kézírásos szöveg** felismerésére egy fényképről, de csak érthetetlen szöveget kaptál? Nem vagy egyedül. Sok projektben—nyugtavételi alkalmazásokban, jegyzetkészítő appokban vagy archiváló eszközökben—kézírásos OCR úgy érezhető, mintha egy mozgó célt próbálnál elkapni.  
@@ -295,11 +291,6 @@ A: A gyártó által biztosított kereskedelmi licenc szükséges a termelési k
 **Tesztelve:** Example OCR Library 3.2.1 (Java)  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -318,11 +309,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java példa Szöveg felismerése képről Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Kép előfeldolgozás OCR Java‑ban a pontosság növelése érdekében](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Hogyan engedélyezzük a GPU‑t OCR‑hez Java‑ban a képről történő szövegfelismeréshez](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

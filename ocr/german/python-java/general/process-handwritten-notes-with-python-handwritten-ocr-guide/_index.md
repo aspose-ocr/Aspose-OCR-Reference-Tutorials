@@ -23,10 +23,6 @@ title: Handgeschriebene Notizen mit Python verarbeiten – Handgeschriebener OCR
 url: /de/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handgeschriebene Notizen mit Python verarbeiten – Handwritten OCR Guide
 
 Wenn Sie **handgeschriebene Notizen** in Python **verarbeiten** müssen, zeigt Ihnen dieser Leitfaden genau, wie das geht. Egal, ob die Notizen auf einem gescannten Kassenbon, einem Foto einer Klassenraum‑Tafel oder einem schnellen Selfie einer To‑Do‑Liste stehen, Sie lernen **wie man Text extrahiert** aus diesen Bildern – ganz ohne Schweiß.
@@ -203,8 +199,3 @@ Sie haben nun eine solide End‑to‑End‑Lösung, um **process handwritten not
 Ab hier können Sie verschiedene Bild‑Vorverarbeitungstechniken ausprobieren, die Vertrauens‑Schwelle anheben oder die Lösung skalieren, um Hunderte von Notizen stapelweise zu verarbeiten. Der Himmel ist das Limit, und der Code, den Sie gerade gelernt haben, ist Ihr Sprungbrett.
 
 *Viel Spaß beim Coden, und möge Ihre handgeschriebene Notiz endlich zu durchsuchbarem Text werden!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

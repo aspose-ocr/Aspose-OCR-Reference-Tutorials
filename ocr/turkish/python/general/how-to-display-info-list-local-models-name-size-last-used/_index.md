@@ -24,10 +24,6 @@ title: Bilgi Nasıl Görüntülenir – Yerel Modelleri, İsim, Boyut, Son Kulla
 url: /tr/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilgi Görüntüleme – Yerel Modelleri, İsim, Boyut, Son Kullanım Tarihini Listeleme
 
 AsposeAI kurulumunuzdan **bilgi nasıl görüntülenir** diye hiç merak ettiniz mi? Günlük dosyalarına ya da arayüze bakmadan? Tek başınıza değilsiniz. Birçok veri‑bilim akışında ilk ihtiyaç, makinenizde hangi modellerin bulunduğunu, adlarını, boyutlarını ve en son ne zaman kullanıldığını hızlıca görebilmektir.
@@ -180,8 +176,3 @@ Bundan sonra şunları yapabilirsiniz:
 Unutmayın, model envanterinizin net görünürlüğü zaman kazandırır, depolama şişkinliğini azaltır ve AI hizmetlerinizin sorunsuz çalışmasını sağlar. Betiği deneyin, biçimlendirmeyi zevkinize göre ayarlayın ve araç kutunuzun vazgeçilmez bir parçası haline getirin.
 
 İyi kodlamalar, modelleriniz hep taze olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

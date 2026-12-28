@@ -23,10 +23,6 @@ title: Hur man förbättrar OCR – Extrahera text från bilder med Aspose
 url: /sv/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man förbättrar OCR – Extrahera text från bilder med Aspose
 
 Har du någonsin undrat **hur man förbättrar OCR**-resultat när källbilden är kornig, sned eller bara riktigt brusig? Du är inte ensam. I många verkliga projekt kan ett suddigt kvitto eller ett lutande ID‑kort göra att en standard‑OCR‑motor helt tappar greppet.  
@@ -196,8 +192,3 @@ Känn dig fri att lämna en kommentar om du stöter på problem, eller dela dina
 ---  
 
 ![exempel på hur man förbättrar OCR](/images/aspose-ocr-example.png "hur man förbättrar OCR – före och efter filterapplikation")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Aspose OCR Java-exempel – Komplett guide för att ladda bild, rätta st
 url: /sv/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – Komplett guide för att ladda bild, stavningskorrigera och bearbeta OCR
 
 Har du någonsin behövt ett **Aspose OCR Java example** som faktiskt fungerar direkt ur lådan? Du är inte ensam—utvecklare stirrar ofta på en suddig skärmbild och undrar varför den extraherade texten är ett kaos. Den goda nyheten är att Asposes OCR‑motor redan levereras med inbyggd stavningskorrigering, och du kan till och med ansluta din egen ordlista. I den här handledningen går vi igenom hur du laddar en bild‑OCR, aktiverar korrigeringsfunktionen, eventuellt anger en anpassad ordlista och slutligen bearbetar bild‑OCR för att få ren, läsbar text.
@@ -185,8 +181,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/english/java/ocr-basics/set-license/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Identifiera rader i bilder](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

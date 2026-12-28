@@ -54,10 +54,6 @@ title: Przetwarzanie wsadowe OCR w C# – Kompletny przewodnik po wyodrębnianiu
 url: /pl/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie wsadowe OCR w C# – Kompletny przewodnik po wyodrębnianiu tekstu z obrazów
 
 Zastanawiałeś się kiedyś, jak wykonać **batch OCR processing** w C# bez pisania osobnej pętli dla każdego obrazu? Nie jesteś jedyny. Gdy masz dziesiątki — a nawet setki — zeskanowanych paragonów, faktur lub odręcznych notatek, ręczne podawanie każdego pliku do silnika OCR szybko staje się koszmarem.  
@@ -273,8 +269,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Jak przetwarzać wsadowo obrazy OCR przy użyciu listy w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

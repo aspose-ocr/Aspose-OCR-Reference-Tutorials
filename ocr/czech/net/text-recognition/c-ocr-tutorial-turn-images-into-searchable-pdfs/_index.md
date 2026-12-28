@@ -23,10 +23,6 @@ title: c# OCR tutoriál – Převést obrázky na prohledávatelné PDF
 url: /cs/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Převod obrázků na prohledávatelné PDF
 
 Už jste se někdy zamysleli, jak **rozpoznat textové obrázky** v C# projektu, aniž byste museli hledat služby třetích stran? Nejste v tom sami. V mnoha reálných aplikacích – například skenery faktur, sledovače účtenek nebo vícejazyčné archivy dokumentů – vývojáři potřebují spolehlivý OCR engine provozovaný lokálně, který také poskytuje skóre důvěry.
@@ -225,8 +221,3 @@ Tento **c# ocr tutorial** vám ukáže, jak:
 Vše je možné dosáhnout jen několika řádky kódu, bezplatnou zkušební verzí Aspose.OCR a výše uvedeným kódem. Vyzkoušejte to, upravte seznam jazyků a budete mít produkčně připravený OCR pipeline během minut.
 
 ![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

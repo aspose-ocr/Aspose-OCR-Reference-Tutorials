@@ -54,10 +54,6 @@ title: जावा में Aspose OCR का उपयोग करके छ
 url: /hi/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose OCR का उपयोग करके इमेज से टेक्स्ट कैसे पहचानें
 
 यदि आपको जावा एप्लिकेशन में **इमेज से टेक्स्ट पहचानें** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान दिखाता है। आप देखेंगे कि jpg फ़ाइलों से टेक्स्ट कैसे निकालें, GPU एक्सेलेरेशन कैसे सक्षम करें, और स्पेल करेक्शन लागू करके सामान्य प्रश्न *how to improve OCR accuracy* का उत्तर कैसे दें।  
@@ -228,8 +224,3 @@ public class SimpleOcr {
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

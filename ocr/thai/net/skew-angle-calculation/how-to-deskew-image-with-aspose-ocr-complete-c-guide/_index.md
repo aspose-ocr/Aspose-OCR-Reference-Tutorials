@@ -23,10 +23,6 @@ title: วิธีแก้ไขการเอียงของภาพด�
 url: /th/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 การแก้ไขการเอียงของภาพเป็นอุปสรรคทั่วไปเมื่อคุณพยายามดึงข้อความจากรูปถ่ายที่เอียง หากคุณเคยเจอปัญหาในการ **preprocess image for OCR** คุณจะชื่นชมไฟล์ที่สะอาดและตรงที่ยัง **reduces noise** ก่อนที่คุณจะ **recognize text from image**.  
@@ -217,8 +213,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 เราได้อธิบาย **how to deskew image** ด้วย Aspose OCR, ผ่านขั้นตอน **preprocess image for OCR** ด้วยการลดสัญญาณรบกวน, และแสดงวิธีที่สะอาดในการ **recognize text from image** ด้วย C#. ด้วยการเชื่อมต่อ `AdaptiveDeskewFilter`, `NoiseReductionFilter`, และ `ColorChannelFilter` ที่เป็นตัวเลือก คุณจะได้ pipeline ที่แข็งแรงซึ่งทำงานได้กับภาพจริงส่วนใหญ่.  
 
 ต่อไปคุณควรลองสับเปลี่ยน filter ช่องสีแดงเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

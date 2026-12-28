@@ -46,10 +46,6 @@ title: OCR-bronnen vooraf laden in Aspose.OCR – Complete installatiegids
 url: /nl/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑bronnen vooraf laden in Aspose.OCR – Complete Installatie‑gids
 
 Heb je je ooit afgevraagd hoe je **OCR‑bronnen vooraf kunt laden** zodat je applicatie tekst direct kan herkennen, zelfs offline? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de eerste OCR‑aanroep probeert de taalpakketten on‑the‑fly te downloaden, wat onnodige latentie veroorzaakt. In deze tutorial lopen we stap voor stap door hoe je de **OCR‑engine** instelt met Aspose.OCR en laten we zien hoe je **OCR‑data** kunt **downloaden** voor extra talen wanneer dat nodig is.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

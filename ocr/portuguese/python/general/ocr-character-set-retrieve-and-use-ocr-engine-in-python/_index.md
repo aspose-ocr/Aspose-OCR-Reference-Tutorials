@@ -31,10 +31,6 @@ title: Conjunto de Caracteres OCR – Recuperar e Usar o Motor OCR em Python
 url: /pt/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conjunto de Caracteres OCR – Recuperar e Usar o Motor OCR em Python
 
 Quer saber o **conjunto de caracteres OCR** que sua biblioteca suporta? Neste tutorial vamos mostrar como **usar o motor OCR** para consultar os caracteres suportados para diferentes scripts e por que isso importa em projetos reais.
@@ -216,8 +212,6 @@ Esse padrão impede que dados lixo escapem para pipelines posteriores, um ponto 
 
 Juntando tudo, aqui está um script único que você pode copiar‑colar e executar:
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -225,8 +219,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Tutorial Aspose OCR – Reconhecimento Óptico de Caracteres](/ocr/english/)
 - [Pós‑processamento OCR – Obter Opções de Caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

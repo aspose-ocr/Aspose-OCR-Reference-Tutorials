@@ -64,10 +64,6 @@ title: Comment améliorer le contraste dans l'OCR Java avec Aspose
 url: /fr/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer le contraste dans l'OCR Java avec Aspose
 
 Vous vous êtes déjà demandé **comment améliorer le contraste** lors de l'exécution d'un OCR sur une photo tremblante et bruitée ? Vous n'êtes pas le seul. Dans de nombreux projets réels—imaginez scanner des reçus avec un téléphone portable ou extraire des données de formulaires numérisés—l'image brute est loin d'être parfaite. Heureusement, Aspose OCR pour Java vous fournit un pipeline de prétraitement bien organisé qui peut **reconnaître le texte à partir d'une image** même lorsque la source ressemble à un mauvais selfie.
@@ -222,8 +218,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Reconnaître le texte d’une image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Comment calculer l’angle d’inclinaison en Java avec Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Extraire du texte d’une image Java avec le mode Détection de zones d’Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

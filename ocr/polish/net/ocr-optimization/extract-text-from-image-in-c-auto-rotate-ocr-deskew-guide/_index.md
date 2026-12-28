@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – przewodnik po automatycznym obrac
 url: /pl/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Auto‑Rotate OCR i Deskew Guide
 
 Czy kiedykolwiek potrzebowałeś **extract text from image**, ale plik miał dziwny kąt? To powszechny problem — szczególnie przy skanowanych fakturach, sfotografowanych paragonach lub krzywych PDF‑ach. Dobrą wiadomością jest to, że nie musisz sam pisać algorytmu obracania. Korzystając z wbudowanej funkcji *auto rotate OCR* w Aspose OCR, możesz pozwolić silnikowi wyprostować obraz i następnie **extract text from image** w jednym płynnym kroku.  
@@ -212,8 +208,3 @@ Właśnie pokazaliśmy, jak **extract text from image** w C#, pozwalając Aspose
 Śmiało eksperymentuj z większymi partiami, różnymi językami lub nawet zintegrować wynik z przeszukiwalnym PDF‑em. Nie ma ograniczeń, gdy silnik OCR przejmuje ciężką pracę.
 
 **Gotowy, aby podnieść poziom swojego potoku dokumentów?** Pobierz kod, skieruj go na własne skany i obserwuj, jak kąty obrotu znikają. Jeśli napotkasz problemy, zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

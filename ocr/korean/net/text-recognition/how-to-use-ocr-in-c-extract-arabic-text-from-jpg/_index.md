@@ -23,10 +23,6 @@ title: C#에서 OCR 사용 방법 – JPG에서 아랍어 텍스트 추출
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-arabic-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – JPG에서 아랍어 텍스트 추출
 
 하드 드라이브에 아랍어 텍스트가 있는 사진이 있을 때 **OCR을 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 같은 문제에 직면합니다: JPEG 파일이 있고, 그 안의 단어가 필요하지만, 처음부터 신경망을 직접 코딩하고 싶지는 않죠.  
@@ -184,8 +180,3 @@ class Program
 ### 요약
 
 이제 C#에서 JPEG 파일로부터 **아랍어 텍스트를 추출**하기 위해 **OCR을 사용하는 방법**을 알게 되었으며, **이미지에서 텍스트 인식**과 **JPG를 텍스트로 변환**을 효과적으로 수행할 수 있습니다. 위의 완전하고 실행 가능한 예제는 NuGet 패키지 설치부터 최종 문자열 출력까지 모든 단계를 보여줍니다. 샘플 이미지를 준비하고 코드를 붙여넣으면 외부 서비스 없이도 마법처럼 동작합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

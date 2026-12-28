@@ -43,10 +43,6 @@ title: Запуск OCR в PDF — Полное руководство по по
 url: /ru/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на PDF – Полное руководство по повышению точности
 
 Когда‑нибудь задавались вопросом, как **run OCR on PDF** файлы без огромных расходов на коммерческие SDK? Вы не одиноки. Будь то оцифровка счетов, извлечение данных из отсканированных отчётов или просто интерес к AI‑усиленному извлечению текста, умение **run OCR on PDF** эффективно — обязательный навык для любого современного разработчика.
@@ -256,8 +252,3 @@ LLM всё равно улучшит точность, если **configure Hugg
 - [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

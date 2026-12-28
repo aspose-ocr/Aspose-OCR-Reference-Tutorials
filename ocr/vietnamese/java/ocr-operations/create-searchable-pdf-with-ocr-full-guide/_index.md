@@ -43,10 +43,6 @@ title: Tạo PDF có thể tìm kiếm với OCR – Hướng dẫn đầy đủ
 url: /vi/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm với OCR – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một loạt ảnh đã quét nhưng không chắc phải bật/tắt những cài đặt nào? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn khi kết quả ra thành một khối dữ liệu khổng lồ, không thể đọc được.  
@@ -209,14 +205,8 @@ Có câu hỏi, hoặc gặp vấn đề? Để lại bình luận bên dưới�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

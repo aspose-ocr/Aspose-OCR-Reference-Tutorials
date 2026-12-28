@@ -25,10 +25,6 @@ title: Hoe OCR Arabisch in C# – Complete programmeergids
 url: /nl/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe OCR Arabisch in C# – Complete Programmeergids
 
 Heb je je ooit afgevraagd **hoe je OCR Arabisch** kunt uitvoeren op een gescand document zonder uren te besteden aan het aanpassen van instellingen? Je bent niet de enige—ontwikkelaars lopen voortdurend tegen problemen aan wanneer Arabische tekens onleesbaar worden of simpelweg verdwijnen. Het goede nieuws? Met Aspose OCR kun je een Arabische afbeelding omzetten in schone, doorzoekbare tekst in een handvol regels.
@@ -211,8 +207,3 @@ Klaar voor de volgende uitdaging? Probeer:
 - De workflow integreren in een ASP.NET Core API zodat clients afbeeldingen kunnen uploaden en JSON‑gecodeerde tekst ontvangen.
 
 Probeer ze uit, en je zult al snel de aangewezen persoon voor Arabische OCR in je team worden. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

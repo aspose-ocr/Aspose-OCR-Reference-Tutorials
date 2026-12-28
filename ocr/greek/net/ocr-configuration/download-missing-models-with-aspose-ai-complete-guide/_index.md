@@ -36,10 +36,6 @@ title: Λήψη ελλειπόντων μοντέλων με το Aspose AI – 
 url: /el/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη ελλιπών μοντέλων με Aspose AI – πλήρης οδηγός
 
 Αν χρειάζεται να **κατεβάσετε ελλιπή μοντέλα** για το Aspose AI, αυτό το tutorial σας δείχνει ακριβώς πώς να ενεργοποιήσετε την αυτόματη λήψη μοντέλων και να προσθέσετε έναν post‑processor σε C#. Θα δείτε πώς το SDK μπορεί να κατεβάσει αυτόματα AI μοντέλα, να ρυθμίσει έναν επεξεργαστή ορθογραφίας και να το εκτελέσει σε οποιοδήποτε κείμενο.
@@ -257,17 +253,10 @@ class Program
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Calculate OCR with Aspose.OCR for .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

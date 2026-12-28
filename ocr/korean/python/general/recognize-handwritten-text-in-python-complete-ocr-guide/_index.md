@@ -44,10 +44,6 @@ title: Python으로 손글씨 텍스트 인식 – 완전한 OCR 가이드
 url: /ko/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 손글씨 텍스트 인식 – 완전한 OCR 가이드
 
 회의 중에 적은 메모 사진에서 **손글씨 텍스트를 인식**해야 하는데 어떤 라이브러리를 써야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 메모를 디지털화하고, 빠른 스케치를 검색 가능한 텍스트로 바꾸는 일은 마법처럼 느껴질 수 있지만, 실제 코드를 실행해 보면 그 매력이 더해집니다.
@@ -240,8 +236,3 @@ Handwritten text:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

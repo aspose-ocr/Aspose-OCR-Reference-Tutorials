@@ -25,10 +25,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση μιας Εικόνας – Πλήρης Οδηγός C# για Προεπεξεργασία OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** που βγήκε από σαρωτή με παράξενη γωνία; Δεν είστε οι μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να τροφοδοτήσουν μια φωτογραφία σε μηχανή OCR. Τα καλά νέα είναι ότι με λίγες γραμμές C# και Aspose OCR μπορείτε να ευθυγραμμίσετε, να αφαιρέσετε θόρυβο και να ενισχύσετε την αντίθεση σε μια καθαρή αλυσίδα—χωρίς Photoshop.
@@ -217,8 +213,3 @@ Hello World!
 Έχετε ερωτήσεις ή μια επίμονη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω και θα το αντιμετωπίσουμε μαζί. Καλό coding! 
 
 ![πώς να διορθώσετε την κλίση μιας εικόνας παράδειγμα](/images/deskew-example.png "Εικονογράφηση του πώς να διορθώσετε την κλίση μιας εικόνας χρησιμοποιώντας Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

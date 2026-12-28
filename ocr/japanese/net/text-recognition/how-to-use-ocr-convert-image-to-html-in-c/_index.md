@@ -20,10 +20,6 @@ title: OCRの使い方：C#で画像をHTMLに変換する
 url: /ja/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の使い方: 画像を HTML に変換する（C#）
 
 メニューの写真をクリーンで検索可能な HTML に変換する **OCR の使い方** を疑問に思ったことはありませんか？ あなただけではありません—開発者は特にレシート、チラシ、スキャンした PDF を扱う際に、**画像からテキストを抽出** する必要があります。  
@@ -212,8 +208,3 @@ A: 基本的には問題ありませんが、ソース画像に悪意のある�
 * このコードを ASP.NET Core API に統合し、クライアントが画像をアップロードして即座に HTML を受け取れるようにする。
 
 自由に実験し、色々試してみて、コメントで質問してください。コーディングを楽しんで、OCR の冒険が常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

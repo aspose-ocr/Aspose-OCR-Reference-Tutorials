@@ -39,10 +39,6 @@ url: /ru/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR PDF в .NET с Aspose.OCR (how to ocr pdf)
 
 ## Введение
@@ -176,15 +172,8 @@ foreach (var result in results)
 **Тестировано с:** Aspose.OCR 24.11 для .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

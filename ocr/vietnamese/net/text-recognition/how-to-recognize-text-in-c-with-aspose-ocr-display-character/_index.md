@@ -24,10 +24,6 @@ title: Cách nhận dạng văn bản trong C# với Aspose OCR – Hiển thị
 url: /vi/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhận Dạng Văn Bản trong C# với Aspose OCR – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách nhận dạng văn bản** từ một bức ảnh mà không làm rối tóc chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất chuỗi ký tự từ biên lai quét, thẻ ID, hoặc ảnh chụp màn hình, và họ không biết nên chọn API nào hoặc làm sao để nằm trong giới hạn đánh giá.  
@@ -192,8 +188,3 @@ Chúng tôi đã hướng dẫn **cách nhận dạng văn bản** bằng Aspose
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa PDF vào (chuyển mỗi trang thành ảnh trước), thử nghiệm với các ngôn ngữ khác, hoặc tích hợp đoạn mã này vào API ASP.NET Core trả về phản hồi JSON. Không có giới hạn—chỉ cần luôn chú ý đến hạn ngạch đánh giá.
 
 Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

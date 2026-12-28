@@ -25,10 +25,6 @@ title: Hogyan használjunk OCR-t C#-ban – Hindi szöveg kinyerése képekből
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#-ban – Hindi szöveg kinyerése képekből
 
 Gondolkodtál már azon, **hogyan használjunk OCR-t**, hogy hindi mondatokat nyerjünk ki egy beolvasott nyugtából? Nem vagy egyedül. Sok fejlesztő akad el, amikor *képet szöveggé* kell konvertálniuk olyan nyelvekhez, amelyek összetett írásrendszereket használnak.  
@@ -198,8 +194,3 @@ Megmutattuk, **hogyan használjunk OCR-t** C#-ban **hindi szöveg kinyerésére*
 Készen állsz a következő kihívásra? Próbáld ki a `Language.Hindi` helyett a `Language.Arabic` vagy a `Language.ChineseSimplified` használatát, hogy lásd, hogyan **nyer ki szöveget** ugyanaz a kód más írásrendszerekből. Vagy kísérletezz kötegelt feldolgozással több képen egy mappában – egyszerűen iterálj a fájlneveken, és használd újra ugyanazt a `OcrEngine` példányt a sebesség érdekében.
 
 Boldog kódolást, és legyenek az OCR eredményeid mindig kristálytisztaak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

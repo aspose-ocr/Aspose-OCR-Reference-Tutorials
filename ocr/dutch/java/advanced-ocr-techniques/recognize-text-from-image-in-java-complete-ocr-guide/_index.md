@@ -53,10 +53,6 @@ title: tekst herkennen uit afbeelding in Java – volledige OCR-gids
 url: /nl/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding herkennen in Java – volledige OCR-gids
 
 Als je **tekst uit afbeelding** moet herkennen in een Java‑applicatie, laat deze tutorial je precies zien hoe. Aan het einde van de gids kun je tekst uit afbeeldingsbestanden extraheren, de OCR‑nauwkeurigheid verbeteren en OCR uitvoeren op PNG‑bestanden met multi‑core‑ en GPU‑ondersteuning.
@@ -218,8 +214,6 @@ Omdat de engine al is geconfigureerd voor multi‑core en GPU, kan deze lus tien
 
 Als we alles samenvoegen, hier is een zelfstandige klasse die je kunt kopiëren‑plakken in een IDE, de juiste Maven‑dependency kunt toevoegen, en direct kunt uitvoeren:
 
-
-
 ## Wat je hierna zou moeten leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -227,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR‑afbeeldingstekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [afbeelding naar tekst java: Afbeelding naar tekst converteren met Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

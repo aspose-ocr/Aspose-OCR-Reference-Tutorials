@@ -24,10 +24,6 @@ title: Zlepšete přesnost OCR v Javě – kompletní průvodce Aspose OCR
 url: /cs/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení přesnosti OCR v Javě – Kompletní průvodce Aspose OCR
 
 Už jste se někdy ptali, proč vaše výsledky OCR vypadají jako dětské psaní? Pokud bojujete s chybějícími písmeny, špatnými slovy nebo prostým nesmyslem, nejste sami. **Improve OCR accuracy** je první věc, ke které se většina vývojářů uchýlí, když je jejich extrakce textu nespolehlivá.  
@@ -232,8 +228,3 @@ Měli byste vidět opravený vícejazyčný text vytištěný do konzole.
 ## Závěr
 
 Právě jsme **zlepšili OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

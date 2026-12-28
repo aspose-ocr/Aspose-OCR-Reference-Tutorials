@@ -22,10 +22,6 @@ title: Extrair Texto de PNG em C# – Guia Completo de OCR
 url: /pt/net/text-recognition/extract-text-from-png-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de PNG em C# – Guia Completo de OCR
 
 Já precisou **extrair texto de PNG** arquivos mas não sabia por onde começar? Você não está sozinho—a maioria dos desenvolvedores encontra essa barreira ao se deparar com gráficos escaneados ou capturas de tela que precisam se tornar texto pesquisável. A boa notícia? Com algumas linhas de C# e Aspose OCR você pode transformar qualquer PNG em strings editáveis em um instante.
@@ -247,8 +243,3 @@ Se você está pronto para o próximo passo, experimente alimentar o mesmo pipel
 Tem dúvidas sobre casos extremos, otimização de desempenho ou licenciamento? Deixe um comentário ou entre em contato com a comunidade Aspose—bom código!
 
 ![Exemplo de extração de texto de PNG](extract-text-png.png "Extrair texto de PNG usando Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Batch OCR Processing in Python – Complete Programming Guide
 url: /ko/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 배치 OCR 처리 – 완전 프로그래밍 가이드
 
 수십 페이지의 스캔된 이미지에 대해 **배치 OCR 처리**가 필요했지만 효율적으로 실행하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 이미지 배치에서 텍스트를 추출하려다 CPU가 과부하되는 상황에 자주 부딪힙니다.  
@@ -255,8 +251,3 @@ From here you might:
 - [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [.NET용 Aspose.OCR에서 리스트로 배치 OCR 이미지 처리 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [이미지 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

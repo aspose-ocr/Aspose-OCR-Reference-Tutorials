@@ -20,10 +20,6 @@ title: 如何在 OCR 中增强对比度——完整 C# 教程
 url: /zh/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OCR 中增强对比度 – 完整 C# 教程
 
 是否曾想过 **如何在 OCR 中增强对比度**，让模糊的扫描图像瞬间变得清晰？你并不孤单。在许多真实项目中，适度的对比度提升可以决定是得到一串乱码还是完美可读的文本。
@@ -231,8 +227,3 @@ ocrEngine.LoadImage("temp.png");
 欢迎随意实验——调节过滤器参数、替换其他 Aspose 过滤器，或将此代码集成到更大的文档摄取服务中。这里学到的概念可迁移到任何 .NET OCR 场景，无论是扫描收据、处理护照，还是构建可搜索的档案库。
 
 还有其他疑问吗？留下评论，尝试下一篇 “使用 Aspose 批量 OCR” 教程，或查阅官方 Aspose.OCR 文档，了解语言包和自定义词典等高级功能。祝编码愉快，享受 OCR 结果的全新清晰度！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

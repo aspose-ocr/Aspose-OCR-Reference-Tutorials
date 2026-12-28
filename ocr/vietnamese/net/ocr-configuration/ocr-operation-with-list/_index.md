@@ -71,12 +71,6 @@ url: /vi/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản Hàng loạt từ Hình ảnh với Aspose.OCR cho .NET
 
 ## Giới thiệu
@@ -215,10 +209,3 @@ Chúc mừng! Bạn đã thành công học cách **batch OCR các hình ảnh**
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng Aspose.OCR cho .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Trích xuất Văn bản từ Hình ảnh – Cài đặt OCR với Aspose.OCR](/ocr/net/ocr-settings/)
 - [Cách Sử dụng AspOCR: Tiền xử lý Bộ lọc OCR cho .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: C#でバッチOCRを行う方法 – マルチページTIFFをテキス�
 url: /ja/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でバッチOCRする方法 – マルチページTIFFをテキストに変換
 
 スキャンしたページの山を **バッチで OCR** したいと思ったことはありませんか？同じように考えている人は多いです。請求書処理やアーカイブのデジタル化など、**TIFF をテキストに変換** する必要が毎日のように出てくるプロジェクトでは、1ページずつ処理するとすぐに悪夢のようになります。
@@ -250,8 +246,3 @@ Aspose OCR と C# を使って、マルチページTIFFを **バッチで OCR*
 次のステップに進みませんか？この手法を PDF 生成ライブラリと組み合わせて検索可能な PDF を作成したり、データベースに結果を保存してアーカイブ検索を実装したりできます。また、`Image.FromMultiPageFile` を `Image.FromFile` に置き換えれば、PNG や JPEG など他の画像形式でも同様に処理可能です。
 
 OCR、ライセンス、パフォーマンスチューニングに関する質問があれば下のコメント欄へどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

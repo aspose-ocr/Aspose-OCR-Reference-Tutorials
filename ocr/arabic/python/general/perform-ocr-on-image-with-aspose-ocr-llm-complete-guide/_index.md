@@ -34,10 +34,6 @@ title: إجراء التعرف الضوئي على الأحرف في الصور�
 url: /ar/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على الصورة باستخدام Aspose OCR و LLM – دليل كامل
 
 هل رغبت يومًا في **perform OCR on image** للملفات لكن شعرت بالحيرة عند سؤال “من أين أبدأ؟”؟ لست وحدك—العديد من المطورين يواجهون هذا العائق عندما يتعاملون لأول مرة مع أتمتة المستندات. الخبر السار هو أنه باستخدام Aspose OCR و LLM خفيف الوزن من Hugging Face، يمكنك تحويل مسح ضوئي خام لفاتورة إلى نص نظيف وقابل للبحث في بضع أسطر من بايثون فقط.
@@ -255,8 +251,3 @@ engine.dispose()
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

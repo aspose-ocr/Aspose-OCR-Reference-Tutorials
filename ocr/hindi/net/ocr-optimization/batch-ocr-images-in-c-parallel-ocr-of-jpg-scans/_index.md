@@ -25,10 +25,6 @@ title: C# में बैच OCR छवियां – JPG स्कैन क
 url: /hi/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR इमेजेज – JPG स्कैन की पैरलल OCR
 
 क्या आपको **बैच OCR इमेजेज** की जरूरत कभी पड़ी लेकिन आप नहीं जानते थे कि इसे कई फ़ाइलों में कैसे स्केल किया जाए? आप अकेले नहीं हैं—डेवलपर्स अक्सर स्कैन से एक‑एक करके टेक्स्ट पढ़ने पर अटक जाते हैं। अच्छी खबर यह है कि Aspose OCR के साथ आप **jpg फ़ाइलों से टेक्स्ट निकाल सकते हैं**, **स्कैन से टेक्स्ट पढ़ सकते हैं**, और **इमेज लिस्ट** को पैरलल में प्रोसेस कर सकते हैं, बस कुछ ही लाइनों के C# कोड से।
@@ -216,8 +212,3 @@ class BatchDemo
 कोई सवाल है या अपने खुद के ट्यूनिंग शेयर करना चाहते हैं? नीचे कमेंट करें, और हैप्पी कोडिंग! 
 
 ![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

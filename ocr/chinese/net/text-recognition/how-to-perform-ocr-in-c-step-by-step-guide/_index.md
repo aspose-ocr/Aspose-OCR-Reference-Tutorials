@@ -21,10 +21,6 @@ title: 如何在 C# 中进行 OCR – 步骤指南
 url: /zh/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 完整编程教程
 
 有没有想过 **如何在手机拍摄的图片上执行 OCR**？也许你需要从 JPEG 中提取街道标志的文字用于导航应用，或者你有一批扫描的合同想把它们转换为可搜索的文本。简而言之，你想要 *从图像中提取文本*，且不将任何数据发送到云端。
@@ -245,8 +241,3 @@ using (Engine ocrEngine = new Engine { ResourceFolder = @"C:\OCRResources" })
 随意调整语言设置、批量处理文件夹，或将输出接入 Web API。OCR 只是构建块，真正的价值在于将其融入更大的工作流。
 
 祝编码愉快，愿你的图像始终清晰如新！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

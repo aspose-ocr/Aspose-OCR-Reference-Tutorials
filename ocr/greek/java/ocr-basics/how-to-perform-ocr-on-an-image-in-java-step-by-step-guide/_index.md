@@ -36,10 +36,6 @@ title: Πώς να εκτελέσετε OCR σε εικόνα σε Java – βή
 url: /el/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε εικόνα με Java – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να εκτελέσετε OCR** σε μια εικόνα, αυτό το tutorial σας δείχνει μια πλήρη, εκτελέσιμη λύση σε Java. Θα δείτε πώς να διαβάσετε ένα αρχείο εικόνας, να ρυθμίσετε μια μηχανή OCR και να εξάγετε το κείμενο που η μηχανή αναγνωρίζει.
@@ -224,8 +220,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีเรียกใช้ OCR – ดึงข้อควา�
 url: /th/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน OCR – แยกข้อความจากรูปภาพใน Python
 
 เคยสงสัย **วิธีการรัน OCR** บนใบแจ้งหนี้ที่สแกนหรือภาพหน้าจอและได้ข้อความที่สะอาดและค้นหาได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอุปสรรคหลักคือการโหลดภาพสำหรับ OCR แล้วทำให้เอนจินเข้าใจคำเฉพาะโดเมน  
@@ -251,8 +247,3 @@ python run_ocr.py
 ลองเปลี่ยน `invoice_terms.txt` เป็นรายการคำศัพท์ทางการแพทย์ เพิ่มอักขระกรีก หรือใส่ภาพความละเอียดต่ำเพื่อดูว่าความแม่นยำจะยืดหยุ่นได้แค่ไหน การทดลองมากเท่าไหร่ คุณจะเข้าใจการแลกเปลี่ยนระหว่างการเตรียมภาพ, พจนานุกรมกำหนดเอง, และการตั้งค่าเอนจินได้ดียิ่งขึ้น
 
 ขอให้เขียนโค้ดสนุกและ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

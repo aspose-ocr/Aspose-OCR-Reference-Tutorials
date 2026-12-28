@@ -30,10 +30,6 @@ title: วิธีทำ OCR ตัวอักษรมือใน Python –
 url: /th/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ตัวอักษรมือใน Python – จดจำข้อความที่เขียนด้วยมือ
 
 เคยสงสัย **วิธีทำ OCR ตัวอักษรมือ** จากรูปโน้ตของคุณหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นการแปลงบันทึกการประชุมให้เป็นดิจิทัลหรือสร้างแอปบันทึกโน้ต—**การจดจำข้อความที่เขียนด้วยมือ** คือชิ้นส่วนที่ขาดหายไปซึ่งทำให้ภาพที่รกกลายเป็นข้อมูลที่สามารถค้นหาได้
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

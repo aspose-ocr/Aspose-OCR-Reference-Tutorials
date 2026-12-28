@@ -48,10 +48,6 @@ title: Thực hiện OCR trên PDF bằng Aspose OCR trong Java – Hướng d�
 url: /vi/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên PDF với Aspose OCR trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **thực hiện OCR trên các tệp PDF** nhưng không chắc thư viện nào cho phép làm điều đó mà không gặp rắc rối? Bạn không đơn độc—các PDF đã quét xuất hiện khắp nơi, từ biên lai đến hợp đồng pháp lý, và việc trích xuất văn bản có thể giống như mở khóa một két sắt.
@@ -238,8 +234,3 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể 
 - [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
 - [OCR Nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

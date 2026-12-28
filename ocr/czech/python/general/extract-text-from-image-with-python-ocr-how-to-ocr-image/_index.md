@@ -57,10 +57,6 @@ title: Extrahujte text z obrázku pomocí Python OCR – Jak provést OCR obráz
 url: /cs/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Python OCR – Jak provést OCR obrázku
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna zvládne podivné symboly jako “Ł”, “Ž” nebo “ß”? Nejste v tom sami. V mnoha reálných projektech—například skenované účtenky, vícejazyčné značení nebo historické dokumenty—může schopnost **rozpoznávat speciální znaky** být rozdílem mezi použitelným datasetem a slepou uličkou.
@@ -294,8 +290,3 @@ Vyzkoušejte to, upravte nastavení jazyka a sledujte, jak se vaše data okamži
 - [Extrahování textu z obrázku s Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

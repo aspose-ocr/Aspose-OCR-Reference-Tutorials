@@ -24,10 +24,6 @@ title: c# OCR öğretici – Aspose OCR ile Arapça Metin Çıkarma
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Aspose OCR ile Arapça Metin Çıkarma
 
 Gerçekten bir fotoğraftan Arapça işaretleri sorunsuz bir şekilde çıkaran bir **c# ocr tutorial**'a ihtiyaç duyduğunuz oldu mu? Tek başınıza değilsiniz. Birçok projede en büyük engel kütüphane değil—motorun sağ‑dan‑sola yazıyı okuyabilmesi için görüntünün yeterince temizlenmesi. Bu rehber, çalıştırmaya hazır bir çözüm sunar, her ayarın neden önemli olduğunu açıklar ve **extract arabic text**'i güvenilir bir şekilde nasıl yapacağınızı gösterir.
@@ -219,8 +215,3 @@ Artık **c# ocr tutorial** olarak, Aspose OCR kütüphanesini kullanarak **prepr
 Denemekten çekinmeyin: farklı denoise seviyelerini deneyin, yüksek çözünürlüklü taramaları besleyin veya bunu bir çeviri API'siyle birleştirin. Temel desen—initialize, preprocess, recognize, display—dil veya kaynak ne olursa olsun aynı kalır.
 
 Karışık betik belgeleriyle ilgili sorularınız mı var, yoksa lisanslama konusunda tavsiye mi ihtiyacınız var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

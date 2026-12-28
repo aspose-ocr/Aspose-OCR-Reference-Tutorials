@@ -22,10 +22,6 @@ title: Načtení obrázku OCR – Vytvoření OCR enginu v Pythonu – Kompletn�
 url: /cs/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení OCR z obrázku – Vytvoření OCR enginu v Pythonu
 
 Už jste někdy potřebovali **načíst OCR z obrázku**, ale nevedeli jste, jak začít? Možná jste zkusili knihovnu, dostali kryptickou výjimku a pomysleli si: „Co dál?“ Nejste v tom sami. V tomto tutoriálu si projdeme vytvoření OCR enginu od nuly, bezpečné načítání obrázků a ošetření nevyhnutelných problémů, které nastanou, když soubor chybí nebo je poškozený.
@@ -245,8 +241,3 @@ Pamatujte: robustní OCR není jen o výběru knihovny; jde o elegantní zpracov
 - Integrujte výstup OCR do databáze nebo vyhledávacího indexu pro případy použití typu dokumentové retrieval.
 
 Máte otázky nebo jste narazili na podivný okrajový případ? Napište komentář níže a hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

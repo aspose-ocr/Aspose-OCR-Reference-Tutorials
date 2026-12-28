@@ -22,10 +22,6 @@ title: วิธีทำ OCR ใน C# – แยกข้อความจา
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – ดึงข้อความจากรูปภาพด้วย Aspose OCR
 
 เคยสงสัย **วิธีทำ OCR** บนใบแจ้งหนี้ที่สแกนหรือรูปถ่ายของป้ายบอร์ดไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริงคุณต้อง **ดึงข้อความจากรูปภาพ** ไม่ว่าจะเป็นใบเสร็จ, การสแกนหนังสือเดินทาง, หรือโน้ตมือเขียน ข่าวดีคือ? ด้วย Aspose.OCR คุณสามารถทำได้ในไม่กี่บรรทัดของโค้ด C# และคุณยังจะได้เรียนรู้วิธี **จดจำข้อความภาษาฮินดี** อีกด้วย
@@ -198,8 +194,3 @@ recognitionSettings.Language = Language.English | Language.Hindi;
 ต่อไป ลองเปลี่ยน `Language.Hindi` เป็นภาษาอื่น, หรือส่งผลลัพธ์ OCR ไปยัง pipeline การประมวลผลภาษาธรรมชาติเพื่อจัดประเภทใบแจ้งหนี้โดยอัตโนมัติ ความเป็นไปได้ไม่มีที่สิ้นสุด และรูปแบบหลักยังคงเหมือนเดิม: **อ่านข้อความจากรูปภาพ**, แล้วทำตามที่แอปพลิเคชันของคุณต้องการกับข้อความนั้น  
 
 มีคำถามเกี่ยวกับกรณีขอบ, การปรับแต่งประสิทธิภาพ, หรือการให้สิทธิ์ใช้งาน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

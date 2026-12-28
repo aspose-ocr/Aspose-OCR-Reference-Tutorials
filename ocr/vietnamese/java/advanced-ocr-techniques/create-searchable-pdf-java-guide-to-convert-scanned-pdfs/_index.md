@@ -74,10 +74,6 @@ title: Tạo PDF có thể tìm kiếm – Hướng dẫn Java chuyển đổi P
 url: /vi/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm – Hướng dẫn Java để chuyển đổi PDF đã quét
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một đống tài liệu đã quét chưa? Đó là một vấn đề phổ biến—các PDF của bạn trông ổn, nhưng bạn không thể nhấn *Ctrl + F* để tìm bất cứ thứ gì. Tin tốt? Chỉ với vài dòng Java và Aspose OCR, bạn có thể biến những PDF chỉ chứa hình ảnh thành các tệp có thể tìm kiếm hoàn toàn, **chuyển đổi PDF đã quét** thành văn bản, và thậm chí thu nhỏ kết quả bằng cách **nén ảnh PDF**.
@@ -287,11 +283,3 @@ A: Giấy phép đánh giá miễn phí đủ cho việc thử nghiệm; giấy 
 - [Trích xuất và Nhận dạng Văn bản PDF bằng API Aspose.OCR Java](/ocr/java/ocr-operations/)
 - [Nén Ảnh PDF với Java Hướng dẫn OCR Hàng loạt Đầy đủ sang PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Tạo Engine OCR Java Nhận dạng Văn bản từ Hình ảnh Lớn](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

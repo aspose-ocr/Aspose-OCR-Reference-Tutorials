@@ -23,10 +23,6 @@ title: Λίστα μοντέλων μηχανικής μάθησης με Python
 url: /el/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # λίστα μοντέλων μηχανικής μάθησης – Ένα Πλήρες Python Tutorial
 
 Έχετε αναρωτηθεί ποτέ πώς να **καταγράψετε τα μοντέλα μηχανικής μάθησης** που είναι ήδη εγκατεστημένα στον υπολογιστή σας; Ίσως εντοπίζετε σφάλματα σε μια pipeline, ή απλώς θέλετε να επιβεβαιώσετε ότι η σωστή έκδοση ενός μοντέλου υπάρχει πριν ξεκινήσετε την εκπαίδευση. Τα καλά νέα είναι ότι δεν χρειάζεται να ψάχνετε σε φακέλους ή να κάνετε εικασίες με κόλπα γραμμής εντολών — η Python μπορεί να σας πει ακριβώς τι είναι διαθέσιμο, απευθείας από το script σας.
@@ -187,8 +183,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *Καλή προγραμματιστική! Αν αυτός ο οδηγός σας βοήθησε να καταγράψετε τα μοντέλα σας, μοιραστείτε τις δικές σας προσαρμογές στα σχόλια. Όσο πιο καλά γνωρίζουμε τη διαχείριση των αποθεμάτων AI μοντέλων, τόσο πιο ομαλά θα τρέχουν τα έργα μας.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

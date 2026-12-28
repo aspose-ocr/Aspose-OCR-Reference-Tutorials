@@ -54,10 +54,6 @@ title: Předzpracování obrázku pro OCR – Kompletní průvodce v Pythonu
 url: /cs/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamysleli, jak **předzpracovat obrázek pro OCR**, aby engine skutečně četl to, co vidíte? Nejste sami – většina vývojářů narazí na stejný problém, když jejich naskenované dokumenty jsou zkreslené. Dobrá zpráva? Několik dobře umístěných kroků – automatické otočení, binarizace a odstraňování šumu – může proměnit nepořádnou fotografii v čistý, strojově čitelný text.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak nastavit hodnotu prahu v OCR rozpoznávání obrázku](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

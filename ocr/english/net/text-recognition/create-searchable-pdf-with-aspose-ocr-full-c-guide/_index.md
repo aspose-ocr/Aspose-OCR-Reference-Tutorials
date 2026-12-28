@@ -45,10 +45,6 @@ title: Create Searchable PDF with Aspose OCR – Full C# Guide
 url: /net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF with Aspose OCR – Full C# Guide
 
 Ever needed to **create searchable PDF** from a scanned document but kept hitting a watermark? In this tutorial we'll show you how to **create searchable PDF** with Aspose OCR in C# and **remove evaluation watermark** in a single, tidy workflow.  
@@ -203,17 +199,10 @@ What’s next? Try adding custom fonts, embedding OCR metadata, or mixing multip
 
 Got a twist you’re curious about? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

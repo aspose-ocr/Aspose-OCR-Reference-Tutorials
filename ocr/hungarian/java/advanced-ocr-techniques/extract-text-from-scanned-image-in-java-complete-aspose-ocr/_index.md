@@ -61,10 +61,6 @@ title: Szöveg kinyerése beolvasott képből Java-ban – Teljes Aspose OCR út
 url: /hu/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése – Teljes Aspose OCR útmutató
 
 Valaha is kellett **képről szöveget kinyerni**, de elakadtál a „hogyan?” kérdésben? Nem vagy egyedül. Legyen szó régi archívumok digitalizálásáról, számlák adatainak kinyeréséről vagy kereshető PDF könyvtár építéséről, a megbízható szöveg kinyerése egy TIFF beolvasásból gyakran nehézkes feladat.
@@ -265,8 +261,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

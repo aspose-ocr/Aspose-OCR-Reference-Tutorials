@@ -22,10 +22,6 @@ title: Aspose와 함께 Java에서 OCR을 활성화하는 방법 – 완전한 �
 url: /ko/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 활성화 방법 – 완전 단계별 가이드
 
 API 문서를 며칠씩 파헤치지 않고도 Java 애플리케이션에서 **OCR을 활성화하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 **이미지에서 텍스트 인식**을 해야 할 때—특히 큰 PNG 파일—성능을 적절히 유지하는 데 어려움을 겪습니다.  
@@ -225,11 +221,4 @@ Hello World
 
 질문이 있거나 문제가 발생했나요? 댓글을 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!  
 
-
-
 ![OCR 활성화 일러스트](https://example.com/placeholder-image.png "Java에서 Aspose와 함께 OCR 활성화")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

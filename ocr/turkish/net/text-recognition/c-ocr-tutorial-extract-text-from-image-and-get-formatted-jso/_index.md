@@ -23,10 +23,6 @@ title: c# ocr öğreticisi – Görüntüden Metin Çıkar ve Biçimlendirilmiş
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Görüntüden Metin Çıkarma ve JSON Çıktısını Biçimlendirme
 
 Hiç **görüntü dosyalarından metin çıkarma** işlemini düşük seviyeli piksel işleme ile uğraşmadan C# projenizde yapmayı düşündünüz mü? İşte bu *c# ocr tutorial* tam da bu sorunu çözüyor. Birkaç dakika içinde **ocr için görüntüyü yükleme**, Aspose OCR çalıştırma ve **json çıktısını biçimlendirme** adımlarını göreceksiniz; böylece veriyi doğrudan API’nize ya da veritabanınıza aktarabilirsiniz.
@@ -215,8 +211,3 @@ Herhangi bir sorunla karşılaşırsanız, görüntü yolunun doğru olduğundan
 --- 
 
 *Image illustrating the OCR flow (alt text: "c# ocr tutorial diagram showing load image, recognize text, serialize to JSON")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

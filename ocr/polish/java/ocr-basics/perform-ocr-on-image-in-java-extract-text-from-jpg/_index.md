@@ -56,10 +56,6 @@ title: Wykonaj OCR na obrazie w Javie – wyodrębnij tekst z JPG
 url: /pl/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie w Javie – Wyodrębnij tekst z JPG
 
 Potrzebujesz **wykonać OCR na obrazie** przy użyciu Javy? Jesteś we właściwym miejscu. W ciągu kilku minut zobaczysz, jak **załadować obraz do OCR**, skonfigurować nowoczesny silnik i w końcu **wyodrębnić tekst z obrazu** przy użyciu kilku linijek kodu. Bez tajemniczych bibliotek, bez ciężkiej konfiguracji — po prostu czysty, działający kod.
@@ -257,17 +253,10 @@ public class OcrDemo {
         Ocr
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [rozpoznaj tekst na obrazie z Aspose OCR – Pełny samouczek OCR w Javie](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Wyodrębnij tekst z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak wykonać OCR tekstu obrazu w wybranym języku przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

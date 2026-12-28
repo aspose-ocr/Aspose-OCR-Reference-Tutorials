@@ -21,10 +21,6 @@ title: C#에서 OCR 텍스트 추출 방법 – 완전한 단계별 가이드
 url: /ko/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 텍스트 추출하기 – 완전 단계별 가이드
 
 스캔된 양식에서 **OCR을 추출**하는 방법을 고민해 본 적 있나요? 맞춤 파서를 작성하는 데 시간을 낭비하고 싶지 않다면 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 처리, 여권 스캔, 오래된 아카이브 디지털화—에서는 이미지 파일에서 텍스트를 안정적으로 추출할 방법이 필요합니다. 좋은 소식은? Aspose.OCR을 사용하면 C# 몇 줄만으로 가능합니다.
@@ -250,8 +246,3 @@ C#을 사용해 이미지에서 **OCR 텍스트를 추출**하는 방법을 배�
 이 가이드가 도움이 되었다면 팀원과 공유하고, 레포에 ⭐를 달거나, 여러분만의 OCR 성공 사례를 댓글로 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![OCR 추출 예시](https://example.com/ocr-demo.png "OCR 추출 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

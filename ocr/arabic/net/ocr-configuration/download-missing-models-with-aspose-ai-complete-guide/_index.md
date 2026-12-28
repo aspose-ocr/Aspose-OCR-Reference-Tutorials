@@ -35,10 +35,6 @@ title: تحميل النماذج المفقودة باستخدام Aspose AI –
 url: /ar/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنزيل النماذج المفقودة باستخدام Aspose AI – دليل شامل
 
 إذا كنت بحاجة إلى **تنزيل النماذج المفقودة** لـ Aspose AI، يوضح لك هذا البرنامج التعليمي بالضبط كيفية تمكين استرجاع النماذج تلقائيًا وإرفاق معالج لاحق في C#. ستشاهد كيف يمكن لـ SDK تنزيل نماذج الذكاء الاصطناعي تلقائيًا، وتكوين معالج تدقيق إملائي، وتشغيله على أي نص.
@@ -256,7 +252,6 @@ class Program
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -264,8 +259,3 @@ class Program
 - [معالجة ما بعد OCR – الحصول على خيارات الأحرف](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية حساب OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

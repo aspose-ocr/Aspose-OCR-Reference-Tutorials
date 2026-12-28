@@ -23,10 +23,6 @@ title: Jak provést OCR v Javě – automatické rozpoznání jazyka a extrakce 
 url: /cs/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR v Javě – Automatické rozpoznání jazyka a extrakce textu
 
 Už jste někdy potřebovali vědět **jak provádět OCR** na fotografii, která kombinuje angličtinu, španělštinu a možná i japonské znaky? Nejste v tom sami—vývojáři neustále narazí na tento problém, když jejich aplikace musí číst text ze skenovaných dokumentů, účtenek nebo vícejazyčných značek.  
@@ -241,8 +237,3 @@ Pamatujte, klíč k plynulému **auto detect language OCR** je nechat engine roz
 Máte scénář, který zde není pokryt? Zanechte komentář a pojďme to společně vyřešit. Šťastné programování!  
 
 ![příklad provádění OCR](/images/ocr-demo.png "Snímek obrazovky ukazující, jak provádět OCR s Aspose OCR v Javě")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

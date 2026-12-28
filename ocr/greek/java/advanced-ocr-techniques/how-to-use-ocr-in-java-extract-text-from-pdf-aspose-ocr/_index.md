@@ -87,10 +87,6 @@ title: 'Παράδειγμα Aspose OCR Java: εξαγωγή κειμένου α
 url: /el/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα Aspose OCR Java: εξαγωγή κειμένου από PDF γρήγορα
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να χρησιμοποιήσετε ένα παράδειγμα Aspose OCR Java** για να μετατρέψετε σαρωμένα PDF σε αναζητήσιμο, μηχανικά αναγνώσιμο κείμενο. Είτε έχετε ένα μόνο αρχείο πολλαπλών σελίδων είτε μια δέσμη PDF προστατευμένων με κωδικό, τα παρακάτω βήματα δείχνουν πώς να διαμορφώσετε τη μηχανή OCR, να ενεργοποιήσετε την παράλληλη επεξεργασία και να ανακτήσετε το συνδυασμένο αποτέλεσμα με λίγες μόνο γραμμές κώδικα Java.
@@ -319,10 +315,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [Πώς να χρησιμοποιήσετε OCR σε Java με παράλληλη επεξεργασία με Aspose](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [Δημιουργία Αναζητήσιμου PDF με τον οδηγό Aspose OCR Java](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [Πώς να χρησιμοποιήσετε OCR σε Java για εξαγωγή κειμένου από PDF με Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

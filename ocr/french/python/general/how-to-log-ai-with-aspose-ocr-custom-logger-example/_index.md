@@ -24,10 +24,6 @@ title: Comment journaliser l’IA avec Aspose OCR – Exemple de journaliseur pe
 url: /fr/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer l'AI avec Aspose OCR – Exemple de logger personnalisé
 
 Vous vous êtes déjà demandé **comment consigner l'AI** lorsque vous jouez avec Aspose OCR ? Peut‑être avez‑vous essayé le logger console par défaut et pensé « C’est correct, mais puis‑je le rendre plus joli ou envoyer les journaux vers un fichier ? » Vous n'êtes pas seul. Dans ce tutoriel, nous passerons en revue un **exemple complet de logger personnalisé**, vous montrerons le code exact dont vous avez besoin, et expliqueronspourquoi* chaque élément est important.
@@ -226,8 +222,3 @@ Si vous êtes prêt à aller plus loin, essayez de remplacer le logger basé sur
 Bon codage, et que vos journaux soient toujours aussi clairs que vos résultats OCR !
 
 ![capture d'écran de comment consigner l'AI](image.png "exemple de consigne d'AI")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

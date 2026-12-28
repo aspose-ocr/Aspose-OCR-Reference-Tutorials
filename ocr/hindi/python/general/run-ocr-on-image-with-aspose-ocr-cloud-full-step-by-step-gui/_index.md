@@ -24,10 +24,6 @@ title: Aspose OCR क्लाउड के साथ छवि पर OCR �
 url: /hi/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि पर OCR चलाएँ – पूर्ण Aspose OCR क्लाउड ट्यूटोरियल
 
 क्या आपको कभी छवि फ़ाइलों पर OCR चलाने की ज़रूरत पड़ी है लेकिन कच्चा आउटपुट एक गड़बड़ mess जैसा दिखता था? मेरे अनुभव में सबसे बड़ी समस्या पहचान नहीं है—यह सफ़ाई है। सौभाग्य से, Aspose OCR Cloud आपको एक LLM पोस्ट‑प्रोसेसर संलग्न करने देता है जो *OCR टेक्स्ट को* स्वचालित रूप से साफ़ कर सकता है। इस ट्यूटोरियल में हम सब कुछ कवर करेंगे: **Hugging Face मॉडल डाउनलोड करने** से लेकर LLM को कॉन्फ़िगर करने, OCR इंजन चलाने, और अंत में परिणाम को पॉलिश करने तक।
@@ -196,8 +192,3 @@ with open("cleaned_note.txt", "w", encoding="utf-8") as f:
 `gpu_layers` मान को बदलने, मॉडल बदलने, या अपना प्रॉम्प्ट प्लग‑इन करने में स्वतंत्र महसूस करें। संभावनाएँ असीमित हैं, और आपके पास अभी जो कोड है वह लॉन्चपैड है।
 
 कोडिंग का आनंद लें, और आपका OCR आउटपुट हमेशा साफ़ रहे! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

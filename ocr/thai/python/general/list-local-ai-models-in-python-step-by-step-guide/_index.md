@@ -35,10 +35,6 @@ title: แสดงรายการโมเดล AI ในเครื่อ
 url: /th/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการโมเดล AI ภายในเครื่องใน Python – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **รายการโมเดล AI ภายในเครื่อง** บนเครื่องพัฒนา บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนที่ต้องทำอย่างชัดเจน คุณจะได้เห็นวิธีตรวจสอบว่าโมเดล AI ได้รับการเริ่มต้นแล้วหรือยัง, เรียกการดาวน์โหลดอัตโนมัติเมื่อโมเดลไม่มีอยู่, และสุดท้ายแสดงไดเรกทอรีที่เก็บโมเดล
@@ -251,8 +247,3 @@ Model directory: /home/user/.ai/models
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /sv/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man OCR:ar PDF i .NET med Aspose.OCR (how to ocr pdf)
 
 ## Introduktion
@@ -175,14 +171,8 @@ A: Du kan skapa en ny sökbar PDF genom att överlagra OCR‑texten på de urspr
 **Testad med:** Aspose.OCR 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

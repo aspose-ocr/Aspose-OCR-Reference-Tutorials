@@ -20,10 +20,6 @@ title: C# OCR 教程：使用预处理从图像中识别文本
 url: /zh/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 使用预处理识别图像中的文本
 
 是否曾想过在 C# 应用中 **从图像中识别文本**，却不想花数周时间调试滤镜？你并不孤单。在本 **c# OCR 教程** 中，我们将演示一个完整、可直接运行的示例，它不仅读取文本，还会 **对图像进行 OCR 预处理**，以提升准确率。
@@ -222,8 +218,3 @@ class Program
 欢迎尝试——替换不同的过滤器、调节对比度级别，或将结果集成到更大的数据流水线。这里的概念同样适用于其他 OCR 库：预处理往往决定了是半读的发票还是完美捕获的文档之间的差距。
 
 还有其他问题吗？也许你想了解手写体识别或批量处理上千文件的方案。留言告诉我们，我们一起探索。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

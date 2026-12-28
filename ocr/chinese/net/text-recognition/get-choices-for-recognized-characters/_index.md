@@ -47,10 +47,6 @@ url: /zh/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR后处理 – 获取字符候选
 
 ## 介绍
@@ -210,14 +206,8 @@ Aspose 提供多种授权模式，包括 **按开发者**、**站点范围** 和
 **测试环境：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/net/text-recognition/get-recognition-result/)
 - [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/net/ocr-optimization/)
 - [指定允许字符的 OCR – 使用 Aspose.OCR for .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

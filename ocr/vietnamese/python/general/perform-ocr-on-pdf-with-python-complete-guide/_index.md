@@ -51,10 +51,6 @@ title: Thực hiện OCR trên PDF bằng Python – Hướng dẫn toàn diện
 url: /vi/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên PDF bằng Python – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **perform OCR on PDF** nhưng không chắc bắt đầu từ đâu? Có thể bạn có một đống hợp đồng đã quét, hoặc một cuốn cẩm nang dày dặn không hợp tác với công cụ trích xuất văn bản thông thường của bạn. Nói ngắn gọn, bạn muốn **load PDF for OCR**, lấy văn bản ra và xem trước nhanh—tất cả mà không làm đầy bộ nhớ máy.
@@ -287,8 +283,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

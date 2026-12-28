@@ -24,10 +24,6 @@ title: C#'ta OCR Doğruluğunu Nasıl Artırabilirsiniz – Tam Kılavuz
 url: /tr/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Doğruluğunu Nasıl Artırabilirsiniz – Tam Kılavuz
 
 Metni bulanık, eğik ya da sadece gürültülü göründüğünde **OCR'ı nasıl geliştirebileceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki projelerde, bir makbuzun sarsık fotoğrafı ya da taranmış bir sözleşme, birkaç ekstra adım atmadığınız sürece sık sık bozuk karakterler üretir.  
@@ -169,8 +165,3 @@ Artık **OCR'ı nasıl geliştireceğinizi** gösteren somut, uçtan uca bir ör
 Buradan, özel sözlükler, toplu işleme veya OCR hattını bir bulut fonksiyonuna entegre etme gibi daha gelişmiş konuları keşfedebilirsiniz. Denemekten çekinmeyin—belki farklı bir filtre kombinasyonu deneyin ya da sonuçların nasıl değiştiğini görmek için Aspose'u başka bir kütüphane ile değiştirin.
 
 **Kodlamaktan keyif alın, ve OCR'ınız her zaman temiz okunsun!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

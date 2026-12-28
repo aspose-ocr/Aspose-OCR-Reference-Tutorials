@@ -23,10 +23,6 @@ title: C# में बैच OCR कैसे करें – स्कैन 
 url: /hi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – स्कैन से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **कैसे बैच OCR** किया जाए जब आपके पास स्कैन किए हुए PDFs या JPEGs से भरा एक फ़ोल्डर हो? आप अकेले नहीं हैं जो इमेज़ की पहाड़ी को देखकर सोचते हैं, “टेक्स्ट निकालने का कोई तेज़ तरीका होना चाहिए।” इस ट्यूटोरियल में हम एक व्यावहारिक समाधान पर चलेंगे जो न केवल **स्कैन से टेक्स्ट निकालता** है बल्कि GPU एक्सेलेरेशन और पैरललिज़्म से गति भी बढ़ाता है।
@@ -241,8 +237,3 @@ Batch completed.
 - **कंसोल ऐप को Windows Service** में रैप करें ताकि ड्रॉप‑फ़ोल्डर की निरंतर मॉनिटरिंग हो सके।
 
 बिल्कुल प्रयोग करें, पैरललिज़्म लेवल को ट्यून करें, या भाषा मॉडल बदलें। अगर कोई समस्या आती है, तो नीचे कमेंट करें—हैप्पी OCRing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: πώς να διαγράψετε αρχεία σε Python – οδηγό�
 url: /el/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να διαγράψετε αρχεία σε Python – οδηγός εκκαθάρισης κρυφής μνήμης μοντέλου
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαγράψετε αρχεία** που δεν χρειάζεστε πλέον, ειδικά όταν γεμίζουν έναν φάκελο κρυφής μνήμης μοντέλου; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν πειραματίζονται με μεγάλα γλωσσικά μοντέλα και καταλήγουν με ένα βουνό από αρχεία *.gguf*.  
@@ -203,8 +199,3 @@ print("\nOld model files removed.")
 Τι θα κάνετε μετά; Προσπαθήστε να προσαρμόσετε το script σε άλλες επεκτάσεις (π.χ. `.bin` ή `.ckpt`) ή ενσωματώστε το σε μια μεγαλύτερη διαδικασία καθαρισμού που τρέχει μετά από κάθε λήψη μοντέλου. Μπορείτε επίσης να εξερευνήσετε το `pathlib` για πιο αντικειμενοστραφή προσέγγιση, ή να προγραμματίσετε το script με `cron`/`Task Scheduler` ώστε να διατηρεί το χώρο εργασίας σας αυτόματα καθαρό.
 
 Έχετε ερωτήσεις για ειδικές περιπτώσεις, ή θέλετε να δείτε πώς λειτουργεί στα Windows vs. Linux; Αφήστε ένα σχόλιο παρακάτω, και καλή καθαριότητα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Salva tabella come CSV in C# – Guida completa Aspose OCR
 url: /it/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Tabella come CSV in C# – Guida Completa Aspose OCR
 
 Ti sei mai chiesto come **salvare una tabella come CSV** quando tutto ciò che hai è una fattura scannerizzata o uno screenshot di un foglio di calcolo? Non sei l'unico. In molti progetti reali i dati di origine vivono nelle immagini, e estrarre quei dati in un formato leggibile da una macchina è difficile come estrarre denti.  
@@ -261,8 +257,3 @@ Abbiamo appena dimostrato **come estrarre dati tabellari** da un'immagine, esegu
 Sentiti libero di sperimentare—cambiare il delimitatore, aggiungere logging o integrare con un'API web che riceve immagini al volo. Il cielo è il limite, e ora hai una solida base per qualsiasi flusso di lavoro **save table as CSV**.
 
 Buon coding, e che i tuoi CSV siano sempre perfettamente allineati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

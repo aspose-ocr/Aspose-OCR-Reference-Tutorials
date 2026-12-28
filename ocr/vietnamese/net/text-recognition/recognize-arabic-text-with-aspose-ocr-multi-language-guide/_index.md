@@ -27,10 +27,6 @@ title: Nhận dạng văn bản tiếng Ả Rập bằng Aspose OCR – Hướng
 url: /vi/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản arabic với Aspose OCR – Hướng dẫn Đa‑ngôn ngữ hoàn chỉnh
 
 Bạn đã bao giờ cần **nhận dạng văn bản arabic** từ một bức ảnh nhưng không chắc thư viện nào có thể xử lý mà không cần cài đặt phức tạp? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét biên lai, dịch biển hiệu, hoặc chatbot đa ngôn ngữ—việc lấy được các ký tự Arabic sạch sẽ từ ảnh là bước đầu tiên, và thường là khó nhất.
@@ -233,8 +229,3 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn chín
 
 *Image illustration (optional)*  
 ![ví dụ nhận dạng arabic text](https://example.com/arabic-ocr.png "Ảnh chụp màn hình cho thấy OCR Arabic đang hoạt động")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

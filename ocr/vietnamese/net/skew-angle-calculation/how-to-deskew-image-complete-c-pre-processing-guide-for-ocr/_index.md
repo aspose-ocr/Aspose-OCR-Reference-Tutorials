@@ -22,10 +22,6 @@ title: Cách chỉnh nghiêng ảnh – Hướng dẫn toàn diện về tiền 
 url: /vi/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chỉnh nghiêng ảnh – Hướng dẫn tiền xử lý C# đầy đủ cho OCR
 
 Bạn đã bao giờ tự hỏi **cách chỉnh nghiêng ảnh** trước khi đưa chúng vào công cụ OCR chưa? Bạn không phải là người duy nhất. Trong nhiều tình huống thực tế—hợp đồng đã quét, biên lai, hoặc các bản sao cũ—văn bản thường bị nghiêng nhẹ, ảnh có độ nhiễu, và độ tương phản không đồng đều. Tin tốt là gì? Chỉ với vài dòng mã C# bạn có thể làm thẳng góc nghiêng, loại bỏ nhiễu ảnh và tăng độ tương phản, tạo nền tảng vững chắc cho OCR.
@@ -220,8 +216,3 @@ Chúng ta vừa tìm hiểu **cách chỉnh nghiêng ảnh** trong C# đồng th
 Bạn đã sẵn sàng bước tiếp? Hãy thử thay `ContrastFilter` bằng `BinarizeFilter` để xem việc chuyển đổi sang đen‑trắng ảnh hưởng như thế nào, hoặc thử `ResizeFilter` để đưa ảnh có độ phân giải cao hơn vào engine. Mẫu pattern này áp dụng cho bất kỳ bộ lọc nào bạn chọn, vì vậy bạn đã có nền tảng linh hoạt cho mọi dự án OCR trong tương lai.
 
 Có câu hỏi về xử lý PDF, OCR đa ngôn ngữ, hoặc tích hợp vào API ASP.NET? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Minden erőforrás letöltése C#‑ban – útmutató az eszközök elő
 url: /hu/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minden erőforrás letöltése C#‑ban – útmutató az eszközök előtöltéséhez
 
 Ha **minden erőforrást** le kell töltenie az alkalmazás elindítása előtt, ez az útmutató egy teljes megoldást mutat be. Az eszközök előtöltése csökkenti az első futtatás késleltetését, és garantálja, hogy a szükséges modellek, például az OCR motorok, elérhetők legyenek, amikor a felhasználó kérést indít.
@@ -231,8 +227,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

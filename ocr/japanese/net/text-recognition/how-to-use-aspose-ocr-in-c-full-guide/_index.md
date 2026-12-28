@@ -46,10 +46,6 @@ title: C#でAspose OCRを使用する方法 – 完全ガイド
 url: /ja/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を C# で使用する方法 – 完全ガイド
 
 PNG スクリーンショットの山からテキストを抽出する方法を **aspose の使い方** で考えたことはありませんか？ あなたは一人ではありません。古いレシートをデジタル化したり、スキャンしたレポートからデータを抽出したり、画像を検索可能な PDF に変換したりする際に、C# で Aspose OCR をマスターすれば生産性が大幅に向上します。
@@ -284,8 +280,3 @@ catch (Exception ex)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

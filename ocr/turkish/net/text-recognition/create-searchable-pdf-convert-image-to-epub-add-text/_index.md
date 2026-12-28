@@ -25,10 +25,6 @@ title: Aranabilir PDF Oluştur – Görüntüyü EPUB'a Dönüştür ve Metin Ek
 url: /tr/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aranabilir PDF Oluştur – Görüntüyü EPUB’a Dönüştür ve Metin Ekle
 
 Tarayıcıdan alınmış bir makbuz ya da herhangi bir görüntüden **aranabilir PDF** oluşturmak ister misiniz? Bu öğreticide, Aspose OCR kullanarak nasıl aranabilir PDF oluşturacağınızı, aynı zamanda **görüntüyü EPUB’a dönüştüreceğinizi** ve **aranabilir metin** katmanları ekleyeceğinizi tek bir C# projesinde göstereceğiz.  
@@ -179,8 +175,3 @@ PDF’i Adobe Acrobat’ta açıp **Dosya → Özellikler → Açıklama
 ## Yaygın Sorular & Uç Durumlar
 
 **S: Bu, İngilizce dışı dillerle çalışır mı?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

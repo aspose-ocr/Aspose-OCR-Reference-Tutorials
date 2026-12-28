@@ -21,10 +21,6 @@ title: 이미지에서 OCR 수행 – Aspose OCR로 정확도 향상
 url: /ko/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 수행 – Aspose OCR로 정확도 향상
 
 이미지 파일에 **이미지에서 OCR 수행**을 해야 하는데 결과가 엉망이었나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 잡음이 많고 기울어진 스캔 이미지가 최고의 OCR 엔진조차도 방해하여, 마치 고양이가 키보드를 밟아 만든 듯한 텍스트가 출력됩니다.
@@ -236,8 +232,3 @@ class Program
 필터 강도를 실험해 보거나 다양한 이미지 포맷을 시도하고, 이 코드를 더 큰 문서 처리 서비스에 통합해 보세요. OCR 파이프라인이 탄탄해지면 가능성은 무한합니다.
 
 질문이나 멋진 활용 사례가 있나요? 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

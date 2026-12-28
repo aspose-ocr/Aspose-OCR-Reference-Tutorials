@@ -30,10 +30,6 @@ title: OCR-tekst opschonen met een aangepaste OCR-nabewerker – Volledige Pytho
 url: /nl/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-tekst opschonen met een aangepaste OCR-nabewerkingsprocessor – Volledige Python-gids
 
 Heb je ooit **OCR-tekst moeten opschonen**, maar bleef de ruwe output problemen geven door regeleinden, vreemde spaties en tekens met een lage‑vertrouwensscore? Je bent niet de enige. In veel real‑world pipelines levert de OCR‑engine je een tekstblob plus een confidence‑score, en moet je zelf uitzoeken hoe je dat omvormt tot iets bruikbaars.  
@@ -245,8 +241,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe afbeeldingstekst OCR’en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hoe paginarechthoeken herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

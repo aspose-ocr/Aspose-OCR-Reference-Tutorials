@@ -28,10 +28,6 @@ title: 使用 Aspose OCR 创建可搜索的 PDF – 完整编程指南
 url: /zh/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 创建可搜索 PDF – 完整编程指南
 
 是否曾需要从扫描图像**创建可搜索 PDF**但不知从何入手？你并不孤单——许多开发者在首次处理 OCR 项目时都会遇到这种障碍。好消息是 Aspose OCR 使整个流程——加载图像、优化图片以获得更好结果，最后保存为可搜索 PDF——相当直观。
@@ -192,8 +188,3 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 - [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/english/net/text-recognition/recognize-table/)
 - [如何使用 Aspose.OCR 进行带语言的图像文本 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

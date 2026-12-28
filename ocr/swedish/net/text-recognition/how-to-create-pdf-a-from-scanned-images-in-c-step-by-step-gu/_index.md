@@ -22,10 +22,6 @@ title: Hur man skapar PDF/A från skannade bilder i C# – Steg‑för‑steg‑
 url: /sv/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar PDF/A från skannade bilder i C# – Komplett handledning
 
 Har du någonsin undrat **hur man skapar PDF/A** från en skannad bild utan att leta efter obskyra kommandoradsverktyg? Du är inte ensam. I många dokumenthanteringsprojekt dyker behovet av att **konvertera bild till PDF** samtidigt som filen ska vara sökbar upp, och kravet på efterlevnad (PDF/A‑2b) kan kännas som en överraskning.  
@@ -218,8 +214,3 @@ Från och med nu kan du:
 Känn dig fri att experimentera med språk‑inställningar, förbehandlingsalternativ eller till och med att bädda in anpassad metadata. Det enda som begränsar dig är PDF‑specifikationen – och din fantasi.
 
 Har du ett eget knep du vill dela? Lämna en kommentar, eller skicka ett meddelande till mig på GitHub. Lycka till med kodandet, och njut av dina nyarkiverade PDF‑filer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

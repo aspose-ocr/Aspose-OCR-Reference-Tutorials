@@ -24,10 +24,6 @@ title: 'Cách sử dụng Aspose: Nhận dạng văn bản viết tay từ hình
 url: /vi/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose: Nhận dạng văn bản viết tay từ hình ảnh
 
 Bạn đã bao giờ cần **đọc các ghi chú viết tay** nằm trong một bức ảnh nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển luôn phải vật lộn với việc chuyển một bản phác thảo họp mờ thành văn bản có thể tìm kiếm. Tin tốt? **Cách sử dụng Aspose** cho công việc này khá đơn giản, đặc biệt với thư viện Aspose OCR cho Python.
@@ -180,8 +176,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa đầu ra OCR vào m�
 ---
 
 ![ví dụ cách sử dụng aspose OCR](/images/aspose-ocr-handwriting.png "cách sử dụng aspose OCR để đọc ghi chú viết tay")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

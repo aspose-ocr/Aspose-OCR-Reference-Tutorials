@@ -23,10 +23,6 @@ title: Thực hiện OCR trên hình ảnh với tăng tốc GPU – Hướng d�
 url: /vi/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh với tăng tốc GPU – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ **thực hiện OCR trên hình ảnh** nhưng CPU lại chậm chạp khi xử lý các tệp TIFF khổng lồ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, việc xử lý tài liệu lớn có thể biến vài giây thành vài phút, và sự chậm trễ này ảnh hưởng đến cả người dùng lẫn ngân sách.  
@@ -198,8 +194,3 @@ Chúng ta vừa trình bày **cách thực hiện OCR trên hình ảnh** bằng
 Hãy thoải mái thử nghiệm—thay `OcrLanguage.English` bằng ngôn ngữ khác, thử các định dạng hình ảnh khác, hoặc tích hợp engine vào một API ASP.NET. Khi bạn **use GPU OCR** một cách có trách nhiệm, không gì là không thể.
 
 Chúc lập trình vui vẻ, và chúc các job OCR của bạn chạy nhanh như chớp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

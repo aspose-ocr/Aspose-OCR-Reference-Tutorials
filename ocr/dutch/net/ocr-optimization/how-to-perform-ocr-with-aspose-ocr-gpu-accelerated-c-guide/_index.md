@@ -25,10 +25,6 @@ title: Hoe OCR uit te voeren met Aspose OCR – GPU-versnelde C#-gids
 url: /nl/net/ocr-optimization/how-to-perform-ocr-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe OCR uit te voeren – GPU‑versnelde C#-tutorial
 
 Heb je ooit OCR moeten uitvoeren op een enorme TIFF‑scan en je afgevraagd waarom het eeuwig duurt? Je bent niet de enige. In deze gids laten we je **hoe OCR uit te voeren** op een hoge‑resolutie afbeelding door gebruik te maken van de GPU, en je krijgt een kant‑en‑klare C#‑programma dat tekst uit tiff‑bestanden in een oogwenk extraheert.
@@ -205,8 +201,3 @@ Al deze uitbreidingen blijven **use gpu ocr** gebruiken wanneer dat zinvol is, w
 Je weet nu **hoe OCR uit te voeren** op hoge‑resolutie TIFF‑bestanden met Aspose OCR en GPU‑versnelling, en je kunt met vertrouwen **tekst uit tiff** documenten extraheren in een fractie van de tijd die een CPU‑enkele aanpak zou nodig hebben. Het complete, kopieer‑en‑plak‑klare voorbeeld demonstreert de volledige flow — van het inschakelen van de GPU tot het afdrukken van de verwerkingstijd en de uiteindelijke tekst.
 
 Probeer het, pas de taalinstellingen aan, en verwerk een batch pagina’s. Als je ergens tegenaan loopt, raadpleeg dan de tabel “GPU OCR gebruiken voor snellere verwerking”; de meeste problemen worden daar behandeld. Veel programmeerplezier, en geniet van de snelheidsboost!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

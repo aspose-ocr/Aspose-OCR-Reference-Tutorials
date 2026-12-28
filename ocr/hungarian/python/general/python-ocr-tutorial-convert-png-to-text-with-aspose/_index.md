@@ -55,10 +55,6 @@ title: 'Python OCR útmutató: PNG konvertálása szöveggé az Aspose segítsé
 url: /hu/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR oktató: PNG konvertálása szöveggé az Aspose segítségével
 
 Ha **python OCR tutorial**‑ra van szükséged, amely egy PNG képet szerkeszthető szöveggé alakít, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan telepítsd az Aspose OCR könyvtárat, tölts be egy képet, futtasd a felismerő motorját, és írd ki az eredményt – mindezt néhány tömör lépésben.
@@ -257,16 +253,9 @@ Innen tovább gondolkodhatsz:
 
 Boldog kódolást, és élvezd a képek kereshető, szerkeszthető szöveggé alakítását!
 
-
 ## Mit érdemes még megtanulni?
-
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

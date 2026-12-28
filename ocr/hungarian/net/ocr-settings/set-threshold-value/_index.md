@@ -69,12 +69,6 @@ url: /hu/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a küszöbértéket az OCR képfelismerésben
 
 Üdvözöljük az izgalmas Aspose.OCR for .NET világában! Ebben az útmutatóban megtanulja, **hogyan állítsa be a küszöböt** az OCR képfelismerésben, és mélyen belemerül az Aspose.OCR képességeibe – egy erőteljes eszköz, amely a optikai karakterfelismerést egyszerűvé teszi a .NET alkalmazásokban. Akár tapasztalt fejlesztő, akár újonc, lépésről lépésre végigvezetjük, hogy javíthassa az OCR pontosságát és magabiztosan felismerje a képek OCR eredményeit.
@@ -234,10 +228,3 @@ Gratulálunk a részletes Aspose.OCR for .NET útmutató befejezéséhez! Felold
 - [OCR képfelismerés beállításai – Figyelmen kívül hagyott karakterek megadása](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL-ből származó képen](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [szövegkép felismertetése az Aspose OCR-rel több nyelven](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

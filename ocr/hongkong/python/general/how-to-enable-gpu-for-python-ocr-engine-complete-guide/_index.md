@@ -44,10 +44,6 @@ title: 如何為 Python OCR 引擎啟用 GPU – 完整指南
 url: /zh-hant/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何為 Python OCR 引擎啟用 GPU – 完整指南
 
 有沒有想過在使用 Python OCR 引擎時 **如何啟用 GPU**？你並不孤單——許多開發者在文字提取工作以 CPU 速度爬行時卡住了。好消息是，只要幾行程式碼就能切換開關，啟動 GPU 加速 OCR，讓你的 **convert scan to text** 工作流程飛快運作。  
@@ -241,8 +237,3 @@ engine.load_image(downscaled_path)
 - [使用 Aspose OCR 從影像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
 - [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

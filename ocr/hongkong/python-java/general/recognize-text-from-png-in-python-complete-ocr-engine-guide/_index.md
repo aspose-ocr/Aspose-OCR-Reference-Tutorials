@@ -47,10 +47,6 @@ title: 在 Python 中辨識 PNG 文字 – 完整 OCR 引擎指南
 url: /zh-hant/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中從 PNG 文字辨識 – 完整 OCR 引擎指南
 
 是否曾需要 **從 PNG 檔案辨識文字**，卻不確定該選哪個 Python 套件？你並非唯一的困惑者。無論是數位化掃描手冊、從產品標籤上抓取序號，或是從技術文件圖片中抽取資料，可靠的 OCR 流程都能為你省下大量手動複製貼上的時間。
@@ -214,8 +210,6 @@ That’s handy when your **extract text from technical document image** includes
 
 Below is the complete, ready‑to‑run script that ties everything together. Save it as `ocr_technical_doc.py` and replace `YOUR_DIRECTORY/technical_doc.png` with the path to your PNG.
 
-
-
 ## What Should You Learn Next?
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在實務專案中替代的實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
@@ -223,8 +217,3 @@ Below is the complete, ready‑to‑run script that ties everything together. Sa
 - [使用 Aspose OCR 從影像抽取文字 – 步驟說明](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose OCR 從串流執行影像文字抽取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

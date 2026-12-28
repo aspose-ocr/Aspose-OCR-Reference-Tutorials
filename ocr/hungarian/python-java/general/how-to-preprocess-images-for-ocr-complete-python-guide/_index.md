@@ -52,10 +52,6 @@ title: Hogyan előfeldolgozzuk a képeket OCR-hez – Teljes Python útmutató
 url: /hu/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan előfeldolgozzuk a képeket OCR-hez – Teljes Python útmutató
 
 Valaha is elgondolkodtál **hogyan előfeldolgozzuk a képeket OCR-hez**, hogy a szöveg kristálytiszta legyen? Nem vagy egyedül. A beolvasott dokumentumok – különösen a zajos német oldalak – rémálom lehet bármely OCR motor számára. A jó hír? Néhány okos előfeldolgozási lépés egy homályos, pöttyös szkennelt oldalt tiszta, gép‑olvasható képpé változtathat.
@@ -227,8 +223,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

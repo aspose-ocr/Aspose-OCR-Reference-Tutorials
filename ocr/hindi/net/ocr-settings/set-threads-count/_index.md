@@ -13,10 +13,6 @@ url: /hi/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # थ्रेड्स काउंट सेट करके OCR सटीकता में सुधार कैसे करें
 
 ## परिचय
@@ -128,10 +124,3 @@ Console.WriteLine(result.RecognitionText);
 **अंतिम अपडेट:** 2026-04-29  
 **परीक्षण किया गया:** Aspose.OCR 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

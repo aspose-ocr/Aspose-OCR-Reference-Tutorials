@@ -24,10 +24,6 @@ title: تحويل الصورة إلى نص جافا – دليل شامل لمع
 url: /ar/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – دليل شامل لمعالجة ما قبل OCR
 
 هل احتجت يومًا إلى تحويل مسح غير ثابت ومليء بالضوضاء إلى نص نظيف وقابل للبحث باستخدام **image to text java**؟ لست وحدك—المطورون يواجهون باستمرار صورًا مائلة، وبقعًا، وطباعة منخفضة التباين تُفسد نتائج OCR. الخبر السار؟ باستخدام بضع أسطر من كود Aspose OCR Java يمكنك تحسين **دقة OCR** بشكل كبير، حتى على أكثر الصور فوضى.
@@ -190,8 +186,3 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 ما الخطوة التالية؟ جرّب دمج النص المستخرج في فهرس بحث، أو إرساله إلى ملخص نموذج لغة، أو جرب فلاتر ما قبل المعالجة الأخرى مثل تحسين التباين. الاحتمالات لا حصر لها، ومع الأساس الذي وضعناه هنا ستجد توسيعه سهلًا للغاية.
 
 برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

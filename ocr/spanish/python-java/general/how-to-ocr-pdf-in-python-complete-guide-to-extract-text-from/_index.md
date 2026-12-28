@@ -48,10 +48,6 @@ title: Cómo hacer OCR a PDFs en Python – Guía completa para extraer texto de
 url: /es/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR de PDF en Python – Guía completa para extraer texto de PDFs
 
 ¿Alguna vez te has preguntado **cómo hacer OCR de PDF** sin luchar con herramientas de escritorio pesadas? No eres el único. En muchos proyectos del mundo real —piense en la automatización de facturas o la digitalización de escaneos de archivo— necesitas una forma fiable de convertir un PDF escaneado en texto buscable y editable.
@@ -263,8 +259,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Cómo extraer texto de archivos ZIP usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

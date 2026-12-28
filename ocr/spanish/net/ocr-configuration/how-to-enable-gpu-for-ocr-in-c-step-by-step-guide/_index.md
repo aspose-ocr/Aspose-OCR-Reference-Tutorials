@@ -23,10 +23,6 @@ title: Cómo habilitar la GPU para OCR en C# – Guía paso a paso
 url: /es/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar GPU para OCR en C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo habilitar GPU** al usar Aspose OCR? Tal vez hayas encontrado un cuello de botella de rendimiento al procesar cientos de recibos, y la CPU simplemente no pueda seguir el ritmo. La buena noticia es que activar la aceleración GPU es pan comido, y una vez activada verás cómo el motor OCR atraviesa las imágenes a gran velocidad.
@@ -200,8 +196,3 @@ Hemos cubierto **cómo habilitar GPU** para Aspose OCR, te hemos mostrado cómo 
 ---
 
 ![ilustración de cómo habilitar GPU](gpu-ocr-diagram.png "ilustración de cómo habilitar GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

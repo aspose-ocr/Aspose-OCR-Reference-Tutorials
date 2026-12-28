@@ -50,10 +50,6 @@ title: C#에서 아랍어 텍스트 OCR하는 방법 – 완전 가이드
 url: /ko/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 아랍어 텍스트 OCR 하는 방법 – 완전 가이드
 
 아랍어를 **C#로 OCR** 하는 방법을 찾느라 며칠을 허비한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 PNG 파일에서 아랍어 텍스트를 인식해야 할 때, 오른쪽‑왼쪽 스크립트라서 추가적인 주의가 필요하기 때문에 벽에 부딪히곤 합니다.  
@@ -250,8 +246,3 @@ PNG 파일에서 텍스트를 인식하거나, 다른 오른쪽‑왼쪽 언어�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

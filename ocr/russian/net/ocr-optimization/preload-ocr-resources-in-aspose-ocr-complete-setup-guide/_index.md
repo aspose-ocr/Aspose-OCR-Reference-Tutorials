@@ -46,10 +46,6 @@ title: Предзагрузка ресурсов OCR в Aspose.OCR – Полн
 url: /ru/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предзагрузка OCR‑ресурсов в Aspose.OCR – Полное руководство по настройке
 
 Когда‑нибудь задумывались, как **предзагружать OCR‑ресурсы**, чтобы приложение могло распознавать текст мгновенно, даже без подключения к сети? Вы не одиноки. Многие разработчики сталкиваются с тем, что первый вызов OCR пытается загрузить языковые пакеты «на лету», вызывая ненужные задержки. В этом руководстве мы пройдём по точным шагам **настройки OCR‑движка** с Aspose.OCR и покажем, как **скачать OCR‑данные** для дополнительных языков при необходимости.
@@ -277,8 +273,3 @@ A: Да, движок реализует `IDisposable`. В реальном пр
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

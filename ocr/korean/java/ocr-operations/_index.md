@@ -9,12 +9,6 @@ url: /ko/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for Java 로 PDF 텍스트 인식
 
 ## 소개
@@ -78,9 +72,7 @@ TIFF 이미지에서 수동 텍스트 추출은 이제 그만. Aspose.OCR이 대
 
 ### [How to recognize text from PNG in Java with Aspose OCR](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
 
-
 ### [Java OCR로 PNG 이미지 텍스트 인식하는 방법](./how-to-recognize-text-png-images-with-java-ocr/)
-
 
 ### [Aspose.OCR에서 Detect Areas Mode 로 OCR 수행하기](./perform-ocr-detect-areas-mode/)
 
@@ -406,10 +398,3 @@ PNG 이미지를 OCR로 처리해 검색 가능한 PDF로 변환하는 전체 Ja
 Java에서 다수의 이미지를 한 번에 텍스트로 변환하는 배치 OCR 처리 방법을 안내합니다.
 
 ### [Aspose OCR로 검색 가능한 PDF 만들기 – 단계별 가이드](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

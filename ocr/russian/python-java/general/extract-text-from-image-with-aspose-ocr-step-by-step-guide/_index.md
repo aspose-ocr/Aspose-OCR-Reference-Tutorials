@@ -24,10 +24,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство
 
 Нужно быстро **извлечь текст из изображения**? Вы не одиноки — разработчики постоянно сталкиваются с шумными сканами, чеками и счетами. В этом руководстве мы пройдем полный процесс, который не только показывает, как *извлечь текст из изображения*, но и демонстрирует, как **определить область интереса**, **загрузить изображение для OCR** и получить точную строку из счета.  
@@ -197,8 +193,3 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 Happy coding, and may your extracted text always be clean!  
 
 ![Диаграмма рабочего процесса, показывающая, как извлечь текст из изображения с помощью Aspose OCR](workflow.png){: .center-image alt="Рабочий процесс извлечения текста из изображения с помощью Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

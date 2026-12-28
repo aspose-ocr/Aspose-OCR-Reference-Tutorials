@@ -49,10 +49,6 @@ url: /vi/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET
 
 ## Giới thiệu
@@ -197,11 +193,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày **cách trích xuất v�
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/net/ocr-optimization/)
 - [Trích xuất văn bản từ hình ảnh – Cài đặt OCR với Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

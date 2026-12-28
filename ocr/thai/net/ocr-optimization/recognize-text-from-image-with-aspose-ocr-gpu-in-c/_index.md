@@ -20,10 +20,6 @@ title: จดจำข้อความจากภาพด้วย Aspose OC
 url: /th/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรู้ข้อความจากภาพด้วย Aspose OCR GPU – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **รับรู้ข้อความจากภาพ** แต่ไฟล์เป็น TIFF ความละเอียดสูงขนาดมหาศาลหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ การสแกนเอกสารหรือประมวลผลใบแจ้งหนี้ทำให้คุณต้องเจอไฟล์ .tif ขนาดใหญ่ที่ไลบรารี OCR ปกติไม่สามารถจัดการได้  
@@ -204,8 +200,3 @@ foreach (var pageResult in pages)
 มีคำถามเกี่ยวกับการเลือก GPU, แพ็คภาษา, หรือการขยายให้รองรับหลายร้อยหน้าต่อวันหรือไม่? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
 
 ![แผนภาพแสดงกระบวนการ OCR ที่รับ TIFF ความละเอียดสูงเข้าสู่เครื่องยนต์ GPU แล้วผลิตข้อความที่รับรู้ได้ – รับรู้ข้อความจากภาพ](https://example.com/ocr-pipeline.png "รับรู้ข้อความจากภาพโดยใช้ Aspose OCR GPU engine")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

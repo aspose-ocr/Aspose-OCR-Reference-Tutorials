@@ -24,10 +24,6 @@ title: Cara Meningkatkan Akurasi OCR di C# – Panduan Lengkap
 url: /id/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan Akurasi OCR di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **how to improve OCR** ketika teks yang Anda butuhkan terlihat buram, miring, atau hanya berisik? Anda tidak sendirian. Dalam proyek dunia nyata, foto kwitansi yang goyah atau kontrak yang dipindai sering menghasilkan karakter yang kacau kecuali Anda mengambil beberapa langkah tambahan.  
@@ -168,8 +164,3 @@ Anda kini memiliki contoh konkret, end‑to‑end yang menunjukkan **how to impr
 Dari sini Anda dapat mengeksplorasi topik lebih lanjut seperti kamus khusus, pemrosesan batch, atau mengintegrasikan pipeline OCR ke fungsi cloud. Silakan bereksperimen—mungkin coba kombinasi filter berbeda atau ganti Aspose dengan pustaka lain untuk melihat bagaimana hasilnya berbeda.
 
 **Happy coding, and may your OCR always read clean!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Vytvořte prohledávatelný PDF z TIFF – kompletní průvodce C#
 url: /cs/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z TIFF – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného TIFF, ale nevedeli jste, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když potřebují prohledávatelná PDF pro archivaci nebo soulad s předpisy, a dobrá zpráva je, že řešení je překvapivě jednoduché s Aspose OCR.
@@ -239,8 +235,3 @@ Neváhejte experimentovat s různými jazykovými modely, nastavením DPI a úro
 ---
 
 *Šťastné programování a ať jsou vaše PDF vždy prohledávatelná!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

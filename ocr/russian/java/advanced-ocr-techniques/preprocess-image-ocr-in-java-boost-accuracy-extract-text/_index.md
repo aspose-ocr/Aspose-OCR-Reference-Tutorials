@@ -22,10 +22,6 @@ title: Предобработка OCR изображений в Java — пов
 url: /ru/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображений OCR в Java – Полное руководство
 
 Когда‑либо сталкивались с **preprocess image OCR**, потому что ваши сканы выглядят как каша из пятен и наклонного текста? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда исходное изображение шумное, искажённое или просто с низким контрастом, и OCR‑движок выдаёт бессмыслицу вместо ожидаемых предложений.  
@@ -220,8 +216,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 Что дальше? Попробуйте поэкспериментировать с другими функциями предобработки, такими как `setBinarizationThreshold` для бинарных изображений, или объедините несколько изображений в одну пакетную задачу. Вы также можете интегрировать результат с Apache Tika для индексации или передать его в языковую модель для анализа настроений. Возможности безграничны, как только вы освоите основы **how to preprocess OCR**.
 
 Есть вопросы о конкретном типе файлов или языке? Оставляйте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

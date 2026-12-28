@@ -49,10 +49,6 @@ title: Aspose OCR kullanarak OCR Geliştirmesi için Hugging Face Modelini İndi
 url: /tr/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Kullanarak OCR Geliştirme için Hugging Face Modelini İndirin
 
 Hiç **download hugging face model** nasıl yapılır ve titrek bir OCR taramasını temiz, okunabilir metne dönüştürülür diye merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici ham OCR çıktısı yazım hataları ve yanlış noktalama işaretleriyle dolu olduğunda aynı sorunla karşılaşıyor.  
@@ -265,8 +261,3 @@ Sorularınız veya ilginç bir kullanım senaryonuz mu var? Yorum bırakın ve s
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for .NET ile OCR Sonuçlarını Alma](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR ile .NET'te PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

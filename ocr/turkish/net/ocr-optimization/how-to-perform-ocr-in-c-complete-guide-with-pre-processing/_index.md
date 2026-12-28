@@ -22,10 +22,6 @@ title: C#'ta OCR Nasıl Yapılır – Ön İşleme ile Tam Kılavuz
 url: /tr/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Ön‑işleme ile Tam Kılavuz
 
 Bulanık, eğik bir taramada **OCR nasıl yapılır** diye hiç merak ettiniz mi, ayarlarla saatler harcamadan? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde kaynak görüntü gürültülü, eğik veya sadece düşük kontrastlıdır ve bunu doğrudan bir OCR motoruna vermek genellikle çöp sonuç verir.  
@@ -216,8 +212,3 @@ Artık C#'ta **OCR nasıl yapılır** konusunda, **OCR için görüntüyü ön�
 Bir sonraki meydan okumaya hazır mısınız? Farklı filtre seviyeleriyle denemeler yapın, bir ikileştirme adımı ekleyin veya çok dilli makbuzları işlemek için dil algılamayı entegre edin. Aynı desen kimlik kartları, pasaportlar ve hatta el yazısı notlar için de çalışır—karşılaştığınız görsel tuhaflıklara uygun filtreleri değiştirmeniz yeterli.
 
 Bu kılavuzu faydalı bulduysanız, GitHub'da yıldız verin, bir ekip arkadaşınızla paylaşın veya aşağıya bir yorum bırakın. İyi kodlamalar, ve OCR'ınız her zaman net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

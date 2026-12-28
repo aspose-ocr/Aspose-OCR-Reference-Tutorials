@@ -23,10 +23,6 @@ title: Jak przeprowadzić OCR na fakturach – wyodrębnić tekst z obrazu w Pyt
 url: /pl/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR na fakturach – wyodrębnić tekst z obrazu przy użyciu Pythona
 
 Zastanawiałeś się kiedyś **jak uruchomić OCR** na zeskanowanej fakturze i uzyskać czysty, przeszukiwalny tekst? Nie jesteś sam. Wielu programistów napotyka problem, gdy surowy wynik OCR jest pełen błędów ortograficznych, niepoprawnych podziałów linii i brakującej interpunkcji. W tym samouczku przeprowadzimy pełne rozwiązanie, które nie tylko **wyodrębnia tekst z obrazu**, ale także **poprawia dokładność OCR** dzięki post‑procesowaniu modelem AI Aspose.
@@ -303,8 +299,3 @@ Omówiliśmy **jak uruchomić OCR** na fakturach, od wczytania obrazu po dopraco
 Wypróbuj to na kilku różnych układach faktur — może to być ręcznie pisany paragon lub zeskanowany kontrakt. Ten sam potok dostosowuje się przy minimalnych zmianach, co dowodzi, że dobrze skonstruowane połączenie OCR + AI jest wszechstronnym narzędziem dla każdego projektu automatyzacji dokumentów.
 
 Jeśli ten przewodnik okazał się pomocny, rozważ podzielenie się nim z zespołem lub oznaczenie gwiazdką repozytorium, które hostuje pakiety Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

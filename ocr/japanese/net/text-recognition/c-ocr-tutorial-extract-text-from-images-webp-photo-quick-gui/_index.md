@@ -21,10 +21,6 @@ title: C# OCRチュートリアル：画像（WebP、写真）からテキスト
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – 画像からテキストを抽出 (WebP, 写真)
 
 画像ファイルからテキストを抽出する必要があったが、C#でどこから始めればよいか分からなかったことはありませんか？WebP のスクリーンショットや、レシートの JPEG、スキャンした PDF ページなど、画像内の文字だけが欲しい場合に。この **c# OCR tutorial** では、写真からテキストを読み取り、WebP やその他の最新フォーマットに対応し、画像をプレーンテキストに変換する、すぐに実行できる完全なサンプルを数行で紹介します。
@@ -237,8 +233,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - **Convert image to text** を **Tesseract** で使用し、クロスプラットフォームプロジェクトに活用。
 - **Extract text from PDF** は、各ページを画像にレンダリングしてから実行。
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

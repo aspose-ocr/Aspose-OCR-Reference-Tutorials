@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 在 PDF 上執行 OCR – 完整指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 上執行 OCR（使用 Aspose OCR） – 完整指南
 
 是否曾經需要 **在 PDF 上執行 OCR**，卻不知從何開始？你並不孤單。在許多實務專案中——例如自動化發票處理或數位化保存的報告——能夠從掃描的 PDF 中擷取文字是必備的。  
@@ -261,8 +257,3 @@ Parallel.ForEach(pageIndices, pageIdx =>
 我們已完整說明如何在 C# 中使用 Aspose OCR **在 PDF 上執行 OCR**。從安裝函式庫、載入 PDF、為每頁指定語言、執行辨識引擎，到最終 **從 PDF 擷取文字** 並儲存，整個教學提供一套自給自足、可投入生產環境的解決方案。  
 
 歡迎自行嘗試平行處理、不同語言組合，或將 OCR 文字與其他文件處理函式庫結合。若遇到問題，請參考上方的故障排除表，或留下評論——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

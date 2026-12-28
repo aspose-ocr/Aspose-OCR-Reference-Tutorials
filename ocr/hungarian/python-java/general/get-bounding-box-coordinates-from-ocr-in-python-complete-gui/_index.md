@@ -62,10 +62,6 @@ title: Bounding box koordináták lekérése OCR‑ből Pythonban – Teljes út
 url: /hu/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerezze meg a határoló keret koordinátáit OCR-rel Pythonban – Teljes útmutató
 
 Valaha szüksége volt **határoló keret koordináták** lekérésére minden egyes szóhoz egy beolvasott számlán, de nem tudta, hol kezdje? Ön nem egyedül van. Sok automatizálási projektben meg kell határozni a szöveget egy képen, hogy kiemeljük, elhomályosítsuk vagy továbbadjuk az elemzéseknek. A jó hír? Néhány Python sorral és az Aspose.OCR-rel egyszerre kinyerheti a szöveget **és** a pontos pozícióját.
@@ -300,17 +296,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## Mit érdemes következőként tanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

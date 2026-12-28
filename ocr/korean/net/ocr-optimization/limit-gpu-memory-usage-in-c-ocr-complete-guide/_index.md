@@ -22,10 +22,6 @@ title: C# OCR에서 GPU 메모리 사용량 제한 – 완전 가이드
 url: /ko/net/ocr-optimization/limit-gpu-memory-usage-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR에서 GPU 메모리 사용 제한 – 완전 가이드
 
 배치로 영수증을 처리할 때 **GPU 메모리 사용을 제한**해야 할 필요를 느껴본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 GPU에 한 번에 너무 많은 이미지를 맡기면 메모리 부족 오류를 자주 겪습니다. 좋은 소식은 Aspose.OCR이 메모리 사용량을 **제한**하면서 **GPU 가속**을 한 줄의 코드로 활성화할 수 있다는 점입니다.  
@@ -218,8 +214,3 @@ A: 네, NVIDIA GPU에 CUDA 11 이상이 설치되어 있으면 가능합니다. 
 다음 단계로는 **C# OCR 튜토리얼**의 고급 주제—배치 처리, 커스텀 언어 팩, 결과를 데이터베이스에 연동— 등을 탐색해 보세요. 다양한 `GpuMemoryLimitMb` 값을 실험해 워크로드에 맞는 최적점을 찾고, 메모리 사용 진단을 꾸준히 확인해 예기치 않은 상황을 방지하세요.
 
 행복한 코딩 되시길 바랍니다. GPU는 시원하게, OCR은 날카롭게!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

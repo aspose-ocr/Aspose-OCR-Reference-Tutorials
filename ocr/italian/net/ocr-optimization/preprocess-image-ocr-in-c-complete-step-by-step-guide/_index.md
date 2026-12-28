@@ -24,10 +24,6 @@ title: Preprocessare l'OCR delle Immagini in C# – Guida Completa Passo‑Passo
 url: /it/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocessare l'OCR di Immagini in C# – Guida Completa Passo‑Passo
 
 Ti è mai capitato di dover **preprocessare l'OCR di immagini** perché le tue foto scansionate restituiscono testo incomprensibile? Non sei solo. In molti progetti reali—pensiamo a ricevute, carte d'identità o appunti scritti a mano—l'immagine grezza raramente è pronta per il riconoscimento immediato. La buona notizia? Alcuni semplici passaggi di preprocessing possono aumentare drasticamente l'accuratezza, e puoi fare tutto in C# con Aspose.OCR.
@@ -249,8 +245,3 @@ Provalo con alcune foto diverse, gioca con il raggio del filtro e osserva l'accu
 Buon coding, e che il tuo OCR legga sempre correttamente! 
 
 ![esempio di preprocessamento OCR immagine](/images/preprocess-image-ocr.png "preprocess OCR immagine – prima e dopo l'elaborazione")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

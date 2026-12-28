@@ -25,10 +25,6 @@ title: Как выполнить OCR на изображениях счетов 
 url: /ru/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR на изображениях счетов – Полное пошаговое руководство
 
 Вы когда‑нибудь задумывались **how to run OCR** на отсканированном счете и получить чистый, индексируемый текст без траты часов на его очистку? Вы не одиноки. Во многих реальных проектах необработанный вывод OCR полон ошибок распознавания — например, “O” вместо “0”, “l” вместо “1”, или даже целые слова искажены. Хорошая новость? С несколькими строками кода на Python вы можете не только **perform OCR on image** файлы, но и автоматически **correct OCR errors**, используя лёгкую модель от Hugging Face.
@@ -255,8 +251,3 @@ model_cfg = AsposeAIModelConfig(
 Удачной разработки, и пусть результаты вашего OCR всегда будут кристально чистыми!
 
 ![как выполнить OCR на изображении счета](ocr_invoice_example.png "как выполнить OCR на счете")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

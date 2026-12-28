@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – 画像からテキストを抽出し、
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-recognize-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを使用する方法 – 画像からテキストを抽出し、写真からテキストを認識する
 
 Ever wondered **how to use OCR** to pull words out of a screenshot, a scanned receipt, or a random photo you snapped on your phone? You're not the only one. In many real‑world apps we need to turn pictures into searchable text, and doing it locally—without a flaky internet connection—can feel like a puzzle.
@@ -271,8 +267,3 @@ Confidence: 92.45%
 ここまでで、C# における **how to use OCR** の全工程—エンジンの設定、言語リソースのロード、そしてインターネットに接続せずに **recognize text from photo** や **JPG** ファイルを認識する方法—を解説しました。上記の手順に従えば、**extract text from image** ファイルや **run OCR on image** アセットを扱い、初心者が陥りやすい一般的な落とし穴に対処できるようになります。
 
 次のチャレンジに備えましたか？ エンジンに画像に変換した PDF ページを入力したり、別の言語パックで実験して信頼度スコアの変化を確認してみてください。あなたは…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

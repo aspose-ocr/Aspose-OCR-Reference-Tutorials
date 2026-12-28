@@ -24,10 +24,6 @@ title: دورة بايثون للتعرف الضوئي على الأحرف – �
 url: /ar/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR بايثون – معالجة OCR دفعة واحدة بسهولة
 
 هل احتجت يوماً إلى **python ocr tutorial** يتيح لك فعلياً تشغيل OCR على العشرات من ملفات PNG دون أن تشعر بالإحباط؟ لست وحدك. في العديد من المشاريع الواقعية عليك **load png image** ملفات، وتغذيتها إلى محرك، ثم تنظيف موارد AI عندما تنتهي.  
@@ -293,8 +289,3 @@ def free_resources():
 أصبحت الآن تمتلك **python ocr tutorial** يوضح كيفية **load png image** الملفات، تنفيذ **batch OCR processing**، وإدارة **free AI resources** بمسؤولية. المثال الكامل القابل للتنفيذ يوضح بالضبط كيفية **recognize text from image** الكائنات وتنظيف الموارد بعد ذلك، بحيث يمكنك نسخه ولصقه في مشاريعك دون البحث عن أجزاء مفقودة.  
 
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال وحدات `aocr` و `ai` الوهمية بمكتبات حقيقية مثل `pytesseract` و `torchvision`. يمكنك أيضًا توسيع السكريبت لإنتاج JSON، أو إرسال النتائج إلى قاعدة بيانات، أو دمجه مع دلو تخزين سحابي. السماء هي الحد—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

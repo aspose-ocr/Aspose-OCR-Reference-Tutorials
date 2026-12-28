@@ -24,10 +24,6 @@ title: كيفية تشغيل OCR على صور TIFF متعددة الصفحات 
 url: /ar/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على صور TIFF متعددة الصفحات باستخدام Aspose OCR
 
 هل تساءلت يومًا **كيف تشغّل OCR** على ملف TIFF ممسوح ضوئيًا يحتوي على عدة صفحات؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون لاستخراج نص قابل للبحث من مستندات قديمة. الخبر السار؟ باستخدام Aspose OCR يمكنك التعرف على النص من ملفات الصور ببضع أسطر من كود C# فقط، وستحصل على نص عادي متسلسل جاهز للفهرسة أو المعالجة الإضافية.
@@ -240,8 +236,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 هل أنت مستعد للخطوة التالية؟ جرّب دمج هذا النهج مع خدمة مراقبة مجلد لتقوم تلقائيًا **بإجراء OCR على ملفات الصورة** عندما تصل إلى مجلد الإدخال، أو دمج الناتج في فهرس بحث للحصول على بحث نص كامل فوري. الاحتمالات لا حصر لها، والكود الذي رأيته الآن هو أساس قوي.
 
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو تواصل معي عبر GitHub. برمجة سعيدة، واستمتع بتحويل ملفات TIFF العنيدة إلى نص قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

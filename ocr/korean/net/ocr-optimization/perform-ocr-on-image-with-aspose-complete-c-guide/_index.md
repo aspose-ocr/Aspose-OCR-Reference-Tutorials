@@ -58,10 +58,6 @@ title: Aspose로 이미지 OCR 수행 – 완전한 C# 가이드
 url: /ko/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 이미지 OCR 수행 – 완전 C# 가이드
 
 이미지 파일에 대해 **perform OCR on image**를 수행해야 했지만 결과가 흐릿하거나 문자 누락, 혹은 전혀 틀린 경우가 있나요? 당신만 그런 것이 아닙니다—영수증, 청구서, 손글씨 메모를 스캔하면 종종 추측 게임이 됩니다. 이 가이드에서는 **load image for OCR**를 실용적으로 수행하고, 이미지를 정리한 뒤, 최종적으로 **extract text from receipt**를 통해 눈에 띄게 **improve OCR accuracy**를 달성하는 방법을 안내합니다.
@@ -270,7 +266,6 @@ namespace ReceiptOcrDemo
 
 ---
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -278,8 +273,3 @@ namespace ReceiptOcrDemo
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

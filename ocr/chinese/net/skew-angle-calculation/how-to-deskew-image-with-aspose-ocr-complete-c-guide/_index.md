@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 对图像进行去倾斜 – 完整 C# 指南
 url: /zh/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 校正图像 – 完整 C# 指南
 
 在尝试从倾斜的照片中提取文本时，**校正图像**是一个常见的难题。如果你曾经为 **预处理图像以进行 OCR** 而苦恼，你一定会欣赏一个干净、已校正的文件，同时在 **从图像中识别文本** 之前 **降低噪声**。  
@@ -215,8 +211,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 我们已经介绍了使用 Aspose OCR **校正图像** 的完整流程，演示了 **预处理图像以进行 OCR** 时的降噪技巧，并展示了在 C# 中 **从图像中识别文本** 的简洁方法。通过串联 `AdaptiveDeskewFilter`、`NoiseReductionFilter` 与可选的 `ColorChannelFilter`，你可以获得一个在大多数真实场景下都稳健的管道。
 
 接下来可以尝试将红色通道过滤器替换为
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

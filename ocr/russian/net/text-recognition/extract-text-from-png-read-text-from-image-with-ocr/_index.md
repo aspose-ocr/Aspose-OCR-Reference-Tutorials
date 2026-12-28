@@ -24,10 +24,6 @@ title: Извлечь текст из PNG – Читать текст с и�
 url: /ru/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PNG – Чтение текста из изображения с помощью OCR
 
 Когда‑нибудь вам нужно было **извлечь текст из PNG**, но вы не были уверены, какая библиотека даст надёжные результаты? Вы не одиноки — разработчики постоянно спрашивают: «Как прочитать текст из файлов изображений, например чеков, без написания собственного нейронного сетевого решения?» Хорошая новость в том, что Aspose OCR делает всю тяжёлую работу за вас, и вы даже можете задействовать GPU для ускорения.
@@ -252,8 +248,3 @@ namespace ReceiptOcrDemo
 Экспериментируйте — OCR оказывается удивительно гибким инструментом, когда знаете, какие настройки менять. Если возникнут проблемы, оставьте комментарий ниже или обратитесь к справочнику Aspose OCR API для более глубокого изучения.
 
 Happy coding, and enjoy turning those stubborn PNG receipts into searchable text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

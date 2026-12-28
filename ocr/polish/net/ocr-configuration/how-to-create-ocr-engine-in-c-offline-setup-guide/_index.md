@@ -22,10 +22,6 @@ title: Jak stworzyć silnik OCR w C# – Przewodnik konfiguracji offline
 url: /pl/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć silnik OCR w C# – Przewodnik konfiguracji offline
 
 Zastanawiałeś się kiedyś **jak stworzyć OCR**, które nigdy nie łączy się z internetem? Być może tworzysz bezpieczną aplikację desktopową lub po prostu nie lubisz zawodnych wywołań sieciowych. Tak czy inaczej, będziesz potrzebował silnika OCR, który działa w pełni na komputerze klienta.  
@@ -215,8 +211,3 @@ Omówiliśmy wszystko, co musisz wiedzieć o **jak stworzyć OCR** w projekcie C
 Gotowy na kolejne wyzwanie? Spróbuj zamienić model angielski na inny język lub poeksperymentuj z różnymi krokami wstępnego przetwarzania obrazu (konwersja do odcieni szarości, prostowanie), aby zwiększyć dokładność. Ten sam wzorzec działa — po prostu wskaż silnik na inny folder zasobów.  
 
 Jeśli napotkasz problemy, zajrzyj ponownie do tabeli przypadków brzegowych powyżej lub zostaw komentarz; powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

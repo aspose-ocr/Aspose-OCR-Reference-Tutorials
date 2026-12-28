@@ -20,10 +20,6 @@ title: 从图像中提取表格 – 步骤式 OCR 指南
 url: /zh/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取表格 – 完整 OCR 教程
 
 是否曾经需要**从图像中提取表格**却不知从何入手？你并不孤单。很多开发者在面对包含表格数据的 PDF 或截图时都会卡住，因为这些数据必须转换为可编辑的行列。好消息是，只需几行 Python 代码，配合强大的 OCR 引擎，就能在几秒钟内把图片变成可用的电子表格。
@@ -253,8 +249,3 @@ Row2Col1   Row2Col2   Row2Col3
 接下来可以尝试将 PDF 页面渲染为图像后再喂给 OCR，引入不同语言和字体进行实验。你甚至可以把 DataFrame 直接写入数据库或报表工具——想象力就是唯一的限制。
 
 如果你觉得本指南对你有帮助，欢迎分享、给托管 SDK 的仓库加星，或在评论区留下你的技巧。祝编码愉快，愿你的表格始终被完美解析！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

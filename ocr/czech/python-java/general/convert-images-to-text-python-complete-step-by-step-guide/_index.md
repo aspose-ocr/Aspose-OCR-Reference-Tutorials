@@ -46,10 +46,6 @@ title: Převod obrázků na text v Pythonu – Kompletní průvodce krok za krok
 url: /cs/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázků na text v Pythonu – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamysleli, jak **convert images to text python** bez hledání desítek knihoven? Nejste v tom sami. Ať už digitalizujete staré účtenky, získáváte data ze skenovaných faktur nebo budujete prohledávatelný archiv PDF, převod obrázků na prosté textové soubory je každodenní práce mnoha vývojářů.
@@ -254,8 +250,3 @@ Máte otázky nebo jste narazili na problém s konkrétním typem souboru? Zanec
 - [Extrahovat text z obrázku pomocí Aspose OCR – Průvodce krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázků pomocí OCR operace na složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

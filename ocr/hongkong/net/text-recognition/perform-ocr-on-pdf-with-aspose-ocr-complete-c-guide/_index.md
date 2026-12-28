@@ -65,10 +65,6 @@ title: 使用 Aspose.OCR 在 PDF 上執行 OCR – 完整 C# 指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 上執行 OCR – 完整 C# 教學
 
 有沒有想過 **如何在 PDF 檔案上執行 OCR**，卻不想與數十個命令列工具糾纏？你並不孤單。無論是數位化發票、保存舊報告，或只是需要可搜尋的掃描合約版本，將靜態 PDF 變成可搜尋的檔案都是顛覆性的改變。
@@ -295,8 +291,3 @@ A: 準確度取決於來源品質。乾淨且高解析度（>300 dpi）的掃�
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

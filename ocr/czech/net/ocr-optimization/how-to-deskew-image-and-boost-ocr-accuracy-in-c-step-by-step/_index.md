@@ -23,10 +23,6 @@ title: Jak vyrovnat obrázek a zvýšit přesnost OCR v C# – krok za krokem
 url: /cs/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narovnat obrázek a zvýšit přesnost OCR v C#
 
 **How to deskew image** je běžná překážka, když potřebujete získat text z fotografie, která není dokonale zarovnaná. V tomto průvodci si projdeme načtení obrázku, jeho předzpracování a nakonec **recognize text image** pomocí výkonného řetězce filtrů Aspose.OCR.
@@ -190,8 +186,3 @@ Ukázali jsme **how to deskew image** programově, prošli **load image OCR** kr
 Jste připraveni na další výzvu? Zkuste integrovat tento pipeline do webového API, nebo experimentujte s rozpoznáváním rukopisných poznámek přidáním `new BinarizationFilter()` před deskewingem. Možnosti jsou neomezené – šťastné kódování!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

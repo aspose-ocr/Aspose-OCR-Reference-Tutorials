@@ -24,10 +24,6 @@ title: Cómo corregir la inclinación de una imagen y extraer texto en C# – Gu
 url: /es/net/ocr-optimization/how-to-deskew-image-and-extract-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen y extraer texto en C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** antes de enviarla a un motor OCR? No estás solo. Un escaneo torcido puede convertir una extracción de texto perfecta en un juego de adivinanzas, especialmente cuando la imagen también es ruidosa o de bajo contraste. En este tutorial recorreremos los pasos exactos para enderezar, limpiar y aclarar una imagen para que puedas **extraer texto de la imagen** de forma fiable. A lo largo del camino también cubriremos **cómo eliminar ruido**, **cómo aumentar el contraste**, y finalmente **cómo extraer texto** usando Aspose.OCR.
@@ -242,8 +238,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

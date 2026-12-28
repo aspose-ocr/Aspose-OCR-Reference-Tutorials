@@ -23,10 +23,6 @@ title: How to Use Aspose OCR in C# – Extract Text from Images with GPU Acceler
 url: /net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR in C# – A Complete Guide
 
 Ever wondered **how to use OCR** in a .NET project without writing a thousand lines of code? Maybe you’ve scanned a massive TIFF file and need the text fast, or you just want to count characters for a reporting dashboard. Either way, you’re in the right place. In this tutorial we’ll walk through extracting text from an image, displaying the character count, and super‑charging the process with **GPU acceleration OCR** – all with the **C# Aspose OCR** library.
@@ -305,8 +301,3 @@ From here you can branch out—store the text in a database, feed it to a search
 - Scaling the solution in Azure Functions or AWS Lambda with GPU‑enabled instances.  
 
 Give it a try, break it, and then improve it. That’s how real‑world OCR projects get built. Happy coding, and may your scans be ever readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

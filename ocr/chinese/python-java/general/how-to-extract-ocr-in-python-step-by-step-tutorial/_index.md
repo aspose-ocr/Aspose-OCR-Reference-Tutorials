@@ -20,10 +20,6 @@ title: 如何在 Python 中提取 OCR – 步骤教程
 url: /zh/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中提取 OCR – 完整指南
 
 Ever wondered **how to extract ocr** from a blurry receipt or a scanned invoice? You're not the only one—developers constantly hit the wall when they need clean, machine‑readable text from images. The good news? With just a few lines of Python you can turn a picture of a receipt into high‑confidence, searchable text.
@@ -199,8 +195,3 @@ python ocr_receipt.py
 我们刚刚完整演示了一个 **python ocr example**，展示了如何 **how to extract ocr** 收据图像中的文本，过滤低置信度符号，并输出干净的结果。步骤简洁，代码独立，方法足够灵活，可适配更大的项目。
 
 使用自己的收据尝试一下，调整置信度阈值，然后扩展到批量处理。如果遇到奇怪的情况——比如淡淡的徽标或不常见的字体——请记住上面的边缘情况提示。祝编码愉快，愿你的 OCR 流程始终精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

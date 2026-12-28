@@ -10,10 +10,6 @@ url: /cs/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizace OCR
 
 ## Úvod
@@ -65,7 +61,6 @@ Pomocí seznamu tutoriálů Aspose.OCR pro .NET můžete získat další zdroje 
 
 ## Tutoriály optimalizace OCR
 ### [How to run spellcheck postprocessor using Aspose OCR and AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
-
 
 ### [Předzpracovatelské filtry pro obrázek v OCR rozpoznávání obrázků](./preprocessing-filters-for-image/)
 Prozkoumejte Aspose.OCR pro .NET. Zvyšte přesnost OCR pomocí předzpracovatelských filtrů. Stáhněte si nyní pro bezproblémovou integraci.
@@ -314,10 +309,3 @@ A: Aspose nabízí trvalé a předplatné licence. Vyberte model, který nejlép
 **Poslední aktualizace:** 2025-12-22  
 **Testováno s:** Aspose.OCR pro .NET (latest stable release)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

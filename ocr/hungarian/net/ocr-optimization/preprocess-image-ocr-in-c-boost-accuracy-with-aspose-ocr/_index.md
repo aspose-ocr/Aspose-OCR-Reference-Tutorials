@@ -24,10 +24,6 @@ title: Képek OCR előfeldolgozása C#-ban – Pontosság növelése az Aspose O
 url: /hu/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – Boost Accuracy with Aspose OCR
 
 Gondoltad már, hogyan **preprocess image ocr** úgy, hogy a motor tényleg elolvassa, mi van az oldalon? Nem vagy egyedül – a legtöbb fejlesztő akadályba ütközik, amikor egy zajos, ferde beolvasás nem működik együtt. A jó hír, hogy néhány okos előfeldolgozási lépés egy katasztrófa‑zónás képet tiszta, olvasható szöveggé változtathat.
@@ -262,8 +258,3 @@ A: Igen – egyszerűen állítsd be a `ocrEngine.Settings.Language = OcrLanguag
 
 **Q: Hogyan kezelem a többoldalas PDF-eket?**  
 A: Konvertáld minden oldalt képpé (az Aspose.PDF ezt meg tudja csinálni), majd egyesével add át ugyanahhoz a `OcrEngine` példányhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

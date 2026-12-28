@@ -60,10 +60,6 @@ title: Uzyskaj obsługiwane znaki OCR w Pythonie – Kompletny przewodnik
 url: /pl/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj obsługiwane znaki OCR w Pythonie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **uzyskać obsługiwane znaki OCR** dla konkretnego języka, gdy bawisz się silnikiem OCR? Nie jesteś sam. Niezależnie od tego, czy tworzysz skaner paragonów, czy wielojęzyczny parser dokumentów, znajomość dokładnie, które glify Twój silnik potrafi rozpoznać, jest nieoceniona. W tym samouczku przeprowadzimy Cię przez cały proces — instalację biblioteki, konfigurację języka i w końcu wypisanie tych znaków — abyś mógł debugować i precyzyjnie dostroić swój potok OCR w kilka minut.
@@ -261,8 +257,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Określ dozwolone znaki OCR – używając Aspose.OCR dla .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Postprocessing OCR – uzyskaj wybory znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

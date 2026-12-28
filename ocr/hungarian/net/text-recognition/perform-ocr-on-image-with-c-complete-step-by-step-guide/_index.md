@@ -52,10 +52,6 @@ title: OCR végrehajtása képen C#‑val – Teljes lépésről‑lépésre út
 url: /hu/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR végrehajtása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **perform OCR on image** fájlokon dolgozhatsz anélkül, hogy nehézkes GUI‑kat kellene kezelned? Nem vagy egyedül. Akár nyugtákat digitalizálsz, adatokat nyersz be beolvasott űrlapokból, vagy egyszerűen csak egy PNG‑t szeretnél kereshető szöveggé alakítani, néhány C#‑sorral megoldható.
@@ -235,8 +231,3 @@ Van kérdésed a többoldalas TIFF‑ek kezelésével kapcsolatban, vagy szeretn
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan nyerjünk ki szöveget képről téglalapok előkészítésével az OCR‑ban](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Kép szövegének kinyerése – sor felismerése az Aspose.OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

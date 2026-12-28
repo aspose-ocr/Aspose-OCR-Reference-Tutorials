@@ -61,10 +61,6 @@ url: /zh-hant/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提升 OCR – 使用 Aspose.OCR for .NET 設定允許的字元
 
 在本教學中，您將學會 **如何透過指定允許的字元** 來提升 Aspose.OCR for .NET 的 OCR 結果。將 OCR 引擎限制在已知的白名單（例如僅限數字）可提升準確度、縮短處理時間，並排除不需要的符號。無論是擷取序號、發票編號或電表讀數，以下步驟皆可在數分鐘內完成此技巧的應用。
@@ -204,11 +200,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

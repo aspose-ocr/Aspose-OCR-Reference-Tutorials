@@ -48,10 +48,6 @@ title: Szöveg felismerése képről az Aspose OCR-rel – Teljes Python útmuta
 url: /hu/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről Aspose OCR‑rel – Teljes Python útmutató
 
 Valaha is szükséged volt **szöveg felismerésére képről**, de nem tudtad, melyik könyvtár biztosítja a sebességet és a pontosságot? Nem vagy egyedül. A dokumentum‑automatizálás világában a **OCR végrehajtása képfájlokon** napi követelmény – legyen szó nyugták digitalizálásáról, útlevelek beolvasásáról vagy többnyelvű táblák adatainak kinyeréséről.
@@ -257,7 +253,6 @@ A lehetőségek olyan szélesek, mint a digitalizálandó dokumentumok. Van egy 
 
 ![szöveg felismerése képről példa](/images/ocr_example.png "szöveg felismerése képről – Aspose OCR kimenet")
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
@@ -265,8 +260,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Szöveg kinyerése képről Aspose OCR‑rel – Lépés‑ről‑lépés útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [szöveg felismerése képen több nyelven Aspose OCR‑rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Hogyan állítsuk be a küszöbértéket OCR képfelismerésnél](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

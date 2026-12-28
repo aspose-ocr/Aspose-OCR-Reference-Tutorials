@@ -31,10 +31,6 @@ title: Tải ảnh cho OCR với Aspose OCR Java – Hướng dẫn đầy đủ
 url: /vi/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Ảnh Để OCR với Aspose OCR Java – Hướng Dẫn Đầy Đủ
 
 Cần **tải ảnh để OCR** trong một ứng dụng Java? Bạn không phải là người duy nhất bối rối với việc này. May mắn thay, Aspose OCR cho Java làm cho toàn bộ quá trình gần như không đau đầu, đặc biệt khi bạn bật tính năng sửa lỗi chính tả.
@@ -170,8 +166,3 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn tro
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

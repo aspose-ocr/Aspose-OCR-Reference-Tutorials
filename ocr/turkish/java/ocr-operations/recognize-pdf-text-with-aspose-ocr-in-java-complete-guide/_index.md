@@ -23,10 +23,6 @@ title: Java'da Aspose OCR ile PDF Metnini Tanıma – Tam Rehber
 url: /tr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Java’da PDF Metni Tanıma – Tam Kılavuz
 
 Hiç **PDF metni tanıma** ihtiyacı duydunuz mu, ama hangi kütüphanenin hem hız hem de doğruluk sağlayacağını bilemediniz mi? Tek başınıza değilsiniz. Birçok projede—fatura işleme, aranabilir arşivler veya veri madenciliği gibi—bir PDF’den temiz, aranabilir metin elde etmek vazgeçilmez bir beceridir.  
@@ -210,8 +206,3 @@ Tam bir **java ocr example** üzerinden **PDF metni tanıma**, **PDF metni OCR �
 Sırada ne var? Çıkarılan metni bir arama indeksine, doğal dil işleme hattına ya da basit bir anahtar‑kelime vurgulayıcıya besleyin. Farklı dillerle deneme yapabilir, DPI ayarlarını ince ayarlayabilir ya da kodu bir Spring Boot mikroservisine entegre ederek talep üzerine OCR sağlayabilirsiniz.
 
 Herhangi bir sorunla karşılaşırsanız—örneğin çok büyük PDF’lerde bellek problemi ya da tanınmayan bir dil—aşağıya yorum bırakın. İyi kodlamalar ve o inatçı taranmış PDF’leri aranabilir altına dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

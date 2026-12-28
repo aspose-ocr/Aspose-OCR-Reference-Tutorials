@@ -42,10 +42,6 @@ title: เพิ่มความแม่นยำของ OCR ใน Python 
 url: /th/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ใน Python – คู่มือขั้นตอนเต็ม
 
 เคยพยายาม **ปรับปรุงความแม่นยำของ OCR** แล้วได้ผลลัพธ์เป็นข้อความที่อ่านไม่ออกหรือเปล่า? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อภาพดิบมีสัญญาณรบกวน, เอียง, หรือมีคอนทราสต์ต่ำ ข่าวดีคือ มีเทคนิคการเตรียมภาพหลายอย่างที่สามารถเปลี่ยนภาพสกรีนช็อตที่เบลอให้กลายเป็นข้อความที่เครื่องอ่านได้อย่างชัดเจน
@@ -249,8 +245,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

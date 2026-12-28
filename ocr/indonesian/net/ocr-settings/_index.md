@@ -16,10 +16,6 @@ url: /id/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Ekstrak Teks dari Gambar – Pengaturan OCR dengan Aspose.OCR  
 
 ## Pendahuluan  
@@ -144,9 +140,3 @@ Muat mesin OCR Anda, konfigurasikan pengaturan yang diinginkan, dan panggil `Rec
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/)
 - [Atur Jumlah Thread untuk Meningkatkan Akurasi OCR di .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Kenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

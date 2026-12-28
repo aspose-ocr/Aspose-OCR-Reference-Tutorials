@@ -30,10 +30,6 @@ title: Rozpoznawanie tekstu z obrazu w C# – Pełny samouczek silnika OCR
 url: /pl/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznawanie tekstu z obrazu w C# – Pełny samouczek silnika OCR
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać tekst z obrazu**, ale nie wiedziałeś, którą bibliotekę C# wybrać? Nie jesteś jedyny — programiści nieustannie zmagają się z przekształcaniem zeskanowanych paragonów, zrzutów ekranu lub odręcznych notatek w tekst możliwy do przeszukiwania. Dobre wieści? Dzięki nowoczesnemu **silnikowi OCR C#** możesz to zrobić w kilku linijkach, a następnie **konwertować obraz do JSON** lub **konwertować obraz do XML** dla dalszego przetwarzania.
@@ -242,8 +238,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

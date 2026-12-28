@@ -72,10 +72,6 @@ url: /id/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara meningkatkan akurasi OCR – menghitung sudut kemiringan dari URI
 
 ## Pendahuluan
@@ -204,15 +200,8 @@ J: Lihat [dokumentasi](https://reference.aspose.com/ocr/net/) untuk informasi de
 **Diuji dengan:** Aspose.OCR untuk .NET 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

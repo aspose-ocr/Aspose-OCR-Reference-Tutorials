@@ -53,10 +53,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar Pindai – Panduan OCR Java
 url: /id/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Dapat Dicari dari Gambar yang Dipindai – Panduan OCR Java
 
 Pernah bertanya-tanya bagaimana cara **membuat PDF yang dapat dicari** dari tumpukan halaman yang dipindai tanpa mengeluarkan banyak uang untuk layanan pihak ketiga? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika mereka perlu **mengonversi PDF yang dipindai** menjadi sesuatu yang dapat dicari oleh pengguna mereka.  
@@ -247,8 +243,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
 - [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

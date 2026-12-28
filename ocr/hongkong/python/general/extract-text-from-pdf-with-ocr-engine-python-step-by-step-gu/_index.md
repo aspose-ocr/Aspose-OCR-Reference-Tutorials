@@ -21,10 +21,6 @@ title: 使用 Python OCR 引擎從 PDF 提取文字 – 逐步指南
 url: /zh-hant/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 OCR Engine Python 從 PDF 提取文字 – 完整教學
 
 曾經需要 **extract text from PDF** 但檔案只是掃描圖像嗎？你並不孤單。在許多實務專案中，你收到的 PDF 沒有可選取的文字，因此唯一的解決方式就是 **read PDF with OCR**。  
@@ -258,8 +254,3 @@ python extract_pdf_ocr.py
 - 結合 `pdf2image` 先行處理具有複雜版面的 PDF。  
 
 試著在多頁發票批次上運行，調整信心門檻，看看多快能把掃描 PDF 轉換成可搜尋、可編輯的文字。若遇到任何問題，歡迎在下方留言——祝您 OCR 順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

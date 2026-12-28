@@ -55,10 +55,6 @@ title: Jak ustawić licencję Aspose w C# – kompletny przewodnik
 url: /pl/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić licencję Aspose w C# – kompletny przewodnik
 
 Jeśli potrzebujesz **ustawić licencję Aspose C#** dla biblioteki OCR i uniknąć domyślnych ograniczeń wersji próbnej, jesteś we właściwym miejscu. Ten samouczek przeprowadzi Cię przez każdy krok — od odczytania pliku `.lic` jako surowych bajtów, po przekazanie tych bajtów do `MemoryStream` i ostateczne wywołanie `License.SetLicense`. Po zakończeniu będziesz mieć wielokrotnego użytku fragment kodu, który działa w aplikacjach konsolowych, usługach sieciowych, Azure Functions lub dowolnym projekcie .NET 6+.
@@ -268,11 +264,3 @@ class LicenseDemo
 - [Jak sprawdzić wsparcie języka OCR w C# – kompletny przewodnik](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Jak włączyć GPU dla Aspose OCR – przewodnik krok po kroku](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazu za pomocą Aspose OCR – kompletny przewodnik C#](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

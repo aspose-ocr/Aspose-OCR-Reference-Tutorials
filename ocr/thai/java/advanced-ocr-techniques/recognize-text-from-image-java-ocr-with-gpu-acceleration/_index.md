@@ -23,10 +23,6 @@ title: จดจำข้อความจากภาพ – OCR ด้วย 
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพ – Java OCR with GPU Acceleration
 
 เคยลองจดจำข้อความจากภาพแล้วได้ผลลัพธ์เป็นอักขระผสมกันหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นการแปลงใบเสร็จเป็นดิจิทัล, การสแกนพาสปอร์ต, หรือการดึงข้อมูลจากป้ายสินค้า—คุณภาพของ OCR สามารถทำให้ขั้นตอนทั้งหมดสำเร็จหรือพังได้  
@@ -202,8 +198,3 @@ public class GpuExample {
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเชื่อมต่อ pipeline OCR นี้กับการแทรกข้อมูลลงฐานข้อมูล, หรือส่งผลลัพธ์ไปยังโมเดลการประมวลผลภาษาธรรมชาติสำหรับการจัดประเภทอัตโนมัติ ความเป็นไปได้ไม่มีที่สิ้นสุด, และรูปแบบหลัก—**load image for OCR → enable GPU → recognize → extract**—ยังคงเหมือนเดิม.  
 
 หากคุณเจอปัญหาใด ๆ ให้ตรวจสอบเวอร์ชันไดรเวอร์ CUDA อีกครั้ง, ตรวจสอบให้แน่ใจว่า JAR ของ Aspose OCR ตรงกับ JDK ของคุณ, และอย่าลืมเรียก dispose เครื่องมือหลังจากแต่ละชุดงาน ขอให้เขียนโค้ดอย่างสนุกสนานและ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

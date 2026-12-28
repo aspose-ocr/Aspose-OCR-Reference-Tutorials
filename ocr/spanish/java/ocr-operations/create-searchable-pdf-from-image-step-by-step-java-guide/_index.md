@@ -24,10 +24,6 @@ title: Crear PDF buscable a partir de una imagen – Guía paso a paso de Java
 url: /es/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable a partir de una imagen – Tutorial completo en Java
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de una foto escaneada pero no estabas seguro de qué biblioteca elegir? No estás solo. En muchos proyectos—piensa en la automatización de informes de gastos o el archivado digital—la capacidad de convertir una imagen simple en un PDF que realmente puedas buscar es un cambio radical.
@@ -181,8 +177,3 @@ Acabamos de cubrir todo lo que necesitas para **create searchable PDF** a partir
 
 Si encuentras algún problema o tienes ideas para mejoras, deja un comentario abajo. ¡Feliz codificación!  
 ![Diagrama que muestra el flujo: image → OCR engine → searchable PDF](image-placeholder.png "diagrama de flujo crear searchable pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 实时 OCR 教程：使用 C# 在视频中检测文字
 url: /zh/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 实时 OCR 教程：使用 C# 检测视频中的文字
 
 是否一直在寻找一个 **实时 OCR 教程**，能够直接在视频流上工作？也许你正在构建智能摄像头应用或实时翻译叠加层，却卡在“如何从每一帧中获取文字？”好消息是，你不必重新发明轮子。本文将手把手演示一个完整、可直接运行的示例，**设置 OCR 语言**、从摄像头获取帧，并 **实时检测视频文字**。
@@ -265,8 +261,3 @@ Live OCR session ended.
 - 上述完整程序已可直接运行，是任何实时文字检测项目的坚实基础。
 
 快去尝试吧，调整预处理流水线，让你的应用开始逐帧读取世界。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Como fazer OCR em lote no C# – Extrair texto de PNG
 url: /pt/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote em C# – Extrair texto de PNG
 
 Já se perguntou **como fazer OCR em lote** em uma pilha de capturas de tela sem escrever um programa separado para cada arquivo? Você não está sozinho. Em muitos projetos acabamos com dezenas de PNGs que precisam ter seu texto extraído, e fazer isso um‑por‑um é um incômodo.  
@@ -223,8 +219,3 @@ Agora você tem uma solução completa de **como fazer OCR em lote** em C# que p
 Sinta‑se à vontade para ajustar o paralelismo, trocar pelas suas próprias fontes de imagem ou inserir os resultados em um índice de busca. O céu é o limite quando você domina **como fazer OCR em lote** em C#.
 
 Feliz codificação, e que suas execuções de OCR sejam rápidas e sem erros!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

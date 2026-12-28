@@ -23,10 +23,6 @@ title: Как выполнять пакетное OCR в C# – извлека
 url: /ru/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетное OCR в C# – извлечение текста из сканов
 
 Когда‑нибудь задавались вопросом **как выполнить пакетное OCR**, имея папку, полную отсканированных PDF‑ов или JPEG‑ов? Вы не одиноки, глядя на гору изображений и думая: «Должен быть более быстрый способ вытянуть текст». В этом руководстве мы пройдём практическое решение, которое не только позволяет **извлекать текст из сканов**, но и ускоряется за счёт GPU‑ускорения и параллелизма.
@@ -241,8 +237,3 @@ Batch completed.
 - **Обернуть консольное приложение в Windows Service** для постоянного мониторинга папки‑приёмника.
 
 Экспериментируйте, меняйте уровень параллелизма или язык модели. Если возникнут проблемы, оставляйте комментарий ниже — удачного OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

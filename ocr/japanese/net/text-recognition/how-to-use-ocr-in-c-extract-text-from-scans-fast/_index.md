@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – スキャンからテキストを高速
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを使用する方法 – スキャンからテキストを高速抽出
 
 スキャンしたTIFFファイルの山から可読テキストを **OCRで抽出** できるか、考えたことはありませんか？ あなただけではありません。実務のプロジェクト—たとえば請求書のデジタル化、歴史的文書のアーカイブ、あるいはPDFを検索可能にするだけでも—開発者は **スキャンからテキストを抽出** する信頼できる方法を求めています。
@@ -256,8 +252,3 @@ class Program
 | **GPU が検出されない** が `UseGpu = true` になっている | エンジンは自動で CPU にフォールバックしますが、構築後に `ocrEngine.IsGpuAvailable` を確認できます。 |
 | **言語パックが間違っている** と文字化け | 常に `ocrEngine.Language` を明示的に設定してください。デフォルトは `Language.Unknown` になることがあります。 |
 | **ファイルパスに Unicode 文字が含まれる** | `Path.GetFullPath` で正規化するか、Windows でパスが長すぎる場合は `@"\\?\"` をプレフィックスとして使用。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

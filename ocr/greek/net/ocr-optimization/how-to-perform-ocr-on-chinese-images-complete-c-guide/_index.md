@@ -24,10 +24,6 @@ title: Πώς να εκτελέσετε OCR σε κινεζικές εικόνε
 url: /el/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Κινέζιες Εικόνες – Πλήρης Οδηγός C#  
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια εικόνα που περιέχει κινέζους χαρακτήρες; Δεν είστε ο μόνος. Σε πολλές εφαρμογές—σάρωση αποδείξεων, ψηφιοποίηση σχολικών βιβλίων ή δημιουργία μηχανής αναζήτησης πολλαπλών γλωσσών—η λήψη καθαρού κειμένου από μια εικόνα είναι μια κρίσιμη λειτουργία.  
@@ -261,8 +257,3 @@ Contains only Simplified Chinese? True
 ## Συμπέρασμα  
 
 Μόλις καλύψαμε **πώς να εκτελέσετε OCR** σε κινέζιες εικόνες από την αρχή μέχρι το τέλος, δείχνοντάς σας πώς να **εξάγετε κινέζικο κείμενο**, **μετατρέψετε το αποτέλεσμα σε ePub**, και να εφαρμόσετε μια σειρά από  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

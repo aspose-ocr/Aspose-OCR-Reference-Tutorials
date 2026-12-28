@@ -49,10 +49,6 @@ title: Java में parallel OCR के लिए fixed thread pool कैस�
 url: /hi/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में समानांतर OCR के लिए फिक्स्ड थ्रेड पूल कैसे बनाएं
 
 यदि आपको OCR कार्यों को तेज करने के लिए **create fixed thread pool java** बनाने की आवश्यकता है, तो आप सही जगह पर हैं। सिंगल‑थ्रेडेड OCR जल्दी ही एक बाधा बन जाता है जब आपके पास प्रोसेस करने के लिए दर्जनों छवियां होती हैं। समानांतर चलने वाले वर्कर थ्रेड्स का पूल बनाकर, आप कुल प्रोसेसिंग समय को काफी कम कर सकते हैं जबकि CPU उपयोग को नियंत्रण में रख सकते हैं। यह गाइड आपको छवियों से टेक्स्ट निकालने, OCR को प्रभावी ढंग से चलाने, और **convert image to text java** बिना सिस्टम को ओवरलोड किए, के माध्यम से ले जाता है।
@@ -271,11 +267,3 @@ public class ParallelOcrTutorial {
 - [फ़िक्स्ड थ्रेड पूल जावा समानांतर OCR PNG के लिए](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [जावा OCR समानांतर प्रोसेसिंग के साथ छवि से टेक्स्ट पहचानें](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose OCR जावा उदाहरण टिफ़ से टेक्स्ट निकालें समानांतर में](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

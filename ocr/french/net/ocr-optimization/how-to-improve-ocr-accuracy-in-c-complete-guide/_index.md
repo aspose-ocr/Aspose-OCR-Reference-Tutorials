@@ -24,10 +24,6 @@ title: Comment améliorer la précision de l'OCR en C# – Guide complet
 url: /fr/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer la précision de l'OCR en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment améliorer l'OCR** lorsque le texte dont vous avez besoin apparaît flou, incliné ou simplement bruyant ? Vous n'êtes pas seul. Dans les projets réels, une photo tremblante d'un reçu ou un contrat numérisé donne souvent des caractères illisibles à moins de prendre quelques mesures supplémentaires.  
@@ -185,8 +181,3 @@ Vous avez maintenant un exemple concret, de bout en bout, qui montre **how to im
 À partir de là, vous pouvez explorer des sujets plus avancés comme les dictionnaires personnalisés, le traitement par lots, ou l'intégration du pipeline OCR dans une fonction cloud. N'hésitez pas à expérimenter — essayez peut‑être une combinaison de filtres différente ou remplacez Aspose par une autre bibliothèque pour voir comment les résultats diffèrent.
 
 **Bon codage, et que votre OCR lise toujours proprement !**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

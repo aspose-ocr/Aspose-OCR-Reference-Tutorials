@@ -49,10 +49,6 @@ title: Cách thực hiện OCR trên PDF trong Java với xử lý song song
 url: /vi/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trên PDF trong Java với xử lý song song
 
 Bạn có bao giờ tự hỏi **cách sử dụng OCR** để lấy văn bản từ tài liệu đã quét mà không gặp khó khăn không? Trong hướng dẫn này, bạn sẽ học cách **thực hiện OCR PDF** trong Java bằng cách sử dụng xử lý song song tích hợp của Aspose OCR. Phương pháp này hoạt động cho cả nguồn PDF và TIFF, giảm đáng kể thời gian xử lý và cho phép bạn kiểm soát chi tiết việc sử dụng luồng. Khi hoàn thành, bạn sẽ có một lớp Java sẵn sàng chạy có thể trích xuất văn bản hình ảnh từ bất kỳ PDF đã quét hoặc TIFF đa trang nào trong một phần nhỏ thời gian so với giải pháp đơn luồng.
@@ -255,11 +251,6 @@ A: Có, giấy phép Aspose hợp lệ loại bỏ giới hạn đánh giá và 
 **Đã kiểm tra với:** Aspose.OCR 24.10 for Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -357,11 +348,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [Cách sử dụng OCR trong Java để trích xuất văn bản từ PDF bằng Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [Nhận dạng văn bản PDF với Aspose OCR trong Java – Hướng dẫn đầy đủ](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [Cách bật GPU cho OCR trong Java để trích xuất văn bản từ hình ảnh](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

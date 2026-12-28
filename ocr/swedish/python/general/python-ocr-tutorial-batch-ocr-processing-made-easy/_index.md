@@ -22,10 +22,6 @@ title: Python OCR-handledning – Batch-OCR-behandling gjort enkelt
 url: /sv/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR-handledning – Batch-OCR-behandling gjort enkelt
 
 Har du någonsin behövt en **python ocr tutorial** som faktiskt låter dig köra OCR på dussintals PNG‑filer utan att dra i håret? Du är inte ensam. I många verkliga projekt måste du **load png image**‑filer, mata dem till en motor och sedan rensa upp AI‑resurserna när du är klar.  
@@ -291,8 +287,3 @@ Placera dessa mappar bredvid `batch_ocr.py` så kör skriptet och skriver ut moc
 Du har nu en **python ocr tutorial** som demonstrerar hur man **load png image**‑filer, utför **batch OCR processing**, och ansvarsfullt hanterar **free AI resources**. Det kompletta, körbara exemplet visar exakt hur man **recognize text from image**‑objekt och rensar upp efteråt, så att du kan kopiera‑klistra in det i dina egna projekt utan att leta efter saknade delar.
 
 Redo för nästa steg? Prova att byta ut de stub‑ade `aocr`‑ och `ai`‑modulerna mot riktiga bibliotek som `pytesseract` och `torchvision`. Du kan också utöka skriptet för att skriva ut JSON, skicka resultat till en databas eller integrera med en molnlagrings‑bucket. Himlen är gränsen—lycklig kodning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

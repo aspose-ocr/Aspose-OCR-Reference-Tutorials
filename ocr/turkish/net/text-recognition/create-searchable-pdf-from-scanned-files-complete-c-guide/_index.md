@@ -64,10 +64,6 @@ title: Tarama Dosyalarından Aranabilir PDF Oluşturma – Tam C# Rehberi
 url: /tr/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarama Dosyalarından Aranabilir PDF Oluşturma – Tam C# Rehberi
 
 Hiç **aranabilir PDF oluşturma** ihtiyacı duyup nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok ofis iş akışında, taranmış bir PDF’i aranabilir hâle getirmek, statik görüntüleri düzenlenebilir, indekslenebilir metne dönüştüren eksik bağdır.  
@@ -261,17 +257,10 @@ Herhangi bir sorunla karşılaşırsanız ya da kendi geliştirmelerinizi payla�
 
 ![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

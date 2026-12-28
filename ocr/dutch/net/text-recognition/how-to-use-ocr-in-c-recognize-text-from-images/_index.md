@@ -24,10 +24,6 @@ title: Hoe OCR in C# te gebruiken – Tekst uit afbeeldingen herkennen
 url: /nl/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in C# – Tekst herkennen uit afbeeldingen
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** om een screenshot om te zetten in bewerkbare tekst? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *tekst uit afbeelding* moeten herkennen, maar geen duidelijk, kant‑klaar voorbeeld hebben.  
@@ -238,8 +234,3 @@ Klaar voor de volgende uitdaging? Probeer region‑of‑interest bijsnijden toe 
 ---
 
 ![Diagram die de OCR‑stroom toont: licentie laden → engine maken → afbeeldingstream laden → herkennen → tekst outputten](image-placeholder.png "hoe OCR te gebruiken om tekst uit afbeelding te herkennen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

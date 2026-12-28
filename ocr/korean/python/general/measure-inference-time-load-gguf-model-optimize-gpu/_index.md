@@ -22,10 +22,6 @@ title: 추론 시간 측정 – GGUF 모델 로드 및 GPU 최적화
 url: /ko/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 추론 시간 측정 – GGUF 모델 로드 및 GPU 최적화
 
 대형 언어 모델의 **추론 시간을 측정**하고 싶지만 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—많은 개발자들이 처음으로 Hugging Face에서 GGUF 파일을 받아와 혼합 CPU/GPU 환경에서 실행하려 할 때 같은 장벽에 부딪힙니다.
@@ -218,8 +214,3 @@ A: 가능합니다. `ai_engine.run_model(...)`(또는 동등한 메서드)를 �
 - 여기서 사용한 더미 텍스트 대신 실제 OCR 파이프라인과 모델을 결합
 
 코딩을 즐기세요, 그리고 지연 시간이 언제나 낮게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

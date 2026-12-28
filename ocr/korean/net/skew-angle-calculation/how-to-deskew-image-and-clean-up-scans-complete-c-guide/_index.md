@@ -22,10 +22,6 @@ title: 이미지 기울기 보정 및 스캔 정리 방법 – 완전 C# 가이�
 url: /ko/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – 전체 C# OCR 튜토리얼
 
 스캔기가 흔들려서 촬영된 것처럼 보이는 **이미지 기울기 보정 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 원본 TIFF가 약간 비스듬할 때 이 문제에 부딪히며, OCR 결과가 엉망이 됩니다. 좋은 소식은? C# 몇 줄만으로 사진을 바로잡고, 거친 배경을 없애며, 파일에서 깨끗하고 검색 가능한 텍스트를 바로 추출할 수 있다는 것입니다.
@@ -218,8 +214,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 다음 단계에 도전해 보세요. 문서가 뒤집혀 있다면 `AutoDeskewFilter` 대신 `AutoRotateFilter`를 사용하고, 색이 옅은 인쇄물은 `ContrastEnhancementFilter`를 실험해 보세요. 엔진 → 필터 → 로드 → 인식이라는 동일한 흐름은 PDF, PNG, 카메라 사진 등 모든 Aspose OCR 시나리오에 적용할 수 있으니, 이 골격을 재활용해 보시기 바랍니다.
 
 행복한 코딩 되시고, OCR이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

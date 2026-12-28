@@ -24,10 +24,6 @@ title: Aspose OCR ile AI'yi Günlüğe Kaydetme – Özel Günlükleyici Örneğ
 url: /tr/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile AI Günlüğü Nasıl Tutulur – Özel Logger Örneği
 
 Aspose OCR ile oynarken **AI nasıl günlüğe kaydedilir** diye hiç merak ettiniz mi? Belki varsayılan konsol logger'ını denediniz ve “Bu yeterli, ama daha şık bir şey yapabilir miyim ya da logları bir dosyaya gönderebilir miyim?” dediniz. Yalnız değilsiniz. Bu öğreticide **özel bir logger örneği** üzerinden tam bir örnek gösterecek, ihtiyacınız olan kodu sunacak ve *neden* her bir parçanın önemli olduğunu açıklayacağız.
@@ -232,8 +228,3 @@ Keyifli kodlamalar, ve loglarınız OCR sonuçlarınız kadar net olsun!
 ---
 
 ![how to log ai screenshot](image.png "how to log ai örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

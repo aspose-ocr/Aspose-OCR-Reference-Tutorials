@@ -32,10 +32,6 @@ title: 在 Java 中對圖像執行 OCR 的逐步指南
 url: /zh-hant/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中執行 OCR（光學字符辨識）– 步驟指南
 
 如果你需要 **如何執行 OCR** 在圖片上，本教學將向你展示一個完整且可執行的 Java 解決方案。你將會看到如何讀取影像檔案、設定 OCR 引擎，以及擷取引擎辨識出的文字。
@@ -218,8 +214,3 @@ The quick brown fox jumps over the lazy dog.
 - [如何在 Java 中使用 OCR – 以拼寫校正提取影像文字](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [使用 Aspose OCR 在 Java 中將影像轉換為文字 – 完整指南](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [如何在 Java 中啟用 GPU 進行 OCR – 提取影像文字](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

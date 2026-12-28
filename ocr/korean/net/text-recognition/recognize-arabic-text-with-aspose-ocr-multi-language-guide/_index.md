@@ -24,10 +24,6 @@ title: Aspose OCR으로 아랍어 텍스트 인식 – 다국어 가이드
 url: /ko/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR으로 아랍어 텍스트 인식 – 완전 다중 언어 튜토리얼
 
 사진에서 **아랍어 텍스트를 인식**해야 했지만, 대규모 설정 없이 처리할 수 있는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 스캐너, 표지판 번역기, 다국어 챗봇 등 많은 실제 애플리케이션에서 이미지에서 깨끗한 아랍어 문자를 추출하는 것이 첫 번째이자 가장 어려운 단계가 되곤 합니다.
@@ -230,8 +226,3 @@ class MultiLanguageOcrDemo
 
 *Image illustration (optional)*  
 ![아랍어 텍스트 인식 예시](https://example.com/arabic-ocr.png "아랍어 OCR 작동 모습을 보여주는 스크린샷")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

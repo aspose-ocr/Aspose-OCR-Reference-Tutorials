@@ -24,10 +24,6 @@ title: Táblázat kinyerése képből az Aspose OCR segítségével – Teljes C
 url: /hu/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat kinyerése képből – Teljes C# útmutató
 
 Valaha szükséged volt **extract table from image**-re, de nem tudtad, melyik könyvtár tudja ezt megtenni anélkül, hogy hegyeknyi manuális feldolgozást igényelne? Nem vagy egyedül. Sok számlafeldolgozó vagy nyugtáskánáló projektben a valódi fájdalom pont az, hogy egy zajos bitmapet strukturált táblázattá alakítsunk, amelyet a downstream rendszered fel tud használni.
@@ -273,8 +269,3 @@ Ezek a témák természetesen magukban foglalják a többi másodlagos kulcsszó
 ### Következtetés
 
 Most mutattuk meg, hogyan **extract table from image**-t használva az Aspose OCR-t, hogyan alakíthatod a táblázatot tiszta JSON-ná, és akár deszerializálhatod C# objektumokká. Ugyanaz a minta
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

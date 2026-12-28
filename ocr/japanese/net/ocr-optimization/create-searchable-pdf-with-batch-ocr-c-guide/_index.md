@@ -21,10 +21,6 @@ title: バッチOCRで検索可能なPDFを作成する – C#ガイド
 url: /ja/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バッチ OCR で検索可能 PDF を作成 – C# ガイド
 
 大量のスキャン画像から **検索可能な PDF** を作成したいけど、最初の一歩でつまずいたことはありませんか？同じ壁にぶつかる開発者は多いです。スキャンが乱雑だったり、ページが歪んでいたり、単に大量変換が必要だったりします。  
@@ -222,8 +218,3 @@ Aspose OCR は PDF を直接取り込めます。各ページをラスタラ�
 次のステップは？ カスタム命名規則を追加したり、OCR の信頼度スコアを記録するロギングフレームワークを組み込んだり、`ImageFilters` の `Sharpen()` で薄い文字を強調したりしてみてください。Aspose OCR API は柔軟性が高く、ニーズに合わせて拡張可能です。
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

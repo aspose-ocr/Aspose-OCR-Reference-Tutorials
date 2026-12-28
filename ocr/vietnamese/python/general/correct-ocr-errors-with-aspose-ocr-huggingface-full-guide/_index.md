@@ -22,10 +22,6 @@ title: Sửa lỗi OCR với Aspose OCR & HuggingFace – Hướng dẫn đầy 
 url: /vi/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa Lỗi OCR – Hướng Dẫn Đầy Đủ Aspose OCR & HuggingFace
 
 Bạn đã bao giờ cần **sửa lỗi OCR** nhưng cảm thấy bế tắc sau khi nhận được kết quả thô? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải các ký tự rối khi trích xuất văn bản từ tài liệu quét, đặc biệt khi nguồn chứa chữ viết tay hoặc phông chữ có độ tương phản thấp.  
@@ -189,8 +185,3 @@ Tiếp theo, hãy thử:
 - Kết hợp văn bản đã được sửa với các tác vụ NLP downstream (tóm tắt, trích xuất thực thể).
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn sẽ hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

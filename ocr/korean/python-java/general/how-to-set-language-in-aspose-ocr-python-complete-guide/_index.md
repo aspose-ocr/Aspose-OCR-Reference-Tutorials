@@ -23,10 +23,6 @@ title: Aspose OCR Python에서 언어 설정 방법 – 완전 가이드
 url: /ko/python-java/general/how-to-set-language-in-aspose-ocr-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Python에서 언어 설정 방법 – 완전 가이드
 
 Aspose OCR을 Python에서 사용할 때 **언어를 어떻게 설정하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 기본 영어 모델이 제품 코드, 일련 번호 또는 다국어 텍스트를 인식하지 못할 때 이 문제에 부딪힙니다. 좋은 소식은 해결책이 간단하면서도 강력하다는 점입니다. 이 튜토리얼에서는 언어 구성, 사용자 정의 사전 추가, 이미지에서 텍스트 추출, 그리고 최상의 OCR 결과를 위한 이미지 처리 과정을 단계별로 안내합니다.
@@ -173,8 +169,3 @@ SKU: SKU-001
 다음 도전 과제는? `ocr.Language.ENGLISH` 을 `ocr.Language.FRENCH` 로 바꿔서 프랑스어 라벨에서 정확도가 얼마나 향상되는지 확인해 보세요. 혹은 `set_user_defined_words` 메서드를 활용해 전체 제품 카탈로그를 사전에 추가해 보세요—OCR 엔진이 모든 항목을 높은 신뢰도로 매칭해 줄 것입니다.
 
 코딩을 즐기세요, 그리고 OCR 결과가 언제나 깨끗하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

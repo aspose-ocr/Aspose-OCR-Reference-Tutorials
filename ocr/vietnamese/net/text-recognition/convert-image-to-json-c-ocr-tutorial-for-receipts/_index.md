@@ -25,10 +25,6 @@ title: Chuyển đổi hình ảnh sang JSON – Hướng dẫn OCR C# cho biên
 url: /vi/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Sang JSON – Hướng Dẫn OCR C# cho Biên Lai
 
 Bạn đã bao giờ cần **chuyển đổi hình ảnh sang JSON** nhưng không biết bắt đầu từ đâu? Trong hướng dẫn này, chúng tôi sẽ dẫn bạn qua một tutorial OCR C# toàn diện, từ việc chụp ảnh biên lai, nhận dạng văn bản, cho tới việc xuất ra một payload JSON gọn gàng.  
@@ -209,8 +205,3 @@ Các điểm chính cần nhớ:
 Hãy thử nghiệm với các định dạng ảnh khác nhau (PNG, TIFF) hoặc thử luồng **process receipt with OCR** trên ảnh chụp bằng điện thoại. Khi đã có cách **chuyển đổi hình ảnh sang JSON** đáng tin cậy, khả năng của bạn sẽ không còn giới hạn.
 
 Có câu hỏi hay gặp khó khăn? Để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

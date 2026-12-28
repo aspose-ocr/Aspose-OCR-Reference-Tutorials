@@ -58,10 +58,6 @@ title: PythonでOCR対応文字を取得する – 完全ガイド
 url: /ja/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOCR対応文字を取得する – 完全ガイド
 
 OCRエンジンをいじっているときに、特定の言語で **OCRがサポートする文字** を取得したいと思ったことはありませんか？レシートスキャナや多言語ドキュメントパーサを作るとき、エンジンが認識できるグリフを正確に把握できることは命綱です。このチュートリアルでは、ライブラリのインストール、言語の設定、そして文字一覧の取得までの一連の流れを解説します。数分でOCRパイプラインのデバッグやチューニングができるようになります。
@@ -283,8 +279,3 @@ Happy coding, and may your character sets always be complete!
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

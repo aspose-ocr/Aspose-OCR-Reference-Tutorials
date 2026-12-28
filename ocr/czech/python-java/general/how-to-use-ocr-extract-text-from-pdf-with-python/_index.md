@@ -23,10 +23,6 @@ title: jak použít OCR – extrahovat text z PDF pomocí Pythonu
 url: /cs/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak použít OCR – Extrahovat text z PDF pomocí Pythonu
 
 Už jste se někdy zamysleli **jak použít OCR** k vytažení textu ze skenovaného kontraktu, účtenky nebo e-knihy? Nejste v tom sami. V mnoha reálných projektech je PDF, které obdržíte, jen obrázek a bez OCR nemůžete jeho obsah vyhledávat, indexovat ani analyzovat.  
@@ -224,8 +220,3 @@ Co dál? Zkuste předat extrahovaný text do pipeline pro zpracování přirozen
 ![příklad jak použít OCR](/images/ocr_workflow.png "jak použít OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

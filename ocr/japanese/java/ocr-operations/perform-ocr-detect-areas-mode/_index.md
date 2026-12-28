@@ -56,12 +56,6 @@ url: /ja/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR Detect Areas Mode を使用した Java 画像からテキストへの変換
 
 ## はじめに
@@ -213,10 +207,3 @@ A: はい、[Aspose.OCR フォーラム](https://forum.aspose.com/c/ocr/16) で�
 - [Aspose Ocr 完全版 Java OCR チュートリアルでテキスト画像を認識](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR 方法](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [画像からテキストへ変換 – 画像からテキストを認識しテキスト領域矩形を取得](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

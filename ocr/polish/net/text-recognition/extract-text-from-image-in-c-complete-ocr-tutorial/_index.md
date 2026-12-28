@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Kompletny samouczek OCR
 url: /pl/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Kompletny samouczek OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka zapewni Ci szybkość *i* dokładność? Nie jesteś sam — wielu programistów napotyka ten problem przy budowaniu pipeline'ów do digitalizacji dokumentów. Dobra wiadomość? Z Aspose OCR możesz wyciągnąć tekst z praktycznie dowolnego bitmapa, a przy kilku linijkach kodu będziesz mieć przyspieszenie GPU działające w tle.
@@ -201,8 +197,3 @@ A: Ustaw `ocrEngine.Language = OcrLanguage.Spanish` (lub dowolny obsługiwany j�
 Masz teraz solidny **samouczek OCR w C#**, który dokładnie pokazuje **jak wyodrębnić tekst** z obrazu, wykorzystuje przyspieszenie GPU i elegancko obsługuje pliki wielostronicowe. Postępując zgodnie z powyższymi krokami, możesz zintegrować Aspose OCR z dowolnym projektem .NET i w krótkim czasie zamienić obrazy w tekst możliwy do przeszukiwania i edycji.
 
 Gotowy na kolejne wyzwanie? Spróbuj wyłączyć flagę GPU, aby zobaczyć różnicę w wydajności, lub eksperymentuj z różnymi formatami obrazów, takimi jak PNG czy JPEG. Nie ma granic — powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

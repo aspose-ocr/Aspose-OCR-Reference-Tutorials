@@ -46,10 +46,6 @@ title: Как извлечь текст из изображений в Java с �
 url: /ru/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из изображений в Java с помощью пакетного OCR
 
 Если вам нужно **извлекать текст из изображений** быстро и без написания цикла для каждого файла, пакетный OCR — это решение. Во многих реальных проектах вы получаете папку, полную сканов — PNG‑чеков, JPG‑скриншотов или многостраничных TIFF‑файлов — и должны превратить их в поисковый текст. Aspose OCR позволяет сделать именно это одним вызовом метода, который обрабатывает файлы PNG, JPG и TIFF одновременно, экономя как время разработки, так и ресурсы процессора.
@@ -300,10 +296,3 @@ A: Поддерживаются отдельные файлы изображен
 - [Извлечение текста из изображений — основы OCR для Java](/ocr/java/ocr-basics/)
 - [Как выполнить пакетный OCR в Java: полное руководство по извлечению текста из](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Предобработка изображений OCR в Java: повышение точности извлечения текста](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

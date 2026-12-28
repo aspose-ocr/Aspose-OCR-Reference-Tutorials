@@ -25,10 +25,6 @@ title: Sematkan Font dalam PDF – Buat PDF yang Dapat Dicari dari JPEG
 url: /id/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyematkan Font dalam PDF – Membuat PDF yang Dapat Dicari dari JPEG
 
 Pernahkah Anda perlu **menyematkan font dalam PDF** yang dihasilkan dari gambar yang dipindai? Anda bukan satu-satunya. Kebanyakan pengembang mengalami masalah di mana PDF yang dihasilkan terlihat baik di mesin mereka tetapi menampilkan teks yang hilang saat dibuka di tempat lain karena font tidak disematkan.  
@@ -241,8 +237,3 @@ Kami telah membahas seluruh alur kerja untuk **menyematkan font dalam PDF** samb
 5. Simpan dengan opsi yang telah dikonfigurasi.
 
 Sekarang Anda dapat mengintegrasikan alur ini ke dalam layanan web, utilitas desktop, atau pekerjaan batch yang perlu **mengonversi gambar menjadi PDF yang dapat dicari** secara langsung. Selanjutnya, Anda mungkin ingin menjelajahi **cara membuat PDF yang dapat dicari** dari PDF multi‑halaman atau PDF yang dihasilkan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

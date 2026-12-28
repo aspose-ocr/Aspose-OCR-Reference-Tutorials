@@ -22,10 +22,6 @@ title: C#'ta OCR Motoru Nasıl Oluşturulur – Çevrimdışı Kurulum Kılavuzu
 url: /tr/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR Motoru Nasıl Oluşturulur – Çevrim Dışı Kurulum Kılavuzu
 
 Hiç **OCR nasıl oluşturulur**'in internete hiç bağlanmadığını merak ettiniz mi? Belki güvenli bir masaüstü uygulaması geliştiriyorsunuz ya da ağ çağrılarının güvensizliğinden hoşlanmıyorsunuz. Her iki durumda da, tamamen istemci makinesinde çalışan bir OCR motoru isteyeceksiniz.  
@@ -213,8 +209,3 @@ C# projesinde **OCR nasıl oluşturulur** hakkında bilmeniz gereken her şeyi e
 Bir sonraki meydan okumaya hazır mısınız? İngilizce modeli başka bir dil ile değiştirin ya da doğruluk artırmak için farklı görüntü ön işleme adımları (gri tonlama, eğikliği düzeltme) deneyin. Aynı desen geçerli—motoru farklı bir kaynak klasörüne yönlendirin.  
 
 Herhangi bir sorunla karşılaşırsanız, yukarıdaki kenar‑durum tablosuna tekrar bakın ya da bir yorum bırakın; kodlamanız keyifli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

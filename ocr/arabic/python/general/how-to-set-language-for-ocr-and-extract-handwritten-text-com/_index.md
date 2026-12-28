@@ -24,10 +24,6 @@ title: كيفية ضبط اللغة للتعرف الضوئي على الأحر�
 url: /ar/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط اللغة لمحرك OCR واستخراج النص المكتوب يدوياً – دليل شامل
 
 هل تساءلت يوماً **كيف تضبط اللغة** على محرك OCR الخاص بك حتى يفهم فعلاً الأحرف التي تحتاجها؟ ربما لديك صورة لقائمة بقالة، ملاحظة اجتماع، أو مخطط غير واضح ولا تستطيع استخراج النص منها. الخبر السار؟ لا تحتاج إلى دكتوراه في رؤية الحاسوب—فقط بضع أسطر من بايثون والعلامات الصحيحة.
@@ -220,8 +216,3 @@ python handwritten_ocr.py YOUR_DIRECTORY/note_handwritten.png
 الخطوة التالية، جرّب تجربة حزم لغات مختلفة، عالج مجلدًا من الصور دفعةً، أو دمج هذا المنطق في خدمة ويب تُعيد نتائج JSON. الأساسيات تبقى نفسها، ومرونة مكتبة `ocr` تسمح لك بالتكيف مع أي حالة استخدام تقريبًا.
 
 هل لديك أسئلة حول الحالات الحدية، الأداء، أو توسيع السكريبت إلى لغات أخرى؟ اترك تعليقًا أو راسلني على GitHub – برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

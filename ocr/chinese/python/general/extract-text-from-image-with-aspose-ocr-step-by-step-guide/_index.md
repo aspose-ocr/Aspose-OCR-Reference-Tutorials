@@ -20,10 +20,6 @@ title: 如何纠正 OCR 错误 – 使用 Aspose OCR 从图像提取文本 – �
 url: /zh/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何纠正 OCR 错误 – 使用 Aspose OCR 从图像提取文本 – 步骤指南
 
 如果你曾在 Python 项目中需要 **从图像提取文本**，却被凌乱的 OCR 输出困扰，那么你来对地方了。在许多自动化场景——发票处理、收据扫描或历史文档数字化——首要挑战是将图片转换为干净、可搜索的文本。本教程展示了如何使用 Aspose 的 AI 驱动拼写检查来 **纠正 OCR 错误**，并涵盖 **加载图像进行 OCR** 的关键步骤，以获得可靠的结果。
@@ -197,11 +193,6 @@ A: 能。运行后处理器前调用 `ai_processor.set_custom_dictionary(["Invoi
 ---
 
 ![从图像提取文本示例](extract_text_image.png "使用 Aspose OCR 从图像提取文本")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -23,10 +23,6 @@ title: Kép betöltése bájtokból – Teljes Python OCR útmutató
 url: /hu/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép betöltése bájtokból – Teljes Python OCR útmutató
 
 Valaha szükséged volt már **load image from bytes** betöltésére Pythonban, de nem tudtad, hogyan nyerheted ki belőle a szöveget? Nem vagy egyedül. Sok valós projektben nyers bájtfolyamként kapod a képeket – gondolj API válaszokra, üzenetsorokra vagy adatbázis blobokra – és a következő lépés általában a **extract text from image**.
@@ -213,8 +209,3 @@ Nyugodtan módosítsd a kódot, adj hozzá naplózást, vagy integráld egy Flas
 --- 
 
 *Boldog kódolást, és legyenek a bájtjaid mindig olvasható szöveggé!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# में सही छवि घुमाव – OCR सटीकत�
 url: /hi/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सही इमेज रोटेशन – C# में OCR सटीकता बढ़ाएँ
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ से टेक्स्ट निकालने से पहले **इमेज रोटेशन को सही** करने की जरूरत पड़ी है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स तब अटक जाते हैं जब फोटो कुछ डिग्री ऑफ़ हो या उसमें धब्बे हों, और OCR इंजन बकवास आउटपुट देता है।
@@ -236,8 +232,3 @@ A: बिल्कुल। पहचान कोड को `foreach` लूप
 अगले कदम? उच्च `DenoiseStrength` के साथ प्रयोग करें, विभिन्न बाइनराइज़ेशन थ्रेशोल्ड्स को आज़माएँ, या कोड को ASP.NET Core एंडपॉइंट में इंटीग्रेट करें जो अपलोड स्वीकार करता है। वही सिद्धांत तब भी लागू होते हैं जब आप इनवॉइस, पासपोर्ट या हस्तलिखित नोट्स प्रोसेस कर रहे हों।
 
 कोडिंग का आनंद लें, और आपका OCR परिणाम हमेशा कристल क्लियर रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

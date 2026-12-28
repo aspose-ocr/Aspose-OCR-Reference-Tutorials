@@ -53,10 +53,6 @@ title: Extrahera text från PNG med Aspose OCR – Komplett C#‑guide
 url: /sv/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från PNG med Aspose OCR – Komplett C#-guide
 
 Har du någonsin behövt **extrahera text från PNG** men varit osäker på vilket bibliotek som kan hantera kyrilliska tecken direkt? Du är inte ensam. I många projekt—tänk automatiserad kvittohantering eller flerspråkigt dokumentarkiv—är förmågan att **konvertera bild till text** ett dagligt problem.  
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

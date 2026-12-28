@@ -25,10 +25,6 @@ title: Rensa AI‑genererad text – Aktivera stavningskontroll och autokorriger
 url: /sv/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clean AI Generated Text – Aktivera stavningskontroll och automatisk korrigering
 
 Har du någonsin fått ett stycke från en LLM som ser bra ut vid första anblick men är fullt av luriga stavfel? Det är det klassiska **clean ai generated text**-problemet, och det händer oftare än du tror. I den här handledningen går vi igenom exakt **how to enable spellcheck**, kopplar den inbyggda post‑processorn och får ett polerat, automatiskt korrigerat resultat som du kan klistra in direkt i din app.
@@ -195,8 +191,3 @@ Känn dig fri att experimentera: byt ut den inbyggda stavningskontrollen mot ett
 ---
 
 *Lycklig kodning! Om du stöter på några konstigheter medan du **cleaning AI generated text**, lämna en kommentar nedan eller ping mig på Twitter. Låt oss hålla dessa outputar glänsande.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

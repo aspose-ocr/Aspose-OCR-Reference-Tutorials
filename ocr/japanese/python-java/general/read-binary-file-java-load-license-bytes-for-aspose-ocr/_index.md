@@ -22,10 +22,6 @@ title: Javaでバイナリファイルを読み込む – Aspose OCR用ライセ
 url: /ja/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Binary File Java – Aspose OCR のライセンスバイトを読み込む
 
 サードパーティのライブラリのライセンスを扱う際に、**read binary file Java** が必要になったことはありませんか？ あなたは決して一人ではありません。多くの Java 開発者が `.lic` ファイルを OCR エンジンに渡そうとしたときにこの問題に直面し、通常のテキストファイルの手法ではうまくいきません。
@@ -237,8 +233,3 @@ Failed to load license file: License file not found at: YOUR_DIRECTORY/Aspose.OC
 この知識があれば、PDF、画像、スキャン文書からテキストを抽出する本格的な OCR タスクにすぐ移行できます。ライセンス層でつまずく心配はありません。関連トピックに興味がある方は、**Java FileInputStream**、**binary data handling Java**、**read license file Java** に関するチュートリアルもぜひご覧ください。
 
 Happy coding, and may your OCR results be crystal clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Αναγνώριση κειμένου από εικόνα σε Java – �
 url: /el/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα σε Java – πλήρης οδηγός OCR
 
 Αν χρειάζεστε **αναγνώριση κειμένου από εικόνα** σε μια εφαρμογή Java, αυτό το tutorial σας δείχνει ακριβώς πώς. Στο τέλος του οδηγού θα μπορείτε να εξάγετε κείμενο από αρχεία εικόνας, να βελτιώσετε την ακρίβεια του OCR και να εκτελέσετε OCR σε PNG πόρους με υποστήριξη πολυπύρηνης επεξεργασίας και GPU.
@@ -218,8 +214,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 Συνδυάζοντας όλα τα παραπάνω, εδώ είναι μια αυτόνομη κλάση που μπορείτε να αντιγράψετε‑επικολλήσετε σε ένα IDE, να προσθέσετε την κατάλληλη εξάρτηση Maven και να τρέξετε αμέσως:
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -227,8 +221,3 @@ try (Stream<Path> files = Files.list(dir)) {
 - [Πώς να OCR κείμενο εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Εξαγωγή κειμένου από εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Μετατροπή εικόνας σε κείμενο με Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

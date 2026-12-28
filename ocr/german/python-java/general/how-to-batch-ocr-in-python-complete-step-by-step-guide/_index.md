@@ -44,10 +44,6 @@ title: Wie man OCR in Python stapelweise durchführt – Vollständige Schritt�
 url: /de/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR stapelweise in Python ausführt – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man OCR stapelweise** auf einen Stapel gescannter Seiten anwendet, ohne eine Schleife zu schreiben, die Ihre UI blockiert? Sie sind nicht allein. Dutzende PNG‑Dateien einzeln zu verarbeiten, kann sich anfühlen, als würde man beim Trocknen von Farbe zusehen, besonders wenn jedes Bild eine oder zwei Sekunden zum Dekodieren benötigt.  
@@ -291,17 +287,10 @@ Probieren Sie es aus, passen Sie die Spracheinstellungen an und ersetzen Sie eve
 
 *Viel Spaß beim Coden!*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

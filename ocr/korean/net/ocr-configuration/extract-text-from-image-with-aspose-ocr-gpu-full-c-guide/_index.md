@@ -23,10 +23,6 @@ title: Aspose OCR GPU를 사용한 이미지 텍스트 추출 – 전체 C# 가�
 url: /ko/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU를 사용한 이미지에서 텍스트 추출 – 전체 C# 가이드
 
 이미지에서 **텍스트를 추출**해야 했지만 성능이 중요한 시점에서 막힌 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 OCR이 병목 현상이 될 때 같은 벽에 부딪힙니다. 이 튜토리얼에서는 Aspose OCR의 GPU 런타임을 사용해 이미지에서 텍스트를 추출하고, 파일에서 이미지를 로드하며, 리소스 제어를 위해 GPU 메모리 제한을 설정하는 방법을 정확히 보여드립니다.
@@ -261,8 +257,3 @@ image you supplied.
 코드를 여러분의 시나리오에 맞게 자유롭게 변형하세요—문서 디지털화 파이프라인이든, 실시간 번역 앱이든, 영수증 스캔 서비스든 상관없습니다. 핵심은 동일합니다: GPU 엔진 초기화, 메모리 현명하게 관리, 그리고 항상 신뢰도를 검증하기.
 
 질문이 있거나 문제가 발생하면 아래에 댓글을 남겨 주세요. 함께 해결해 나갑시다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

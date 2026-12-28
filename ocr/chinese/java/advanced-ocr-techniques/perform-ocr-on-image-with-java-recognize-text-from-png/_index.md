@@ -22,10 +22,6 @@ title: 使用 Java 对图像进行 OCR – 识别 PNG 中的文本
 url: /zh/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中对图像执行 OCR – 从 PNG 识别文本
 
 是否曾经需要**对图像执行 OCR**但总是得到乱码结果？你并不孤单——噪声扫描、低对比度的 PNG 和奇怪的字体会把原本干净的文档变成字符的乱麻。  
@@ -229,8 +225,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 ## 结论
 
 我们刚刚完整演示了如何使用 Aspose OCR for Java **对图像执行 OCR** 的端到端解决方案。通过启用内置的拼写纠正标志，你可以 **提升
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

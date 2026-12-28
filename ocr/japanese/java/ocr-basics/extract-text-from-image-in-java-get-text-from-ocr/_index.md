@@ -54,10 +54,6 @@ title: Javaで画像からテキストを抽出 – OCRでテキストを取得
 url: /ja/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像からテキストを抽出 – OCRからテキストを取得
 
 画像からテキストを**抽出**したいと思ったことはありませんか？どのJavaライブラリを選べば良いか分からないこともあるでしょう。領収書をデジタル化したり、製品写真からシリアル番号を取得したり、単に楽しいサイドプロジェクトで遊んだりする場合でも、画像を編集可能なテキストに変換するのは一般的なハードルです。
@@ -292,8 +288,3 @@ Java を使用して **extract text from image** するために必要なすべ�
 - [Aspose OCR を使用したテキスト画像認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

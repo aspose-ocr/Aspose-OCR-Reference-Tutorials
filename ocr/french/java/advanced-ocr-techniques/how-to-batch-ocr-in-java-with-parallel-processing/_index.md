@@ -25,10 +25,6 @@ title: Comment faire de l’OCR par lots en Java avec traitement parallèle
 url: /fr/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer une OCR par lots en Java – Guide complet
 
 Vous êtes‑vous déjà demandé **comment faire de l'OCR par lots** lorsque vous avez des dizaines de captures d'écran PNG qui vous regardent ? Vous n'êtes pas seul. La plupart des développeurs se heurtent à un mur une fois que la démonstration avec une seule image fonctionne et que la charge réelle – des centaines de fichiers – commence à saturer le CPU.  
@@ -234,8 +230,3 @@ Continuez à expérimenter – remplacez par des JPEG, ajustez le DPI, ou même 
 Bon codage, et que vos pipelines OCR fonctionnent aussi vite que votre machine à café ! 🚀
 
 ![Diagramme montrant le flux de travail OCR parallèle – comment faire de l'OCR par lots sur plusieurs cœurs CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Αναγνώριση κειμένου από εικόνα σε Java – �
 url: /el/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα σε Java – Πλήρες Μάθημα OCR
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη Java θα κάνει τη βαριά δουλειά; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να εξάγουν δεδομένα από σαρωμένα τιμολόγια ή αποδείξεις.  
@@ -234,8 +230,3 @@ for (OcrWord word : ocrResult.getWords()) {
 Τι ακολουθεί; Δοκιμάστε να επεκτείνετε τη λύση:
 
 - Parse the recognized text into structured fields (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

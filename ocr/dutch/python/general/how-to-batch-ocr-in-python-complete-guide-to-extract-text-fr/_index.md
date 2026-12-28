@@ -29,10 +29,6 @@ title: Hoe batch-OCR in Python uit te voeren – Complete gids voor het extraher
 url: /nl/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch OCR in Python – Complete gids om tekst uit afbeeldingen te extraheren
 
 Als je je afvraagt **hoe batch OCR in Python** werkt, ben je op de juiste plek. Deze tutorial laat je een snelle manier zien om **tekst uit afbeeldingen te extraheren** en **gescande pagina's naar tekst te converteren** met één OCR‑engine‑instantie. Niet langer één bestand na het andere kopiëren‑plakken—laat de code het zware werk doen.
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hoe tekst extraheren uit ZIP‑archieven met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

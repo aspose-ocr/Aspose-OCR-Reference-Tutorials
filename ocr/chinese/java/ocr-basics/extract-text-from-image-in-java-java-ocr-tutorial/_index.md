@@ -19,10 +19,6 @@ title: 在 Java 中从图像提取文本 – Java OCR 教程
 url: /zh/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从图像提取文本 – 完整 OCR 指南
 
 是否曾需要**从图像中提取文本**却不知从何入手？你并不孤单——开发者在将扫描的标志、收据或手写笔记转换为可搜索字符串时经常碰壁。
@@ -222,8 +218,3 @@ public class KannadaOcrExample {
 我们完整演示了一个 Java 示例，**从图像中提取文本**，展示了如何**加载图像用于 OCR**、配置语言设置，以及**在 Java 中使用 OCR** 获取可读字符串。该代码片段自包含、错误处理得当，且可轻松嵌入任何 Java 项目。  
 
 快去试一试，调整语言代码，马上把扫描文档转化为可搜索的数据，轻松无压力。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

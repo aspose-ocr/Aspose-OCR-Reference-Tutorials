@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüyü Metne Dönüştür – Adım Adım C# Rehber
 url: /tr/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüyü Metne Dönüştürme – Adım Adım C# Rehberi
 
 Hiç **görüntüyü metne dönüştürmek** istediğinizde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, resim Kiril alfabesi gibi Latin dışı karakterler içerdiğinde takılıp kalıyor. Bu öğreticide, bir dil modülünü nasıl kaydedeceğinizi, OCR için bir görüntüyü nasıl yükleyeceğinizi ve sonunda Aspose OCR for .NET kullanarak görüntüden metni nasıl çıkaracağınızı gösteren tam, çalıştırılabilir bir çözümü adım adım inceleyeceğiz.
@@ -242,8 +238,3 @@ Bir sonraki adıma hazır mısınız? Çok sayfalı PDF dönüşümüyle denemel
 ![görüntüyü metne dönüştürme örneği](image-placeholder.png "görüntüyü metne dönüştür")
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın, birlikte çözüm bulalım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

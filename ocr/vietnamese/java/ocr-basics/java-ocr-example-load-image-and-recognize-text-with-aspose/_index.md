@@ -42,10 +42,6 @@ title: Ví dụ OCR Java – Tải ảnh và Nhận dạng văn bản với Aspo
 url: /vi/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Java OCR – Tải ảnh và Nhận dạng Văn bản với Aspose
 
 Bạn có bao giờ tự hỏi cách **java ocr example** nhanh chóng để lấy văn bản từ một bức ảnh không? Bạn không phải là người duy nhất—các nhà phát triển luôn cần chuyển các biên lai đã quét, thẻ ID, hoặc thậm chí ảnh chụp màn hình thành các chuỗi có thể chỉnh sửa. Tin tốt? Với Aspose.OCR cho Java, bạn có thể tải ảnh, chạy OCR và nhận được văn bản sạch chỉ trong vài dòng.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Nhận dạng văn bản trong ảnh với Aspose OCR – Hướng dẫn Java OCR đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Trích xuất Văn bản từ Ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Chuyển Đổi Ảnh thành Văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

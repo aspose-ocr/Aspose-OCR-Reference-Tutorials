@@ -43,10 +43,6 @@ title: Cara Melakukan OCR Batch di Python – Panduan Lengkap Langkah demi Langk
 url: /id/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di Python – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** pada tumpukan halaman yang dipindai tanpa menulis loop yang memblokir UI Anda? Anda tidak sendirian. Memproses puluhan file PNG satu‑per‑satu bisa terasa seperti menunggu cat mengering, terutama ketika setiap gambar memerlukan satu atau dua detik untuk didekode.  
@@ -297,8 +293,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

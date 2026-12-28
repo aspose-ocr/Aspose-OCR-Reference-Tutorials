@@ -23,10 +23,6 @@ title: ROI-polygon maken – Stapsgewijze handleiding voor OCR op geselecteerd g
 url: /nl/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ROI-polygon maken – Volledige tutorial voor OCR op geselecteerd gebied
 
 Heb je ooit **create ROI polygon** moeten **maken** zodat je OCR kunt uitvoeren op alleen het deel van een afbeelding dat relevant is? Misschien scan je bonnen en zijn alleen de totalen belangrijk, of heb je een formulier waarbij alleen het handtekeningveld gelezen moet worden. In die gevallen bespaart **ocr on selected area** tijd en verhoogt het de nauwkeurigheid.  
@@ -214,8 +210,3 @@ We hebben zojuist **create ROI polygon**‑objecten gemaakt, ze geregistreerd bi
 Probeer het met je eigen afbeeldingen—pas de coördinaten aan, voeg meer polygonen toe, of koppel de output aan een database. De mogelijkheden zijn eindeloos zodra je regio‑gebaseerde OCR onder de knie hebt.  
 
 Heb je vragen of wil je een cool gebruiksvoorbeeld delen? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

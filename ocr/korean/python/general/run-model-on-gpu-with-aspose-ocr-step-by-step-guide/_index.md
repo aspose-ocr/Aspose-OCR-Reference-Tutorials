@@ -23,10 +23,6 @@ title: Aspose OCR으로 GPU에서 모델 실행 – 단계별 가이드
 url: /ko/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU에서 Aspose OCR로 모델 실행 – 전체 튜토리얼
 
 대규모 언어 모델을 가속화하면서도 저수준 CUDA 코드를 직접 다루고 싶지 않으셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 대형 모델을 빠르게 실행하고 싶지만 고수준 라이브러리의 간편함을 유지하려 할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose OCR은 Hugging Face에서 모델을 바로 가져오고, 양자화하며, 처음 몇 레이어를 GPU에 올릴 수 있는 사용하기 쉬운 AI 엔진을 제공하므로 몇 줄의 Python 코드만으로도 가능합니다.
@@ -157,8 +153,3 @@ print(result.text)
 ---
 
 *행복한 코딩 되세요! 이 튜토리얼이 GPU에서 모델을 실행하는 데 도움이 되었다면 댓글로 알려주시거나 직접 적용한 팁을 공유해주세요. 함께 실험할수록 커뮤니티가 더 빠르게 성장합니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

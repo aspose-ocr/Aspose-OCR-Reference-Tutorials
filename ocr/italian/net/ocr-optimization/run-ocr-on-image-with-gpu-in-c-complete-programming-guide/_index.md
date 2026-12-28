@@ -25,10 +25,6 @@ title: Esegui OCR su immagine con GPU in C# – Guida completa alla programmazio
 url: /it/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine con GPU in C# – Guida Completa di Programmazione
 
 Hai mai avuto bisogno di **run OCR on image** ma hai trovato la versione CPU dolorosamente lenta? Non sei solo. In molte app reali—pensa a scanner di fatture o archivi di documenti su larga scala—il collo di bottiglia è il motore OCR stesso.  
@@ -277,8 +273,3 @@ class GpuExample
 ## Conclusione
 
 Ora hai una **complete, end‑to‑end solution** per **run OCR on image**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

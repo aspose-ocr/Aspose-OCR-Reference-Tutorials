@@ -32,10 +32,6 @@ title: जावा में संसाधन पथ कैसे प्र�
 url: /hi/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में रिसोर्सेज पाथ कैसे प्राप्त करें और डाउनलोड फ़ोल्डर सेट करें
 
 यदि आपको फ़ाइलें डाउनलोड करने वाले प्रोजेक्ट के लिए **get resources path java** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान दिखाता है। आप सीखेंगे कि डाउनलोड फ़ोल्डर कैसे कॉन्फ़िगर करें और डाउनलोड की गई फ़ाइलों का स्थान कैसे संग्रहीत करें बिना किसी अधूरे काम के।
@@ -181,8 +177,3 @@ public class Downloader {
 - [जावा में Aspose OCR लाइसेंस कैसे सेट करें और सत्यापित करें](/ocr/english/java/ocr-basics/set-license/)
 - [जावा में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ना – पूर्ण गाइड](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [जावा में OCR सक्षम करना – चरण‑दर‑चरण गाइड](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

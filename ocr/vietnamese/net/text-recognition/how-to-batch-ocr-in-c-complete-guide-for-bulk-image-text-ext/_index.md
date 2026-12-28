@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt trong C# – Hướng dẫn toàn di
 url: /vi/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR Hàng Loạt – Hướng Dẫn C# Đầy Đủ Tính Năng
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** cho một thư mục ảnh mà không cần viết một routine riêng cho từng file chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như xử lý hoá đơn, lưu trữ sách đã quét, hoặc số hoá hàng loạt biên lai—các nhà phát triển cần một cách nhanh chóng, đáng tin cậy để trích xuất văn bản từ hàng chục hoặc thậm chí hàng nghìn hình ảnh.
@@ -309,8 +305,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Kết Luận
 
 Bạn đã có **một giải pháp hoàn chỉnh, sẵn sàng cho production để thực hiện OCR hàng loạt** bằng C#. Hướng dẫn đã bao quát mọi thứ từ cài đặt Aspose.OCR, khởi tạo engine, xử lý toàn bộ thư mục, và xuất bản tóm tắt CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

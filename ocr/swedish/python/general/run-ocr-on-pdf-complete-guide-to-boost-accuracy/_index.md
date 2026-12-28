@@ -44,10 +44,6 @@ title: Kör OCR på PDF – Komplett guide för att öka noggrannheten
 url: /sv/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kör OCR på PDF – Komplett guide för att öka noggrannheten
 
 Har du någonsin undrat hur du **kör OCR på PDF**‑filer utan att spendera en förmögenhet på kommersiella SDK:er? Du är inte ensam. Oavsett om du digitaliserar fakturor, extraherar data från skannade rapporter eller bara är nyfiken på AI‑förbättrad textutvinning, är förmågan att **kör OCR på PDF** effektivt en nödvändig färdighet för alla moderna utvecklare.
@@ -257,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

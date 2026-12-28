@@ -21,10 +21,6 @@ title: 如何在 C# 中批量进行 OCR – 完整编程指南
 url: /zh/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR – 完整编程指南
 
 是否曾想过 **如何批量 OCR** 大量扫描的发票，而不必为每个文件编写单独的脚本？你并非唯一遇到此问题的人。在许多真实项目中，痛点并非 OCR 的准确性本身，而是需要转换为可搜索文本的图像（通常是 TIFF）的庞大数量。
@@ -291,8 +287,3 @@ dotnet run
 - 为损坏的 TIFF 或权限问题添加 **错误处理**。
 
 祝你玩得开心，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

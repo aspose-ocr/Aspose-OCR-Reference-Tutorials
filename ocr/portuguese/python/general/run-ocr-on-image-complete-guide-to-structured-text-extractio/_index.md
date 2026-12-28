@@ -23,10 +23,6 @@ title: Execute OCR em imagem – Guia completo para extração de texto estrutur
 url: /pt/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Executar OCR em imagem – Guia Completo para Extração de Texto Estruturado
 
 Já precisou **executar OCR em imagem** mas não sabia como manter as posições exatas de cada palavra? Você não está sozinho. Em muitos projetos—digitalização de recibos, digitalização de formulários ou teste de UI—você precisa não apenas do texto bruto, mas também das caixas delimitadoras que indicam onde cada linha está na imagem.  
@@ -247,8 +243,3 @@ Agora você tem uma solução sólida e autônoma para **executar OCR em imagem*
 Qual o próximo passo? Experimente trocar o motor `aocr` por outra biblioteca (Tesseract, EasyOCR) e veja como as saídas estruturadas diferem. Experimente estratégias diferentes de pós‑processamento, como correção ortográfica ou filtros regex personalizados, para aumentar a precisão no seu domínio. E se estiver construindo um pipeline maior, considere armazenar os pares `(text, bounds)` em um banco de dados para análises futuras.
 
 Feliz codificação, e que seus projetos de OCR sejam sempre precisos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

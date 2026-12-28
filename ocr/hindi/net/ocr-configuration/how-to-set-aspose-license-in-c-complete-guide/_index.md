@@ -62,10 +62,6 @@ title: C# में Aspose लाइसेंस कैसे सेट कर�
 url: /hi/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose लाइसेंस कैसे सेट करें – चरण-दर-चरण मार्गदर्शिका
 
 यदि आपको **set Aspose license in C#** करना है और अपने executable के बगल में एक अलग `.lic` फ़ाइल नहीं छोड़नी है, तो आप सही जगह पर हैं। लाइसेंस को अपनी assembly में एम्बेड करने से डिप्लॉयमेंट साफ़ रहता है, लाइसेंस को आकस्मिक नुकसान से बचाता है, और यह सुनिश्चित करता है कि OCR इंजन हर बार पूरी‑लाइसेंस्ड मोड में चले। इस ट्यूटोरियल में आप सीखेंगे कि लाइसेंस फ़ाइल को कैसे एम्बेड करें, manifest resource stream को कैसे प्राप्त करें, और `OcrEngine` पर लाइसेंस कैसे लागू करें – सभी शुद्ध C# में।
@@ -291,9 +287,3 @@ License active: True
 - [नेट में एम्बेडेड रिसोर्स पढ़ें – Aspose L सेट करने के लिए पूर्ण गाइड](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Aspose OCR में लाइसेंस लागू करने की चरण-दर-चरण C गाइड](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [C में Aspose OCR इंजन के साथ बैच OCR कैसे करें](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

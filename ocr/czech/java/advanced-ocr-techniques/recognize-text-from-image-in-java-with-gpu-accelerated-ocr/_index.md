@@ -50,10 +50,6 @@ title: Rozpoznání textu z obrázku v Javě s GPU‑akcelerovaným OCR
 url: /cs/java/advanced-ocr-techniques/recognize-text-from-image-in-java-with-gpu-accelerated-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku v Javě s GPU‑akcelerovaným OCR
 
 Už jste se někdy zamýšleli, jak **rozpoznat text z obrázku** souborů, aniž byste museli psát tisíc řádků kódu? Nejste jediní—vývojáři se neustále ptají, *„jak efektivně rozpoznat text* na obrázku?“ Dobrou zprávou je, že Aspose OCR vám poskytuje připravený engine, který dokáže využít i vaši GPU, a promění pomalou práci na CPU na bleskově rychlou operaci.  
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [rozpoznat text z obrázku s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

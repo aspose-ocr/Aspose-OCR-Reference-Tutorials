@@ -22,10 +22,6 @@ title: Aspose OCR을 사용하여 이미지에서 텍스트로 변환 – C# 가
 url: /ko/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 텍스트 변환 – C# 가이드
 
 Want to **convert image to text** in a C# application? Converting an image to text is a common task, especially when you need to **extract text from picture** files that contain non‑Latin scripts. In this tutorial we’ll walk through a complete, ready‑to‑run example that shows **how to extract Arabic text**, how to **load image for OCR**, and the exact steps you need to **recognize Arabic** characters using the Aspose.OCR library.
@@ -310,8 +306,3 @@ Armed with this knowledge, you can now integrate OCR into any .NET project—whe
 Got questions about edge cases or performance tuning? Drop a comment or fire away in the discussion thread. Happy coding, and may your images always yield clean, searchable text!
 
 엣지 케이스나 성능 튜닝에 대한 질문이 있나요? 댓글을 남기거나 토론 스레드에 자유롭게 질문해 주세요. 즐거운 코딩 되시길 바라며, 여러분의 이미지가 항상 깨끗하고 검색 가능한 텍스트를 제공하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

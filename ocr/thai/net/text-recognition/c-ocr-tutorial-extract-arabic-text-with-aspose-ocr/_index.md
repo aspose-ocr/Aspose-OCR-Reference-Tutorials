@@ -23,10 +23,6 @@ title: บทเรียน OCR ด้วย C# – ดึงข้อควา
 url: /th/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – ดึงข้อความอาหรับด้วย Aspose OCR
 
 เคยต้องการ **c# ocr tutorial** ที่จริงจังในการดึงสัญลักษณ์อาหรับจากภาพโดยไม่ต้องบีบผมไหม? คุณไม่ได้เป็นคนเดียว. ในหลายโครงการอุปสรรคที่ใหญ่ที่สุดไม่ได้อยู่ที่ไลบรารี—แต่คือการทำให้ภาพสะอาดพอที่เอนจินจะอ่านสคริปต์จากขวาไปซ้าย. คู่มือนี้จะให้โซลูชันพร้อมใช้งาน อธิบายว่าทำไมแต่ละการตั้งค่าถึงสำคัญ และแสดงวิธี **extract arabic text** อย่างเชื่อถือได้.
@@ -218,8 +214,3 @@ class ArabicDemo
 ลองทดลองได้ตามสบาย: ลองระดับ denoise ต่างๆ, ป้อนสแกนความละเอียดสูง, หรือรวมกับ API แปลภาษา. แพทเทิร์นหลัก—initialize, preprocess, recognize, display—ยังคงเหมือนเดิม ไม่ว่าภาษาหรือแหล่งที่มาจะเป็นอะไร.  
 
 มีคำถามเกี่ยวกับการจัดการเอกสารหลายสคริปต์, หรืออยากได้คำแนะนำเรื่องไลเซนส์? แสดงความคิดเห็นด้านล่าง, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

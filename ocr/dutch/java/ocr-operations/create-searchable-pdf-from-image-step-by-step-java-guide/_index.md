@@ -25,10 +25,6 @@ title: Maak een doorzoekbare PDF van een afbeelding – Stapsgewijze Java‑gids
 url: /nl/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van afbeelding – Complete Java Tutorial
 
 Heb je ooit **doorzoekbare PDF** moeten maken van een gescande foto, maar wist je niet welke bibliotheek je moet kiezen? Je bent niet de enige. In veel projecten—denk aan automatisering van onkostendeclaraties of digitale archivering—maakt de mogelijkheid om een gewone afbeelding om te zetten in een PDF die je daadwerkelijk kunt doorzoeken een enorm verschil.
@@ -193,8 +189,3 @@ Klaar voor de volgende stap? Probeer batch‑processing van een map met gescande
 Als je ergens vastloopt of ideeën hebt voor verbeteringen, laat dan een reactie achter. Happy coding!  
 
 ![Diagram dat de stroom toont: afbeelding → OCR-engine → doorzoekbare PDF](image-placeholder.png "doorzoekbare pdf stroomdiagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

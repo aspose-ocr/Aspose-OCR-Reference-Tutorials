@@ -22,10 +22,6 @@ title: 将图像转换为文本：使用 Aspose OCR（Python）从图像提取�
 url: /zh/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像转换为文本 – 完整 Python 指南
 
 是否曾需要 **将图像转换为文本**，却不确定该使用哪个库？你并不孤单。许多开发者在从图像文件（尤其是 PNG 或扫描文档）中提取文本时都会遇到困难。好消息是，Aspose OCR 让整个过程变得轻而易举。
@@ -239,8 +235,3 @@ engine.language = ocr.Language.French | ocr.Language.English
 准备好下一步了吗？尝试将一整文件夹的扫描收据喂入脚本，或将 OCR 输出写入可搜索的 SQLite 数据库。可能性无限，而 Aspose OCR 为你提供了可靠的底层引擎。
 
 如果遇到任何问题，欢迎在下方留言或查阅 Aspose OCR 文档获取高级配置选项。祝编码愉快，享受将图片转化为可搜索文本的乐趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

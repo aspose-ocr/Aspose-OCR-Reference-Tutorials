@@ -21,10 +21,6 @@ title: 画像からテキストを認識する – ステップバイステッ�
 url: /ja/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識する – 完全な Python OCR チュートリアル
 
 画像から **テキストを認識** したいけれど、どこから始めればいいか分からないことはありませんか？スキャンしたフォームやレシート、スクリーンショットがあり、特定のボックス内の文字だけが欲しいときに便利です。数行の Python で画像を OCR 用に読み込み、単一領域にフォーカスし、必要なテキストを取得できます—手動でコピーする必要はありません。
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - 大規模・高信頼性が必要な場合は、Google Vision や Azure Computer Vision といったクラウド OCR サービスに切り替える。
 
 座標を自分のフォームに合わせて調整し、オートメーションの効果を体感してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

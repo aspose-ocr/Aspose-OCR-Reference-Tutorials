@@ -23,10 +23,6 @@ title: إجراء التعرف الضوئي على الحروف في الصور�
 url: /ar/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على الصورة – تحسين الدقة باستخدام Aspose OCR
 
 هل احتجت يومًا إلى **تنفيذ OCR على الصورة** لكنك حصلت على مخرجات مشوشة؟ لست وحدك. في العديد من المشاريع الواقعية، يمكن أن يتسبب مسح ضوضائي أو مائل في إرباك حتى أفضل محركات OCR، لتظهر لك نصوصًا تبدو كأنها مكتوبة بواسطة قطة تمشي على لوحة المفاتيح.
@@ -238,8 +234,3 @@ class Program
 لا تتردد في تجربة قيم الفلاتر، تجربة صيغ صور مختلفة، أو دمج هذا الكود في خدمة معالجة مستندات أكبر. السماء هي الحد عندما يصبح خط أنابيب OCR ثابتًا.
 
 هل لديك أسئلة أو حالة استخدام مميزة؟ اترك تعليقًا أسفل المقال، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

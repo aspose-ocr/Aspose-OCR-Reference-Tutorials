@@ -23,10 +23,6 @@ title: Πώς να Ελέγξετε τη Διαθεσιμότητα του Μο�
 url: /el/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ελέγξετε τη Διαθεσιμότητα του Μοντέλου OCR σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ελέγξετε OCR** τη διαθεσιμότητα του μοντέλου πριν εκτελέσετε μια σάρωση; Ίσως δημιουργείτε μια πολυγλωσσική εφαρμογή και δεν θέλετε ο χρήστης να περιμένει για μια τεράστια λήψη κατά την εκτέλεση. Τα καλά νέα είναι ότι το Aspose.OCR κάνει πανεύκολο να ελέγξετε την τοπική προσωρινή μνήμη και, αν χρειαστεί, να ενεργοποιήσετε μια λήψη αυτόματα.  
@@ -204,8 +200,3 @@ Downloading Hindi OCR model…
 ---
 
 *Καλό προγραμματισμό! Αν κάτι φαίνεται ασαφές, αφήστε ένα σχόλιο παρακάτω και θα το λύσουμε μαζί.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ title: C#でPNGからテキストを認識する – 完全OCR＆スペルチェ
 url: /ja/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNGからテキストを認識 – 完全なC# OCR とスペルチェックチュートリアル
 
 PNG ファイルから **テキストを認識** したいことはありませんか？どのライブラリを選べばよいか分からずに悩んだことがある開発者は多いです。朗報です！Aspose OCR を使えば、C# で画像ファイルを読み込み、テキストを抽出し、さらに組み込みのスペルチェッカーまで数行のコードで実行できます。
@@ -227,8 +223,3 @@ class SpellCheckDemo
 本記事では、C# で **PNGからテキストを認識** し、**画像ファイルを正しくロード** し、**画像からテキストを抽出** したうえでスペルエラーを検出する一連の流れを実装しました。コードは自己完結型で、解説は「やり方」と「理由」の両方をカバーしています。これで OCR を活用した機能を自信を持って実装できるはずです。
 
 ぜひ試してみて、前処理オプションを調整しながら抽出テキストの品質を確認してください。疑問や問題があればコメントで教えてくださいね。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

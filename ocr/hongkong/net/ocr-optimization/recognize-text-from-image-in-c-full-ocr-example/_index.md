@@ -47,10 +47,6 @@ title: 在 C# 中從圖片辨識文字 – 完整 OCR 範例
 url: /zh-hant/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像辨識文字（C#）– 完整 OCR 範例
 
 有沒有想過如何在 C# 應用程式中 **從圖像辨識文字**，而不必因模糊的掃描而抓狂？你並不孤單。無論是數位化收據、從表單提取資料，或只是玩 AI 驅動的圖像技巧，取得乾淨的 OCR 結果關鍵在於適當的前處理——例如自動校正圖像傾斜與降噪。
@@ -261,8 +257,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [如何使用 AspOCR：為 .NET 前處理圖像 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [如何使用 Aspose.OCR for .NET 提取圖像文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

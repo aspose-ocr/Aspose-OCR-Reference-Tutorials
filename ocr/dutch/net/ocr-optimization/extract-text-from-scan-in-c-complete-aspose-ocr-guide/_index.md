@@ -20,10 +20,6 @@ title: Tekst extraheren uit scan in C# – Complete Aspose OCR-gids
 url: /nl/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit scan – Complete Aspose OCR-gids
 
 Heb je ooit **tekst uit scan** bestanden moeten extraheren, maar kreeg je steeds onsamenhangende output? Je bent niet de enige. In veel real‑world projecten—denk aan factuurdigitalisering of archivering van oude documenten—is het verkrijgen van schone tekst uit een gescande afbeelding de eerste hindernis. Het goede nieuws? Met een paar regels C# en Aspose OCR kun je een ruisende JPEG omzetten in leesbare tekens, en een beetje voorbewerking maakt het verschil tussen “meh” en “wow”.
@@ -190,8 +186,3 @@ Met deze bouwstenen kun je nu OCR integreren in factuurverwerkers, documentarchi
 - Combineer OCR‑output met Natural Language Processing om automatisch belangrijke velden te extraheren.
 
 Voel je vrij om een commentaar achter te laten als je ergens vastloopt of een slimme tweak ontdekt. Veel programmeerplezier, en moge je scans altijd kristalhelder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

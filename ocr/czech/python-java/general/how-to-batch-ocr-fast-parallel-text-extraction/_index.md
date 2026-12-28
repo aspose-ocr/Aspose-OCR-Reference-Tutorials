@@ -22,10 +22,6 @@ title: 'Jak provádět dávkové OCR: rychlé paralelní získávání textu'
 url: /cs/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak provádět hromadný OCR: rychlé paralelní získávání textu
 
 Už jste se někdy zamýšleli **jak provádět hromadný OCR**, když máte kolem sebe desítky naskenovaných stránek, snímků obrazovky a PDF? Nejste v tom sami — většina vývojářů narazí na stejný problém: zpracování každého souboru po jednom se stává bolestivým úzkým místem.  
@@ -241,8 +237,3 @@ Odtud můžete:
 * Nahradit vestavěný thread pool `asyncio`, pokud vaše OCR knihovna nabízí asynchronní API.  
 
 Experimentujte dál — vyzkoušejte Tesseract, Azure Cognitive Services nebo Google Vision a uvidíte, že stejný vzor funguje všude. Šťastné OCR‑ování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

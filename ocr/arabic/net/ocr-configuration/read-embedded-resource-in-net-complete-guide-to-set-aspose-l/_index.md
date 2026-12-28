@@ -23,10 +23,6 @@ title: قراءة المورد المدمج في .NET – دليل كامل لت
 url: /ar/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة المورد المدمج – دليل كامل لتعيين ترخيص Aspose
 
 هل احتجت يومًا إلى **قراءة المورد المدمج** أثناء وقت التشغيل وتساءلت كيف تحصل على ترخيص مكتبة Aspose OCR الخاصة بك دون كتابة المسارات بشكل ثابت؟ لست وحدك. في العديد من التطبيقات المؤسسية ملف الترخيص يعيش داخل التجميع بحيث لا تحتاج إلى شحن ملفات إضافية أو القلق بشأن الأذونات المفقودة. يوضح لك هذا الدرس بالضبط كيفية قراءة مورد مدمج وتعيين ترخيص Aspose باستخدام طريقة .NET `GetManifestResourceStream`.
@@ -227,8 +223,3 @@ string json = await reader.ReadToEndAsync();
 لا تتردد في التجربة—ربما ستضمّن تراخيص متعددة لوحدات مختلفة، أو تتحول إلى اسم مورد يُحدد عبر التكوين. لا حدود للإبداع.
 
 *برمجة سعيدة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو تفقد منتديات Aspose للمزيد من الأمثلة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

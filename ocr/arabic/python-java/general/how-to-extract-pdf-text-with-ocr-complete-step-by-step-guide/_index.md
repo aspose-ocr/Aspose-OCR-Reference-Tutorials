@@ -22,10 +22,6 @@ title: كيفية استخراج نص PDF باستخدام OCR – دليل خط
 url: /ar/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج نص PDF باستخدام OCR – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يومًا **كيف تستخرج PDF** التي هي في الواقع مجرد صور ممسوحة ضوئيًا؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى محتوى قابل للبحث لكن لديهم فقط ملفات PDF تحتوي على صور. الخبر السار؟ بضع أسطر من الشيفرة ومكتبة OCR قوية يمكنها تحويل تلك ملفات PDF المصورة إلى نص عادي في لحظة.  
@@ -218,8 +214,3 @@ python extract_pdf_ocr.py
 ![how to extract pdf example](images/ocr_flowchart.png){alt="مخطط سير عمل استخراج PDF"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

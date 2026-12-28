@@ -38,10 +38,6 @@ title: 'Afbeelding naar PDF OCR met Aspose OCR in C#: stapsgewijze handleiding'
 url: /nl/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar PDF OCR met Aspose OCR in C#: stap‑voor‑stap gids
 
 Als je **image to PDF OCR** nodig hebt in een .NET‑applicatie, laat deze gids je precies zien hoe je een afbeelding laadt voor OCR, deze voorbewerkt en de herkende tekst exporteert als een doorzoekbare PDF. Je ziet een volledig *Aspose OCR C# voorbeeld* dat Cyrillische tekst uit een afbeelding haalt en het resultaat opslaat als een PDF‑bestand.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe OCR uit te voeren in C# – Tekst extraheren uit afbeelding met Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [Hoe tekst uit afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

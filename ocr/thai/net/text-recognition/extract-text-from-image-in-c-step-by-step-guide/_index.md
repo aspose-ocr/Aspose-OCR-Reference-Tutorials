@@ -22,10 +22,6 @@ title: ดึงข้อความจากรูปภาพใน C# – �
 url: /th/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยต้องการ **extract text from image** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใด? คุณไม่ได้อยู่คนเดียว—นักพัฒนามักถามว่า “จะทำอย่างไรให้แปลง JPG เป็นข้อความโดยไม่ส่งข้อมูลไปยังคลาวด์?” ข่าวดีคือ Aspose OCR ให้โซลูชันแบบออฟไลน์เต็มรูปแบบที่ทำงานภายในแอป .NET ของคุณ
@@ -226,8 +222,3 @@ class Program
         try
         {
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

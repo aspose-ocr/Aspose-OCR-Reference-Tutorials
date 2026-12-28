@@ -44,10 +44,6 @@ title: معالجة OCR المتوازية في جافا – دليل كامل
 url: /ar/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة OCR المتوازية في جافا – دليل شامل
 
 هل احتجت يومًا إلى **معالجة OCR المتوازية** لكنك لم تكن متأكدًا من كيفية توسيعها لملفات TIFF متعددة الصفحات الضخمة؟ لست وحدك — المطورون يواجهون باستمرار مسحًا بطيئًا أحادي الخيط عندما تصل المستندات إلى مئات الصفحات.  
@@ -222,8 +218,3 @@ Page 2: Another line appears here.
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [استخراج نصوص الصور – أساسيات OCR مع Aspose.OCR لجافا](/ocr/english/java/ocr-basics/)
 - [تحويل الصورة إلى نص في جافا باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

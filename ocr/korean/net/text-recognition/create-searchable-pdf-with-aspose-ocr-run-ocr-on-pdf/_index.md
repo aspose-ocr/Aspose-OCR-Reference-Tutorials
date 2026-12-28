@@ -50,10 +50,6 @@ title: Aspose OCR을 사용하여 검색 가능한 PDF 만들기 – PDF에 OCR 
 url: /ko/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용하여 검색 가능한 PDF 만들기 – PDF에서 OCR 실행
 
 스캔한 문서 여러 장에서 **create searchable PDF** 파일을 만들어야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 사무 환경에서 완전히 검색 가능한 아카이브와 여러분 사이에 놓인 유일한 장벽은 PDF 페이지에 OCR을 실행하는 몇 줄의 코드일 뿐입니다.  
@@ -290,8 +286,3 @@ Searchable PDF created at: C:\Docs\handbook_searchable.pdf
 - [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법 (스페인어)](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법 (아랍어)](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 圖像轉文字 C# – Aspose OCR（已停用下載）
 url: /zh-hant/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – 完整 Aspose OCR 指南
 
 有沒有試過使用 **image to text c#** 將掃描圖片轉換成可編輯文字，卻在程式庫嘗試即時下載語言包時卡住？你並不是唯一遇到這種情況的人。在許多生產環境中，你會希望保持離線——避免意外的網路呼叫與隱藏的延遲。因此本指南會精確說明如何 **load image OCR**、關閉 **disable automatic download** 功能，最後使用 Aspose OCR **extract Cyrillic text**。
@@ -235,8 +231,3 @@ OCR 的準確度會因影像品質不佳而下降。請在將影像交給 OCR �
 - [使用 Aspose.OCR 進行語言選擇的影像文字擷取 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 進行多語言影像文字辨識](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [從影像擷取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

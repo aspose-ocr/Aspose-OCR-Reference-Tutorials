@@ -26,10 +26,6 @@ title: C# में OCR का उपयोग कैसे करें – Asp
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग कैसे करें – Aspose OCR के साथ PNG छवियों को बैच प्रोसेस करें
 
 क्या आपने कभी सोचा है **how to use OCR** को कई PNG फ़ाइलों से टेक्स्ट निकालने के लिए, बिना प्रत्येक के लिए अलग रूटीन लिखे? आप अकेले नहीं हैं। कई डेवलपर्स को बड़े पैमाने पर **extract text PNG** एसेट्स निकालने में दिक्कत होती है, खासकर जब छवियां एक फ़ोल्डर में होती हैं और आपको प्रत्येक फ़ाइल के लिए OCR इंजन चलाना पड़ता है।  
@@ -219,8 +215,3 @@ class Program
 अगले कदम के लिए तैयार हैं? कंसोल आउटपुट को CSV रिपोर्ट में बदलें, GPU एक्सेलेरेशन के साथ प्रयोग करें, या OCR टेक्स्ट को सर्च इंडेक्स में फीड करें। संभावनाएँ अनंत हैं, और कोर पैटर्न—एक बार इनिशियलाइज़ करें, समानांतर चलाएँ, त्रुटियों को ग्रेसफ़ुली हैंडल करें—किसी भी इमेज‑प्रोसेसिंग पाइपलाइन में आपके काम आएगा।
 
 कोडिंग का आनंद लें, और आपकी OCR जॉब्स तेज़ और त्रुटि‑मुक्त रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

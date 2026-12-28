@@ -22,10 +22,6 @@ title: كيفية إنشاء PDF/A من الصور الممسوحة ضوئياً
 url: /ar/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF/A من الصور الممسوحة ضوئياً في C# – دليل كامل
 
 هل تساءلت يوماً **كيف تنشئ PDF/A** من صورة ممسوحة ضوئياً دون البحث عن أدوات سطر أوامر غامضة؟ لست وحدك. في العديد من مشاريع إدارة المستندات تظهر الحاجة إلى **تحويل الصورة إلى PDF** مع الحفاظ على قابلية البحث في الملف، ومتطلبات الامتثال (PDF/A‑2b) قد تبدو كعقبة غير متوقعة.  
@@ -218,8 +214,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 لا تتردد في تجربة إعدادات اللغة، خيارات ما قبل المعالجة، أو حتى تضمين بيانات تعريف مخصصة. الحد الوحيد هو مواصفات PDF—وخيالك.
 
 هل لديك طريقة مبتكرة تريد مشاركتها؟ اترك تعليقًا، أو راسلني على GitHub. برمجة سعيدة، واستمتع بملفات PDF المؤرشفة حديثًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak vytvořit PDF/A ze skenovaných obrázků v C# – krok za krokem
 url: /cs/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PDF/A ze skenovaných obrázků v C# – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak vytvořit PDF/A** ze skenovaného obrázku, aniž byste museli hledat nejasné nástroje příkazové řádky? Nejste v tom sami. V mnoha projektech správy dokumentů se objevuje potřeba **převést obrázek na PDF**, přičemž soubor má zůstat prohledávatelný, a požadavek na soulad (PDF/A‑2b) může připadat jako nečekaná překážka.  
@@ -218,8 +214,3 @@ Od tady můžete:
 Neváhejte experimentovat s nastavením jazyků, možnostmi předzpracování nebo dokonce vkládáním vlastních metadat. Jediným omezením je specifikace PDF – a vaše představivost.
 
 Máte nějaký tip, který byste chtěli sdílet? Zanechte komentář nebo mě kontaktujte na GitHubu. Šťastné programování a užívejte si své nově archivované PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

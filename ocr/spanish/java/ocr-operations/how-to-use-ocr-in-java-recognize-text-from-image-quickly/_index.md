@@ -22,10 +22,6 @@ title: Cómo usar OCR en Java – Reconoce texto de una imagen rápidamente
 url: /es/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar OCR en Java – Reconocer texto de una imagen rápidamente
 
 ¿Alguna vez te has preguntado **cómo usar OCR** para extraer texto de una foto de un recibo? Tal vez hayas probado algunas herramientas en línea y solo hayas obtenido caracteres confusos o un formato que no puedes procesar. La buena noticia es que con unas pocas líneas de código Java puedes **reconocer texto de una imagen**, **extraer texto de PNG** de recibos e incluso **convertir recibo a JSON** para procesamiento posterior.  
@@ -239,8 +235,3 @@ Hemos cubierto **cómo usar OCR** en Java para **reconocer texto de una imagen**
 A continuación, podrías explorar escenarios más avanzados: enviar el JSON a Apache Kafka para procesamiento en tiempo real, aplicar expresiones regulares para extraer totales de línea, o integrar con un servicio OCR en la nube para escalar. Sea lo que sea, los fundamentos que acabas de aprender seguirán siendo los mismos.
 
 ¿Tienes preguntas o encontraste algún problema al probarlo? Deja un comentario abajo y lo solucionaremos juntos. ¡Feliz codificación y disfruta convirtiendo esas imágenes desordenadas de recibos en datos limpios y buscables!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

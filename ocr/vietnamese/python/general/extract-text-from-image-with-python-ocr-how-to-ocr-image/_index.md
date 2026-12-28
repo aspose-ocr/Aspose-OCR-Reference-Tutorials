@@ -59,10 +59,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python OCR – Cách th�
 url: /vi/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Python OCR – Cách OCR Hình ảnh
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào có thể xử lý các ký tự lạ như “Ł”, “Ž”, hoặc “ß”? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như biên lai đã quét, biển hiệu đa ngôn ngữ, hoặc tài liệu lịch sử—khả năng **nhận dạng ký tự đặc biệt** có thể là sự khác biệt giữa một bộ dữ liệu có thể sử dụng và một bế tắc.
@@ -296,8 +292,3 @@ Hãy thử nghiệm, điều chỉnh cài đặt ngôn ngữ, và xem dữ liệ
 - [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Как предобрабатывать изображения для OCR
 url: /ru/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как предобрабатывать изображения для OCR – Полное руководство на Python
 
 Когда‑нибудь задумывались **как предобрабатывать изображения для OCR**, чтобы текст получался кристально‑чётким? Вы не одиноки. Сканированные документы — особенно шумные немецкие страницы — могут стать кошмаром для любого OCR‑движка. Хорошая новость? Несколько умных шагов предобработки могут превратить размытый, пятнистый скан в чистое, машинно‑читаемое изображение.
@@ -227,8 +223,3 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

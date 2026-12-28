@@ -22,10 +22,6 @@ title: Cara OCR Bahasa Arab di C# – Panduan Lengkap
 url: /id/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Bahasa Arab di C# – Panduan Lengkap
 
 Pernah membutuhkan **cara OCR Bahasa Arab** tetapi terhenti di “dari mana saya mulai?” Anda tidak sendirian. OCR untuk bahasa Arab bisa terasa rumit karena skrip kanan‑ke‑kiri, ligatur, dan set karakter yang kaya. Kabar baiknya? Dengan Aspose OCR Anda dapat mengekstrak teks Arab dari gambar hanya dengan beberapa baris kode C#.
@@ -204,8 +200,3 @@ Kami telah membahas alur kerja lengkap **cara OCR Bahasa Arab** di C#: instal As
 Cobalah dengan gambar Anda sendiri—apakah itu tanda jalan, kwitansi, atau kontrak yang dipindai. Setelah Anda melihat karakter Arab muncul di konsol, Anda akan tahu bahwa Anda telah menguasai komponen penting **OCR bahasa Arab**.
 
 Ada pertanyaan, atau menemukan trik cerdas? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

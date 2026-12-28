@@ -20,10 +20,6 @@ title: Görüntüleri Toplu OCR İşleme – JPEG Dosyalarından Metin Çıkarma
 url: /tr/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görsellerde Toplu OCR Nasıl Yapılır – JPEG Dosyalarından Metin Çıkarma İçin Hızlı Kılavuz
 
 Her dosya için ayrı bir betik yazmadan **how to batch OCR images**'ı merak ettiniz mi? Yalnız değilsiniz. Birçok projede—fatura tarama, arşiv dijitalleştirme veya içerik denetimi—tek seferde onlarca ya da yüzlerce JPEG dosyasından metin çekmemiz gerekir. İyi haber şu ki, bunu sadece birkaç Python satırıyla yapabilirsiniz ve herhangi bir işlem hattına ekleyebileceğiniz yeniden kullanılabilir bir motor elde edersiniz.
@@ -211,8 +207,3 @@ Artık **how to batch OCR images** ve kompakt bir Python betiği kullanarak **ex
 Bir sonraki adıma hazır mısınız? `ocr` kütüphanesini Tesseract ile değiştirmeyi deneyin, farklı görüntü ön‑işleme (eşikleme, yeniden boyutlandırma) yöntemleriyle deney yapın veya çıkarılan metni otomatik sınıflandırma için bir doğal‑dil‑işleme modeline besleyin. Gökyüzü sınırdır ve üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 Kodlamaktan keyif alın, ve OCR toplu işlemlerinizin her zaman hatasız olmasını dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

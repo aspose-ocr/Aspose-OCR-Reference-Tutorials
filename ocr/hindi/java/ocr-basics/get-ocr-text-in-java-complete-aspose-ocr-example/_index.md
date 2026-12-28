@@ -62,10 +62,6 @@ title: Java में OCR का उपयोग कैसे करें – �
 url: /hi/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR का उपयोग कैसे करें – पूर्ण Aspose OCR उदाहरण
 
 यदि आपको स्कैन किए गए दस्तावेज़ से **get OCR text** प्राप्त करना है और जावा प्रोजेक्ट में **how to use OCR** के बारे में सोच रहे हैं, तो आप सही जगह पर आए हैं। चाहे आप इनवॉइस प्रोसेसिंग को स्वचालित कर रहे हों, बहुभाषी रसीदों से डेटा निकाल रहे हों, या हस्तलिखित फॉर्म को खोज योग्य टेक्स्ट में बदल रहे हों, पहला कदम छवि को संपादन योग्य अक्षरों में बदलना है। यह ट्यूटोरियल Aspose OCR for Java के साथ निर्मित एक **java OCR example** को दर्शाता है, जिसमें आपको दिखाया जाएगा कि **load image OCR** कैसे करें, भाषा सेटिंग्स को कॉन्फ़िगर करें, और कुछ ही कोड लाइनों से **extract text scanned image** डेटा निकालें।
@@ -268,10 +264,3 @@ A: हाँ, Aspose OCR for Java प्लेटफ़ॉर्म‑स्व�
 - [छवि को टेक्स्ट में बदलें जावा पूर्ण Aspose OCR उदाहरण](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [Aspose OCR जावा के साथ OCR के लिए छवि लोड करें पूर्ण गाइड](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [Aspose.OCR for Java का उपयोग करके URL से छवि से टेक्स्ट निकालने का तरीका](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

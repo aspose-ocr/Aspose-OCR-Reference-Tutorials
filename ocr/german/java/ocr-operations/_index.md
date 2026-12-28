@@ -10,12 +10,6 @@ url: /de/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Text erkennen mit Aspose.OCR für Java
 
 ## Einführung
@@ -253,10 +247,3 @@ Erfahren Sie, wie Sie mehrere Bilder in Java stapelweise in Text umwandeln und O
 Erstellen Sie ein durchsuchbares PDF mit Aspose OCR. Folgen Sie unserer Schritt‑für‑Schritt‑Anleitung für einfache Umsetzung.
 ### [Wie man Text aus PNG‑Bildern mit Java OCR erkennt](./how-to-recognize-text-png-images-with-java-ocr/)
 Erfahren Sie, wie Sie PNG‑Bilder mit Aspose.OCR für Java in Text umwandeln.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

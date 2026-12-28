@@ -23,10 +23,6 @@ title: Jak uruchomić OCR na obrazach – Przewodnik krok po kroku
 url: /pl/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR – Kompletny tutorial dla dokładnego wyodrębniania tekstu
 
 Zastanawiałeś się kiedyś **jak uruchomić OCR** na zrzucie ekranu pełnym literówek? Nie jesteś sam. W wielu projektach programiści muszą wydobyć czysty, przeszukiwalny tekst ze skanowanych dokumentów, paragonów czy nawet memów, a surowy wynik może być nieuporządkowany. Dobra wiadomość? Kilka linijek Pythona pozwala wczytać obraz, uruchomić silnik OCR i następnie podnieść wyniki dzięki AI‑wzmacnianemu post‑processorowi.  
@@ -201,8 +197,3 @@ Gotowy na kolejne wyzwanie? Spróbuj zintegrować **extract text from image** z 
 Szczęśliwego kodowania! 🚀
 
 ![przykład jak uruchomić OCR](https://example.com/ocr-demo.png "przykład jak uruchomić OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

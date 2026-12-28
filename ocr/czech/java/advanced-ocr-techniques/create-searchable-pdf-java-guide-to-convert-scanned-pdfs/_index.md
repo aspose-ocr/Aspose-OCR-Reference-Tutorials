@@ -74,10 +74,6 @@ title: Vytvořte prohledávatelný PDF – Java průvodce pro převod naskenovan
 url: /cs/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF – Java průvodce převodem naskenovaných PDF
 
 Už jste někdy potřebovali **vytvořit prohledávatelný PDF** z hromady naskenovaných dokumentů? Je to častý problém—vaše PDF vypadají v pořádku, ale nemůžete použít *Ctrl + F* k vyhledání čehokoli. Dobrá zpráva? Několika řádky Java a Aspose OCR můžete proměnit tyto PDF obsahující jen obrázky na plně prohledávatelné soubory, **převést naskenovaný PDF** na text a dokonce výsledek zmenšit **kompresí obrázků PDF**.  
@@ -261,11 +257,3 @@ A: Bezplatná evaluační licence stačí pro testování; pro produkční nasaz
 - [Extrahovat a rozpoznat PDF text pomocí Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [Komprimovat obrázky PDF pomocí Java Full Batch OCR do PDF průvodce](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Vytvořit OCR engine Java rozpoznat text z velkých obrázků](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

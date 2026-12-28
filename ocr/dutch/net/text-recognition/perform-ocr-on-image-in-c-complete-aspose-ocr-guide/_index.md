@@ -25,10 +25,6 @@ title: Voer OCR uit op afbeelding in C# – Complete Aspose OCR-gids
 url: /nl/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image in C# – Complete Aspose OCR Guide
 
 Heb je ooit **perform OCR on image** moeten uitvoeren, maar wist je niet welke bibliotheek je moet kiezen voor een C#‑project? Je bent niet de enige. In veel real‑world apps—denk aan kassabonnen‑scanners, meertalige bordleessoftware of archiefdigitalisering—maakt het snel **extract text from image** een enorm verschil.  
@@ -197,8 +193,3 @@ We hebben zojuist laten zien hoe je **perform OCR on image** gebruikt met Aspose
 Vanaf hier wil je misschien batch‑verwerking verkennen, de OCR‑output integreren met een vertaal‑API, of de resultaten opslaan in een doorzoekbare database. Wat je volgende stap ook is, het kernpatroon blijft hetzelfde: initialiseert de engine, configureert de taal, voert een afbeelding in, en leest de tekst.  
 
 Heb je meer vragen over OCR, meertalige ondersteuning of prestatie‑optimalisatie? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

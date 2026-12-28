@@ -56,10 +56,6 @@ title: Charger le modèle GGUF Python – Configurer le modèle Hugging Face
 url: /fr/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un modèle GGUF avec Python – Configurer le modèle Hugging Face
 
 Vous vous êtes déjà demandé comment **charger un modèle GGUF avec Python** sans vous battre avec des outils CLI obscurs ? Vous n'êtes pas le seul. Dans de nombreux projets, le principal obstacle est de faire fonctionner efficacement un fichier GGUF quantifié sur une machine locale, surtout lorsque vous avez besoin d’une fenêtre de contexte plus grande pour de longs prompts.
@@ -218,8 +214,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cara Memuat Model dari Hugging Face dengan Aspose AI
 url: /id/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Model dari Hugging Face dengan Aspose AI
 
 Pernah bertanya-tanya **bagaimana cara memuat model dari Hugging Face** saat Anda bekerja dengan Aspose AI? Anda bukan satu‑satunya. Dalam banyak proyek, titik gesekan terbesar adalah mendapatkan model remote itu ke GPU lokal Anda tanpa membuat rambut Anda rontok.
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

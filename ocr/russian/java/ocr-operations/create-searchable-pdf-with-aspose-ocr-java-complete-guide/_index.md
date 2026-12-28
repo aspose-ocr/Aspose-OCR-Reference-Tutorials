@@ -56,10 +56,6 @@ title: Создание PDF с возможностью поиска с помо
 url: /ru/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с Aspose OCR Java – Полное руководство
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из отсканированного чека, но вы не знали, с чего начать? Вы не одиноки. Преобразование статичного изображения в PDF, по которому действительно можно искать, — это навык, меняющий правила игры для всех, кто работает с счетами, контрактами или любыми бумажными процессами.
@@ -221,8 +217,3 @@ public class SearchablePdfDemo {
 - [Распознавание текста PDF – операции OCR с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
 - [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

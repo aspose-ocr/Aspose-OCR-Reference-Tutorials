@@ -23,10 +23,6 @@ title: ทำ OCR บนภาพ – คู่มือฉบับสมบู
 url: /th/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on image – Complete Guide to Structured Text Extraction
 
 เคยต้อง **run OCR on image** ไฟล์แต่ไม่แน่ใจว่าจะเก็บตำแหน่งของแต่ละคำได้อย่างแม่นยำหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—เช่นการสแกนใบเสร็จ, การแปลงฟอร์มเป็นดิจิทัล, หรือการทดสอบ UI—คุณต้องการไม่เพียงแต่ข้อความดิบเท่านั้น แต่ยังต้องการ bounding box ที่บอกตำแหน่งของแต่ละบรรทัดบนภาพด้วย  
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 ต่อไปคุณอาจลองสลับ `aocr` engine กับไลบรารีอื่น (Tesseract, EasyOCR) แล้วเปรียบเทียบผลลัพธ์ structured ของพวกมัน ทดลองกลยุทธ์ post‑processing ต่าง ๆ เช่นการตรวจสอบการสะกดหรือ regex เฉพาะโดเมน เพื่อเพิ่มความแม่นยำสำหรับงานของคุณ และหากคุณกำลังสร้าง pipeline ขนาดใหญ่ คิดถึงการเก็บคู่ `(text, bounds)` ลงฐานข้อมูลเพื่อการวิเคราะห์ต่อไป  
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

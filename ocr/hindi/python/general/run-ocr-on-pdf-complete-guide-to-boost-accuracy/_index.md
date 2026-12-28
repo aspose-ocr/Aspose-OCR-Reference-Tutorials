@@ -44,10 +44,6 @@ title: PDF पर OCR चलाएँ – सटीकता बढ़ाने 
 url: /hi/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF पर OCR चलाएँ – सटीकता बढ़ाने के लिए संपूर्ण गाइड
 
 क्या आप कभी सोचते थे कि बिना महंगे कमर्शियल SDKs के **PDF पर OCR चलाना** कैसे संभव है? आप अकेले नहीं हैं। चाहे आप इनवॉइस को डिजिटल बना रहे हों, स्कैन किए गए रिपोर्ट से डेटा निकाल रहे हों, या सिर्फ AI‑सुधारित टेक्स्ट एक्सट्रैक्शन के बारे में जिज्ञासु हों, **PDF पर OCR चलाने** की कुशलता आज के किसी भी डेवलपर के लिए आवश्यक कौशल है।
@@ -257,8 +253,3 @@ LLM तब भी सटीकता बढ़ाएगा जब तक कि 
 - [Aspose.OCR के साथ .NET में PDF OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

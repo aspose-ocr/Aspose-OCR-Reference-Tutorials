@@ -32,10 +32,6 @@ title: OCR auf Bild ausführen und Rechtschreibfehler in C# erkennen
 url: /de/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild ausführen und Rechtschreibfehler in C# erkennen
 
 Haben Sie sich jemals gefragt, wie man **perform OCR on image** Dateien erledigt, ohne sich die Haare zu raufen? Sie sind nicht allein. Ob Sie alte Briefe digitalisieren, Belege scannen oder einen intelligenten Dokumenten‑Workflow aufbauen, sauberen Text aus Bildern zu extrahieren ist die erste Hürde. Die gute Nachricht? Mit Aspose.OCR können Sie in wenigen Minuten eine Lösung erstellen, und das Besondere ist, dass Sie gleichzeitig **detect misspelled words** und **get spelling suggestions** durchführen können.
@@ -235,8 +231,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,12 +46,6 @@ url: /id/net/ocr-optimization/prepare-rectangles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Persegi Panjang – Panduan OCR
 
 ## Pendahuluan
@@ -215,10 +209,3 @@ Anda kini tahu cara **mengekstrak teks dari gambar** dengan menyiapkan persegi p
 - [Cara Menarik Persegi Panjang untuk Paragraf dalam Pengenalan Gambar OCR](/ocr/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Cara Menarik Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

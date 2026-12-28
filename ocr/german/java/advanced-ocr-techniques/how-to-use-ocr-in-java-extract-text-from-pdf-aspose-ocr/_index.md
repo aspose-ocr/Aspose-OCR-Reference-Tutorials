@@ -87,10 +87,6 @@ title: 'Aspose OCR Java Beispiel: Text schnell aus PDF extrahieren'
 url: /de/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Beispiel: Text schnell aus PDF extrahieren
 
 In diesem Tutorial erfahren Sie **wie man ein Aspose OCR Java Beispiel** verwendet, um gescannte PDFs in durchsuchbaren, maschinenlesbaren Text zu verwandeln. Egal, ob Sie eine einzelne mehrseitige Datei oder einen Stapel passwortgeschützter PDFs haben, die untenstehenden Schritte zeigen Ihnen, wie Sie die OCR‑Engine konfigurieren, die parallele Verarbeitung aktivieren und die kombinierte Ausgabe in nur wenigen Zeilen Java‑Code abrufen.
@@ -319,10 +315,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [Wie man OCR in Java Parallelverarbeitung mit Aspose verwendet](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [Erstelle durchsuchbares PDF mit Aspose OCR Java Anleitung](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [Wie man OCR in Java verwendet, um Text aus PDF mit Aspose OCR zu extrahieren](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

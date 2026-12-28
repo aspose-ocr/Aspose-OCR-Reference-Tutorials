@@ -24,10 +24,6 @@ title: Python OCR Tutorial – Εύκολη μαζική επεξεργασία 
 url: /el/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός Python OCR – Εύκολη Επεξεργασία OCR σε Παρτίδες
 
 Κάποτε χρειάστηκε ένας **python ocr tutorial** που πραγματικά να σας επιτρέπει να τρέχετε OCR σε δεκάδες αρχεία PNG χωρίς να τρελαίνεστε; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα πρέπει να **load png image** αρχεία, να τα δίνετε σε μια μηχανή, και μετά να καθαρίζετε τους πόρους AI όταν τελειώσετε.  
@@ -293,8 +289,3 @@ def free_resources():
 Τώρα έχετε έναν **python ocr tutorial** που δείχνει πώς να **load png image** αρχεία, να εκτελείτε **batch OCR processing**, και να διαχειρίζεστε υπεύθυνα **free AI resources**. Το πλήρες, εκτελέσιμο παράδειγμα δείχνει ακριβώς πώς να **recognize text from image** αντικείμενα και να καθαρίζετε μετά, ώστε να το αντιγράψετε‑επικολλήσετε στα δικά σας έργα χωρίς να ψάχνετε για ελλείποντα κομμάτια.
 
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε τα stub `aocr` και `ai` με πραγματικές βιβλιοθήκες όπως `pytesseract` και `torchvision`. Μπορείτε επίσης να επεκτείνετε το script ώστε να εξάγει JSON, να στέλνει αποτελέσματα σε βάση δεδομένων, ή να ενσωματώνεται με cloud storage bucket. Ο ουρανός είναι το όριο—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

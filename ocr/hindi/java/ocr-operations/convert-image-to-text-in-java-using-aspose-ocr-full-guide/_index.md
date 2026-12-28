@@ -30,10 +30,6 @@ title: जावा में Aspose OCR का उपयोग करके इ
 url: /hi/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose OCR का उपयोग करके इमेज को टेक्स्ट में बदलें – पूर्ण गाइड
 
 क्या आपने कभी **इमेज को टेक्स्ट में बदलने** के बारे में सोचा है बिना लो‑लेवल इमेज प्रोसेसिंग ट्रिक्स के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन फ़ाइलों या बड़े TIFF दस्तावेज़ों से टेक्स्ट निकालते समय रुकावट आती है, ख़ासकर जब स्रोत एक स्ट्रीम के रूप में आता है न कि साधारण फ़ाइल पाथ के रूप में।  
@@ -224,7 +220,6 @@ System.out.println("Text saved to " + outputPath);
 
 ![इमेज फ़ाइल → InputStream → OcrEngine → टेक्स्ट आउटपुट – इमेज को टेक्स्ट में बदलने का फ्लो डायग्राम](https://example.com/convert-image-to-text-diagram.png "इमेज को टेक्स्ट में बदलने का फ्लो डायग्राम")
 
-
 ## अब आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -232,8 +227,3 @@ System.out.println("Text saved to " + outputPath);
 - [Aspose.OCR for Java के साथ TIFF से टेक्स्ट निकालना](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में बदलना](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR के साथ भाषा चयन करके इमेज टेक्स्ट OCR करना](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

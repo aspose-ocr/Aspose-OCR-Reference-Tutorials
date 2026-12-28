@@ -49,10 +49,6 @@ title: Notları metne dönüştür – Aspose OCR ile hataları düzelt
 url: /tr/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notları metne dönüştür – Aspose OCR ile hataları düzelt
 
 Eğer **notları metne dönüştürmeniz** gerekiyorsa ve OCR hatalarını elle düzeltmekten sıkıldıysanız, doğru yerdesiniz. El yazısı‑metin akışları genellikle harfleri yanlış yorumlar, karakterleri atlar veya benzer sembolleri değiştirir, bu da size gürültülü bir çıktı verir ve zahmetli temizlik gerektirir. Aspose OCR’ın yerleşik yazım‑denetimi motoru otomatik olarak **temiz metin çıkarır** ve alan‑spesifik sözlükler için **özel bir sözlük** ile genişletilebilir. Bu **Java OCR öğreticisinde** taranmış not görüntüsünü yükleyen, OCR çalıştıran ve cilalı, aranabilir bir metin döndüren tam, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz.
@@ -268,10 +264,3 @@ Artık **notları metne dönüştürmek** için tam, uçtan uca bir çözümün�
 - [Java El Yazısı Notlarda Yazım Denetimi ile Görüntü OCR Nasıl Yapılır](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Aspose OCR Java Öğreticisi ile Görüntü Dilini Algıla](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Java Görüntüden Metin Çıkarma Tam OCR Rehberi Yazım Denetimi ile](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

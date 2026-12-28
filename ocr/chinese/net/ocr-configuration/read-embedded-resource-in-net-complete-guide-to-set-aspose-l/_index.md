@@ -22,10 +22,6 @@ title: .NET 中读取嵌入资源 – 设置 Aspose 许可证的完整指南
 url: /zh/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取嵌入资源 – 设置 Aspose 许可证的完整指南
 
 是否曾经在运行时需要 **读取嵌入资源**，并且想知道如何在不硬编码路径的情况下为 Aspose OCR 库授权？你并不是唯一遇到这种情况的人。在许多企业应用中，许可证文件位于程序集内部，这样就不必额外分发文件或担心权限缺失。本教程将准确演示如何读取嵌入资源并使用 .NET 的 `GetManifestResourceStream` 方法设置 Aspose 许可证。
@@ -228,8 +224,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言或访问 Aspose 论坛获取更多示例。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

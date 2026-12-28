@@ -50,10 +50,6 @@ title: Jak spustit postprocesor kontroly pravopisu pomocí Aspose OCR a AI
 url: /cs/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit postprocesor kontrola pravopisu pomocí Aspose OCR a AI
 
 Pokud potřebujete **spustit postprocesor kontrola pravopisu** na výstupu OCR, tento průvodce vám ukáže kompletní, připravené řešení. Ať už čistíte naskenované faktury, zpracováváte formuláře nebo vylepšujete text získaný z fotografií, níže uvedené kroky vám umožní připojit AI‑poháněný procesor kontroly pravopisu od Aspose k libovolnému objektu `OcrResult`.
@@ -295,8 +291,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit procesor kontroly pravopisu s Aspose OCR AI – Kompletní průvodce](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Jak spustit OCR s Aspose – Kompletní průvodce přidáním postprocesoru](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [Jak spustit OCR s Aspose AI – Krok za krokem průvodce](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

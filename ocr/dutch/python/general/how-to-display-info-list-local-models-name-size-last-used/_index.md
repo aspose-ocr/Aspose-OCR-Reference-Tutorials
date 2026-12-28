@@ -24,10 +24,6 @@ title: Hoe informatie weergeven – Lijst lokale modellen, naam, grootte, laatst
 url: /nl/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Info Weergeven – Lijst Lokale Modellen, Naam, Grootte, Laatst Gebruikt
 
 Heb je je ooit afgevraagd **hoe je info weergeeft** vanuit je AsposeAI‑installatie zonder door logbestanden of de UI te hoeven graven? Je bent niet de enige. In veel data‑science‑pijplijnen is het eerste wat je nodig hebt een snelle blik op welke modellen op je machine staan, hoe ze heten, hoe groot ze zijn en wanneer je ze voor het laatst hebt aangeraakt.
@@ -180,8 +176,3 @@ Van hieruit kun je:
 Onthoud dat duidelijke zichtbaarheid op je modelinventaris tijd bespaart, opslagopbouw vermindert, en je AI‑services soepel laat draaien. Probeer het script, pas de opmaak naar wens aan, en laat het een vaste waarde in je gereedschapskist worden.
 
 Veel plezier met coderen, en moge je modellen altijd vers blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

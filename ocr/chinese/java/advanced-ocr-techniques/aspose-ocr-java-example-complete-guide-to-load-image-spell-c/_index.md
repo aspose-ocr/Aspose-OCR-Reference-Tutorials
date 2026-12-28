@@ -29,10 +29,6 @@ title: Aspose OCR Java 示例 – 加载图像、拼写校正和处理 OCR 的�
 url: /zh/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 示例 – 完整指南：加载图像、拼写校正与 OCR 处理
 
 是否曾需要一个 **Aspose OCR Java 示例** 能够开箱即用？你并不孤单——开发者常常盯着模糊的截图，苦恼提取的文本一团糟。好消息是 Aspose 的 OCR 引擎已经内置拼写校正，甚至可以自行加载词典。在本教程中，我们将演示如何加载图像 OCR、启用校正功能、可选地设置自定义词典，最后处理图像 OCR 以获得干净、可读的文本。
@@ -182,8 +178,3 @@ The OCR engine has successfully recognized and corrected the content.
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

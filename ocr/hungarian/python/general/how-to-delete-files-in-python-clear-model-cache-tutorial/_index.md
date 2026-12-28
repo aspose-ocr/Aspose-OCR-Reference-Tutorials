@@ -24,11 +24,6 @@ title: Hogyan töröljünk fájlokat Pythonban – modell gyorsítótár törlé
 url: /hu/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan töröljünk fájlokat Pythonban – modell gyorsítótár törlése tutorial
 
 Gondolkodtál már azon, **hogyan töröljünk fájlokat**, amikre már nincs szükséged, különösen, ha egy modell gyorsítótár könyvtárban gyűlnek össze? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor nagy nyelvi modellekkel kísérleteznek, és egy hegynyi *.gguf* fájl halmazát kapják.  
@@ -204,8 +199,3 @@ A szkript futtatása:
 Mi a következő lépés? Próbáld meg a szkriptet más kiterjesztésekre (pl. `.bin` vagy `.ckpt`) is adaptálni, vagy integráld egy nagyobb takarítási rutinba, amely minden modell letöltése után lefut. Érdemes lehet a `pathlib`‑ot is felfedezni egy objektum‑orientáltabb megközelítésért, vagy időzítve futtatni a szkriptet `cron`/`Task Scheduler`‑rel, hogy a munkaterületed automatikusan tiszta maradjon.
 
 Van kérdésed a széljegyekkel kapcsolatban, vagy szeretnéd látni, hogyan működik Windows‑on vs. Linux‑on? Írj egy megjegyzést alább, és jó takarítást kívánok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Nhập Thư viện Aspose OCR vào Python – Hướng dẫn đầy đủ
 url: /vi/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập Thư Viện Aspose OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào **nhập thư viện Aspose OCR** vào một dự án Python mà không gặp rắc rối chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một vấn đề khi lần đầu tiên muốn tích hợp khả năng OCR mạnh mẽ vào ứng dụng, đặc biệt là khi giấy phép được đưa vào xem xét.  
@@ -224,14 +220,8 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn tro
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: GPU-gyorsított OCR tutorial – Java útmutató a gyors képről‑szöv
 url: /hu/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU gyorsított OCR oktató – Java útmutató a gyors Kép‑szöveg átalakításhoz
 
 Gondolkodtál már azon, hogyan **gpu accelerated ocr tutorial**-t alkalmazz a Java alkalmazásodban, hogy villámgyorsan olvassa a képek szövegét? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor a klasszikus csak CPU‑t használó OCR könyvtárak teljesítményét próbálja növelni.  
@@ -255,8 +251,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [szöveg felismerése képen az Aspose OCR-rel – Teljes Java OCR oktató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hogyan OCR-zzük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

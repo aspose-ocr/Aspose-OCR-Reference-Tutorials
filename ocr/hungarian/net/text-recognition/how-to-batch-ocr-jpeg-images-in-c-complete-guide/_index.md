@@ -25,10 +25,6 @@ title: Hogyan végezzünk kötegelt OCR-t JPEG képeken C#-ban – Teljes útmut
 url: /hu/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t JPEG képeken C#‑ban – Teljes útmutató
 
 Gondoltad már valaha, **hogyan végezzünk kötegelt OCR‑t** egy mappában lévő képekhez anélkül, hogy minden fájlhoz külön programot írnál? Ebben az útmutatóban pontosan megmutatjuk, **hogyan végezzünk kötegelt OCR‑t** JPEG fájlokon az Aspose.OCR segítségével, így **kivonhatod a szöveget a jpg‑ből** és **átalakíthatod a jpg‑t txt‑be** néhány kódsorral.  
@@ -256,8 +252,3 @@ Ha tovább szeretnél lépni, fontold meg a következő lépéseket:
 Nyugodtan kísérletezz – cseréld ki a nyelvet, kapcsold ki a GPU‑t, vagy csatornázd a szöveget egy adatbázisba. A fő minta változatlan marad, és most már egy szilárd alapod van a további fejlesztéshez.
 
 Boldog kódolást, és legyenek az OCR csővezetékek mindig gyorsak és pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

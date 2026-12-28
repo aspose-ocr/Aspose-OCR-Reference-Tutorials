@@ -80,10 +80,6 @@ title: สกัดข้อความจากภาพด้วย Aspose OC
 url: /th/net/text-recognition/extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR ใน C#
 
 หากคุณต้องการ **extract text from image** ในแอปพลิเคชัน .NET คำแนะนำนี้จะพาคุณผ่านโซลูชันที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธี **load image for OCR**, เลือกโมดูลภาษาที่เหมาะสม, เรียกใช้ OCR engine, และสุดท้าย **convert image to text** ด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -252,8 +248,3 @@ string cleaned = result.Text
 - [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [วิธีทำการดึงข้อความจากรูปภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

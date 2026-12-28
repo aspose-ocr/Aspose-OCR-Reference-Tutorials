@@ -29,10 +29,6 @@ title: C# と Aspose OCR で画像からテキストを認識する完全ガイ�
 url: /ja/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose OCR を使用した画像からのテキスト認識 – 完全ガイド
 
 画像から **テキストを認識** したいけれど、混在言語の画像を手間なく処理できる API がどれか分からない、という経験はありませんか？レシートスキャナや多言語サインリーダーなど、実際のアプリでは **PNG からテキストを読み取る** 必要があり、エンジンが自動で言語を判別してくれることが望まれます。
@@ -201,8 +197,3 @@ Happy coding, and may your next project read text from PNGs as effortlessly as y
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

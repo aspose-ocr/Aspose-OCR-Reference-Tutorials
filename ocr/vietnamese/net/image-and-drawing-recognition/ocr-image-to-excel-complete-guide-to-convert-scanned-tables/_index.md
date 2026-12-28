@@ -30,10 +30,6 @@ title: OCR Hình ảnh sang Excel – Hướng dẫn toàn diện chuyển đổ
 url: /vi/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – Hướng Dẫn Đầy Đủ Chuyển Bảng Quét Sang Excel
 
 Bạn đã bao giờ tự hỏi làm sao **OCR image to Excel** mà không phải tốn hàng giờ gõ dữ liệu thủ công? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi khách hàng đưa cho họ một bảng quét và mong muốn một bảng tính gọn gàng. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.OCR, bạn có thể biến bức ảnh đó thành một workbook Excel sạch sẽ trong vài giây.
@@ -225,14 +221,8 @@ Có câu hỏi về các trường hợp đặc biệt hoặc muốn chia sẻ c
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ code đầy đủ cùng giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

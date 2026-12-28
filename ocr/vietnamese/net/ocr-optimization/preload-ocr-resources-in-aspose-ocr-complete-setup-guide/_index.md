@@ -47,10 +47,6 @@ title: Tiền tải tài nguyên OCR trong Aspose.OCR – Hướng dẫn cài đ
 url: /vi/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải trước tài nguyên OCR trong Aspose.OCR – Hướng dẫn cài đặt đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tải trước tài nguyên OCR** để ứng dụng của bạn có thể nhận dạng văn bản ngay lập tức, ngay cả khi offline? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi lần gọi OCR đầu tiên cố gắng tải các gói ngôn ngữ một cách tự động, gây ra độ trễ không cần thiết. Trong hướng dẫn này, chúng tôi sẽ trình bày các bước chính xác để **cài đặt công cụ OCR** với Aspose.OCR và cũng cho bạn thấy cách **tải dữ liệu OCR** cho các ngôn ngữ bổ sung khi cần.
@@ -278,8 +274,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL sử dụng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cách thực hiện trích xuất Văn bản Hình ảnh từ Stream sử dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja OCR
 
 ## Wprowadzenie
@@ -157,11 +153,6 @@ Dowiedz się, jak odczytać zasób osadzony w .NET i skonfigurować licencję As
 ### [Pobierz model językowy OCR w C# z Aspose – Pełny przewodnik](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Kompletny przewodnik, jak pobrać i używać modelu językowego OCR w C# przy użyciu Aspose.
 
-
-
-
-
-
 ### [Jak włączyć GPU w Aspose OCR – przewodnik krok po kroku](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Odblokuj moc przyspieszenia GPU w Aspose OCR, aby przyspieszyć przetwarzanie obrazów w aplikacjach .NET.
 ### [Rozpoznawanie tekstu obrazu w C# – arabski OCR z Aspose](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
@@ -169,20 +160,8 @@ Poznaj, jak w C# wykorzystać Aspose OCR do rozpoznawania arabskiego tekstu na o
 ### [Jak ustawić licencję Aspose w C# – Kompletny przewodnik](./how-to-set-aspose-license-in-c-complete-guide/)
 Dowiedz się, jak poprawnie skonfigurować licencję Aspose w aplikacji C#, aby odblokować pełne możliwości biblioteki.
 
-
-
-
-
-
-
 ### [Jak zastosować licencję w Aspose OCR – przewodnik krok po kroku w C#](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Dowiedz się, jak w prosty sposób zastosować licencję Aspose OCR w aplikacji C#.
-
-
-
-
-
-
 
 ## Najczęściej zadawane pytania
 
@@ -213,10 +192,3 @@ Podsumowując, te samouczki dotyczące konfiguracji OCR oferują całościowe zr
 ## Poradniki konfiguracji OCR
 ### [Jak sprawdzić obsługę języków OCR w C# – Kompletny przewodnik](./how-to-check-ocr-language-support-in-c-complete-guide/)
 Dowiedz się, jak w prosty sposób zweryfikować dostępne języki OCR w Aspose.OCR dla C# i zapewnić prawidłowe rozpoznawanie tekstu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

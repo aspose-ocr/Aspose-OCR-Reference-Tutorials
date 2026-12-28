@@ -23,10 +23,6 @@ title: Chuyển đổi hình ảnh sang DOCX trong C# – Hướng dẫn đầy 
 url: /vi/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Sang DOCX trong C# – Hướng Dẫn Đầy Đủ Aspose OCR
 
 Cần **chuyển đổi hình ảnh sang DOCX** nhưng không biết bắt đầu từ đâu? Việc chuyển một mẫu quét thành tài liệu Word có thể chỉnh sửa dễ dàng hơn bạn nghĩ. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình — tải một JPG, trích xuất văn bản từ mẫu, giữ nguyên bố cục, và cuối cùng lưu mọi thứ dưới dạng tệp DOCX. Khi hoàn thành, bạn sẽ có thể **trích xuất văn bản từ mẫu** ảnh, **chuyển đổi jpg sang word**, và thậm chí xử lý các trường hợp đặc biệt như quét đa trang.
@@ -244,8 +240,3 @@ namespace ImageToDocxDemo
             // -----------------------------------------------------------
             string outputPath = @"YOUR_DIRECTORY\form.docx"; // <-- change this
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

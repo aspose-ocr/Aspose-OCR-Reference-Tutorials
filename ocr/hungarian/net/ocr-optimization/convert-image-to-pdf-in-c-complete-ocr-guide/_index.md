@@ -79,10 +79,6 @@ title: Hogyan alakítsunk át egy beolvasott oldalt PDF‑vé C#‑ban OCR‑rel
 url: /hu/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alakítsunk át egy beolvasott oldalt PDF-re C#-ban OCR-rel
 
 Ha **beolvasott oldalt PDF-re szeretnél konvertálni**, miközben a szöveget kereshetővé teszed, jó helyen vagy. Ez az útmutató végigvezet a Aspose OCR használatán a **preprocess image for OCR**, **recognize Korean text image**, és végül a **create searchable PDF image** lépéseken – mindezt egy egyszerű C# konzolalkalmazásból.
@@ -293,11 +289,3 @@ Van még kérdésed? Hagyd meg a kommentet, és jó kódolást!
 - [Kereshető PDF létrehozása beolvasott fájlokból az Aspose OCR használatával](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [OCR előfeldolgozási csővezeték – Hogyan ismerjünk fel szöveget képről](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Szöveg felismerése képről az Aspose OCR-rel – Teljes C útmutató](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

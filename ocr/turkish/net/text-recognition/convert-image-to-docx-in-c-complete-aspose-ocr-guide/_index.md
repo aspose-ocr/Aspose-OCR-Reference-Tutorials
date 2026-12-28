@@ -23,10 +23,6 @@ title: C#'ta Görüntüyü DOCX'e Dönüştür – Tam Aspose OCR Rehberi
 url: /tr/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü DOCX'e Dönüştür – Tam Aspose OCR Rehberi
 
 **Görüntüyü DOCX'e dönüştürmek** mi gerekiyor ama nereden başlayacağınızı bilmiyor musunuz? Tar scanned bir formu düzenlenebilir bir Word belgesine dönüştürmek düşündüğünüzden daha kolay. Bu öğreticide tüm süreci adım adım göstereceğiz—bir JPG yükleme, formdan metni çıkarma, düzeni koruma ve sonunda her şeyi bir DOCX dosyası olarak kaydetme. Sonunda **formdan metin çıkarma** görüntülerini, **jpg'yi word'e dönüştürme** ve çok sayfalı taramalar gibi kenar durumlarını bile yönetebileceksiniz.
@@ -244,8 +240,3 @@ namespace ImageToDocxDemo
             // -----------------------------------------------------------
             string outputPath = @"YOUR_DIRECTORY\form.docx"; // <-- change this
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

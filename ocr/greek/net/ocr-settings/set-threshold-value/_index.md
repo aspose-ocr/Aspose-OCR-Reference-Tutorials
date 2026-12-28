@@ -69,12 +69,6 @@ url: /el/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Τιμής Κατωφλίου στην Αναγνώριση Εικόνας OCR
 
 Καλώς ήρθατε στον συναρπαστικό κόσμο του Aspose.OCR για .NET! Σε αυτό το μάθημα θα μάθετε **πώς να ορίσετε το κατώφλι** στην αναγνώριση εικόνας OCR, εμβαθύνοντας στις δυνατότητες του Aspose.OCR—ένα ισχυρό εργαλείο που κάνει την οπτική αναγνώριση χαρακτήρων παιχνιδάκι σε εφαρμογές .NET. Είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε, θα σας καθοδηγήσουμε βήμα προς βήμα ώστε να βελτιώσετε την ακρίβεια του OCR και να αναγνωρίζετε τα αποτελέσματα OCR εικόνας με σιγουριά.
@@ -229,10 +223,3 @@ Console.WriteLine("SetThresholdValue executed successfully");
 - [Ρυθμίσεις Αναγνώρισης Εικόνας OCR - Καθορισμός Αγνοημένων Χαρακτήρων](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Αναγνώριση κειμένου εικόνας με Aspose OCR για πολλές γλώσσες](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

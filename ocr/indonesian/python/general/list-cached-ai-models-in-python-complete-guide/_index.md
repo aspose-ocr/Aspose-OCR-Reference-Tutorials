@@ -73,10 +73,6 @@ title: Daftar Model AI yang Di‑cache di Python – Panduan Lengkap
 url: /id/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Model AI yang Di‑cache di Python – Panduan Lengkap
 
 Pernah bertanya‑tanya bagaimana cara **list cached AI models** di workstation Anda tanpa harus menggali folder‑folder yang tidak jelas? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus memverifikasi model‑model mana yang sudah disimpan secara lokal, terutama saat bekerja dengan bandwidth terbatas atau deployment offline. Dalam tutorial ini Anda akan melihat cara cepat, tanpa basa‑basi, untuk menanyakan AI SDK, mencetak isi cache, dan menemukan tepatnya di mana file‑file tersebut berada.
@@ -307,14 +303,8 @@ Selamat coding, semoga cache Anda tetap ramping!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Aspose.OCR로 이미지에서 OCR 수행 – 완전한 C# 가이드
 url: /ko/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR를 사용한 이미지 OCR 수행 – 완전한 C# 가이드
 
 올바른 라이브러리를 찾느라 시간을 허비한 적이 있나요? 제 경험에 비추어 보면, Aspose.OCR는 특히 **Cyrillic**으로 작성된 **png** 파일에서 **텍스트를 추출**할 때 전체 과정을 마치 공원 산책처럼 간단하게 만들어 줍니다.  
@@ -189,8 +185,3 @@ license.SetLicense(@"C:\Licenses\Aspose.OCR.lic");
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

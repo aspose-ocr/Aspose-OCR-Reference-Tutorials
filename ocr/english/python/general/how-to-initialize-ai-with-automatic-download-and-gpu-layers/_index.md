@@ -50,10 +50,6 @@ title: How to initialize AI with automatic download and GPU layers
 url: /python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to initialize AI with automatic download and GPU layers
 
 How to initialize AI is the first step when you want to run large language models on your own hardware. Enabling automatic download ensures the required model files are fetched without manual steps, which speeds up development cycles. This tutorial shows you how to configure AsposeAI, set the model path, enable automatic download, and specify GPU layers for faster inference.
@@ -251,17 +247,10 @@ Each of these topics builds on the configuration concepts covered here, reinforc
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

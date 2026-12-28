@@ -24,10 +24,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट नि
 url: /hi/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज से टेक्स्ट निकालें – C# प्रोग्रामिंग गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी साइलिक (Cyrillic) अक्षरों को बिना किसी समस्या के संभाल सकेगी? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—इनवॉइस स्कैनिंग, पासपोर्ट वेरिफिकेशन, या त्वरित नोट‑लेखन—एक तस्वीर से विश्वसनीय टेक्स्ट निकालना आवश्यक है।  
@@ -192,8 +188,3 @@ namespace ExtractCyrillicDemo
 इसे अपने स्क्रीनशॉट्स पर आज़माएँ, भाषा पैक को अरबी या चीनी के लिए बदलें, और देखें कि यह पैटर्न विश्व भर में कैसे काम करता है। कोडिंग का आनंद लें, और आपका OCR परिणाम हमेशा स्पष्ट रहे! 
 
 ![Extract text from image example](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

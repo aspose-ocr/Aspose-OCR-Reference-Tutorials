@@ -25,10 +25,6 @@ title: Criar PDF pesquisável em C# – Guia passo a passo
 url: /pt/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em C# – Tutorial Completo
 
 Já precisou **criar PDF pesquisável** a partir de um documento escaneado, mas não sabia por onde começar? Você não está sozinho; muitos desenvolvedores se deparam com esse obstáculo quando seu fluxo de trabalho exige um arquivo pesquisável em vez de uma imagem plana. A boa notícia? Com algumas linhas de C# e Aspose OCR você pode transformar qualquer TIFF escaneado (ou outra imagem) em um arquivo PDF/A‑2b que fica imediatamente pesquisável e pronto para extração de texto.
@@ -212,8 +208,3 @@ Acabamos de cobrir como **criar PDF pesquisável** em C# usando Aspose OCR e A
 Qual o próximo passo? Experimente processar dezenas de TIFFs em lote, teste diferentes idiomas de OCR ou integre o resultado a um sistema de gerenciamento de documentos. Você também pode explorar a adição de marcas d’água, assinaturas digitais ou compressão do PDF final para melhorar a eficiência de armazenamento.
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo, ou compartilhar como você estendeu este exemplo em seus próprios projetos. Boa codificação e aproveite para transformar esses scans estáticos em PDFs pesquisáveis e à prova de futuro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

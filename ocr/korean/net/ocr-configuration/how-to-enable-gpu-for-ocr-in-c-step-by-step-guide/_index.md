@@ -22,10 +22,6 @@ title: C#에서 OCR을 위한 GPU 활성화 방법 – 단계별 가이드
 url: /ko/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR을 위한 GPU 활성화 방법 – 전체 가이드
 
 Aspose OCR을 사용할 때 **GPU를 어떻게 활성화하는지** 궁금하셨나요? 수백 장의 영수증을 처리하면서 성능 한계에 부딪히고 CPU가 따라가지 못했을 수도 있습니다. 좋은 소식은 GPU 가속을 켜는 것이 매우 쉽고, 켜면 OCR 엔진이 이미지들을 순식간에 처리한다는 것입니다.
@@ -199,8 +195,3 @@ ocrEngine.Image = ImageHelper.Resize(
 ---
 
 ![GPU 활성화 방법 일러스트](gpu-ocr-diagram.png "GPU 활성화 방법 일러스트")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

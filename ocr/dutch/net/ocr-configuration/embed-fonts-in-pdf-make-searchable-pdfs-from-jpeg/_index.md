@@ -25,10 +25,6 @@ title: Lettertypen insluiten in PDF – Maak doorzoekbare PDF’s van JPEG
 url: /nl/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in PDF – Doorzoekbare PDF's maken van JPEG
 
 Heb je ooit **lettertypen in PDF** moeten insluiten die zijn gegenereerd vanuit gescande afbeeldingen? Je bent niet de enige. De meeste ontwikkelaars lopen tegen het probleem aan dat de resulterende PDF er op hun eigen machine goed uitziet, maar bij openen op een andere computer ontbrekende tekst vertoont omdat de lettertypen niet waren ingesloten.  
@@ -254,8 +250,3 @@ We hebben de volledige pijplijn behandeld voor **lettertypen insluiten in PDF** 
 5. Sla op met de geconfigureerde opties.
 
 Nu kun je deze flow integreren in webservices, desktop‑hulpmiddelen of batch‑taken die **afbeelding naar doorzoekbare PDF** on‑the‑fly moeten converteren. Als volgende stap kun je onderzoeken **hoe je doorzoekbare PDF** maakt van multi‑page PDF’s of van gegenereerde PDF’s.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

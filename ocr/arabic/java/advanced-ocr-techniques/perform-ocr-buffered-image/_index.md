@@ -66,10 +66,6 @@ url: /ar/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص في جافا: OCR على BufferedImage باستخدام Aspose.OCR
 
 ## مقدمة
@@ -209,18 +205,11 @@ System.out.println("Extracted text: " + result);
 **تم الاختبار مع:** Aspose.OCR for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR لجافا](/ocr/java/ocr-basics/)
 - [استخراج نص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

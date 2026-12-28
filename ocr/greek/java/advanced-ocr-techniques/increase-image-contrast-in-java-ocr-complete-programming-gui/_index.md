@@ -70,8 +70,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -82,10 +82,6 @@ tags:
 title: Αύξηση της αντίθεσης εικόνας σε Java OCR – Πλήρης οδηγός προγραμματισμού
 url: /el/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Αύξηση της Αντίθεσης Εικόνας σε Java OCR – Πλήρης Οδηγός Προγραμματισμού
 
@@ -337,8 +333,3 @@ preprocessorPipeline = new ImagePreprocessor.Builder()
 
 **Ε: Πώς διαφέρει η αποθορυβοποίηση από την ενίσχυση;**  
 Α: Η αποθορυβοποίηση εξομαλύνει τυχαίες κορυφές pixel, ενώ η ενίσχυση ενισχύει τις άκρες. Η εκτέλεσή τους με αυτή τη σειρά (απο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

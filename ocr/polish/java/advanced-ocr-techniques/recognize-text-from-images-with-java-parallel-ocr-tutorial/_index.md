@@ -47,10 +47,6 @@ title: Jak wyodrębnić tekst z pliku PNG w Javie przy użyciu równoległego OC
 url: /pl/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z plików PNG w Javie przy użyciu równoległego OCR
 
 Jeśli potrzebujesz **wyodrębnić tekst z PNG** szybko i niezawodnie, trafiłeś we właściwe miejsce. Niezależnie od tego, czy digitalizujesz faktury, zamieniasz zrzuty ekranu w przeszukiwalne rekordy, czy budujesz dużą archiwizację, konwersja obrazów na tekst jest kluczowym krokiem. W tym samouczku otrzymasz kompletny, gotowy do uruchomienia przykład w Javie, który wykorzystuje wbudowany równoległy silnik Aspose OCR do **wyodrębniania tekstu z PNG** w skali.
@@ -285,10 +281,3 @@ Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na rozwinięcie tego sa
 - [Aspose Ocr Java Example Convert Image To Text Fast](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Convert Images To Text In Java Batch Ocr Processing Guide](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose Ocr Java Example Extract Text From Image With Gpu](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

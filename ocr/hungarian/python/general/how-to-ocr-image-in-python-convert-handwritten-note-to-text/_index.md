@@ -24,10 +24,6 @@ title: Hogyan OCR-eljünk képet Pythonban – Kézírásos jegyzet szöveggé k
 url: /hu/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk képet Pythonban – Kézírásos jegyzet konvertálása szöveggé
 
 Valaha is elgondolkodtál már azon, **hogyan OCR-eljünk képet** olyan fájlokban, amelyek rendezetlen kézírást tartalmaznak? Nem vagy egyedül. Sok fejlesztő akad el egy falhoz, amikor beolvasott jegyzetet kell szerkeszthető szöveggé alakítani, különösen ha a jegyzet karikírozott, nem gépelt. A jó hír? Néhány Python sorral ki tudod nyerni a szöveget a képfájlokból, konvertálhatod a jegyzetet szöveggé, és még a motor finomhangolását is elvégezheted kézírásos karakterekhez.
@@ -286,8 +282,3 @@ V: Próbáld meg előfeldolgozni a képet: növeld a kontrasztot, alkalmazz medi
 ## Összegzés
 
 Megválaszoltuk a **hogyan OCR-eljünk képet** kérdést Pythonban, bemutattuk, hogyan **szöveget nyerjünk ki képből**, és egy gyakorlati módot mutattunk be a **jegyzet szöveggé konvertálására** egy tömör **python OCR példával**. A motor átkapcsolásával
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Vytvořte prohledávatelný PDF – převod obrázku na EPUB a přidání
 url: /cs/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte prohledávatelný PDF – Převod obrázku na EPUB a přidání textu
 
 Chcete **vytvořit prohledávatelný PDF** ze skenované účtenky nebo jakéhokoli obrázku? V tomto tutoriálu vám ukážeme, jak vytvořit prohledávatelný PDF pomocí Aspose OCR a zároveň **převést obrázek na EPUB** a **přidat vrstvy prohledávatelného textu** – vše v jediném projektu C#.
@@ -179,8 +175,3 @@ Pokud otevřete PDF v Adobe Acrobat a podíváte se na **File → Properties
 ## Časté otázky a okrajové případy
 
 **Q: Funguje to i s neanglickými jazyky?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

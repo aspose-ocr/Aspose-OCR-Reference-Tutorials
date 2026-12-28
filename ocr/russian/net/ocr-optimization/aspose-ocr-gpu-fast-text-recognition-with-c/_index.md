@@ -25,10 +25,6 @@ title: 'Aspose OCR GPU: Быстрое распознавание текста �
 url: /ru/net/ocr-optimization/aspose-ocr-gpu-fast-text-recognition-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU: Быстрое распознавание текста на C#
 
 Когда‑нибудь задумывались, как заставить ваш OCR‑конвейер работать на скорости GPU? **Aspose OCR GPU** делает высокопроизводительное *gpu text recognition* простым делом для любого .NET‑разработчика. В этом руководстве мы запустим движок Aspose OCR, включим ускорение GPU и извлечём текст из огромного отсканированного TIFF‑файла — всё в нескольких лаконичных шагах.
@@ -219,8 +215,3 @@ class Program
 - **Тонкую настройку памяти GPU** через `OcrEngine.GpuOptions` для экстремально больших сканов.  
 
 Попробуйте код, поиграйте с параметрами и наблюдайте, как растёт пропускная способность вашего OCR. Приятного кодинга, и не стесняйтесь оставлять комментарии, если столкнётесь с проблемами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

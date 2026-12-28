@@ -24,10 +24,6 @@ title: C# में बैच OCR कैसे करें – बड़े प
 url: /hi/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बैच OCR कैसे करें – एक पूर्ण‑विशेषता वाला C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **कैसे बैच OCR** करके पूरी फ़ोल्डर की तस्वीरों को बिना प्रत्येक फ़ाइल के लिए अलग रूटीन लिखे प्रोसेस किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे इनवॉइस प्रोसेसिंग, स्कैन की गई किताबों का अभिलेख, या रसीदों का बड़े पैमाने पर डिजिटलीकरण—डेवलपर्स को दहकों या हजारों इमेज से टेक्स्ट निकालने का तेज़, भरोसेमंद तरीका चाहिए।
@@ -308,8 +304,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## निष्कर्ष
 
 अब आपके पास **C# में बैच OCR** करने के लिए एक **पूर्ण, प्रोडक्शन‑रेडी समाधान** है। इस ट्यूटोरियल ने Aspose.OCR को इंस्टॉल करने, इंजन इनिशियलाइज़ करने, पूरी फ़ोल्डर प्रोसेस करने, और CSV सारांश एक्सपोर्ट करने के सभी चरणों को कवर किया।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Hogyan OCR-eljünk PDF-et Pythonban – Teljes lépésről‑lépésre ú
 url: /hu/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-elj PDF-et Pythonban – Teljes Lépésről‑Lépésre Útmutató
 
 Gondoltad már valaha, **hogyan OCR-elj PDF** fájlokat anélkül, hogy drága SaaS eszközöket fizetnél? Nem vagy egyedül. Akár régi könyveket digitalizálsz, számlákról nyersz ki adatokat, vagy egyszerűen csak kereshető szöveget szeretnél egy beolvasott jelentésből, a PDF OCR Pythonban való elsajátítása órákat takaríthat meg a kézi másolástól.
@@ -211,8 +207,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR-rel Java-hoz](/ocr/english/java/ocr-operations/)
 - [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Pra-proses OCR Gambar di Java – Tingkatkan Akurasi & Ekstrak Teks
 url: /id/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra‑pemrosesan Gambar OCR di Java – Panduan Lengkap
 
 Pernah mengalami kesulitan dengan **pra‑pemrosesan gambar OCR** karena hasil scan Anda tampak berantakan dengan bintik‑bintik dan teks miring? Anda tidak sendirian. Kebanyakan pengembang menemui masalah ketika gambar mentah berisik, miring, atau kontrasnya rendah, sehingga mesin OCR menghasilkan karakter acak alih‑alih kalimat yang diharapkan.  
@@ -221,8 +217,3 @@ Kami baru saja menelusuri cara praktis untuk **pra‑pemrosesan gambar OCR** di 
 Apa selanjutnya? Cobalah bereksperimen dengan fitur pra‑pemrosesan lain seperti `setBinarizationThreshold` untuk gambar biner, atau rangkai beberapa gambar menjadi satu batch job. Anda juga dapat mengintegrasikan hasilnya dengan Apache Tika untuk pengindeksan, atau mengirimkannya ke model bahasa untuk analisis sentimen. Langit adalah batasnya setelah Anda menguasai dasar‑dasar **cara mempraproses OCR**.
 
 Punya pertanyaan tentang tipe file atau bahasa tertentu? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

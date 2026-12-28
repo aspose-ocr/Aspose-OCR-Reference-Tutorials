@@ -61,10 +61,6 @@ title: Χρησιμοποιήστε όλους τους πυρήνες CPU στ�
 url: /el/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση όλων των πυρήνων CPU σε Java – Πλήρης Οδηγός για τη Διαμόρφωση του Πισίνας Νημάτων
 
 Έχετε αναρωτηθεί ποτέ πώς να **χρησιμοποιήσετε όλους τους πυρήνες CPU** σε μια εφαρμογή Java χωρίς υπερβολική μηχανική λύση; Δεν είστε μόνοι. Όταν δημιουργείτε ένα παρασκήνιο worker ή μια γραμμή επεξεργασίας δεδομένων, ο προεπιλεγμένος αριθμός νημάτων συχνά αφήνει πολλή αχρησιμοποίητη ισχύ.  
@@ -262,8 +258,3 @@ Fixed task 3 on pool-2-thread-4
 - [Πώς να Χρησιμοποιήσετε OCR - Προηγμένες Τεχνικές με Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Πώς να Ορίσετε τον Αριθμό Νημάτων για Βελτίωση της Ακρίβειας OCR σε .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

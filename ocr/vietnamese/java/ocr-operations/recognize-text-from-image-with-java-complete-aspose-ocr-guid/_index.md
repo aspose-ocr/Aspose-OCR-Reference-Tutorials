@@ -44,10 +44,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Java – Hướng dẫn 
 url: /vi/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng kết quả luôn thiếu các từ chuyên ngành? Bạn không phải là người duy nhất. Trong nhiều dự án—như quét sơ đồ, sách hướng dẫn, hoặc PDF pháp lý—trình kiểm tra chính tả tích hợp không nhận ra được thuật ngữ chuyên môn.  
@@ -203,8 +199,3 @@ Hãy để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ cá
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

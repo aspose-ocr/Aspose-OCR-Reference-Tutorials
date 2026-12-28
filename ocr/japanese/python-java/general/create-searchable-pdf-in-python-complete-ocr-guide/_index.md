@@ -52,10 +52,6 @@ title: Pythonで検索可能なPDFを作成 – 完全OCRガイド
 url: /ja/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで検索可能なPDFを作成 – 完全OCRガイド
 
 スキャンした契約書から **検索可能なPDF** を作成したいと思ったことはありませんか？でもどこから始めればいいか分からない…という方は多いです。ビットマップ画像をテキスト検索可能なドキュメントに変換しようとしたときに、最初に壁にぶつかる開発者は多数います。良いニュースは、ほんの小さなPythonスクリプトを使えば **画像をPDFに変換** でき、OCRエンジンがすべての単語を認識し、完全に検索可能なファイルを作成できるということです。
@@ -294,8 +290,3 @@ PythonのOCRライブラリを使用して **検索可能なPDF** を作成す�
 - [PDFテキストの認識 – Aspose.OCR for JavaでのOCR操作](/ocr/english/java/ocr-operations/)
 - [.NETでPDFをOCRする方法 – Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [画像をPDFに変換 C# – マルチページOCR結果を保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

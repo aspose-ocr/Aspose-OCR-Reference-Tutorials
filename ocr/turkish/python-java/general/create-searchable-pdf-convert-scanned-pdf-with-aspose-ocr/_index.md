@@ -25,10 +25,6 @@ title: Aranabilir PDF Oluştur – Taralı PDF'yi Aspose OCR ile Dönüştür
 url: /tr/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aranabilir PDF Oluşturma – Adım Adım Kılavuz  
 
 Bir yığın taranmış sayfadan **create searchable PDF** oluşturmanız gerektiğinde, nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz—çoğu geliştirici, ilk tarama sunucularına geldiğinde bu duvara çarpar.  
@@ -237,8 +233,3 @@ Artık Aspose OCR kullanarak **create searchable PDF** dosyaları oluşturmak i�
 Sonraki adımda, kaynağın PDF'ye paketlenmiş bir dizi JPEG olduğu **convert image pdf** senaryolarını keşfetmek ya da çok dilli belgeler için doğruluğu artırmak amacıyla dil‑spesifik OCR'a daha derinlemesine dalmak isteyebilirsiniz. Her iki durumda da desen aynı kalır: seçenekleri ayarlayın, `recognize()`'i çalıştırın ve kaydedin.  
 
 Deney yapmaktan çekinmeyin—sayfa aralığını değiştirin, DPI'yi ayarlayın veya özel bir sözlük ekleyin. Sorunla karşılaşırsanız, aşağıya yorum bırakın ya da en son API detayları için Aspose'un resmi belgelerine bakın. İyi OCR'lar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

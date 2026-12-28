@@ -24,10 +24,6 @@ title: Eliminar la inclinación de la imagen – Guía completa de preprocesamie
 url: /es/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar la inclinación de la imagen – Guía completa de pre‑procesamiento OCR
 
 ¿Alguna vez necesitaste **eliminar la inclinación de la imagen** antes de enviarla a un motor OCR? No eres el único: documentos escaneados, fotos de recibos o capturas de pantalla a menudo llegan torcidos, y ese pequeño ángulo puede sabotear el reconocimiento de texto.  
@@ -241,8 +237,3 @@ Hemos demostrado cómo **eliminar la inclinación de la imagen**, **reducir el r
 ¿Listo para el siguiente paso? Prueba añadiendo un `BinarizeFilter` para forzar salida en blanco y negro, o experimenta con diferentes niveles de `ContrastBoostFilter` para ver cómo afectan la precisión del reconocimiento. Cuanto más juegues con la canalización, mejor entenderás cómo cada filtro contribuye a un resultado OCR limpio.
 
 ¡Feliz codificación, y que tus imágenes siempre permanezcan rectas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

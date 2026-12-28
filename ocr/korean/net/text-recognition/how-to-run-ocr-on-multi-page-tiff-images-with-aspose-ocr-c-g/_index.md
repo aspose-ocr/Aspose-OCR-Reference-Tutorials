@@ -23,10 +23,6 @@ title: Aspose OCR을 사용하여 다중 페이지 TIFF 이미지에서 OCR 실�
 url: /ko/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용하여 다중 페이지 TIFF 이미지에서 OCR 실행하기
 
 스캔된 TIFF 파일에 여러 페이지가 포함되어 있을 때 **OCR을 어떻게 실행하는지** 궁금하셨나요? 혼자가 아닙니다—오래된 문서에서 검색 가능한 텍스트를 추출해야 할 때 많은 개발자들이 이 문제에 부딪힙니다. 좋은 소식은 Aspose OCR을 사용하면 C# 코드 몇 줄만으로 이미지 파일에서 텍스트를 인식할 수 있으며, 인덱싱이나 추가 처리에 바로 사용할 수 있는 평문 문자열을 얻을 수 있다는 것입니다.
@@ -239,8 +235,3 @@ A: `OutputFormat = OcrOutputFormat.Pdf` 로 설정하면 `ocrResult` 에 PDF 바
 다음 단계가 궁금하신가요? 이 방식을 폴더‑워처 서비스와 결합해 드롭 폴더에 들어오는 **이미지에서 OCR 수행**을 자동화하거나, 결과를 검색 인덱스로 바로 연결해 실시간 전체 텍스트 검색을 구현해 보세요. 가능성은 무한하며, 지금 본 코드는 탄탄한 기반이 됩니다.
 
 문제가 발생하면 아래 댓글을 남기거나 GitHub에서 저에게 ping 주세요. 즐거운 코딩 되시고, 고집스러운 TIFF를 검색 가능한 텍스트로 바꾸는 재미를 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

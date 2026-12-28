@@ -63,10 +63,6 @@ url: /cs/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# příklad – Rozpoznání textového obrázku pomocí Aspose OCR v .NET
 
 ## Úvod
@@ -183,15 +179,8 @@ A: Přestože se Aspose.OCR zaměřuje na tištěný text, můžete výsledky zl
 **Testováno s:** Aspose.OCR 24.12 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat textové obrázky – nastavení OCR](/ocr/net/ocr-settings/)
 - [Extrahovat text z obrázku pomocí Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

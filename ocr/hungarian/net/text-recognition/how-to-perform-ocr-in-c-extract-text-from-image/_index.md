@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Szöveg kinyerése képből
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre OCR-t C#-ban – Szöveg kinyerése képből
 
 Az, hogy hogyan hajtsunk végre OCR-t C#-ban, gyakori kérdés a fejlesztők körében, akiknek **szöveget kell olvasniuk képfájlokból**. Ebben az útmutatóban végigvezetünk a képről szöveg kinyerésén a `OcrEngine` könyvtár segítségével, néhány sor kóddal a képeket kereshető karakterláncokká alakítva.  
@@ -248,8 +244,3 @@ Készen állsz a következő kihívásra? Próbáld meg a nyelvet angolra cseré
 Van kérdésed vagy egy nehéz kép, ami nem működik? Írj egy megjegyzést alább, és oldjuk meg együtt. Boldog kódolást!  
 
 ![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

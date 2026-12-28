@@ -22,10 +22,6 @@ title: كيفية استخراج نص OCR في C# – دليل خطوة بخطو
 url: /ar/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج نص OCR في C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيفية استخراج OCR** من نموذج ممسوح ضوئيًا دون قضاء ساعات في كتابة محللات مخصصة؟ لست الوحيد. في العديد من المشاريع الواقعية—مثل معالجة الفواتير، مسح جوازات السفر، أو رقمنة الأرشيفات القديمة—تحتاج إلى طريقة موثوقة لاستخراج النص من ملف صورة. الخبر السار؟ مع Aspose.OCR يمكنك القيام بذلك ببضع أسطر فقط من C#.
@@ -251,8 +247,3 @@ Aspose.OCR يعمل على الصور، لكن يمكنك دمجه مع Aspose.P
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في مشاركته مع زملائك، وضع نجمة على المستودع، أو ترك تعليق بقصص نجاح OCR الخاصة بك. برمجة سعيدة! 
 
 ![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

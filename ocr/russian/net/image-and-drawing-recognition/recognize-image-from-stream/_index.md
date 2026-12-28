@@ -71,10 +71,6 @@ url: /ru/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить преобразование изображения в текст из потока с Aspose OCR
 
 В этом учебнике вы узнаете, как превратить необработанный поток изображения в поисковый, редактируемый текст с помощью **Aspose.OCR for .NET**. Независимо от того, создаёте ли вы конвейер обработки документов, автоматизируете ввод данных или просто экспериментируете с OCR, нижеописанные шаги проведут вас от PNG‑потока к чистой строке всего за несколько строк кода C#.
@@ -189,14 +185,8 @@ A: Чтобы добавить Aspose OCR в ваш набор инструме�
 **Тестировано с:** Aspose.OCR 24.12 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Преобразовать изображение в текст – выполнить OCR изображения по URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Как выполнить OCR изображения – выполнить OCR изображения в распознавании изображений OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Извлечь текст из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

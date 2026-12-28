@@ -19,10 +19,6 @@ title: Extrahování textu z obrázku v Pythonu – Průvodce asynchronním OCR
 url: /cs/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v Pythonu – průvodce asynchronním OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku v Pythonu**, ale zasekli jste se u části OCR? Nejste v tom sami. Mnoho vývojářů narazí na problém, když mají naskenovaný dokument a chtějí jej převést na prohledávatelný text, aniž by si trhali vlasy.
@@ -187,8 +183,3 @@ Klidně upravte kód podle vlastních pipeline – ať už budujete systém pro 
 - Integraci s webovým frameworkem jako FastAPI pro RESTful OCR službu.
 
 Šťastné programování a užívejte si převod naskenovaných obrázků na prohledávatelný, editovatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

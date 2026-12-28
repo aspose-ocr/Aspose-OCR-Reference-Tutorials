@@ -69,12 +69,6 @@ url: /vi/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Giá Trị Ngưỡng trong Nhận Diện Hình Ảnh OCR
 
 Chào mừng bạn đến với thế giới thú vị của Aspose.OCR cho .NET! Trong hướng dẫn này, bạn sẽ học **cách đặt ngưỡng** trong nhận diện hình ảnh OCR, khám phá sâu các khả năng của Aspose.OCR—một công cụ mạnh mẽ giúp nhận dạng ký tự quang học trở nên dễ dàng trong các ứng dụng .NET. Dù bạn là nhà phát triển dày dạn kinh nghiệm hay mới bắt đầu, chúng tôi sẽ hướng dẫn bạn từng bước để cải thiện độ chính xác OCR và nhận dạng kết quả OCR hình ảnh một cách tự tin.
@@ -234,10 +228,3 @@ Chúc mừng bạn đã hoàn thành hướng dẫn toàn diện về Aspose.OCR
 - [Cài Đặt OCR Image Recognition - Chỉ Định Ký Tự Bị Bỏ Qua](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản – Thực Hiện OCR Trên Hình Ảnh Từ URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Nhận Dạng Văn Bản Ảnh Với Aspose OCR Cho Nhiều Ngôn Ngữ](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

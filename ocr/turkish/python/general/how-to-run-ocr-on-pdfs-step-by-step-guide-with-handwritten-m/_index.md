@@ -23,10 +23,6 @@ title: PDF'lerde OCR Nasıl Çalıştırılır – El Yazısı Modu ile Adım Ad
 url: /tr/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'lerde OCR Çalıştırma – Tam Kılavuz
 
 Hiç **OCR nasıl çalıştırılır** sorusunu, dağınık el yazması içeren çok‑dilli bir PDF üzerinde merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—örneğin fatura dijitalleştirme ya da tarihi mektupların arşivlenmesi—düz metin çıkarımı yeterli olmuyor. Bu kılavuz, PDF'lerde OCR nasıl çalıştırılır, PDF OCR nasıl yüklenir, el yazması OCR moduna nasıl geçilir ve ardından **Hugging Face OCR modeli** ile imla ve dilbilgisi düzeltmeleri nasıl yapılır, adım adım gösteriyor.
@@ -219,8 +215,3 @@ Kendi belgelerinizle deneyin, farklı modellerle oynayın ya da bu hattı daha b
 - Model boyutunu daha da küçültmek için Hugging Face kuantizasyon tekniklerine derinlemesine bakın.
 
 Mutlu OCR kodlamaları!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

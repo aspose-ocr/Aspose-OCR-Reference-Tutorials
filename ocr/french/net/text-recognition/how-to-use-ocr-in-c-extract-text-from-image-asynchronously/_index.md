@@ -23,10 +23,6 @@ title: Comment utiliser l'OCR en C# – Extraire du texte d’une image de mani�
 url: /fr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser l’OCR en C# – Extraire du texte d’une image de façon asynchrone
 
 Vous avez déjà eu besoin de **comment utiliser l’OCR** sur un reçu, une facture ou un formulaire numérisé et vous vous êtes demandé pourquoi les exemples de code que vous trouvez sont soit incomplets, soit bloqués en mode synchrone ? Vous n’êtes pas seul. Dans de nombreuses applications réelles, vous voulez **extraire du texte d’une image** sans figer l’interface utilisateur, et vous voulez également la flexibilité de choisir la bonne langue pour la reconnaissance.  
@@ -218,8 +214,3 @@ Dans un script autonome, vous avez maintenant tout ce qu’il faut pour commence
 Prêt pour l’étape suivante ? Essayez de remplacer `OcrLanguage.English` par une autre langue, expérimentez différents formats d’image, ou connectez la sortie à une petite base de données. Les possibilités sont aussi vastes que les documents que vous devez lire.
 
 Des questions ou un problème ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

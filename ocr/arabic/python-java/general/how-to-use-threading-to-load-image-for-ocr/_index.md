@@ -24,10 +24,6 @@ title: كيفية استخدام الـ Threading لتحميل الصورة لل
 url: /ar/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تستخدم الـ Threading لتحميل صورة للتعرف الضوئي على الأحرف (OCR)
 
 هل تساءلت يومًا **كيف تستخدم الـ threading** لتحميل صورة للتعرف الضوئي على الأحرف (OCR) دون تجميد تطبيقك؟ هذا سيناريو يظهر سواء كنت تبني ماسحًا مكتبيًا، أو خدمة ويب، أو سكربت بسيط يعالج صورًا ضخمة. الخبر السار؟ بضع أسطر من بايثون والنمط الصحيح للـ threading سيجعل واجهة المستخدم سريعة بينما يعمل محرك الـ OCR بسحره.
@@ -205,8 +201,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

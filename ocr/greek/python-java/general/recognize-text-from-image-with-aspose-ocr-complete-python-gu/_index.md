@@ -48,10 +48,6 @@ title: Αναγνώριση κειμένου από εικόνα με το Aspos
 url: /el/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός Python
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει ταυτόχρονα ταχύτητα και ακρίβεια; Δεν είστε μόνοι. Στον κόσμο του αυτοματισμού εγγράφων, η δυνατότητα **να εκτελείτε OCR σε εικόνες** αποτελεί καθημερινή απαίτηση — είτε ψηφιοποιείτε αποδείξεις, σαρώνετε διαβατήρια ή εξάγετε δεδομένα από πολυγλωσσικές πινακίδες.
@@ -257,7 +253,6 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 ![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
 
-
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
@@ -265,8 +260,3 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

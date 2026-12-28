@@ -22,10 +22,6 @@ title: การประมวลผลล่วงหน้าภาพ OCR �
 url: /th/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพ OCR ใน C# – คู่มือฉบับสมบูรณ์พร้อมฟิลเตอร์
 
 เคยเจอปัญหา **การเตรียมภาพ OCR** เพราะสแกนของคุณเอียง, มีเม็ดสี, หรืออ่านยากไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ภาพใบเสร็จที่สั่นหรือแบบฟอร์มสแกนที่มีสัญญาณรบกวนทำให้เครื่อง OCR ให้ผลลัพธ์เป็นตัวอักษรไร้สาระแทนข้อมูลที่มีประโยชน์  
@@ -191,8 +187,3 @@ Total: $123.45
 จำไว้ว่า กุญแจสู่ OCR ที่ดีไม่ใช่แค่เครื่องยนต์ที่ทรงพลัง—แต่เป็นอินพุตที่สะอาด การลดสัญญาณรบกวนและจัดแนวข้อความให้ตรงจะให้โอกาส recognizer ประสบความสำเร็จสูงสุด  
 
 ลองปรับค่าฟิลเตอร์, ทดลองรูปแบบไฟล์ต่าง ๆ, หรือผสานวิธีนี้กับไลบรารี Aspose อื่น ๆ หากเจอปัญหาใด ๆ แสดงความคิดเห็นด้านล่างหรือดูเอกสารอย่างเป็นทางการของ Aspose เพื่อเจาะลึกแต่ละคลาสฟิลเตอร์ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 画像でOCRを実行 – Aspose OCRで精度を向上させる
 url: /ja/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像で OCR を実行 – Aspose OCR で精度向上
 
 画像ファイルに対して **perform OCR on image** を実行したいのに、出力が文字化けしてしまうことはありませんか？ あなたは一人ではありません。実際のプロジェクトでは、ノイズが多い、傾いたスキャンが最高の OCR エンジンさえも混乱させ、まるで猫がキーボードを歩いたかのようなテキストになってしまいます。
@@ -234,8 +230,3 @@ class Program
 フィルタの強度を変えてみたり、異なる画像形式で試したり、より大規模なドキュメント処理サービスに組み込んでみてください。OCR パイプラインが固まれば、可能性は無限大です。
 
 質問や面白いユースケースがあれば下のコメント欄で教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

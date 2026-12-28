@@ -33,10 +33,6 @@ title: Wyodrębnij tekst z obrazu – odczytaj tekst z obszaru przy użyciu OCR
 url: /pl/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu – Odczyt tekstu z regionu przy użyciu OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale istotna jest tylko konkretna część — na przykład całkowita kwota na fakturze? Nie jesteś jedyny. W wielu rzeczywistych projektach będziesz musiał **odczytać tekst z regionu** zamiast analizować cały obraz. Na szczęście, kilka linijek Pythona pozwala wczytać obraz do OCR, zdefiniować region zainteresowania (ROI) i wyciągnąć dokładnie te znaki, które są potrzebne.
@@ -236,8 +232,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

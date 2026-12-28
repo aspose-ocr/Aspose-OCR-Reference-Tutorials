@@ -22,10 +22,6 @@ title: Cách Tăng Độ Tương Phản trong OCR – Hướng Dẫn Toàn Diệ
 url: /vi/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tăng Độ Tương Phản trong OCR – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tăng độ tương phản** trong OCR để một bản scan mờ nhạt đột nhiên trở nên rõ ràng như pha lê? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một mức tăng độ tương phản vừa phải có thể là sự khác biệt giữa một chuỗi rối loạn và văn bản hoàn toàn đọc được.  
@@ -233,8 +229,3 @@ Chúng tôi đã đi qua **cách tăng độ tương phản** trong một pipeli
 Hãy thoải mái thử nghiệm—điều chỉnh các tham số bộ lọc, thay thế bằng các bộ lọc Aspose khác, hoặc tích hợp mã này vào một dịch vụ nhập liệu tài liệu lớn hơn. Các khái niệm bạn học ở đây có thể áp dụng cho bất kỳ kịch bản .NET OCR nào, dù bạn đang quét biên lai, xử lý hộ chiếu, hay xây dựng một kho lưu trữ có thể tìm kiếm.
 
 Có thêm câu hỏi? Để lại bình luận, thử tutorial tiếp theo về “Batch OCR with Aspose”, hoặc khám phá tài liệu chính thức của Aspose.OCR để biết các tính năng nâng cao như gói ngôn ngữ và từ điển tùy chỉnh. Chúc lập trình vui vẻ, và tận hưởng độ rõ nét mới trong kết quả OCR của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR으로 배치 OCR 수행하기 – 전체 파이썬 가이드
 url: /ko/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR로 배치 OCR 수행하기 – 전체 Python 가이드
 
 전체 스캔된 PDF 또는 사진 폴더를 **배치 OCR** 하는 방법을 고민해 본 적 있나요? 별도의 스크립트를 파일마다 작성하지 않아도 됩니다. 실제 파이프라인에서는 **이미지에서 텍스트 추출**하고, 맞춤법 오류를 정리한 뒤 할당한 AI 리소스를 해제해야 할 때가 많습니다. 이 튜토리얼에서는 Aspose OCR(가벼운 AI 후처리기)와 몇 줄의 Python 코드만으로 이를 구현하는 방법을 자세히 보여드립니다.
@@ -206,8 +202,3 @@ ai_processor.free_resources()
 배치 OCR은 복잡할 필요가 없습니다. Aspose OCR과 가벼운 AI 모델을 결합하면 **이미지에서 텍스트 추출**, **맞춤법 검사 적용**, **OCR 오류 교정**, **AI 리소스 해제**를 한 번에 해결하는 **원스톱 솔루션**을 얻을 수 있습니다. 테스트 폴더에서 스크립트를 실행해 보고, GPU 레이어 수를 하드웨어에 맞게 조정하면 몇 분 안에 프로덕션 수준 파이프라인을 구축할 수 있습니다.
 
 모델 튜닝, PDF 처리, 웹 서비스 연동 등에 대한 질문이 있으면 아래 댓글을 남기거나 GitHub에서 저에게 ping 주세요. 즐거운 코딩 되시고, OCR이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

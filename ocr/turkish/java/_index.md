@@ -52,10 +52,6 @@ url: /tr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Eğitimi – Kapsamlı Kılavuzlar ve Örnekler
 
 ## Giriş
@@ -145,10 +141,3 @@ A: Görüntüyü ön işleme tabi tutun (ikilileştirme, gürültü giderme), e�
 - [Aspose OCR Tam Java OCR Eğitimi ile Metin Görüntüsü Tanıma](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java'da Lisans Nasıl Ayarlanır ve Aspose.OCR Lisansı Nasıl Doğrulanır](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

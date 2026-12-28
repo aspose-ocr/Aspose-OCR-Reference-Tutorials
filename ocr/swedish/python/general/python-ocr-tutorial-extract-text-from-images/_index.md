@@ -23,10 +23,6 @@ title: Python OCR-handledning – Extrahera text från bilder
 url: /sv/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR-handledning – Extrahera text från bilder
 
 Har du någonsin undrat hur du kan förvandla ett rörigt kvittobild till ren, sökbar text? Du är inte ensam. Enligt min erfarenhet är det största hindret inte OCR-motorn i sig utan att få bilden i rätt format och extrahera ren text utan problem.  
@@ -225,8 +221,3 @@ Nu när du har bemästrat **python ocr tutorial**, överväg att utforska:
 Känn dig fri att experimentera: prova olika bildformat, justera kontrasten eller byta språk. OCR‑landskapet är brett, och de färdigheter du just har lärt dig är en solid grund för alla dokument‑automatiseringsprojekt.
 
 Lycka till med kodandet, och må din text alltid vara läsbar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

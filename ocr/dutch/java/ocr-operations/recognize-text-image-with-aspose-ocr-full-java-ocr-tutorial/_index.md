@@ -25,15 +25,6 @@ title: java ocr voorbeeld – Tekstafbeelding herkennen met Aspose OCR – Volle
 url: /nl/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java ocr voorbeeld – Tekst in afbeelding herkennen – Complete Aspose OCR Java Tutorial
 
 Als je op zoek bent naar een **java ocr voorbeeld** dat je in staat stelt **tekst uit afbeelding** bestanden snel en betrouwbaar te **extraheren**, ben je op de juiste plek. In veel real‑world projecten is het grootste obstakel niet de OCR‑engine zelf, maar het krijgen van de juiste configuratie—vooral wanneer je GPU‑versnelling en hoge nauwkeurigheid wilt. Deze tutorial leidt je door een volledig, uitvoerbaar Java‑programma dat laat zien **hoe OCR voor te bewerken**, gebruik maakt van Aspose OCR’s fluent builder, en zelfs een tip geeft voor het later maken van een **searchable PDF with OCR**.
@@ -223,8 +214,3 @@ A: De `PreprocessFilter`‑enum bevat opties zoals `GaussianBlur`, `MedianFilter
 **Laatst bijgewerkt:** 2026-02-27  
 **Getest met:** Aspose.OCR 23.10 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

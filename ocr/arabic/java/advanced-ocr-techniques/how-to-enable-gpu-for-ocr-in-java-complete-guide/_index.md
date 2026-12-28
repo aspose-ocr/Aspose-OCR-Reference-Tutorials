@@ -43,10 +43,6 @@ title: كيفية تمكين GPU لتقنية OCR في Java – دليل كام�
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU لتقنية OCR في جافا – دليل كامل
 
 إذا كنت تبحث عن **كيفية تمكين GPU** لمسار OCR الخاص بك وتقليل وقت المعالجة بشكل كبير، فقد وصلت إلى المكان الصحيح. تسريع GPU ينقل عبء استخراج النص من وحدة المعالجة المركزية إلى بطاقة الرسومات، وهو أمر ذو قيمة خاصة عندما تعمل مع مسحات عالية الدقة أو تعالج آلاف الصفحات دفعة واحدة.
@@ -245,8 +241,3 @@ ocrEngine.setLogLevel(OcrLogLevel.DEBUG);
 - [التعرف على صورة النص باستخدام Aspose Ocr GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [استخراج النص من صورة باستخدام Aspose Ocr Java دليل سريع](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [معالجة دفعات OCR للصور في جافا استخراج النص من ملفات PNG بسرعة](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

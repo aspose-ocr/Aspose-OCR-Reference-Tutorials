@@ -48,10 +48,6 @@ title: C# में बैच OCR प्रोसेसिंग – छवि�
 url: /hi/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR प्रोसेसिंग – इमेज को तेज़ी से टेक्स्ट में बदलें
 
 क्या आपने कभी सोचा है कि **बैच OCR प्रोसेसिंग** पूरे फ़ोल्डर की स्कैन फ़ाइलों को बिना प्रत्येक फ़ाइल के लिए अलग लूप लिखे कैसे किया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस ऑटोमेशन, पुराने दस्तावेज़ों का अभिलेखीयकरण, या यहाँ तक कि एक साधारण व्यक्तिगत फोटो‑टू‑टेक्स्ट यूटिलिटी—आपको **इमेज को टेक्स्ट में बदलना** बड़े पैमाने पर करना पड़ता है।  
@@ -293,8 +289,3 @@ connection.Execute(
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

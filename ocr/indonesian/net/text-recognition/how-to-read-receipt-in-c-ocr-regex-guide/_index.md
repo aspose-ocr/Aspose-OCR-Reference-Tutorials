@@ -23,10 +23,6 @@ title: Cara Membaca Resi di C# – Panduan OCR + Regex
 url: /id/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Struk di C# – Panduan OCR + Regex
 
 Pernah bertanya-tanya **cara membaca struk** tanpa harus mengetik setiap baris secara manual? Di banyak aplikasi usaha kecil Anda perlu mengambil total jumlah dari foto struk, dan melakukannya secara manual menghilangkan manfaat otomatisasi. Kabar baik? Dengan Aspose OCR Anda dapat membiarkan mesin melakukan pekerjaan berat, kemudian ekspresi reguler sederhana akan menemukan totalnya. Dalam tutorial ini kami akan membahas **proses struk dengan OCR**, mengekstrak jumlah menggunakan regex, dan menghasilkan nilai total yang siap pakai.
@@ -306,8 +302,3 @@ Kami telah membahas **cara membaca struk** dalam C# menggunakan Aspose OCR, la
 Siap untuk langkah selanjutnya? Cobalah memperluas solusi untuk mengambil item baris individual, menghitung pajak secara otomatis, atau mengintegrasikan dengan API pelacakan pengeluaran. Dan jika Anda menemukan struk yang mematahkan pola, ingat bahwa pendekatan **regex temukan total** hanyalah titik awal—Anda selalu dapat menyesuaikan pola agar cocok dengan locale spesifik Anda.
 
 Selamat coding, semoga proses struk Anda cepat, akurat, dan sepenuhnya otomatis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

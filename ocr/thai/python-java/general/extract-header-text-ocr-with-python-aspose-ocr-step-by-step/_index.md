@@ -21,10 +21,6 @@ title: สกัดข้อความส่วนหัวด้วย OCR �
 url: /th/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความส่วนหัวด้วย OCR – บทแนะนำเต็มของ Python Aspose OCR
 
 เคยต้องการ **extract header text OCR** จากใบแจ้งหนี้ที่สแกนแล้วแต่ไม่อยากประมวลผลทั้งหน้าไหม? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของโลกจริง ส่วนหัวมักมีข้อมูลที่สำคัญที่สุด—หมายเลขใบแจ้งหนี้, วันที่, ชื่อผู้ขาย—การดึงข้อมูลนี้ออกอย่างรวดเร็วสามารถประหยัดงานต่อไปได้มาก
@@ -233,8 +229,3 @@ A: รุ่นทดลองให้ใช้ได้สูงสุด 10 �
 ต่อไปคุณอาจสำรวจ **extract specific area text** สำหรับโซนอื่น ๆ เช่น ส่วนท้ายหรือรายการสินค้า หรือผสานวิธีนี้กับตัวแปลง PDF‑to‑image เพื่ออัตโนมัติ pipeline ของเอกสารทั้งหมด ความเป็นไปได้ไม่มีที่สิ้นสุด—เพียงจำไว้ว่าให้พิกัด ROI ของคุณแม่นยำและภาพของคุณมีความละเอียดสูง  
 
 มีเลย์เอาต์ที่ซับซ้อน? แชร์ในคอมเมนต์และเราจะปรับ ROI ร่วมกัน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 清理 AI 生成文字 – 開啟拼寫檢查與自動更正
 url: /zh-hant/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 清理 AI 生成文字 – 啟用拼寫檢查與自動校正
 
 有沒有遇過從大型語言模型（LLM）得到的段落，乍看之下還不錯，卻暗藏許多狡猾的錯字？這就是經典的 **clean ai generated text** 問題，而且發生的頻率比你想像的還要高。在本教學中，我們將一步步說明 **如何啟用拼寫檢查**、掛接內建的後處理器，最終得到可直接放入應用程式的精緻、已自動校正的輸出。
@@ -191,8 +187,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *快樂寫程式！如果在 **cleaning AI generated text** 時遇到任何怪異情況，歡迎在下方留言或於 Twitter 私訊我。讓我們一起讓輸出保持閃亮。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

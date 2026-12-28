@@ -24,10 +24,6 @@ title: Cómo enderezar una imagen – Guía completa con OCR
 url: /es/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Enderezar una Imagen – Guía Completa con OCR
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** que salió de un escáner barato? No estás solo. Una página torcida se ve poco profesional y, lo que es más importante, la inclinación puede desorientar a cualquier motor OCR que intente **reconocer texto de una imagen**.  
@@ -202,8 +198,3 @@ Siéntete libre de experimentar con diferentes umbrales, radios de eliminación 
 ---
 
 *¡Feliz codificación! Si tienes problemas, deja un comentario abajo—estaré encantado de ayudarte a afinar la pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

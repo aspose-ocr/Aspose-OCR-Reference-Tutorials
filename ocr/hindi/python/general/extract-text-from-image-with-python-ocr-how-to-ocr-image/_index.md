@@ -57,10 +57,6 @@ title: Python OCR के साथ छवि से टेक्स्ट नि
 url: /hi/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR के साथ इमेज से टेक्स्ट निकालें – OCR कैसे करें
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी “Ł”, “Ž”, या “ß” जैसे अजीब सिंबल्स को संभाल सकती है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे स्कैन किए हुए रसीदें, बहुभाषी साइनज, या ऐतिहासिक दस्तावेज़—में **स्पेशल कैरेक्टर्स को पहचानने** की क्षमता एक उपयोगी डेटासेट और एक डेड‑एंड के बीच का अंतर बन सकती है।
@@ -294,8 +290,3 @@ A: बिल्कुल। `main` फ़ंक्शन को `Path(folder).gl
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

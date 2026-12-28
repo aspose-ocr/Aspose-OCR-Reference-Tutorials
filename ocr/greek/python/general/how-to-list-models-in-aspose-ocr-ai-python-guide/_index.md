@@ -24,10 +24,6 @@ title: Πώς να καταγράψετε τα μοντέλα στο Aspose OCR 
 url: /el/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λίστα Μοντέλων στο Aspose OCR AI – Οδηγός Python
 
 Έχετε αναρωτηθεί **πώς να λίστα μοντέλων** που είναι ήδη εγκατεστημένα στο μηχάνημά σας όταν εργάζεστε με το Aspose OCR AI; Δεν είστε ο μόνος που αντιμετωπίζει αυτό το πρόβλημα. Σε πολλά έργα χρειάζεται να ελέγξετε το φάκελο μοντέλων, να επιβεβαιώσετε ποια μοντέλα υπάρχουν ή ακόμη και να εντοπίσετε ένα ελλιπές μοντέλο—όλα χωρίς να βγείτε από το Python REPL.
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 ![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
 
 *Image alt text:* **how to list models screenshot** (fulfills primary keyword requirement).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

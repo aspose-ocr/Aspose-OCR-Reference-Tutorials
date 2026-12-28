@@ -52,10 +52,6 @@ title: Java में ROI पर OCR करें – पूर्ण Aspose OCR
 url: /hi/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में ROI पर OCR करें – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **जावा में ROI पर OCR कैसे किया जाए**? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं, *“इन्भॉइस की पूरी इमेज स्कैन किए बिना केवल टेबल भाग को कैसे निकालें?”* इस गाइड में हम बिल्कुल वही दिखाएंगे कि **जावा में ROI पर OCR कैसे किया जाए** Aspose OCR का उपयोग करके, और यह भी दिखाएंगे कि **क्षेत्र में टेक्स्ट कैसे पहचाना जाए** जब विभिन्न भाषाएँ एक साथ दिखाई देती हों।
@@ -257,8 +253,3 @@ public class RoiDemo {
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

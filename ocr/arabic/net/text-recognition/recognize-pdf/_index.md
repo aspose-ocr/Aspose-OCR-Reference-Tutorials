@@ -38,10 +38,6 @@ url: /ar/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام .NET و Aspose.OCR (how to ocr pdf)
 
 ## مقدمة
@@ -175,14 +171,8 @@ foreach (var result in results)
 **تم الاختبار مع:** Aspose.OCR 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [تحويل الصورة إلى نص – إجراء OCR على صورة من URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [كيفية استخراج جدول من صورة باستخدام Aspose.OCR لـ .NET](/ocr/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -45,10 +45,6 @@ title: التعرف الضوئي على النص المنظم في بايثون 
 url: /ar/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف الضوئي على النصوص المهيكلة في بايثون – دليل كامل
 
 هل تساءلت يومًا كيف تقوم بـ **structured text OCR** لملاحظة مكتوبة يدويًا دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **load image OCR** والحفاظ على تنسيق الصفحة الأصلي. الخبر السار؟ Aspose OCR for Python يجعل الأمر سهلًا، ويمكنك حتى إضافة تدقيق إملائي مدفوع بالذكاء الاصطناعي كخطوة **OCR post processing** نظيفة.
@@ -257,8 +253,3 @@ for ent in doc.ents:
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

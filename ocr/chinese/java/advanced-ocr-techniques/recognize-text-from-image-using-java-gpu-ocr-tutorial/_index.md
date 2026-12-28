@@ -60,10 +60,6 @@ title: 使用 Java 进行图像文字识别 – GPU OCR 教程
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 进行图像文字识别 – GPU OCR 教程
 
 是否曾想过在 Java 应用中**从图像中识别文字**而不让 CPU 彻底卡死？你并非唯一。当你把一个多兆字节的 TIFF 文件交给传统的 OCR 库时，界面会卡顿，服务器会崩溃，你甚至会质疑所有过去的设计决策。  
@@ -269,8 +265,3 @@ A: Aspose OCR 在干净的 300 DPI 扫描件上报告超过 95 % 的准确�
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

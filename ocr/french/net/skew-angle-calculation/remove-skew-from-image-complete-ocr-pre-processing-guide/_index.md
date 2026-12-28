@@ -23,10 +23,6 @@ title: Supprimer l’inclinaison de l’image – Guide complet de prétraitemen
 url: /fr/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer l’inclinaison d’une image – Guide complet de pré‑traitement OCR
 
 Vous avez déjà eu besoin de **supprimer l’inclinaison d’une image** avant de l’alimenter à un moteur OCR ? Vous n’êtes pas le seul—les documents numérisés, les photos de reçus ou les captures d’écran arrivent souvent inclinés, et ce petit angle peut saboter la reconnaissance de texte.  
@@ -240,8 +236,3 @@ Nous avons montré comment **supprimer l’inclinaison d’une image**, **rédui
 Prêt pour l’étape suivante ? Essayez d’ajouter un `BinarizeFilter` pour forcer la sortie en noir et blanc, ou expérimentez différents niveaux de `ContrastBoostFilter` pour voir comment ils affectent la précision de la reconnaissance. Plus vous jouerez avec le pipeline, mieux vous comprendrez comment chaque filtre contribue à un résultat OCR propre.
 
 Bon codage, et que vos images restent toujours droites !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

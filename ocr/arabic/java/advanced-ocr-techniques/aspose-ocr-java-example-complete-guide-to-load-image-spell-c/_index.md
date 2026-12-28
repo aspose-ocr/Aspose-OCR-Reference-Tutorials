@@ -32,10 +32,6 @@ title: مثال Aspose OCR بلغة Java – دليل شامل لتحميل ال
 url: /ar/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال Aspose OCR Java – دليل شامل لتحميل الصورة، تصحيح الإملاء، ومعالجة OCR
 
 هل احتجت إلى **مثال Aspose OCR Java** يعمل مباشرةً دون تعديل؟ لست وحدك—غالبًا ما ينظر المطورون إلى لقطة شاشة غير واضحة ويتساءلون لماذا النص المستخرج فوضوي. الخبر السار هو أن محرك OCR من Aspose يأتي مدمجًا مع تصحيح إملائي، ويمكنك حتى توصيل قائمة كلماتك الخاصة. في هذا الدرس سنستعرض كيفية تحميل صورة OCR، تفعيل ميزة التصحيح، اختيارياً ضبط قاموس مخصص، وأخيرًا معالجة صورة OCR للحصول على نص نظيف وقابل للقراءة.
@@ -185,8 +181,3 @@ The OCR engine has successfully recognized and corrected the content.
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

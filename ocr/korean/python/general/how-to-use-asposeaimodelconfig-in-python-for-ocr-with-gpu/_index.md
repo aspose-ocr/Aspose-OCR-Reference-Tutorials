@@ -64,10 +64,6 @@ title: GPU를 사용한 OCR을 위해 Python에서 AsposeAIModelConfig 사용 �
 url: /ko/python/general/how-to-use-asposeaimodelconfig-in-python-for-ocr-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 GPU를 사용한 OCR을 위한 AsposeAIModelConfig 사용 방법
 
 If you need to **how to use asposeaimodelconfig** to boost the accuracy of your OCR pipeline, this guide shows you a complete, runnable example. You’ll see how to configure a HuggingFace model, run part of it on the GPU, add a simple post‑processor, and retrieve AI‑enhanced text—all with the Aspose OCR Python SDK.
@@ -216,8 +212,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Python에서 OCR post‑processing을 위한 AsposeAI 사용 방법](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [Python에서 Aspose OCR 및 AI post‑processor를 사용해 이미지에 OCR 수행하기](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [Python으로 Aspose OCR에서 언어 설정하기 – 전체 가이드](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

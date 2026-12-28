@@ -9,10 +9,6 @@ url: /ko/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – Aspose.OCR 로 라인 인식
 
 ## 소개
@@ -155,10 +151,3 @@ A5: 포괄적인 시스템 요구 사항은 [문서](https://reference.aspose.co
 **최종 업데이트:** 2026-02-22  
 **테스트 환경:** Aspose.OCR 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

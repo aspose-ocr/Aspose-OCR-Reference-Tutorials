@@ -23,10 +23,6 @@ title: Java에서 OCR 사용 방법 – 다중 페이지 PDF에서 텍스트 추
 url: /ko/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 사용 방법 – 다중 페이지 PDF에서 텍스트 추출
 
 **How to use OCR**을 Java 프로젝트에서 사용하고 싶으신가요? PDF 내부 텍스트 레이어에 의존하지 않고 PDF 파일에서 텍스트를 추출해야 했던 적이 있다면, 여기서 해결책을 찾을 수 있습니다. 이 튜토리얼은 **PDF에서 텍스트 인식**, PDF를 텍스트로 변환, 그리고 **OCR 다중 페이지 PDF**를 한 번의 호출로 처리하는 완전하고 실행 가능한 솔루션을 단계별로 안내합니다.
@@ -213,8 +209,3 @@ System.out.println(json);
 문제가 발생하면 Aspose 포럼에서 도움을 받을 수 있으며, API 레퍼런스는 여기서 사용된 모든 메서드에 대한 자세한 정보를 제공합니다.
 
 행복한 코딩 되세요, 그리고 고정된 스캔을 검색 가능한 텍스트로 변환하는 즐거움을 누리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

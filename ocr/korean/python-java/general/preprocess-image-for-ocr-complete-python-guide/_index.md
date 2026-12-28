@@ -51,10 +51,6 @@ title: OCR을 위한 이미지 전처리 – 완전한 파이썬 가이드
 url: /ko/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 전처리 – 완전한 Python 가이드
 
 텍스트가 아주 선명하게 나오도록 **OCR용 이미지 전처리** 방법이 궁금했나요? 당신만 그런 것이 아닙니다—많은 개발자들이 OCR 엔진이 깨진 문자를 출력할 때, 특히 기울어지거나 잡음이 많은 키릴 문자 스캔에서 벽에 부딪히곤 합니다. 좋은 소식은? 잘 설계된 이미지 전처리 파이프라인은 인식률을 크게 향상시킬 수 있습니다.
@@ -277,17 +273,10 @@ Ready for the next challenge? Try swapping the language model to Arabic, experim
 
 Happy coding, and may your OCR results be ever crystal‑clear!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

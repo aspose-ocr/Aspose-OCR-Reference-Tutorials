@@ -44,10 +44,6 @@ title: Jak spustit OCR v Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak spustit OCR** na dávce naskenovaných PDF souborů, aniž byste strávili hodiny laděním nastavení? Nejste v tom sami. V mnoha projektech je první překážkou prostě získat spolehlivý text z obrázku a rozdíl mezi nejistým výsledkem a čistým výstupem často spočívá v několika chytrých krocích.
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

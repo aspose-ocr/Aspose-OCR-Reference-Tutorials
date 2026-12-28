@@ -24,10 +24,6 @@ title: Cách cải thiện OCR trong C# – Cân chỉnh, giảm nhiễu và xoa
 url: /vi/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cải Thiện OCR trong C# – Cân Đối, Loại Bỏ Nhiễu & Xoay Ảnh
 
 Bạn đã bao giờ tự hỏi **cách cải thiện OCR** khi làm việc với các bản scan gợn, nhiễu hạt chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi engine OCR trả về những ký tự vô nghĩa vì ảnh nguồn bị nghiêng hoặc đầy các điểm nhiễu. Tin tốt là gì? Chỉ với vài dòng C#, bạn có thể tự động làm thẳng trang, loại bỏ nhiễu và tăng độ chính xác nhận dạng.
@@ -210,8 +206,3 @@ Nếu bạn quan tâm đến các kỹ thuật **c# deskew image** ngoài Aspose
 ---
 
 Vậy là xong! Bây giờ bạn đã có một cách tiếp cận vững chắc, sẵn sàng cho môi trường sản xuất để **cải thiện OCR** trong C#. Hãy thử nghiệm các cài đặt, thêm một vài ảnh nữa và quan sát chất lượng nhận dạng tăng lên. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

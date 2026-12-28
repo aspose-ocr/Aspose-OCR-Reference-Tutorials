@@ -23,10 +23,6 @@ title: Hur man efterbehandlar OCR – Extrahera text med koordinater i Python
 url: /sv/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man efterbehandlar OCR – Extrahera text med koordinater i Python
 
 Har du någonsin behövt **how to post‑process OCR** resultat eftersom den råa utdata var brusig eller feljusterad? Du är inte ensam. I många verkliga projekt—fakturaskanning, kvitto‑digitalisering eller till och med förstärkning av AR‑upplevelser—ger OCR‑motorn dig råa ord, men du måste fortfarande rensa dem och hålla reda på var varje ord finns på sidan. Det är där ett strukturerat utdata‑läge kombinerat med en AI‑driven efterbehandlare glänser.
@@ -249,8 +245,3 @@ Om du har de riktiga biblioteken installerade kommer skriptet att bearbeta din `
 Du har nu ett gediget, end‑to‑end‑recept för **how to post‑process OCR** och pålitligt **extrahera text med koordinater**. Genom att aktivera strukturerat utdata, skicka resultatet genom ett AI‑korrigeringslager och bevara de ursprungliga bounding‑boxes kan du förvandla brusiga OCR‑skanningar till ren, rumsligt medveten text redo för efterföljande uppgifter som PDF‑generering, automatisering av datainmatning eller förstärkta‑realitets‑överlappningar.
 
 Redo för nästa steg? Prova att byta ut stub‑AI:n mot ett OpenAI `gpt‑4o‑mini`‑anrop, eller integrera pipelinen i en FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

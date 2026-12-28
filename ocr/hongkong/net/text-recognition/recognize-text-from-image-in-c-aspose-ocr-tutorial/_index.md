@@ -20,10 +20,6 @@ title: 在 C# 中從圖片辨識文字 – Aspose OCR 教學
 url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識影像文字 – 完整 Aspose OCR 指南
 
 有沒有曾經需要**辨識影像文字**，卻不確定該選哪個函式庫？你並不孤單——許多開發者在收到文件照片時都會碰到同樣的問題。好消息是？使用 Aspose OCR，你只需幾行 C# 程式碼就能將圖片轉換成可編輯的文字，甚至還能直接取得拼寫檢查過的結果。
@@ -176,8 +172,3 @@ Aspose OCR 也能即時從 PDF 中擷取影像。將 PDF 頁面載入為影像
 歡迎嘗試不同的影像格式、調整語言設定，或將此程式碼整合至更大的工作流程中。若遇到問題，Aspose OCR 文件是很好的參考，但上述程式碼在大多數日常情境下應可直接使用。
 
 祝開發順利，願你的影像永遠足夠清晰，輕鬆**辨識影像文字**！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

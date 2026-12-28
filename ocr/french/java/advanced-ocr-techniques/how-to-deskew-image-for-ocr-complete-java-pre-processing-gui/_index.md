@@ -61,10 +61,6 @@ title: Comment deskew une image pour l'OCR – guide complet de pré‑traitemen
 url: /fr/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image pour l'OCR – guide complet de prétraitement Java
 
 Vous vous êtes déjà demandé **how to deskew image** avant de les fournir à un moteur OCR ? Vous n'êtes pas seul. Dans de nombreux projets réels—pensez aux factures numérisées, aux formulaires manuscrits ou aux archives de vieux journaux—un scan de travers peut compromettre la précision de la reconnaissance. Bonne nouvelle ? Avec seulement quelques lignes de Java et la bibliothèque Aspose OCR, vous pouvez redresser, nettoyer et binariser vos images afin que le moteur OCR les lise comme un pro.
@@ -242,10 +238,3 @@ Si vous avez rencontré des problèmes ou avez des idées d’améliorations, la
 - [Prétraiter l’image OCR en Java pour améliorer la précision et extraire le texte](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Réduire le bruit d’image en OCR avec Aspose – Guide complet Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Calculer l’angle d’inclinaison avec Aspose OCR Java – Guide complet](/ocr/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

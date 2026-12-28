@@ -20,10 +20,6 @@ title: 去除圖像傾斜 – 完整 OCR 前處理指南
 url: /zh-hant/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移除影像傾斜 – 完整 OCR 前處理指南
 
 有沒有需要在將影像送入 OCR 引擎前 **移除影像傾斜** 的情況？你並不孤單——掃描文件、收據照片或螢幕截圖常常會傾斜，而這微小的角度就可能破壞文字辨識。  
@@ -217,8 +213,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 準備好進一步挑戰了嗎？可以嘗試加入 `BinarizeFilter` 以產生黑白輸出，或試驗不同的 `ContrastBoostFilter` 等級，觀察其對辨識準確度的影響。你對管線玩得越多，就越能了解每個濾鏡如何共同打造乾淨的 OCR 結果。
 
 祝程式開發順利，願你的影像永遠保持筆直！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

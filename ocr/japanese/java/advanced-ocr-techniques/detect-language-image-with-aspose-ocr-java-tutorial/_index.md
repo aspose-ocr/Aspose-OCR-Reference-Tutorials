@@ -48,10 +48,6 @@ title: Aspose OCR を使用した Java での画像からテキストへの OCR 
 url: /ja/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose OCRを使用した画像からテキストへのOCR
 
 **ocr image to text in Java** が必要で、画像が含む言語も判別したい場合、Aspose OCR は手間がかかりません。このチュートリアルでは、エンジンの設定方法、自動言語検出の有効化、PNGから検索可能なテキストの抽出、検出された言語コードの取得方法を、カスタム機械学習モデルを作成せずに学びます。
@@ -318,10 +314,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 - [Aspose OCR Javaチュートリアルで言語検出画像](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Javaで画像からテキストを読む 完全Aspose OCRガイド](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose OCRの検出領域モードを使用したJavaでの画像からテキスト抽出](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /pl/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obliczanie kąta pochylenia
 
 ## Wstęp
@@ -63,9 +59,3 @@ Pełny przewodnik C# pokazujący, jak używać Aspose OCR do prostowania obrazó
 
 ### [Samouczek dokumentu obróconego OCR – automatyczna korekta pochylenia i rotacji w C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Dowiedz się, jak automatycznie wykrywać i korygować pochylenie oraz rotację dokumentów w OCR przy użyciu Aspose.OCR w C#.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

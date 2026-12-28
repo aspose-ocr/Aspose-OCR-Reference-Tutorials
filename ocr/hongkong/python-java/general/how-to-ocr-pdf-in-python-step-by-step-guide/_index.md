@@ -22,10 +22,6 @@ title: 如何在 Python 中對 PDF 進行 OCR – 逐步指南
 url: /zh-hant/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中 OCR PDF – 步驟指南
 
 有沒有想過 **如何 OCR PDF**，當檔案只是一頁的圖片時？你並不是唯一有此疑問的人。在本教學中，我們將一步步說明如何 OCR PDF 檔案、從 PDF 中擷取文字，並將掃描版 PDF 轉換為可搜尋的文字——全部使用純 Python 程式碼。
@@ -208,8 +204,3 @@ python ocr_pdf.py
 ## 結論
 
 我們已說明 **how to OCR PDF** 的 Python 實作，示範了乾淨的 **ocr pdf with python** 方法，教你如何 **extract text from PDF**，解析了 **recognize text from PDF** 的運作機制，最後提供可直接使用的程式碼片段，完成 **convert scanned PDF to text**。整個流程已完整包裝。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

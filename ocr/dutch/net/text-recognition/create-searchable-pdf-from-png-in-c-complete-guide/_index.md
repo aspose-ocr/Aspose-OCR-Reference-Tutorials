@@ -24,10 +24,6 @@ title: Maak een doorzoekbare PDF van PNG in C# – Complete gids
 url: /nl/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van PNG in C# – Complete gids
 
 Moet je **doorzoekbare pdf** maken van een PNG‑bestand in C#? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze hun gescande afbeeldingen zowel bekijkbaar **als** doorzoekbaar in tekst willen hebben. In deze tutorial lopen we de volledige pijplijn door: **afbeelding naar pdf converteren**, OCR uitvoeren om **tekst uit png te extraheren**, en uiteindelijk alles opslaan als een **PDF/A‑2b**‑conforme doorzoekbare document.  
@@ -219,8 +215,3 @@ We hebben je laten zien hoe je **doorzoekbare pdf** maakt van een PNG met Aspose
 4. Sla het bestand op en verifieer de doorzoekbare laag.
 
 Probeer het uit, pas de opties aan, en je hebt binnenkort een robuuste pijplijn om elke gescande afbeelding om te zetten in een archiveringsklare, doorzoekbare PDF. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

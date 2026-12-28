@@ -24,10 +24,6 @@ title: Cara OCR Massal – Ekstrak Teks dari Scan Secara Efisien
 url: /id/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR – Ekstrak Teks dari Scan Secara Efisien
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** tumpukan PDF yang dipindai tanpa kehilangan akal? Anda bukan satu-satunya—para pengembang terus bertanya, *“Bagaimana saya bisa mengekstrak teks dari scan sekaligus?”* Kabar baiknya, beberapa baris Python dapat mengubah pekerjaan membosankan itu menjadi alur kerja otomatis yang mulus.
@@ -228,8 +224,3 @@ Anda akan melihat teks mentah hasil OCR yang dicetak ke konsol.
 Kami baru saja membahas **cara batch OCR** seluruh direktori gambar yang dipindai dan **mengekstrak teks dari scan** ke dalam file JSON yang bersih dan dapat dibaca mesin. Pendekatannya sengaja sederhana: siapkan mesin sekali, arahkan ke folder, dan biarkan perpustakaan menangani pekerjaan berat. Dari sini Anda dapat:
 
 - Menghubungkan JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

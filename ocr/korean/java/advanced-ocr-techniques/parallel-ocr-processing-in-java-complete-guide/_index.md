@@ -44,10 +44,6 @@ title: Java에서 병렬 OCR 처리 – 완전 가이드
 url: /ko/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 병렬 OCR 처리 – 완전 가이드
 
 거대한 다중 페이지 TIFF 파일을 **병렬 OCR 처리**하고 싶지만 어떻게 확장해야 할지 몰랐던 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 수백 페이지에 달하는 문서가 등장하면 느린 단일 스레드 스캔에 끊임없이 씨름합니다.  
@@ -222,8 +218,3 @@ Page 2: Another line appears here.
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

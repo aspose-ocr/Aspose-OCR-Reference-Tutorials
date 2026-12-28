@@ -29,10 +29,6 @@ title: 在 C# 中使用 Aspose OCR 從圖片辨識文字 – 完整指南
 url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 於 C# 識別圖像文字 – 完整指南
 
 有沒有曾經需要 **從圖像中識別文字**，卻不確定哪個 API 能在不費力的情況下處理混合語言的圖片？你並不孤單。在許多實務應用中——例如收據掃描器或多語言標誌讀取器——你必須 **從 PNG 讀取文字**，同時希望引擎能自行判斷語言。
@@ -201,8 +197,3 @@ class AutoDetectExample
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

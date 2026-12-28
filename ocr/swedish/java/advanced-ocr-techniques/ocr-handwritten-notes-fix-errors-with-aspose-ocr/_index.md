@@ -49,10 +49,6 @@ title: Konvertera anteckningar till text – åtgärda fel med Aspose OCR
 url: /sv/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera anteckningar till text – åtgärda fel med Aspose OCR
 
 Om du behöver **konvertera anteckningar till text** och är trött på att manuellt rätta OCR‑fel, är du på rätt plats. Hand‑till‑text‑pipelines misstolkar ofta bokstäver, tappar tecken eller byter ut liknande symboler, vilket ger dig ett brusigt resultat som kräver tidskrävande rengöring. Aspose OCR:s inbyggda stavningskontrollmotor extraherar automatiskt **ren text** och kan utökas med en **anpassad ordlista** för domänspecifika vokabulärer. I den här **Java OCR‑handledningen** går vi igenom ett komplett, körbart exempel som laddar en skannad bild av dina anteckningar, kör OCR och returnerar polerad, sökbar text.
@@ -268,10 +264,3 @@ Känn dig fri att justera exemplet, lägga till dina egna ordlistor och dela din
 - [Hur man OCR‑bild i Java handskrivna anteckningar med stavningskontroll](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Detektera språk i bild med Aspose OCR Java‑handledning](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extrahera text från bild Java komplett OCR‑guide med stavningskontroll](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

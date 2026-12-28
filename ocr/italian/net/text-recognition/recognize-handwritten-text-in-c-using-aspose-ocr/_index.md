@@ -24,10 +24,6 @@ title: Riconoscere il testo manoscritto in C# usando Aspose OCR
 url: /it/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere il testo scritto a mano in C# usando Aspose OCR
 
 Ti è mai capitato di **riconoscere il testo scritto a mano** da una foto di una lista della spesa, ma il risultato sembrava un incomprensibile? Non sei solo—gli appunti scritti a mano sono notoriamente disordinati, e la maggior parte degli strumenti OCR generici inciampa sui loop corsivi.  
@@ -211,8 +207,3 @@ Se sei curioso di gestire altri formati immagine, consulta la documentazione di 
 **In sintesi:** Con poche righe di C# puoi riconoscere in modo affidabile **handwritten text** da un JPEG o documento scannerizzato, trasformando scarabocchi disordinati in stringhe pulite e ricercabili. Provalo, modifica i flag di preprocessing e guarda le tue note diventare immediatamente ricercabili.  
 
 Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να δημιουργήσετε EPUB από μια εικόνα σ
 url: /el/net/text-recognition/how-to-generate-epub-from-an-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε EPUB από μια εικόνα σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε EPUB** απευθείας από ένα αρχείο εικόνας; Ίσως έχετε σαρωμένες σελίδες, στιγμιότυπα οθόνης ή χειρόγραφα σημειώματα που θα θέλατε να μετατρέψετε σε ένα φορητό e‑book χωρίς την ταλαιπωρία της χειροκίνητης μεταγραφής. Τα καλά νέα είναι ότι με το Aspose.OCR μπορείτε **να μετατρέψετε εικόνα σε EPUB** με μία μόνο κλήση μεθόδου — χωρίς ενδιάμεσες PDF, χωρίς επιπλέον βιβλιοθήκες, μόνο καθαρός κώδικας.
@@ -275,8 +271,3 @@ ocrEngine.Settings.LayoutAnalysis = true;
 ## Συμπέρασμα
 
 Τώρα ξέρετε **πώς να δημιουργήσετε EPUB** από μια μοναδική εικόνα χρησιμοποιώντας το Aspose.OCR σε C#. Το tutorial κάλυψε τα πάντα, από την εγκατάσταση του SDK, τη φόρτωση της εικόνας, και την κλήση του `RecognizeToEpub
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

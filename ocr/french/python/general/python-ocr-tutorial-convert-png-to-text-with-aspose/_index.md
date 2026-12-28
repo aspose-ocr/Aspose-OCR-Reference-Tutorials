@@ -55,10 +55,6 @@ title: 'Tutoriel OCR Python : convertir un PNG en texte avec Aspose'
 url: /fr/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel OCR Python : convertir PNG en texte avec Aspose
 
 Si vous avez besoin d’un **tutoriel OCR python** qui transforme une image PNG en texte modifiable, ce guide vous fournit une solution complète, prête à l’emploi. Vous verrez comment installer la bibliothèque Aspose OCR, charger une image, exécuter le moteur de reconnaissance et afficher les résultats — le tout en quelques étapes concises.
@@ -263,8 +259,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Měření doby inferencí – Načíst model GGUF a optimalizovat GPU
 url: /cs/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Měření doby inference – Načtení GGUF modelu a optimalizace GPU
 
 Už jste někdy potřebovali **změřit dobu inference** velkého jazykového modelu, ale nevěděli jste, kde začít? Nejste sami — mnoho vývojářů narazí na stejnou překážku, když poprvé stáhnou GGUF soubor z Hugging Face a pokusí se jej spustit na smíšeném CPU/GPU nastavení.
@@ -219,8 +215,3 @@ Další kroky, které můžete zvážit:
 - Spojení modelu se skutečným OCR pipeline místo dummy textu, který jsme zde použili.
 
 Šťastné programování a ať vaše latence zůstane vždy nízká!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

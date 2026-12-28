@@ -46,10 +46,6 @@ url: /th/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความโดยใช้ OCR จากไฟล์ ZIP ด้วย Aspose.OCR สำหรับ .NET
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีดึงข้อความโดยใช้ OCR จากไฟล์ ZIP** ด้วย Aspose.OCR สำหรับ .NET ไม่ว่าคุณจะต้องการแปลงรูปสแกนเป็นสตริงที่ค้นหาได้, สร้าง pipeline การนำเข้าภาพจำนวนมาก, หรือสร้างที่เก็บเอกสารที่ค้นหาได้, ขั้นตอนต่อไปนี้ครอบคลุมทุกอย่าง—ตั้งแต่การติดตั้งไลบรารีจนถึงการพิมพ์ข้อความที่ได้รับการจดจำสำหรับแต่ละรูปภายในไฟล์ ZIP
@@ -239,11 +235,3 @@ A: แต่ละ `RecognitionResult` มีคุณสมบัติ `Confid
 - [ดึงข้อความจากรูปภาพโดยใช้การทำงาน OCR บนโฟลเดอร์](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [วิธีทำ OCR รูปภาพเป็นชุดด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [ดึงข้อความจากรูปภาพ – การตั้งค่า OCR กับ Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

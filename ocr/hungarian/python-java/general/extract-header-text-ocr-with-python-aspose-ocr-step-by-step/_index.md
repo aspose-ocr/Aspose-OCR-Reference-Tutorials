@@ -26,10 +26,6 @@ title: Fejléc szöveg kinyerése OCR-rel Python Aspose OCR használatával – 
 url: /hu/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejléc szöveg kinyerése OCR – Teljes Python Aspose OCR útmutató
 
 Valaha szükséged volt **extract header text OCR**-ra egy beolvasott számláról, de nem akartad az egész oldalt feldolgozni? Nem vagy egyedül. Sok valós‑világú folyamatban a fejléc tartalmazza a legkritikusabb információkat—számlaszám, dátum, szállító neve—így a gyors kinyerése sok későbbi munkát takaríthat meg.
@@ -244,8 +240,3 @@ Most már van egy **complete, citation‑worthy** útmutatód a **extract header
 Ezután érdemes lehet **extract specific area text**-et felfedezni más területeken, például láblécekben vagy tételsorokban, vagy kombinálni ezt a megközelítést egy PDF‑kép konverterrel a teljes dokumentum folyamatok automatizálásához. A lehetőségek végtelenek—csak ne feledd, hogy a ROI koordináták pontosak legyenek, és a képek nagy felbontásúak.
 
 Van egy bonyolult elrendezésed? Oszd meg a kommentekben, és együtt finomítjuk a ROI-t. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

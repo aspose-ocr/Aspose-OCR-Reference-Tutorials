@@ -45,10 +45,6 @@ title: C#でTIFFをテキストに変換 – 完全バッチOCRガイド
 url: /ja/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でTIFFをテキストに変換 – 完全バッチOCRガイド
 
 Ever needed to **convert TIFF to text** but weren’t sure where to start? You’re not alone—many developers stumble over batch OCR when dealing with scanned documents. In this tutorial we’ll walk through a hands‑on solution that **extracts text from TIFF** files using Aspose.OCR, and we’ll do it in parallel so large folders finish in seconds.
@@ -194,8 +190,3 @@ Aspose.OCR は数十の言語をサポートしています。多言語のスキ
 - [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [画像からテキストを抽出 – Aspose.OCR for .NET を使用した OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

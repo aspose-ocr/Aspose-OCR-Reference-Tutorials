@@ -23,10 +23,6 @@ title: 'كيفية قراءة السيريالية: تحويل الصورة إل
 url: /ar/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة السيريلي: تحويل الصورة إلى نص باستخدام Aspose OCR
 
 هل تساءلت يومًا **كيفية قراءة السيريلي** مباشرةً من لقطة شاشة أو مستند ممسوح ضوئيًا؟ لست وحدك—المطورون يحتاجون باستمرار إلى استخراج النص الروسي من الصور لإدخال البيانات، أو التعريب، أو تدريب روبوتات الدردشة. الخبر السار؟ ببضع أسطر من C# و Aspose OCR يمكنك **تحويل الصورة إلى نص** في لحظات.
@@ -178,8 +174,3 @@ public async Task<IActionResult> Upload(IFormFile image)
 لا تتردد في تعديل رمز اللغة إلى `"uk"` للأوكرانية أو `"bg"` للبلغارية—Aspose OCR يدعم كامل عائلة السيريلي.
 
 هل لديك أسئلة حول حالات الحافة أو تحسين الأداء؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

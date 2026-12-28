@@ -25,10 +25,6 @@ title: Создать поисковый PDF из TIF – преобразов�
 url: /ru/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из TIF – Полный пошаговый пример на C#
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из отсканированного счета, но вы не знали, как сохранить текст поисковым и упорядочить метаданные файла? Вы не одиноки. Во многих проектах автоматизации PDF должен быть как машинно‑читаемым, так и правильно помеченным информацией, такой как заголовок, автор и пороги уверенности.  
@@ -194,8 +190,3 @@ class Program
 Все эти расширения опираются на основной шаблон, который мы только что рассмотрели: **create searchable PDF**, **convert image to PDF**, and **add PDF metadata**.
 
 *Happy coding! If you run into any snags, drop a comment below or check the Aspose.OCR documentation for the latest API updates.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

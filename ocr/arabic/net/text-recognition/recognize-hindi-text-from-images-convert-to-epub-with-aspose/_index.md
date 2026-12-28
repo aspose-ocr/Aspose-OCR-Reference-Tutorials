@@ -25,10 +25,6 @@ title: التعرف على النص الهندي من الصور – تحويل 
 url: /ar/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص الهندي – من الصورة إلى ePub في C#
 
 هل احتجت يومًا إلى **التعرف على النص الهندي** داخل صفحة ممسوحة ضوئيًا ولكنك لا تريد قضاء ساعات في الكتابة يدويًا؟ لست وحدك. في العديد من مشاريع التوطين، يواجه المطورون هذا السيناريو بالضبط: صورة نقطية مليئة بأحرف الديفاناجاري يجب أن تتحول إلى نص قابل للبحث أو كتاب إلكتروني محمول.  
@@ -225,8 +221,3 @@ class Demo
 ما الخطوة التالية؟ جرّب تمرير ملف PDF متعدد الصفحات عبر نفس السلسلة، جرب صيغ تصدير مختلفة (PDF, DOCX)، أو دمج خطوة OCR في واجهة ويب API ليتمكن المستخدمون من رفع الصور مباشرة. الاحتمالات لا حصر لها، والنمط الأساسي—load → recognize → export—يبقى هو نفسه.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

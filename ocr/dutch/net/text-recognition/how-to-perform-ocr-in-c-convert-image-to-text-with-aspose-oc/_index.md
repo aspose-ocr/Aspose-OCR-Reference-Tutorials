@@ -32,10 +32,6 @@ title: Hoe OCR uit te voeren in C# – Afbeelding naar tekst converteren met Asp
 url: /nl/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe OCR uit te voeren** in een C#-applicatie zonder te worstelen met low‑level beeldverwerking? Je bent niet de enige. Veel ontwikkelaars hebben een betrouwbare manier nodig om **afbeelding naar tekst te converteren**, vooral bij gescande documenten of foto’s van bonnetjes. In deze tutorial lopen we de exacte stappen door om een afbeelding te laden voor OCR, de herkenningsengine uit te voeren, en uiteindelijk de geëxtraheerde tekst te lezen — allemaal met Aspose OCR.
@@ -237,8 +233,3 @@ Voel je vrij om een reactie achter te laten als je tegen een probleem aanloopt o
 - [Afbeeldingstekst extraheren C# met taalkeuze met behulp van Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding via URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

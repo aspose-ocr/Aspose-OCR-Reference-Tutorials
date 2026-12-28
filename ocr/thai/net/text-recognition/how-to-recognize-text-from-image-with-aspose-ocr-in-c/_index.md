@@ -34,10 +34,6 @@ title: วิธีจดจำข้อความจากภาพด้ว�
 url: /th/net/text-recognition/how-to-recognize-text-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose.OCR – บทเรียน C# ครบถ้วน
 
 หากคุณต้องการจดจำข้อความจากภาพในโครงการ .NET นี้เป็นบทเรียนที่แสดงวิธีแก้ไขที่พร้อมใช้งาน คุณจะได้เห็นวิธีตั้งค่า OCR engine, เลือกโมดูลภาษาที่ถูกต้อง, และแสดงผลอักขระที่สกัดออกมา ตัวอย่างยังสาธิตการ OCR ภาพเป็นข้อความสำหรับภาพที่เป็นภาษาซิริลิก ซึ่งครอบคลุมกรณีทั่วไปของการอ่านไฟล์ภาพที่มีข้อความภาษาซิริลิก
@@ -205,8 +201,3 @@ Recognised text:
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [ocr preprocessing pipeline – How to Recognize Text from Image in C#](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

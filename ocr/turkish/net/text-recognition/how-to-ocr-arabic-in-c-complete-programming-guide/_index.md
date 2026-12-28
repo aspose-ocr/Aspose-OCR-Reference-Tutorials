@@ -25,10 +25,6 @@ title: C#'ta Arapça OCR Nasıl Yapılır – Tam Programlama Rehberi
 url: /tr/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Arapça OCR Nasıl Yapılır – Tam Programlama Rehberi
 
 Hiç **Arapça OCR**’u taranmış bir belgeden ayarlara saatler harcamadan nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler Arapça karakterler bozulduğunda ya da tamamen kaybolduğunda sık sık takılıp kalıyor. İyi haber? Aspose OCR sayesinde bir Arapça görüntüyü birkaç satır kodla temiz, aranabilir metne dönüştürebilirsiniz.
@@ -211,8 +207,3 @@ Bir sonraki meydan okumaya hazır mısınız? Şunları deneyin:
 - İş akışını bir ASP.NET Core API’ye entegre edip istemcilerin görüntü yükleyip JSON‑kodlu metin almasını sağlamak.
 
 Bunları deneyin, kısa sürede ekibinizde Arapça OCR konusunda başvurulacak kişi olun. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn t�
 url: /vi/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong C# – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc nên dùng thư viện nào? Bạn không đơn độc—các nhà phát triển thường hỏi: “Làm sao chuyển đổi JPG sang văn bản mà không gửi dữ liệu lên đám mây?” Tin tốt là Aspose OCR cung cấp giải pháp hoàn toàn offline, hoạt động ngay trong ứng dụng .NET của bạn.
@@ -228,8 +224,3 @@ class Program
         try
         {
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

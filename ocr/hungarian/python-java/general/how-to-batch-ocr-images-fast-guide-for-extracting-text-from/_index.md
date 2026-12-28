@@ -20,10 +20,6 @@ title: Képek tömeges OCR-olása – Gyors útmutató a JPEG-fájlok szövegén
 url: /hu/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t képeken – Gyors útmutató a JPEG fájlokból szöveg kinyeréséhez
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR-t képeken** anélkül, hogy minden fájlhoz külön szkriptet írnál? Nem vagy egyedül. Sok projektben – számlák beolvasása, archívum digitalizálása vagy tartalommoderálás – egyszerre tucatnyi vagy akár több száz JPEG fájlból kell szöveget kinyerni. A jó hír, hogy mindezt néhány Python sorral megteheted, és kapsz egy újrahasználható motort, amelyet bármely folyamatba beilleszthetsz.
@@ -208,8 +204,3 @@ Most már tudod, **hogyan végezzünk kötegelt OCR-t képeken** és megbízhat�
 Készen állsz a következő lépésre? Próbáld ki a `ocr` könyvtár helyett a Tesseract‑ot, kísérletezz különböző képelőfeldolgozási technikákkal (küszöbölés, átméretezés), vagy add a kinyert szöveget egy természetes nyelvfeldolgozó modellnek automatikus kategorizálás céljából. A lehetőségek végtelenek, és most már egy szilárd alapod van a továbblépéshez.
 
 Boldog kódolást, és legyenek a OCR kötegeid mindig hibamentesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

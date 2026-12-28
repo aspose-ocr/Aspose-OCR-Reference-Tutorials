@@ -53,10 +53,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR – кириллица
 
 Задумывались ли вы когда‑нибудь, как **извлечь текст из изображения**, когда на нём находятся символы кириллицы? Вы не одиноки. Во многих проектах — будь то сканирование паспортов, оцифровка старых архивов или создание многоязычного чат‑бота — вы столкнётесь с необходимостью извлекать кириллический текст из картинки без ручного копирования.  
@@ -252,8 +248,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [распознавание текста изображения с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

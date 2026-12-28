@@ -57,10 +57,6 @@ title: วิธีทำ OCR ด้วย Aspose OCR Python
 url: /th/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ด้วย Aspose OCR Python
 
 เคยสงสัย **วิธีทำ OCR** บนใบเสร็จ, ใบแจ้งหนี้ หรือเอกสารสแกนใด ๆ ด้วย Python หรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายโครงการจริง ๆ การสกัดข้อความจากภาพเป็นขั้นตอนแรกสู่การทำอัตโนมัติ, การวิเคราะห์, หรือการเก็บถาวรข้อมูล.  
@@ -268,8 +264,3 @@ if __name__ == "__main__":
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือแบบขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีใช้ Aspose OCR เพื่อผลลัพธ์ JSON ในการจดจำภาพ](/ocr/english/net/text-recognition/get-result-as-json/)
 - [วิธีทำการสกัดข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

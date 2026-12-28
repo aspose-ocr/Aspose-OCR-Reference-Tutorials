@@ -60,10 +60,6 @@ title: 如何在 C# 中使用 Aspose.OCR 将 OCR 图像转换为 JSON
 url: /zh/net/text-recognition/how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.OCR 将 OCR 图像转换为 JSON
 
 如果您需要在 .NET 应用程序中 **ocr image to json**，本指南将向您展示如何使用 Aspose.OCR 实现。我们将逐步演示加载用于 OCR 的图像、从照片中识别文本以及将结果转换为 JSON，以便您在 API 或数据库中使用这些数据。
@@ -279,8 +275,3 @@ A: 设置 `ocrEngine.Language = OcrLanguage.Arabic`。JSON 包含正确的文本
 - [在 C# 中从图像识别文本 – OCR 与 JSON 完整指南](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 - [使用 Aspose OCR 将图像转换为文本 – 步骤指南](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [如何使用 Aspose.OCR for .NET 从图像提取文本](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

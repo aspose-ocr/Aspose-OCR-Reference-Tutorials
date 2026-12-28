@@ -22,10 +22,6 @@ title: Cómo ejecutar OCR y preprocesar imágenes – Extraer texto de formulari
 url: /es/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo ejecutar OCR – Guía completa para extraer texto de imágenes
 
 ¿Alguna vez te has preguntado **cómo ejecutar OCR** en un formulario escaneado desordenado y obtener texto limpio y buscable? No eres el único. En muchos proyectos del mundo real la imagen cruda está llena de manchas, iluminación desigual y otras peculiaridades que hacen que el OCR listo‑para‑usar falle.  
@@ -174,8 +170,3 @@ Estas extensiones te permiten escalar la solución desde un solo formulario hast
 Hemos cubierto **cómo ejecutar OCR** de principio a fin, mostrado **cómo preprocesar la imagen** para **reducir el ruido**, y demostrado **cómo extraer texto de la imagen** con un script limpio y reproducible. ¿La lección clave? Unos pocos filtros simples—binarización y desenfoque mediano—pueden convertir un escaneo ruidoso en una fuente de datos fiable, ahorrándote horas de limpieza manual.
 
 Ejecuta el script con tus propios documentos, ajusta los umbrales y observa cómo aumenta la precisión. Cuando estés listo, explora el procesamiento por lotes o integra la salida en una base de datos para archivos buscables. ¡Feliz codificación, y que tu OCR siempre sea perfecto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

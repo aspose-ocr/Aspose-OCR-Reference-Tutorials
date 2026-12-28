@@ -52,10 +52,6 @@ title: Spusťte OCR na obrázku – kompletní průvodce C#
 url: /cs/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spustit OCR na obrázku – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **spustit OCR na obrázku** a nevedeli ste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když poprvé zkouší číst text z obrazových dat. Dobrou zprávou je, že s několika řádky C# můžete získat text z naskenovaných účtenek, PDF nebo jakéhokoli obrázku, který předložíte. V tomto průvodci projdeme kompletním, připraveným příkladem, který také ukazuje, jak **načíst obrázek pro OCR**, využít akceleraci GPU a bezpečně omezit využití paměti.
@@ -224,8 +220,3 @@ Vyzkoušejte to s několika různými rozvrženími účtenek, dolaďte konfigur
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

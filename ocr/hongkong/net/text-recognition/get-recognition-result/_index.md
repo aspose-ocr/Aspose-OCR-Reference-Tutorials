@@ -45,10 +45,6 @@ url: /zh-hant/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for .NET 從圖像提取文字
 
 ## 介紹
@@ -201,11 +197,3 @@ A5: 可以，您可於 [temporary license request page](https://purchase.aspose.
 - [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/net/ocr-optimization/)
 - [從圖像提取文字 – Aspose.OCR 的 OCR 設定](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide
 url: /python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide
 
 Ever wondered how to **extract text image** content without spending a fortune on cloud services? You’re not alone. Many developers hit a wall when the raw OCR output looks like a jumbled mess, especially on noisy scans.  
@@ -275,17 +271,10 @@ def fix_with_formatting(text, _):
 
 Swapping `ai_processor.set_post_processor(fix_with_formatting, None)` yields cleaner, format‑preserving results—another way to **improve
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

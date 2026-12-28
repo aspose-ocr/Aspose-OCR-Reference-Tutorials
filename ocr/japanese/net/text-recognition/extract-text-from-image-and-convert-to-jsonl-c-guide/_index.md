@@ -18,10 +18,6 @@ title: 画像からテキストを抽出しJSONLに変換 – C# ガイド
 url: /ja/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出しJSONLに変換 – 完全なC#チュートリアル
 
 画像からテキストを抽出する必要があったが、どのライブラリがきれいで構造化された出力を提供するか分からなかったことはありませんか？ あなたは一人ではありません。領収書処理や文書デジタル化の多くのプロジェクトでは、ビットマップを検索可能なテキスト *および* 機械が読める形式に変換することがボトルネックになります。  
@@ -247,8 +243,3 @@ namespace OcrToJsonlDemo
 これで Aspose OCR を使用した **画像からテキストを抽出** と **画像をJSONLに変換** のエンドツーエンドソリューションが完成しました。ビットマップの読み込みから出力の検証までを網羅し、パイプラインを堅牢に保つ実用的なヒントも提供しました。自分の領収書、請求書、スキャンしたフォームで試してみてください。ピクセルが数秒で検索可能な行構造データに変わります。スキャンの傾きや多言語テキストなどのエッジケースに直面したら、*RecognitionOptions* セクションに戻り、言語設定や前処理を調整してください。
 
 Happy coding, and may your data pipelines be ever‑clean!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

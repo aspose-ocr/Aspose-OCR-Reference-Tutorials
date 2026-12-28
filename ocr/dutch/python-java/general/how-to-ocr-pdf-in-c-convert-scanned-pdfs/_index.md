@@ -25,10 +25,6 @@ title: Hoe PDF OCR'en in C# – Gescande PDF's converteren
 url: /nl/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF OCR'en in C# – Gescande PDF's converteren
 
 Heb je ooit **how to OCR PDF** moeten doen maar zat je vast op een gescande file die niet meewerkte? Je bent niet de enige. In veel real‑world projecten—denk aan factuurdigitalisatie of het archiveren van historische rapporten—kom je terecht met een stapel afbeeldingen verstopt in een PDF, en de enige manier om ze doorzoekbaar te maken is OCR erop uit te voeren.  
@@ -204,8 +200,3 @@ Volgende stappen? Probeer deze workflow te koppelen aan een document‑managemen
 Veel programmeerplezier, en moge je PDF's altijd doorzoekbaar zijn! 
 
 ![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

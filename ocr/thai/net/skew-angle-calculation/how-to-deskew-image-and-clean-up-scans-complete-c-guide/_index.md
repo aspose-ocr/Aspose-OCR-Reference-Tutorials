@@ -22,10 +22,6 @@ title: วิธีปรับแนวภาพและทำความส�
 url: /th/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพ – คู่มือ OCR ด้วย C# เต็มรูปแบบ
 
 เคยสงสัย **วิธีแก้ไขการเอียงของภาพ** ที่ดูเหมือนถูกรับจากสแกนเนอร์ที่สั่นไหวหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาส่วนใหญ่เจอปัญหานี้เมื่อต้นฉบับ TIFF มีการเอียงเล็กน้อยและผลลัพธ์ OCR กลายเป็นความยุ่งเหยิง ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ C# คุณสามารถทำให้ภาพตรงขึ้น กำจัดพื้นหลังที่เป็นเม็ดฝุ่น และดึงข้อความที่ค้นหาได้อย่างสะอาดจากไฟล์
@@ -218,8 +214,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 พร้อมก้าวต่อไปหรือยัง? ลองสลับ `AutoDeskewFilter` เป็น `AutoRotateFilter` หากเอกสารของคุณกลับหัว, หรือทดลอง `ContrastEnhancementFilter` สำหรับพิมพ์ที่ซีดจาง รูปแบบเดียวกัน—engine → filters → load → recognize—ใช้ได้กับทุกสถานการณ์ของ Aspose OCR, ดังนั้นคุณสามารถนำโครงสร้างนี้ไปใช้กับ PDF, PNG, หรือแม้แต่รูปถ่ายจากกล้องได้
 
 ขอให้เขียนโค้ดสนุกและ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

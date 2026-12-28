@@ -21,10 +21,6 @@ title: 使用 Java OCR 从图像中识别文本 – 并行处理指南
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java OCR 识别图像中的文本 – 并行处理指南
 
 是否曾需要 **从图像文件中识别文本**，却卡在性能瓶颈上？你并不孤单。许多开发者在单线程 OCR 引擎处理多页 TIFF 时，往往把本该快速完成的任务变成了马拉松。  
@@ -196,8 +192,3 @@ OcrResult part1 = engine.recognize();
 - 将该解决方案部署为 REST 微服务，实现按需 OCR。
 
 动手试一试，调节线程数，感受管道速度的提升。如果遇到任何问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

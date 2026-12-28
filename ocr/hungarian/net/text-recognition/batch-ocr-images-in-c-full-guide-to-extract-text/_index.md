@@ -24,10 +24,6 @@ title: Kötegelt OCR képek C#-ban – Teljes útmutató a szöveg kinyeréséhe
 url: /hu/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kötegelt OCR képek C#‑ban – Teljes útmutató a szöveg kinyeréséhez
 
 Valaha is szükséged volt **batch OCR images**-re, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ugyanabba a falba ütközik, amikor először próbál **extract text from images**-t tömegesen végrehajtani. A jó hír, hogy néhány C#‑os sor és az Aspose.OCR segítségével egy képekkel teli mappát pillanatok alatt rendezett `.txt` fájlokká alakíthatod.
@@ -165,8 +161,3 @@ Következő lépések? Próbálj meg egyszerű UI‑t hozzáadni WinForms vagy W
 Boldog kódolást, és legyenek hibamentesek az OCR kötegeid!  
 
 ![A batch OCR képek folyamatának diagramja](batch-ocr-images-diagram.png "Batch OCR képek munkafolyamata")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

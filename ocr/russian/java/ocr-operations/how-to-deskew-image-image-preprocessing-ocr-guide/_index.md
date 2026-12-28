@@ -29,10 +29,6 @@ title: Как выпрямить изображение — Руководств
 url: /ru/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения – Руководство по предобработке изображений для OCR
 
 Когда‑нибудь задавались вопросом **how to deskew image**, чтобы ваш OCR‑движок действительно читал текст? Вы не одиноки. Наклонённый скан может превратить идеальный документ в неразборчивый беспорядок, и большинство разработчиков сталкиваются с этим хотя бы раз.
@@ -221,8 +217,3 @@ Please remit payment within 30 days.
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

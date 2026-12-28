@@ -22,10 +22,6 @@ title: Python Aspose OCR로 헤더 텍스트 추출 – 단계별 가이드
 url: /ko/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더 텍스트 OCR 추출 – 전체 Python Aspose OCR 튜토리얼
 
 스캔한 청구서에서 **헤더 텍스트 OCR**을 추출하고 싶지만 전체 페이지를 처리하고 싶지 않으셨나요? 여러분만 그런 것이 아닙니다. 실제 파이프라인에서는 헤더에 가장 중요한 정보—청구서 번호, 날짜, 공급업체 이름—가 들어 있기 때문에 빠르게 추출하면 이후 작업을 크게 줄일 수 있습니다.
@@ -240,8 +236,3 @@ A: 체험판은 월 최대 10페이지까지 허용합니다. 프로덕션에서
 다음 단계로는 **특정 영역 텍스트**를 풋터나 라인 아이템 등 다른 영역에 적용하거나, PDF‑to‑image 변환기를 결합해 전체 문서 파이프라인을 자동화해 보세요. 가능한 방법은 무궁무진합니다—ROI 좌표와 이미지 해상도만 정확히 맞추면 됩니다.
 
 복잡한 레이아웃이 있나요? 댓글에 공유해 주세요. 함께 ROI를 조정해 보겠습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

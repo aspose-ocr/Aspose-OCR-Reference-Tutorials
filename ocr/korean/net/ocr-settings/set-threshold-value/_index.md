@@ -67,12 +67,6 @@ url: /ko/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 이미지 인식에서 임계값 설정
 
 Aspose.OCR for .NET의 흥미로운 세계에 오신 것을 환영합니다! 이 튜토리얼에서는 OCR 이미지 인식에서 **임계값을 설정하는 방법**을 배우고, Aspose.OCR의 강력한 기능을 깊이 탐구합니다. .NET 애플리케이션에서 광학 문자 인식을 손쉽게 구현할 수 있는 도구입니다. 경험이 풍부한 개발자든 이제 시작하는 개발자든, OCR 정확도를 향상시키고 이미지 OCR 결과를 자신 있게 인식할 수 있도록 모든 단계를 안내합니다.
@@ -232,10 +226,3 @@ Aspose.OCR for .NET에 대한 포괄적인 튜토리얼을 마친 것을 축하�
 - [OCR 이미지 인식 설정 - 무시할 문자 지정](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [다중 언어에 대한 Aspose OCR로 텍스트 이미지 인식](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

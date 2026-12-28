@@ -24,10 +24,6 @@ title: Java OCR ile görüntüden aranabilir PDF oluştur
 url: /tr/java/ocr-operations/create-searchable-pdf-from-image-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resimden Java OCR ile aranabilir PDF oluşturma
 
 Tarayıcıdan bir fatura alarak **create searchable PDF** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—bir PDF'i gerçekten arayabilmek isteyen birçok geliştirici bu engelle karşılaşıyor. İyi haber? Aspose OCR for Java ile **convert image to PDF** yapabilir, OCR'ı anında çalıştırabilir ve sadece birkaç satır kodla düzenli bir aranabilir dosya elde edebilirsiniz.
@@ -188,8 +184,3 @@ Bu uzantıların tümü, ele aldığımız temel kavramlara dayanır: OCR motoru
 Aspose OCR for Java kullanarak bir görüntüden **create searchable PDF** oluşturmayı gösteren tam, çalıştırılabilir bir örnek üzerinden geçtik. Adımlar arasında motoru başlatma, isteğe bağlı olarak dili ayarlama (“how to set language” sorusuna yanıt), görüntüyü yükleme, OCR gerçekleştirme, aranabilir bir PDF kaydetme ve isteğe bağlı olarak düz metin çıkarma bulunuyor. Ayrıca çoklu sayfa işleme, yaygın tuzaklar ve daha fazla otomasyon fikirlerini de ele aldık.
 
 Kendi makbuzlarınız, sözleşmeleriniz veya el yazısı notlarınızla deneyin—bu sabit resimleri saniyeler içinde tamamen aranabilir belgelere dönüştürün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

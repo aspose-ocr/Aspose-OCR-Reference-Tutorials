@@ -23,10 +23,6 @@ title: التعرف على النص متعدد اللغات في C# باستخد
 url: /ar/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص متعدد اللغات في C# باستخدام Aspose OCR – دليل كامل
 
 هل احتجت يومًا إلى **multilingual text recognition** في تطبيق .NET لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار عن كيفية *extract text from image* التي تحتوي على كل من النص اللاتيني والسيريلي. في هذا الدرس سنستعرض حلًا عمليًا باستخدام Aspose OCR، يغطي كل شيء من **load image for OCR** إلى **run OCR recognition** وأخيرًا **recognize Cyrillic characters** بشكل موثوق.
@@ -242,8 +238,3 @@ class Program
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالبلور!
 
 ![مخطط يوضح تدفق التعرف على النص متعدد اللغات – تحميل الصورة، تحديد اللغات، تشغيل OCR، الحصول على النص](/images/multilingual-ocr-flow.png "مخطط تدفق التعرف على النص متعدد اللغات")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

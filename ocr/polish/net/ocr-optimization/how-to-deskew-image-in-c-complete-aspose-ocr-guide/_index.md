@@ -55,10 +55,6 @@ title: Jak wyprostować obraz w C# – Kompletny przewodnik Aspose.OCR
 url: /pl/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyrównać (Deskew) obraz w C# – Kompletny przewodnik Aspose.OCR
 
 Zastanawiałeś się kiedyś, **jak wyrównać (deskew) obraz** przed podaniem go do silnika OCR? Nie jesteś jedyny. Skanowane dokumenty często są nachylone, a ta mała rotacja może poważnie wpłynąć na wyniki rozpoznawania. Dobra wiadomość? Dzięki Aspose.OCR możesz wyprostować (deskew) i oczyścić obrazy w zaledwie kilku linijkach C#.
@@ -282,8 +278,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać AspOCR: filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

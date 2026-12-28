@@ -23,10 +23,6 @@ title: สร้าง Excel จากภาพด้วย Aspose OCR – ค�
 url: /th/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel จากรูปภาพด้วย Aspose OCR – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **create Excel from image** แต่ไม่แน่ใจว่าห้องสมุดใดสามารถจัดการตารางได้อย่างเชื่อถือได้หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพยายามแปลงใบเสร็จสแกนหรือแผนภูมิที่ส่งออกจาก PDF ให้เป็นสเปรดชีตที่เรียบร้อย  
@@ -239,8 +235,3 @@ wb.Save(@"C:\Output\styled_table.xlsx");
 ![ตัวอย่างการสร้าง Excel จากรูปภาพ](image.png "สร้าง Excel จากรูปภาพ - ผลลัพธ์ Aspose OCR")
 
 *คำอธิบายรูป: ไฟล์ Excel ที่สร้างขึ้นสะท้อนตารางต้นฉบับที่จับจาก PNG.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Rozpoznání arabského textu z PNG pomocí Aspose OCR – C# průvodce
 url: /cs/net/text-recognition/recognize-arabic-text-from-png-using-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat arabský text z PNG pomocí Aspose OCR – Kompletní C# průvodce
 
 Už jste někdy potřebovali **rozpoznat arabský text** ukrytý ve snímku obrazovky nebo naskenovaném formuláři? Nejste jediní, kdo nad tím přemýšlí. V mnoha regionálních aplikacích — například fakturace, skenery pasů nebo boty pro sociální sítě — se arabské znaky objevují v souborech PNG a jejich spolehlivé získání může připomínat honbu za pouštěním.
@@ -225,8 +221,3 @@ Právě jsme **rozpoznali arabský text** z PNG souboru pomocí Aspose OCR, pr
 Připravení na další krok? Vyzkoušejte výměnu `Language.Arabic` za `Language.French` nebo `Language.ChineseSimplified` a podívejte se, jak engine zvládá jiné skripty. Nebo integrujte OCR volání do ASP.NET Core API, aby klienti mohli nahrávat obrázky a získávat extrahovaný text v reálném čase. Možnosti jsou neomezené a nyní máte pevný základ pro jakýkoli **jak rozpoznat arabštinu** projekt, na který narazíte.
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy čisté a čitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

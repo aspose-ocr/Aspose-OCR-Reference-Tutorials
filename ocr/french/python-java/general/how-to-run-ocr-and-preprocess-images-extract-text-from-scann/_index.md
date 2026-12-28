@@ -24,10 +24,6 @@ title: Comment exécuter l’OCR et prétraiter les images – Extraire le texte
 url: /fr/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exécuter l'OCR – Guide complet pour extraire du texte d'images
 
 Vous vous êtes déjà demandé **comment exécuter l'OCR** sur un formulaire numérisé désordonné et obtenir un texte propre et consultable ? Vous n'êtes pas seul. Dans de nombreux projets réels, l'image brute est remplie de taches, d'éclairage inégal et d'autres particularités qui font échouer l'OCR « prêt à l'emploi ».
@@ -176,8 +172,3 @@ Ces extensions vous permettent de passer d’un seul formulaire à une chaîne d
 Nous avons couvert **comment exécuter l'OCR** de bout en bout, montré **comment pré‑traiter l'image** pour **réduire le bruit**, et démontré **comment extraire le texte d’une image** avec un script propre et reproductible. La leçon principale ? Quelques filtres simples—binarisation et flou médian—peuvent transformer un scan bruyant en une source de données fiable, vous faisant gagner des heures de nettoyage manuel.
 
 Testez le script avec vos propres documents, ajustez les seuils, et observez la précision grimper. Quand vous serez prêt, explorez le traitement par lots ou intégrez la sortie dans une base de données pour des archives consultables. Bon codage, et que votre OCR soit toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

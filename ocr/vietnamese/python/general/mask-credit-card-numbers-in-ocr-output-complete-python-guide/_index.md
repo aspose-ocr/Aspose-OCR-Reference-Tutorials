@@ -24,10 +24,6 @@ title: Che giấu số thẻ tín dụng trong đầu ra OCR – Hướng dẫn 
 url: /vi/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn Số Thẻ Tín Dụng – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ cần **ẩn số thẻ tín dụng** trong văn bản lấy trực tiếp từ công cụ OCR chưa? Bạn không phải là người duy nhất. Trong các ngành được quy định, việc để lộ toàn bộ PAN (Primary Account Number) có thể khiến bạn gặp rắc rối với các kiểm toán viên tuân thủ PCI. Tin tốt? Với vài dòng Python và hook post‑processing của AsposeAI, bạn có thể tự động ẩn tám chữ số ở giữa và giữ an toàn.
@@ -261,8 +257,3 @@ Sẵn sàng bước tiếp? Hãy thử kết hợp hàm ẩn này với một qu
 Có câu hỏi về các trường hợp biên, hiệu năng, hoặc cách điều chỉnh mã cho thư viện OCR khác? Để lại bình luận bên dưới, và chúng ta sẽ tiếp tục thảo luận. Chúc lập trình vui vẻ và luôn bảo mật!
 
 ![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

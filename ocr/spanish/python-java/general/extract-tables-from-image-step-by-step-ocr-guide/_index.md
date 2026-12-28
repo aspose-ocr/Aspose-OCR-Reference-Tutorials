@@ -23,10 +23,6 @@ title: Extraer tablas de una imagen – Guía OCR paso a paso
 url: /es/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer tablas de una imagen – Tutorial completo de OCR
 
 ¿Alguna vez necesitaste **extraer tablas de una imagen** pero no sabías por dónde comenzar? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando un PDF o captura de pantalla contiene datos tabulares que deben convertirse en filas y columnas editables. ¿La buena noticia? Unas pocas líneas de código Python, combinadas con un motor OCR sólido, pueden convertir esa imagen en una hoja de cálculo utilizable en segundos.
@@ -240,8 +236,3 @@ Ahora tienes una solución completa, de extremo a extremo, para **extraer tablas
 ¿Qué sigue? Prueba alimentar al motor OCR con una página PDF renderizada como imagen, o experimenta con diferentes idiomas y fuentes. También podrías canalizar los DataFrames directamente a una base de datos o a una herramienta de informes—tu imaginación es el límite.
 
 Si encontraste útil esta guía, siéntete libre de compartirla, dar una estrella al repositorio que aloja el SDK, o dejar un comentario con tus propios trucos. ¡Feliz codificación, y que tus tablas siempre se analicen perfectamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

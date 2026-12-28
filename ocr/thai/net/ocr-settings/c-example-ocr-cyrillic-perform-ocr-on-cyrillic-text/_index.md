@@ -37,10 +37,6 @@ title: ตัวอย่าง C# OCR ซีริลลิก – ทำ OCR �
 url: /th/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง c# OCR Cyrillic – ทำ OCR บนข้อความ Cyrillic
 
 หากคุณต้องการ **c# example ocr cyrillic**, บทแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธีการตั้งค่าไลบรารี OCR C#, โหลดภาพที่มีอักขระ Cyrillic, และดึงข้อความธรรมดาจากเอนจินการจดจำ
@@ -202,8 +198,3 @@ class Program
 - [วิธีทำ OCR ใน C# – จดจำข้อความ Cyrillic ด้วย Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [อ่านข้อความจาก PNG – สกัดข้อความ Cyrillic ด้วย Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [สกัดข้อความจากภาพใน C# – ตัวอย่าง Aspose OCR ฉบับสมบูรณ์](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

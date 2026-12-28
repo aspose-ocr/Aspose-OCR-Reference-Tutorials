@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása képből Java OCR-rel
 url: /hu/java/ocr-operations/create-searchable-pdf-from-image-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása képből Java OCR-rel
 
 Valaha szükséged volt **kereshető PDF** létrehozására egy beolvasott számlából, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor olyan PDF-et szeretne, amelyben tényleg keresni lehet. A jó hír? Az Aspose OCR for Java-val **képet PDF‑re konvertálhatsz**, futtathatsz OCR-t menet közben, és néhány kódsorral egy rendezett kereshető fájlt kapsz.
@@ -188,8 +184,3 @@ Mindezek a kiterjesztések továbbra is az általunk lefedett alapfogalmakra ép
 Egy teljes, futtatható példán keresztül bemutattuk, hogyan **create searchable PDF** készíthető egy képből az Aspose OCR for Java használatával. A lépések: motor inicializálása, opcionális nyelv beállítása (a “how to set language” kérdésre válaszolva), kép betöltése, OCR végrehajtása, kereshető PDF mentése, és opcionálisan a tiszta szöveg kinyerése. Kitértünk többoldalas kezelést, gyakori buktatókat és ötleteket a további automatizáláshoz.
 
 Próbáld ki saját nyugtáiddal, szerződéseiddel vagy kézírásos jegyzeteiddel – alakítsd át ezeket a statikus képeket teljesen kereshető dokumentumokká néhány másodperc alatt. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

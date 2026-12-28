@@ -34,10 +34,6 @@ title: Thực hiện OCR trên hình ảnh và trích xuất văn bản từ hì
 url: /vi/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh và trích xuất văn bản từ hình ảnh bằng Aspose
 
 Nếu bạn cần **perform OCR on image** các tệp trong Python, hướng dẫn này cho bạn một giải pháp toàn diện từ đầu đến cuối. Sử dụng Aspose OCR kết hợp với bộ xử lý hậu‑xử lý Aspose AI, bạn có thể đáng tin cậy **extract text from image** các tệp và cải thiện đầu ra OCR thô bằng một mô hình ngôn ngữ nhẹ.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
 - [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

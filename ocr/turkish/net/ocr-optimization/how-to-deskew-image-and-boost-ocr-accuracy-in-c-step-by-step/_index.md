@@ -23,10 +23,6 @@ title: C#'ta Görüntüyü Düzeltme ve OCR Doğruluğunu Artırma – Adım Ad�
 url: /tr/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü Düzeltme ve OCR Doğruluğunu Artırma
 
 **How to deskew image** (görüntüyü düzeltme) fotoğrafın tam hizalanmadığı durumlarda metin çekmek istediğinizde sıkça karşılaşılan bir engeldir. Bu rehberde resmi yükleme, ön işleme ve sonunda **recognize text image** (metin görüntüsü tanıma) adımlarını Aspose.OCR’ın güçlü filtre zinciri ile nasıl gerçekleştireceğinizi adım adım göstereceğiz.
@@ -190,8 +186,3 @@ A: Kesinlikle. Kodu `foreach (var path in Directory.GetFiles(...))` döngüsüyl
 Bir sonraki meydan okumaya hazır mısınız? Bu hattı bir web API'ye entegre edin ya da `new BinarizationFilter()` ekleyerek el yazısı tanıma deneyin. Olanaklar sınırsız—iyi kodlamalar!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

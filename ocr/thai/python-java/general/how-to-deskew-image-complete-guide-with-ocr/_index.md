@@ -21,10 +21,6 @@ title: วิธีปรับแนวภาพให้ตรง – คู�
 url: /th/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพ – คู่มือฉบับเต็มกับ OCR
 
 เคยสงสัยไหมว่า **how to deskew image** ที่ได้จากสแกนเนอร์ราคาถูก? คุณไม่ได้เป็นคนเดียว หน้าเอกสารที่เอียงดูไม่เป็นมืออาชีพ และที่สำคัญ การเอียงอาจทำให้เครื่อง OCR ใด ๆ ที่พยายาม **recognize text from image** ทำงานผิดพลาด  
@@ -199,8 +195,3 @@ print(recognized_text)
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ไว้ด้านล่าง—ผมยินดีช่วยคุณปรับแต่ง pipeline ให้เหมาะสม*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

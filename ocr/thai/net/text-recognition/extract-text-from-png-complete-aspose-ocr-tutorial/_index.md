@@ -22,10 +22,6 @@ title: สกัดข้อความจาก PNG – บทเรียน 
 url: /th/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก PNG – บทแนะนำ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้อง **extract text from PNG** ไฟล์แล้วผลลัพธ์เต็มไปด้วยตัวอักษรไร้สาระหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง – ใบแจ้งหนี้, ใบเสร็จ, หรือแบบฟอร์มที่สแกน – คุณภาพของผลลัพธ์ OCR สามารถทำให้กระบวนการอัตโนมัติสำเร็จหรือล้มเหลวได้  
@@ -216,8 +212,3 @@ Thank you for your business!
 Happy coding, and may your OCR always be spot‑on! 
 
 ![ดึงข้อความจาก png ตัวอย่าง](/images/extract-text-from-png.png "ดึงข้อความจาก png – ตัวอย่าง Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

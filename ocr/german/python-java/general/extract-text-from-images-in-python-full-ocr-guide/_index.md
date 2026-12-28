@@ -44,10 +44,6 @@ title: Text aus Bildern in Python extrahieren – Vollständiger OCR-Leitfaden
 url: /de/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bildern in Python extrahieren – Vollständiger OCR-Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **Text aus Bildern** extrahiert, ohne jedes Wort manuell einzutippen? Sie sind nicht allein. Egal, ob Sie alte Quittungen digitalisieren, ein durchsuchbares Dokumentenarchiv aufbauen oder einfach nur mit coolen KI‑Tricks experimentieren, die Fähigkeit, Text aus Bildern zu ziehen, ist heute eine unverzichtbare Fähigkeit für jeden Python‑Entwickler.
@@ -268,8 +264,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Text aus Bildern mithilfe von OCR‑Operationen in Ordnern extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Text aus Bild – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

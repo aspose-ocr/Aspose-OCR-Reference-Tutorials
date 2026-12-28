@@ -51,10 +51,6 @@ title: Cómo convertir una imagen a texto con OCR en Java usando Aspose OCR
 url: /es/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR de imagen a texto en Java con Aspose OCR
 
 Si necesitas **ocr image to text in Java** y también descubrir qué idioma contiene la imagen, Aspose OCR lo hace sin complicaciones. En este tutorial aprenderás cómo configurar el motor, habilitar la detección automática de idioma, extraer texto buscable de un PNG y obtener el código del idioma detectado, todo sin escribir un modelo de aprendizaje automático personalizado.
@@ -312,9 +308,6 @@ Ahora tienes una receta sólida, de extremo a extremo, para **detect language im
 ![ejemplo de imagen de detección de idioma](detect-language-image.png "ejemplo de imagen de detección de idioma")
 [ejemplo de imagen de detección de idioma](detect-language-image.png "ejemplo de imagen de detección de idioma")
 
-
-
-
 **Last Updated:** 2026-10-08  
 **Tested With:** Aspose OCR for Java 24.10  
 **Author:** Aspose
@@ -324,11 +317,3 @@ Ahora tienes una receta sólida, de extremo a extremo, para **detect language im
 - [Detectar imagen de idioma con tutorial Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Leer texto de imagen en Java Guía completa Aspose Ocr](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Extraer texto de imagen Java con modo Detectar áreas de Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

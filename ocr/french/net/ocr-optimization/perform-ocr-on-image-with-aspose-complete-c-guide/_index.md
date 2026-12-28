@@ -63,10 +63,6 @@ title: Effectuer l'OCR sur une image avec Aspose – Guide complet C#
 url: /fr/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer la reconnaissance optique de caractères (OCR) sur une image avec Aspose – Guide complet C#
 
 Vous avez déjà eu besoin de **effectuer une OCR sur une image** mais les résultats étaient flous, des caractères manquants, ou tout simplement incorrects ? Vous n'êtes pas seul — scanner des reçus, factures ou notes manuscrites se transforme souvent en jeu de devinettes. Dans ce guide, nous allons parcourir une méthode pratique pour **charger une image pour l'OCR**, la nettoyer, puis **extraire le texte d'un reçu** avec une **amélioration notable de la précision de l'OCR**.
@@ -275,7 +271,6 @@ Si ce tutoriel vous a aidé à dépasser les obstacles habituels de l’OCR, don
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -283,8 +278,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
 - [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

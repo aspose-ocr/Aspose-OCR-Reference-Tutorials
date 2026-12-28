@@ -10,10 +10,6 @@ url: /hi/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR अनुकूलन
 
 ## परिचय
@@ -67,8 +63,6 @@ Aspose.OCR For .NET ट्यूटोरियल सूची का उपय
 
 ## OCR अनुकूलन ट्यूटोरियल
 
-
-
 ### [OCR इमेज रिकग्निशन में आयतें तैयार करना](./prepare-rectangles/)
 हमारे व्यापक गाइड के साथ Aspose.OCR for .NET की क्षमता को अनलॉक करें। चरण‑दर‑चरण सीखें कि कैसे छवि पहचान के लिए आयतें तैयार की जाएँ। सहज OCR एकीकरण के साथ अपने .NET अनुप्रयोगों को उन्नत बनाएं।
 
@@ -118,44 +112,20 @@ C# में कई PNG फ़ाइलों से टेक्स्ट न�
 ### [Aspose OCR के साथ छवि से पाठ पहचान – GPU‑त्वरित C# ट्यूटोरियल](./recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
 .NET के लिए Aspose OCR के साथ GPU-त्वरित C# कोड का उपयोग करके छवि से तेज़ी से पाठ पहचानें।
 
-
-
-
-
-
-
 ### [बेहतर OCR सटीकता के लिए छवि को डेस्क्यू और कंट्रास्ट बढ़ाएँ](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 छवि को सीधा करके और कंट्रास्ट बढ़ाकर OCR की सटीकता में सुधार करें।
 ### [C# में छवि को PDF में परिवर्तित करें – पूर्ण OCR गाइड](./convert-image-to-pdf-in-c-complete-ocr-guide/)
 .NET के लिए Aspose.OCR का उपयोग करके छवि को PDF में बदलें और पूर्ण OCR प्रक्रिया लागू करें।
-
-
-
-
-
-
 
 ### [C# में Aspose OCR इंजन के साथ बैच OCR कैसे करें](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 एक साथ कई छवियों पर OCR चलाने के लिए Aspose OCR इंजन का उपयोग करके C# में बैच प्रोसेसिंग कैसे सेटअप करें।
 ### [C# में इमेज OCR को प्रीप्रोसेस करें – Aspose OCR के साथ सटीकता बढ़ाएँ](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 C# में Aspose OCR का उपयोग करके इमेज प्रीप्रोसेसिंग के माध्यम से OCR सटीकता को बढ़ाने के चरणों को जानें।
 
-
-
-
-
-
-
 ### [OCR के लिए छवि को प्रीप्रोसेस करें – Aspose OCR के साथ सटीकता बढ़ाएँ](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
 .NET के लिए Aspose OCR के साथ छवि को प्रीप्रोसेस करके OCR सटीकता को बढ़ाएँ। आसान एकीकरण के लिए अभी देखें।
 ### [c# OCR ट्यूटोरियल – GPU त्वरण के साथ छवि से पाठ पहचानें](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
 .NET के लिए Aspose.OCR का उपयोग करके GPU त्वरण के साथ तेज़ और सटीक छवि पाठ पहचान।
-
-
-
-
-
-
 
 ### [GPU त्वरण के साथ छवि पर OCR निष्पादित करना – पूर्ण C# गाइड](./perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/)
 GPU त्वरण के साथ तेज़ OCR निष्पादन के लिए Aspose.OCR का उपयोग करें और उच्च सटीकता प्राप्त करें।
@@ -371,10 +341,3 @@ Aspose OCR का उपयोग करके C# में छवि से प
 **अंतिम अपडेट:** 2025-12-22  
 **परीक्षित संस्करण:** Aspose.OCR for .NET (latest stable release)  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

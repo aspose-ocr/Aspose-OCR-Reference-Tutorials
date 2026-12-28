@@ -47,10 +47,6 @@ title: Python OCR‑Tutorial – Bildtext mit GPU‑Beschleunigung erkennen
 url: /de/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Bildtext mit GPU‑Beschleunigung erkennen
 
 Haben Sie sich jemals gefragt, wie man **Bildtext** in einem Python‑Skript erkennt, ohne Stunden damit zu verbringen, Einstellungen zu optimieren? Sie sind nicht allein. In diesem **python ocr tutorial** zeigen wir Ihnen einen sauberen, End‑to‑End‑Ansatz, um spanischen Text aus einem hochauflösenden Bild zu extrahieren, und wir fügen GPU‑Beschleunigung hinzu, damit der Vorgang blitzschnell läuft.
@@ -270,8 +266,6 @@ print(final_text)
 
 **Erwartete Ausgabe (Beispiel):**
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -279,8 +273,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wie man Seitenrechtecke für OCR‑Texterkennung in Aspose.OCR erkennt](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

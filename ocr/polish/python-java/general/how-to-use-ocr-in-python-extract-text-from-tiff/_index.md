@@ -51,10 +51,6 @@ title: Jak używać OCR w Pythonie – wyodrębnianie tekstu z pliku TIFF
 url: /pl/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Pythonie – Ekstrahowanie tekstu z TIFF
 
 Zastanawiałeś się kiedyś **jak używać OCR w Pythonie**, aby zamienić zeskanowaną książkę na edytowalny tekst? Nie jesteś jedyny — programiści, badacze i hobbystowie napotykają ten sam problem przy pracy z wielostronicowymi obrazami TIFF. Dobra wiadomość? Dzięki **ocr library python** możesz uruchomić mały silnik OCR, skierować go na plik TIFF i w kilka sekund uzyskać czysty, przeszukiwalny tekst.
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

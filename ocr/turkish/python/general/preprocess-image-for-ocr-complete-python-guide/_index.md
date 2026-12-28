@@ -55,10 +55,6 @@ title: OCR için Görüntüyü Ön İşleme – Tam Python Rehberi
 url: /tr/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntü Ön İşleme – Tam Python Rehberi
 
 Görselin OCR için **preprocess image for OCR** (görüntüyü OCR için ön işleme) nasıl yapılır merak ettiniz mi? Tek başınıza değilsiniz—çoğu geliştirici, taranmış belgeleri bozuk çıktığında aynı duvara çarpar. İyi haber? Birkaç doğru adım—auto‑rotate, binarization ve denoising—dağınık bir fotoğrafı temiz, makine‑okunur metne dönüştürebilir.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [.NET için Aspose.OCR ile OCR Optimizasyonu – Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/)
 - [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

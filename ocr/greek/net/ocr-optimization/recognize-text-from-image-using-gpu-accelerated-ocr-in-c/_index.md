@@ -24,10 +24,6 @@ title: Αναγνώριση κειμένου από εικόνα με GPU‑επ
 url: /el/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα με GPU‑επιταχυνομένη OCR σε C#
 
 Κάποτε χρειάστηκε να **αναγνωρίσετε κείμενο από εικόνα** αλλά ο επεξεργαστής σας να «πνίγεται» σε μια σάρωση υψηλής ανάλυσης; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—π.χ. ψηφιοποίηση τιμολογίων ή αρχειοθέτηση παλιών εφημερίδων—ένα μόνο αρχείο TIFF μπορεί να σταματήσει τη ροή εργασίας σας για λεπτά. Τα καλά νέα; Το Aspose.OCR σας επιτρέπει να ενεργοποιήσετε μια επιλογή και να μεταφέρετε το βαρέως φορτίου στην GPU, μετατρέποντας μια αργή λειτουργία σε σχεδόν άμεση.
@@ -224,8 +220,3 @@ Total Amount: $1,235.00
 Καλή προγραμματιστική δουλειά, και οι OCR εκτελέσεις σας να είναι αστραπιαίες! 
 
 ![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

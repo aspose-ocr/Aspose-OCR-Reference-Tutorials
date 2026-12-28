@@ -23,10 +23,6 @@ title: Çıkarım Süresini Ölç – GGUF Modelini Yükle ve GPU'yu Optimize Et
 url: /tr/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çıkarım Süresini Ölç – GGUF Modelini Yükle & GPU'yu Optimize Et
 
 Büyük bir dil modeli için **çıkarım süresini ölçmeniz** gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, Hugging Face'ten bir GGUF dosyası çekip karışık CPU/GPU ortamında çalıştırmaya çalıştıklarında aynı duvara çarpıyor.
@@ -219,8 +215,3 @@ Sonraki adımlarınız şunlar olabilir:
 - Burada kullandığımız sahte metin yerine gerçek bir OCR hattı ile modeli birleştirmek.
 
 İyi kodlamalar, ve gecikme sayılarınız daima düşük olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

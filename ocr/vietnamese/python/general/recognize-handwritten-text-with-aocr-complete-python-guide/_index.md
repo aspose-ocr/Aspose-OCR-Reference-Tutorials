@@ -62,10 +62,6 @@ title: Nhận dạng văn bản viết tay bằng Aocr – Hướng dẫn Python
 url: /vi/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản viết tay với Aocr – Hướng dẫn Python đầy đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **nhận dạng văn bản viết tay** trong một bức ảnh mà không phải rối bời? Bạn không phải là người duy nhất. Dù bạn đang số hoá ghi chú họp, xử lý biểu mẫu, hay chỉ đơn giản là chơi với AI để giải trí, việc lấy được văn bản sạch, có thể tìm kiếm từ một nét vẽ có thể giống như phép màu.  
@@ -270,8 +266,3 @@ Có thêm câu hỏi hoặc muốn chia sẻ kết quả? Hãy để lại bình
 - [Trích xuất văn bản từ ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách trích xuất văn bản từ ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Trích xuất văn bản từ ảnh Java với Aspose.OCR chế độ Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

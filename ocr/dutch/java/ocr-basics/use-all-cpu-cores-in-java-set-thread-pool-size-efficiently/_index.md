@@ -59,10 +59,6 @@ title: Gebruik alle CPU‑kernen in Java – Stel de threadpoolgrootte efficiën
 url: /nl/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik alle CPU-kernen in Java – Complete gids voor thread‑poolconfiguratie
 
 Heb je je ooit afgevraagd hoe je **alle CPU-kernen** in een Java‑applicatie kunt gebruiken zonder de oplossing te over‑engineeren? Je bent niet de enige. Wanneer je een achtergrondworker of een gegevens‑verwerkingspipeline opstart, laat het standaard aantal threads vaak veel ruwe rekencapaciteit ongebruikt.
@@ -260,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR te gebruiken - Geavanceerde technieken met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Hoe het aantal threads in te stellen om OCR‑nauwkeurigheid te verbeteren in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Tekst in afbeelding herkennen met Aspose OCR – Volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

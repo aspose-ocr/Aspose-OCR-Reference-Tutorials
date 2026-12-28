@@ -29,10 +29,6 @@ title: Jak provádět hromadné OCR v Pythonu – Kompletní průvodce extrakcí
 url: /cs/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v Pythonu – Kompletní průvodce extrakcí textu z obrázků
 
 Pokud se ptáte **jak provádět hromadné OCR v Pythonu**, jste na správném místě. Tento tutoriál vám ukáže rychlý způsob, jak **extrahovat text z obrázků** a **převést naskenované stránky na text** pomocí jediné instance OCR enginu. Už žádné kopírování‑vkládání souboru po souboru – nechte kód udělat těžkou práci.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

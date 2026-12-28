@@ -9,10 +9,6 @@ url: /ja/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR画像認識で結果をJSONとして取得
 
 ## はじめに
@@ -126,10 +122,3 @@ A: はい、[こちら](https://purchase.aspose.com/buy) から購入できま�
 **作成者:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

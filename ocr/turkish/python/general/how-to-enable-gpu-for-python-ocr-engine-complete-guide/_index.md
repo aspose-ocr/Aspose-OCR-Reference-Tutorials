@@ -48,10 +48,6 @@ title: Python OCR Motoru için GPU'yu Nasıl Etkinleştirirsiniz – Tam Rehber
 url: /tr/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Motoru için GPU'yu Etkinleştirme – Tam Kılavuz
 
 Ever wondered **how to enable GPU** when you’re working with a Python OCR engine? You’re not alone—many developers hit a wall when their text‑extraction jobs crawl at CPU speed. The good news? With just a few lines of code you can flip the switch, fire up GPU acceleration OCR, and watch your **convert scan to text** workflow sprint.  
@@ -277,8 +273,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Metin Görüntülerini Çıkarma – Aspose.OCR ile Java için OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

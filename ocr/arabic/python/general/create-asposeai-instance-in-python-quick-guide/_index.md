@@ -57,10 +57,6 @@ title: إنشاء كائن AsposeAI في بايثون – دليل سريع
 url: /ar/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن AsposeAI في بايثون – دليل سريع
 
 هل تساءلت يومًا كيف **تنشئ كائن AsposeAI** في بايثون دون الغرق في الوثائق؟ لست وحدك. سواء كنت تُنشئ نموذجًا أوليًا لروبوت محادثة أو تضيف قدرات رؤية لتطبيق، فإن تشغيل مكتبة Aspose AI هو العائق الأول الذي يجب تجاوزه.
@@ -266,8 +262,3 @@ With Logging health: True
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة‑بخطوة](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية التعرف على نص الصورة باستخدام لغة معينة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية التعرف على نصوص PDF باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

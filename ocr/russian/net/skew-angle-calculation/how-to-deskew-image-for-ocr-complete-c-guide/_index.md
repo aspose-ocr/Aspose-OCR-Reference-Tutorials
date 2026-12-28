@@ -24,10 +24,6 @@ title: Как выпрямить изображение для OCR – Полн�
 url: /ru/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения для OCR – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом, **как исправить наклон изображения** перед тем, как передать его OCR‑движку? Вы не одиноки — большинство разработчиков сталкиваются с той же проблемой, когда отсканированное фото слегка наклонено, шумно или просто трудно читаемо. Хорошая новость? С Aspose OCR вы можете выпрямить, очистить и затем извлечь текст за несколько строк кода на C#.
@@ -245,8 +241,3 @@ Hello World
 Счастливого кодинга, и пусть ваши изображения всегда будут идеально ровными! 
 
 ![Иллюстрация исправленного документа после выравнивания](deskewed_example.png "как исправить наклон изображения")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

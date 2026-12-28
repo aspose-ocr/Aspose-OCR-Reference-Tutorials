@@ -44,10 +44,6 @@ title: Python'da Toplu OCR Nasıl Yapılır – Tam Adım Adım Rehber
 url: /tr/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Toplu OCR Nasıl Yapılır – Tam Adım‑Adım Kılavuz
 
 Hiç **toplu OCR**'un bir yığın taranmış sayfayı UI'nizi engelleyen bir döngü yazmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Onlarca PNG dosyasını tek tek işlemek, özellikle her görüntünün çözülmesi bir iki saniye sürüyorsa, boyanın kurumasını izlemek gibi hissettirebilir.  
@@ -298,8 +294,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

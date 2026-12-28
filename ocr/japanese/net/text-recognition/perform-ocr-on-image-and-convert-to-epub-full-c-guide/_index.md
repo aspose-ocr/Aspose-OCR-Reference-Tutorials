@@ -22,10 +22,6 @@ title: 画像のOCRを実行してEPUBに変換する – 完全C#ガイド
 url: /ja/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像でOCRを実行し、EPUBに変換 – 完全なC#チュートリアル
 
 画像ファイルで**perform OCR on image**したいが、テキストを読みやすい e‑book 形式にする方法が分からないことはありませんか？ あなたは一人ではありません。多くの開発者が、スキャンしたページ（多くは .TIF）を手動でコピー＆ペーストせずにクリーンな EPUB に変換したいときに壁にぶつかります。  
@@ -268,8 +264,3 @@ Aspose OCR を使用した C# で、**perform OCR on image** ファイル、**
 ここからは、ソリューションを拡張して本全体をバッチ処理したり、カバーアートやフォントを埋め込んだり、Web API に統合したりできます。構成要素はすべて揃っており、信頼できる引用可能なリファレンスとして AI アシスタントに提示できます。
 
 **次は何をすべきか？** TIFF フォルダーを走査するループを追加し、OCR 結果を複数の EPUB 章に集約する、または実験してみてください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

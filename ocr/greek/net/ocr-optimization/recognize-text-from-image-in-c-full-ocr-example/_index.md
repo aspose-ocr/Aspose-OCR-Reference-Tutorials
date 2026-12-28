@@ -52,10 +52,6 @@ title: Αναγνώριση κειμένου από εικόνα σε C# – Π�
 url: /el/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Κειμένου από Εικόνα σε C# – Πλήρες Παράδειγμα OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναγνωρίζετε κείμενο από εικόνα** σε μια εφαρμογή C# χωρίς να τρελαίνεστε με θολές σκαναρίσματα; Δεν είστε μόνοι. Είτε ψηφιοποιείτε αποδείξεις, εξάγετε δεδομένα από φόρμες, είτε απλώς πειραματίζεστε με τεχνάσματα εικόνας με AI, η λήψη καθαρών αποτελεσμάτων OCR εξαρτάται από τη σωστή προεπεξεργασία — σκεφτείτε την αυτόματη ευθυγράμμιση (auto deskew) της εικόνας και τη μείωση θορύβου.
@@ -280,8 +276,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

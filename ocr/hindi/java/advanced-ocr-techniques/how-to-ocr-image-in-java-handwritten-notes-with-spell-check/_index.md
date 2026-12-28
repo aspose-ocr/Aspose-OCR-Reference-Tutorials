@@ -71,10 +71,6 @@ title: Java में OCR इमेज को टेक्स्ट में �
 url: /hi/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में हस्तलिखित नोट्स के साथ इमेज को टेक्स्ट में OCR कैसे करें
 
 क्या आपने कभी सोचा है **इमेज को टेक्स्ट में OCR कैसे करें** जब स्रोत एक लिखी‑हुई किराना सूची या मीटिंग‑मिनट स्केच हो? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स में, डेवलपर्स को हस्तलिखित नोट्स पढ़ने और उन्हें खोज योग्य टेक्स्ट में बदलने की जरूरत होती है—कोई मैन्युअल री‑टाइपिंग नहीं चाहिए।  
@@ -321,10 +317,3 @@ A: OCR स्टेप्स को `for (File file : folder.listFiles())` ल�
 - [जावा में हस्तलिखित नोट्स के साथ स्पेल चेक के साथ इमेज OCR कैसे करें](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [जावा में इमेज OCR को प्रीप्रोसेस करके सटीकता बढ़ाएँ और टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose OCR जावा के साथ इमेज से टेक्स्ट निकालें - त्वरित गाइड](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

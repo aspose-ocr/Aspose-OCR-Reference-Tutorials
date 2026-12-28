@@ -45,10 +45,6 @@ title: Párhuzamos OCR feldolgozás Java-ban – Teljes útmutató
 url: /hu/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Párhuzamos OCR feldolgozás Java-ban – Teljes útmutató
 
 Szükséged volt már **párhuzamos OCR feldolgozásra**, de nem tudtad, hogyan méretezheted fel hatalmas, többoldalas TIFF fájlokhoz? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek a lassú, egy szálas beolvasásokkal, amikor a dokumentumok több száz oldalra rúgnak.  
@@ -223,8 +219,3 @@ Van kérdésed, vagy szeretnéd megosztani a saját teljesítménytrükkjeidet? 
 - [szöveg felismerése képen Aspose OCR-rel – Teljes Java OCR oktató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Szövegkép kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
 - [Kép konvertálása szöveggé Java-ban Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

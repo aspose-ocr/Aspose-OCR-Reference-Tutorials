@@ -24,10 +24,6 @@ title: Cara Menghilangkan Kemiringan Gambar di C# dengan Aspose OCR – Panduan 
 url: /id/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghilangkan Kemiringan Gambar di C# – Tutorial Lengkap Aspose OCR
 
 Pernah bertanya-tanya **bagaimana cara menghilangkan kemiringan gambar** yang berasal dari pemindai yang sedikit miring? Anda tidak sendirian. Dalam banyak proyek dunia nyata, gambar sumber miring beberapa derajat, berbutir dengan noise garam‑dan‑lada, dan tetap harus dibaca sebagai teks biasa.  
@@ -230,8 +226,3 @@ Dari sini Anda dapat mengeksplorasi:
 - Mengintegrasikan deteksi bahasa untuk dokumen multibahasa.
 
 Cobalah ide‑ide tersebut, dan silakan sesuaikan parameter filter agar cocok dengan pemindaian spesifik Anda. Selamat coding, semoga gambar Anda selalu lurus sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

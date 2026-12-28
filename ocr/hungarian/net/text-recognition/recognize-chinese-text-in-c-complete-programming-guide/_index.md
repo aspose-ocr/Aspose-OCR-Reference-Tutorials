@@ -49,10 +49,6 @@ title: kínai szöveg felismerése C#-ban – Teljes programozási útmutató
 url: /hu/net/text-recognition/recognize-chinese-text-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kínai szöveg felismerése C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **kínai szöveg felismerésére** egy képernyőképről, de nem akartál internetes szolgáltatásra támaszkodni? Nem vagy egyedül. Sok fejlesztő szembesült ezzel a problémával offline eszközök építésekor, különösen ha a cél nyelv a Simplified Chinese.
@@ -231,8 +227,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

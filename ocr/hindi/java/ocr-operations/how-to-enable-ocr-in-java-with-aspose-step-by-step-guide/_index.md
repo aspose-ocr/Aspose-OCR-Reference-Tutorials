@@ -24,10 +24,6 @@ title: Aspose के साथ जावा में OCR सक्षम कर
 url: /hi/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose के साथ OCR सक्षम करने का तरीका – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है **OCR को कैसे सक्षम करें** एक जावा प्रोजेक्ट में बिना भारी मात्रा में डिपेंडेंसीज़ जोड़े? आप अकेले नहीं हैं। कई डेवलपर्स तब रुक जाते हैं जब उन्हें शोरगुल वाली इमेज स्कैन करनी होती है, टेक्स्ट निकालना होता है, और फिर भी सही स्पेलिंग चाहिए होती है। इस गाइड में हम बिल्कुल **OCR को कैसे सक्षम करें** Aspose OCR लाइब्रेरी का उपयोग करके, इमेज को OCR के लिए लोड करेंगे, और बिल्ट‑इन स्पेल करेक्टर को अपना जादू करने देंगे।
@@ -221,8 +217,3 @@ System.out.println(fullText);
 बिल्कुल स्वतंत्र रूप से प्रयोग करें—भाषाएँ बदलें, हैंडराइटन नोट्स फीड करें, या भाषा‑ट्रांसलेशन API के साथ मिलाएँ। जब आप **OCR को कैसे सक्षम करें** सही तरीके से जानते हैं, तो संभावनाएँ असीम हैं।
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें और हम साथ में ट्रबलशूट करेंगे।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

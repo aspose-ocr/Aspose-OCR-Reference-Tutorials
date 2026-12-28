@@ -37,10 +37,6 @@ title: كيفية التعرف على النص من صورة باستخدام ب
 url: /ar/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف على النص من صورة باستخدام بايثون و Aspose OCR
 
 إذا كنت بحاجة إلى **التعرف على النص من صورة بايثون**، فإن هذا الدليل يوضح لك حلاً كاملاً جاهزًا للتنفيذ. باستخدام Aspose OCR مع معالج ما بعد المعالجة الذكي الاختياري ستحصل على نتائج ذات جودة أعلى دون مغادرة بيئة بايثون. ستتعرف على كيفية تكوين تحميل النموذج تلقائيًا، وتحديد مجلد ذاكرة مؤقتة مخصص، وتطبيق معالج بسيط لتكبير الأحرف.
@@ -263,8 +259,3 @@ ai.free_resources()
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

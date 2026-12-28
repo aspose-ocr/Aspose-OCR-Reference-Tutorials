@@ -39,10 +39,6 @@ title: كيفية تنفيذ OCR على صورة باستخدام Aspose OCR و�
 url: /ar/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR على صورة باستخدام Aspose OCR ومعالج ما بعد المعالجة بالذكاء الاصطناعي في بايثون
 
 إذا كنت بحاجة إلى **إجراء OCR على ملفات الصور** في بايثون، فإن هذا الدليل يوضح لك حلًا كاملًا وجاهزًا للتنفيذ. ستتعلم كيفية **تحميل الصورة للـ OCR**، تشغيل محرك Aspose OCR، و**استخراج النص من إيصالات** مع معالجة ما بعد المعالجة المدعومة بالذكاء الاصطناعي (اختياري).
@@ -230,8 +226,3 @@ python ocr_receipt.py
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

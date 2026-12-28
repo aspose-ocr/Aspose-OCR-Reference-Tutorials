@@ -9,10 +9,6 @@ url: /ja/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – Aspose.OCRで行を認識
 
 ## はじめに
@@ -151,10 +147,3 @@ A5: 包括的なシステム要件は [documentation](https://reference.aspose.c
 **最終更新日:** 2026-02-22  
 **テスト環境:** Aspose.OCR 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,8 +65,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: Εκτέλεση OCR σε εικόνα με Python – Οδηγός πλήρους εξαγωγής κειμένου
 url: /el/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εκτέλεση OCR σε Εικόνα με Python – Οδηγός Πλήρους Εξαγωγής Κειμένου
 
@@ -297,8 +293,3 @@ consectetur adipiscing elit.
 
 **Ε: Υποστηρίζει το script επεξεργασία παρτίδας;**  
 Α: Ναι. Τυλίξτε το `perform_ocr` σε βρόχο πάνω σε μια λίστα διαδρομών αρχείων,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

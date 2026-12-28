@@ -72,10 +72,6 @@ title: Hämta absolut sökväg i Java – komplett guide
 url: /sv/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta absolut sökväg java – komplett guide
 
 Om du behöver **get absolute path java** för en mapp som lagrar OCR‑resurser, visar den här guiden den exakta koden för att konfigurera och läsa platsen. I slutet av de två första meningarna kommer du att se hur Resources API löser en sökväg till en absolut filsystemplats.
@@ -257,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in Aspose OCR‑licens och verifierar den i Java](/ocr/english/java/ocr-basics/set-license/)
 - [Hur man OCR‑läser PDF‑dokument med Aspose.OCR för Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

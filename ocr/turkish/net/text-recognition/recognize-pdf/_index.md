@@ -39,10 +39,6 @@ url: /tr/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Aspose.OCR ile PDF OCR Nasıl Yapılır (how to ocr pdf)
 
 ## Giriş
@@ -176,14 +172,8 @@ C: Çıkarma işleminden sonra Aspose.PDF kullanarak OCR metnini orijinal sayfal
 **Test Edilen:** Aspose.OCR 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntüye OCR Uygula](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [.NET için Aspose.OCR kullanarak görüntüden tablo çıkarma](/ocr/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

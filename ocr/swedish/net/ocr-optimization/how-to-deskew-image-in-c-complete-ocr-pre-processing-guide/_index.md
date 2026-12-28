@@ -44,10 +44,6 @@ title: Hur man räta upp bild i C# – Komplett guide för OCR‑förbehandling
 url: /sv/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild i C# – Komplett guide för OCR‑förbehandling
 
 Har du någonsin undrat **hur man räta upp bild**‑filer innan du matar dem till en OCR‑motor? Kanske har du försökt känna igen text från en bild bara för att få ett förvrängt resultat eftersom fotot togs i en vinkel. Det är ett vanligt problem, särskilt när du arbetar med skannade kvitton, formulär eller andra dokument som inte är helt plana.
@@ -226,14 +222,8 @@ Känn dig fri att justera filterkombinationen, leka med bildupplösningar eller 
 
 Lycka till med kodandet, och må dina OCR‑resultat vara kristallklara!
 
-
 ## Relaterade handledningar
 
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

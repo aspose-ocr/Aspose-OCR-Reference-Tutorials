@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik kro
 url: /pl/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku
 
 Potrzebujesz **wyodrębnić tekst z obrazu** szybko? Nie jesteś sam — programiści nieustannie zmagają się z zaszumionymi skanami, paragonami i fakturami. W tym tutorialu przeprowadzimy Cię przez kompletną rozwiązanie, które nie tylko pokazuje, jak *wyodrębnić tekst z obrazu*, ale także demonstruje, jak **zdefiniować obszar zainteresowania**, **załadować obraz do OCR** oraz pobrać dokładnie tę linię, której potrzebujesz z faktury.  
@@ -197,8 +193,3 @@ Gotowy na kolejny krok? Spróbuj zintegrować ten skrypt z API Flask, aby Twoja 
 Miłego kodowania i niech Twój wyodrębniony tekst zawsze będzie czysty!  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Diagram przepływu pokazujący, jak wyodrębnić tekst z obrazu przy użyciu Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

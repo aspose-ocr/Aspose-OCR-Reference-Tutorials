@@ -24,10 +24,6 @@ title: Aranabilir PDF Oluşturma – Java OCR Rehberi
 url: /tr/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aranabilir PDF Oluşturma – Java OCR Kılavuzu
 
 Hiç taranmış bir kitap yığınından **aranabilir PDF** dosyaları oluşturmanız gerekti, ancak ilk engelde takıldı mı? Tek başınıza değilsiniz. Çoğu geliştirici, PDF'leri statik görüntüler gibi göründüğünde ve arama araçlarıyla indekslenemediğinde aynı duvara çarpar. İyi haber? Birkaç satır Java kodu ve GPU'yu kullanabilen bir OCR motoru sayesinde, yalnızca görüntü içeren PDF'leri bir anda tamamen aranabilir belgelere dönüştürebilirsiniz.
@@ -242,8 +238,3 @@ Deneyin, ayarları donanımınıza göre uyarlayın ve aranabilir PDF'lerin yük
 ---
 
 ![Aranabilir PDF diyagramı](https://example.com/images/create-searchable-pdf.png "Aranabilir PDF örneği"){: alt="aranabilir pdf iş akışı diyagramı"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何对 PDF 进行 OCR 并使其可搜索 – Python 指南
 url: /zh/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何 OCR PDF 并使其可搜索 – Python 指南
 
 是否曾想过 **如何 OCR PDF** 文件而不必在商业软件上花大价钱？你并不孤单。许多开发者在需要将扫描的合同、发票或任何基于图像的 PDF 转换为可搜索文档时会遇到瓶颈。好消息是？只需几行 Python 代码和 Aspose OCR，即可在几分钟内将扫描的 PDF 转换、提取文本 PDF，并最终使 PDF 可搜索。
@@ -204,8 +200,3 @@ for src in glob.glob("scans/*.pdf"):
 --- 
 
 ![如何 OCR PDF 示例](image-placeholder.png){alt="如何 OCR PDF 示例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

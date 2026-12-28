@@ -22,10 +22,6 @@ title: 從阿拉伯文字圖像建立可搜尋 PDF – 完整指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從阿拉伯語圖像建立可搜尋 PDF – 完整指南
 
 是否曾需要 **建立可搜尋 PDF**，但不確定如何在保留原始外觀的同時讓文字可被選取？您並不孤單。在許多文件自動化專案中，挑戰不僅是將圖像轉成 PDF，還要保留視覺版面，並加入搜尋引擎可索引的隱藏文字層。
@@ -254,8 +250,3 @@ class Program
 - **整合 Azure Blob Storage** – 直接將產生的 PDF 存入雲端，供後續工作流程使用。
 
 每個主題都自然牽涉到次要關鍵字 **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

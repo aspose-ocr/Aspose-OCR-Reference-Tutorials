@@ -45,10 +45,6 @@ title: Licentie‑instantie maken in Python – Stapsgewijze handleiding
 url: /nl/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentie‑instantie maken in Python – Complete Installatie‑gids
 
 Moet je **licentie‑instantie maken** voor Aspose OCR in Python? Dan ben je hier op de juiste plek. In deze tutorial laten we je ook zien hoe je **licentie‑pad configureert** zodat de SDK weet waar je `.lic`‑bestand zich bevindt.
@@ -235,8 +231,3 @@ Heb je vragen over deployment, Docker, of het omgaan met meerdere licenties? Laa
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

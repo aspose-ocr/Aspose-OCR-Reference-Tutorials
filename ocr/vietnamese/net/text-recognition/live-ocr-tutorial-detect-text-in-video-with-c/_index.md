@@ -25,10 +25,6 @@ title: 'Hướng dẫn OCR trực tiếp: Phát hiện văn bản trong video b�
 url: /vi/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Live OCR: Phát Hiện Văn Bản Trong Video Bằng C#
 
 Bạn đã bao giờ cần một **hướng dẫn live OCR** thực sự hoạt động trên luồng video chưa? Có thể bạn đang xây dựng một ứng dụng camera thông minh hoặc một lớp phủ dịch thuật thời gian thực và gặp khó khăn ở “làm sao lấy văn bản từ mỗi khung hình?” Tin tốt là bạn không cần phải tự phát minh lại bánh xe. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy ngay, **đặt ngôn ngữ OCR**, lấy khung hình từ camera, và **phát hiện văn bản trong video** một cách tức thời.
@@ -269,8 +265,3 @@ Mỗi mở rộng này vẫn dựa trên các khái niệm cốt lõi đã đề
 - Toàn bộ chương trình ở trên đã sẵn sàng chạy và là nền tảng vững chắc cho bất kỳ dự án phát hiện văn bản thời gian thực nào.
 
 Hãy thử, tinh chỉnh pipeline tiền xử lý, và xem ứng dụng của bạn bắt đầu “đọc” thế giới từng khung hình một. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Mengonversi Gambar menjadi PDF yang Dapat Dicari menggunakan Aspose OCR �
 url: /id/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke PDF yang Dapat Dicari menggunakan Aspose OCR – Panduan Lengkap C#
 
 Pernah perlu **mengonversi gambar ke PDF yang dapat dicari** tetapi tidak yakin pustaka mana yang dapat menangani OCR dan standar PDF/A‑2b? Anda tidak sendirian. Dalam banyak alur kerja perusahaan—seperti pengarsipan kontrak atau digitalisasi faktur—kemampuan mengubah foto hasil pemindaian menjadi PDF yang dapat dicari sambil tetap patuh adalah perubahan besar.
@@ -286,8 +282,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

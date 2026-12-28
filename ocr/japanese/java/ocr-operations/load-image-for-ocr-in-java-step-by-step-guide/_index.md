@@ -20,10 +20,6 @@ title: JavaでOCR用画像を読み込む – ステップバイステップガ�
 url: /ja/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCR用画像をロードする – 完全プログラミングガイド
 
 最初の画像が届いてOCRエンジンが戸惑う…そんな経験はありませんか？多くの開発者が同じ壁にぶつかります。解決策は、正しい手順さえ分かれば意外とシンプルです。
@@ -199,8 +195,3 @@ OCR エンジンがテキストを検出できなかった場合、`ocrResult.ge
 次は、TIFF や BMP など別フォーマットで試したり、OpenCV を使ってノイズの多いスキャンの前処理を追加したりして精度向上を目指しましょう。また、複数ページを扱う場合は `RoiOcrExample` のループを拡張してページインデックスを繰り返し処理してください。
 
 Happy coding, and may your OCR results be ever crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

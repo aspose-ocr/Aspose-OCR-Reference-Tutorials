@@ -26,10 +26,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # извлечение текста из изображения с помощью Python – Руководство по многоязычному OCR
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не знали, какая библиотека может обрабатывать страницы с несколькими языками? Вы не одиноки. Во многих реальных приложениях — подумайте о обработке счетов, мониторинге социальных сетей или многоязычном архивировании документов — вы столкнетесь с изображениями, содержащими как латинские, так и кириллические символы.  
@@ -223,8 +219,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ---  
 
 ![Снимок экрана извлечённого многоязычного текста – пример извлечения текста из изображения](image-placeholder.png "пример извлечения текста из изображения")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

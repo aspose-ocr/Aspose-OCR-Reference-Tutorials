@@ -40,10 +40,6 @@ title: 如何使用 OCR Python：加载图像并提取区域文本
 url: /zh/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 OCR：加载图像并提取区域文本
 
 **在 Python 中使用 OCR** 比你想象的更简单。是否曾盯着扫描的发票，想只提取发票号码而不解析整页内容？你并不孤单——许多开发者在首次接触光学字符识别时都会遇到这种困扰。在本指南中，我们将演示如何加载图像进行 OCR、定义矩形区域、识别该区域的文本，最后提取区域文本。完成后，你将拥有一个可直接运行的脚本，能够隔离任意所需的文本片段。
@@ -234,8 +230,3 @@ A: 先使用 `pdf2image` 或类似工具将每页转换为图像，然后对每�
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [通过准备矩形在 OCR 中提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

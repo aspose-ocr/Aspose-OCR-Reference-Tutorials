@@ -20,10 +20,6 @@ title: 从图像中提取表格 – 完整的 Aspose OCR Java 指南
 url: /zh/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取表格 – 完整的 Aspose OCR Java 指南
 
 是否曾经需要**从图像中提取表格**但总是碰壁？也许你手上有一张扫描的收据或拍摄的发票，表格数据埋在 PNG 中。本文将完整演示如何*加载图像进行 OCR*、将图片转化为结构化行，并**将图像表格文本**转换为 Java 中可用的形式。
@@ -241,8 +237,3 @@ public class TableExtractor {
 ![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

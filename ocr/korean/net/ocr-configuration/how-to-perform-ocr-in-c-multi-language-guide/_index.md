@@ -22,10 +22,6 @@ title: C#에서 OCR 수행 방법 – 다국어 가이드
 url: /ko/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 다중 언어 가이드
 
 여러 언어가 섞인 이미지에서 **OCR을 수행하는 방법**을 궁금해 본 적 있나요? 예를 들어 러시아어 영수증과 힌디어 전단지가 나란히 놓여 있고, 별도의 도구 없이 두 텍스트를 모두 추출해야 한다고 생각해 보세요. 이는 국제 문서를 다루는 사람이라면 흔히 겪는 골칫거리입니다.  
@@ -233,8 +229,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 행복한 코딩 되시고, 텍스트 추출 모험이 오류 없이 진행되길 바랍니다! 
 
 ![OCR 수행 예시](/images/ocr-demo.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

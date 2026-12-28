@@ -19,10 +19,6 @@ title: Aspose로 OCR 실행하기 – 포스트프로세서 추가 완전 가이
 url: /ko/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 OCR 실행하기 – 포스트프로세서 추가 완전 가이드
 
 사진에서 **OCR을 실행하는 방법**을 수십 개의 라이브러리와 씨름하지 않고도 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 이번 튜토리얼에서는 OCR을 실행할 뿐만 아니라 Aspose의 AI 모델을 사용해 정확도를 높이는 **포스트프로세서를 추가하는 방법**을 보여주는 Python 솔루션을 단계별로 살펴보겠습니다.  
@@ -248,8 +244,3 @@ A: Convert each page to an image (e.g., using `pdf2image`) and feed them sequent
 한 번 실행해 보고 파라미터를 조정해 보세요. AI가 OCR 프로젝트의 무거운 작업을 대신해 줄 것입니다. 즐거운 코딩 되세요!  
 
 ![Aspose와 OCR 엔진이 이미지를 받아들이고, 원시 결과를 AI 포스트프로세서에 전달한 뒤 교정된 텍스트를 출력하는 다이어그램 – Aspose로 OCR 실행 및 포스트프로세스 방법](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

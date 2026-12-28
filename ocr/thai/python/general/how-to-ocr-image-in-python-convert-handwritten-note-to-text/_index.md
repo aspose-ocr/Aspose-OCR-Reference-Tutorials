@@ -22,10 +22,6 @@ title: วิธีทำ OCR รูปภาพใน Python – แปลง�
 url: /th/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปภาพใน Python – แปลงบันทึกมือเป็นข้อความ
 
 เคยสงสัยไหมว่า **how to OCR image** ไฟล์ที่มีลายมือรก ๆ? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแปลงบันทึกสแกนเป็นข้อความที่แก้ไขได้, โดยเฉพาะเมื่อบันทึกนั้นเป็นลายมือแทนการพิมพ์ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Python คุณสามารถดึงข้อความจากไฟล์รูปภาพ, แปลงบันทึกเป็นข้อความ, และแม้กระทั่งปรับแต่ง engine สำหรับอักขระลายมือได้
@@ -284,8 +280,3 @@ A: ลองทำการ pre‑process รูปภาพ: เพิ่มค
 ## สรุป
 
 เราได้ตอบคำถามหลักของ **how to OCR image** ใน Python, แสดงวิธี **extract text from image**, และนำเสนอวิธี **convert note to text** อย่างเป็นรูปธรรมด้วย **python OCR example** ที่สั้นกระชับ โดยการสลับ engine ไปยังโหมดลายมือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

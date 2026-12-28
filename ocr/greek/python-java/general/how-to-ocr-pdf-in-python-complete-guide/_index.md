@@ -50,10 +50,6 @@ title: Πώς να κάνετε OCR PDF σε Python – Πλήρης Οδηγό�
 url: /el/python-java/general/how-to-ocr-pdf-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR PDF σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR PDF** αρχεία χωρίς κόπο; Δεν είστε ο μόνος· αμέτρητοι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να μετατρέψουν σαρωμένες σελίδες σε αναζητήσιμο κείμενο. Τα καλά νέα; Με μερικές γραμμές Python μπορείτε να φορτώσετε ένα PDF για OCR, να εκτελέσετε OCR σε σελίδες PDF και να εξάγετε καθαρά, επεξεργάσιμα strings σε δευτερόλεπτα.
@@ -208,8 +204,3 @@ for pdf_path in pdf_folder.glob("*.pdf"):
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
 - [Μετατροπή εικόνων σε PDF C# – Αποθήκευση αποτελέσματος OCR πολλαπλών σελίδων](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

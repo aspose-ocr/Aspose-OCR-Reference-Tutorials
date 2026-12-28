@@ -10,10 +10,6 @@ url: /it/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisi del layout OCR – Ottenere i rettangoli delle linee da immagini
 
 ## Introduzione
@@ -151,10 +147,3 @@ Congratulazioni! Hai ottenuto con successo **i rettangoli delle linee OCR** per 
 **Ultimo aggiornamento:** 2026-02-22  
 **Testato con:** Aspose.OCR 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: OCR kép JSON-ba C#-ban – Teljes lépésről‑lépésre útmutató
 url: /hu/net/text-recognition/ocr-image-to-json-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr kép JSON-ba C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **ocr image to json**-ra, de nem tudtad, melyik könyvtárat válaszd, vagy hogyan kapj szép formázott eredményt? Nem vagy egyedül. Sok valós alkalmazásban – például nyugta beolvasás, személyazonosság ellenőrzés vagy egyszerű dokumentumarchiválás – szöveget szeretnél kinyerni egy képből, és egy tiszta JSON terhet kapni, amelyet a downstream szolgáltatások felhasználhatnak.
@@ -222,8 +218,3 @@ Most már van egy **teljes, önálló megoldásod az ocr image to json**-ra C#�
 Innen tovább felfedezheted a **extract text from image** lehetőséget más fájltípusokhoz (PDF, többoldalas TIFF), kísérletezhetsz különböző nyelvekkel, vagy a JSON‑t egy NoSQL tárolóba irányíthatod elemzés céljából. A lehetőségek végtelenek – csak ne feledd, hogy hibákat elegánsan kezeld, és figyelj a licencelésre, ha nagyobb méretre skálázol.
 
 Boldog kódolást, és legyenek az OCR folyamataid mindig pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

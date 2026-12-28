@@ -24,10 +24,6 @@ title: Tạo Excel từ hình ảnh bằng C# – Hướng dẫn đầy đủ As
 url: /vi/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel từ Hình ảnh bằng C# – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **tạo excel từ hình ảnh** nhưng không biết bắt đầu từ đâu? Bạn không cô đơn; nhiều nhà phát triển gặp khó khăn này khi làm việc với hoá đơn, biên lai hoặc bảng được quét từ PDF. Tin tốt là với Aspose.OCR, bạn có thể **chuyển đổi hình ảnh sang excel** chỉ trong vài dòng C#—không cần sao chép‑dán thủ công.
@@ -196,8 +192,3 @@ Chúng ta vừa đi qua một quy trình thực tế, **create excel from image*
 Bây giờ bạn có thể **convert image to excel**, **extract table from image**, và thậm chí xử lý chuyển đổi văn bản thô với ít công sức. Tiếp theo, hãy thử kết hợp quy trình này với dịch vụ file‑watcher để bất kỳ hoá đơn quét mới nào được thả vào thư mục đều tự động chuyển thành bảng tính. Hoặc khám phá Aspose.Cells để tạo kiểu cho workbook một cách lập trình.
 
 Có thêm câu hỏi về OCR, tự động hoá Excel, hay bất kỳ vấn đề nào khác? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

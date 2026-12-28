@@ -34,10 +34,6 @@ title: Извлечение текста из изображений в Python 
 url: /ru/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображений в Python – Полное руководство по пакетному OCR
 
 Когда‑то вам нужно **извлечь текст из изображений**, но вы не знали, с чего начать? Вы не одиноки — разработчики постоянно сталкиваются с задачей преобразования отсканированных PDF, сфотографированных чеков или скриншотов в поисковый текст. В этом руководстве мы пройдём через полностью готовый к запуску пример, показывающий, как **преобразовать отсканированные изображения в текст**, распознавать текст на картинках и даже **list image files python**‑style. К концу вы получите переиспользуемый скрипт, который обрабатывает всю папку за один проход.
@@ -279,17 +275,10 @@ Price: $4.50
 
 Счастливого кодинга, и пусть ваш текст всегда будет читаемым!
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

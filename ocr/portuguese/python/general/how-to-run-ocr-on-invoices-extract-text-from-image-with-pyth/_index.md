@@ -23,10 +23,6 @@ title: Como executar OCR em faturas – Extrair texto de imagem com Python
 url: /pt/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Executar OCR em Notas Fiscais – Extrair Texto de Imagem com Python
 
 Já se perguntou **como executar OCR** em uma nota fiscal escaneada e obter texto limpo e pesquisável? Você não está sozinho. Muitos desenvolvedores esbarram em um muro quando a saída bruta do OCR está repleta de erros ortográficos, quebras de linha quebradas e pontuação ausente. Neste tutorial vamos percorrer uma solução full‑stack que não só **extrai texto da imagem**, mas também **melhora a precisão do OCR** ao pós‑processar com um modelo Aspose AI.
@@ -303,8 +299,3 @@ Cobrimos **como executar OCR** em notas fiscais, desde o carregamento da imagem 
 Teste com diferentes layouts de notas — talvez um recibo manuscrito ou um contrato escaneado. O mesmo pipeline se adapta com ajustes mínimos, provando que uma combinação bem estruturada de OCR + IA é uma ferramenta versátil para qualquer projeto de automação de documentos.
 
 Se este guia foi útil, considere compartilhá‑lo com colegas ou dar uma estrela ao repositório que hospeda os pacotes Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

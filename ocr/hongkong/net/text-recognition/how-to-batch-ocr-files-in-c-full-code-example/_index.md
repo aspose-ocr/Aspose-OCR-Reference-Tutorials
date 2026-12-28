@@ -22,10 +22,6 @@ title: 如何在 C# 中批次 OCR 檔案 – 完整程式碼範例
 url: /zh-hant/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批次 OCR 檔案 – 完整指南
 
 有沒有想過 **如何批次 OCR** 一堆 PDF 與影像掃描檔，而不必為每個檔案寫一個獨立的迴圈？你並不孤單。大多數開發者在一次需要從數十頁中擷取文字時，都會碰到這個障礙。好消息是？使用 Aspose OCR，你只要把檔案集合傳給單一引擎，就能讓它自行處理繁重的工作。
@@ -213,8 +209,3 @@ class Program
 - **其他函式庫**：若想找開源方案，可比較 Aspose OCR 與 Tesseract.NET——兩者都能 **擷取掃描 pdf 文字**，但授權與即時準確度有所不同。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

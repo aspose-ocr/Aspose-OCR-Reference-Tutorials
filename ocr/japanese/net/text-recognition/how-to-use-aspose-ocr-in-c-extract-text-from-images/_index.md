@@ -27,10 +27,6 @@ title: C#でAspose OCRを使用する方法 – 画像からテキストを抽�
 url: /ja/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose OCR を使用する方法 – 画像からテキストを抽出する
 
 ドキュメントの写真から文字を取り出す **Aspose の使い方** を知りたくありませんか？ 同じ疑問を抱いたことがある人はたくさんいます。このチュートリアルでは、画像からテキストを抽出し、バッチで OCR を実行し、数行の C# だけでスキャン画像の文字を認識する実践的なエンドツーエンド例を順を追って解説します。
@@ -225,8 +221,3 @@ class Program
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

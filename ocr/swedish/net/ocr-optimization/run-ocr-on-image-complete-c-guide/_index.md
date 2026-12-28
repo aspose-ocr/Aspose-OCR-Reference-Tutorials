@@ -52,10 +52,6 @@ title: Kör OCR på bild – Komplett C#‑guide
 url: /sv/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör OCR på bild – Komplett C#-guide
 
 Har du någonsin behövt **run OCR on image** filer men varit osäker på var du ska börja? Du är inte ensam; många utvecklare stöter på den muren när de första gången försöker läsa text från bilddata. Den goda nyheten är att med några rader C# kan du extrahera text från kvittoskanningar, PDF‑filer eller vilken bild du än kastar på den. I den här guiden går vi igenom ett komplett, färdigt exempel som också visar hur man **load image for OCR**, utnyttjar GPU‑acceleration och säkert begränsar minnesanvändning.
@@ -204,8 +200,3 @@ Prova med några olika kvittolayouter, justera konfigurationen, så kommer du at
 - [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

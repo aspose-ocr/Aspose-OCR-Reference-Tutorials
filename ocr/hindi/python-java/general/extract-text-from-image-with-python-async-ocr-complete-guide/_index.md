@@ -24,10 +24,6 @@ title: Python Async OCR के साथ छवि से टेक्स्ट 
 url: /hi/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें Python Async OCR के साथ – पूर्ण गाइड
 
 क्या आपको **इमेज से टेक्स्ट निकालना** जल्दी है? Python के async OCR के साथ आप इसे कुछ ही लाइनों के कोड में कर सकते हैं। चाहे आप बड़े .tif स्कैन से निपट रहे हों या कुछ JPEG फ़ाइलों से, यह ट्यूटोरियल आपको दिखाता है कि tif को टेक्स्ट में कैसे बदलें, OCR के लिए इमेज कैसे लोड करें, और अंत में इमेज से टेक्स्ट को बिना इवेंट लूप को ब्लॉक किए कैसे पहचानें।
@@ -248,8 +244,3 @@ Aspose 60 से अधिक भाषाओं को सपोर्ट क�
 अब आपके पास एक ठोस **इमेज से टेक्स्ट निकालने** का समाधान है जो Python के `asyncio` और Aspose OCR Cloud की असिंक्रोनस API को लेवरज करता है। ऊपर दिए गए स्टेप्स को फॉलो करके आप **tif को टेक्स्ट में बदल सकते हैं**, **OCR के लिए इमेज लोड कर सकते हैं**, और **इमेज से टेक्स्ट को नॉन‑ब्लॉकिंग तरीके से रिकग्नाइज़** कर सकते हैं—कमांड‑लाइन यूटिलिटीज़ और हाई‑ट्रैफ़िक वेब सर्विसेज दोनों के लिए परफेक्ट।
 
 अब आगे क्या? स्कैन की फ़ोल्डर को बैच में प्रोसेस करने की कोशिश करें, भाषा सेटिंग्स के साथ प्रयोग करें, या OCR आउटपुट को डाउनस्ट्रीम NLP पाइपलाइन में पाइप करें। आसमान ही सीमा है
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

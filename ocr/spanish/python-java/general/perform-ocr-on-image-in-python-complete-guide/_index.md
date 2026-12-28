@@ -30,10 +30,6 @@ title: Realizar OCR en una imagen con Python – Guía completa
 url: /es/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR en Imagen con Python – Guía Completa
 
 ¿Alguna vez necesitaste **realizar OCR en una imagen** archivos pero te quedaste atascado en la primera línea de código? No estás solo. En este tutorial te mostraremos exactamente cómo **cargar imagen para OCR**, configurar un **OCR engine** liviano y, finalmente, **reconocer texto de PNG** con solo unas pocas instrucciones.
@@ -193,7 +189,6 @@ Ahora sabes exactamente cómo **realizar OCR en una imagen** archivos en Python,
 
 ![Diagrama que ilustra los pasos para realizar OCR en una imagen usando Python](https://example.com/ocr-flow.png "Diagrama que muestra cómo realizar OCR en una imagen con un motor OCR de Python")
 
-
 ## ¿Qué Deberías Aprender Después?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -201,8 +196,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir Imagen a Texto – Realizar OCR en Imagen desde URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cómo Usar AspOCR: Filtros de Preprocesamiento de Imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cómo Extraer Texto de Imagen Preparando Rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

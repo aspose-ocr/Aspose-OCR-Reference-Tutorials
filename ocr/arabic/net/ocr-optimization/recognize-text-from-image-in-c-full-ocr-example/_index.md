@@ -50,10 +50,6 @@ title: التعرف على النص من الصورة في C# – مثال كا�
 url: /ar/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في C# – مثال كامل للـ OCR
 
 هل تساءلت يومًا كيف **تتعرف على النص من صورة** في تطبيق C# دون أن تشعر بالإحباط بسبب الصور الضبابية؟ لست وحدك. سواءً كنت تقوم برقمنة الإيصالات، استخراج البيانات من النماذج، أو مجرد تجربة حيل الصور المدعومة بالذكاء الاصطناعي، فإن الحصول على نتائج OCR نظيفة يعتمد على المعالجة المسبقة الصحيحة—فكر في تعديل الميل تلقائيًا وتقليل الضوضاء.  
@@ -278,8 +274,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

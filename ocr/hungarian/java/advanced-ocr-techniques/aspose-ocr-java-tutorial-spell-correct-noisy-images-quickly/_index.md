@@ -31,10 +31,6 @@ title: aspose ocr java tutorial – Zajos képek gyors helyesírási javítása
 url: /hu/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Zajos képek gyors helyesírási javítása
 
 Gondolkodtál már azon, hogyan lehet egy homályos, foltokkal teli beolvasást tiszta, olvasható szöveggé alakítani Java segítségével? Nem vagy egyedül. Ebben a **aspose ocr java tutorial**‑ban végigvezetünk a pontos lépéseken, hogyan töltsd be a licencet, kapcsold be a helyesírási javítást, és nyerj tiszta karakterláncokat egy zajos képből.  
@@ -206,8 +202,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemut
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Szöveg kinyerése képekből – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
 - [Szöveg kinyerése képből Java-val Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

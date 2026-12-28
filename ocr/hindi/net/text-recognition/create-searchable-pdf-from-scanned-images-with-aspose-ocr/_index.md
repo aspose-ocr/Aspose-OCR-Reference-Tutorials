@@ -24,10 +24,6 @@ title: Aspose OCR के साथ स्कैन किए गए चित्
 url: /hi/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन किए गए इमेजेज़ से Aspose OCR के साथ सर्चेबल PDF बनाएं
 
 क्या आपको कभी केवल कागज़ी इनवॉइस से **searchable PDF** बनाना पड़ा लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? Aspose OCR के साथ आप कुछ ही C# लाइनों में **searchable PDF** बना सकते हैं—कोई बाहरी सेवाएँ नहीं, कोई मैन्युअल कॉपी‑पेस्ट नहीं।  
@@ -203,8 +199,3 @@ A: फ्री ट्रायल प्रति दस्तावेज़ 2
 ## Conclusion
 
 अब आप जानते हैं कि **searchable PDF** कैसे बनाएं
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

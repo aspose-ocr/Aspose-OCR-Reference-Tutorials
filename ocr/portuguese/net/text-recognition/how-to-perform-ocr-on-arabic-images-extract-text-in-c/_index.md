@@ -24,10 +24,6 @@ title: Como fazer OCR em imagens árabes – Extrair texto em C#
 url: /pt/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Realizar OCR em Imagens em Árabe – Extrair Texto em C#  
 
 Já se perguntou **como fazer OCR** em imagens em árabe sem perder a cabeça? Você não está sozinho—desenvolvedores frequentemente esbarram em um muro quando precisam ler texto de imagem escrito em scripts da direita para a esquerda.  
@@ -222,8 +218,3 @@ Agora você sabe **como realizar OCR** em imagens em árabe, como **extrair text
 Pronto para o próximo desafio? Experimente trocar o idioma para inglês, usar um PDF ou integrar a saída com uma API de tradução. Você também pode explorar **extrair texto jpg** em paralelo usando `Parallel.ForEach` para conjuntos de dados massivos.
 
 Tem dúvidas sobre casos extremos, otimização de desempenho ou bibliotecas alternativas? Deixe um comentário abaixo—bom código!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

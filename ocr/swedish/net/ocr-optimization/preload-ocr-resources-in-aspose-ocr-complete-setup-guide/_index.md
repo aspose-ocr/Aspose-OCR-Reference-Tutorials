@@ -46,10 +46,6 @@ title: Förladda OCR-resurser i Aspose.OCR – Komplett installationsguide
 url: /sv/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förladda OCR‑resurser i Aspose.OCR – Komplett installationsguide
 
 Har du någonsin undrat hur man **förladdar OCR‑resurser** så att din applikation kan känna igen text omedelbart, även offline? Du är inte ensam. Många utvecklare stöter på problem när det första OCR‑anropet försöker hämta språkpaket i farten, vilket orsakar onödig fördröjning. I den här handledningen går vi igenom de exakta stegen för att **setup OCR engine** med Aspose.OCR och visar också hur du **download OCR data** för ytterligare språk när det behövs.
@@ -263,8 +259,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

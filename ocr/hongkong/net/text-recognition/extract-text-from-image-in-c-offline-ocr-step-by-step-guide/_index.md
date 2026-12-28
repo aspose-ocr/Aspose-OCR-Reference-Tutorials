@@ -22,10 +22,6 @@ title: 在 C# 中從圖像提取文字 – 離線 OCR 步驟指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從影像擷取文字 – 離線 OCR 步驟教學
 
 是否曾需要 **從影像擷取文字**，但應用程式無法依賴網路連線？也許你在建構一個在受限裝置上執行的安全掃描器，或只是想避免延遲波動。無論哪種情況，好消息是 Aspose.OCR 讓你 **從 png 識別文字** 完全離線。
@@ -186,8 +182,3 @@ image = image.ConvertToGrayscale();
 接下來可以嘗試換成其他語言套件、實驗不同的影像前處理（閾值、去斜），或將 OCR 結果送入自然語言處理管線進行情感分析。結合離線 OCR 與現代 .NET 工具，創意無限。
 
 祝開發順利，願你的掃描件永遠清晰可辨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 如何在 Java 中使用 Aspose OCR 從 PNG 圖像辨識文字
 url: /zh-hant/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose OCR 識別 PNG 圖像中的文字
 
 如果您需要在 Java 應用程式中 **recognize text from PNG**（識別 PNG 檔案中的文字），本教學將完整示範如何操作。完成本指南後，您將能夠 **extract text from image**（從圖像中提取文字），將圖像轉換為純文字，並在主控台顯示結果。
@@ -217,8 +213,3 @@ Recognized text: Hello, world! This is a sample PNG image.
 - [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [recognize text image using Aspose OCR GPU – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

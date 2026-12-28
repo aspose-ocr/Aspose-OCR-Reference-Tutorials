@@ -54,10 +54,6 @@ title: Pythonで画像からテキストを抽出する – 完全OCRガイド
 url: /ja/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで画像からテキストを抽出 – 完全OCRガイド
 
 画像からテキストを**抽出**したいと思ったことはありますか？でもどこから始めればいいか分からない…このチュートリアルでは、**OCR用に画像をロード**し、**PythonでOCRを実行**し、**レシートをJSONに変換**する方法を、ほんの数行のコードでご紹介します。
@@ -255,8 +251,3 @@ python receipt_ocr.py
 - [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR for .NET を使用して画像からテーブルを抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

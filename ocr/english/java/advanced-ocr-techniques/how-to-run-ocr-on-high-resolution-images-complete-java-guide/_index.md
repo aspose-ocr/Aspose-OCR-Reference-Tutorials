@@ -22,10 +22,6 @@ title: How to Run OCR on High‑Resolution Images – Complete Java Guide
 url: /java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Run OCR on High‑Resolution Images – Complete Java Guide
 
 Ever wondered **how to run OCR** on a massive scanned document without your app grinding to a halt? You're not alone. In many real‑world projects, the input is a multi‑megabyte TIFF that needs to be processed fast, and the usual single‑threaded approach just won’t cut it.  
@@ -213,8 +209,3 @@ Ready for the next challenge? Try:
 - **Fine‑tuning** the engine’s confidence thresholds to filter out low‑quality recognitions.
 
 If you’ve got questions about **recognize text from TIFF** files or want to share your own performance tricks, drop a comment below. Happy coding, and may your OCR be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

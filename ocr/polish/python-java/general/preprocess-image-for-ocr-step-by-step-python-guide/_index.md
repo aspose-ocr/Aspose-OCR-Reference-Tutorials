@@ -67,10 +67,6 @@ title: Przetwarzanie obrazu pod OCR – Przewodnik krok po kroku w Pythonie
 url: /pl/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie obrazu pod OCR – Pełny samouczek w Pythonie
 
 Jeśli potrzebujesz **przetworzyć obraz pod OCR**, prawdopodobnie natknąłeś się na zaszumione skany, przechylone strony lub zdjęcia o niskim kontraście, które po prostu nie współpracują. Czy próbowałeś wyodrębnić tekst z obrazu, a otrzymałeś tylko zniekształcony bałagan? To właśnie solidny łańcuch przetwarzania wstępnego może zrobić różnicę między garstką czytelnych słów a kompletną koszmarną transkrypcją.
@@ -246,8 +242,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak używać AspOCR: Filtry OCR przetwarzania obrazu dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wyodrębnij tekst z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

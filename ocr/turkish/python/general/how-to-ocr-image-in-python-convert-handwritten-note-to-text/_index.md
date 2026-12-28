@@ -22,10 +22,6 @@ title: Python'da Görüntüyü OCR Nasıl Yapılır – El Yazısı Notu Metne D
 url: /tr/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Görüntüden OCR – El Yazısı Notu Metne Dönüştürme
 
 Dağınık el yazısı içeren **görüntüden OCR** dosyalarını nasıl işleyebileceğinizi hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, taranmış bir notu düzenlenebilir metne dönüştürmek zorunda kaldığında, özellikle not yazılmışsa bir çıkmaza giriyor. İyi haber? Birkaç satır Python kodu ile görüntü dosyalarından metin çıkarabilir, notu metne dönüştürebilir ve hatta el yazısı karakterleri için motoru ince ayar yapabilirsiniz.
@@ -284,8 +280,3 @@ C: Görüntüyü ön‑işleme yapın: kontrastı artırın, median filtre uygul
 ## Sonuç
 
 Python’da **görüntüden OCR** sorusunun temel cevabını verdik, **görüntüden metin çıkarma** sürecini gösterdik ve kısa bir **python OCR örneği** ile **notu metne dönüştürme** yolunu pratik bir şekilde sunduk. Motoru şu şekilde ayarlayarak:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: تمكين تسريع GPU للتعرف الضوئي على الأحرف �
 url: /ar/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين تسريع GPU لتقنية OCR في C# – استخراج النص من الإيصالات
 
 هل تساءلت يومًا كيف **تمكين تسريع GPU** عند تشغيل OCR على صورة إيصال؟ لست الوحيد. يواجه العديد من المطورين صعوبة عندما تكون خطوط أنابيب OCR المعتمدة على وحدة المعالجة المركزية بطيئة، خاصةً مع المسحات عالية الدقة.  
@@ -225,8 +221,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 جرّبه مع إيصالاتك الخاصة، عدّل إعدادات اللغة، ولاحظ القفزة في الأداء. إذا واجهت أي مشاكل، لا تتردد بترك تعليق—برمجة سعيدة! 
 
 ![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

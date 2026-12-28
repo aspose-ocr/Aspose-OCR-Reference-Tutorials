@@ -7,10 +7,6 @@ weight: 22
 url: /de/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte OCR-Techniken
 
 ## Einführung
@@ -155,12 +151,6 @@ Erfahren Sie, wie Sie mit Aspose.OCR für Java handschriftliche Notizen aus Bild
 Erfahren Sie, wie Sie GPU-Beschleunigung für Aspose.OCR in Java aktivieren und die Texterkennungsgeschwindigkeit steigern.
 ### [Wie man Text aus Bild in Java mit Aspose OCR erkennt](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 
-
-
-
-
-
-
 ### [GPU für OCR aktivieren und Text aus TIFF extrahieren](./how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/)
 Erfahren Sie, wie Sie GPU-Unterstützung aktivieren, um OCR auf TIFF-Bildern schnell und genau durchzuführen.
 ### [Durchführen von OCR auf Bild mit Aspose OCR – Java Schritt‑für‑Schritt‑Leitfaden](./perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
@@ -291,9 +281,3 @@ Steigern Sie die OCR-Genauigkeit, indem Sie den Bildkontrast mit Aspose in Java 
 
 ### [Texterkennung aus Bild in Java – vollständiger OCR-Leitfaden](./recognize-text-from-image-in-java-complete-ocr-guide/)
 Erfahren Sie, wie Sie mit Aspose.OCR für Java Text aus Bildern vollständig extrahieren – Schritt‑für‑Schritt‑Anleitung.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

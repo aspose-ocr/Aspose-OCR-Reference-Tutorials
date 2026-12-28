@@ -24,10 +24,6 @@ title: 如何在 C# 中從圖片辨識文字 – 完整的 Aspose OCR 指南
 url: /zh-hant/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從圖像辨識文字 – 完整 Aspose OCR 指南
 
 有沒有想過 **如何從圖像辨識文字**，但檔案又非常龐大，CPU 感覺像卡在塞車裡？你並不是唯一遇到這種情況的人。在許多實務專案中——例如發票掃描或批次文件歸檔——瓶頸通常是 OCR 步驟，而不是整個流程的其他部分。
@@ -228,7 +224,6 @@ Processing time: 2.87s
 
 ![如何使用 Aspose OCR GPU 從圖像辨識文字](ocr_gpu_example.png)
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能在此基礎上延伸技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中實作的不同方式。
@@ -236,8 +231,3 @@ Processing time: 2.87s
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

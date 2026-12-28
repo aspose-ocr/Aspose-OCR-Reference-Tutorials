@@ -22,10 +22,6 @@ title: 如何使用 Aspose 進行 PDF OCR：轉換、匯出與搜尋
 url: /zh-hant/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 進行 PDF OCR：轉換、匯出與搜尋
 
 有沒有想過 **如何對 PDF 進行 OCR** 而不必在第三方服務上花大錢？你並不孤單。在許多專案中——例如發票自動化、舊文件歸檔，或僅僅是讓掃描的合約可搜尋——你需要一種可靠的方法，從 PDF 中隱藏的影像提取文字。
@@ -266,8 +262,3 @@ A: 檢查 `ocrEngine.ErrorMessage`。常見原因包括 PDF 內含不支援的�
 - 結合 OCR 與 AI 摘要 API，快速產生長合約的摘要。  
 
 試試看，調整選項以符合你的具體情境，讓自動化完成繁重工作。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

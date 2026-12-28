@@ -20,10 +20,6 @@ title: how to ocr tiff – Stream Large TIFFs and Extract Text Tiles in Java
 url: /java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr tiff – Stream Large TIFFs and Extract Text Tiles in Java
 
 Ever wondered **how to ocr tiff** files that are too big to load into memory at once? You're not the only one. Many developers hit a wall when their TIFF images are split into dozens of tiles, and the usual `ocrEngine.recognize()` call just chokes.  
@@ -226,8 +222,3 @@ You now have a solid grasp of **how to ocr tiff** files using Aspose OCR’s str
 Next steps? Try swapping `"en"` for another language, or experiment with different image formats (`.png`, `.jpg`). You could also feed the OCR result directly into a search index or a PDF generator. The pattern stays the same: stream, stitch, recognize.
 
 Got questions about scaling to hundreds of tiles, or need help with error handling? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

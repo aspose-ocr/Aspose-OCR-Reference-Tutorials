@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görüntülerden Çevrimdışı Metin �
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR Nasıl Kullanılır – Görüntülerden Metin Çıkarma (Çevrimdışı)
 
 Hiç **OCR nasıl kullanılır** sorusunu, verileri buluta göndermeden bir .NET projesinde merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, güvenli bir iş istasyonunda *görüntü dosyalarından metin çıkarmak* istiyor ve ağ trafiğinin hassas bilgileri ifşa edebileceğinden korkuyor.  
@@ -240,8 +236,3 @@ Yukarıdaki kodu alın, kendi görüntü yollarınızı ekleyin ve arama yapıla
 --- 
 
 ![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "çevrimdışı OCR akış diyagramı – güvenli bir ortamda OCR nasıl kullanılır")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

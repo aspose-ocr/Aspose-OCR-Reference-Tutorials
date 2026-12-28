@@ -63,10 +63,6 @@ title: Wyodrębnianie tekstu ze zeskanowanego obrazu w Javie – Kompletny przew
 url: /pl/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu ze zeskanowanego obrazu – Kompletny przewodnik Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst ze zeskanowanego obrazu**, ale nie wiedziałeś jak? Nie jesteś jedyny. Niezależnie od tego, czy digitalizujesz stare archiwa, pobierasz dane z faktur, czy tworzysz przeszukiwalną bibliotekę PDF, uzyskanie niezawodnego tekstu z skanu TIFF może być problematyczne.  
@@ -263,8 +259,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak rozpoznawać tiff przy użyciu Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Wyodrębnianie tekstu z obrazu Java przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

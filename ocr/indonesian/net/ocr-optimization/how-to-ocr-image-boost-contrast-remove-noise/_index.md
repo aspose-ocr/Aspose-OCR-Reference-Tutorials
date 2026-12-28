@@ -23,10 +23,6 @@ title: 'Cara OCR Gambar: Tingkatkan Kontras, Hapus Noise'
 url: /id/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara ocr gambar – Tingkatkan Kontras & Hapus Noise di C#
 
 Pernah bertanya-tanya **cara ocr gambar** yang miring, berbutir, atau sulit dibaca? Anda tidak sendirian. Dalam banyak proyek dunia nyata—misalnya memindai struk atau mendigitalkan dokumen lama—gambar mentah jarang sempurna. Kabar baik? Dengan beberapa baris C# dan Aspose OCR Anda dapat **menghapus noise gambar**, **meningkatkan kontras gambar**, dan akhirnya **mengekstrak teks gambar** tanpa susah payah.
@@ -144,8 +140,3 @@ Muat gambar dengan resolusi lebih rendah (`Image.Load(path, new LoadOptions { De
 
 ### Bisakah saya menjalankannya di web API?  
 Tentu saja. Bungkus logika yang sama dalam controller ASP.NET Core, terima `IFormFile`, dan kembalikan hasil OCR sebagai JSON. Ingat untuk membuang objek `Image` agar  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

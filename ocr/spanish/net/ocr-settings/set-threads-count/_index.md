@@ -13,10 +13,6 @@ url: /es/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el recuento de hilos para mejorar la precisión de OCR
 
 ## Introducción
@@ -128,10 +124,3 @@ Establecer el **Recuento de hilos** es una forma simple pero poderosa de **mejor
 **Última actualización:** 2026-04-29  
 **Probado con:** Aspose.OCR 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

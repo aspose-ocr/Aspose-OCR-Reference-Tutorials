@@ -24,10 +24,6 @@ title: Hogyan hajtsunk végre OCR-t Java-ban – Teljes Aspose OCR útmutató
 url: /hu/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t Java-ban – Teljes Aspose OCR útmutató
 
 Valaha is elgondolkodtál azon, **hogyan végezzünk OCR-t** egy PNG fájlon anélkül, hogy alacsony szintű képfeldolgozással küzdenél? Nem vagy egyedül. Sok projektben – számlák beolvasása, nyugták digitalizálása vagy egyszerűen csak szöveg kinyerése képernyőképekből – a fejlesztőknek megbízható módra van szükségük a **szöveg felismerésére képfájlokból**. A jó hír? Az Aspose OCR for Java-val **képet szöveggé alakíthatsz** néhány kódsorral.
@@ -225,8 +221,3 @@ A: Az Aspose OCR folyamatosan 95 % feletti pontszámot ér el tiszta nyomtatot
 Nyugodtan kísérletezz különböző nyelvekkel, DPI beállításokkal és tömeges feldolgozással – ezek a finomhangolások gyakran jelentik a különbséget egy bizonytalan prototípus és egy production‑grade megoldás között. Ha tetszett ez az útmutató, nézd meg a **image preprocessing for OCR** és a **integrating OCR results with Elasticsearch** tutorialjainkat a kereshető dokumentumarchívumokhoz.
 
 Boldog kódolást, és legyenek az OCR eredményeid mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

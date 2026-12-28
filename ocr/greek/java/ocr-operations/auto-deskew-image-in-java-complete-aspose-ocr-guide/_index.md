@@ -30,10 +30,6 @@ title: Αυτόματη διόρθωση κλίσης εικόνας σε Java �
 url: /el/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη Διόρθωση Στρέψης Εικόνας σε Java – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **auto deskew image** αρχεία πριν εκτελέσετε OCR; Ίσως έχετε τραβήξει μια απόδειξη σε λοξό τραπέζι, ή μια σαρωμένη φόρμα έφτασε με μικρή κλίση, και η εξαγωγή κειμένου καταλήγει σε ακαταλαβίστικα αποτελέσματα. Αυτό είναι ένα συχνό πρόβλημα, ειδικά όταν χρειάζεστε αξιόπιστα αποτελέσματα **extract text OCR** για επεξεργασία downstream.
@@ -206,8 +202,3 @@ Thank you for your business!
 - [Πώς να υπολογίσετε τη γωνία στρέψης java χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

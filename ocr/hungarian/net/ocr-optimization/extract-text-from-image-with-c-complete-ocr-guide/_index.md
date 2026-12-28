@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből C#-al – Teljes OCR útmutató
 url: /hu/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése – Teljes OCR útmutató
 
 Valaha is szükséged volt **extract text from image**-re, de az eredmények tele voltak hibákkal? Nem vagy egyedül; egy zajos, ferde fénykép még a legjobb OCR motor is találgatószámmá változtathatja. A jó hír? Néhány előfeldolgozási lépéssel drámaian javíthatod a pontosságot, és végül tiszta, kereshető szöveget kaphatsz.
@@ -226,8 +222,3 @@ Mindezt lefedtük, ami a **extract text from image** C#‑vel történő végreh
 Készen állsz a következő kihívásra? Próbáld meg a kinyert szöveget egy teljes szöveges keresőindexbe betáplálni, vagy kísérletezz kézírásos jegyzetekkel a denoise erősség beállításával. A lehetőségek határtalanok, ha már elsajátítottad az OCR előfeldolgozás alapjait.
 
 Ha hasznosnak találtad ezt az útmutatót, adj neki egy csillagot a GitHub-on, oszd meg egy kollégával, vagy hagyj alább egy megjegyzést. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

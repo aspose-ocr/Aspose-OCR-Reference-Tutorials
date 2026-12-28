@@ -46,10 +46,6 @@ title: 在 Python 中建立 AsposeAI 實例 – 完整指南
 url: /zh-hant/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立 AsposeAI 實例 – 完整指南
 
 是否曾經需要在 Python 專案中 **create AsposeAI instance**，卻不確定該使用哪個建構子參數？你並不孤單。無論是快速示範的原型開發，或是建構生產等級的 AI 服務，正確建立實例是取得可靠結果的第一步。
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 - [如何提取 OCR – OCR 設定](/ocr/english/net/ocr-configuration/)
 - [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 OCR 操作從資料夾中提取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: अरबी को OCR कैसे करें – C# गाइड अ
 url: /hi/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arabic OCR कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **Arabic OCR कैसे करें** टेक्स्ट को स्कैन किए हुए कॉन्ट्रैक्ट या स्क्रीनशॉट से सीधे निकालने के बारे में सोचा है? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं, “क्या मैं वास्तव में PNG से Arabic अक्षर निकाल सकता हूँ बिना दिशा‑भ्रम के?” छोटा जवाब हाँ है, और यह गाइड आपको पूरी प्रक्रिया दिखाएगा, इमेज लोड करने से लेकर परिणाम प्रिंट करने तक।
@@ -197,8 +193,3 @@ OCR की सटीकता 150 dpi से नीचे तेज़ी स�
 यदि आपको कोई समस्या आती है या आपके पास कोई चतुर ऑप्टिमाइज़ेशन है, तो नीचे टिप्पणी छोड़ें। कोडिंग का आनंद लें!  
 
 ![Arabic OCR उदाहरण](arabic-ocr-example.png){alt="Arabic OCR उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

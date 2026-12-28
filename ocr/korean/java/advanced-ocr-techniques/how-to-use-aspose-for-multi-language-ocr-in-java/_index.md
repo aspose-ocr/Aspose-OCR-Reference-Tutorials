@@ -48,10 +48,6 @@ title: Java에서 Aspose OCR을 사용하여 이미지에서 텍스트 추출하
 url: /ko/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 - Aspose OCR을 Java에서 사용하기
 
 If you need to **extract text from image** files that contain a mix of English, Ukrainian, and Arabic characters, Aspose OCR makes it straightforward. In this tutorial you’ll see a complete, ready‑to‑run example that shows how to **load image for OCR**, enable *multi‑language OCR*, and finally **run OCR on image** to retrieve clean, readable text. The steps are explained in plain language, so you understand both *what* to do and *why* it matters.
@@ -294,11 +290,3 @@ Feel free to experiment, break things, and then fix them—that’s how you trul
 - [Java에서 OCR을 위한 이미지 로드 단계별 가이드](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Java OCR 자동 언어 감지 단계별 가이드](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Java에서 OCR을 위한 GPU 활성화 및 이미지에서 텍스트 추출 방법](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

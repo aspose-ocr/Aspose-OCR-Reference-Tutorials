@@ -26,10 +26,6 @@ title: 在 Python 中對圖像執行 OCR – 完整指南
 url: /zh-hant/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 執行影像 OCR – 完整指南
 
 是否曾經需要 **perform OCR on image** 檔案，但在第一行程式碼就卡住了？你並不孤單。在本教學中，我們將完整示範如何 **load image for OCR**、設定輕量級的 **OCR engine**，最後只用幾個指令就 **recognize text from PNG**。
@@ -196,8 +192,3 @@ Recognized text: SN12345
 - [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何使用 AspOCR：為 .NET 預處理影像 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [如何透過準備矩形於 OCR 中擷取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: C#로 이미지 기울기 보정하는 방법 – 완전한 OCR 전처리
 url: /ko/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 기울기 보정하는 방법 – 완전한 OCR 전처리 가이드
 
 OCR 엔진에 넣기 전에 이미지 파일의 **이미지 기울기 보정 방법**을 궁금해 본 적 있나요? 사진이 각도에 맞게 촬영돼 텍스트를 인식하려고 했지만 엉뚱한 결과가 나왔을 수도 있습니다. 스캔한 영수증, 양식 또는 완전히 평평하지 않은 문서를 다룰 때 흔히 겪는 문제입니다.
@@ -227,8 +223,3 @@ Happy coding, and may your OCR results be crystal‑clear!
 - [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

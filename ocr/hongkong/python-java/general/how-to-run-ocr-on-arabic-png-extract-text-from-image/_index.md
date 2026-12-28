@@ -20,10 +20,6 @@ title: 如何對阿拉伯語 PNG 圖片執行 OCR – 從圖像中提取文字
 url: /zh-hant/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在阿拉伯語 PNG 上執行 OCR – 從圖像提取文字
 
 有沒有想過 **如何在包含阿拉伯文字的圖像上執行 OCR**？也許你手上有掃描的收據、歷史手稿，或只是社交媒體貼文的螢幕截圖，且需要將文字轉成可搜尋的格式。你並不孤單——全球的開發者在處理從右至左語言時都會遇到這個問題。
@@ -220,8 +216,3 @@ A: 可以。`ocr_result` 通常提供 `get_confidences()` 方法，將每個分�
 ---
 
 ![如何在阿拉伯語 PNG 上執行 OCR](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

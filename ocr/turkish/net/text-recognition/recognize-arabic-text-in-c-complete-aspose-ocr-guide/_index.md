@@ -32,10 +32,6 @@ title: C#'ta Arapça Metni Tanıma – Tam Aspose.OCR Rehberi
 url: /tr/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Arapça Metni Tanıma – Tam Aspose.OCR Kılavuzu
 
 Hiç bir fotoğraftaki **Arapça metni** manuel olarak yazmadan tanımanın nasıl olduğunu merak ettiniz mi? Tek başınıza değilsiniz—fatura tarayıcıları, çok dilli sohbet botları veya arşivleme araçları geliştiren geliştiriciler bu engelle sık sık karşılaşıyor. İyi haber? Aspose.OCR ile **metni görüntüden çıkarabilir** bir kaç satır kodla ve kütüphane sağ‑dan‑sola (RTL) inceliklerini sizin için halleder.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

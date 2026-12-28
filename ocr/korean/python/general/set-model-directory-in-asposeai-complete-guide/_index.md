@@ -46,10 +46,6 @@ title: AsposeAI에서 모델 디렉터리 설정 – 완전 가이드
 url: /ko/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI에서 모델 디렉터리 설정 – 완전 가이드
 
 AsposeAI에서 모델 디렉터리를 수동으로 파일을 찾아다니지 않고 설정하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 자동 다운로드를 활성화하면 라이브러리가 최신 모델을 실시간으로 가져올 수 있지만, 모델이 저장될 깔끔한 위치가 필요합니다. 이 튜토리얼에서는 AsposeAI를 구성하여 **모델을 자동으로 다운로드**하고 **원하는 위치에 캐시**하도록 하는 방법을 단계별로 안내합니다.
@@ -253,8 +249,3 @@ except Exception as e:
 - [Java에서 Aspose.OCR 라이선스 설정 및 확인 방법](/ocr/english/java/ocr-basics/set-license/)
 - [.NET에서 OCR 정확도 향상을 위한 스레드 수 설정](/ocr/english/net/ocr-settings/set-threads-count/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

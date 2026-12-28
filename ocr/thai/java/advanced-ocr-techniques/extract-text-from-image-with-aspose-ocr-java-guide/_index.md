@@ -45,10 +45,6 @@ title: สกัดข้อความจากรูปภาพ java ด้�
 url: /th/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Java โดยใช้ Aspose OCR – คู่มือ
 
 เคยต้องการ **extract text from image** แต่กลับต้องพาร์สรูปภาพทั้งหมด ทำให้ใช้ CPU มากเกินไปและได้ผลลัพธ์ที่มีเสียงรบกวน? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันจริง—เช่นสแกนใบแจ้งหนี้, ตัวอ่านพาสปอร์ต, หรือแบบฟอร์มการกรอกข้อมูล—คุณสนใจเพียงไม่กี่ฟิลด์ ไม่ใช่ภาพทั้งหมด  
@@ -297,8 +293,3 @@ A: ใช่ Aspose OCR มีรุ่นทดลองฟรี แต่ต�
 - [ดึงข้อความจากรูปภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [เตรียมภาพ OCR ใน Java เพื่อเพิ่มความแม่นยำในการดึงข้อความ](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [ตรวจจับภาษาภาพด้วย Aspose OCR Java บทแนะนำ](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

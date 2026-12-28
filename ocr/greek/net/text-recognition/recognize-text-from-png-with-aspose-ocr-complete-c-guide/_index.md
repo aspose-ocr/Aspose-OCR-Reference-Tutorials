@@ -67,10 +67,6 @@ title: Αναγνώριση κειμένου από PNG με το Aspose OCR –
 url: /el/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από PNG με Aspose OCR – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κείμενο από png** αρχεία σε μια εφαρμογή .NET; Με το Aspose OCR μπορείτε γρήγορα να **εξάγετε κείμενο από σαρωμένες σελίδες** και **εκτελέσετε OCR σε εικόνες** χωρίς να ασχοληθείτε με χαμηλού επιπέδου επεξεργασία εικόνας. Σε αυτό το σεμινάριο θα περάσουμε από ένα έτοιμο προς εκτέλεση παράδειγμα C#, θα εξηγήσουμε γιατί κάθε γραμμή είναι σημαντική και θα σας δείξουμε πώς να το προσαρμόσετε σε πραγματικά έργα.
@@ -303,8 +299,3 @@ for (int pageNum = 1; pageNum <= pdf.Pages.Count; pageNum++)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή κειμένου από εικόνα – Αναγνώριση γραμμής με Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

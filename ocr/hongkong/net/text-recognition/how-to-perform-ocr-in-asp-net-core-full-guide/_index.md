@@ -28,10 +28,6 @@ title: 如何在 ASP.NET Core 中執行 OCR – 完整指南
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 ASP.NET Core 中執行 OCR – 完整指南
 
 有沒有想過 **如何在現代 Web API 中執行 OCR** 而不讓自己抓狂？你並不是唯一有此困擾的人。開發者常常需要讓使用者上傳圖片——可能是收據、護照掃描件或手寫筆記——然後以 JSON 形式取得原始文字。  
@@ -233,8 +229,3 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 - [如何 OCR 圖片 – 在 OCR 圖像辨識中執行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [如何使用 Aspose 從串流辨識影像於 OCR 圖像辨識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [如何設定 OCR 圖像辨識的閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

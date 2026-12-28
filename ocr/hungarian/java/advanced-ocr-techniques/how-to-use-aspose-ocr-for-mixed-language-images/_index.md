@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose OCR-t vegyes nyelvű képekhez
 url: /hu/java/advanced-ocr-techniques/how-to-use-aspose-ocr-for-mixed-language-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t kevert nyelvű képekhez
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose‑t**, hogy szöveget nyerjünk ki egy olyan képből, amely egyszerre több nyelvet tartalmaz? Nem vagy egyedül—a fejlesztők gyakran akadnak akadályba, amikor egy kép keveri az angolt, oroszt, hindit vagy bármely más írásrendszert. A jó hír, hogy az Aspose OCR elegánsan kezeli ezt, és akár **recognize text from image**-t is gyorsabban végezhetsz, ha szűkíted a nyelvi halmazt.
@@ -227,8 +223,3 @@ Következő lépések? Kísérletezz a következőkkel:
 * A motor integrálása egy Spring Boot REST végpontra, hogy az ügyfelek képeket tölthessenek fel és azonnal megkapják a kinyert szöveget.
 
 Boldog kódolást, és legyenek az OCR csővezetékeid gyorsak, pontosak és többnyelvűek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

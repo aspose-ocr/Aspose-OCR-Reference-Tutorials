@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ban – Teljes útmutató
 
 Valaha szükséged volt már **kereshető PDF** létrehozására egy beolvasott dokumentumból, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ugyanazzal a problémával szembesül a TIFF fájlok és az OCR kezelésekor. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk, amely lehetővé teszi, hogy **PDF‑t generálj képből**, beágyazd az eredeti képet a tökéletes kereshetőség érdekében, és egy tiszta **OCR to PDF C#** munkafolyammal fejezd be.
@@ -259,8 +255,3 @@ Nyugodtan módosítsd a `PdfExportOptions`‑t (tömörítés, PDF verzió, stb.
 Van kérdésed a több ezer fájlra való skálázással vagy az ASP.NET API‑ba való integrálással kapcsolatban? Hagyj kommentet alább vagy jelezz a GitHub‑on – jó kódolást!
 
 ![Kereshető PDF példa](/images/searchable-pdf.png "Kereshető PDF példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

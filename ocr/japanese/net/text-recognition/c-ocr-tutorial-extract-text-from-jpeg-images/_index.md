@@ -20,10 +20,6 @@ title: c# OCRチュートリアル – JPEG画像からテキストを抽出
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR チュートリアル – JPEG 画像からテキストを抽出
 
 スキャンしたレシートや文書の写真からテキストを抽出する **c# OCR チュートリアル** が必要だったことはありませんか？ あなたは一人ではありません。実際のアプリ—経費トラッカー、データ自動入力、あるいは簡易メモツールなど—で、**JPEG からテキストを抽出** する必要が出てきます。
@@ -161,8 +157,3 @@ Total          $7.57
 - **Switch to a different OCR provider** – ほとんどの商用 SDK は類似のクラス（`Engine`, `Config`, `Result`）を提供しているため、ここで学んだパターンは簡単に移植できます。  
 
 実際に動かして設定を調整すれば、OCR が C# ツールボックスの信頼できる一部になるのがすぐに実感できるはずです。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

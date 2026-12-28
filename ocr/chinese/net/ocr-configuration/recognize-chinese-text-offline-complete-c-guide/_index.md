@@ -22,10 +22,6 @@ title: 离线识别中文文本 – 完整 C# 指南
 url: /zh/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 离线识别中文文本 – 完整 C# 指南
 
 是否曾需要**识别中文文本**，但你的应用运行的机器没有网络？你并不是唯一遇到这种情况的人。在许多企业或边缘设备场景中，网络要么被防火墙隔离，要么根本不可用，所以必须让 OCR 引擎完全离线工作。
@@ -204,8 +200,3 @@ Aspose.OCR 能直接处理 PDF，但需要先使用 Aspose.PDF 库将页面栅�
 ---  
 
 ![显示识别中文文本的控制台输出截图](/images/recognize-chinese-text-console.png "显示识别中文文本的控制台输出")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

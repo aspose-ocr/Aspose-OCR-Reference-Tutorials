@@ -23,10 +23,6 @@ title: Java OCR에서 GPU를 활성화하는 방법 – 완전 튜토리얼
 url: /ko/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR에서 GPU 활성화 방법 – 전체 튜토리얼
 
 그림에서 텍스트를 추출하려고 할 때 **GPU를 어떻게 활성화하는지** 궁금해 본 적 있나요? 고해상도 스캔에 OCR을 실행해야 했고 CPU가 멈춘 듯 느껴졌다면, 당신만 그런 것이 아닙니다. 이 가이드에서는 텍스트 추출 방법을 보여줄 뿐만 아니라 실험적인 GPU 지원을 켜서 **java 이미지 텍스트 인식**을 가장 빠르게 수행하는 방법을 시연하는 **java ocr tutorial**을 단계별로 안내합니다.
@@ -230,8 +226,3 @@ Aspose OCR은 이미지 스트림을 사용하므로, 먼저 각 PDF 페이지�
 다음 단계는? 이미지를 배치로 루프 처리해 보거나, 다양한 언어를 실험하거나, Apache Tika와 결합해 추출된 텍스트를 자동으로 색인화해 보세요. GPU 가속 OCR을 다른 Java 라이브러리와 결합하면 가능성은 무한합니다.
 
 **어려운 이미지에서 텍스트를 추출하는 방법**에 대한 질문이 있거나 **recognize text image java** 팁을 더 알고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

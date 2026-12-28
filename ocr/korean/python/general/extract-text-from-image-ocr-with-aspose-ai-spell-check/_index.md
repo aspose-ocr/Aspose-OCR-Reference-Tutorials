@@ -23,10 +23,6 @@ title: 이미지에서 텍스트 추출 – Aspose AI 맞춤법 검사와 OCR
 url: /ko/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – 완전 OCR 및 맞춤법 검사 가이드
 
 이미 **이미지에서 텍스트 추출**이 필요했지만 어느 라이브러리가 속도와 정확성을 모두 제공할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 처리, 영수증 디지털화, 계약서 스캔—에서 사진으로부터 깨끗하고 검색 가능한 텍스트를 얻는 것이 첫 번째 관문입니다.
@@ -221,8 +217,3 @@ A: 양자화된 `q4_k_m` 버전은 약 1.5 GB 정도입니다. 최초 실행 �
 이번 튜토리얼에서는 Aspose OCR을 사용해 **이미지에서 텍스트 추출**하는 방법, 작은 AI 모델을 설정하고, 맞춤법 검사 후처리를 적용하며, **GPU 리소스 해제**까지 안전하게 수행하는 전체 흐름을 보여드렸습니다. 이미지 로드부터 정리까지 모든 과정을 포함한 파이프라인으로 **청구서에서 텍스트 인식** 시나리오에 신뢰할 수 있는 솔루션을 제공합니다.
 
 다음 단계는 맞춤형 엔터티 추출 모델로 맞춤법 검사를 교체해 보는 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo hacer OCR a un PDF y hacerlo buscable – Guía de Python
 url: /es/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo OCR PDF y hacerlo buscable – Guía de Python
 
 ¿Alguna vez te has preguntado **cómo OCR PDF** sin gastar una fortuna en software comercial? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan convertir un contrato escaneado, una factura o cualquier PDF basado en imágenes en un documento buscable. ¿La buena noticia? Con unas pocas líneas de Python y Aspose OCR puedes convertir PDF escaneados, extraer texto PDF y, finalmente, hacer que el PDF sea buscable en minutos.
@@ -206,8 +202,3 @@ Pruébalo con tus propios contratos, facturas o documentos de investigación arc
 --- 
 
 ![ejemplo de cómo OCR PDF](image-placeholder.png){alt="ejemplo de cómo OCR PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 使用 .NET OCR 識別中文文字 – 完整指南
 url: /zh-hant/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 .NET OCR 識別中文文字 – 完整指南
 
 有沒有曾經需要從掃描文件中**識別中文文字**，但又不想有任何網路延遲？你並不是唯一有此需求的人。無論你是要打造多語言收據掃描器，還是文化遺產保存工具，能夠在本機**從影像中提取文字**都是一個真正的顛覆性功能。
@@ -218,8 +214,3 @@ Arabic OCR Output:
 - [使用 Aspose OCR 識別多語言文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [從影像提取文字 – 使用 Aspose.OCR 識別線條](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

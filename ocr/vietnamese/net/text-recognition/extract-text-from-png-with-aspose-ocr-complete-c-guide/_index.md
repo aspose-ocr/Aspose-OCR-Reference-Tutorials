@@ -54,10 +54,6 @@ title: Trích xuất văn bản từ PNG bằng Aspose OCR – Hướng dẫn C#
 url: /vi/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PNG bằng Aspose OCR – Hướng dẫn C# Đầy đủ
 
 Bạn đã bao giờ **trích xuất văn bản từ PNG** nhưng không chắc thư viện nào hỗ trợ ký tự Cyrillic ngay từ đầu? Bạn không phải là người duy nhất. Trong nhiều dự án—như xử lý biên lai tự động hoặc lưu trữ tài liệu đa ngôn ngữ—việc **chuyển đổi hình ảnh sang văn bản** là một vấn đề thường gặp.
@@ -247,8 +243,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

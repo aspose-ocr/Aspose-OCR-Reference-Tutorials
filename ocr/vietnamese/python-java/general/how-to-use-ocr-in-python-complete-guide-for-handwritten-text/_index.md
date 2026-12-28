@@ -56,10 +56,6 @@ title: Cách sử dụng OCR trong Python – Hướng dẫn toàn diện cho v�
 url: /vi/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong Python – Hướng Dẫn Toàn Diện cho Văn Bản Viết Tay
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để trích xuất văn bản từ một ghi chú viết tay lộn xộn chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như biên lai chi phí, bảng trắng lớp học, hoặc danh sách mua sắm nhanh—việc biến mực viết lộn xộn thành văn bản sạch, có thể tìm kiếm được là một phép màu nhỏ.
@@ -260,8 +256,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Ảnh OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cách Trích Xuất Văn Bản từ Ảnh Bằng Cách Chuẩn Bị Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Trích Xuất Văn Bản Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

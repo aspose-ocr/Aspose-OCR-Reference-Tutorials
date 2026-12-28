@@ -25,10 +25,6 @@ title: Extrahera text från bild i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – Komplett C#‑handledning
 
 Har du någonsin behövt **extrahera text från bild** men känt dig fast vid frågan “hur‑gör‑jag‑det‑egentligen?”? Du är inte ensam. Oavsett om det är ett kvitto, ett skannat kontrakt eller en skärmdump av ett ryskt tecken, kan det kännas som magi att omvandla visuell data till redigerbar text.  
@@ -210,8 +206,3 @@ Var och en av dessa bygger på de grundläggande koncept vi gått igenom, så du
 Vi har gått igenom hela arbetsflödet för att extrahera text från en bild med C#: skapa OCR‑motorn, ladda ner det ryska språkpaketet, välja språk, känna igen text från en kvittobild och slutligen skriva ut resultatet. Detta kompakta exempel visar hur du **konverterar bild till text**, **läser kvittobild**, **känner igen rysk text** och **känner igen text från fil** utan externa tjänster eller komplicerad konfiguration.
 
 Prova själv – byt ut mot egna bilder, experimentera med olika språk och se hur snabbt OCR kan bli en kraftfull del av din .NET‑verktygslåda. Om du stöter på problem, återvänd till felsökningsavsnittet eller lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

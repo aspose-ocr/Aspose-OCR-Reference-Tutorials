@@ -73,10 +73,6 @@ title: Προεπεξεργασία εικόνας για OCR σε C# – Πλή
 url: /el/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία Εικόνας για OCR σε C# – Ολοκληρωμένος Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **προεπεξεργαστείτε εικόνα για OCR** όταν η πηγή είναι χαμηλής αντίθεσης ή θορυβώδης; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα—σκεφτείτε σαρωμένα τιμολόγια, θολές αποδείξεις ή παλιά έγγραφα—η ακατέργαστη εικόνα απλώς δεν είναι αρκετά καλή για αξιόπιστη εξαγωγή κειμένου.
@@ -342,8 +338,3 @@ A: Το `OcrImage.FromFile` υποστηρίζει τις περισσότερε
 - [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

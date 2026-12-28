@@ -22,10 +22,6 @@ title: Cách thực hiện OCR hàng loạt cho ảnh – Hướng dẫn nhanh �
 url: /vi/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Batch OCR Hình Ảnh – Hướng Dẫn Nhanh Để Trích Xuất Văn Bản Từ Các Tệp JPEG
 
 Bạn đã bao giờ tự hỏi **cách batch OCR hình ảnh** mà không cần viết một script riêng cho mỗi tệp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—quét hoá đơn, số hoá tài liệu lưu trữ, hoặc kiểm duyệt nội dung—chúng ta cần lấy văn bản từ hàng chục hoặc hàng trăm tệp JPEG cùng một lúc. Tin tốt là bạn có thể làm điều này chỉ với vài dòng Python, và sẽ có một engine có thể tái sử dụng trong bất kỳ pipeline nào.
@@ -210,8 +206,3 @@ Bây giờ bạn đã biết **cách batch OCR hình ảnh** và đáng tin cậ
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế thư viện `ocr` bằng Tesseract, thử nghiệm các kỹ thuật tiền xử lý ảnh (ngưỡng, thay đổi kích thước), hoặc đưa văn bản đã trích xuất vào mô hình xử lý ngôn ngữ tự nhiên để tự động phân loại. Bầu trời là giới hạn, và bạn đã có nền tảng vững chắc để xây dựng.
 
 Chúc lập trình vui vẻ, và hy vọng các batch OCR của bạn luôn không lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

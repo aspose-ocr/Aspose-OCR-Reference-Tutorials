@@ -52,10 +52,6 @@ title: ladda bild för OCR, extrahera text från region – Java
 url: /sv/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ladda bild för OCR, extrahera text från område – Java
 
 Har du någonsin behövt **load image for OCR** men var osäker på hur du begränsar skanningen till bara den del du är intresserad av? Du är inte ensam. I många verkliga projekt—tänk fakturor, formulär eller ID‑kort—vill du bara **extract text from region** som faktiskt innehåller data, inte hela bilden.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

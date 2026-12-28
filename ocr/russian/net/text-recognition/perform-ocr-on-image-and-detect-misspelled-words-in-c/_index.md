@@ -31,10 +31,6 @@ title: Выполнить OCR изображения и обнаружить о�
 url: /ru/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение OCR на изображении и обнаружение орфографических ошибок в C#
 
 Задумывались когда‑нибудь, как **perform OCR on image** файлы, не теряя волосы? Вы не одиноки. Будь то оцифровка старых писем, сканирование чеков или создание умного документооборота, извлечение чистого текста из изображений — первая преграда. Хорошие новости? С Aspose.OCR вы можете собрать решение за считанные минуты, а бонус в том, что вы также можете **detect misspelled words** и **get spelling suggestions** за один запуск.
@@ -234,8 +230,3 @@ class SpellCheckDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

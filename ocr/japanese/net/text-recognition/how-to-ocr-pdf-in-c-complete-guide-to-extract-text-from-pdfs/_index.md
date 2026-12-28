@@ -22,10 +22,6 @@ title: C#でPDFをOCRする方法 – PDFからテキストを抽出する完全
 url: /ja/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDFをOCRする方法 – PDFからテキストを抽出する完全ガイド
 
 スキャンされた契約書がコピー＆ペーストできないとき、**C#でPDFをOCRする方法**を考えたことはありませんか？ あなただけではありません。画像ベースのPDFを検索可能なテキストに変換しようとする多くの開発者が同じ壁にぶつかります。このガイドでは、全工程を順を追って解説します—曖昧な参照はなく、すぐに .NET プロジェクトに組み込める具体的なコードだけです。**PDFからテキストを抽出**したい場合でも、**PDFをテキストに変換**したい場合でも、単に**PDFページを認識**したい場合でも、すべてカバーしています。
@@ -207,8 +203,3 @@ A: 私の経験では、クリアなスキャンに対して Aspose は常に 95
 ### TL;DR
 
 これで、Aspose OCR を使用した **C#でPDFをOCRする方法** の明確なエンドツーエンド例が手に入りました。コードは各ページを認識し、テキストを抽出して整然とした `.txt` ファイルに書き出します—アーカイブ、インデックス作成、検索エンジンへの投入に最適です。言語設定の調整やパスワード処理、あるいは大量処理向けにスケールさせることも自由に行ってください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

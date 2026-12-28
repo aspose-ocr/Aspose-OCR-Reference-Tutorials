@@ -24,10 +24,6 @@ title: Hogyan OCR-eljünk képet az Aspose OCR-rel – GPU-gyorsított C# útmut
 url: /hu/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk képet az Aspose OCR-rel – GPU‑gyorsított C# útmutató
 
 Gondoltad már, **hogyan OCR-eljünk képet**, amikor a fájl egy hatalmas, 300 DPI-s beolvasás, és másodpercek alatt kell az eredmény? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek a lassú, csak CPU‑t használó OCR motorokkal, különösen a nagy felbontású képeknél. A jó hír? Az Aspose OCR lehetővé teszi, hogy a GPU-dat használja, drámaian lerövidítve a feldolgozási időt, miközben a pontosság magas marad.
@@ -187,8 +183,3 @@ Próbáld ki a kódot néhány különböző fájlon – próbálj ki egy elmos�
 Ezután érdemes lehet felfedezni a **batch processing**‑t (mappa beolvasásának ciklusát) vagy az OCR eredményt egy **search index**‑be integrálni a gyors dokumentumkereséshez. Mindkét téma természetesen épül az itt bemutatott koncepciókra, és tökéletes folytató projektek.  
 
 Boldog kódolást, és legyenek az OCR csővezetékek gyorsak és hibátlanok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

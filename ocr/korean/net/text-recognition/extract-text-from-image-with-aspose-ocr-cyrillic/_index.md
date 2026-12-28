@@ -51,10 +51,6 @@ title: Aspose OCR로 이미지에서 텍스트 추출 – 키릴어
 url: /ko/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR로 이미지에서 텍스트 추출 – Cyrillic
 
 이미지에 Cyrillic 문자(키릴 문자)가 포함되어 있을 때 **이미지에서 텍스트를 추출**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 여권 스캔, 오래된 아카이브 디지털화, 다국어 챗봇 구축 등 많은 프로젝트에서 수동으로 복사‑붙여넣기 없이 사진에서 키릴 텍스트를 추출해야 하는 순간에 직면하게 됩니다.  
@@ -252,8 +248,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Aspose.OCR를 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [.NET용 Aspose.OCR OCR 최적화 – 이미지에서 텍스트 추출](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

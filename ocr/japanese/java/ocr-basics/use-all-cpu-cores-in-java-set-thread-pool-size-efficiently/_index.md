@@ -55,10 +55,6 @@ title: JavaでCPUコアをすべて活用する – スレッドプールサイ�
 url: /ja/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで全CPUコアを使用する – スレッドプール構成の完全ガイド
 
 Java アプリケーションで **全 CPU コアを使用** したいのに、解決策を過度に設計したくないと考えたことはありませんか？ あなただけではありません。バックグラウンドワーカーやデータ処理パイプラインを立ち上げるとき、デフォルトのスレッド数では多くの処理能力が放置されがちです。
@@ -256,8 +252,3 @@ Happy coding, and may every core be fully utilized!
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

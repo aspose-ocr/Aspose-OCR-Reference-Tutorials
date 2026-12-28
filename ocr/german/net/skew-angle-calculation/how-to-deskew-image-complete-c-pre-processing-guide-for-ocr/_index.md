@@ -24,10 +24,6 @@ title: Wie man ein Bild entzerrt – Vollständiger C#‑Vorverarbeitungsleitfad
 url: /de/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entzerrt – Vollständiger C# Vorverarbeitungs‑Leitfaden für OCR
 
 Haben Sie sich jemals gefragt, **wie man Bilddateien entzerre**, bevor man sie an eine OCR‑Engine übergibt? Sie sind nicht allein. In vielen realen Szenarien – gescannte Verträge, Quittungen oder alte Fotokopien – steht der Text leicht schräg, das Bild wirkt körnig und der Kontrast ist uneinheitlich. Die gute Nachricht? Ein paar Zeilen C#‑Code können diese Schräglage korrigieren, Bildrauschen entfernen und den Kontrast erhöhen, wodurch Ihre OCR eine solide Basis erhält.
@@ -222,8 +218,3 @@ Wir haben gerade **wie man Bilddateien in C# entzerre** behandelt, während wir 
 Bereit für den nächsten Schritt? Ersetzen Sie den `ContrastFilter` durch einen `BinarizeFilter`, um zu sehen, wie die binäre (schwarz‑weiß) Umwandlung Ihre Ergebnisse beeinflusst, oder experimentieren Sie mit dem `ResizeFilter`, um ein hochauflösendes Bild in die Engine zu speisen. Das gleiche Muster gilt unabhängig davon, welche Filter Sie wählen, sodass Sie eine flexible Grundlage für alle zukünftigen OCR‑Projekte haben.
 
 Haben Sie Fragen zum Umgang mit PDFs, mehrsprachiger OCR oder zur Integration in eine ASP.NET‑API? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

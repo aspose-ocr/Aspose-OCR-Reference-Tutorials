@@ -53,10 +53,6 @@ title: carregar imagem para OCR, extrair texto da região – Java
 url: /pt/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # carregar imagem para OCR, extrair texto da região – Java
 
 Já precisou **carregar imagem para OCR** mas não sabia como limitar a varredura apenas à parte que lhe interessa? Você não está sozinho. Em muitos projetos do mundo real—pense em faturas, formulários ou carteiras de identidade—você só quer **extrair texto da região** que realmente contém os dados, não a imagem inteira.
@@ -233,8 +229,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Extrair Texto de Imagem Java com Modo Detectar Áreas do Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Como fazer OCR de Texto em Imagem com Idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Szöveg kinyerése PNG-ből az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG-ből szöveg kinyerése Aspose OCR-rel – Teljes C# útmutató
 
 Valaha szükséged volt **extract text from PNG**-re, de nem tudtad, melyik könyvtár képes alapból kezelni a cirill karaktereket? Nem vagy egyedül. Sok projektben—gondolj az automatikus nyugta feldolgozásra vagy a többnyelvű dokumentumarchiválásra—az, hogy **convert image to text** legyen, mindennapi fájdalomforrás.  
@@ -247,8 +243,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL-ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

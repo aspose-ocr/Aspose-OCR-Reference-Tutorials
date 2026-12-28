@@ -22,10 +22,6 @@ title: 배치 OCR 방법 – 스캔에서 텍스트를 효율적으로 추출하
 url: /ko/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Batch OCR – 스캔에서 텍스트 효율적으로 추출하기
 
 스캔한 PDF가 산처럼 쌓여도 **how to batch OCR** 할 수 있을지 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 계속해서 *“스캔에서 텍스트를 한 번에 추출하려면 어떻게 해야 하나요?”* 라고 묻습니다. 좋은 소식은 몇 줄의 Python 코드만으로 그 지루한 작업을 부드럽고 자동화된 파이프라인으로 바꿀 수 있다는 것입니다.
@@ -226,8 +222,3 @@ print(data["text"])
 우리는 **how to batch OCR** 전체 디렉터리의 스캔 이미지들을 처리하고 **extract text from scans**를 깔끔하고 기계가 읽을 수 있는 JSON 파일로 추출하는 방법을 다루었습니다. 접근 방식은 의도적으로 단순합니다: 엔진을 한 번 설정하고 폴더를 지정하면 라이브러리가 무거운 작업을 처리합니다. 이제 다음과 같이 활용할 수 있습니다:
 
 - JSON을 연결
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

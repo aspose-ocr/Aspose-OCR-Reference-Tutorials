@@ -54,10 +54,6 @@ title: OCR kép HTML-re C#-ban – Teljes programozási útmutató
 url: /hu/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to HTML in C# – Teljes programozási útmutató
 
 Gondoltad már, hogyan lehet **OCR image to HTML** anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Sok fejlesztőnek szüksége van **extract text from PNG** fájlokból származó szöveg kinyerésére, majd azt szépen strukturált HTML‑re alakítani webes megjelenítéshez vagy további feldolgozáshoz.  
@@ -301,8 +297,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

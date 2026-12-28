@@ -79,10 +79,6 @@ title: Comment convertir une page numérisée en PDF en C# avec OCR
 url: /fr/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir une page numérisée en PDF en C# avec OCR
 
 Si vous devez **convertir une page numérisée en PDF** tout en conservant le texte recherchable, vous êtes au bon endroit. Ce tutoriel vous guide à travers l'utilisation d'Aspose OCR pour **prétraiter l'image pour l'OCR**, **reconnaître une image de texte coréen**, et enfin **créer une image PDF recherchable** – le tout depuis une simple application console C#.
@@ -294,11 +290,3 @@ Des questions supplémentaires ? Laissez un commentaire, et bon codage !
 - [Créer un PDF recherchable à partir de fichiers numérisés avec Aspose OCR](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [Pipeline de prétraitement OCR : comment reconnaître du texte à partir d'une image](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Reconnaître du texte à partir d'une image avec Aspose OCR – Guide complet C](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

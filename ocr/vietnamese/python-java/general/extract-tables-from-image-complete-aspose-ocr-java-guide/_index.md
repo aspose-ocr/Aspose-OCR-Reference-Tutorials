@@ -24,10 +24,6 @@ title: Trích xuất bảng từ hình ảnh – Hướng dẫn đầy đủ Asp
 url: /vi/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất bảng từ hình ảnh – Hướng dẫn đầy đủ Aspose OCR Java
 
 Bạn đã bao giờ cần **trích xuất bảng từ hình ảnh** nhưng gặp khó khăn? Có thể bạn có một biên lai đã quét hoặc một hoá đơn chụp ảnh và dữ liệu dạng bảng ẩn trong file PNG. Trong hướng dẫn này, bạn sẽ thấy cách *tải hình ảnh để OCR*, biến bức ảnh thành các hàng có cấu trúc, và **chuyển đổi văn bản bảng trong hình ảnh** thành dạng có thể làm việc trong Java.  
@@ -245,8 +241,3 @@ Có câu hỏi về xử lý biên lai độ phân giải thấp hoặc mở r�
 ![Ví dụ trích xuất bảng từ hình ảnh](https://example.com/assets/extract-tables-from-image.png "Trích xuất bảng từ hình ảnh – mẫu đầu ra")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

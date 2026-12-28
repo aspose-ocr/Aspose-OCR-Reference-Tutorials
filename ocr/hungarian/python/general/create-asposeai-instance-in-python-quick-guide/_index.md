@@ -58,10 +58,6 @@ title: AsposeAI példány létrehozása Pythonban – Gyors útmutató
 url: /hu/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI példány létrehozása Pythonban – Gyors útmutató
 
 Gondolkodtál már azon, hogyan **create AsposeAI instance** Pythonban anélkül, hogy elmerülnél a dokumentációban? Nem vagy egyedül. Akár egy chatbot prototípusát készíted, akár látásfunkciókat adsz egy alkalmazáshoz, az Aspose AI könyvtár elindítása az első akadály, amit le kell küzdened.
@@ -267,8 +263,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Képszöveg OCR-olása nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [PDF dokumentumok OCR-olása az Aspose.OCR Java verziójával](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python에서 OCR 수행 방법 – 단계별 가이드
 url: /ko/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in Python – Step‑by‑Step Guide
 
 스크린샷에 라틴 문자와 키릴 문자가 모두 포함되어 있을 때 **OCR 수행**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 디지털화, 다국어 문서 색인화, 검색 가능한 아카이브 구축 등 많은 프로젝트에서 **how to perform OCR**은 곧 가장 중요한 질문이 됩니다.  
@@ -227,8 +223,3 @@ Python에서 **how to perform OCR**을 처음부터 끝까지 다뤄봤습니다
 - OCR 단계를 Flask API에 통합해 다른 서비스가 호출하도록 구성.  
 
 문제가 발생하면 대부분의 OCR 라이브러리 커뮤니티가 활발합니다—“ocr library language pack installation”을 검색하거나 아래 댓글에 남겨 주세요. 즐거운 코딩 되시고, 사진을 검색 가능한 텍스트로 바꾸는 재미를 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

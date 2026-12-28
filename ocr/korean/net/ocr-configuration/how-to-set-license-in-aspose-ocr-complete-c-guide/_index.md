@@ -22,10 +22,6 @@ title: Aspose OCR에서 라이선스 설정 방법 – 완전한 C# 가이드
 url: /ko/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR에서 라이선스 설정 방법 – 전체 C# 가이드
 
 Aspose OCR에서 라이선스를 설정하는 것은 개발자에게 흔히 겪는 어려움입니다. 이 튜토리얼에서는 라이선스를 설정하고, 리소스로 임베드하며, 스트림에서 로드하는 정확한 단계를 안내합니다—그래서 번거로운 체험판 워터마크 없이 OCR을 시작할 수 있습니다.
@@ -225,8 +221,3 @@ Recognized text:
 우리는 파일 로드, `.lic`을 리소스로 임베드, 스트림 적용이라는 세 가지 신뢰할 수 있는 기술을 사용해 Aspose OCR에서 **how to set license** 하는 방법을 보여주었습니다. 코드를 따라하고 함정을 유념하면 OCR 엔진이 전체 기능으로 실행됩니다—체험판 워터마크 없이, 놀라움 없이.
 
 행복한 코딩 되시길, OCR 결과가 맑고 선명하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Как выпрямить изображение в C# – Полное 
 url: /ru/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения в C# – Полное руководство с использованием Aspose OCR
 
 Когда‑нибудь задумывались **как исправить наклон изображения** файлов, полученных со сканера под странным углом? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда пытаются извлечь текст из чеков, счетов или рукописных заметок. Хорошая новость в том, что с Aspose OCR вы можете скорректировать вращение изображения и получить чистый, индексируемый текст всего в несколько строк.
@@ -215,8 +211,3 @@ namespace DeskewDemo
 - Эксперименты с различными настройками OCR, такими как `ocrEngine.Settings.Language` или `ocrEngine.Settings.RecognitionMode`, для повышения точности при работе с документами не на английском языке.
 
 Попробуйте, настройте параметры и позвольте движку выполнить тяжёлую работу. Как всегда, если столкнётесь с проблемой или хотите поделиться умной оптимизацией, оставьте комментарий ниже. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Reconheça Texto de PNG em Python – Guia Completo do Motor OCR
 url: /pt/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconhecer Texto de PNG em Python – Guia Completo do Motor OCR
 
 Já precisou **reconhecer texto de PNG** mas não tinha certeza de qual biblioteca Python escolher? Você não está sozinho. Seja digitalizando manuais escaneados, extraindo números de série de rótulos de produtos ou extraindo dados de uma imagem de documento técnico, um pipeline de OCR confiável pode economizar horas de cópia‑e‑cola manual.
@@ -212,8 +208,6 @@ Isso é útil quando seu **extract text from technical document image** inclui t
 
 Abaixo está o script completo, pronto‑para‑executar, que une tudo. Salve‑o como `ocr_technical_doc.py` e substitua `YOUR_DIRECTORY/technical_doc.png` pelo caminho do seu PNG.
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -221,8 +215,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Como Executar Extração de Texto de Imagem a partir de Stream Usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Converter Imagem em Texto – Executar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

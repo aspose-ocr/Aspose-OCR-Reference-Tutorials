@@ -49,10 +49,6 @@ title: Trích xuất văn bản từ hình ảnh – chuyển đổi PNG sang v�
 url: /vi/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh – chuyển PNG sang văn bản trong Java
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào cho phép thực hiện mà không phải vật lộn? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, “Làm sao tôi có thể chuyển PNG sang văn bản trong Java?” Tin tốt là Aspose OCR làm cho toàn bộ quá trình trở nên dễ dàng như đi dạo trong công viên. Trong hướng dẫn này, chúng ta sẽ đi qua một **java ocr tutorial** hoàn chỉnh, chỉ cho bạn cách **load image for OCR**, và cuối cùng sẽ có được văn bản sạch, có thể tìm kiếm.
@@ -271,11 +267,3 @@ Chúc lập trình vui vẻ, và hy vọng dự án tiếp theo của bạn sẽ
 - [Extract Text From Image Java Load Image For Ocr](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Aspose Ocr Java Example Convert Image To Text Fast](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Batch Image Ocr In Java Extract Text From Png Files Fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java에서 OCR 사용 방법 – 이미지에서 텍스트 추출 및 맞
 url: /ko/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 사용 방법 – 이미지에서 텍스트 추출 및 맞춤법 교정
 
 흐릿한 영수증 사진을 깨끗하고 검색 가능한 텍스트로 변환하는 **OCR 사용 방법**이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—경비 추적 앱, 청구서 디지털화 파이프라인, 혹은 간단한 메모 스크립트 등—이미지에서 신뢰할 수 있는 텍스트를 얻는 것이 첫 번째 장벽입니다.  
@@ -210,8 +206,3 @@ A: Absolutely—set `setEnableSpellCorrection(false)` if you need raw OCR output
 코딩을 즐기세요, 그리고 여러분의 OCR 결과가 커피 얼룩이 묻은 영수증보다 항상 깨끗하길 바랍니다! 
 
 ![OCR 사용 방법 다이어그램: 이미지 → OCR 엔진 → 교정된 텍스트 흐름]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

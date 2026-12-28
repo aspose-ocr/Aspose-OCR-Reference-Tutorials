@@ -73,10 +73,6 @@ title: Kép előfeldolgozása OCR-hez C#-ban – Teljes programozási útmutató
 url: /hu/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek előfeldolgozása OCR-hez C#-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **preprocess image for OCR**, ha a forráskép alacsony kontrasztú vagy zajos? Nem vagy egyedül. Sok valós projektben—gondolj beolvasott számlákra, elmosódott nyugtákra vagy régi dokumentumokra—az eredeti kép egyszerűen nem elég jó a megbízható szövegkinyeréshez.
@@ -340,8 +336,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

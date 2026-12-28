@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása C#-ban – OCR konverziós útmutató
 url: /hu/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ban – Teljes OCR átalakítási útmutató
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy beolvasott dokumentumból, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő ugyanazon a problémán ütközik, amikor egy csomó PDF‑et vagy képet lát, amelyek inkább képek, mint valódi szöveg.
@@ -206,8 +202,3 @@ Most, hogy tudod, hogyan **kereshető PDF‑et** hozhatsz létre az Aspose OCR�
 
 - **Szöveg kinyerése programból** a generált PDF‑ből az `Aspose.Pdf` segítségével – tökéletes kereshető indexek építéséhez.  
 - **Kötegelt konverziós pipeline** kialakítása, amely egy mappát figyel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

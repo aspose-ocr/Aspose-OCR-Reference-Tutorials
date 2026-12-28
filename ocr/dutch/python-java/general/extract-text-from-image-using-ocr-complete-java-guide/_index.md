@@ -47,10 +47,6 @@ title: Tekst uit afbeelding halen met OCR – Complete Java-gids
 url: /nl/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren met OCR – Complete Java-gids
 
 Heb je je ooit afgevraagd hoe je **tekst uit afbeelding kunt extraheren met OCR** zonder je haar uit te trekken? Je bent niet de enige. Of je nu oude documenten digitaliseert, een doorzoekbaar archief bouwt, of gewoon een screenshot wilt omzetten naar bewerkbare tekst, het beheersen van de “tekst uit afbeelding extraheren met OCR” workflow kan je talloze uren besparen.
@@ -261,7 +257,6 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -269,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

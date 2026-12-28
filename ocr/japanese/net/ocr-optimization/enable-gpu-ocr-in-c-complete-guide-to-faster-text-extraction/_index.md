@@ -61,10 +61,6 @@ title: C#でGPU OCRを有効にする – テキスト抽出を高速化する�
 url: /ja/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で GPU OCR を有効化 – テキスト抽出を高速化する完全ガイド
 
 低レベルの CUDA コードと格闘せずに C# プロジェクトで **GPU OCR を有効化** する方法を考えたことはありませんか？ あなたは一人ではありません。請求書スキャナや大規模なアーカイブのデジタル化など、実際のアプリでは CPU のみの OCR では到底追いつきません。幸い、Aspose.OCR は GPU アクセラレーションを有効にするクリーンでマネージドな方法を提供し、数行のコードで **C# で画像からテキストを認識** できます。
@@ -289,8 +285,3 @@ Aspose.OCR を使用した C# アプリケーションで **GPU OCR を有効化
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 'Chuyển Đổi Hình Ảnh Thành Văn Bản: Trích Xuất Văn Bản 
 url: /vi/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ cần **chuyển đổi hình ảnh thành văn bản** nhưng không chắc thư viện nào đáng tin cậy? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi trích xuất văn bản từ các tệp hình ảnh, đặc biệt khi nguồn là PNG hoặc tài liệu đã quét. Tin tốt là Aspose OCR biến toàn bộ quá trình thành việc nhẹ nhàng.
@@ -244,8 +240,3 @@ Chúng ta đã bao quát mọi thứ cần thiết để **chuyển đổi hình
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa một thư mục các biên lai đã quét vào script, hoặc tích hợp đầu ra OCR vào một cơ sở dữ liệu SQLite có thể tìm kiếm. Khả năng là vô hạn, và với Aspose OCR bạn đã có một engine đáng tin cậy phía sau.
 
 Nếu gặp khó khăn, để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose OCR để biết các tùy chọn cấu hình nâng cao. Chúc bạn lập trình vui vẻ, và tận hưởng việc biến hình ảnh thành văn bản có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

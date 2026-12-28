@@ -23,10 +23,6 @@ title: Python ile Görüntüde OCR Yapma – Tam Kılavuz
 url: /tr/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Görüntü Üzerinde OCR Yapma – Tam Kılavuz
 
 Görüntü dosyalarında **görüntü üzerinde OCR gerçekleştirme** yapmanız gerektiğinde model indirme veya GPU bellek temizleme aşamasında takıldınız mı? Tek başınıza değilsiniz—birçok geliştirici, optik karakter tanıma ile büyük dil modellerini birleştirmeye ilk kez çalıştıklarında bu duvara çarpıyor.
@@ -182,8 +178,3 @@ Python’da **görüntü üzerinde OCR gerçekleştirme** dosyalarını nasıl *
 Sonraki adımlar? Qwen 2.5 modelini daha büyük bir LLaMA varyantıyla değiştirmeyi deneyin, farklı post‑işlemcilerle deney yapın veya temizlenmiş çıktıyı aranabilir bir Elasticsearch indeksine entegre edin. Olanaklar sonsuz ve artık üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 Kodlamaktan keyif alın, ve OCR pipeline'larınız her zaman temiz ve bellek dostu olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

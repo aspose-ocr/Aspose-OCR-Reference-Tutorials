@@ -56,10 +56,6 @@ title: Utwórz instancję AsposeAI w Pythonie – zwięzły przewodnik OCR
 url: /pl/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz instancję AsposeAI w Pythonie – zwięzły przewodnik OCR
 
 Jeśli potrzebujesz **utworzyć instancję AsposeAI** w Pythonie, ten tutorial przeprowadzi Cię przez dokładne kroki. Niezależnie od tego, czy budujesz potok przetwarzania dokumentów, czy eksperymentujesz z OCR, zobaczysz, jak uruchomić obiekt zarówno z ustawieniami domyślnymi, jak i z własnym callbackiem logowania.
@@ -207,8 +203,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

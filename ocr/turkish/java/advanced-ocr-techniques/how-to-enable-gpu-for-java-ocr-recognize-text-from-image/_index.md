@@ -51,10 +51,6 @@ title: Java OCR için GPU'yu Nasıl Etkinleştirirsiniz – Görüntüden Metin 
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR için GPU'yu nasıl etkinleştirirsiniz – görüntüden metin tanıma
 
 Java'da OCR yaparken **GPU'yu nasıl etkinleştirileceğini** hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, faturalar gibi büyük, yüksek çözünürlüklü belgeleri işlerken performans sınırına takılıyor. İyi haber? Aspose OCR ile tek bir anahtarı çevirerek grafik kartının ağır işi yapmasını sağlayabilirsiniz. Bu öğreticide, bir **java ocr örneği** üzerinden bir görüntüyü yükleyen, GPU işlemeyi etkinleştiren ve bir faturadan metni anında çıkaran bir örnek üzerinden ilerleyeceğiz.
@@ -276,10 +272,3 @@ Deneyin, görüntü ön işleme ayarlarını değiştirin ve toplu işler ile de
 - [Görüntüden Metin Çıkarma Java Tam OCR Rehberi](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [Aspose OCR Java Hızlı Kılavuzu ile Görüntüden Metin Çıkarma](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Aspose.OCR for Java kullanarak URL'den görüntüden metin çıkarma](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

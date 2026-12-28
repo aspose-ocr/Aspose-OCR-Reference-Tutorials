@@ -53,10 +53,6 @@ title: Come eseguire il postprocessore di correzione ortografica con Aspose OCR 
 url: /it/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire il postprocessore di correzione ortografica usando Aspose OCR e AI
 
 Se hai bisogno di **eseguire il postprocessore di correzione ortografica** sull'output OCR, questa guida ti mostra una soluzione completa, pronta all'uso. Che tu stia pulendo fatture scansionate, elaborando moduli o migliorando il testo estratto da foto, i passaggi seguenti ti consentono di collegare il processore di correzione ortografica alimentato dall'AI di Aspose a qualsiasi oggetto `OcrResult`.
@@ -298,8 +294,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea Processore di Correzione Ortografica con Aspose OCR AI – Guida Completa](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Come eseguire OCR con Aspose – Guida completa per aggiungere un postprocessore](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [come eseguire OCR con Aspose AI – Guida passo‑passo](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

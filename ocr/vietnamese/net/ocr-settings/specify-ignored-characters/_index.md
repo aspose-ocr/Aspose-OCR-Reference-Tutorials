@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định các ký tự bị bỏ qua trong nhận dạng hình ảnh OCR
 
 ## Giới thiệu
@@ -106,9 +102,3 @@ Câu trả lời 4: Aspose.OCR hỗ trợ nhiều ngôn ngữ, khiến nó trở
 ### Câu hỏi 5: Tôi có thể mua giấy phép tạm thời cho Aspose.OCR không?
 
  Câu trả lời 5: Có, nếu bạn cần giấy phép tạm thời, bạn có thể lấy nó[đây](https://purchase.aspose.com/temporary-license/) để sử dụng trong thời gian ngắn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: กระบวนการเตรียมข้อมูล OCR – �
 url: /th/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลล่วงหน้าของ OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยประสบปัญหาในการ **recognize text from image** ไฟล์ที่เอียง, มีเสียงรบกวน, หรืออ่านยากไหม? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง ๆ ภาพดิบที่ได้จากสแกนเนอร์หรือกล้องโทรศัพท์ต้องการการดูแลเล็กน้อยก่อนที่เครื่อง OCR จะทำงานได้  
@@ -219,8 +215,3 @@ class PreprocessExample
 ---
 
 ![Diagram of an ocr preprocessing pipeline showing steps: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "แผนภาพกระบวนการประมวลผลล่วงหน้าของ OCR แสดงขั้นตอน: โหลดภาพ → ปรับแนวอัจฉริยะ → ลดสัญญาณรบกวน → OCR → แสดงข้อความ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

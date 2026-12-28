@@ -24,10 +24,6 @@ title: Python ile OCR nasıl yapılır – Metin Çıkarma için Temel OCR Örne
 url: /tr/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python ile ocr nasıl yapılır – Metin Çıkarma için Temel OCR Örneği
 
 Masada taranmış bir TIFF dosyası olduğunda **python ile ocr nasıl yapılır** diye merak ettiniz mi? Sadece bir sürü görüntü dosyasına bakıp “Bu dosyadan kelimeleri nasıl çıkarırım?” diye soran tek kişi siz değilsiniz. İyi haber şu ki, doğru kütüphane ve birkaç net adımla bir resmi düz metne dönüştürmek çocuk oyuncağı.
@@ -188,8 +184,3 @@ Denemeler yapmaktan çekinmeyin—OCR arka ucunu değiştirin, ön işleme adım
 Kenar durumları, dil paketleri ya da performans ayarları hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
 
 ![python ile ocr örneği](/images/ocr-python-example.png "python ile ocr betik çıktısının ekran görüntüsü")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

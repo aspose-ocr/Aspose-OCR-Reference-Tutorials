@@ -19,10 +19,6 @@ title: Extrahera text från TIFF – Komplett Python‑guide
 url: /sv/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från TIFF – Komplett Python‑guide
 
 Behöver du **extrahera text från TIFF**‑bilder i ditt Python‑projekt? Den här guiden visar hur du **konverterar TIFF till text** med Aspose OCR‑biblioteket, och den är skriven så att även nybörjare kan följa med.  
@@ -259,8 +255,3 @@ Har du frågor om skalning, licensiering eller integration med molnlagring? Läm
 ![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "Extract text from TIFF using Python")
 
 *Bildtext: Extrahera text från TIFF med Python*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

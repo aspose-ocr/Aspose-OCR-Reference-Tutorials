@@ -70,8 +70,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -82,10 +82,6 @@ tags:
 title: Tăng Độ Tương Phản Hình Ảnh trong Java OCR – Hướng Dẫn Lập Trình Toàn Diện
 url: /vi/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tăng Độ Tương Phản Hình Ảnh trong Java OCR – Hướng Dẫn Lập Trình Toàn Diện
 
@@ -337,8 +333,3 @@ A: Tăng quá mức contrast có thể tạo ra các cạnh cứng khiến các 
 
 **Q: Denoising khác gì so với sharpening?**  
 A: Denoising làm mịn các đỉnh pixel ngẫu nhiên, trong khi sharpening tăng cường các cạnh. Chạy chúng theo thứ tự này (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

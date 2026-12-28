@@ -24,10 +24,6 @@ title: Cách OCR PDF trong C# – Hướng dẫn đầy đủ để trích xuấ
 url: /vi/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF trong C# – Hướng Dẫn Toàn Diện để Trích Xuất Văn Bản từ PDF
 
 Bạn đã bao giờ tự hỏi **how to OCR PDF in C#** khi có một hợp đồng đã được quét mà không thể sao chép‑dán không? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp phải rào cản này khi cố gắng chuyển các PDF dựa trên hình ảnh thành văn bản có thể tìm kiếm. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quá trình—không có tham chiếu mơ hồ, chỉ có mã cụ thể mà bạn có thể chèn vào dự án .NET ngay hôm nay. Cho dù bạn muốn **extract text from pdf**, **convert pdf to text**, hoặc chỉ **recognize pdf pages**, chúng tôi đều có giải pháp.
@@ -211,8 +207,3 @@ Tất cả các ý tưởng này đều liên quan đến các từ khóa chính
 ### TL;DR
 
 Bạn giờ đã có một ví dụ rõ ràng, từ đầu đến cuối về **how to OCR PDF in C#** sử dụng Aspose OCR. Mã nhận dạng mỗi trang, trích xuất văn bản và ghi vào tệp `.txt` gọn gàng—hoàn hảo cho việc lưu trữ, lập chỉ mục, hoặc đưa vào công cụ tìm kiếm. Hãy tự do điều chỉnh cài đặt ngôn ngữ, xử lý mật khẩu, hoặc mở rộng cách tiếp cận cho việc xử lý hàng loạt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

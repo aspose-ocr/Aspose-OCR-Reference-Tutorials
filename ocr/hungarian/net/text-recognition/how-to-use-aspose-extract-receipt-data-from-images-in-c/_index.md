@@ -24,10 +24,6 @@ title: Hogyan használjuk az Aspose-t – Nyugtaadatok kinyerése képekből C#-
 url: /hu/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose‑t – Számlaadatok kinyerése képekből C#‑ban
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose‑t**, hogy strukturált információkat nyerjünk ki egy nyugta fényképéből? Nem vagy egyedül. Akár költségkövető alkalmazást építesz, akár számlabevitelt automatizálsz, a probléma ugyanaz: van egy PNG vagy JPEG, és a kereskedő neve, a dátum és a végösszeg szükséges manuális gépelés nélkül.
@@ -244,8 +240,3 @@ Ebben az útmutatóban bemutattuk, **hogyan használjuk az Aspose‑t** a **nyug
 Mi a következő lépés? Tárold a kinyert értékeket egy adatbázisban, generálj PDF nyugta összefoglalót, vagy akár egy gépi tanulási modellt használj a költségkategorizáláshoz. Kísérletezhetsz más strukturált dokumentumtípusokkal is, mint például számlák vagy szállítási címkék – az Aspose `ExtractInvoiceData` funkciója nagyon hasonló módon működik.
 
 Van kérdésed a szélsőséges esetekkel kapcsolatban, vagy szeretnéd látni, hogyan kezelj többoldalas PDF‑eket? Írj kommentet, vagy nézd meg az hivatalos Aspose.OCR dokumentációt a haladó szcenáriókhoz. Boldog kódolást, és élvezd az **hogyan használjuk az Aspose‑t** nyújtotta egyszerűséget a nyugta automatizálásban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

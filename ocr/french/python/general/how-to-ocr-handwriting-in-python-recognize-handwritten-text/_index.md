@@ -34,10 +34,6 @@ title: Comment faire de l’OCR d’écriture manuscrite en Python – Reconnaî
 url: /fr/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR d'écriture manuscrite en Python – Reconnaître le texte manuscrit
 
 Vous vous êtes déjà demandé **comment faire de l'OCR d'écriture manuscrite** directement à partir d'une photo de votre cahier ? Vous n'êtes pas seul. Dans de nombreux projets—que vous numérisiez des comptes‑rendus de réunion ou que vous développiez une application de prise de notes—**reconnaître le texte manuscrit** est la pièce manquante qui transforme une image désordonnée en données recherchables.
@@ -225,8 +221,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte d'images – Bases de l'OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
 - [Comment faire de l'OCR de texte d'image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

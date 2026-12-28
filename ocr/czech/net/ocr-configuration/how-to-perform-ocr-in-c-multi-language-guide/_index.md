@@ -22,10 +22,6 @@ title: Jak provést OCR v C# – Průvodce pro více jazyků
 url: /cs/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR v C# – Průvodce pro více jazyků
 
 Už jste se někdy zamýšleli **jak provádět OCR** na obrázcích, které obsahují více než jeden jazyk? Možná máte ruskou účtenku a hindský leták ležící vedle sebe a potřebujete text z obou, aniž byste museli přepínat mezi samostatnými nástroji. To je běžná bolest hlavy pro každého, kdo pracuje s mezinárodními dokumenty.  
@@ -233,8 +229,3 @@ Vyzkoušejte kód, nahraďte ukázkové obrázky vlastními a experimentujte s d
 Šťastné kódování a ať jsou vaše textové extrakce bez chyb! 
 
 ![příklad provádění OCR](/images/ocr-demo.png "příklad provádění OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

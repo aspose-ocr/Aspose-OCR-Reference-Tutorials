@@ -23,10 +23,6 @@ title: AI 생성 텍스트 정리 – 맞춤법 검사 및 자동 교정 활성�
 url: /ko/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clean AI Generated Text – Enable Spellcheck and Auto‑Correct
 
 LLM에서 처음 보면 괜찮아 보이지만 교묘한 오타가 숨어 있는 문단을 본 적 있나요? 이것이 바로 고전적인 **clean ai generated text** 문제이며, 생각보다 자주 발생합니다. 이번 튜토리얼에서는 **spellcheck를 활성화하는 방법**, 내장된 post‑processor를 연결하는 방법, 그리고 바로 앱에 넣어 사용할 수 있는 깔끔하고 자동 교정된 출력을 얻는 과정을 단계별로 살펴보겠습니다.
@@ -193,8 +189,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Happy coding! If you run into any quirks while **cleaning AI generated text**, drop a comment below or ping me on Twitter. Let’s keep those outputs sparkling.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

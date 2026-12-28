@@ -22,10 +22,6 @@ title: Python으로 OCR 만들기 – 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 만들기 – 단계별 가이드
 
 스캔한 PDF, 스크린샷, 손글씨 노트를 읽을 수 있는 **OCR을 만드는 방법**이 궁금했나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 *이미지에서 텍스트를 추출*해야 할 때가 많지만, 기본 제공 엔진은 도메인 특화 단어에서 종종 어려움을 겪습니다.
@@ -233,8 +229,3 @@ python run_ocr.py
 문제가 발생하면 아래에 댓글을 남겨 주세요—도와드리겠습니다. 그리고 성공 사례를 공유하는 것을 잊지 마세요; 커뮤니티는 실제 사례에서 가장 많이 배웁니다.
 
 **문서 자동화가 준비되셨나요?** 코드를 가져가 수정하고 오늘 바로 픽셀을 검색 가능한 텍스트로 변환해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

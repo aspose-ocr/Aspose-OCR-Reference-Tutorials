@@ -24,10 +24,6 @@ title: Aspose OCR के साथ छवि को डेस्क्यू क
 url: /hi/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज को डेस्क्यू कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू करने** के बारे में सोचा है इससे पहले कि आप इसे OCR इंजन को दें? आप अकेले नहीं हैं—झुके हुए स्कैन, कोण पर ली गई तस्वीरें, या यहाँ तक कि थोड़ा टेढ़े-मेढ़े PDFs भी किसी भी टेक्स्ट‑रिकग्निशन लाइब्रेरी को भ्रमित कर सकते हैं।  
@@ -209,8 +205,3 @@ class DeskewOcrDemo
 किसी विशेष फ़ाइल टाइप के बारे में सवाल हैं या `ContrastBoost` वैल्यू को ट्यून करने में मदद चाहिए? नीचे टिप्पणी छोड़ें या Aspose फ़ोरम पर पूछें। कोडिंग का आनंद लें, और आपका OCR हमेशा सटीक रहे!  
 
 ![बाएँ ओर मूल झुकी हुई इमेज और दाएँ ओर डेस्क्यू की हुई, साफ़ परिणाम दिखाता डायग्राम](deskew-diagram.png "मूल झुकी हुई इमेज और डेस्क्यू परिणाम दिखाने वाला डायग्राम – इमेज को डेस्क्यू करने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

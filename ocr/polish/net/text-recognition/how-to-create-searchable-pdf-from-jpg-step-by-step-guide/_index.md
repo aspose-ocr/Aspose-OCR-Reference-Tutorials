@@ -25,10 +25,6 @@ title: Jak stworzyć przeszukiwalny PDF z JPG – przewodnik krok po kroku
 url: /pl/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć przeszukiwalny PDF z JPG – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś **jak stworzyć przeszukiwalny pdf** z obrazu dokumentu? Nie jesteś sam — programiści stale muszą zamieniać zeskanowane obrazy w PDF‑y przeszukiwalne tekstowo bez większego wysiłku. W tym przewodniku pokażemy dokładnie to, a także dodatkowe korzyści płynące z nauki **convert jpg to pdf with ocr**, **create pdf from scanned image**, i **generate pdf from ocr** przy użyciu Aspose.OCR.
@@ -175,8 +171,3 @@ Zaczęliśmy od pytania **how to create searchable pdf** i przeszliśmy przez ko
 ---
 
 *Szczęśliwego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej, a pomogę Ci je rozwiązać.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

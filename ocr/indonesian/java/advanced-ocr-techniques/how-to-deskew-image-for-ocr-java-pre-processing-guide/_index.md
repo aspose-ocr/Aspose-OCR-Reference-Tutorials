@@ -24,10 +24,6 @@ title: Cara Mengoreksi Kemiringan Gambar untuk OCR – Panduan Pra‑Pemrosesan 
 url: /id/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meluruskan Gambar untuk OCR – Panduan Pra‑Pemrosesan Java
 
 Pernah bertanya‑tanya **cara meluruskan gambar** yang keluar dari pemindai dengan sudut yang aneh? Anda bukan satu‑satunya—banyak pengembang mengalami masalah ini ketika mencoba mengekstrak teks dari dokumen yang penuh gambar. Kabar baiknya? Dengan beberapa baris kode Java dan Aspose OCR Anda dapat meluruskan, mengurangi noise, dan mengambil teks bersih tanpa susah payah.
@@ -179,8 +175,3 @@ Cobalah ide‑ide tersebut, eksperimen dengan kekuatan filter yang berbeda, dan 
 ---
 
 *Selamat coding! Jika Anda menemui kendala, tinggalkan komentar di bawah—saya akan membantu Anda menyesuaikan parameter meluruskan dan mengurangi noise.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

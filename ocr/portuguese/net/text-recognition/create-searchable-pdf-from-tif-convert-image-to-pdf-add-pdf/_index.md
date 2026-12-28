@@ -25,10 +25,6 @@ title: Criar PDF pesquisável a partir de TIF – Converter imagem em PDF, adici
 url: /pt/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de TIF – Guia completo em C#
 
 Já precisou **criar um PDF pesquisável** a partir de uma fatura escaneada, mas não sabia como manter o texto pesquisável e os metadados do arquivo organizados? Você não está sozinho. Em muitos projetos de automação o PDF precisa ser tanto legível por máquina quanto devidamente marcado com informações como título, autor e limites de confiança.
@@ -196,8 +192,3 @@ Todas essas extensões se baseiam no padrão central que acabamos de cobrir: **c
 ---
 
 *Bom código! Se encontrar algum obstáculo, deixe um comentário abaixo ou consulte a documentação do Aspose.OCR para as atualizações mais recentes da API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: معالجة مسبقة لتقنية OCR للصور في C# – دليل 
 url: /ar/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة صورة OCR في C# – دليل شامل مع الفلاتر
 
 هل واجهت صعوبة في **معالجة صورة OCR** لأن مسحاتك مائلة، أو ذات حبيبات، أو صعب قراءتها؟ لست وحدك. في العديد من المشاريع الواقعية، يمكن أن تجعل صورة إيصال مهتزّة أو نموذج ممسوح ضوضائيًّا محرك OCR ينتج نصًا غير مفهوم بدلاً من بيانات مفيدة.  
@@ -191,8 +187,3 @@ Total: $123.45
 تذكر، المفتاح للحصول على OCR ممتاز ليس فقط محرك قوي—بل إدخال نظيف. من خلال تقليل ضوضاء الصورة ومحاذاة النص بشكل صحيح، تمنح المُعرّف أفضل فرصة للنجاح.  
 
 لا تتردد في تجربة قيم الفلاتر، تجربة صيغ صور مختلفة، أو دمج هذا النهج مع مكتبات Aspose أخرى. إذا واجهت أي عائق، اترك تعليقًا أدناه أو راجع الوثائق الرسمية لـ Aspose لتفاصيل أعمق حول كل فئة فلتر. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C# में OCR का उपयोग कैसे करें – छ
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग कैसे करें – इमेज से साधारण टेक्स्ट निकालें
 
 क्या आपने कभी **how to use OCR** को .NET प्रोजेक्ट में बिना नेटिव लाइब्रेरीज़ के झंझट के इस्तेमाल करने के बारे में सोचा है? शायद आपके पास स्कैन किए हुए रसीदों का एक फ़ोल्डर है, कुछ स्क्रीनशॉट्स हैं जिनमें सिरिलिक कैप्शन हैं, या बस आपको एक JPEG से टेक्स्ट निकालना है त्वरित विश्लेषण के लिए। अच्छी खबर यह है कि Aspose OCR इस पूरे प्रोसेस को बहुत आसान बना देता है।
@@ -224,8 +220,3 @@ foreach (var line in ocrResult.Lines)
 हमने अभी **how to use OCR** को C# में **extract plain text** करने के लिए कवर किया, **load image for OCR** के चरण दिखाए, **recognize text jpg** को चलाया, और यहाँ तक कि इमेज से **Cyrillic text** भी निकाला। यह सैंपल पूरी तरह कार्यात्मक है, केवल एक NuGet पैकेज की जरूरत है, और इसे मल्टी‑लैंग्वेज डॉक्यूमेंट्स, बैच जॉब्स, या रियल‑टाइम स्कैनिंग परिदृश्यों के लिए विस्तारित किया जा सकता है।
 
 अगली चुनौती के लिए तैयार हैं? सिरिलिक भाषा को अरबी से बदलें, `AutoRotate` फ़्लैग के साथ प्रयोग करें, या आउटपुट को सर्च इंडेक्स में इंटीग्रेट करें। संभावनाएँ अनंत हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

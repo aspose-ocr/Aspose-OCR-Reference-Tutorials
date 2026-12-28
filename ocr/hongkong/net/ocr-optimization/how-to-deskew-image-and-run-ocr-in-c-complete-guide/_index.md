@@ -20,10 +20,6 @@ title: 如何校正影像傾斜並在 C# 中執行 OCR – 完整指南
 url: /zh-hant/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正影像傾斜並在 C# 中執行 OCR – 完整指南
 
 如果你曾經想過在執行 OCR 前 **如何校正影像傾斜**，你來對地方了。在本教學中，我們將帶你一步步提升對比度、載入影像以供 OCR，最後使用 Aspose OCR **從掃描中擷取文字**。  
@@ -208,8 +204,3 @@ class Program
 我們剛剛示範了一套完整、可投入生產環境的 **如何校正影像傾斜** 並在 C# 中執行 OCR 的方法。透過串接校正過濾器、去噪步驟、對比度提升與二值化，你即可得到乾淨的輸入，讓 Aspose OCR 能可靠地 **從掃描中擷取文字**。  
 
 試著執行這段程式碼，依你的文件調整過濾器參數，你會看到辨識準確度迅速提升。有任何問題，歡迎留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

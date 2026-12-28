@@ -22,10 +22,6 @@ title: Como fazer OCR de TIFF – Transmitir TIFFs grandes e extrair blocos de t
 url: /pt/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como fazer ocr tiff – Transmitir TIFFs Grandes e Extrair Blocos de Texto em Java
 
 Já se perguntou **como fazer ocr tiff** em arquivos que são grandes demais para serem carregados na memória de uma só vez? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando suas imagens TIFF são divididas em dezenas de blocos, e a chamada usual `ocrEngine.recognize()` simplesmente falha.  
@@ -228,8 +224,3 @@ Agora você tem um entendimento sólido de **como fazer ocr tiff** usando os rec
 Próximos passos? Experimente trocar `"en"` por outro idioma, ou teste diferentes formatos de imagem (`.png`, `.jpg`). Você também pode alimentar o resultado OCR diretamente a um índice de busca ou a um gerador de PDF. O padrão permanece o mesmo: stream, stitch, recognize.
 
 Tem dúvidas sobre escalar para centenas de blocos, ou precisa de ajuda com tratamento de erros? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

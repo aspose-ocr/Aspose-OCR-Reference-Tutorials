@@ -25,10 +25,6 @@ title: Tekst extraheren uit formulier met Aspose OCR – Stapsgewijze handleidin
 url: /nl/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit formulier met Aspose OCR – Stapsgewijze handleiding
 
 Heb je ooit **tekst uit een formulier** moeten extraheren, maar was de hele pagina een rommelige puinhoop? Je bent niet de enige—ontwikkelaars worstelen voortdurend met PDF's, gescande facturen of handgeschreven enquêtes waarbij slechts één veld van belang is. Het goede nieuws? Je kunt Aspose OCR laten kijken naar alleen het deel dat je nodig hebt, en de rest negeren.  
@@ -256,8 +252,3 @@ Als je van plan bent dit als een achtergrondservice uit te voeren, wikkel je de 
 ## Conclusie
 
 Je hebt nu een solide, productie‑klare manier om **tekst uit formulier**‑afbeeldingen te extraheren met Aspose OCR. Door te focussen op een specifieke rechthoek
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

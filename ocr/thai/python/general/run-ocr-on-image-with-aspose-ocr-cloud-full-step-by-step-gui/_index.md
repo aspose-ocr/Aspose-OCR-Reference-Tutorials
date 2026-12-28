@@ -22,10 +22,6 @@ title: เรียกใช้ OCR บนภาพด้วย Aspose OCR Cloud
 url: /th/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียกใช้ OCR บนภาพ – คู่มือเต็มของ Aspose OCR Cloud
 
 เคยต้องการเรียกใช้ OCR บนไฟล์รูปภาพแต่ผลลัพธ์ดิบดูเหมือนเป็นการสับสนกันหรือไม่? ตามประสบการณ์ของผม จุดเจ็บปวดที่ใหญ่ที่สุดไม่ได้อยู่ที่การรับรู้เอง—แต่เป็นการทำความสะอาด. โชคดีที่ Aspose OCR Cloud ให้คุณแนบ LLM post‑processor ที่สามารถ *ทำความสะอาดข้อความ OCR* โดยอัตโนมัติ. ในบทเรียนนี้เราจะพาคุณผ่านทุกอย่างที่คุณต้องการ: ตั้งแต่ **การดาวน์โหลดโมเดลจาก Hugging Face** ไปจนถึงการกำหนดค่า LLM, การรัน OCR engine, และสุดท้ายการขัดเกลาผลลัพธ์.
@@ -212,8 +208,3 @@ with open("cleaned_note.txt", "w", encoding="utf-8") as f:
 อย่าลังเลที่จะปรับค่า `gpu_layers`, เปลี่ยนโมเดล, หรือใส่ prompt ของคุณเอง. ท้องฟ้าเป็นขอบเขต, และโค้ดที่คุณมีตอนนี้คือจุดเริ่มต้น.
 
 Happy coding, and may your OCR outputs be ever clean! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /ja/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 用 Aspose.OCR フィルターで画像 OCR を前処理
 
 ## はじめに
@@ -186,11 +182,3 @@ A5: もちろんです！チュートリアルの手順に従えば、OCR 画像
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/net/ocr-optimization/)
 - [OCR 画像前処理のための傾き角度計算](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [.NET で OCR 精度を向上させるスレッド数の設定方法](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

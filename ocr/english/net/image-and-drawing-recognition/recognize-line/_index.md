@@ -8,10 +8,6 @@ url: /net/image-and-drawing-recognition/recognize-line/
 date: 2026-02-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image – Recognize Line with Aspose.OCR
 
 ## Introduction
@@ -154,10 +150,3 @@ By following these steps you’ve learned how to **extract text from image** fil
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

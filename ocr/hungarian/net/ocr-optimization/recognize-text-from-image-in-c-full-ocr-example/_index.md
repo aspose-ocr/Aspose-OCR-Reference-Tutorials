@@ -50,10 +50,6 @@ title: Képről szöveg felismerése C#-ban – Teljes OCR példa
 url: /hu/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szövegének felismerése C#‑ban – Teljes OCR példa
 
 Valaha is elgondolkodtál már azon, hogyan **szöveg felismerése képről** C#‑os alkalmazásban anélkül, hogy a homályos beolvasások miatt a hajadba nyúlnál? Nem vagy egyedül. Akár nyugtákat digitalizálsz, űrlapokból nyersz adatot, vagy csak AI‑alapú képtrükkökkel játszol, a tiszta OCR‑eredmények a megfelelő előfeldolgozástól függenek – gondolj az automatikus dőléskorrekcióra (**auto deskew image**) és a zajcsökkentésre.  
@@ -264,8 +260,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [Hogyan nyerjünk ki szöveget képről az Aspose.OCR .NET‑hez használatával](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

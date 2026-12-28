@@ -25,10 +25,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản thuần từ 
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong C# – Trích Xuất Văn Bản Thuần Từ Hình Ảnh
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** trong một dự án .NET mà không phải đấu tranh với các thư viện gốc chưa? Có thể bạn có một thư mục chứa các biên lai đã quét, một vài ảnh chụp màn hình có chú thích Cyrillic, hoặc chỉ cần lấy văn bản ra từ một tệp JPEG để phân tích nhanh. Tin tốt là Aspose OCR biến toàn bộ quá trình này thành chuyện đơn giản.
@@ -224,8 +220,3 @@ foreach (var line in ocrResult.Lines)
 Chúng ta vừa khám phá **cách sử dụng OCR** trong C# để **trích xuất văn bản thuần** từ một JPEG, trình bày các bước **tải ảnh cho OCR**, chỉ ra cách **nhận dạng văn bản jpg**, và thậm chí đã lấy **văn bản Cyrillic** ra khỏi ảnh. Mẫu này hoàn toàn hoạt động, chỉ yêu cầu một gói NuGet duy nhất, và có thể mở rộng để xử lý tài liệu đa ngôn ngữ, công việc batch, hoặc kịch bản quét thời gian thực.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay ngôn ngữ Cyrillic bằng Arabic, khám phá cờ `AutoRotate`, hoặc tích hợp kết quả vào một chỉ mục tìm kiếm. Khả năng là vô hạn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

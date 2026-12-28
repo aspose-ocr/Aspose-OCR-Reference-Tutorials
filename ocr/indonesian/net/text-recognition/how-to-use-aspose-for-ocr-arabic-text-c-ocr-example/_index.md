@@ -24,10 +24,6 @@ title: Cara Menggunakan Aspose untuk OCR Teks Arab – Contoh OCR C#
 url: /id/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose untuk OCR Teks Arab – Contoh OCR C#
 
 Cara menggunakan Aspose untuk OCR teks Arab adalah pertanyaan umum ketika Anda perlu mengekstrak karakter yang dapat dibaca dari sebuah tanda, struk, atau grafik yang ditulis dari kanan ke kiri. Jika Anda pernah menatap foto toko yang buram dan bertanya-tanya mengapa huruf‑hurufnya tampak seperti omong kosong, Anda tidak sendirian. Dalam tutorial ini kami akan membahas **c# ocr example** yang mengekstrak teks dari file gambar dan secara andal mengenali teks Arab menggunakan pustaka Aspose OCR.
@@ -220,8 +216,3 @@ Tangkapan layar di atas menunjukkan output konsol setelah menjalankan contoh len
 J: Ya, Aspose.OCR mendukung .NET Framework 4.5+; cukup referensikan DLL yang sesuai.
 
 **T: Bagaimana jika gambar saya berwarna abu‑abu**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

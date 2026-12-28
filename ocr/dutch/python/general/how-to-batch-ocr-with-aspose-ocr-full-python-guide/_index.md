@@ -25,10 +25,6 @@ title: Hoe batch‑OCR uit te voeren met Aspose OCR – Volledige Python‑gids
 url: /nl/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch OCR uit te voeren met Aspose OCR – Volledige Python-gids
 
 Heb je je ooit afgevraagd **hoe je batch OCR** kunt toepassen op een hele map met gescande PDF‑s of foto‑s zonder voor elk bestand een apart script te schrijven? Je bent niet de enige. In veel real‑world pipelines moet je **tekst uit afbeeldingen extraheren**, spelfouten opschonen en tenslotte alle AI‑bronnen die je hebt toegewezen vrijgeven. Deze tutorial laat je precies zien hoe je dat doet met Aspose OCR, een lichte AI‑post‑processor, en een paar regels Python.
@@ -208,8 +204,3 @@ Vanaf hier kun je:
 Batch‑OCR hoeft geen zware klus te zijn. Door Aspose OCR te combineren met een lichtgewicht AI‑model krijg je een **alles‑in‑één oplossing** die **tekst uit afbeeldingen** **extraheren**, **spell‑check toepassen**, **OCR‑fouten corrigeren**, en **AI‑bronnen netjes vrijgeven**. Probeer het script op een testmap, pas het aantal GPU‑lagen aan op jouw hardware, en je hebt binnen enkele minuten een productie‑klare pipeline.
 
 Heb je vragen over het aanpassen van het model, het verwerken van PDF‑s, of het integreren in een webservice? Laat een reactie achter of ping me op GitHub. Veel programmeerplezier, en moge je OCR altijd accuraat zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

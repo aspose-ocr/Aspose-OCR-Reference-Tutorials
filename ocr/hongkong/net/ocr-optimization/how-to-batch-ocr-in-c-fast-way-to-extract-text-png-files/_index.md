@@ -20,10 +20,6 @@ title: 如何在 C# 中批次 OCR – 快速提取 PNG 檔案文字
 url: /zh-hant/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批次 OCR – 快速提取 PNG 檔案文字
 
 有沒有想過 **如何批次 OCR** 整個資料夾的螢幕截圖，而不必為每個檔案寫迴圈？你並非唯一有此需求的人。在許多專案中——例如發票數位化或掃描收據的歸檔——你會面對數十甚至數百個需要提取文字的 PNG 檔案。好消息是？使用 Aspose.OCR，你可以 **extract text PNG** 圖片並行處理，整個流程只需幾行 C# 程式碼即可完成。
@@ -240,8 +236,3 @@ Aspose 支援多種語言；如有需要，只要加入相應的 NuGet 套件即
 準備好進一步了嗎？可以改寫回呼函式，將結果寫入資料庫，或在 OCR 前加入影像前處理（例如去斜）。此模式具備良好擴充性，能因應任何批次處理情境。
 
 祝開發順利，願你的 OCR 流程快速且零錯誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

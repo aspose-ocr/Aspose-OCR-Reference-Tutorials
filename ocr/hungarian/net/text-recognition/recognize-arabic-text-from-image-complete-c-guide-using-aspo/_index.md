@@ -63,10 +63,6 @@ title: arab nyelvű szöveg felismerése képről – Teljes C# útmutató az As
 url: /hu/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # arab szöveg felismerése képről – Teljes C# útmutató az Aspose OCR használatával
 
 Valaha is szükséged volt **arab szöveg felismerésére képről**, de már az első kódsornál elakadtál? Nem vagy egyedül. Sok valós alkalmazásban—nyugtavételi szkennerek, jelzőtáblák fordítói vagy többnyelvű chatbotok—az arab karakterek pontos kinyerése elengedhetetlen funkció.
@@ -299,8 +295,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [szöveg felismerése képről több nyelvhez az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Hogyan nyerjünk ki szöveget képről az Aspose.OCR .NET‑hez használva](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

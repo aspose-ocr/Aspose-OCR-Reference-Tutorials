@@ -22,10 +22,6 @@ title: 検索可能なPDFを作成 – Java OCRガイド
 url: /ja/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 検索可能な PDF を作成 – Java OCR ガイド
 
 スキャンした本の山から **create searchable PDF** ファイルを作成したいと思ったことはありませんか？最初のハードルでつまずいてしまうこと、よくあります。PDF が静止画像のようになっていて検索ツールでインデックスできないという壁に、多くの開発者が直面しています。朗報です！数行の Java と、GPU を活用できる OCR エンジンさえあれば、画像だけの PDF を瞬時に検索可能な文書へと変換できます。
@@ -240,8 +236,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 ---
 
 ![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="create searchable pdf workflow diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

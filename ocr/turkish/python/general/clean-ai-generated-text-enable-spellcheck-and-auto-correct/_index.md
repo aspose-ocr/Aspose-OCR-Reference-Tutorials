@@ -26,10 +26,6 @@ title: Temiz AI Tarafından Oluşturulan Metin – Yazım Denetimini ve Otomatik
 url: /tr/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Temiz AI Üretilen Metin – Yazım Denetimini ve Otomatik Düzeltmeyi Etkinleştirin
 
 LLM'den ilk bakışta iyi görünüp de gizli yazım hatalarıyla dolu bir paragraf aldınız mı? Bu, klasik **clean ai generated text** sorunudur ve düşündüğünüzden daha sık ortaya çıkar. Bu öğreticide tam olarak **how to enable spellcheck** adımını gösterecek, yerleşik post‑processor'ı bağlayacak ve uygulamanıza doğrudan ekleyebileceğiniz cilalı, otomatik düzeltilmiş bir çıktı elde edeceksiniz.
@@ -196,8 +192,3 @@ Denemekten çekinmeyin: yerleşik spell‑check'i harici bir API ile değiştiri
 ---
 
 *Kodlamaktan keyif alın! **cleaning AI generated text** sırasında herhangi bir tuhaflıkla karşılaşırsanız, aşağıya yorum bırakın ya da Twitter'da bana mesaj atın. Çıktıların parlak kalmasını sağlayalım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

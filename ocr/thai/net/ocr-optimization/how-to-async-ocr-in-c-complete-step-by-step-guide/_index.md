@@ -23,10 +23,6 @@ title: วิธีทำ OCR แบบอะซิงโครนัสใน C
 url: /th/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR แบบ async ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีทำ OCR แบบ async ใน C#** โดยไม่บล็อก UI thread หรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณต้องดึงข้อความจากเอกสารสแกนโดยยังคงให้แอปตอบสนองได้ การทำ OCR แบบอะซิงโครนัสคือเคล็ดลับ ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนทั้งหมดเพื่อทำ OCR แบบ async ด้วย Aspose OCR, อธิบายว่าทำไมแต่ละส่วนจึงสำคัญ, และให้ตัวอย่างที่พร้อมรันที่คุณสามารถใส่ลงในโปรเจกต์ .NET ใดก็ได้
@@ -182,8 +178,3 @@ Total elapsed time: 842 ms
 มีคำถามเกี่ยวกับ **Aspose OCR async** หรืออยากให้ช่วยปรับโค้ดให้เหมาะกับกรณีของคุณ? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก! 
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "ผลลัพธ์คอนโซล async OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

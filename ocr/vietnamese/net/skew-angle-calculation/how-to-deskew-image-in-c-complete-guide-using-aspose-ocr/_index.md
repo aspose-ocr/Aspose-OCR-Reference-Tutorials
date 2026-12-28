@@ -24,10 +24,6 @@ title: Cách loại bỏ độ nghiêng của ảnh trong C# – Hướng dẫn 
 url: /vi/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Hướng Lại Ảnh trong C# – Hướng Dẫn Toàn Diện Sử Dụng Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách định hướng lại ảnh** khi chúng được quét ra với góc nghiêng lạ không? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi cố gắng trích xuất văn bản từ biên lai, hoá đơn hoặc ghi chú viết tay. Tin tốt là với Aspose OCR, bạn có thể sửa góc quay của ảnh và lấy được văn bản sạch, có thể tìm kiếm chỉ trong vài dòng mã.
@@ -214,8 +210,3 @@ Các bước tiếp theo bạn có thể khám phá:
 - Thử nghiệm các cài đặt OCR khác nhau như `ocrEngine.Settings.Language` hoặc `ocrEngine.Settings.RecognitionMode` để cải thiện độ chính xác cho tài liệu không phải tiếng Anh.  
 
 Hãy thử nghiệm, điều chỉnh các cài đặt, và để engine thực hiện công việc nặng. Như thường lệ, nếu bạn gặp khó khăn hoặc có tối ưu thông minh nào muốn chia sẻ, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Pythona OCR – Jak wykonać 
 url: /pl/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Python OCR – Jak zrobić OCR obrazu
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka poradzi sobie z dziwnymi znakami takimi jak „Ł”, „Ž” czy „ß”? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o zeskanowanych paragonach, wielojęzycznych znakach lub dokumentach historycznych — możliwość **rozpoznawania specjalnych znaków** może być różnicą między użytecznym zestawem danych a ślepą uliczką.
@@ -292,8 +288,3 @@ Wypróbuj to, dostosuj ustawienia językowe i zobacz, jak twoje dane stają się
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnianie tekstu z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

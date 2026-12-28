@@ -21,10 +21,6 @@ title: 在圖像上執行 OCR – 結構化文字提取完整指南
 url: /zh-hant/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 結構化文字提取完整指南
 
 曾經需要 **run OCR on image** 檔案，但不確定如何保留每個字的精確位置嗎？你並不孤單。在許多專案——收據掃描、表單數位化或 UI 測試——中，你不僅需要原始文字，還需要告訴你每行在圖片上所在位置的邊界框。  
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 接下來可以嘗試將 `aocr` 引擎換成其他函式庫（如 Tesseract、EasyOCR），觀察它們的結構化輸出差異。也可以實驗不同的後處理策略，例如拼寫檢查或自訂正則表達式過濾，以提升特定領域的準確度。若你正在建構更大型的流水線，考慮將 `(text, bounds)` 配對存入資料庫，以供日後分析使用。
 
 祝編程順利，願你的 OCR 專案永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: التعرف على النص الصيني باستخدام .NET OCR – �
 url: /ar/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص الصيني باستخدام .NET OCR – دليل كامل
 
 هل احتجت يومًا إلى **التعرف على النص الصيني** من مستند ممسوح ضوئيًا لكنك لا تريد أي تأخير شبكي؟ لست وحدك. سواء كنت تبني ماسح فواتير متعدد اللغات أو أداة لحفظ التراث، فإن القدرة على **استخراج النص من الصورة** محليًا هي تغيير حقيقي في اللعبة.
@@ -233,8 +229,3 @@ Arabic OCR Output:
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [استخراج النص من الصورة – التعرف على السطر باستخدام Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Chuyển PDF thành có thể tìm kiếm trong C# – Hướng dẫn đ�
 url: /vi/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi PDF Có Thể Tìm Kiếm trong C# – Hướng Dẫn Toàn Diện Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi PDF có thể tìm kiếm** mà không phải mất hàng giờ viết các vòng lặp OCR tùy chỉnh? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi nhận được một hoá đơn đã quét hoặc một PDF chứa nhiều hình ảnh và cần văn bản có thể tìm kiếm. Tin tốt là gì? Với Aspose OCR, bạn có thể thực hiện điều này chỉ bằng một dòng mã, và hướng dẫn này sẽ chỉ cho bạn cách thực hiện.
@@ -247,8 +243,3 @@ Mỗi phần mở rộng này dựa trên cùng một đoạn mã cốt lõi mà
 ### Kết Luận
 
 Bạn vừa học cách **chuyển đổi PDF có thể tìm kiếm** bằng Aspose OCR trong C#. Hướng dẫn đã bao quát mọi thứ từ khởi tạo engine, chỉ định đường dẫn tệp, thực hiện chuyển đổi, trích xuất văn bản thô, xử lý tài liệu đa trang, và khắc phục các vấn đề thường gặp. Với kiến thức này, bạn có thể **trích xuất văn bản PDF đã quét**, tạo một **pdf có thể tìm kiếm từ hình ảnh**, và hiệu quả **chuyển đổi pdf đã quét** hoặc **chuyển đổi** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

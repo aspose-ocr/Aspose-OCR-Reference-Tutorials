@@ -22,10 +22,6 @@ title: C# में रसीद पढ़ने का तरीका – OCR 
 url: /hi/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में रसीद पढ़ने का तरीका – OCR + Regex गाइड
 
 क्या आपने कभी **रसीद पढ़ने** की प्रक्रिया को मैन्युअली टाइप किए बिना स्वचालित करने के बारे में सोचा है? कई छोटे‑व्यवसाय एप्लिकेशन्स में आपको रसीद की फोटो से कुल राशि निकालनी होती है, और इसे हाथ से करना ऑटोमेशन का उद्देश्य ही बिगाड़ देता है। अच्छी खबर? Aspose OCR के साथ आप इंजन को भारी काम करने दे सकते हैं, फिर एक साधा रेगुलर एक्सप्रेशन कुल राशि को ढूँढ लेगा। इस ट्यूटोरियल में हम **process receipt with OCR** को समझेंगे, regex का उपयोग करके राशि निकालेंगे, और तैयार‑टू‑यूज़ कुल मान प्राप्त करेंगे।
@@ -305,8 +301,3 @@ Match last = matches.Count > 0 ? matches[matches.Count - 1] : null;
 अगला कदम तैयार है? समाधान को individual line items निकालने, टैक्स ऑटो‑कैल्कुलेट करने, या expense‑tracking API के साथ इंटीग्रेट करने के लिए विस्तारित करें। और यदि कोई रसीद पैटर्न को तोड़ देती है, तो याद रखें कि **regex find total** अप्रोच सिर्फ एक शुरुआती बिंदु है—आप हमेशा अपने लोकल सेटिंग्स के अनुसार पैटर्न को ट्यून कर सकते हैं।
 
 Happy coding, और आपकी रसीद‑प्रोसेसिंग तेज़, सटीक, और पूरी तरह ऑटोमेटेड रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

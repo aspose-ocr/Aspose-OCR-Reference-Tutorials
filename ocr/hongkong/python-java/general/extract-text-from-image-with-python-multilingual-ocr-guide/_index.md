@@ -20,10 +20,6 @@ title: 使用 Python 從圖像提取文字 – 多語言 OCR 指南
 url: /zh-hant/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 從圖像中提取文字 – 多語言 OCR 指南
 
 是否曾需要**從圖像中提取文字**，卻不確定哪個函式庫能處理混合語言的頁面？你並不孤單。在許多實務應用中——例如發票處理、社交媒體監控或多語言文件歸檔——你會遇到同時包含拉丁字母與西里爾字母的圖片。
@@ -206,8 +202,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ---  
 
 ![提取多語言文字的螢幕截圖 – 從圖像提取文字範例](image-placeholder.png "從圖像提取文字範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

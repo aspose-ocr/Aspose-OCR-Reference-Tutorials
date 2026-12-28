@@ -20,10 +20,6 @@ title: ドキュメントから表を抽出する – ステップバイステ�
 url: /ja/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントからテーブルを抽出 – 完全 Python チュートリアル
 
 テーブルを **ドキュメントから抽出** したいけど、どこから手を付ければいいか分からないことはありませんか？ 同じ壁にぶつかる開発者は多いです。PDF の中に隠れたテーブルデータを扱うときに特にそうです。このチュートリアルでは、**PDF からテーブルを読む** 方法と、**テーブル行をイテレート** してデータを好きな場所へ流す方法を実践的に解説します。
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - 同じパイプラインを逆に使い、**テーブルを書き戻す** 新しい PDF を生成。  
 
 ぜひ自分の PDF でスクリプトを試し、静的テーブルをすぐに活用可能なデータへ変換してみてください。Happy extracting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

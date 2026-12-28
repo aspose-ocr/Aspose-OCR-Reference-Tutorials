@@ -72,10 +72,6 @@ title: 建立可搜尋的 PDF – Java 轉換掃描 PDF 指南
 url: /zh-hant/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可搜尋的 PDF – Java 指南：將掃描的 PDF 轉換
 
 Ever needed to **create searchable PDF** from a pile of scanned documents? It’s a common headache—your PDFs look fine, but you can’t hit *Ctrl + F* to find anything. The good news? With a few lines of Java and Aspose OCR you can turn those image‑only PDFs into fully searchable files, **convert scanned PDF** to text, and even shrink the result by **compressing PDF images**.  
@@ -291,11 +287,3 @@ A: A free evaluation license is sufficient for testing; a commercial license is 
 - [使用 Aspose.OCR Java API 提取與辨識 PDF 文字](/ocr/java/ocr-operations/)
 - [使用 Java 完整批次 OCR 轉 PDF 壓縮 PDF 圖片指南](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [建立 OCR 引擎 Java 從大型圖像辨識文字](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

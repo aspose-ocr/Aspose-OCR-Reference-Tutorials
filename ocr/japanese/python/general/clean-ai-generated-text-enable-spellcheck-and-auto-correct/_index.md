@@ -21,10 +21,6 @@ title: AI生成テキストのクリーンアップ – スペルチェックと
 url: /ja/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # クリーン AI 生成テキスト – スペルチェックと自動修正を有効化
 
 LLM から最初は見た目が良さそうなのに、こそこそしたタイプミスが散らばっている段落を受け取ったことがありますか？それが古典的な **clean ai generated text** の問題で、思ったより頻繁に起こります。このチュートリアルでは、**how to enable spellcheck** の手順を正確に解説し、組み込みのポストプロセッサを接続して、アプリにそのまま組み込める洗練された自動修正出力を実現します。
@@ -191,8 +187,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *ハッピーコーディング！ **cleaning AI generated text** 中に何か問題があれば、下にコメントを残すか、Twitter で私に ping してください。出力を常に輝かせましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

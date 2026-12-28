@@ -24,10 +24,6 @@ title: Comment redresser une image avec Aspose OCR – Guide complet C#
 url: /fr/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment redresser une image avec Aspose OCR – Guide complet C# 
 
 Vous vous êtes déjà demandé **comment redresser une image** avant de la fournir à un moteur OCR ? Vous n'êtes pas le seul—des numérisations inclinées, des photos prises sous un angle, ou même des PDF légèrement de travers peuvent perturber n'importe quelle bibliothèque de reconnaissance de texte.  
@@ -209,8 +205,3 @@ Prêt pour le prochain défi ? Essayez d’enchaîner plusieurs images pour cr
 Des questions sur un type de fichier spécifique ou besoin d’aide pour ajuster la valeur `ContrastBoost` ? Laissez un commentaire ci‑dessous ou rendez‑vous sur les forums Aspose. Bon codage, et que votre OCR soit toujours parfait !
 
 ![Diagramme montrant l'image originale inclinée à gauche et le résultat redressé et nettoyé à droite](deskew-diagram.png "Diagramme montrant l'image originale inclinée et le résultat redressé – exemple de comment redresser une image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

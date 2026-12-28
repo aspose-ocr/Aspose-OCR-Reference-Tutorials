@@ -57,10 +57,6 @@ title: Java에서 모든 CPU 코어 활용 – 스레드 풀 크기 효율적으
 url: /ko/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 모든 CPU 코어 사용 – 스레드 풀 구성 완전 가이드
 
 Java 애플리케이션에서 **모든 CPU 코어를 사용**하는 방법을 과도하게 설계하지 않고 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 백그라운드 워커나 데이터 처리 파이프라인을 시작할 때, 기본 스레드 수는 종종 많은 처리 능력을 유휴 상태로 남깁니다.  
@@ -258,8 +254,3 @@ Docker나 Kubernetes 내부에서 실행할 때, 컨테이너는 호스트보다
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

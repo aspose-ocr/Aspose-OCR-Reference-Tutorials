@@ -20,10 +20,6 @@ title: Rozpoznat text z PNG pomocí Aspose OCR – Kompletní průvodce pro Javu
 url: /cs/java/ocr-operations/recognize-text-from-png-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z png pomocí Aspose OCR – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **rozpoznat text z png** souborů, ale nebyli jste si jisti, která knihovna zvládne smíšené jazyky elegantně? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když jejich aplikace musí číst účtenky, pasy nebo vícejazyčné značení.  
@@ -203,8 +199,3 @@ Neváhejte experimentovat: zkuste přidat `setDetectOrientation(true)`, pokud m�
 Nyní máte solidní, end‑to‑end příklad, který ukazuje, jak **rozpoznat text z png** pomocí Aspose OCR, **extrahovat text z obrázku** a **povolit automatické rozpoznání jazyka** pro obsah s více jazyky. Kód je kompletní, vysvětlení pokrývají jak „jak“, tak „proč“, a viděli jste očekávaný výstup, takže můžete ověřit, že vše funguje na vašem počítači.
 
 Máte jiný případ použití? Zanechte komentář, podělte se o své poznatky nebo prozkoumejte výše uvedené další kroky. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Görüntü PDF'lerinden Metin Çıkarma – Taralı Belgeleri Metne Dön�
 url: /tr/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden PDF Metni Çıkarma – Tarama Belgelerini Metne Dönüştürmek için Python Rehberi
 
 Saatlerce yeniden yazmak zorunda kalmadan **extract text from images pdf**'yi çıkarmanız gerektiğinde? Bu rehberde, Python'da basit bir asenkron OCR iş akışı kullanarak **convert scanned documents to text** nasıl yapılacağını göstereceğiz.  
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR Kullanarak Görüntülerden Metin Çıkarma – İzin Verilen Karakterler](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

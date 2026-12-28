@@ -22,10 +22,6 @@ title: Extrahování textu z obrázku – Kompletní průvodce OCR v C# s redukc
 url: /cs/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku – Kompletní průvodce OCR v C#  
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale výsledky byly plné chyb? Možná byl obrázek trochu roztřesený, pozadí hlučné nebo text mírně nakloněný. Podle mé zkušenosti jsou tyto drobné nedokonalosti hlavními viníky špatných výsledků OCR. Dobrá zpráva? S několika kroky předzpracování — jako je aplikace redukce šumu a vyrovnání — můžete dramaticky **zlepšit přesnost OCR** aniž byste měnili jediný řádek kódu rozpoznávání.
@@ -230,8 +226,3 @@ Jste připraveni na další krok? Zkuste vyměnit jazyk, experimentovat s vlastn
 Máte otázky nebo jste narazili na podivný okrajový případ? Zanechte komentář níže; rád vám pomohu doladit workflow. Šťastné programování a ať je vaše OCR vždy krystalicky čisté!  
 
 ![Diagram ukazující pipeline předzpracování OCR – extrahování textu z obrázku po redukci šumu, adaptivním prahování a vyrovnání](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

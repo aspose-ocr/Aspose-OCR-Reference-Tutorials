@@ -54,10 +54,6 @@ url: /id/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari gambar dengan Aspose.OCR untuk .NET
 
 ## Pendahuluan
@@ -171,10 +167,3 @@ Buka kekuatan Aspose.OCR untuk .NET dengan Tutorial Pengaturan OCR kami. Pelajar
 - [Ekstrak Teks dari Gambar – Optimisasi OCR dengan Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/)
 - [Ekstrak Teks Gambar – Pengaturan OCR](/ocr/net/ocr-settings/)
 - [Pra‑proses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

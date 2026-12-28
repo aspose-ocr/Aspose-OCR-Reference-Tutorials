@@ -51,10 +51,6 @@ title: Hogyan OCR-eljünk képet szöveggé Java-ban az Aspose OCR segítségév
 url: /hu/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR kép szöveggé Java-ban az Aspose OCR-rel
 
 Ha **ocr image to text in Java**-ra van szükséged, és szeretnéd megtudni, milyen nyelvet tartalmaz a kép, az Aspose OCR egyszerűvé teszi. Ebben az útmutatóban megtanulod, hogyan konfiguráld a motort, engedélyezd az automatikus nyelvfelismerést, kinyerj kereshető szöveget egy PNG‑ből, és lekérdezd a felismert nyelvkódot – mindezt anélkül, hogy saját gépi tanulási modellt írnál.
@@ -311,11 +307,3 @@ Boldog kódolást, és legyen az OCR csővezetékeid mindig pontos!
 - [Nyelvfelismerő kép Aspose OCR Java útmutató](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Szöveg olvasása képről Java-ban – Teljes Aspose OCR útmutató](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Szöveg kinyerése képről Java-val az Aspose OCR Detect Areas móddal](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

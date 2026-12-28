@@ -58,10 +58,6 @@ title: استخدام جميع نوى المعالج في جافا – ضبط ح
 url: /ar/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام جميع أنوية المعالج في جافا – دليل كامل لتكوين مجموعة الخيوط
 
 هل تساءلت يوماً كيف **تستخدم جميع أنوية المعالج** في تطبيق جافا دون تعقيد الحل؟ لست وحدك. عندما تقوم بتشغيل عامل خلفي أو خط أنابيب لمعالجة البيانات، غالباً ما يترك عدد الخيوط الافتراضي الكثير من القدرة الحوسبية غير مستغلة.  
@@ -259,8 +255,3 @@ Fixed task 3 on pool-2-thread-4
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

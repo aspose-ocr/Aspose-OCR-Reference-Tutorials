@@ -51,10 +51,6 @@ title: Crear PDF buscable con Aspose OCR – Ejecutar OCR en PDF
 url: /es/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable con Aspose OCR – Ejecutar OCR en PDF
 
 ¿Alguna vez necesitaste **crear archivos PDF buscables** a partir de una pila de documentos escaneados? No estás solo. En muchos flujos de trabajo de oficina lo único que se interpone entre tú y un archivo totalmente buscable son unas cuantas líneas de código que ejecutan OCR en páginas PDF.  
@@ -291,8 +287,3 @@ Acabamos de demostrar cómo **crear PDF buscables** con Aspose OCR para .NET, cu
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [Cómo realizar OCR a un archivo PDF en .NET usando Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

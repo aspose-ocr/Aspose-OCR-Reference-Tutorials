@@ -50,10 +50,6 @@ title: Απόσπαση κειμένου από εικόνα με Python OCR –
 url: /el/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με Python OCR – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να διαχειριστεί αυτόματα πολλές γλώσσες; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς *πώς να εξάγουν κείμενο OCR* όταν εργάζονται με διεθνή έγγραφα, αποδείξεις ή σαρωμένα φυλλάδια. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό παράδειγμα Python που όχι μόνο εξάγει κείμενο από μια εικόνα αλλά επίσης **ανιχνεύει τη γλώσσα** αυτόματα, καθιστώντας το πολυγλωσσικό OCR εικόνας παιχνιδάκι.
@@ -210,8 +206,3 @@ Welcome to our multilingual brochure.
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

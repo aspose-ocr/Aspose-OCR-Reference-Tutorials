@@ -53,10 +53,6 @@ title: Εκτελέστε OCR στην ROI σε Java – Πλήρης Οδηγό
 url: /el/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε ROI σε Java – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **perform OCR on ROI** σε Java; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς, *«Πώς μπορώ να εξάγω μόνο το τμήμα του πίνακα ενός τιμολογίου χωρίς να σαρώσω ολόκληρη την εικόνα;»* Σε αυτόν τον οδηγό θα περάσουμε βήμα-βήμα πώς να **perform OCR on ROI** χρησιμοποιώντας το Aspose OCR, και επίσης θα σας δείξουμε πώς να **recognize text in region** όταν διαφορετικές γλώσσες εμφανίζονται πλάι‑πλάι.
@@ -256,8 +252,3 @@ public class RoiDemo {
 - [Πώς να Αναγνωρίσετε Τα Ορθογώνια Σελίδας για Αναγνώριση Κειμένου OCR στο Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Λειτουργία Ανίχνευσης Περιοχών](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#でOCR用に画像をロードする – 完全なAspose OCRとスペ�
 url: /ja/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR 用画像を読み込む – 完全 Aspose OCR & スペルチェック チュートリアル
 
 コンソールアプリで **OCR 用画像を読み込む** 方法で、髪の毛を抜くほど悩んだことはありませんか？ あなただけではありません。多くの開発者は、サードパーティライブラリの **Aspose OCR** を使用して、生の OCR 結果とインテリジェントなスペルチェックを組み合わせようとすると壁にぶつかります。
@@ -243,8 +239,3 @@ class SpellCheckTutorial
 | **GPU が無い環境でも動作しますか？** | はい、AI モデルは CPU でも動作しますが、処理速度は GPU に比べて遅くなる可能性があります。 |
 | **モデルの保存先を変更したい場合は？** | `SpellCheckAIProcessor` の設定で `DirectoryModelPath` を任意のパスに変更できます。 |
 | **ローカルにモデルが既にある場合、再ダウンロードを防ぐ方法は？** | `AllowAutoDownload = false` に設定し、`DirectoryModelPath` に正しいパスを指すだけで済みます。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

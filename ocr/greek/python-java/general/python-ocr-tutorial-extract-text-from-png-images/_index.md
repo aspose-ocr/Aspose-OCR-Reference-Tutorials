@@ -53,10 +53,6 @@ title: 'Python OCR Tutorial: Εξαγωγή κειμένου από εικόνε
 url: /el/python-java/general/python-ocr-tutorial-extract-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Εξαγωγή Κειμένου από PNG Εικόνες
 
 Έχετε αναρωτηθεί ποτέ πώς το **python ocr tutorial** μπορεί να μετατρέψει ένα στιγμιότυπο οθνης από απόδειξη σε επεξεργάσιμο κείμενο; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα χρειάζεται να *read text image* αρχεία γρήγορα, και το να το κάνετε μόνοι σας είναι καλύτερο από το να αντιγράφετε‑επικολλάτε από ένα GUI κάθε φορά.  
@@ -278,8 +274,3 @@ python ocr_extract.py ./sample.png
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Πώς να OCR Κείμενο Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

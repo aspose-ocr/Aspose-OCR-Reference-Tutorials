@@ -24,10 +24,6 @@ title: Extraer texto de una imagen con Aspose OCR – Guía paso a paso
 url: /es/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen con Aspose OCR – Guía paso a paso
 
 ¿Necesitas **extraer texto de una imagen** rápidamente? No estás solo: los desarrolladores se enfrentan constantemente a escaneos ruidosos, recibos y facturas. En este tutorial recorreremos una solución completa que no solo muestra cómo *extraer texto de una imagen*, sino que también demuestra cómo **definir una región de interés**, **cargar la imagen para OCR** y obtener la línea exacta que necesitas de una factura.  
@@ -197,8 +193,3 @@ Ahora dispones de un método sólido y listo para producción para **extraer tex
 ¡Feliz codificación, y que tu texto extraído siempre sea limpio!  
 
 ![Diagrama de flujo que muestra cómo extraer texto de una imagen usando Aspose OCR](workflow.png){: .center-image alt="Diagrama de flujo para extraer texto de una imagen usando Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

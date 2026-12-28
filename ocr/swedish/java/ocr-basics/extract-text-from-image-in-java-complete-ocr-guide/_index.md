@@ -51,10 +51,6 @@ title: Extrahera text från bild i Java – Komplett OCR‑guide
 url: /sv/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i Java – Komplett OCR‑guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket Java‑bibliotek du ska välja? Du är inte ensam. Oavsett om du digitaliserar kvitton, skannar PDF‑filer eller bygger ett sökbart arkiv, är det en daglig smärta för många utvecklare att dra ut text från en PNG.
@@ -320,8 +316,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [bild till text java: Konvertera bild till text med Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

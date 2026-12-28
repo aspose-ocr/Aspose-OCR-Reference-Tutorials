@@ -24,10 +24,6 @@ title: Hogyan OCR-eljük a japánt az Aspose OCR-rel C#-ban – Teljes útmutat�
 url: /hu/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan OCR-eljünk japánt az Aspose OCR-rel C#-ban – Teljes útmutató
 
 Valaha is elgondolkodtál már azon, hogy **hogyan OCR-eljünk japánt**, amikor egy tábla, nyugta vagy képernyőmentés kerül az asztalodra? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával a többnyelvű alkalmazások építésekor. Ebben az útmutatóban pontosan megmutatjuk, hogyan **hogyan OCR-eljünk japánt**, hogyan nyerjünk ki japán szöveget egy képből, és hogyan alakítsuk azt kereshető karakterláncokká – minde néhány C# sorral.
@@ -164,8 +160,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 Most már egy teljes, termelés‑kész megoldásod van a **hogyan OCR-eljünk japánt** kérdésre az Aspose OCR C#-ban használva. Az öt lépés – motor létrehozása, japán engedélyezése, kép betöltése, OCR futtatása és a szöveg megjelenítése – segítségével **japán szöveget nyerhetsz ki**, **képet szöveggé konvertálhatsz**, és **japán karaktereket olvashatsz** néhány kódsorral. Nyugodtan kísérletezz kötegelt feldolgozással, előfeldolgozási trükkökkel vagy többnyelvű támogatással, hogy a megoldást a saját projektedhez igazítsd.
 
 Boldog kódolást, és legyen a következő alkalmazásod tökéletesen képes felismerni minden japán táblát, amit elébe állítasz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

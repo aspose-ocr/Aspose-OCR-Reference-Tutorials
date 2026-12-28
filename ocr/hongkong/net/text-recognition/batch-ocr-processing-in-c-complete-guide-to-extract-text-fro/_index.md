@@ -50,10 +50,6 @@ title: C# 批次 OCR 處理 – 完整指南：從圖像提取文字
 url: /zh-hant/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 批次 OCR 處理 – 完整指南：從圖片中擷取文字
 
 有沒有想過如何在 C# 中 **批次 OCR 處理**，而不必為每張圖片寫一個迴圈？你並不是唯一有此疑問的人。當你面對數十甚至數百張掃描收據、發票或手寫筆記時，手動將每個檔案送入 OCR 引擎很快就會變成噩夢。
@@ -269,8 +265,3 @@ ocrBatchProcessor.OnError += (sender, args) =>
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

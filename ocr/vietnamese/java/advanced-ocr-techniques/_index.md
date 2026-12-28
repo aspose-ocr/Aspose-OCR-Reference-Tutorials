@@ -7,10 +7,6 @@ weight: 22
 url: /vi/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật OCR nâng cao
 
 ## Giới thiệu
@@ -132,12 +128,6 @@ Tăng cường độ tương phản và chuẩn bị hình ảnh để OCR chín
 ### [Tạo Engine OCR Java – Nhận dạng Văn bản từ Hình ảnh Lớn](./create-ocr-engine-java-recognize-text-from-large-images/)
 Tận dụng Aspose.OCR để xây dựng engine OCR tùy chỉnh, nhận dạng văn bản chính xác từ hình ảnh lớn trong Java.
 ### [Cách nhận dạng văn bản từ hình ảnh trong Java bằng Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
-
-
-
-
-
-
 
 ### [Cách bật GPU cho OCR và trích xuất văn bản từ TIFF](./how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/)
 Khai thác sức mạnh GPU để OCR nhanh hơn và trích xuất văn bản chính xác từ tệp TIFF.
@@ -281,9 +271,3 @@ Hướng dẫn chi tiết cách nén ảnh PDF và thực hiện OCR hàng loạ
 
 ### [Nhận dạng văn bản từ hình ảnh trong Java – hướng dẫn OCR hoàn chỉnh](./recognize-text-from-image-in-java-complete-ocr-guide/)
 Hướng dẫn toàn diện để nhận dạng văn bản từ hình ảnh trong Java bằng Aspose.OCR, bao gồm các bước chi tiết và mẹo tối ưu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

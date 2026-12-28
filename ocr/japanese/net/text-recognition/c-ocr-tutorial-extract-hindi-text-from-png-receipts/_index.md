@@ -22,10 +22,6 @@ title: C# OCR チュートリアル – PNG領収書からヒンディー語テ�
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR チュートリアル – PNG レシートからヒンディー語テキストを抽出
 
 PNG ファイルからテキストを **読み取る** 方法を考えたことはありますか？たとえばヒンディー語のレシートが多数あり、金額を自動で取得したいとします。この c# OCR チュートリアルでは、画像を数行のコードだけで検索可能なテキストに変換する方法を解説します。
@@ -233,8 +229,3 @@ if (amountMatch.Success)
 ### Happy Coding!
 
 実装中に問題が発生したり、独自に拡張した事例があればぜひコメントで共有してください。OCR は最初のステップに過ぎません—クリーンなデータが本当の魔法を生み出します。🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

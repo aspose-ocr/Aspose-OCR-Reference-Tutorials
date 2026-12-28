@@ -23,10 +23,6 @@ title: Java로 이미지 OCR 실행 – PNG에서 태국어 텍스트 추출
 url: /ko/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 이미지에서 OCR 실행 – 전체 기능 튜토리얼
 
 Java 코드에서 직접 **이미지에서 OCR 실행** 파일을 처리하는 방법이 궁금하셨나요? 아마도 태국 영수증, 스캔한 문서, 스크린샷 등 여러 이미지가 있고, 수작업으로 입력하지 않고 텍스트를 추출하고 싶을 겁니다. 특히 소스가 PNG이고 언어가 비라틴 문자일 때 흔히 겪는 어려움이죠.  
@@ -213,8 +209,3 @@ Java에서 **이미지에서 OCR 실행** 파일을 처리하고 PNG에서 **태
 직접 이미지를 가지고 실험해 보세요—전처리 설정을 조정하고, 다양한 파일 포맷을 시험해 보며 실제 워크플로우에서 솔루션이 얼마나 견고한지 확인해 보시기 바랍니다.
 
 행복한 코딩 되시고, OCR 파이프라인이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

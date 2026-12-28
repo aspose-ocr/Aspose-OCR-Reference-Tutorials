@@ -24,10 +24,6 @@ title: Wie man Batch-OCR in C# durchführt – Text aus Scans extrahieren
 url: /de/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Batch‑OCR in C# durchführt – Text aus Scans extrahieren
 
 Haben Sie sich jemals gefragt, **wie man Batch‑OCR** durchführt, wenn Sie einen Ordner voller gescannter PDFs oder JPEGs haben? Sie sind nicht der Einzige, der vor einem Berg von Bildern steht und denkt: „Es muss einen schnelleren Weg geben, den Text herauszuholen.“ In diesem Tutorial führen wir Sie durch eine praktische Lösung, die nicht nur **Text aus Scans extrahiert**, sondern auch dank GPU‑Beschleunigung und Parallelität die Verarbeitung beschleunigt.
@@ -238,8 +234,3 @@ Was kommt als Nächstes? Probieren Sie diese Ideen aus:
 - **Die Konsolenanwendung in einen Windows‑Service einbetten**, um einen Ablageordner kontinuierlich zu überwachen.
 
 Fühlen Sie sich frei zu experimentieren, das Parallelitätsniveau anzupassen oder das Sprachmodell zu wechseln. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy OCRing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

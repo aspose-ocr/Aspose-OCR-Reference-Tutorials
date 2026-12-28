@@ -65,10 +65,6 @@ title: Pré-processar imagem para OCR em Python – Guia completo
 url: /pt/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pré-processar Imagem para OCR em Python – Guia Completo
 
 Já se perguntou como **preprocess image for OCR** para que o texto saia limpo e confiável? Você não está sozinho—a maioria dos desenvolvedores enfrenta o mesmo problema quando a página escaneada está torta ou o contraste está desregulado. A boa notícia é que algumas linhas de Python podem endireitar essa bagunça, binarizar a imagem e devolver um texto nítido e pesquisável.
@@ -260,8 +256,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

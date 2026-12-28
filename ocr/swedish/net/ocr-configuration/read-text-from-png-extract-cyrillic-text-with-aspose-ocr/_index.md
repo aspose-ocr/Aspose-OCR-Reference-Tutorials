@@ -22,10 +22,6 @@ title: Läsa text från PNG – extrahera kyrillisk text med Aspose OCR
 url: /sv/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # läs text från png – extrahera kyrillisk text med Aspose OCR
 
 Behöver du **läsa text från png**‑filer och hämta ut kyrilliska tecken? I den här guiden visar vi hur du läser text från png med Aspose OCR, extraherar kyrillisk text och **konverterar bild till text** med bara några rader C#.
@@ -195,8 +191,3 @@ Du vet nu hur du **läser text från png**, **extraherar kyrillisk text** och **
 Prova med olika bilder, experimentera med `Settings`‑alternativen, och se dina applikationer bli sökbara, flerspråkiga och mycket smartare.  
 
 Lycka till med kodandet, och lämna gärna en kommentar om du stöter på problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

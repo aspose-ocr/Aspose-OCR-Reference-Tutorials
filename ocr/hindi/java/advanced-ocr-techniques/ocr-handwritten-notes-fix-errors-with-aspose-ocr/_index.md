@@ -50,10 +50,6 @@ title: नोट्स को टेक्स्ट में बदलें �
 url: /hi/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोट्स को टेक्स्ट में बदलें – Aspose OCR के साथ त्रुटियों को ठीक करें
 
 यदि आपको **नोट्स को टेक्स्ट में बदलना** है और आप OCR त्रुटियों को हाथ से सुधारने से थक चुके हैं, तो आप सही जगह पर हैं। हस्तलेख‑से‑टेक्स्ट पाइपलाइन अक्सर अक्षरों को गलत समझती है, अक्षर छोड़ देती है, या समान प्रतीकों को बदल देती है, जिससे आपको शोरयुक्त आउटपुट मिलता है जिसे मेहनती सफाई की जरूरत होती है। Aspose OCR का अंतर्निहित स्पेल‑चेक इंजन स्वचालित रूप से **स्वच्छ टेक्स्ट निकालता** है और डोमेन‑विशिष्ट शब्दावली के लिए **कस्टम शब्दकोश** के साथ विस्तारित किया जा सकता है। इस **Java OCR ट्यूटोरियल** में हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से जाएंगे जो आपके नोट्स की स्कैन की गई छवि लोड करता है, OCR चलाता है, और परिष्कृत, खोजने योग्य टेक्स्ट लौटाता है।
@@ -257,10 +253,3 @@ public class SpellCheckDemo {
 - [Java में हस्तलेख नोट्स के साथ स्पेल चेक के लिए इमेज OCR कैसे करें](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Aspose OCR Java ट्यूटोरियल के साथ भाषा इमेज का पता लगाएँ](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Java में इमेज से टेक्स्ट निकालें - पूर्ण OCR गाइड स्पेल C के साथ](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

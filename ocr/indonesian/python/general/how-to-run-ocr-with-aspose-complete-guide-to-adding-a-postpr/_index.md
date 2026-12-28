@@ -20,10 +20,6 @@ title: Cara Menjalankan OCR dengan Aspose – Panduan Lengkap Menambahkan Postpr
 url: /id/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR dengan Aspose – Panduan Lengkap Menambahkan Postprocessor
 
 Pernah bertanya‑tanya **cara menjalankan OCR** pada foto tanpa harus berurusan dengan puluhan pustaka? Anda tidak sendirian. Pada tutorial ini kami akan membahas solusi Python yang tidak hanya menjalankan OCR tetapi juga menunjukkan **cara menambahkan postprocessor** untuk meningkatkan akurasi menggunakan model AI Aspose.  
@@ -249,8 +245,3 @@ Dari sini Anda dapat mengeksplor:
 Cobalah, ubah parameter, dan biarkan AI melakukan pekerjaan berat untuk proyek OCR Anda. Selamat coding!  
 
 ![Diagram yang menggambarkan mesin OCR menerima gambar, kemudian mengirim hasil mentah ke post‑processor AI, akhirnya menghasilkan teks yang telah diperbaiki – cara menjalankan OCR dengan Aspose dan post‑process](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

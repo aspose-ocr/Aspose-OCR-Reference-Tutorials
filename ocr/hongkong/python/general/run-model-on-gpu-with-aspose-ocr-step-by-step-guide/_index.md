@@ -23,10 +23,6 @@ title: 在 GPU 上使用 Aspose OCR 執行模型 – 步驟指南
 url: /zh-hant/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 GPU 上執行模型 – Aspose OCR 完整教學
 
 有沒有想過 **在 GPU 上執行模型**，卻不想與低階的 CUDA 程式碼糾纏？你並不孤單。許多開發者在需要加速大型語言模型時，卻仍想保有高階函式庫的簡易性。好消息是，Aspose OCR 內建易用的 AI 引擎，只要幾行 Python 程式碼，就能直接從 Hugging Face 抓取模型、量化，並將前十幾層推到 GPU 上。
@@ -157,8 +153,3 @@ print(result.text)
 ---
 
 *祝開發順利！如果本教學讓你成功在 GPU 上跑起模型，歡迎在留言區分享你的心得或客製化技巧。大家一起實驗，社群學習會更快。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

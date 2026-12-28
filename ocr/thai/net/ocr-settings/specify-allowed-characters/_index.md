@@ -63,10 +63,6 @@ url: /th/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุง OCR – ตั้งค่าตัวอักษรที่อนุญาตด้วย Aspose.OCR สำหรับ .NET
 
 ## คำตอบสั้น
@@ -185,10 +181,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

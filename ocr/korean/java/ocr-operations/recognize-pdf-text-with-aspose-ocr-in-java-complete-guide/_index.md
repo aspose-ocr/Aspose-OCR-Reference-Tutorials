@@ -22,10 +22,6 @@ title: Java에서 Aspose OCR을 사용하여 PDF 텍스트 인식 – 완전 가
 url: /ko/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose OCR로 PDF 텍스트 인식 – 완전 가이드
 
 PDF 텍스트를 **recognize pdf text** 해야 할 때, 속도와 정확성을 모두 제공하는 라이브러리를 찾기 어려웠나요? 당신만 그런 것이 아닙니다. 인보이스 처리, 검색 가능한 아카이브, 데이터 마이닝 등 많은 프로젝트에서 PDF에서 깨끗하고 검색 가능한 텍스트를 추출하는 것은 필수 기술입니다.  
@@ -209,8 +205,3 @@ public class MultiCoreExample {
 다음은 무엇을 할까요? 추출한 텍스트를 검색 인덱스, 자연어 처리 파이프라인, 혹은 간단한 키워드 하이라이터에 넣어 보세요. 다양한 언어를 실험하거나 DPI 설정을 조정하고, 코드를 Spring Boot 마이크로서비스에 통합해 온디맨드 OCR을 구현할 수도 있습니다.
 
 문제가 발생하면—예를 들어 대용량 PDF에서 메모리 문제가 생기거나 인식되지 않는 언어가 있을 경우—아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 고정된 스캔 PDF를 검색 가능한 금광으로 바꾸는 경험을 만끽하시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

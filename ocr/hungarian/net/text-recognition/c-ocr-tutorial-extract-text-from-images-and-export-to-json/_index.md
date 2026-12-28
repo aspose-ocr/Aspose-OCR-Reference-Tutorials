@@ -24,10 +24,6 @@ title: c# OCR útmutató – Szöveg kinyerése képekből és exportálás JSON
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Képek szövegének kinyerése és exportálása JSON-ba
 
 Valaha is elgondolkodtál, hogyan lehet szöveget kinyerni egy beolvasott számláról anélkül, hogy órákat töltenél egyedi elemzők írásával? Nem vagy egyedül. Ebben a **c# OCR tutorial**‑ban pontosan megmutatjuk, hogyan tölts be egy képet OCR‑hez, futtasd a felismerő motorját, majd **írj JSON‑t fájlba**, hogy az adatokat továbbadhassuk az alrendszereknek.
@@ -214,8 +210,3 @@ Mindezek a kiterjesztések a lefektetett alapokra épülnek: képek betöltése 
 Ebben a **c# OCR tutorial**‑ban végigvezettük a szükséges lépéseket a **load image for OCR**, **how to extract text**, az eredmény **OCR image to JSON** payload‑ra alakítása, majd végül a **write JSON to file** folyamatát. A teljes kódpélda készen áll bármely .NET projektbe való beillesztésre, és a magyarázatok megadják a szükséges kontextust, hogy a megoldást valós környezetben is testre szabhassad.
 
 Próbáld ki a saját nyugtáiddal vagy számláiddal – finomítsd a kép előfeldolgozást, kísérletezz különböző nyelvekkel, és figyeld, ahogy a JSON kimenet növekszik. Ha elakadsz, nézd át a problémákat tartalmazó táblázatot, vagy hagyj egy megjegyzést alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

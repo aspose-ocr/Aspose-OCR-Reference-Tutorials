@@ -26,10 +26,6 @@ title: Wyodrębnij tekst z PNG – szybkie równoległe OCR w Pythonie i Aspose
 url: /pl/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PNG – Szybkie równoległe OCR w Pythonie
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z PNG** i odkryłeś, że jednowątkowe OCR jest bolesnie wolne? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz stos zeskanowanych paragonów, czy zamieniasz slajdy wykładowe w przeszukiwalne PDF‑y, wąskim gardłem jest zazwyczaj sam krok OCR.  
@@ -244,8 +240,3 @@ Jeśli jesteś gotów pójść dalej, spróbuj:
 Pamiętaj, kluczem do wysokowydajnego OCR nie jest tylko szybszy silnik — chodzi także o dostarczanie pracy silnikowi w sposób maksymalizujący współbieżność. Dzięki przedstawionemu wzorcowi możesz obsłużyć dziesiątki, a nawet setki skanów PNG przy minimalnych zmianach w kodzie.
 
 Szczęśliwego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

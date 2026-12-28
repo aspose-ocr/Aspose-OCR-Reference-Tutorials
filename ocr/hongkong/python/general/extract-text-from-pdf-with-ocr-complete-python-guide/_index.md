@@ -21,10 +21,6 @@ title: 使用 OCR 從 PDF 提取文字 – 完整 Python 指南
 url: /zh-hant/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 OCR 從 PDF 提取文字 – 完整 Python 教學
 
 曾經需要 **從 PDF 提取文字**，但檔案只是掃描圖像嗎？你並不是唯一遇到這種情況的人。在許多實務專案中，收到的 PDF 只有影像，直接呼叫「讀取 PDF」會什麼都得不到。這時就需要 OCR，而今天我們將示範如何使用 Aspose OCR for Python **從 PDF 提取文字**。
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 我們完整示範了如何使用 Aspose OCR 在 Python 中 **從 PDF 提取文字**。透過載入 PDF、執行結構化辨識，並遍歷頁面、區塊、行與單字，你不只得到原始文字，還能取得每個單字的信心分數——這對品質管控相當重要。
 
 歡迎自行調整腳本、加入前處理，或將其嵌入更大的文件處理工作流。若有任何疑問，請在下方留言討論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

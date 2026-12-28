@@ -22,11 +22,6 @@ title: OCR 텍스트 추출 방법 – 완전 가이드
 url: /ko/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 텍스트 추출 방법 – 완전 프로그래밍 튜토리얼
 
 스캔한 문서에서 **OCR을 추출하는 방법**을 고민해 본 적 있나요? 오타와 끊어진 줄이 뒤섞인 상태가 되지 않도록 말이죠. 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 OCR 엔진의 원시 출력이 뒤섞인 단락처럼 보이며, 이를 정리하는 것이 큰 골칫거리가 됩니다.  
@@ -274,8 +269,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

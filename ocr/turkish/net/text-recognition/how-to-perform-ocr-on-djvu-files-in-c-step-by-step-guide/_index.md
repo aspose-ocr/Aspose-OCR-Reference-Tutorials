@@ -24,10 +24,6 @@ title: C#'ta DjVu Dosyalarında OCR Nasıl Yapılır – Adım Adım Rehber
 url: /tr/net/text-recognition/how-to-perform-ocr-on-djvu-files-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta DjVu Dosyalarında OCR Nasıl Yapılır – Tam Kılavuz
 
 DjVu belgesinde **OCR nasıl yapılır** diye hiç merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz. Birçok geliştirici, DjVu kapsayıcıları içinde bulunan **görüntüden metin tanıma** kaynaklarıyla karşılaştıklarında bir duvara çarpar. İyi haber? Birkaç satır C# ve Aspose OCR kütüphanesiyle, bu gizli metni anında çıkarabilirsiniz.
@@ -260,8 +256,3 @@ Bu betiği çalıştırdığınızda, her sayfanın içeriği düzgün bir şeki
 ## Sonuç
 
 DjVu dosyalarında **OCR nasıl yapılır** konusunu baştan sona ele aldık, **görüntüden metin tanıma** yollarını inceledik. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

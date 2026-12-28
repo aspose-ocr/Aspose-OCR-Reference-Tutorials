@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose OCR-t a kép JSON formátumba konvertálás�
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t képek JSON-re konvertálásához
 
 Az Aspose OCR használata gyakori kérdés, amikor a fejlesztőknek szöveget kell kinyerniük a képekből. Ha **convert image to JSON** vagy **recognize text from PNG** keresel, ez az útmutató mindent lefed—nincs felesleges részlet, csak egy gyakorlati, vég‑től‑végig megoldás.
@@ -258,8 +254,3 @@ class JsonOutputExample
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

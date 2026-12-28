@@ -26,10 +26,6 @@ title: Jalankan OCR pada PNG – Panduan Python Lengkap untuk Mengekstrak Teks d
 url: /id/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada PNG – Panduan Python Lengkap untuk Mengekstrak Teks dari Gambar
 
 Pernah membutuhkan untuk **run OCR on PNG** tetapi tidak yakin pustaka mana yang akan memberikan hasil bersih dan terstruktur? Anda tidak sendirian. Dalam banyak proyek dunia‑nyata—misalnya otomatisasi faktur atau pemindaian struk—langkah pertama adalah **extract text from image** dari file gambar, dan PNG adalah format umum karena mempertahankan kualitas lossless.
@@ -278,8 +274,3 @@ Selanjutnya, Anda dapat menjelajahi:
 Cobalah, sesuaikan ambang kepercayaan, dan saksikan alur kerja pemrosesan dokumen Anda menjadi lebih mudah. Ada pertanyaan lain atau kasus penggunaan menarik untuk dibagikan? Tinggalkan komentar di bawah—selamat mencoba OCR!
 
 ![contoh run OCR pada PNG](run-ocr-on-png.png "run OCR on PNG – contoh visual hasil OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

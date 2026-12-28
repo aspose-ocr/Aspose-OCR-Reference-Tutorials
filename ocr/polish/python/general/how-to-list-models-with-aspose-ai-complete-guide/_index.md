@@ -52,10 +52,6 @@ title: Jak wypisać modele w Aspose AI – kompletny przewodnik
 url: /pl/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wymienić modele przy użyciu Aspose AI – Kompletny przewodnik
 
 Jak wymienić modele przy użyciu Aspose AI to pytanie, które pojawia się w momencie, gdy zaczynasz eksperymentować z dużymi modelami językowymi w Pythonie. W tym samouczku przeprowadzimy Cię przez włączanie **auto download**, konfigurowanie lokalnej pamięci podręcznej oraz pobieranie modelu bezpośrednio z Hugging Face — abyś mógł szybko rozpocząć pracę bez ręcznego szukania plików.
@@ -282,8 +278,3 @@ Poniższe samouczki obejmują tematy blisko powiązane, które budują na techni
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

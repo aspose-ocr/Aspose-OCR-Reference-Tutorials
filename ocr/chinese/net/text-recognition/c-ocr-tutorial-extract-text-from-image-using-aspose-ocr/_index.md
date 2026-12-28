@@ -20,10 +20,6 @@ title: C# OCR 教程 – 使用 Aspose OCR 从图像提取文本
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 使用 Aspose OCR 从图像中提取文本
 
 有没有想过如何 **extract text from image** 文件而不抓狂？在许多实际应用中，你需要读取扫描的发票、从照片中提取序列号，或仅仅把 JPG 转换为可搜索的文本。这个 **c# ocr tutorial** 将手把手教你完成这些操作，使用 Aspose OCR 库，并且还会说明 *recognize text from jpg* 与 *convert image to text* 之间的细微差别。
@@ -255,8 +251,3 @@ A: Aspose 提供带水印的完整评估模式。生产环境需要购买许可�
 ## 结论
 
 你刚刚完成了一个 **c# OCR tutorial**，学习了如何安装 Aspose OCR、初始化引擎，并 **extracting text from image**（包括 JPEG）文件，从而实现 *convert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

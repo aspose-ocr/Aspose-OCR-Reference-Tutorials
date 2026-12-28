@@ -85,10 +85,6 @@ title: Aspose OCR Java 示例：快速从 PDF 中提取文本
 url: /zh/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 示例：快速从 PDF 中提取文本
 
 在本教程中，您将了解 **如何使用 Aspose OCR Java 示例** 将扫描的 PDF 转换为可搜索、机器可读的文本。无论您只有一个多页文件还是一批受密码保护的 PDF，下面的步骤都将展示如何配置 OCR 引擎、启用并行处理，并仅用几行 Java 代码获取合并后的输出。
@@ -317,10 +313,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [如何在 Java 中使用 Aspose 进行并行 OCR 处理](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [使用 Aspose OCR Java 指南创建可搜索 PDF](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [如何在 Java 中使用 Aspose OCR 从 PDF 提取文本](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /id/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR – Ekstrak Teks dari Gambar dengan Aspose.OCR
 
 Dalam aplikasi Java modern, **cara menggunakan OCR** sering menjadi pertanyaan, terutama ketika Anda perlu mengubah faktur, kwitansi, atau formulir cetak yang dipindai menjadi teks yang dapat dicari. Tutorial ini memandu Anda melalui contoh lengkap **Aspose.OCR untuk Java**: mengekstrak teks dari gambar, membatasi output ke set karakter khusus, dan menerapkan lisensi sementara untuk evaluasi cepat.
@@ -188,15 +184,8 @@ Dengan mengikuti **tutorial Aspose OCR Java** ini, Anda kini tahu **cara menggun
 **Diuji Dengan:** Aspose.OCR untuk Java 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/java/ocr-basics/set-license/)
 - [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Contoh Aspose OCR Java – Mengenali Baris dalam Gambar](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

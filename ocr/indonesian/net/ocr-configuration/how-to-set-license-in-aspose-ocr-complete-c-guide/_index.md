@@ -24,10 +24,6 @@ title: Cara Mengatur Lisensi di Aspose OCR – Panduan Lengkap C#
 url: /id/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Lisensi di Aspose OCR – Panduan Lengkap C#
 
 Mengatur lisensi di Aspose OCR adalah tantangan umum bagi pengembang. Dalam tutorial ini kami akan menjelaskan langkah‑langkah tepat untuk mengatur lisensi, menyematkannya sebagai sumber daya, dan memuatnya dari stream—sehingga Anda dapat mulai melakukan OCR tanpa watermark mode percobaan yang mengganggu.
@@ -227,8 +223,3 @@ Setiap topik ini membangun di atas dasar yang dibahas di sini dan membantu Anda 
 Kami telah menunjukkan **cara mengatur lisensi** di Aspose OCR menggunakan tiga teknik handal: memuat dari file, menyematkan `.lic` sebagai resource, dan menerapkannya melalui stream. Ikuti kode, perhatikan jebakan, dan mesin OCR Anda akan berjalan dengan kecepatan penuh—tanpa watermark percobaan, tanpa kejutan.
 
 Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

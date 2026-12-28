@@ -70,10 +70,6 @@ title: Come abilitare la GPU per l'OCR in Java – Riconoscere rapidamente il te
 url: /it/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare la GPU per OCR in Java – Riconoscere il testo da immagine rapidamente
 
 Abilitare l'accelerazione GPU in un'applicazione OCR Java può ridurre drasticamente i tempi di elaborazione, soprattutto quando è necessario estrarre testo da immagini di grandi dimensioni o da lotti ad alto volume. In questo tutorial imparerai **come abilitare la GPU**, come **riconoscere il testo da immagine** e i passaggi esatti per **estrarre testo da PNG** usando la libreria Aspose OCR. Esamineremo anche le opzioni di pre‑elaborazione delle immagini che migliorano l'accuratezza e risponderemo alle domande comuni su “come riconoscere il testo” lungo il percorso.
@@ -298,8 +294,3 @@ Pronto per il passo successivo? Prova a sostituire il modello inglese predefinit
 - [Riconoscere testo da immagine con Aspose OCR tutorial completo Java OCR](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Come impostare la licenza Aspose OCR e verificarla in Java](/ocr/java/ocr-basics/set-license/)
 - [Estrarre testo da immagine Java con Aspose.OCR modalità rileva aree](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

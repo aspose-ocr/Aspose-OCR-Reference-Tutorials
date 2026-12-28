@@ -22,10 +22,6 @@ title: Extrahera rubriktext med OCR i Python Aspose OCR – Steg‑för‑steg�
 url: /sv/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera rubriktext OCR – Fullständig Python Aspose OCR‑handledning
 
 Har du någonsin behövt **extrahera rubriktext med OCR** från en skannad faktura men inte ville bearbeta hela sidan? Du är inte ensam. I många verkliga pipelines innehåller rubriken den mest kritiska informationen—fakturanummer, datum, leverantörsnamn—så att snabbt plocka ut den kan spara mycket efterföljande arbete.
@@ -240,8 +236,3 @@ Du har nu en **komplett, citeringsvärd** guide för **extrahera rubriktext OCR*
 Nästa steg kan vara att **extrahera text från andra områden** som sidfot eller radposter, eller att kombinera detta tillvägagångssätt med en PDF‑till‑bild‑konverterare för att automatisera hela dokumentpipelines. Möjligheterna är oändliga—kom bara ihåg att hålla ROI‑koordinaterna korrekta och bilderna i hög upplösning.
 
 Har du en knepig layout? Dela den i kommentarerna så justerar vi ROI‑inställningarna tillsammans. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

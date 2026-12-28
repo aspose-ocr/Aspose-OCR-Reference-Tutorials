@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása Aspose OCR-rel – Lépésről lépésre út
 url: /hu/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása – Teljes Aspose OCR útmutató
 
 Valaha szükséged volt már **kereshető PDF** létrehozására egy beolvasott TIFF‑ből, de nem tudtad, hol kezdj hozzá? Nem vagy egyedül. Sok irodai munkafolyamatban a **szöveg felismerése képről** és a betűkészletek PDF‑be ágyazása kulcsfontosságú funkció, különösen, ha PDF/A‑2b megfelelőséget kell elérni az archiváláshoz.  
@@ -212,8 +208,3 @@ Ezek az ötletek mind a **ocr image to pdf**, **recognize text from image**, és
 - A betűkészlet beágyazásának és a megfelelőség ellenőrzése szükség esetén.
 
 Ez minden. Most már van egy megbízható, éles környezetben is használható módod a **convert scanned image to pdf** elvégzésére, amely biztosítja, hogy a szöveg kereshető legyen, és a dokumentum jövőbiztos maradjon. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak provést OCR v Pythonu – Kompletní krok za krokem tutoriál
 url: /cs/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v Pythonu – Kompletní krok‑za‑krokem tutoriál  
 
 Už jste se někdy zamysleli **jak provést OCR** na obrázku, který jste právě pořízili telefonem? Nejste sami — vývojáři po celém světě potřebují spolehlivý způsob, jak rozpoznat text z obrazových souborů, aniž by se museli potýkat se složitými nativními knihovnami.  
@@ -178,8 +174,3 @@ Každý z těchto kroků staví na základní myšlence **převést obrázek na 
 Probrali jsme vše, co potřebujete vědět k **jak provést OCR** v Pythonu: aktivovat zkušební licenci, vytvořit engine, načíst PNG, spustit rozpoznání a vytisknout výsledek. Pouze s několika řádky kódu můžete **rozpoznat text z obrázku**, **extrahovat text z PNG** a **převést obrázek na text** pro jakoukoli následnou aplikaci.  
 
 Vyzkoušejte to, upravte nastavení DPI nebo jazyka a nechte engine udělat těžkou práci. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

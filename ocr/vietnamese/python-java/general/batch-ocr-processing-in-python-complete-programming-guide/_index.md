@@ -45,10 +45,6 @@ title: Xử lý OCR hàng loạt trong Python – Hướng dẫn lập trình to
 url: /vi/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý OCR Hàng loạt trong Python – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ cần **xử lý OCR hàng loạt** nhưng không chắc làm sao chạy hiệu quả trên hàng chục trang quét? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi cố gắng trích xuất văn bản từ một loạt ảnh mà không làm quá tải CPU.  
@@ -249,14 +245,8 @@ Có câu hỏi về cài đặt ngôn ngữ, tiền xử lý ảnh, hoặc tri�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm theo giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

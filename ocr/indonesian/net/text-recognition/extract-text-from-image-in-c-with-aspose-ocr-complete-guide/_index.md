@@ -42,10 +42,6 @@ title: Ekstrak Teks dari Gambar di C# dengan Aspose OCR – Panduan Lengkap
 url: /id/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# dengan Aspose OCR – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengekstrak teks dari gambar** tanpa menulis jaringan saraf khusus? Anda tidak sendirian. Baik gambar tersebut berupa faktur yang dipindai, screenshot, atau foto buram papan putih, mengubahnya menjadi teks yang dapat diedit adalah kebutuhan umum. Dalam tutorial ini kami akan menunjukkan secara tepat cara **membaca teks dari file bmp** dan **menjalankan OCR pada file foto** menggunakan API async Aspose OCR.
@@ -266,17 +262,10 @@ Jika Anda menemui kendala atau memiliki ide untuk perbaikan, silakan tinggalkan 
 
 ![Ekstrak teks dari gambar menggunakan Aspose OCR di C#](https://example.com/placeholder-image.png "Ekstrak teks dari gambar menggunakan Aspose OCR di C#")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ title: C#'ta Aspose OCR kullanarak görüntüden metin çıkarma
 url: /tr/net/text-recognition/extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resimden metin çıkarma Aspose OCR ile C#'ta
 
 Bir .NET uygulamasında **resimden metin çıkarma** ihtiyacınız varsa, bu kılavuz size eksiksiz, hemen çalıştırılabilir bir çözüm sunar. **OCR için resmi yükleme**, doğru dil modülünü seçme, OCR motorunu çalıştırma ve sonunda sadece birkaç C# satırıyla **resmi metne dönüştürme** nasıl yapılır göreceksiniz.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

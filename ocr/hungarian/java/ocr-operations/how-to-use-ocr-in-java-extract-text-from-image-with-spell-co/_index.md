@@ -23,10 +23,6 @@ title: Hogyan használjunk OCR-t Java-ban – Szöveg kinyerése képből helyes
 url: /hu/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t Java‑ban – Szöveg kinyerése képből helyesírási javítással
 
 Gondolkodtál már azon, **hogyan használjuk az OCR-t**, hogy egy elmosódott nyugta fotót tiszta, kereshető szöveggé alakítsunk? Nem vagy egyedül. Sok projektben – költségkövető alkalmazásokban, számla‑digitalizálási folyamatokban vagy akár egy gyors jegyzetkészítő szkriptben – a megbízható szöveg kinyerése a képből az első akadály.
@@ -211,8 +207,3 @@ Innen tovább gondolhatod, hogy a logikát adatbázis‑visszaírással, REST‑
 Boldog kódolást, és legyen az OCR eredményed mindig tisztább, mint a kávé‑foltos nyugtáid! 
 
 ![how to use ocr diagram showing image → OCR engine → corrected text flow]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

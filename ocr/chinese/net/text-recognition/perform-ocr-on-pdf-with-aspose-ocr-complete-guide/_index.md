@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 对 PDF 进行 OCR – 完整指南
 url: /zh/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 对 PDF 执行 OCR – 完整指南
 
 是否曾需要**对 PDF 执行 OCR**但不知从何入手？你并不孤单。在许多实际项目中——比如自动化发票处理或数字化存档报告——能够从扫描的 PDF 中提取文本是必需的。  
@@ -261,8 +257,3 @@ Parallel.ForEach(pageIndices, pageIdx =>
 我们已经完整覆盖了使用 Aspose OCR 在 C# 中**对 PDF 执行 OCR**所需的全部步骤。从安装库、加载 PDF、为每页指定语言、运行识别引擎，到最终**从 PDF 提取文本**并保存，本文提供了一个自包含、可投入生产的解决方案。  
 
 欢迎尝试并行处理、不同语言组合，或将 OCR 文本与其他文档处理库结合使用。如遇到问题，请参考上面的故障排查表或留言讨论——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

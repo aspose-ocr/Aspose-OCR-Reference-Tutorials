@@ -62,10 +62,6 @@ title: Hämta koordinater för avgränsningsruta från OCR i Python – Komplett
 url: /sv/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta koordinater för avgränsningsruta från OCR i Python – Komplett guide
 
 Har du någonsin behövt **hämta koordinater för avgränsningsruta** för varje ord i en skannad faktura, men varit osäker på var du ska börja? Du är inte ensam. I många automationsprojekt måste du lokalisera text på en bild för att markera, maskera eller föra in i efterföljande analyser. De goda nyheterna? Med några rader Python och Aspose.OCR kan du hämta både texten **och** dess exakta position i ett enda pass.
@@ -316,17 +312,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

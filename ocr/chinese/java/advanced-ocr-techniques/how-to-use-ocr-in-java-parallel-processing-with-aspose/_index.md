@@ -47,10 +47,6 @@ title: 如何在 Java 中使用并行处理对 PDF 进行 OCR
 url: /zh/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用并行处理执行 PDF OCR
 
 是否曾好奇 **如何使用 OCR** 在不费力的情况下从扫描文档中提取文本？在本教程中，您将学习如何在 Java 中使用 Aspose OCR 内置的并行处理执行 **PDF OCR** 任务。该方法适用于 PDF 和 TIFF 源，显著缩短处理时间，并让您对线程使用进行细粒度控制。完成后，您将拥有一个可直接运行的 Java 类，能够在单线程方案所需时间的一小部分内，从任何扫描的 PDF 或多页 TIFF 中提取图像文本。
@@ -255,11 +251,6 @@ Files.list(Paths.get("input-folder"))
 **测试环境：** Aspose.OCR 24.10 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -357,11 +348,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [如何在 Java 中使用 OCR 从 PDF 提取文本 – Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [使用 Aspose OCR 在 Java 中识别 PDF 文本完整指南](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [如何在 Java 中为 OCR 启用 GPU 从图像提取文本](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

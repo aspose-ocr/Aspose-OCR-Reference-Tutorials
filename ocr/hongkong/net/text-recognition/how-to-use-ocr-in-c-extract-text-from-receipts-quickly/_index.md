@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 快速從收據提取文字
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 快速從收據提取文字
 
 有沒有想過 **如何使用 OCR** 直接從超市收據的相片中提取資料？你並不是唯一有此疑問的人。在許多小型企業應用程式中，瓶頸往往是將模糊的 PNG 轉換成可供實際使用的結構化文字。  
@@ -224,8 +220,3 @@ A: 建立 `Parallel.ForEach` 迴圈，重複使用單一 `OcrEngine` 實例—�
 
 **Q: 這能處理角度偏斜的手機相片嗎？**  
 A: 引擎內建基本的去斜功能，但對於嚴重傾斜的影像，建議先使用影像處理函式庫（例如 OpenCV）進行校正，再交給 OCR。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

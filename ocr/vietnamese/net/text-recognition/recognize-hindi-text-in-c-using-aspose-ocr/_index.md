@@ -25,10 +25,6 @@ title: Nhận dạng văn bản Hindi trong C# bằng Aspose OCR
 url: /vi/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản hindi trong C# bằng Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản hindi** từ một biên lai đã quét, nhưng không chắc thư viện nào có thể xử lý script không phải Latin? Bạn không phải là người duy nhất. Trong nhiều dự án, rào cản lớn nhất không phải là engine OCR mà là cách *cài đặt ngôn ngữ OCR* để mô hình phù hợp được tải xuống và lưu vào bộ nhớ đệm.  
@@ -199,8 +195,3 @@ Những điểm quan trọng là:
 Từ đây bạn có thể thử nghiệm xử lý hàng loạt, tích hợp API dịch thuật, hoặc thậm chí xây dựng một công cụ quét desktop nhỏ gọn tự động lấy dữ liệu Hindi từ biên lai.
 
 Có câu hỏi nào về việc xử lý ảnh quét chất lượng thấp hoặc kết hợp nhiều gói ngôn ngữ? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

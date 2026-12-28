@@ -24,10 +24,6 @@ title: Jak narovnat obrázek – Kompletní průvodce s OCR
 url: /cs/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narovnat obrázek – Kompletní průvodce s OCR
 
 Už jste se někdy zamýšleli **jak narovnat obrázek**, který vyšel z levného skeneru? Nejste sami. Šikmá stránka vypadá neprofesionálně a navíc může sklon narušit jakýkoli OCR engine, který se snaží **rozpoznat text z obrázku**.  
@@ -202,8 +198,3 @@ Nebojte se experimentovat s různými prahy, poloměry odstraňování šumu neb
 ---
 
 *Šťastné programování! Pokud narazíte na potíže, zanechte komentář níže – rád vám pomohu doladit pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

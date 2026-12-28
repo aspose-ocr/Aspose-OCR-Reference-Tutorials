@@ -23,10 +23,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR �
 url: /th/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **ดึงข้อความจากรูปภาพ** แต่ผลลัพธ์เต็มไปด้วยข้อผิดพลาดหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจอปัญหาเดียวกันเมื่อภาพต้นทางเอียง, มีสัญญาณรบกวน, หรือคอนทราสต์ต่ำ ข่าวดีคือขั้นตอนการเตรียมข้อมูลล่วงหน้าแบบสั้น ๆ สามารถเปลี่ยนภาพที่สั่นคลอนให้เป็นแหล่งข้อมูลที่สะอาดสำหรับ OCR, และ Aspose OCR ทำให้ทุกอย่างง่ายดายเหมือนเค้ก
@@ -210,8 +206,3 @@ foreach (var region in ocrResult.Regions)
 จากนี้คุณสามารถสำรวจฟิลเตอร์ขั้นสูงเพิ่มเติม, จัดการเอกสารหลายหน้า, หรือผสานผล OCR เข้ากับดัชนีการค้นหา ไม่ว่าคุณจะเลือกทำอะไร, รูปแบบหลัก—initialize, preprocess, recognize, and consume—ยังคงเหมือนเดิม
 
 พร้อมจะก้าวต่อ? ลองเพิ่ม `BinarizationFilter` สำหรับสแกนขาว‑ดำ, หรือเชื่อมผลลัพธ์กับฐานข้อมูลเพื่อ PDF ที่ค้นหาได้. Happy coding, และขอให้ทุกภาพที่คุณส่งให้ Aspose คืนข้อความที่คมชัดและอ่านง่าย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

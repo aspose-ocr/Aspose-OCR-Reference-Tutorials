@@ -22,10 +22,6 @@ title: كيفية تشغيل OCR على الصور عالية الدقة – د�
 url: /ar/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على صور عالية الدقة – دليل جافا كامل
 
 هل تساءلت يومًا **كيف تشغّل OCR** على مستند ممسوح ضخم دون أن يتوقف تطبيقك؟ لست وحدك. في العديد من المشاريع الواقعية، يكون الإدخال ملف TIFF متعدد الميغابايت يحتاج إلى معالجة سريعة، والطريقة الأحادية الخيط المعتادة لا تكفي.  
@@ -211,8 +207,3 @@ public class ParallelOcrDemo {
 - **ضبط دقيق** لعتبات الثقة في المحرك لتصفية التعرفات منخفضة الجودة.
 
 إذا كان لديك أسئلة حول **تعرف النص من ملفات TIFF** أو ترغب بمشاركة حيل الأداء الخاصة بك، اترك تعليقًا أدناه. برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

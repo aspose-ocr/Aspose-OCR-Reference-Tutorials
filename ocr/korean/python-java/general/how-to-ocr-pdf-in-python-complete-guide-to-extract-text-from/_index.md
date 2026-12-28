@@ -47,10 +47,6 @@ title: Python에서 PDF OCR하는 방법 – PDF에서 텍스트를 추출하는
 url: /ko/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 PDF OCR하기 – PDF에서 텍스트 추출 완전 가이드
 
 무거운 데스크톱 도구 없이 **PDF를 OCR하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 자동화나 아카이브 스캔 디지털화—에서는 스캔된 PDF를 검색 가능하고 편집 가능한 텍스트로 변환할 신뢰할 수 있는 방법이 필요합니다.
@@ -266,17 +262,10 @@ python ocr_pdf.py > extracted_text.txt
 
 ![OCR PDF 워크플로우 다이어그램 – PDF OCR 방법, 스트림에서 PDF 로드, 페이지 인식, 텍스트 추출](ocr-pdf-workflow.png "PDF OCR 방법 워크플로우 다이어그램")
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Aspose.OCR를 이용한 .NET에서 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Aspose.OCR for .NET을 사용해 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR for .NET을 사용해 ZIP 아카이브에서 텍스트 추출하는 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

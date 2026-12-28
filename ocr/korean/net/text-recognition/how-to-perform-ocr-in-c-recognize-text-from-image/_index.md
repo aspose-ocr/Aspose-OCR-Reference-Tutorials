@@ -22,10 +22,6 @@ title: C#에서 OCR 수행 방법 – 이미지에서 텍스트 인식
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 이미지에서 텍스트 인식
 
 스캐너나 휴대폰으로 찍은 사진에서 **how to perform OCR**이(가) 궁금했나요? 많은 프로젝트에서 **recognize text from image** 파일이 필요합니다—영수증이든, 손글씨 메모든, PDF 페이지를 JPEG로 변환한 것이든 말이죠. 좋은 소식은 Aspose.OCR을 사용하면 **extract text from jpg** 파일과 **convert image to text**를 C# 몇 줄만으로 할 수 있다는 것입니다.
@@ -227,8 +223,3 @@ Docker 컨테이너와 같이 RAM이 제한된 환경에서 실행한다면 `ocr
 다음은 무엇을 해볼까요? JPEG 대신 PNG로 바꾸어 보거나 `OcrLanguage.Multilingual`을 실험해 보세요. 또는 추출된 텍스트를 자연어 처리 파이프라인에 연결해도 좋습니다. 사진을 검색 가능하고 편집 가능한 문자열로 바꿀 수 있다면 가능성은 무한합니다.
 
 궁금한 점이나 문제가 발생했나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

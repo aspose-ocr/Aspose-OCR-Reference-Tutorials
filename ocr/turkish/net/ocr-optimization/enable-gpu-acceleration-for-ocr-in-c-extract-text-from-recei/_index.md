@@ -24,10 +24,6 @@ title: C#'ta OCR için GPU Hızlandırmasını Etkinleştir – Makbuzlardan Met
 url: /tr/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR İçin GPU Hızlandırmasını Etkinleştirme – Makbuzlardan Metin Çıkarma
 
 Bir makbuz görüntüsü üzerinde OCR çalıştırırken **GPU hızlandırmasını nasıl etkinleştirirsiniz** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, CPU‑ağırlıklı OCR boru hatları yüksek çözünürlüklü taramalarla yavaşladığında bir duvara çarpar.  
@@ -226,8 +222,3 @@ Aspose.OCR için **GPU hızlandırmasını etkinleştiren**, **OCR için görün
 Kendi makbuzlarınızla deneyin, dil ayarlarını ince ayarlayın ve performans artışını izleyin. Herhangi bir sorunla karşılaşırsanız yorum bırakın—iyi kodlamalar! 
 
 ![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

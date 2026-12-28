@@ -62,10 +62,6 @@ title: Εξαγωγή κειμένου από σαρωμένη εικόνα σε
 url: /el/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Σαρωμένη Εικόνα – Πλήρης Οδηγός Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από σαρωμένη εικόνα** αλλά να μην ξέρετε πώς; Δεν είστε μόνοι. Είτε ψηφιοποιείτε παλιά αρχεία, είτε εξάγετε δεδομένα από τιμολόγια, είτε δημιουργείτε μια βιβλιοθήκη PDF με δυνατότητα αναζήτησης, η αξιόπιστη εξαγωγή κειμένου από ένα αρχείο TIFF μπορεί να είναι πρόκληση.  
@@ -266,8 +262,3 @@ System.out.println("Text saved to output.txt");
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

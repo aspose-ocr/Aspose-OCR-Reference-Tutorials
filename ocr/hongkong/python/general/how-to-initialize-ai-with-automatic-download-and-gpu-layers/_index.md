@@ -48,10 +48,6 @@ title: 如何使用自動下載與 GPU 層初始化 AI
 url: /zh-hant/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用自動下載和 GPU 層初始化 AI
 
 初始化 AI 是在自有硬件上執行大型語言模型的第一步。啟用自動下載可確保所需的模型檔案自動取得，省去手動操作，從而加快開發週期。本教學將示範如何設定 AsposeAI、設定模型路徑、啟用自動下載，以及指定 GPU 層以提升推論速度。
@@ -249,7 +245,6 @@ Model is ready for inference.
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技術緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
@@ -257,8 +252,3 @@ Model is ready for inference.
 - [Python 機器學習模型清單 – 快速指南](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [如何校正圖像 – GPU 加速 OCR 指南](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [如何設定執行緒數以提升 .NET OCR 準確度](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

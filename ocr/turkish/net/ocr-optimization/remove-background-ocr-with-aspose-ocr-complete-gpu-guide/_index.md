@@ -22,10 +22,6 @@ title: Aspose OCR ile Arka Planı Kaldırma – Tam GPU Rehberi
 url: /tr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remove background ocr with Aspose OCR – Complete GPU Guide
 
 Hiç **remove background ocr** işlemini, gürültülü bir taramadan metin çekmeniz gerektiğinde nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede arka plan gürültüsü OCR sonuçlarını neredeyse okunamaz hâle getiriyor ve sadece CPU‑ya dayalı akış ise çok yavaş çalışıyor. Bu kılavuz, arka planı **remove background ocr** yöntemiyle temiz bir şekilde kaldırıp bir görüntüden temiz metin elde etmenizi sağlayan hızlı, GPU‑destekli bir yolu gösteriyor.
@@ -207,8 +203,3 @@ Aspose OCR, CUDA‑uyumlu bir GPU gerektirir. Eski bir kartınız varsa, CPU mot
 Aspose OCR’u bir GPU üzerinde kullanarak **remove background ocr** konusundaki ustalığınızı yeni bir seviyeye taşıdınız. Doğru GPU cihazını seçerek, hedeflenmiş bir **preprocess image ocr** hattı yapılandırarak ve tanıma adımını çalıştırarak gürültülü taramalardan güvenilir **extract text image** verisi elde edebilirsiniz. Yukarıdaki tam çalışan örnek, sözleşmeler, faturalar veya arşiv fotoğrafları gibi büyük belge işleme hatları oluşturmanız için sağlam bir temel sağlar.
 
 Bir sonraki meydan okumaya hazır mısınız? Bu yaklaşımı Aspose’un PDF dönüşüm araçlarıyla birleştirerek tüm PDF portföylerini OCR’dan geçirebilir veya devasa verimlilik için paralel GPU akışlarıyla deneyler yapabilirsiniz. Ufkunuz sınırsız – kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

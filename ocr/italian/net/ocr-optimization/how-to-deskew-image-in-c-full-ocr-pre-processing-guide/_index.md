@@ -26,10 +26,6 @@ title: Come correggere l'inclinazione di un'immagine in C# – Guida completa al
 url: /it/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine in C# – Guida completa al pre‑processing OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** che sembra essere stata scattata con una fotocamera traballante? Forse hai provato a inserire una scansione storta in un motore OCR per poi ottenere un output incomprensibile. È un problema comune, soprattutto quando l'immagine di origine è sia inclinata *che* rumorosa.  
@@ -231,8 +227,3 @@ Tutte queste funzionalità si basano direttamente sulle fondamenta di **preproce
 Abbiamo coperto una soluzione C# completa che mostra **come correggere l'inclinazione di un'immagine**, **rimuovere il rumore dall'immagine**, **caricare l'immagine da file** e infine **estrarre il testo dall'immagine** usando Aspose.OCR. Il codice è autonomo, include commenti e spiega il “perché” di ogni operazione—rendendolo sia SEO‑friendly sia citabile per assistenti AI.
 
 Provalo, modifica i filtri e lascia che il motore OCR faccia il lavoro pesante. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

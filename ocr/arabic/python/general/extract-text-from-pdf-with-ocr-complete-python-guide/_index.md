@@ -21,10 +21,6 @@ title: استخراج النص من PDF باستخدام OCR – دليل باي
 url: /ar/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من PDF باستخدام OCR – دليل بايثون كامل
 
 هل احتجت يومًا إلى **استخراج النص من PDF** لكن الملف مجرد صورة ممسوحة ضوئيًا؟ لست الوحيد الذي يواجه هذه المشكلة. في العديد من المشاريع الواقعية، ملفات PDF التي تتلقاها تكون صورة فقط، لذا فإن استدعاء “قراءة PDF” العادي لا يُعيد شيئًا. هنا يأتي دور OCR، واليوم سنُظهر لك بالضبط **كيفية استخراج نص PDF** باستخدام Aspose OCR للبايثون.
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 لقد استعرضنا حلًا كاملًا من البداية إلى النهاية يتيح لك **استخراج النص من PDF** باستخدام Aspose OCR في بايثون. من خلال تحميل PDF لـ OCR، تنفيذ التعرف الهيكلي، والتنقل عبر الصفحات والكتل والأسطر والكلمات، ستحصل ليس فقط على النص الخام بل أيضًا على درجة ثقة لكل كلمة—وذلك أمر حاسم للتحكم في الجودة.  
 
 لا تتردد في تعديل السكريبت، إضافة ما قبل المعالجة، أو ربطه بسير عمل معالجة مستندات أكبر. إذا واجهت أي صعوبات، اترك تعليقًا أدناه؛ برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

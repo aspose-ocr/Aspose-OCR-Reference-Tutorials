@@ -24,10 +24,6 @@ title: OCR di immagini in batch in C# – Guida completa per estrarre il testo
 url: /it/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR Images in C# – Guida completa per estrarre testo
 
 Hai mai avuto bisogno di **batch OCR images** ma non sapevi da dove cominciare? Non sei solo: molti sviluppatori si trovano nella stessa situazione quando provano per la prima volta a **estrarre testo dalle immagini** in massa. La buona notizia è che, con poche righe di C# e Aspose.OCR, puoi trasformare una cartella piena di foto in ordinati file `.txt` in pochissimo tempo.
@@ -165,8 +161,3 @@ Prossimi passi? Prova ad aggiungere una semplice UI con WinForms o WPF, integra 
 Happy coding, and may your OCR batches be error‑free!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

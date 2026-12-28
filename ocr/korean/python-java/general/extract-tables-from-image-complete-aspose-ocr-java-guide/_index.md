@@ -22,10 +22,6 @@ title: 이미지에서 표 추출 – 완전한 Aspose OCR Java 가이드
 url: /ko/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 표 추출 – 완전한 Aspose OCR Java 가이드
 
 이미지 파일에서 **표를 추출**해야 하는데 계속 막히셨나요? 스캔한 영수증이나 사진으로 찍은 인보이스에 표 형태 데이터가 PNG 안에 숨어 있을 수도 있습니다. 이 튜토리얼에서는 *OCR용 이미지 로드* 방법, 사진을 구조화된 행으로 변환하는 과정, 그리고 **이미지 표 텍스트 변환**을 통해 Java에서 활용할 수 있는 형태로 만드는 방법을 정확히 보여드립니다.  
@@ -243,8 +239,3 @@ public class TableExtractor {
 ![이미지에서 표 추출 예시](https://example.com/assets/extract-tables-from-image.png "이미지에서 표 추출 – 샘플 출력")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

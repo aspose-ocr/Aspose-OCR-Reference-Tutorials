@@ -23,10 +23,6 @@ title: معالجة صور OCR دفعيًا في C# – دليل كامل لاس
 url: /ar/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة دفعة صور OCR في C# – دليل كامل لاستخراج النص
 
 هل احتجت يوماً إلى **batch OCR images** لكن لم تكن متأكدًا من أين تبدأ؟ أنت لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يحاولون لأول مرة **extract text from images** على نطاق واسع. الخبر السار هو أنه ببضع أسطر من C# و Aspose.OCR يمكنك تحويل مجلد مليء بالصور إلى ملفات `.txt` مرتبة في وقت قصير.
@@ -162,8 +158,3 @@ Thank you for your business!
 برمجة سعيدة، ولتكن دفعات OCR خالية من الأخطاء!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

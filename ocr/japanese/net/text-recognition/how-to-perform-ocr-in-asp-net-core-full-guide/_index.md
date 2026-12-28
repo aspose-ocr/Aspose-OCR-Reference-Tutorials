@@ -28,10 +28,6 @@ title: ASP.NET CoreでOCRを実行する方法 – 完全ガイド
 url: /ja/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core で OCR を実行する方法 – 完全ガイド
 
 最新の Web API で **how to perform OCR** を実行することを考えたことはありますか？ 髪の毛が抜けるほど悩む必要はありません。開発者は常に、ユーザーが画像（レシート、パスポートのスキャン、手書きメモなど）をアップロードできるようにし、JSON で生のテキストを取得する必要があります。  
@@ -235,8 +231,3 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 - [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行する](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Aspose を使用してストリームから画像を認識する方法 – OCR 画像認識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [OCR 画像認識でしきい値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

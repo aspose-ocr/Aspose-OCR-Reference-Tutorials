@@ -23,14 +23,6 @@ title: Hur man rättar OCR‑fel – Extrahera text från bild med Aspose OCR �
 url: /sv/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man rättar OCR‑fel – Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide
 
 Om du någonsin har behövt **extrahera text från bild** i ett Python‑projekt och har kämpat med rörig OCR‑utdata, är du på rätt plats. I många automatiseringsscenarier—fakturahantering, kvittoskanning eller digitalisering av historiska dokument—är den första utmaningen att förvandla en bild till ren, sökbar text. Denna handledning visar **hur man rättar OCR‑fel** med Asposes AI‑drivna stavningskontroll, samtidigt som den täcker de väsentliga stegen för **load image for OCR** och får pålitliga resultat.
@@ -204,11 +196,6 @@ A: Ja. Använd `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"
 ---
 
 ![Exempel på extrahering av text från bild](extract_text_image.png "Extract text from image with Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

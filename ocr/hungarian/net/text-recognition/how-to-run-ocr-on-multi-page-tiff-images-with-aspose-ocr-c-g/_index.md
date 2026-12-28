@@ -26,10 +26,6 @@ title: Hogyan hajtsunk végre OCR-t többoldalas TIFF képeken az Aspose OCR seg
 url: /hu/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t többoldalas TIFF képeken az Aspose OCR-rel
 
 Gondoltad már, **hogyan futtassunk OCR-t** egy több oldalt tartalmazó beolvasott TIFF-en? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor régi dokumentumokból kereshető szöveget kell kinyerni. A jó hír? Az Aspose OCR-rel néhány C# kódsorral felismerheted a szöveget képfájlokból, és egyszerű, összefűzött szöveget kapsz, amely készen áll az indexelésre vagy további feldolgozásra.
@@ -228,8 +224,3 @@ Most már egy teljes, vég‑től‑végig megoldással rendelkezel a **how to r
 Készen állsz a következő lépésre? Próbáld meg kombinálni ezt a megközelítést egy mappa‑figyelő szolgáltatással, hogy automatikusan **perform OCR on image** fájlokat dolgozzon fel, amint azok egy drop mappába kerülnek, vagy integráld a kimenetet egy kereső indexbe a pillanatnyi teljes szöveges kereséshez. A lehetőségek végtelenek, és a most látott kód egy szilárd alapot nyújt.
 
 Ha bármilyen problémába ütköztél, hagyj megjegyzést alább, vagy jelölj meg a GitHub-on. Boldog kódolást, és élvezd, ahogy ezeket a makacs TIFF-eket kereshető szöveggé alakítod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

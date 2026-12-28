@@ -56,10 +56,6 @@ title: Extrahovat text z obrázku v Pythonu – Kompletní průvodce OCR
 url: /cs/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v Pythonu – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nevedeli jste, kde začít? V tomto tutoriálu vás provedeme tím, jak **načíst obrázek pro OCR**, **provést OCR v Pythonu** a **převést účtenku do JSON** – vše pomocí několika řádků kódu.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku s Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Mengenali gambar teks dengan Python OCR – Panduan Lengkap
 url: /id/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali gambar teks dengan Python OCR – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **recognize text image** dalam skrip Python tanpa harus mengimpor kerangka kerja yang berat? Anda tidak sendirian. Banyak pengembang membutuhkan cara cepat untuk *load image OCR* sebuah tangkapan layar, kwitansi yang dipindai, atau PNG sederhana dan mendapatkan teksnya kembali.  
@@ -243,7 +239,6 @@ Cobalah dengan tangkapan layar Anda sendiri, bereksperimen dengan pra‑pemroses
 
 ![contoh mengenali gambar teks](placeholder.png)
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
@@ -251,8 +246,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

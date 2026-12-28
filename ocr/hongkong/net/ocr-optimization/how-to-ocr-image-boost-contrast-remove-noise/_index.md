@@ -20,10 +20,6 @@ title: 如何 OCR 圖像：提升對比度，去除噪點
 url: /zh-hant/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何 OCR 圖像 – 提升對比度與去除雜訊（C#）
 
 Ever wondered **how to ocr image** files that are skewed, grainy, or just plain hard to read?  You’re not alone.  In many real‑world projects—think scanning receipts or digitizing old documents—the raw picture is rarely perfect.  The good news?  With a few lines of C# and Aspose OCR you can **remove image noise**, **boost image contrast**, and finally **extract text image** without breaking a sweat.
@@ -144,8 +140,3 @@ Load the image at a lower resolution (`Image.Load(path, new LoadOptions { Desire
 ### 可以在 Web API 中執行嗎？
 
 Absolutely.  Wrap the same logic in an ASP.NET Core controller, accept an `IFormFile`, and return the OCR result as JSON.  Remember to dispose of `Image` objects to
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

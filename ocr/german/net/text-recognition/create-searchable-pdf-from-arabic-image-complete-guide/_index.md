@@ -26,10 +26,6 @@ title: Erstelle ein durchsuchbares PDF aus einem arabischen Bild – Komplettanl
 url: /de/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines durchsuchbaren PDFs aus einem arabischen Bild – Komplettanleitung
 
 Haben Sie schon einmal **ein durchsuchbares PDF** aus einer gescannten arabischen Rechnung erstellen müssen, waren sich aber nicht sicher, wie Sie das ursprüngliche Aussehen beibehalten und gleichzeitig den Text auswählbar machen können? Sie sind nicht allein. In vielen Dokument‑Automatisierungsprojekten besteht die Herausforderung nicht nur darin, ein Bild in ein PDF zu konvertieren, sondern auch das visuelle Layout zu erhalten und eine versteckte Textebene hinzuzufügen, die von Suchmaschinen indexiert werden kann.
@@ -258,8 +254,3 @@ Jetzt, wo Sie wissen, wie man **ein durchsuchbares PDF** aus einem arabischen Bi
 - **Integration mit Azure Blob Storage** – die erzeugten PDFs direkt in der Cloud speichern für nachgelagerte Workflows.
 
 Jedes dieser Themen greift natürlich die sekundären Schlüsselwörter **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

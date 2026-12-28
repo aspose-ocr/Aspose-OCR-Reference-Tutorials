@@ -40,10 +40,6 @@ url: /fr/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR de PDF en .NET avec Aspose.OCR (how to ocr pdf)
 
 ## Introduction
@@ -177,15 +173,8 @@ R : Vous pouvez créer un nouveau PDF recherché en superposant le texte OCR s
 **Testé avec :** Aspose.OCR 24.11 for .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convertir une image en texte – Effectuer l’OCR sur une image depuis une URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Comment extraire un tableau d’une image en utilisant Aspose.OCR pour .NET](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

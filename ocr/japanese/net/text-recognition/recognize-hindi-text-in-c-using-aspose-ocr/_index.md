@@ -21,10 +21,6 @@ title: Aspose OCR を使用して C# でヒンディー語テキストを認識�
 url: /ja/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose OCR を使用してヒンディー語テキストを認識する
 
 スキャンした領収書から **ヒンディー語テキストを認識** する必要があったことはありませんか、しかし非ラテン文字を扱えるライブラリが分からなかった…という方は多いです。多くのプロジェクトで最大のハードルは OCR エンジンそのものではなく、*OCR 言語を設定* して正しいモデルをダウンロード・キャッシュさせる方法を見つけることです。
@@ -212,8 +208,3 @@ class LanguageModuleExample
 ここからはバッチ処理に挑戦したり、翻訳 API と統合したり、領収書からヒンディー語データを自動取得する小さなデスクトップスキャナーを作成したりと、さまざまな応用が可能です。
 
 低品質なスキャン画像の扱い方や複数言語パックの組み合わせについて質問がありますか？ コメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

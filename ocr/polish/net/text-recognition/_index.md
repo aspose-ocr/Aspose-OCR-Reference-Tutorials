@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznawanie tekstu
 
 ## Wstęp
@@ -31,7 +27,6 @@ Uwolnij pełny potencjał Aspose.OCR dla .NET, ucząc się, jak bez wysiłku uzy
 
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [Jak wykonać OCR w C# – Przewodnik konwersji obrazu do JSON](./how-to-perform-ocr-in-c-convert-image-to-json-guide/)
 Dowiedz się, jak przy użyciu Aspose.OCR w C# przekształcić obraz w wynik JSON, krok po kroku.
@@ -220,8 +215,6 @@ Dowiedz się, jak pobrać model OCR i wyodrębnić tekst z pliku PNG w C# przy u
 ### [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR w C#](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
 Krok po kroku wyodrębnij tekst z obrazu w C# przy użyciu Aspose.OCR.
 
-
-
 ### [Konwertuj obraz na tekst w C# – Kompletny przewodnik OCR](./convert-image-to-text-in-c-complete-ocr-guide/)
 Naucz się konwertować obrazy na tekst w C# przy użyciu Aspose.OCR – kompletny przewodnik krok po kroku.
 
@@ -320,8 +313,6 @@ Poznaj pełny przewodnik, jak rozpoznawać tekst z obrazu w C# przy użyciu Aspo
 Szybki przewodnik, jak w .NET przy użyciu Aspose.OCR rozpoznać tekst z obrazów w kilku prostych krokach.
 ### [Jak przekonwertować obraz OCR na JSON w C# przy użyciu Aspose.OCR](./how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/)
 Konwertuj obrazy OCR do formatu JSON w C# przy użyciu Aspose.OCR.
-
-
 
 ### [C# OCR samouczek: wyodrębnić tekst z obrazu za pomocą Aspose OCR](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
 Dowiedz się, jak używać Aspose OCR w C# do wyodrębniania tekstu z obrazów w kilku prostych krokach.
@@ -832,10 +823,3 @@ Dowiedz się, jak w C# używać Aspose.OCR do wyodrębniania tekstu z obrazu i z
 Dowiedz się, jak w C# przy użyciu Aspose OCR zamienić pliki JPG na tekst w kilku prostych krokach.
 ### [Jak wykonać OCR na obrazie w C# z Aspose.OCR](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
 Dowiedz się, jak w C# wykonać OCR na obrazie przy użyciu Aspose.OCR.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

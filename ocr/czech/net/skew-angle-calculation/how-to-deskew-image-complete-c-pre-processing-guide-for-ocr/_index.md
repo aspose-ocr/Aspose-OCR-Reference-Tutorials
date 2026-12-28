@@ -23,10 +23,6 @@ title: jak vyrovnat obrázek – Kompletní průvodce předzpracováním v C# pr
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak vyrovnat obrázek – Kompletní průvodce předzpracováním v C# pro OCR
 
 Už jste se někdy zamýšleli nad **jak vyrovnat obrázek** před tím, než jej předáte OCR enginu? Nejste v tom sami. V mnoha reálných scénářích — naskenované smlouvy, účtenky nebo staré fotokopie — text leží pod mírným úhlem, obrázek je zrnitý a kontrast je nerovnoměrný. Dobrá zpráva? Několik řádků C# kódu může tento náklon narovnat, odstranit šum obrazu a zvýšit kontrast, čímž poskytne vašemu OCR pevný základ.
@@ -221,8 +217,3 @@ Právě jsme probrali **jak vyrovnat obrázek** v C# a zároveň **odstranit šu
 Jste připraveni na další krok? Zkuste vyměnit `ContrastFilter` za `BinarizeFilter` a podívejte se, jak binární (černobílá) konverze ovlivní výsledky, nebo experimentujte s `ResizeFilter`, abyste do enginu předali obrázek vyššího rozlišení. Stejný vzor platí bez ohledu na to, které filtry zvolíte, takže máte flexibilní základ pro všechny budoucí OCR projekty.
 
 Máte otázky ohledně práce s PDF, vícejazyčného OCR nebo integrace do ASP.NET API? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

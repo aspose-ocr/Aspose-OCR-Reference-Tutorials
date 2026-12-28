@@ -23,10 +23,6 @@ title: Charger une image à partir d’octets – Guide complet d’OCR Python
 url: /fr/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger une image depuis des octets – Guide complet OCR Python
 
 Vous avez déjà eu besoin de **load image from bytes** en Python mais vous n'étiez pas sûr de comment obtenir le texte à partir de celle‑ci ? Vous n'êtes pas seul. Dans de nombreux projets réels, vous recevez des images sous forme de flux d'octets bruts — pensez aux réponses d'API, aux files d'attente de messages ou aux blobs de bases de données — et l'étape suivante consiste généralement à **extract text from image**.  
@@ -211,8 +207,3 @@ N'hésitez pas à modifier le code, ajouter des logs, ou l'intégrer à une API 
 --- 
 
 *Bon codage, et que vos octets se transforment toujours en texte lisible !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

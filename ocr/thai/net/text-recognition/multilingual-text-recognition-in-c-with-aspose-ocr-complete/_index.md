@@ -22,10 +22,6 @@ title: การจดจำข้อความหลายภาษาใน 
 url: /th/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความหลายภาษาใน C# ด้วย Aspose OCR – คู่มือเต็ม
 
 เคยต้องการ **การจดจำข้อความหลายภาษา** ในแอป .NET แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่าอย่างไรจึงจะ *extract text from image* ที่มีสคริปต์ทั้ง Latin และ Cyrillic ในไฟล์เดียวกัน ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันแบบ hands‑on ด้วย Aspose OCR ครอบคลุมตั้งแต่ **load image for OCR** ไปจนถึง **run OCR recognition** และสุดท้าย **recognize Cyrillic characters** อย่างเชื่อถือได้
@@ -243,8 +239,3 @@ Happy coding, and may your OCR results always be crystal‑clear!
 ---
 
 ![แผนภาพแสดงกระบวนการจดจำข้อความหลายภาษา – โหลดภาพ, ตั้งค่าภาษา, รัน OCR, รับข้อความ](/images/multilingual-ocr-flow.png "แผนภาพกระบวนการจดจำข้อความหลายภาษา")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

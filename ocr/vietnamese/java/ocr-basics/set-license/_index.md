@@ -56,10 +56,6 @@ url: /vi/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép OCR và xác minh nó trong Java
 
 ## Giới thiệu
@@ -211,10 +207,3 @@ A: Có, miễn là tệp giấy phép được sao chép vào image container ho
 - [Trích xuất văn bản hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/java/ocr-basics/)
 - [Nhận dạng văn bản hình ảnh với Aspose OCR Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

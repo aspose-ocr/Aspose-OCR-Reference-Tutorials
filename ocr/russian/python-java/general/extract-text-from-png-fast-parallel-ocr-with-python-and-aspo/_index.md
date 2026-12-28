@@ -26,10 +26,6 @@ title: Извлечение текста из PNG — быстрый пара�
 url: /ru/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PNG – Быстрый параллельный OCR с Python
 
 Когда‑нибудь вам нужно было **извлечь текст из PNG** файлов, но однопоточный OCR оказался мучительно медленным? Вы не одиноки. Будь то оцифровка стопки отсканированных чеков или преобразование слайдов лекций в поисковые PDF, узким местом обычно является сам шаг OCR.  
@@ -244,8 +240,3 @@ python parallel_ocr.py
 Помните, ключ к высокопроизводительному OCR — это не только быстрый движок, но и способ подачи задач, максимально использующий параллелизм. С показанным шаблоном вы сможете обрабатывать десятки и даже сотни PNG‑сканов с минимальными изменениями кода.
 
 Счастливого кодинга, и пусть ваши PDF всегда будут поисковыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

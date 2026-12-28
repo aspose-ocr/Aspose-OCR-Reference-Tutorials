@@ -53,10 +53,6 @@ title: Deteksi Bahasa Otomatis dengan OCR – Panduan Python Lengkap
 url: /id/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deteksi Bahasa Otomatis dengan OCR – Panduan Python Lengkap
 
 Pernahkah Anda bertanya-tanya bagaimana cara membuat mesin OCR *menebak* bahasa dokumen yang dipindai tanpa memberi tahu apa yang harus dicari? Itulah yang dilakukan oleh **deteksi bahasa otomatis**, dan ini benar‑benar mengubah cara kerja ketika Anda berhadapan dengan PDF multibahasa, foto rambu jalan, atau gambar apa pun yang mencampur skrip.  
@@ -233,14 +229,8 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan:
 
 Silakan bereksperimen dengan format gambar berbeda (`.jpg`, `.tif`) dan lihat bagaimana akurasi deteksi berubah. Ada pertanyaan atau gambar sulit yang menolak untuk dibaca? Tinggalkan komentar di bawah—selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

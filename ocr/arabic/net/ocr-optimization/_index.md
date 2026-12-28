@@ -9,10 +9,6 @@ url: /ar/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين OCR
 
 ## المقدمة
@@ -306,10 +302,3 @@ weight: 25
 **آخر تحديث:** 2025-12-22  
 **تم الاختبار مع:** Aspose.OCR for .NET (أحدث إصدار ثابت)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

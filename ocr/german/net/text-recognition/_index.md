@@ -7,10 +7,6 @@ weight: 21
 url: /de/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texterkennung
 
 ## Einführung
@@ -39,7 +35,6 @@ Erfahren Sie, wie Sie OCR‑Bilder in C# mit Aspose.OCR in JSON‑Format umwande
 
 ## Modus „OCR-Erkennungsbereiche“ in der OCR-Bilderkennung
 
-
 ## Erkennen Sie PDF mit der OCR-Bilderkennung
 
 Nutzen Sie das Potenzial von OCR in .NET mit Aspose.OCR. Extrahieren Sie mühelos Text aus PDFs und integrieren Sie ihn nahtlos in Ihre Anwendungen. Dieses Tutorial bietet eine umfassende Anleitung zum Erkennen von Text in PDFs und sorgt so für eine nahtlose und effiziente Integration.
@@ -54,7 +49,6 @@ Navigieren Sie mit Aspose.OCR für .NET durch die Komplexität der Tabellenerken
 Sind Sie bereit, Ihre .NET-Anwendungen zu revolutionieren? Tauchen Sie ein in unsere Tutorials zur Texterkennung und nutzen Sie die Leistungsfähigkeit von Aspose.OCR für eine genaue und effiziente Texterkennung in Bildern. Laden Sie es jetzt herunter und begeben Sie sich auf eine Reise mit erweiterten OCR‑Funktionen.
 ## Tutorials
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
-
 
 ### [Erhalten Sie Auswahlmöglichkeiten für erkannte Zeichen bei der OCR-Bilderkennung](./get-choices-for-recognized-characters/)
 Erweitern Sie Ihre .NET-Anwendungen mit Aspose.OCR für eine genaue Zeichenerkennung. Befolgen Sie unsere Schritt‑für‑Schritt‑Anleitung, um Auswahlmöglichkeiten für erkannte Zeichen bei der Bilderkennung abzurufen.
@@ -210,8 +204,6 @@ Lernen Sie, wie Sie mit Aspose.OCR in C# mehrere Bilder stapelweise verarbeiten 
 Lernen Sie, wie Sie das OCR‑Modell herunterladen und Text aus PNG‑Dateien mit Aspose.OCR in C# extrahieren.
 ### [Wie man Text aus Bild mit Aspose.OCR in C# extrahiert](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
 Erfahren Sie, wie Sie mit Aspose.OCR in C# Text aus Bildern extrahieren.
-
-
 
 ### [Wie man PDFs mit Aspose OCR verarbeitet: Konvertieren, Exportieren & Durchsuchen](./how-to-ocr-pdf-with-aspose-convert-export-search/)
 Erfahren Sie, wie Sie PDFs mit Aspose OCR konvertieren, exportieren und durchsuchbar machen.
@@ -421,10 +413,3 @@ Erfahren Sie, wie Sie mit Aspose.OCR in C# gescannte Dateien in durchsuchbare PD
 
 ### [Wie man OCR auf PNG‑Bildern mit Aspose.OCR in C# durchführt](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 Erfahren Sie, wie Sie mit Aspose.OCR in C# OCR auf PNG‑Bildern ausführen – Schritt‑für‑Schritt‑Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

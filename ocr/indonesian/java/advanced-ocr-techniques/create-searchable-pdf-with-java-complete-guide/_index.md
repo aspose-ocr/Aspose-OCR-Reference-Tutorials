@@ -50,10 +50,6 @@ title: Cara menggunakan Java PDF OCR library untuk membuat PDF yang dapat dicari
 url: /id/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan perpustakaan Java PDF OCR untuk membuat PDF yang dapat dicari
 
 Jika Anda perlu mengubah PDF yang hanya berisi gambar menjadi dokumen yang dapat dicari teks, **Java PDF OCR library** adalah cara paling andal untuk melakukannya. Dengan Aspose OCR Anda dapat memuat PDF yang dipindai, mengatur resolusi optimal, dan menghasilkan PDF yang dapat dicari hanya dalam beberapa baris kode Java. Tutorial ini memandu Anda melalui setiap langkah—instalasi, konfigurasi, dan konversi—sehingga Anda dapat menyediakan PDF yang dapat dicari yang dapat diindeks, disalin, dan dicari secara instan.
@@ -264,9 +260,3 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **membuat PDF yan
 - [Buat PDF Dapat Dicari Dari File yang Dipindai Panduan Java](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [Cara Menjalankan OCR Pada Gambar Resolusi Tinggi Panduan Lengkap Java](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [OCR Bahasa Campuran di Java Panduan Lengkap Langkah demi Langkah](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cách thực hiện OCR với Aspose.OCR – Hướng dẫn C# đầy đ�
 url: /vi/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR với Aspose.OCR – Hướng dẫn đầy đủ cho C#
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một hoá đơn đã quét mà không phải viết một lượng lớn mã lặp lại chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất văn bản từ hình ảnh, đặc biệt khi định dạng đầu ra phải là JSON để dễ tiêu thụ.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

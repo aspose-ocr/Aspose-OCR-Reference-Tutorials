@@ -26,10 +26,6 @@ title: Javaで画像の自動傾き補正 – 完全なAspose OCRガイド
 url: /ja/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像の自動デスケュー – 完全な Aspose OCR ガイド
 
 OCR を実行する前に画像を **自動デスケュー** したいことはありませんか？たとえば、斜めのテーブルの上でレシートを撮影したり、スキャンしたフォームが微妙に傾いていてテキスト抽出が乱れてしまうことがあります。これは、下流処理で信頼できる **extract text OCR** 結果が必要なときに特に悩ましいポイントです。
@@ -211,17 +207,10 @@ Java で Aspose OCR を使い **画像を自動デスケュー** するため�
 
 ![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: OCR을 위한 이미지 전처리 – 완전한 파이썬 가이드
 url: /ko/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 전처리 – 완전 Python 가이드
 
 이미지를 **OCR용으로 전처리**하면 엔진이 실제로 화면에 보이는 내용을 읽을 수 있을까 궁금하지 않으셨나요? 당신만 그런 것이 아닙니다—대부분의 개발자가 스캔한 문서가 깨져 나오는 문제에 부딪히곤 합니다. 좋은 소식은? 몇 가지 단계—자동 회전, 이진화, 노이즈 제거—만으로 지저분한 사진을 깔끔하고 기계가 읽을 수 있는 텍스트로 바꿀 수 있다는 것입니다.
@@ -221,8 +217,3 @@ Python으로 **preprocess image for OCR**—자동 회전, 이진화, 노이즈 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

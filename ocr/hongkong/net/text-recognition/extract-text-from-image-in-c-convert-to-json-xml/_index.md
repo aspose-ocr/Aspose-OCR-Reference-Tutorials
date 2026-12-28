@@ -23,10 +23,6 @@ title: 在 C# 中從圖片提取文字 – 轉換為 JSON 與 XML
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖片中提取文字（C#） – 轉換為 JSON 與 XML
 
 是否曾在 .NET 專案中需要 **從圖片中提取文字**，卻卡在「到底要怎樣取得資料？」這一步？你並不孤單。在許多實務應用中——例如發票處理、收據掃描或證件驗證——從圖片中抽取原始字元是第一個且關鍵的步驟。  
@@ -293,8 +289,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 請留意，較廣泛的語言集合可能會
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

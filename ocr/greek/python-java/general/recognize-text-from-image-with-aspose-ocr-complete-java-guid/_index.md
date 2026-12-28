@@ -25,10 +25,6 @@ title: Αναγνώριση κειμένου από εικόνα με το Aspos
 url: /el/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αξιόπιστα αποτελέσματα; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν για πρώτη φορά να εξάγουν δεδομένα από σαρωμένα PDF, αποδείξεις ή εργαστηριακές αναφορές. Τα καλά νέα είναι ότι το Aspose OCR for Java κάνει όλη τη διαδικασία παιχνιδάκι, και μπορείτε ακόμη και να **μετατρέψετε εικόνα σε κείμενο** με μερικές μόνο γραμμές.
@@ -208,8 +204,3 @@ import java.io.File;
 ![Στιγμιότυπο οθόνης του αποτελέσματος OCR στην κονσόλα – αναγνώριση κειμένου από εικόνα](/images/ocr_console_result.png "παράδειγμα αναγνώρισης κειμένου από εικόνα")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

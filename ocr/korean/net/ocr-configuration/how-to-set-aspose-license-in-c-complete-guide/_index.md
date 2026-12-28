@@ -60,10 +60,6 @@ title: C#에서 Aspose 라이선스를 설정하는 방법 – 단계별 가이�
 url: /ko/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose 라이선스를 설정하는 방법 – 단계별 가이드
 
 실행 파일 옆에 별도의 `.lic` 파일을 남기지 않고 **C#에서 Aspose 라이선스를 설정**하려면, 여기가 바로 맞는 곳입니다. 라이선스를 어셈블리에 포함하면 배포가 깔끔해지고, 라이선스가 실수로 손실되는 것을 방지하며, OCR 엔진이 매번 정식 라이선스 모드로 실행됩니다. 이 튜토리얼에서는 라이선스 파일을 포함하는 방법, 매니페스트 리소스 스트림을 가져오는 방법, 그리고 `OcrEngine`에 라이선스를 적용하는 방법을 순수 C#으로 배웁니다.
@@ -292,9 +288,3 @@ License active: True
 - [Net에서 포함된 리소스 읽기 – Aspose L 설정 완전 가이드](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Aspose OCR 라이선스 적용 방법 단계별 C 가이드](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose OCR 엔진으로 C에서 배치 OCR 수행 방법](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

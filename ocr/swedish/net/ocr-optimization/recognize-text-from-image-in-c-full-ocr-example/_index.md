@@ -50,10 +50,6 @@ title: Känn igen text från bild i C# – Fullständigt OCR‑exempel
 url: /sv/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känn igen text från bild i C# – Fullständigt OCR-exempel
 
 Har du någonsin undrat hur man **recognize text from image** i en C#-applikation utan att dra i håret över suddiga skanningar? Du är inte ensam. Oavsett om du digitaliserar kvitton, extraherar data från formulär, eller bara leker med AI‑drivna bildknep, så beror rena OCR-resultat på korrekt förbehandling — tänk auto deskew image och brusreducering.  
@@ -276,8 +272,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man använder AspOCR: Förbehandla bild OCR-filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extrahera text från bild – OCR-optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

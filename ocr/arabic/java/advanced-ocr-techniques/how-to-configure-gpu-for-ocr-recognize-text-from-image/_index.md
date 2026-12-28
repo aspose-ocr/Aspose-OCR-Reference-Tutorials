@@ -24,10 +24,6 @@ title: كيفية تكوين وحدة معالجة الرسومات (GPU) للت
 url: /ar/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكوين وحدة معالجة الرسومات (GPU) للتعرف الضوئي على الحروف (OCR) – التعرف على النص من الصورة
 
 هل تساءلت يومًا **كيف تُكوّن GPU** لتعمل تقنية OCR بسرعة البرق؟ لست وحدك. يواجه العديد من مطوري Java صعوبة عندما يحاولون استخراج الأداء من خطوط معالجة الصورة إلى النص، خاصةً عندما يرتفع حجم العمل.  
@@ -193,8 +189,3 @@ public class BatchGpuOcr {
 ما الخطوة التالية؟ جرّب تعديل قيم `deviceId` على محطة عمل متعددة الـ GPU، أو اجمع مخرجات OCR مع معالج نموذج لغة لتصحيح الأخطاء. يمكنك أيضًا استكشاف طريقة `OcrEngine.setLanguage` لتحسين الدقة على النصوص غير اللاتينية.
 
 برمجة سعيدة، ولتظل GPU باردة بينما يبقى OCR سريعًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

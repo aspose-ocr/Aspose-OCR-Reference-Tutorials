@@ -50,10 +50,6 @@ url: /vi/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hậu OCR – lấy các lựa chọn ký tự
 
 ## Giới thiệu
@@ -216,15 +212,8 @@ Trong **hướng dẫn Aspose OCR** này, chúng ta đã khám phá cách **lấ
 **Kiểm tra với:** Aspose.OCR 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/net/ocr-optimization/)
 - [Chỉ định ký tự cho phép OCR – Sử dụng Aspose.OCR cho .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

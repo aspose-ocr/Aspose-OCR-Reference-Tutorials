@@ -25,10 +25,6 @@ title: تنفيذ التعرف الضوئي على الأحرف في الصور�
 url: /ar/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة – دليل برمجة كامل
 
 هل احتجت يوماً إلى **perform OCR on image** لكنك لم تكن متأكدًا أي مكتبة تختار أو كيف تحصل على نتائج موثوقة؟ لست وحدك. في هذا الدليل سنستعرض كل ما تحتاجه **extract text from image**، من تحميل الصورة إلى تعديل خيارات اللغة حتى تتمكن من **improve OCR accuracy** في كل خطوة.
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 | **Wrong language** | قد تكون اللغة الافتراضية مضبوطة على شيء غير الإنجليزية | استدعِ `engine.setLanguage("eng")` قبل `recognize()` |
 | **Missing dictionary terms** | الكلمات المتخصصة في المجال تصبح مشوشة | أضفها عبر `setDictionary` كما هو موضح في الخطوة 3 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

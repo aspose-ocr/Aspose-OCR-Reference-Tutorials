@@ -51,10 +51,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Aspose OCR Java – أدلة شاملة وأمثلة
 
 ## مقدمة
@@ -151,10 +147,3 @@ weight: 10
 - [التعرف على نص الصورة باستخدام Aspose Ocr دليل Java كامل OCR](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [استخراج النص من صورة Java باستخدام وضع Detect Areas في Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'de OCR Nasıl Kullanılır – JPG'den Arapça Metin Çıkarma
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-arabic-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – JPG'den Arapça Metin Çıkarma
 
 Hiç **OCR nasıl kullanılır** diye merak ettiniz mi, sabit diskinizde Arapça metin içeren bir resim olduğunda? Tek başınıza değilsiniz. Birçok geliştirici aynı duvara çarpıyor: bir JPEG'leri var, içindeki kelimelere ihtiyaçları var ve sıfırdan bir sinir ağı kodlamak istemiyorlar.  
@@ -185,8 +181,3 @@ Başka dillere meraklıysanız sadece `Language` enum değerini değiştirin. Ta
 ### TL;DR
 
 Artık **OCR nasıl kullanılır** konusunda C# ile **JPG'den Arapça metin çıkarma**, **görüntüden metin tanıma** ve **JPG'yi metne dönüştürme** işlemlerini biliyorsunuz. Yukarıdaki tam, çalıştırılabilir örnek, NuGet paketini kurmaktan son dizeyi yazdırmaya kadar her adımı gösteriyor. Bir örnek görüntü alın, kodu yapıştırın ve sihrin gerçekleşmesini izleyin—harici hizmetlere gerek yok. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

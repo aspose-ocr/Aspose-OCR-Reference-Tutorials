@@ -23,10 +23,6 @@ title: Hur man räta upp bild och kör OCR i C# – Komplett guide
 url: /sv/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här räta upp bild och kör OCR i C# – Komplett guide
 
 Om du någonsin har funderat på **how to deskew image** innan du kör OCR, så är du på rätt plats. I den här handledningen går vi igenom hur du ökar kontrasten, laddar en bild för OCR och slutligen **extract text from scan** med Aspose OCR.  
@@ -211,8 +207,3 @@ Alla dessa bygger på de grundläggande koncept vi täckte: **how to deskew imag
 Vi har just demonstrerat ett komplett, produktionsklart sätt att **how to deskew image** och köra OCR i C#. Genom att kedja ett deskew‑filter, ett brusreduceringssteg, en kontrastökning och en binarisering får du en ren inmatning som låter Aspose OCR på ett pålitligt sätt **extract text from scan**.  
 
 Kör koden, justera filterparametrarna för dina egna dokument, så kommer du snabbt se hur igenkänningsnoggrannheten förbättras. Har du frågor? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

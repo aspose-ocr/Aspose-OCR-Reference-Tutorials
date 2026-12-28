@@ -22,10 +22,6 @@ title: 이미지 기울기 보정 방법 – OCR 전처리를 위한 완전한 C
 url: /ko/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – OCR 전처리를 위한 완전한 C# 가이드
 
 스캐너에서 나온 사진이 비뚤어진 엽서처럼 보인 적이 있나요? 혼자가 아닙니다. 실제 프로젝트에서는 원본 사진이 기울어져 있거나, 잡음이 많거나, 배경이 얼룩져 있어 OCR이 제대로 동작하지 못하는 경우가 많습니다.  
@@ -207,8 +203,3 @@ Thank you for your business!
 다음 과제에 도전해 보세요. 스캔한 PDF 폴더 전체를 이 파이프라인에 넣어 보거나, 다양한 디노이징 설정을 실험해 보면서 신뢰도 점수에 미치는 영향을 확인해 보세요. 파라미터를 조정할수록 속도와 정확도 사이의 트레이드‑오프를 더 잘 이해하게 될 것입니다.
 
 궁금한 점이나 아직도 인식되지 않는 까다로운 이미지가 있나요? 아래 댓글로 알려 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되시고, OCR 결과가 언제나 깨끗하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

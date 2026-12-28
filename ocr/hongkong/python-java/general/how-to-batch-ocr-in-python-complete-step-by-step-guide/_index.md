@@ -41,10 +41,6 @@ title: 如何在 Python 中批次執行 OCR – 完整逐步指南
 url: /zh-hant/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中批次 OCR – 完整步驟指南
 
 有沒有想過 **how to batch OCR** 一堆掃描頁面卻不想寫會阻塞 UI 的迴圈？你並不是唯一有這個疑問的人。一次處理數十個 PNG 檔案，若每張圖片解碼需要一兩秒，感覺就像在看油漆乾一樣慢。
@@ -295,8 +291,3 @@ if __name__ == "__main__":
 - [從圖片中抽取文字 – Aspose OCR 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 OCR 操作資料夾抽取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [在 Aspose.OCR for .NET 中以 List 批次 OCR 圖片](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

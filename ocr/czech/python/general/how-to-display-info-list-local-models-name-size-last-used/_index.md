@@ -25,10 +25,6 @@ title: Jak zobrazit informace – seznam lokálních modelů, název, velikost, 
 url: /cs/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zobrazit informace – Seznam lokálních modelů, název, velikost, naposledy použito
 
 Už jste se někdy zamýšleli **jak zobrazit informace** z vaší instalace AsposeAI, aniž byste museli prohledávat logy nebo UI? Nejste v tom sami. V mnoha datových pipelinech je první věc, kterou potřebujete, rychlý přehled o tom, které modely jsou na vašem stroji, jak se jmenují, jak velké jsou a kdy jste s nimi naposledy pracovali.
@@ -181,8 +177,3 @@ Dále můžete:
 Pamatujte, že jasná viditelnost vašeho inventáře modelů šetří čas, snižuje nevyužité úložiště a udržuje vaše AI služby v chodu hladce. Vyzkoušejte skript, upravte formátování podle svých představ a nechte ho stát se nedílnou součástí vaší toolboxu.
 
 Šťastné programování a ať jsou vaše modely vždy čerstvé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

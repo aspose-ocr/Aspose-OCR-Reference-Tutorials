@@ -24,10 +24,6 @@ title: Hoe de beschikbaarheid van een OCR‑model in C# te controleren – Staps
 url: /nl/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-modelbeschikbaarheid te controleren in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe OCR te controleren** modelbeschikbaarheid voordat je een scan uitvoert? Misschien bouw je een meertalige app en wil je niet dat de gebruiker moet wachten op een enorme download tijdens runtime. Het goede nieuws is dat Aspose.OCR het een fluitje van een cent maakt om de lokale cache te inspecteren en, indien nodig, automatisch een download te starten.  
@@ -205,8 +201,3 @@ Voel je vrij om met andere talen te experimenteren — vervang gewoon `Language.
 ---
 
 *Veel plezier met coderen! Als iets onduidelijk is, laat dan een reactie achter en we lossen het samen op.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

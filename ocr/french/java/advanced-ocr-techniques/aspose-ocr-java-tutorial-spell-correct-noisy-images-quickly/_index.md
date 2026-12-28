@@ -32,10 +32,6 @@ title: Tutoriel Aspose OCR Java – Corriger l’orthographe des images bruitée
 url: /fr/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Corriger rapidement les images bruyantes
 
 Vous vous êtes déjà demandé comment transformer un scan flou et plein de taches en texte net et lisible en utilisant Java ? Vous n'êtes pas seul. Dans ce **aspose ocr java tutorial**, nous parcourrons les étapes exactes pour charger votre licence, activer la correction orthographique et extraire des chaînes propres d'une image bruyante.  
@@ -200,7 +196,6 @@ Testez le code, expérimentez avec différentes images, et laissez le moteur de 
 
 ![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -208,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extraire du texte d'images – Bases de l'OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
 - [Extraire du texte d'une image Java avec le mode Détection des zones d'Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

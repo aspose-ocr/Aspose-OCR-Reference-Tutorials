@@ -22,10 +22,6 @@ title: معالجة مسبقة لصورة OCR في C# – دليل كامل لا
 url: /ar/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة مسبقة لصورة OCR – استخراج نص نظيف مع تعزيز التباين في C#
 
 هل احتجت يوماً إلى **preprocess image OCR** لأن الصورة المصدر مائلة أو مليئة بالضوضاء أو صعبة القراءة ببساطة؟ لست وحدك. في العديد من المشاريع الواقعية—مثل مسح الإيصالات، رقمنة المستندات القديمة، أو تغذية البيانات في خط أنابيب تعلم الآلة—نادراً ما تكون الصورة الخام مثالية تماماً.  
@@ -212,8 +208,3 @@ class Program
 
 صورة توضح خط أنابيب المعالجة المسبقة  
 ![صورة توضح خط أنابيب المعالجة المسبقة](https://example.com/ocr-workflow.png "خط أنابيب المعالجة المسبقة لـ OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

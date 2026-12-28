@@ -23,10 +23,6 @@ title: c# OCR ट्यूटोरियल – PNG छवियों से �
 url: /hi/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – PNG इमेज से उर्दू टेक्स्ट निकालें
 
 क्या आपको कभी ऐसा **c# ocr tutorial** चाहिए था जो वास्तव में PNG फ़ाइल से उर्दू टेक्स्ट निकाल सके? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस प्रोसेसिंग, डॉक्यूमेंट आर्काइविंग, या यहाँ तक कि एक तेज़ ट्रांसलेशन टूल—में आप उस मोड़ पर पहुँचेंगे जहाँ आपको टेक्स्ट इमेज डेटा को पहचानना पड़ेगा, और भाषा का महत्व है।  
@@ -227,8 +223,3 @@ class Program
 अब आप **recognize text image** को मल्टी‑पेज PDF (पहले प्रत्येक पेज को PNG में बदलें) पर आज़मा सकते हैं या एक ट्रांसलेशन API को इंटीग्रेट करके उर्दू को स्वचालित रूप से अंग्रेज़ी में बदल सकते हैं। इस कोर वर्कफ़्लो में महारत हासिल करने के बाद संभावनाएँ अनंत हैं।
 
 Happy coding, and may your OCR results be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

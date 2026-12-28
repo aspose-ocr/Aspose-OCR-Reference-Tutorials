@@ -24,10 +24,6 @@ title: Cách sử dụng OCR trong C# – Nhận dạng văn bản từ hình �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Nhận dạng Văn bản từ Hình ảnh Nhanh chóng
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** trong một dự án .NET để lấy văn bản ra khỏi một bức ảnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần *nhận dạng văn bản từ hình ảnh* các tệp, đặc biệt là JPEG, và cuối cùng lại tìm kiếm một đoạn mã “ma thuật” hoạt động ngay.
@@ -270,8 +266,3 @@ Từ đây, bạn có thể:
 Vì vậy, hãy thử mã, thử nghiệm với các chất lượng hình ảnh khác nhau, và để engine thực hiện công việc nặng. Nếu gặp khó khăn, cộng đồng (và tài liệu của Aspose) chỉ cách bạn một cú tìm kiếm. Chúc lập trình vui vẻ!
 
 ![ví dụ màn hình cách sử dụng OCR](placeholder-image.png "cách sử dụng OCR trong C# ví dụ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

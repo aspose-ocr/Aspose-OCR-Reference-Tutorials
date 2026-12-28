@@ -21,10 +21,6 @@ title: 如何在 C# 中對圖像進行光學字符辨識 – 完整的 GPU 支�
 url: /zh-hant/net/ocr-configuration/how-to-ocr-image-in-c-complete-guide-with-gpu-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中進行影像 OCR – 完整指南（支援 GPU）
 
 你是否曾好奇 **how to OCR image** 檔案如何直接從 .NET 應用程式中讀取？你並非唯一有此需求的開發者——開發者經常需要從 PDF、TIFF 與相片中擷取文字，尤其是處理大量掃描文件時。好消息是？使用 Aspose.OCR，你只需幾行程式碼即可 **extract image text**，甚至可以 **enable GPU** 加速以提升處理速度。
@@ -190,8 +186,3 @@ converted from image to editable characters.
 試著在幾張自己的掃描檔上執行——嘗試不同的影像格式、切換 GPU 旗標，觀察效能變化。當你準備好時，可探索語言字典或邊界框提取等進階功能，讓你的解決方案更聰明。
 
 祝程式開發順利，願你的 OCR 流程快速、精確且無煩惱！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Text aus Bildern in Python extrahieren – Vollständiger Batch‑OCR‑L
 url: /de/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bildern in Python extrahieren – Vollständiger Batch‑OCR‑Leitfaden
 
 Haben Sie schon einmal **Text aus Bildern extrahieren** müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – Entwickler stehen ständig vor der Herausforderung, gescannte PDFs, fotografierte Quittungen oder Screenshots in durchsuchbaren Text zu verwandeln. In diesem Tutorial gehen wir Schritt für Schritt durch ein komplettes, sofort ausführbares Beispiel, das zeigt, wie man **gescannte Bilder in Text umwandelt**, Text aus Fotos erkennt und sogar **list image files python**‑artig auflistet. Am Ende haben Sie ein wiederverwendbares Skript, das einen ganzen Ordner in einem Durchgang verarbeitet.
@@ -276,17 +272,10 @@ Bereit für die nächste Herausforderung? Versuchen Sie, einen PDF‑zu‑Bild�
 
 Viel Spaß beim Coden und möge Ihr Text stets lesbar sein!
 
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

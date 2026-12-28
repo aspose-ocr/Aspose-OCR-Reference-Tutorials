@@ -24,10 +24,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#-ban – Teljes útmutató a képek 
 url: /hu/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t C#-ban – Teljes útmutató képekből történő szövegkinyeréshez
 
 Gondolkodtál már azon, hogy **hogyan végezzünk kötegelt OCR-t** egy tucat beolvasott oldalon anélkül, hogy minden fájlhoz külön hívást írnál? Nem vagy egyedül. Sok projektben – számlázási automatizálás, archiválási digitalizáció vagy egyszerűen képernyőképekből történő adatkinyerés – a fejlesztőknek megbízható módra van szükségük, hogy **képekből szöveget nyerjenek ki** tömegesen.  
@@ -244,8 +240,3 @@ Mindezek a forgatókönyvek ugyanazt az alapmintát használják, amit most bemu
 Most már feltárult a **kötegelt OCR** C#-ban az Aspose.OCR használatával. Az útmutató megmutatta, hogyan **nyerjünk ki szöveget képekből**, különösen **ismerjünk fel szöveget PNG** fájlokból, és hogyan hangoljuk a **kötegelt OCR feldolgozást** a sebesség és megbízhatóság érdekében. A teljes kóddal, a beállítások magyarázatával és néhány gyakorlati tippel készen állsz, hogy beépítsd saját projektjeidbe – legyen szó nyugták digitalizálásáról, régi kézikönyvek archiválásáról vagy kereshető képgyűjtemény építéséről.
 
 Próbáld ki, finomhangold a párhuzamosságot, cseréld le a nyelvet, és nézd, ahogy a szövegkinyerő csővezeték életre kel. Ha akadályokba ütközöl vagy ötleteid vannak a további optimalizálásra, nyugodtan hagyj megjegyzést alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

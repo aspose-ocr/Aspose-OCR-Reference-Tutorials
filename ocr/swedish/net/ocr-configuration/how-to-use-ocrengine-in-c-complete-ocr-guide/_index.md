@@ -50,10 +50,6 @@ title: Hur man använder OcrEngine i C# – Komplett OCR-guide
 url: /sv/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OcrEngine i C# – Komplett OCR-guide
 
 Har du någonsin undrat **hur man använder OcrEngine** när du behöver extrahera text från en skannad PDF eller en fler‑sidig TIFF? Du är inte ensam—utvecklare stöter ständigt på hinder när de försöker automatisera dokumentdigitalisering. Den goda nyheten är att med bara några rader C# kan du starta en OCR‑motor, rikta den mot en fil och få tillbaka texten för varje sida på ett ögonblick.
@@ -316,8 +312,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hur man extraherar OCR – OCR‑konfiguration](/ocr/english/net/ocr-configuration/)
 - [Hur man utför OCR på arkivbilder med Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

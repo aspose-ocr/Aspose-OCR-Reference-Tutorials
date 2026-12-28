@@ -56,10 +56,6 @@ title: Converter PDF para Texto com OCR em Python – Guia Completo
 url: /pt/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter PDF para Texto com Python OCR – Guia Completo
 
 Já se perguntou como **converter PDF para texto** sem esforço? Talvez você tenha uma pilha de contratos, notas fiscais ou artigos escaneados e precise da versão em texto puro para indexação ou análise. A boa notícia é que algumas linhas de Python podem fazer o trabalho pesado por você.
@@ -267,17 +263,10 @@ if __name__ == "__main__":
 
 Ao dominar esses padrões, você será capaz de
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Reconhecer Texto em PDF – Operações de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [Como fazer OCR em PDF no .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Como Extrair Texto de Arquivos ZIP Usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

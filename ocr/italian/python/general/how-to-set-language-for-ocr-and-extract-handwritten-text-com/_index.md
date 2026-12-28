@@ -24,10 +24,6 @@ title: Come impostare la lingua per l'OCR ed estrarre testo scritto a mano – G
 url: /it/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la lingua per l'OCR e estrarre testo scritto a mano – Guida completa
 
 Ti sei mai chiesto **come impostare la lingua** sul tuo motore OCR affinché comprenda davvero i caratteri di cui hai bisogno? Forse hai una foto di una lista della spesa, di un appunto di una riunione o di un diagramma dall’aspetto scarabocchiato e non riesci a estrarre il testo. La buona notizia? Non serve un dottorato in visione artificiale—basta qualche riga di Python e i flag giusti.
@@ -220,8 +216,3 @@ Abbiamo coperto **come impostare la lingua** su un motore OCR, attivato il flag 
 Ora prova a sperimentare con diversi pacchetti linguistici, a elaborare in batch una cartella di immagini o a integrare questa logica in un servizio web che restituisce risultati in JSON. I fondamenti rimangono gli stessi, e la flessibilità della libreria `ocr` ti permette di adattarti a quasi ogni caso d’uso.
 
 Hai domande su casi limite, prestazioni o sull’estensione dello script ad altre lingue? Lascia un commento o contattami su GitHub – buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Come fare OCR di una tabella in Java – Guida completa passo passo
 url: /it/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come fare OCR su una tabella in Java – Guida completa passo‑passo
 
 Ti sei mai chiesto **come fare OCR su una tabella** da un documento scansionato senza caricare l'intera pagina in memoria? Non sei il solo. In molti progetti reali—pensa all'elaborazione di fatture o alla migrazione di dati da PDF legacy—solo la regione tabellare è importante, e il resto è solo rumore.  
@@ -230,7 +226,6 @@ Buon coding, e sentiti libero di lasciare domande o storie di successo nei comme
 
 ![esempio di come fare OCR su una tabella](ocr-table-diagram.png "esempio di come fare OCR su una tabella")
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -238,8 +233,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come riconoscere i rettangoli di pagina per il riconoscimento del testo OCR in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Estrarre testo da immagine Java con Aspose.OCR modalità rileva aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Riconoscere immagine di testo con Aspose OCR – Tutorial completo OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Carica immagine per OCR in Java – Guida passo passo
 url: /it/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricare un'Immagine per OCR in Java – Guida Completa di Programmazione
 
 Ti è mai capitato di dover **caricare un'immagine per OCR** ma non sapevi quali chiamate effettuare? Non sei solo: la maggior parte degli sviluppatori si blocca quando arriva la prima immagine e il motore OCR sembra confuso. La buona notizia è che la soluzione è piuttosto semplice una volta conosciuti i passaggi giusti.
@@ -203,8 +199,3 @@ Ora disponi di un esempio completo e funzionante che dimostra come **caricare un
 Il prossimo passo è sperimentare con formati immagine diversi (TIFF, BMP) o aggiungere una fase di pre‑processing con OpenCV per migliorare l'accuratezza su scansioni rumorose. E se ti interessa gestire più pagine, estendi il ciclo in `RoiOcrExample` per iterare sugli indici di pagina.
 
 Buon coding, e che i tuoi risultati OCR siano sempre cristallini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

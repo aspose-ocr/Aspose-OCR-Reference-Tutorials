@@ -24,10 +24,6 @@ title: Aktivera GPU-acceleration för OCR i C# – Extrahera text från kvitton
 url: /sv/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera GPU-acceleration för OCR i C# – Extrahera text från kvitton
 
 Har du någonsin undrat hur man **aktivera GPU-acceleration** när man kör OCR på en kvittobild? Du är inte ensam. Många utvecklare stöter på problem när deras CPU‑bundna OCR-pipelines går trögt, särskilt med högupplösta skanningar.  
@@ -226,8 +222,3 @@ Vi har gått igenom en komplett C#‑konsolapp som **aktiverar GPU-acceleration*
 Prova det med dina egna kvitton, justera språkinställningarna, och se prestandan skjuta i höjden. Om du stöter på problem, lämna gärna en kommentar—lycklig kodning! 
 
 ![Diagram för att aktivera GPU-acceleration](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

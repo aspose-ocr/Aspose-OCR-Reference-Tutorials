@@ -24,10 +24,6 @@ title: Cara Mendeteksi Bahasa dengan OCR untuk Teks Campuran
 url: /id/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendeteksi Bahasa dengan OCR untuk Teks Campuran
 
 Cara mendeteksi bahasa dalam gambar menggunakan Aspose OCR adalah tantangan umum ketika menangani dokumen multibahasa. Pernahkah Anda bertanya‑tanya **bagaimana mengekstrak teks dari gambar** yang berisi bahasa Inggris dan Prancis pada halaman yang sama? Dalam tutorial ini kami akan membimbing Anda melalui contoh lengkap yang dapat dijalankan, yang menunjukkan secara tepat cara menggunakan OCR untuk mengidentifikasi bahasa, mengambil teks, dan menangani skenario bahasa campuran tanpa kesulitan.
@@ -140,8 +136,3 @@ Anda kini tahu **cara mendeteksi bahasa** dalam gambar bahasa campuran menggunak
 - Selami kasus **OCR bahasa campuran** yang lebih kompleks, seperti dokumen yang beralih antara tiga bahasa atau lebih.
 
 Silakan ubah kode, uji pada gambar Anda sendiri, dan biarkan mesin melakukan pekerjaan berat. Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

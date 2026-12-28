@@ -63,10 +63,6 @@ title: Handgeschriebene Notiz in Text umwandeln mit Python‑OCR‑Engine
 url: /de/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handgeschriebene Notiz in Text konvertieren mit Python OCR Engine
 
 Haben Sie sich jemals gefragt, wie man **handgeschriebene Notiz in Text** umwandelt, ohne stundenlang zu tippen? Sie sind nicht allein — Studenten, Forschende und Büroangestellte stellen dieselbe Frage. Die gute Nachricht? Ein paar Zeilen Python‑Code, kombiniert mit einer soliden OCR‑Engine, übernehmen die schwere Arbeit für Sie.
@@ -259,8 +255,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Bild in Text umwandeln – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

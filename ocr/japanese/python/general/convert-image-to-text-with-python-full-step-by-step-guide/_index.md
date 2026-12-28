@@ -23,10 +23,6 @@ title: Pythonで画像をテキストに変換する – 完全ステップバ�
 url: /ja/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストへ変換 – 完全 Python チュートリアル
 
 画像を **テキストに変換** したいのに、結果が乱雑になることはありませんか？ あなたは一人ではありません。多くの開発者が、OCR の出力に誤字や余計な記号、誤った改行が混ざって壁にぶつかります。 良いニュースは、数行の Python と Aspose OCR さえあれば、任意の画像から **直接テキストを取得** し、さらに自動でクリーンアップできるということです。
@@ -264,8 +260,3 @@ spell_checker.free_resources()
 * ベクトルデータベースに保存し、セマンティック検索を実装  
 
 ぜひ試してみて、モデルパラメータをいじりながら OCR‑to‑text パイプラインをデータ取り込みツールキットの定番にしてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

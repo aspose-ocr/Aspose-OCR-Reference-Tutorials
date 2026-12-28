@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖片辨識文字 – 完整 C# 指南
 url: /zh-hant/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖片辨識文字 – 完整 C# Aspose OCR 教學
 
 有沒有曾經需要從圖片辨識文字，但又不知道哪個函式庫能真正*do*完成繁重的工作？你並不孤單。在許多實務應用中——例如發票掃描器、收據讀取器或多語言標誌翻譯工具——從 JPEG 或 PNG 中提取字元的能力是絕對必要的。
@@ -215,8 +211,3 @@ Console.WriteLine("Annotated image saved as hindi_sample_annotated.png");
 > **下一步** – 嘗試將 `OcrLanguage.Hindi` 換成 `OcrLanguage.Multilingual` 以處理混合文字文件，或將此方法整合到 ASP.NET Core API，讓使用者即時上傳圖片。你也可以探索 `OcrResult` 的中繼資料，以建立可搜尋的 PDF，或將文字送入翻譯服務。
 
 如果遇到任何問題，歡迎在下方留言或查看 Aspose OCR 論壇。祝開發愉快，願你的影像永遠清晰！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: 使用 Aspose.OCR 对 PDF 进行 OCR – 完整 C# 指南
 url: /zh/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR 对 PDF 执行 OCR – 完整 C# 指南
 
 是否曾经想过 **如何对 PDF 执行 OCR**，却不想与数十个命令行工具斗争？你并不孤单。无论是数字化发票、归档旧报告，还是仅仅需要一个可搜索的扫描合同版本，将静态 PDF 转换为可搜索的内容都是改变游戏规则的关键。
@@ -288,7 +284,6 @@ class PdfOcrDemo
 
 我们已经向你展示了 **如何使用 Aspose.OCR 对 PDF 执行 OCR**，将扫描的 PDF 转换为完整可搜索的 PDF，并且还介绍了将普通图像转换为可搜索 PDF 的方法。代码
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -296,8 +291,3 @@ class PdfOcrDemo
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

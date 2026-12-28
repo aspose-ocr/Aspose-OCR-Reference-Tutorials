@@ -56,10 +56,6 @@ title: GGUF मॉडल को पायथन में लोड करें
 url: /hi/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load GGUF Model Python – Configure Hugging Face Model
 
 क्या आपने कभी सोचा है कि **load GGUF model python** को अजीब CLI टूल्स के बिना कैसे लोड किया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में सबसे बड़ी बाधा यह है कि क्वांटाइज़्ड GGUF फ़ाइल को स्थानीय मशीन पर कुशलता से चलाया जाए, खासकर जब आपको लंबे प्रॉम्प्ट्स के लिए बड़ा कॉन्टेक्स्ट विंडो चाहिए।  
@@ -218,8 +214,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

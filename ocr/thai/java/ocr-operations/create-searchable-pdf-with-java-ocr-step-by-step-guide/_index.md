@@ -22,10 +22,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Java OC
 url: /th/java/ocr-operations/create-searchable-pdf-with-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ด้วย Java OCR – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้อง **สร้าง PDF ที่ค้นหาได้** จากกองภาพสแกนจำนวนมากแต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องแปลงเอกสารกระดาษเป็นดิจิทัล ข่าวดีคือด้วยเพียงไม่กี่บรรทัดของ Java และ Aspose OCR คุณก็สามารถ **แปลง PDF สแกน** ให้เป็นเอกสารที่ค้นหาได้เต็มรูปแบบภายในไม่กี่นาที
@@ -215,8 +211,3 @@ System.out.println("Text layer present? " + hasText);
 
 * **การประมวลผลเป็นแบตช์** – วนลูปผ่านไดเรกทอรีของ PDF, ใช้ `PdfOcrConverter` ตัวเดียวเพื่อหลีกเลี่ยงค่าเริ่มต้นซ้ำหลายครั้ง  
 * **การตั้งค่า OCR แบบกำหนดเอง** – ปรับ DPI, เปิดการลดนอยส์, หรือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

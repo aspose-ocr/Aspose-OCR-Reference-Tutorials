@@ -43,10 +43,6 @@ title: 'OCR Python Nasıl Kullanılır: Görüntüyü Yükle ve Bölge Metnini �
 url: /tr/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Python Kullanımı: Görüntüyü Yükleme ve Bölge Metnini Çıkarma
 
 **Python’da OCR kullanımı** düşündüğünüzden daha basittir. Taralı bir faturaya bakıp, tüm sayfayı ayrıştırmadan sadece fatura numarasını nasıl alacağınızı merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, optik karakter tanıma ile ilk kez uğraşırken bu sorunu yaşar. Bu rehberde bir görüntüyü OCR için nasıl yükleyeceğimizi, bir dikdörtgen tanımlamayı, o bölgede metni tanımayı ve sonunda bölge metnini çıkarmayı adım adım göstereceğiz. Sonunda ihtiyacınız olan herhangi bir metin parçasını izole eden, çalıştırmaya hazır bir betiğiniz olacak.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Görüntüden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR’da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR Kullanımı: .NET için Görüntü OCR Filtrelerini Ön‑İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

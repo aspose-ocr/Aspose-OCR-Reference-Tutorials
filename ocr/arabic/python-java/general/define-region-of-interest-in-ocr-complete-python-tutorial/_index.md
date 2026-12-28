@@ -30,10 +30,6 @@ title: تحديد منطقة الاهتمام في التعرف الضوئي ع�
 url: /ar/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعريف منطقة الاهتمام في OCR – دليل بايثون كامل
 
 هل تساءلت يومًا كيف **تعرف منطقة الاهتمام في OCR** بحيث تقرأ فقط الجزء من الصورة الذي تحتاجه فعلاً؟ في هذا الدليل سنرشدك إلى ذلك بالضبط، بالإضافة إلى إظهار كيفية **تحميل الصورة لـ OCR** واستخراج النص الإسباني من بطاقة هوية في بضع أسطر من بايثون.  
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

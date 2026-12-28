@@ -19,10 +19,6 @@ title: Extraer texto de una imagen en C# – Guía completa
 url: /es/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen en C# – Guía completa
 
 ¿Necesitas **extraer texto de una imagen** de forma rápida y fiable? Con Aspose OCR puedes hacerlo en unas pocas líneas de C#.  
@@ -289,8 +285,3 @@ public class ConsoleLogger : ILogger
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

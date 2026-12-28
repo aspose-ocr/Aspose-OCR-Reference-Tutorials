@@ -26,10 +26,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας με τ
 url: /el/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση μιας εικόνας με Aspose OCR – Πλήρης Οδηγός C#
 
 Η διόρθωση κλίσης μιας εικόνας είναι ένα συχνό εμπόδιο όταν προσπαθείτε να εξάγετε κείμενο από μια κεκλιμένη φωτογραφία. Αν έχετε ποτέ δυσκολευτεί να **προεπεξεργαστείτε εικόνα για OCR**, θα εκτιμήσετε ένα καθαρό, ευθυγραμμισμένο αρχείο που επίσης **μειώνει το θόρυβο** πριν **αναγνωρίσετε κείμενο από εικόνα**.  
@@ -220,8 +216,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 Καλύψαμε **πώς να διορθώσετε την κλίση της εικόνας** χρησιμοποιώντας Aspose OCR, περάσαμε από **προεπεξεργασία εικόνας για OCR** με μείωση θορύβου, και παρουσιάσαμε έναν καθαρό τρόπο για **αναγνώριση κειμένου από εικόνα** σε C#. Συνδυάζοντας τα `AdaptiveDeskewFilter`, `NoiseReductionFilter` και ένα προαιρετικό `ColorChannelFilter`, αποκτάτε μια ισχυρή αλυσίδα που λειτουργεί στις περισσότερες πραγματικές φωτογραφίες.
 
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε το φίλτρο κόκκινου καναλιού με
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

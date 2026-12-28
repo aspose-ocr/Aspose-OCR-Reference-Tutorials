@@ -59,10 +59,6 @@ title: 'OCR चीनी सरल: C# में Aspose के साथ ऑफ�
 url: /hi/net/text-recognition/ocr-chinese-simplified-offline-ocr-with-aspose-in-c-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr chinese simplified: Aspose के साथ C# में ऑफ़लाइन OCR – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए TIFF फ़ाइल से **ocr chinese simplified** टेक्स्ट निकालने की ज़रूरत पड़ी लेकिन इंटरनेट कनेक्शन पर निर्भर नहीं होना चाहते थे? आप अकेले नहीं हैं। कई एंटरप्राइज़ परिदृश्यों में नेटवर्क या तो धीमा किया जाता है या पूरी तरह ब्लॉक हो जाता है, इसलिए एक ऑफ़लाइन OCR इंजन अनिवार्य बन जाता है।  
@@ -279,8 +275,3 @@ OCR, भाषा पैक्स, या परफ़ॉर्मेंस ट�
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

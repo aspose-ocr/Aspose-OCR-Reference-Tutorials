@@ -24,10 +24,6 @@ title: كيفية تصحيح انحراف الصورة – دليل C# الكا�
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة – دليل C# كامل لمعالجة ما قبل OCR
 
 هل تساءلت يومًا **كيف تصحح إمالة الصورة** التي خرجت من الماسح الضوئي وكأنها بطاقة بريدية مائلة؟ لست وحدك. في العديد من المشاريع الواقعية تكون الصور المصدر مائلة، أو مشوشة، أو تعاني من خلفية غير متجانسة، وهذا يجعل OCR يواجه صعوبات.  
@@ -209,8 +205,3 @@ Thank you for your business!
 هل أنت مستعد للتحدي التالي؟ جرّب تمرير مجلد من ملفات PDF الممسوحة عبر هذه السلسلة، أو جرب إعدادات إزالة الضوضاء المختلفة لترى كيف تؤثر على درجات الثقة. كلما لعبت بالإعدادات، كلما فهمت أفضل التوازن بين السرعة والدقة.
 
 لديك أسئلة أو صورة صعبة لا تزال ترفض التعاون؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

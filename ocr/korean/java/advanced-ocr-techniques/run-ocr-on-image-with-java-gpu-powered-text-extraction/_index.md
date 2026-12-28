@@ -23,10 +23,6 @@ title: Java로 이미지 OCR 실행 – GPU 기반 텍스트 추출
 url: /ko/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 이미지 OCR 실행 – GPU 가속 텍스트 추출
 
 이미지 파일에 **OCR을 실행**해야 하는데 Java에서 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—많은 개발자들이 스캔한 영수증이나 PNG 스크린샷에서 텍스트를 추출하려고 할 때 같은 장벽에 부딪히곤 합니다.  
@@ -204,8 +200,3 @@ TOTAL           $8.30
 행복한 코딩 되시고, 영수증이 언제나 읽히길 바랍니다!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ tags:
 title: Tutorial Aspose OCR – mengekstrak teks dari gambar dengan akurat
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Aspose OCR – mengekstrak teks dari gambar secara akurat
 
 Jika Anda ingin mengekstrak teks dari gambar atau dokumen yang dipindai dengan cepat dan akurat, **Aspose OCR tutorial** adalah panduan Anda. Dalam panduan ini Anda akan melihat bagaimana Aspose.OCR memberdayakan pengembang .NET dan Java untuk mengubah gambar menjadi teks yang dapat dicari dan dapat diedit—baik Anda sedang membangun sistem manajemen dokumen, alat otomatisasi entri data, atau aplikasi pemindaian seluler. Anda akan menemukan mengapa perpustakaan ini menonjol, menjelajahi sumber daya paling berguna, dan mendapatkan tips praktis untuk mencapai hasil terbaik segera.
@@ -116,27 +112,25 @@ Aspose.OCR mendukung **30+ bahasa**, termasuk skrip kompleks seperti Arab dan Hi
 - Paket percobaan atau berlisensi Aspose.OCR yang diunduh dari situs web Aspose.  
 
 ## Tutorial Aspose.OCR untuk .NET
-{{% alert color="primary" %}}
-Buka potensi penuh pengenalan gambar OCR dengan Aspose.OCR untuk .NET. Dari perhitungan sudut kemiringan yang tepat hingga pengenalan teks dan optimisasi, tutorial komprehensif kami memberikan panduan langkah demi langkah. Tingkatkan akurasi dan efisiensi proyek Anda dengan mudah, memastikan integrasi mulus kemampuan OCR mutakhir. Selami dunia Aspose.OCR untuk .NET dan revolusionerkan perjalanan ekstraksi teks Anda.
-{{% /alert %}}
+> [!NOTE]
+> Buka potensi penuh pengenalan gambar OCR dengan Aspose.OCR untuk .NET. Dari perhitungan sudut kemiringan yang tepat hingga pengenalan teks dan optimisasi, tutorial komprehensif kami memberikan panduan langkah demi langkah. Tingkatkan akurasi dan efisiensi proyek Anda dengan mudah, memastikan integrasi mulus kemampuan OCR mutakhir. Selami dunia Aspose.OCR untuk .NET dan revolusionerkan perjalanan ekstraksi teks Anda.
 
 Berikut adalah tautan ke beberapa sumber daya yang berguna:
-- [Perhitungan Sudut Kemiringan]({{< relref "net/skew-angle-calculation" >}})
-- [Pengenalan Gambar dan Diagram]({{< relref "net/image-and-drawing-recognition" >}})
-- [Pengenalan Teks]({{< relref "net/text-recognition" >}})
-- [Konfigurasi OCR]({{< relref "net/ocr-configuration" >}})
-- [Optimisasi OCR]({{< relref "net/ocr-optimization" >}})
-- [Pengaturan OCR]({{< relref "net/ocr-settings" >}})
+- [Perhitungan Sudut Kemiringan](net/skew-angle-calculation/)
+- [Pengenalan Gambar dan Diagram](net/image-and-drawing-recognition/)
+- [Pengenalan Teks](net/text-recognition/)
+- [Konfigurasi OCR](net/ocr-configuration/)
+- [Optimisasi OCR](net/ocr-optimization/)
+- [Pengaturan OCR](net/ocr-settings/)
 
 ## Tutorial Aspose.OCR untuk Java
-{{% alert color="primary" %}}
-Manfaatkan kekuatan ekstraksi teks dalam aplikasi Java dengan Aspose.OCR! Halaman tutorial Java kami adalah gerbang Anda untuk menguasai kemampuan OCR dengan mudah. Selami panduan komprehensif yang mencakup pengenalan teks, konfigurasi, dan optimisasi. Tingkatkan proyek Java Anda dengan membuka presisi dan efisiensi Aspose.OCR, memastikan integrasi mulus dan hasil yang akurat. Jelajahi tutorial hari ini dan berdayakan aplikasi Java Anda dengan teknologi OCR mutakhir.
-{{% /alert %}}
+> [!NOTE]
+> Manfaatkan kekuatan ekstraksi teks dalam aplikasi Java dengan Aspose.OCR! Halaman tutorial Java kami adalah gerbang Anda untuk menguasai kemampuan OCR dengan mudah. Selami panduan komprehensif yang mencakup pengenalan teks, konfigurasi, dan optimisasi. Tingkatkan proyek Java Anda dengan membuka presisi dan efisiensi Aspose.OCR, memastikan integrasi mulus dan hasil yang akurat. Jelajahi tutorial hari ini dan berdayakan aplikasi Java Anda dengan teknologi OCR mutakhir.
 
 Berikut adalah tautan ke beberapa sumber daya yang berguna:
-- [Dasar-dasar OCR]({{< relref "java/ocr-basics" >}})
-- [Operasi OCR]({{< relref "java/ocr-operations" >}})
-- [Teknik OCR Lanjutan]({{< relref "java/advanced-ocr-techniques" >}})
+- [Dasar-dasar OCR](java/ocr-basics/)
+- [Operasi OCR](java/ocr-operations/)
+- [Teknik OCR Lanjutan](java/advanced-ocr-techniques/)
 
 ## Masalah umum dan solusi
 | Masalah | Penyebab umum | Perbaikan cepat |
@@ -174,10 +168,3 @@ A: Konversi setiap halaman PDF menjadi gambar (mis., menggunakan Aspose.PDF) dan
 **Terakhir Diperbarui:** 2026-12-23  
 **Diuji dengan:** Aspose.OCR rilis terbaru (per 2026)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: GPU-apparaat instellen voor OCR in C# – Complete programmeergids
 url: /nl/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑apparaat instellen voor OCR in C# – Complete programmeergids
 
 Moet u **set GPU device** voor snellere OCR-verwerking? In deze gids laten we u stap voor stap zien hoe u **set GPU device** gebruikt met Aspose OCR, en vervolgens tekst uit een afbeelding van een bon haalt in slechts een paar regels code.  
@@ -220,8 +216,3 @@ Klaar voor de volgende stap? Probeer te experimenteren met:
 Voel u vrij om een reactie achter te laten als u tegen problemen aanloopt, en happy coding!
 
 ![Diagram dat laat zien hoe GPU‑apparaat in te stellen voor OCR‑verwerking](set-gpu-device.png "GPU‑apparaat instellen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

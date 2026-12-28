@@ -34,10 +34,6 @@ schemas:
     answer: Yes, it’s an efficient way to **extract text image java** projects.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Improve OCR Accuracy by Recognizing Page Rectangles in Aspose.OCR
 
 In modern document‑automation pipelines, **recognize page rectangles** is the key technique that lets you tell the OCR engine exactly where to look. By limiting Aspose.OCR to the areas that actually contain text, you boost speed, cut down on noise, and get cleaner results. In this tutorial we’ll walk through every step—setting up the library, licensing, defining rectangles, and finally calling the OCR API—so you can confidently extract text from any image and **improve OCR accuracy**.
@@ -171,13 +167,6 @@ import java.util.ArrayList;
 
 ## Related Tutorials
 
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode]({{< relref "ocr/java/ocr-operations/perform-ocr-detect-areas-mode/_index.md" >}})
-- [Aspose OCR Java Example – Recognizing Lines in Images]({{< relref "ocr/java/advanced-ocr-techniques/recognize-lines/_index.md" >}})
-- [Java Optical Character Recognition: OCR Specific Page]({{< relref "ocr/java/advanced-ocr-techniques/perform-ocr-on-page/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](../../ocr-operations/perform-ocr-detect-areas-mode/)
+- [Aspose OCR Java Example – Recognizing Lines in Images](../recognize-lines/)
+- [Java Optical Character Recognition: OCR Specific Page](../perform-ocr-on-page/)

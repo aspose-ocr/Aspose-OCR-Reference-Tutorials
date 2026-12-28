@@ -54,10 +54,6 @@ title: Tambahkan dependensi Aspose OCR Maven untuk mengekstrak teks gambar di Ja
 url: /id/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan dependensi Aspose OCR Maven untuk mengekstrak teks gambar di Java
 
 Jika Anda perlu **mengekstrak teks gambar di Java** dengan cepat dan andal, menambahkan dependensi Aspose OCR Maven adalah cara paling sederhana untuk memulai. Baik Anda sedang membangun pipeline pemrosesan faktur, arsip yang dapat dicari, atau backend seluler yang membaca formulir tulisan tangan, perpustakaan ini memberi Anda mesin OCR siap pakai dengan pemeriksaan ejaan bawaan, pilihan bahasa, dan dukungan kamus khusus. Dalam tutorial ini Anda akan melihat cara menambahkan dependensi Maven, mengonfigurasi mesin, dan mengambil teks bersih serta terkorrek dari format gambar yang didukung.
@@ -296,11 +292,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [Ekstrak Teks dari Gambar – Dasar-dasar OCR untuk Java](/ocr/java/ocr-basics/)
 - [gambar ke teks java: Konversi Gambar ke Teks dengan Aspose.OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Jalankan OCR pada Gambar dengan Java Panduan Lengkap Aspose OCR](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

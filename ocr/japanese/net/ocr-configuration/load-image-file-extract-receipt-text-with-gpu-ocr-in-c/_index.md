@@ -22,10 +22,6 @@ title: C#で画像ファイルを読み込み、GPU OCRで領収書テキスト�
 url: /ja/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU OCR を使用した C# での画像ファイルの読み込みとレシートテキスト抽出
 
 画像ファイルを **load image file** してレシートから正確なテキストを取得したいと思ったことはありませんか？OCR の段階で行き詰まった方は他にもいます。実際のアプリケーション—経費トラッカー、在庫管理システム、あるいはシンプルなレシートスキャンボット—では、レシート画像をすばやく読み取る能力がゲームチェンジャーになることがあります。  
@@ -227,8 +223,3 @@ gpuEngine.Language = OcrLanguage.French;
 基本をマスターしたので、以下の項目を検討してください：
 
 * **Fine‑tuning OCR accuracy** – `gpuEngine.RecognitionOptions` の `EnableDeskew` や `ContrastEnhancement` などを試してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

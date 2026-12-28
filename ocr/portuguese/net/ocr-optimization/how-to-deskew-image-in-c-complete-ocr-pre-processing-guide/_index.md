@@ -46,10 +46,6 @@ title: Como corrigir a inclinação de imagens em C# – Guia completo de pré�
 url: /pt/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagens em C# – Guia Completo de Pré‑Processamento para OCR
 
 Já se perguntou **como desinclinar imagens** antes de enviá‑las para um motor de OCR? Talvez você tenha tentado reconhecer texto a partir de uma imagem e obtido resultados confusos porque a foto foi tirada em ângulo. Esse é um ponto de dor comum, especialmente ao lidar com recibos escaneados, formulários ou qualquer documento que não esteja perfeitamente plano.
@@ -228,14 +224,8 @@ Sinta‑se à vontade para ajustar a combinação de filtros, brincar com resolu
 
 Bom código, e que seus resultados de OCR sejam cristalinos!
 
-
 ## Tutoriais Relacionados
 
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

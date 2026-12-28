@@ -22,10 +22,6 @@ title: สกัดข้อความจาก PNG – การสอน OCR
 url: /th/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก PNG – การสอน OCR แบบ Batch ด้วย C# อย่างสมบูรณ์
 
 เคยต้อง **ดึงข้อความจากไฟล์ PNG** แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—หลายคนเจออุปสรรคเมื่อลอง OCR กับโฟลเดอร์ของภาพหน้าจอครั้งแรก ข่าวดีคือด้วยเพียงไม่กี่บรรทัดของ C# และ Aspose OCR คุณก็สามารถแปลงภาพเป็นข้อความ อ่านไฟล์ PNG, วนลูปผ่านภาพ, และประมวลผลแบบ batch ได้ในครั้งเดียว  
@@ -272,8 +268,3 @@ class Program
 หากคุณอยากสำรวจขั้นต่อไป, ลอง:
 
 - **แปลงภาพเป็นข้อความ** สำหรับฟอร์แมตอื่น ๆ (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

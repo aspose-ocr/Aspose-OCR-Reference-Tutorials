@@ -46,10 +46,6 @@ title: Rozpoznávejte ručně psaný text v Pythonu – kompletní průvodce OCR
 url: /cs/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat ručně psaný text v Pythonu – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **rozpoznat ručně psaný text** z fotografie vašich poznámek ze schůzky, ale nevedeli, kterou knihovnu použít? Nejste v tom sami. Ve světě digitalizace poznámek může proměna rychlého skicu na prohledávatelný text působit jako kouzlo – dokud neuvidíte kód v akci.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

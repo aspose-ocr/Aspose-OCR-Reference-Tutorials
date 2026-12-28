@@ -45,10 +45,6 @@ title: استخراج النص من صورة java باستخدام Aspose OCR �
 url: /ar/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة جافا باستخدام Aspose OCR – دليل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن انتهى بك الأمر إلى تحليل الصورة بالكامل، مضيعًا دورات المعالج والحصول على نتائج مشوشة؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل ماسحات الفواتير، قارئات جوازات السفر، أو نماذج إدخال البيانات—أنت تهتم فقط بعدد قليل من الحقول، وليس باللوحة الكاملة.
@@ -293,8 +289,3 @@ java -cp ".:aspose-ocr-23.10.jar" MultiRoiDemo
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [معالجة مسبقة لصورة OCR في Java لتعزيز الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [اكتشاف لغة الصورة باستخدام Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Cara Mengubah Bahasa di OCR – Mengatur Bahasa Arab Langkah demi Langkah
 url: /id/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengubah Bahasa di OCR – Panduan Pemrograman Lengkap
 
 Mengubah bahasa pada mesin OCR sering menjadi kendala ketika Anda mulai menangani dokumen multibahasa. Dalam tutorial ini kami akan memandu Anda melalui langkah‑langkah tepat untuk mengatur bahasa OCR ke bahasa Arab, lengkap dengan contoh kode yang dapat dijalankan dan penjelasan untuk setiap baris. Jika Anda pernah bertanya-tanya *“bagaimana cara mengatur OCR* ke skrip yang berbeda tanpa merusak alur kerja*, Anda berada di tempat yang tepat*.
@@ -279,8 +275,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

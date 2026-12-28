@@ -24,10 +24,6 @@ title: Cách Xoay Hình Ảnh và Thực Hiện OCR với Aspose trong Python
 url: /vi/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xoay Hình Ảnh và Thực Hiện OCR với Aspose trong Python
 
 Bạn đã bao giờ tự hỏi **cách xoay hình ảnh** sao cho một công cụ OCR thực sự có thể đọc được văn bản? Có thể bạn đã quét một mẫu biểu và nó bị nghiêng, hoặc ảnh chụp bằng camera bị quay 90° theo chiều kim đồng hồ. Trong trường hợp đó, văn bản trông ổn với mắt người, nhưng công cụ OCR lại thấy hỗn loạn. Tin tốt? Việc chỉnh sửa hướng, cắt vùng bạn quan tâm, và sau đó trích xuất văn bản—tất cả chỉ với vài dòng Python và các thư viện Aspose—rất đơn giản.
@@ -241,8 +237,3 @@ Nếu bạn đã sẵn sàng tiến xa hơn, hãy thử nghiệm với:
 - **Tích hợp** với các hệ thống hạ nguồn (ví dụ, đưa dữ liệu đã trích xuất vào cơ sở dữ liệu)
 
 Hãy tự do điều chỉnh mã cho trường hợp sử dụng của bạn, và chúc lập trình vui vẻ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

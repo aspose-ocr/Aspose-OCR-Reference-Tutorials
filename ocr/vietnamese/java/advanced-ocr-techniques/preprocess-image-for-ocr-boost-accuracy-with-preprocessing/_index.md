@@ -37,10 +37,6 @@ title: Tiền xử lý hình ảnh cho OCR – Tăng độ chính xác với vi�
 url: /vi/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR – Tăng độ chính xác với tiền xử lý
 
 Bạn đã bao giờ tự hỏi tại sao kết quả OCR của mình lại rối rắm mặc dù ảnh nguồn trông ổn? Trong hầu hết các trường hợp, nguyên nhân ẩn trong hình ảnh — nghiêng, nhiễu, độ tương phản thấp — những yếu tố làm rối ngay cả những bộ nhận dạng thông minh nhất. **Tiền xử lý hình ảnh cho OCR** và bạn sẽ thấy chất lượng tăng vọt.
@@ -229,15 +225,8 @@ public class PreprocessDemo {
 
 Lưu lại dưới tên `PreprocessDemo.java`, thêm JAR Aspose OCR vào classpath (hoặc khai báo trong Maven), và chạy:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách tính góc nghiêng java bằng Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe OCR in Python uit te voeren – Stapsgewijze gids
 url: /nl/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in Python – Stapsgewijze gids
 
 Heb je ooit **OCR moeten uitvoeren** op een screenshot die zowel Latijnse als Cyrillische tekens bevat? Je bent niet de enige. In veel projecten—of het nu gaat om het digitaliseren van bonnetjes, het indexeren van meertalige documenten, of het bouwen van een doorzoekbaar archief—**hoe OCR uit te voeren** wordt al snel een brandende vraag.  
@@ -229,8 +225,3 @@ Wat nu? Probeer te experimenteren met:
 - De OCR‑stap integreren in een Flask‑API zodat andere services het kunnen aanroepen.  
 
 Als je tegen vreemde problemen aanloopt, is de community rond de meeste OCR‑bibliotheken actief—zoek naar “ocr library language pack installation” of laat een reactie achter hieronder. Veel programmeerplezier, en geniet van het omzetten van afbeeldingen naar doorzoekbare tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

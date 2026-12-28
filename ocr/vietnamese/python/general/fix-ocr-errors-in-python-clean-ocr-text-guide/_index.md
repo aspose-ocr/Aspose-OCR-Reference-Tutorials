@@ -23,10 +23,6 @@ title: Sửa lỗi OCR trong Python – Hướng dẫn làm sạch văn bản OC
 url: /vi/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa lỗi OCR trong Python – Hướng dẫn làm sạch văn bản OCR
 
 Bạn đã bao giờ nhìn vào một hoá đơn đã quét và nghĩ, *“Làm sao tôi có thể sửa lỗi OCR trước khi đưa vào cơ sở dữ liệu?”* Bạn không phải là người duy nhất. Trong thế giới tự động hoá tài liệu, một ký tự bị đọc sai có thể làm hỏng toàn bộ pipeline, vì vậy việc học **how to clean OCR** output là rất cần thiết.  
@@ -213,8 +209,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thêm một validator regex cho 
 ---
 
 *Chúc lập trình vui vẻ, và hy vọng pipeline OCR của bạn luôn không lỗi!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

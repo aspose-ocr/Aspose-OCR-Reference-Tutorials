@@ -29,10 +29,6 @@ title: استخراج النص من صورة مكتوبة بخط اليد باس
 url: /ar/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة مكتوبة بخط اليد باستخدام Python OCR – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تتعرف على النص المكتوب بخط اليد** في صورة التقطتها بهاتفك؟ لست وحدك. في العديد من المشاريع—سواء كان ذلك لتحويل ملاحظات المحاضرات إلى رقمية أو استخراج البيانات من النماذج الموقعة—تحتاج إلى **استخراج النص من صورة مكتوبة بخط اليد** بسرعة وبدون عناء.  
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

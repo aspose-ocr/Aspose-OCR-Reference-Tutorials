@@ -23,10 +23,6 @@ title: C# में OCR का उपयोग कैसे करें – Asp
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग कैसे करें – छवि से टेक्स्ट निकालें
 
 क्या आपने कभी **OCR का उपयोग कैसे करें** को बिना मैन्युअल टाइपिंग के चित्र से टेक्स्ट निकालने के लिए सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को जब उन्हें *छवि से टेक्स्ट निकालें* फ़ाइलों जैसे PNG से टेक्स्ट निकालना पड़ता है, तो वे अटक जाते हैं, और सामान्य कॉपी‑पेस्ट तरीका काम नहीं करता।  
@@ -253,8 +249,3 @@ Console.WriteLine("✅ PDF created with extracted text.");
 ---
 
 *यदि आपको यह गाइड उपयोगी लगा, तो इसे GitHub पर स्टार दें, टीम के साथ शेयर करें, या नीचे अपनी OCR ट्रिक्स के साथ कमेंट छोड़ें। कोडिंग का आनंद लें!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

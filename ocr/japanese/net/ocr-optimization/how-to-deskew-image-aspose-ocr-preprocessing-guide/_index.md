@@ -21,10 +21,6 @@ title: 画像の傾き補正方法 – Aspose OCR 前処理ガイド
 url: /ja/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像のデスキュー方法 – 完全な Aspose OCR ガイド
 
 OCR エンジンに渡す前に画像ファイルを **画像のデスキュー方法** することを考えたことがありますか？ あなただけではありません。斜めにスキャンされた画像や角度を付けて撮影した写真は、文字認識を乱れさせ、文字化けした出力になることがあります。  
@@ -215,8 +211,3 @@ class PreprocessDemo
 質問や変わったケースがありますか？ コメントを残してください。一緒にトラブルシューティングしましょう。コーディングを楽しんで！  
 
 ![画像のデスキュー例](deskew-example.png "画像のデスキュー例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

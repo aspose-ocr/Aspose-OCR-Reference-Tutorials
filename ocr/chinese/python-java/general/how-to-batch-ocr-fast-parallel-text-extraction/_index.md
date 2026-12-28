@@ -20,10 +20,6 @@ title: 如何批量 OCR：快速并行文本提取
 url: /zh/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何批量 OCR：快速并行文本提取
 
 有没有想过 **how to batch ocr**，当你手头有几十页扫描件、截图和 PDF 时该怎么办？你并不是唯一的——大多数开发者都会遇到同样的难题：逐个处理文件会成为痛苦的瓶颈。  
@@ -239,8 +235,3 @@ if __name__ == "__main__":
 * 若 OCR 库提供异步 API，可将内置线程池替换为 `asyncio`。  
 
 继续实验——换用 Tesseract、Azure Cognitive Services 或 Google Vision，你会发现同样的模式同样适用。祝你 OCR 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

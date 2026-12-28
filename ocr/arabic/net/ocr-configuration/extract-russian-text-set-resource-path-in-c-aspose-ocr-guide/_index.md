@@ -22,10 +22,6 @@ title: استخراج النص الروسي وتعيين مسار الموارد
 url: /ar/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص الروسي وتعيين مسار الموارد في C# – دليل Aspose OCR
 
 هل احتجت يوماً إلى **استخراج النص الروسي** من جواز سفر ممسوح ضوئياً لكنك لم تعرف من أين تبدأ؟ في هذا الدرس سنرشدك خلال العملية بالكامل — كيفية استخراج النص الروسي باستخدام Aspose OCR، كيفية تعيين مسار الموارد، وكيفية تحميل الصورة بشكل صحيح لتتمكن من قراءة بيانات جواز السفر الروسي بسرعة.
@@ -240,8 +236,3 @@ class Program
 في هذا الدليل أظهرنا لك كيفية **استخراج النص الروسي** من صورة جواز سفر باستخدام Aspose OCR، خطوة بخطوة — من **تعيين مسار الموارد** إلى **تحميل صورة OCR** وأخيرًا **قراءة جواز السفر الروسي**. الكود الكامل القابل للنسخ واللصق يتيح لك البدء في دقائق، ونصائح استكشاف الأخطاء تحافظ عليك من العقبات الشائعة.
 
 لا تتردد في تعديل المثال، تجربة جودة صور مختلفة، أو دمج النتيجة في نظام أكبر للتحقق من الهوية. إذا واجهت أي مشكلة، راجع قائمة التحقق أو اترك تعليقًا أدناه — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

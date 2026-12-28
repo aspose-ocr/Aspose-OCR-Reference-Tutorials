@@ -37,10 +37,6 @@ title: Как исправить ошибки OCR с помощью пользо
 url: /ru/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить ошибки OCR с помощью пользовательского пост‑процессора на Python
 
 Если вам нужно **how to fix OCR errors**, наиболее надёжный подход — добавить пользовательский пост‑процессор, который исправляет типичные ошибки, создаваемые OCR‑движком. В этом руководстве мы пройдём процесс регистрации пост‑процессора, очистки обычного OCR‑текста, обработки структурированного OCR‑вывода и, наконец, освобождения ресурсов модели. К концу вы получите переиспользуемый конвейер, превращающий шумные результаты OCR в чистый, индексируемый текст.
@@ -278,7 +274,6 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -286,8 +281,3 @@ print("After first line  :", cleaned_struct["
 - [Создать пользовательский OCR пост‑процессор на Python с Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Очистить OCR‑текст с помощью пользовательского OCR пост‑процессора — Полное руководство на Python](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Как улучшить точность OCR с помощью пост‑процессора Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

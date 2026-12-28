@@ -59,10 +59,6 @@ title: C# में Aspose OCR संस्करण प्राप्त क�
 url: /hi/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR संस्करण प्राप्त करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि अपने .NET प्रोजेक्ट के भीतर **Aspose OCR संस्करण** कैसे प्राप्त किया जाए? शायद आप किसी असंगति को ठीक कर रहे हैं, या आप सिर्फ प्रोडक्शन में चल रही लाइब्रेरी की सटीक बिल्ड को लॉग करना चाहते हैं। जो भी कारण हो, आप सही जगह पर आए हैं।
@@ -287,8 +283,3 @@ namespace OcrVersionDemo
 - [Aspose.OCR for .NET के साथ OCR परिणाम कैसे प्राप्त करें](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET में सूची के साथ बैच OCR इमेज कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

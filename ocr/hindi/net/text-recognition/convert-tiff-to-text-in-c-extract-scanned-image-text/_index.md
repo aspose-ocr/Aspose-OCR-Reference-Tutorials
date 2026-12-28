@@ -22,10 +22,6 @@ title: C# में TIFF को टेक्स्ट में बदलें 
 url: /hi/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में TIFF को टेक्स्ट में बदलें – स्कैन किए गए इमेज टेक्स्ट निकालें
 
 क्या आपको **C# में TIFF को टेक्स्ट में बदलने** की जरूरत है? आप अकेले नहीं हैं जो मल्टी‑पेज स्कैन की गई इमेजेज़ से जूझ रहे हैं जो खोज योग्य स्ट्रिंग्स में बदलने से इनकार करती हैं।  
@@ -231,8 +227,3 @@ namespace TiffToTextDemo
 ```
 
 `Program.cs` के रूप में सहेजें, `dotnet run` चलाएँ, और टेक्स्ट देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

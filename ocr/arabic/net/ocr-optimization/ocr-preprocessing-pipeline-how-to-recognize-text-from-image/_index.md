@@ -24,10 +24,6 @@ title: خط أنابيب ما قبل معالجة OCR – كيفية التعر�
 url: /ar/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – دليل C# كامل
 
 هل واجهت صعوبة في **recognize text from image** للملفات التي تكون مائلة، مشوشة، أو صعبة القراءة؟ لست وحدك. في العديد من المشاريع الواقعية، تحتاج الصورة الخام التي تحصل عليها من الماسح الضوئي أو كاميرا الهاتف إلى قليل من العناية قبل أن يتمكن محرك OCR من أداء عمله.  
@@ -215,8 +211,3 @@ class PreprocessExample
 برمجة سعيدة، ولتكن نتائج OCR دقيقة دائمًا! 🚀
 
 ![Diagram of an ocr preprocessing pipeline showing steps: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

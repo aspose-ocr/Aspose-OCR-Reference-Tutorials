@@ -56,10 +56,6 @@ title: जावा में छवि पर OCR करें – JPG से �
 url: /hi/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में इमेज पर OCR करें – JPG से टेक्स्ट निकालें
 
 जावा का उपयोग करके **इमेज पर OCR करना** है? आप सही जगह पर हैं। अगले कुछ मिनटों में आप देखेंगे कि कैसे **OCR के लिए इमेज लोड करें**, एक आधुनिक इंजन को कॉन्फ़िगर करें, और अंत में **इमेज से टेक्स्ट निकालें** कुछ ही लाइनों में। कोई रहस्यमयी लाइब्रेरी नहीं, कोई भारी सेटअप नहीं—सिर्फ साफ़, चलाने योग्य कोड।
@@ -226,8 +222,6 @@ if (m.find()) {
 
 यहाँ पूरा प्रोग्राम है जिसे आप `OcrDemo.java` में कॉपी‑पेस्ट कर सकते हैं। यह बिना बदलाव के कम्पाइल और रन हो जाता है, बशर्ते OCR SDK आपके क्लासपाथ में हो।
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
@@ -235,8 +229,3 @@ if (m.find()) {
 - [Aspose OCR के साथ इमेज से टेक्स्ट पहचानें – पूर्ण जावा OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

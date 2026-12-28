@@ -19,10 +19,6 @@ title: 使用 Aspose OCR 从图像检测语言 – C# 教程
 url: /zh/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detect language from image – Complete C# Guide
 
 是否曾经需要**从图像中检测语言**，却发现 OCR 结果乱码？你并不孤单；混合语言的截图是文档自动化开发者常见的头疼问题。在本教程中，我们将手把手演示一个解决方案，既能**从图像中检测语言**，又能使用 Aspose OCR **从图像中提取文本**，并且代码保持简洁、可复用。
@@ -151,8 +147,3 @@ Aspose OCR 会简单地忽略无法映射的字符，在这些区域返回空�
 不妨用自己的截图尝试一下，实验不同的图像质量，让引擎帮你完成繁重的工作。如果遇到奇怪的问题，上面的技巧应能帮助你顺利前进。
 
 祝编码愉快，愿你的 OCR 结果始终精准无误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

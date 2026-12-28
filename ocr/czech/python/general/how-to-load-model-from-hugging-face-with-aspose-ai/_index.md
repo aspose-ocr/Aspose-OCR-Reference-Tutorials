@@ -52,10 +52,6 @@ title: Jak načíst model z Hugging Face pomocí Aspose AI
 url: /cs/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst model z Hugging Face pomocí Aspose AI
 
 Už jste se někdy zamýšleli **jak načíst model z Hugging Face**, když pracujete s Aspose AI? Nejste v tom sami. V mnoha projektech je největší překážkou dostat ten vzdálený model na lokální GPU, aniž byste si roztrhali vlasy.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

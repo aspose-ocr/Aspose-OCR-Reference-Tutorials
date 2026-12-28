@@ -29,10 +29,6 @@ title: مجموعة أحرف OCR – استرجاع واستخدام محرك OC
 url: /ar/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مجموعة أحرف OCR – استرجاع واستخدام محرك OCR في بايثون
 
 هل تريد معرفة **ocr character set** التي تدعمها مكتبتك؟ في هذا الدرس سنوضح لك كيفية **use OCR engine** لاستعلام الأحرف المدعومة لمختلف الأنظمة الكتابية، ولماذا هذا مهم للمشاريع الواقعية.
@@ -227,17 +223,10 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: c# OCR tutorial – สกัดข้อความจากภาพ�
 url: /th/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Extract Text from Image with Aspose OCR
 
 เคยสงสัยไหมว่า **จะดึงข้อความจากไฟล์รูปภาพ** อย่างไรโดยไม่ต้องบิดผม? ในหลายแอปพลิเคชันจริง ๆ คุณอาจต้องอ่านใบแจ้งหนี้ที่สแกน, ดึงหมายเลขซีเรียลจากรูปถ่าย, หรือแค่แปลง JPG ให้เป็นข้อความที่ค้นหาได้ บท **c# ocr tutorial** นี้จะแสดงวิธีทำทั้งหมดโดยใช้ไลบรารี Aspose OCR และยังอธิบายความแตกต่างระหว่าง *recognize text from jpg* กับ *convert image to text* อย่างละเอียด
@@ -257,8 +253,3 @@ A: Aspose มีโหมดประเมินผลเต็มรูปแ�
 ## Conclusion
 
 คุณเพิ่งทำสำเร็จ **c# OCR tutorial** ที่สอนการติดตั้ง Aspose OCR, การเริ่มต้นเอนจิน, และ **extracting text from image** รวมถึง JPEGs ด้วย ทำให้คุณสามารถ *convert* ได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose OCR에서 라이선스 설정 방법 – 빠른 파이썬 가이�
 url: /ko/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR에서 라이선스 설정 방법 – 빠른 Python 가이드
 
 Aspose OCR의 **라이선스 설정 방법**을 고민해 본 적 있나요? 머리카락을 뽑을 필요는 없습니다. 처음에 라이브러리의 전체 기능을 사용하려다 “Trial version” 워터마크에 시달리는 개발자들이 많습니다. 좋은 소식은 해결 방법이 꽤 간단하고 바로 확인할 수 있다는 점입니다.
@@ -188,8 +184,3 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 우리는 Aspose OCR에 대한 **라이선스 설정 방법** 전체 과정을 다루었고, **라이선스 검증 방법**을 시연했으며, “License OK”를 출력하는 완전한 실행 스크립트를 제공했습니다. 오류를 사전에 처리하고 환경 변수를 사용함으로써 애플리케이션을 안전하고 견고하게 유지할 수 있습니다.
 
 OCR, 라이선스, 또는 Aspose를 더 큰 파이프라인에 통합하는 것에 대해 더 궁금한 점이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

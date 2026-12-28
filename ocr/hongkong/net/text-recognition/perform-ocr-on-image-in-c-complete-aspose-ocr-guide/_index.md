@@ -22,10 +22,6 @@ title: 在 C# 中對圖像執行 OCR – 完整 Aspose OCR 指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中執行圖像 OCR – 完整 Aspose OCR 指南
 
 曾經需要 **perform OCR on image** 檔案，但不確定該在 C# 專案中選擇哪個函式庫嗎？你並不孤單。在許多實務應用中——例如收據掃描器、多語言標示閱讀器或檔案數位化——能夠快速 **extract text from image** 是一個改變遊戲規則的功能。  
@@ -194,8 +190,3 @@ ocrEngine.Settings.Language = Language.English; // or Language.Hindi, etc.
 接下來你可能想探索批次處理、將 OCR 結果與翻譯 API 整合，或將結果存入可搜尋的資料庫。無論下一步是什麼，核心模式皆相同：初始化引擎、設定語言、提供圖像，然後讀取文字。  
 
 對 OCR、多語言支援或效能調校有更多問題嗎？在下方留言，我們會盡力協助。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

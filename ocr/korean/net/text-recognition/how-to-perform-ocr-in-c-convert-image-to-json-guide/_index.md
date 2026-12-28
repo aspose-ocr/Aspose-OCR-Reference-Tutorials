@@ -22,10 +22,6 @@ title: C#에서 OCR 수행 방법 – 이미지 JSON으로 변환 가이드
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 이미지 를 JSON으로 변환 가이드
 
 C#를 사용하여 영수증, 청구서 또는 스캔한 문서에서 **OCR 수행 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 텍스트를 추출하고 *및* 레이아웃을 보존해야 할 때, 맞춤 파서를 작성하는 데 시간을 들이지 않고도 벽에 부딪히곤 합니다.  
@@ -239,8 +235,3 @@ Console.WriteLine(plainText);
 다음은? JSON을 데이터베이스에 저장하거나 UI에서 경계 상자를 시각화하거나, 배치 처리를 위해 여러 OCR 실행을 연결해 보세요. 또한 손글씨 인식이나 바코드 감지와 같은 다른 Aspose 기능을 실험해 볼 수 있으며, 이들 모두 동일한 파이프라인에 자연스럽게 통합됩니다.
 
 문제가 발생하면 “C#에서 이미지 파일 로드” 섹션의 문제 해결 팁을 다시 확인하거나, 고급 설정을 위해 Aspose의 방대한 문서를 살펴보세요. 코딩을 즐기시고, 이미지를 구조화된 데이터로 변환하는 재미를 느끼시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

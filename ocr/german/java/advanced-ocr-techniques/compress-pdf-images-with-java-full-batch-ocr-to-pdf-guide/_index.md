@@ -51,10 +51,6 @@ title: PDF-Bilder mit Java komprimieren – Vollständige Batch-OCR‑zu‑PDF�
 url: /de/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑Bilder mit Java komprimieren – Vollständige Batch‑OCR‑zu‑PDF‑Anleitung
 
 Haben Sie jemals **PDF‑Bilder komprimieren** müssen, während Sie einen Ordner mit PNGs in durchsuchbare PDFs umwandeln? Sie sind nicht allein. In vielen Automatisierungspipelines ist der größte Schmerzpunkt, gleichzeitig Bildqualität, OCR‑Genauigkeit und die endgültige PDF‑Größe zu jonglieren.  
@@ -288,14 +284,8 @@ Haben Sie Fragen oder möchten eigene Optimierungen teilen? Hinterlassen Sie ein
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak używać OcrEngine w C# – Kompletny przewodnik po OCR
 url: /pl/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OcrEngine w C# – Kompletny przewodnik OCR
 
 Zastanawiałeś się kiedyś **jak używać OcrEngine**, gdy potrzebujesz wyodrębnić tekst ze zeskanowanego PDF‑a lub wielostronicowego TIFF‑a? Nie jesteś jedyny — programiści ciągle napotykają problemy przy automatyzacji cyfryzacji dokumentów. Dobra wiadomość jest taka, że wystarczy kilka linii C#, aby uruchomić silnik OCR, skierować go na plik i w mgnieniu oka otrzymać tekst z każdej strony.
@@ -317,8 +313,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

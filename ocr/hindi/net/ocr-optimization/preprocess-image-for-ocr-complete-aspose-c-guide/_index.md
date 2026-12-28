@@ -46,10 +46,6 @@ title: OCR के लिए छवि का पूर्व‑प्रसं�
 url: /hi/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के लिए इमेज प्रीप्रोसेस – पूर्ण Aspose C# गाइड
 
 क्या आप कभी सोचते थे कि **OCR के लिए इमेज प्रीप्रोसेस** कैसे करें ताकि टेक्स्ट हर बार साफ़ निकले? आप अकेले नहीं हैं—डेवलपर्स लगातार शोरयुक्त स्कैन, कम‑कॉन्ट्रास्ट JPEG, और अप्रत्याशित लाइटिंग से जूझते रहते हैं। अच्छी खबर? कुछ स्मार्ट बदलावों से आप **OCR की सटीकता** को नाटकीय रूप से बढ़ा सकते हैं, और Aspose इसे आसान बनाता है।
@@ -224,8 +220,3 @@ class Program
 - [.NET के लिए Aspose.OCR फ़िल्टर के साथ इमेज OCR प्रीप्रोसेस](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 画像の傾き補正方法 – OCR前処理の完全C#ガイド
 url: /ja/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正 – OCR 前処理の完全 C# ガイド
 
 スキャナーから奇妙な角度で出力された画像ファイルの **画像の傾き補正** 方法に悩んだことはありませんか？ あなただけではありません。多くの開発者が写真を OCR エンジンに投入しようとしたときにこの問題に直面します。 良いニュースは、数行の C# と Aspose OCR を使えば、Photoshop を使わずに画像をまっすぐにし、ノイズ除去し、コントラストを向上させるパイプラインを構築できることです。
@@ -213,8 +209,3 @@ Hello World!
 質問や、まだうまくいかない画像があればコメントで教えてください。一緒にトラブルシューティングしましょう。ハッピーコーディング！
 
 ![画像の傾き補正例](/images/deskew-example.png "Aspose OCR を使用した画像の傾き補正のイラスト")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

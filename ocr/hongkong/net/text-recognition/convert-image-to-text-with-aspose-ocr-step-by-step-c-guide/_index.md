@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 將圖像轉換為文字 – C# 逐步指南
 url: /zh-hant/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 將圖像轉換為文字 – 步驟教學 C# 指南
 
 曾經需要 **將圖像轉換為文字**，卻不知從何入手嗎？你並不孤單——許多開發者在圖片包含非拉丁字符（例如西里爾字母）時會卡住。在本教學中，我們將逐步演示一個完整、可直接執行的解決方案，說明如何註冊語言模組、載入 OCR 圖像，最後使用 Aspose OCR for .NET 從圖像中提取文字。
@@ -232,8 +228,3 @@ A: 有。`OcrResult` 包含 `Regions` 集合，每個區域都保存 `Location` 
 ![將圖像轉換為文字範例](image-placeholder.png "將圖像轉換為文字")
 
 *祝編程愉快！如果遇到任何問題，請在下方留言，我們會一起排除故障。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Run OCR on image – Complete Guide to Structured Text Extraction
 url: /python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on image – Complete Guide to Structured Text Extraction
 
 Ever needed to **run OCR on image** files but weren’t sure how to keep the exact positions of each word? You’re not alone. In many projects—receipt scanning, form digitisation, or UI testing—you need not only the raw text but also the bounding boxes that tell you where each line lives on the picture.  
@@ -247,8 +243,3 @@ You now have a solid, self‑contained solution to **run OCR on image** and **ex
 What’s next? Try swapping the `aocr` engine for another library (Tesseract, EasyOCR) and see how their structured outputs differ. Experiment with different post‑processing strategies, such as spell‑checking or custom regex filters, to boost accuracy for your domain. And if you’re building a larger pipeline, consider storing the `(text, bounds)` pairs in a database for later analytics.
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

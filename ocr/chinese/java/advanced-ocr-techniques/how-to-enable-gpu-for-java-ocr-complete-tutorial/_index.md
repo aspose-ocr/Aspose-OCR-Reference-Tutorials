@@ -21,10 +21,6 @@ title: 如何为 Java OCR 启用 GPU – 完整教程
 url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何为 Java OCR 启用 GPU – 完整教程
 
 是否曾经想过 **如何在提取图片文字时启用 GPU**？如果你曾经需要对高分辨率扫描件进行 OCR，却发现 CPU 速度慢得像停摆一样，你并不孤单。在本指南中，我们将通过一个 **java ocr tutorial**，不仅展示如何提取文字，还演示通过开启实验性的 GPU 支持，以 **recognize text image java** 方式实现最快的文字识别。
@@ -228,8 +224,3 @@ Aspose OCR 只能处理图像流，因此需要先将每页 PDF 光栅化（例�
 接下来可以尝试在循环中批量处理图片，实验不同语言，或将其与 Apache Tika 结合，实现自动索引提取的文本。将 GPU 加速的 OCR 与其他 Java 库结合，天地无限。
 
 对 **如何从棘手图片中提取文字** 有疑问，或想了解更多 **recognize text image java** 的技巧？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

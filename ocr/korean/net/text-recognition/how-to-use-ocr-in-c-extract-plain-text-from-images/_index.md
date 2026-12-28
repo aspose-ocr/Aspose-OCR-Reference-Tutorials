@@ -23,10 +23,6 @@ title: C#에서 OCR 사용 방법 – 이미지에서 일반 텍스트 추출
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 이미지에서 일반 텍스트 추출
 
 .NET 프로젝트에서 네이티브 라이브러리와 씨름하지 않고 **OCR을 어떻게 사용할 수 있는지** 궁금하셨나요? 스캔한 영수증이 들어 있는 폴더가 있거나, 키릴 문자 캡션이 있는 스크린샷 몇 장, 혹은 JPEG에서 텍스트를 빠르게 추출하고 싶을 때가 있겠죠. 좋은 소식은 Aspose OCR 덕분에 이 모든 과정이 식은 죽음처럼 쉬워진다는 것입니다.
@@ -222,8 +218,3 @@ foreach (var line in ocrResult.Lines)
 우리는 C#에서 **OCR을 어떻게 사용할지**를 배우고, JPEG에서 **일반 텍스트를 추출**하는 방법, **OCR용 이미지 로드** 단계, **recognize text jpg** 실행 방법, 그리고 이미지에서 **키릴 문자 텍스트**를 끌어내는 과정을 모두 살펴보았습니다. 샘플은 단일 NuGet 패키지만으로 완전하게 동작하며, 다중 언어 문서, 배치 작업, 실시간 스캔 시나리오 등으로 확장할 수 있습니다.
 
 다음 도전 과제가 준비되셨나요? 키릴 언어를 아랍어로 바꾸어 보거나, `AutoRotate` 플래그를 실험해 보거나, 결과를 검색 인덱스에 통합해 보세요. 가능성은 무한합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

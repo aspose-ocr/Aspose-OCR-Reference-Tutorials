@@ -32,10 +32,6 @@ title: Wie man den Ressourcenpfad in Java ermittelt und den Download‑Ordner fe
 url: /de/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Ressourcen‑Pfad in Java ermittelt und den Download‑Ordner festlegt
 
 Falls Sie **den Ressourcen‑Pfad in Java** für ein Projekt benötigen, das Dateien herunterlädt, zeigt Ihnen diese Anleitung eine komplette, sofort einsetzbare Lösung. Sie lernen, wie Sie den Download‑Ordner konfigurieren und den Speicherort heruntergeladener Dateien festlegen, ohne lose Enden zu hinterlassen.
@@ -176,14 +172,8 @@ public class Downloader {
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser Anleitung gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man die Aspose OCR‑Lizenz festlegt und in Java überprüft](/ocr/english/java/ocr-basics/set-license/)
 - [Wie man Text aus einem Bild in Java mit Aspose OCR liest – Komplettanleitung](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Wie man OCR in Java aktiviert – Schritt‑für‑Schritt‑Anleitung](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

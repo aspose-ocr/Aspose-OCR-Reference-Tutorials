@@ -24,10 +24,6 @@ title: Szöveg felismerése képről C#-ban – Offline OCR útmutató
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Teljes offline OCR útmutató
 
 Volt már szükséged arra, hogy **szöveget felismerj képről**, miközben az alkalmazásod egy internetkapcsolat nélküli gépen fut? Lehet, hogy mezőeszköz‑szkennerrel, biztonságos kioszk‑rendszerrel foglalkozol, vagy egyszerűen csak el akarod kerülni a felhőszolgáltatások késleltetését. Ebben az útmutatóban végigvezetünk egy önálló C# programon, amely **szöveget felismer képről** az Aspose OCR használatával, és megmutatjuk, hogyan **szöveget nyerj ki png‑ből**, valamint hogyan **tölts be képet OCR‑hez**, amikor az erőforrások a lemezen vannak.
@@ -238,8 +234,3 @@ Ha érdekel a PDF‑ek kezelése, nézd meg a „szöveg felismerése PDF‑ből
 ---
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést alább – megpróbálok segíteni, hogy bármilyen képről kinyerd a szöveget, bármilyen makacs is legyen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: C#'de GPU OCR'yi Etkinleştirin – Daha Hızlı Metin Çıkarma İçin T
 url: /tr/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta GPU OCR'yi Etkinleştirme – Daha Hızlı Metin Çıkarma İçin Tam Kılavuz
 
 C# projesinde düşük‑seviye CUDA kodlarıyla uğraşmadan **enable GPU OCR**'yi hiç merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—fatura tarayıcıları veya büyük arşiv dijitalleştirme gibi—yalnız CPU kullanan OCR yeterli gelmiyor. Neyse ki, Aspose.OCR size GPU hızlandırmayı açmanın temiz, yönetilen bir yolunu sunuyor ve sadece birkaç satırla **recognize text from image C#** tarzında metin tanıyabilirsiniz.
@@ -291,8 +287,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

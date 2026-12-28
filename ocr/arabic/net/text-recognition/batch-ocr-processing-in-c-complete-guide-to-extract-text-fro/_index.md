@@ -52,10 +52,6 @@ title: معالجة OCR دفعيًا في C# – دليل كامل لاستخر�
 url: /ar/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة OCR دفعيًا في C# – دليل كامل لاستخراج النص من الصور
 
 هل تساءلت يومًا كيف تقوم **بمعالجة OCR دفعيًا** في C# دون كتابة حلقة منفصلة لكل صورة؟ لست وحدك. عندما يكون لديك العشرات — أو حتى المئات — من الإيصالات الممسوحة ضوئيًا، الفواتير، أو الملاحظات المكتوبة يدويًا، يصبح إدخال كل ملف يدويًا إلى محرك OCR كابوسًا سريعًا.  
@@ -269,8 +265,3 @@ ocrBatchProcessor.OnError += (sender, args) =>
 - [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [كيفية معالجة صور OCR دفعيًا باستخدام قائمة في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

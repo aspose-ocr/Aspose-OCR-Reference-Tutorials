@@ -22,10 +22,6 @@ title: 'c# OCR ट्यूटोरियल: PNG इमेजेज़ से 
 url: /hi/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR ट्यूटोरियल – PNG इमेज से टेक्स्ट पहचानें
 
 क्या आपको कभी **c# ocr tutorial** की जरूरत पड़ी है जो स्कैन किए हुए इनवॉइस को कुछ ही कोड लाइनों में एडिटेबल टेक्स्ट में बदल सके? आप अकेले नहीं हैं। चाहे आप बिलिंग‑ऑटोमेशन टूल बना रहे हों या सिर्फ स्क्रीनशॉट से डेटा निकालने की कोशिश कर रहे हों, PNG इमेज से टेक्स्ट पहचानना एक आम समस्या है। इस गाइड में हम एक पूर्ण, तैयार‑चलाने योग्य उदाहरण के माध्यम से चलेंगे जो दिखाता है *इमेज से टेक्स्ट निकालने* की प्रक्रिया, स्वचालित रूप से Cyrillic भाषा मॉड्यूल लोड करता है, और परिणाम को कंसोल में प्रिंट करता है।
@@ -209,8 +205,3 @@ dotnet run
 यदि आपको कोई समस्या आती है—चाहे वह मिसिंग DLL हो, Cyrillic मॉड्यूल फ़ेच करते समय नेटवर्क टाइमआउट हो, या अनपेक्षित अक्षर हों—तो “Common Variations & Edge Cases” तालिका को देखें। और बेशक, Aspose दस्तावेज़ (कोड की कमेंट्स में लिंक किया गया) गहरी कस्टमाइज़ेशन के लिए एक अच्छा अगला कदम है।  
 
 कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

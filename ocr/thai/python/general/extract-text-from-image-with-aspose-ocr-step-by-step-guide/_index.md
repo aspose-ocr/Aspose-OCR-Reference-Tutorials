@@ -22,10 +22,6 @@ title: วิธีแก้ไขข้อผิดพลาด OCR – ดึ�
 url: /th/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขข้อผิดพลาด OCR – ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณเคยต้อง **extract text from image** ในโครงการ Python และต้องต่อสู้กับผลลัพธ์ OCR ที่ยุ่งยาก คุณมาถูกที่แล้ว ในหลายสถานการณ์อัตโนมัติ—การประมวลผลใบแจ้งหนี้, การสแกนใบเสร็จ, หรือการดิจิไทซ์เอกสารประวัติศาสตร์—ความท้าทายแรกคือการเปลี่ยนรูปภาพให้เป็นข้อความที่สะอาดและค้นหาได้ได้ง่าย บทเรียนนี้จะแสดง **how to correct OCR errors** ด้วยการตรวจสอบการสะกดอัตโนมัติที่ขับเคลื่อนด้วย AI ของ Aspose พร้อมกับครอบคลุมขั้นตอนสำคัญในการ **load image for OCR** เพื่อให้ได้ผลลัพธ์ที่เชื่อถือได้
@@ -196,11 +192,6 @@ A: ประมวลผลรูปภาพเป็นชิ้นส่ว�
 A: ใช่. ใช้ `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` ก่อนรัน post‑processor.
 
 ![ตัวอย่างการดึงข้อความจากรูปภาพ](extract_text_image.png "ดึงข้อความจากรูปภาพด้วย Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

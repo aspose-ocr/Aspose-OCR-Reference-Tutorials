@@ -24,10 +24,6 @@ title: Képkontraszt fokozása C# OCR-ben – Teljes útmutató
 url: /hu/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képkontraszt növelése C# OCR‑ban – Teljes útmutató
 
 Próbált már **boost image contrast**-et alkalmazni egy remegő szkennen, csak hogy összefolyó szöveget kapjon? Nem egyedül van. Sok valós projektben a kép elfordított, zajos és egyszerűen unalmas, ami miatt az OCR elakad. A jó hír? Néhány jól elhelyezett szűrő a káoszt tiszta, olvasható szöveggé alakíthatja. Ebben az útmutatóban pontosan bemutatjuk, hogyan **boost image contrast**-et, **remove image noise**-t, és **improve OCR accuracy**-t használva az Aspose OCR-t C#‑ban. A végére megtanulja, hogyan **load image OCR**, futtassa a pipeline‑t, és végre megválaszolja a régóta fennálló kérdést: “**how to OCR C#**?” anélkül, hogy izzadna.
@@ -230,8 +226,3 @@ Egy homályos, elfordított JPEG‑kel kezdtünk, és egy tömör szűrőcsővez
 Következő lépések? Próbálja kicserélni a `ContrastBoostFilter`‑t `GammaCorrectionFilter`‑re, ha finomabb vezérlésre van szükség, vagy kísérletezzen **language-specific dictionaries**‑vel a pontosság még magasabbra emeléséhez. Ezen felül megvizsgálhatja a megtisztított kép lemezre mentését (`inputImage.Save("cleaned.png")`) a felismerés előtt – ez nagyszerű a hibakereséshez.
 
 Nyugodtan igazítsa a csővezetéket saját adataihoz, és jó kódolást! Ha bármilyen furcsasággal találkozik, írjon egy megjegyzést alább – oldjuk meg együtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

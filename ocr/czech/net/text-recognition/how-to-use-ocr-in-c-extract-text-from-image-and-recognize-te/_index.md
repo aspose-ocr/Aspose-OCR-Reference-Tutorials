@@ -22,10 +22,6 @@ title: Jak použít OCR v C# – Extrahovat text z obrázku a rozpoznat text z f
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-recognize-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Extrahovat text z obrázku a rozpoznat text z fotografie
 
 Už jste se někdy zamýšleli **jak použít OCR** k získání slov ze screenshotu, naskenovaného účtenky nebo náhodné fotky, kterou jste pořídili telefonem? Nejste v tom sami. V mnoha reálných aplikacích potřebujeme převést obrázky na prohledávatelný text a dělat to lokálně – bez nespolehlivého internetového připojení – může připomínat hádanku.
@@ -270,8 +266,3 @@ Váš skutečný text se bude lišit podle obsahu obrázku, ale měli byste vid�
 Prošli jsme **jak používat OCR** v C# od začátku až do konce – konfigurací enginu, načtením jazykových zdrojů a nakonec **rozpoznáním textu z fotografie** nebo **JPG** souborů bez jakéhokoli připojení k internetu. Dodržením výše uvedených kroků můžete **extrahovat text z obrázku**, **spustit OCR na obrázku** a zvládnout nejčastější úskalí, která začátečníky zaskočí.
 
 Jste připraveni na další výzvu? Zkuste předat engine stránku PDF převedenou na obrázek, nebo experimentujte s jiným jazykovým balíčkem a podívejte se, jak se mění skóre důvěry. Můžete
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

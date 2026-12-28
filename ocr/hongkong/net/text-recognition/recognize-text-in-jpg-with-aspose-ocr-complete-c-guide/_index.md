@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 識別 JPG 圖片文字 – 完整 C# 指南
 url: /zh-hant/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 jpg 中識別文字 – 完整 C# 指南
 
 有沒有需要 **在 jpg 中識別文字** 卻不確定該選哪個函式庫？你並不孤單。許多開發者在第一次嘗試從相片或掃描文件中抽取文字時，都會卡在這裡。
@@ -230,8 +226,3 @@ namespace ImageToEpubDemo
 ---
 
 ![在 jpg 中識別文字的輸出螢幕截圖](placeholder-image.png "在 jpg 中識別文字範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

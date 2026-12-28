@@ -50,10 +50,6 @@ title: OCR ruského textu v C# – Kompletní průvodce s použitím Aspose OCR
 url: /cs/net/text-recognition/ocr-russian-text-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR ruského textu v C# – Kompletní průvodce s použitím Aspose OCR
 
 Už jste někdy potřebovali OCR ruského textu v C#, ale nevedeli ste, kterou knihovnu použít? Nejste sami. Získat čisté, čitelné znaky z cyrilického obrázku může připomínat dešifrování tajných zpráv — obzvláště pokud nemáte nastavený správný jazykový model.  
@@ -298,8 +294,3 @@ Máte otázky nebo obtížný obrázek, který nechce spolupracovat? Zanechte ko
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Orosz szöveg kinyerése és erőforrás útvonal beállítása C#‑ban 
 url: /hu/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # orosz szöveg kinyerése és erőforrás útvonal beállítása C#‑ban – Aspose OCR útmutató
 
 Valaha szükséged volt **orosz szöveg kinyerésére** egy beolvasott útlevélből, de nem tudtad, hol kezdjed? Ebben az útmutatóban végigvezetünk a teljes folyamaton – hogyan nyerjünk ki orosz szöveget az Aspose OCR segítségével, hogyan állítsuk be az erőforrás útvonalat, és hogyan töltsük be helyesen a képet, hogy villámgyorsan olvashasd az orosz útlevél adatokat.
@@ -235,8 +231,3 @@ Ezek az ötletek mind ugyanazokra az alaplépésekre támaszkodnak, amelyeket m�
 Ebben az útmutatóban bemutattuk, hogyan **nyerjünk ki orosz szöveget** egy útlevél képből az Aspose OCR segítségével, lépésről‑lépésre – a **erőforrás útvonal beállítása**‑tól a **kép betöltése OCR**‑ig, végül a **orosz útlevél** adatainak olvasásáig. A teljes, másolás‑beillesztésre kész kód lehetővé teszi, hogy percek alatt működésbe hozd, és a hibaelhárítási tippek megakadályozzák a gyakori akadályokat.
 
 Nyugodtan módosítsd a példát, kísérletezz különböző képminőségekkel, vagy integráld a kimenetet egy nagyobb személyazonosság‑ellenőrző folyamatba. Ha elakadsz, nézd át újra az ellenőrzőlistát vagy hagyj megjegyzést alul – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

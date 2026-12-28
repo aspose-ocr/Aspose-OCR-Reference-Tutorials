@@ -26,10 +26,6 @@ title: Kép konvertálása szöveggé Python segítségével – Teljes lépésr
 url: /hu/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szöveggé konvertálása – Teljes Python útmutató
 
 Valaha szükséged volt **convert image to text** funkcióra, de csak rendezetlen eredményeket kaptál? Nem vagy egyedül. Sok fejlesztő szembesül a problémával, amikor az OCR kimenet tele van helyesírási hibákkal, felesleges szimbólumokkal vagy rossz sortörésekkel. A jó hír? Néhány Python sorral és az Aspose OCR-rel egyszerű szöveget nyerhetsz ki bármely képből **és** automatikusan megtisztíthatod azt.
@@ -255,8 +251,3 @@ Ha a következő lépést keresed, fontold meg a következőket:
 * Az eredmények tárolása egy vektor adatbázisban szemantikus kereséshez.
 
 Próbáld ki, kísérletezz a modell paramétereivel, és engedd, hogy az OCR‑szöveg csővezeték a data‑ingestion eszköztárad alapvető részévé váljon. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

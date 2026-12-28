@@ -23,10 +23,6 @@ title: كيفية استخدام Aspose للتعرف الضوئي على الن�
 url: /ar/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose لتعرف النص العربي – مثال OCR بلغة C#
 
 كيف تستخدم Aspose لتعرف النص العربي هو سؤال شائع عندما تحتاج إلى استخراج الأحرف القابلة للقراءة من علامة، أو إيصال، أو أي رسم بياني من اليمين إلى اليسار. إذا سبق لك أن حدقت في صورة متجر غير واضحة وتساءلت لماذا تبدو الحروف كخربشة، فأنت لست وحدك. في هذا الدرس سنستعرض **c# ocr example** يقتطف النص من ملفات الصور ويتعرف على النص العربي بثقة باستخدام مكتبة Aspose OCR.
@@ -219,8 +215,3 @@ ocrEngine.Configuration.Language = Language.Korean; // for Korean images
 ج: نعم، يدعم Aspose.OCR .NET Framework 4.5 فما فوق؛ فقط أشر إلى ملفات DLL المناسبة.
 
 **س: ماذا لو كانت صوري بتدرج الرمادي**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

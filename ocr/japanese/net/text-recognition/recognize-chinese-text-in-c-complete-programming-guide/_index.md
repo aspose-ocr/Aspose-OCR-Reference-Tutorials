@@ -45,10 +45,6 @@ title: C#で中国語テキストを認識する – 完全プログラミング
 url: /ja/net/text-recognition/recognize-chinese-text-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で中国語テキストを認識する – 完全プログラミングガイド
 
 スクリーンショットから **中国語テキストを認識** したいが、インターネットサービスに依存したくないことはありませんか？ あなただけではありません。オフラインツールを作成する際に、多くの開発者が壁にぶつかります。特に対象言語が簡体字中国語の場合は顕著です。  
@@ -229,8 +225,3 @@ Confidence: 98.73%
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

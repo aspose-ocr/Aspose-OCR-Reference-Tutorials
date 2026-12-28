@@ -24,10 +24,6 @@ title: Come eseguire OCR in batch – Estrarre testo dalle scansioni in modo eff
 url: /it/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR in batch – Estrarre testo da scansioni in modo efficiente
 
 Ti sei mai chiesto **come eseguire OCR in batch** su una montagna di PDF scansionati senza perdere la pazienza? Non sei l'unico: gli sviluppatori chiedono continuamente, *“Come posso estrarre testo dalle scansioni in un solo passaggio?”* La buona notizia è che poche righe di Python possono trasformare questo compito noioso in una pipeline fluida e automatizzata.
@@ -228,8 +224,3 @@ Dovresti vedere il testo OCR‑estratto grezzo stampato nella console.
 Abbiamo appena illustrato **come eseguire OCR in batch** su un'intera directory di immagini scansionate e **estrarre testo dalle scansioni** in file JSON puliti e leggibili da macchine. L'approccio è deliberatamente semplice: configura il motore una volta, puntalo a una cartella e lascia che la libreria gestisca il lavoro pesante. Da qui puoi:
 
 - Collega il JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

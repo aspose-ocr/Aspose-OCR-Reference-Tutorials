@@ -51,10 +51,6 @@ title: Wie man OCR auf Bildern ausführt und handgeschriebenen Text erkennt
 url: /de/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR auf Bild ausführt und handgeschriebenen Text erkennt
 
 Haben Sie jemals versucht, **handgeschriebenen Text** von einem Foto zu **erkennen**, aber nur Kauderwelsch erhalten? Sie sind nicht allein. In vielen Projekten – Apps zum Erfassen von Belegen, Notiz‑Apps oder Archivierungs‑Tools – kann handschriftliches OCR sich anfühlen, als würde man einem sich bewegenden Ziel hinterherjagen.  
@@ -295,11 +291,6 @@ A: Für den produktiven Einsatz ist eine kommerzielle Lizenz des OCR‑Anbieters
 **Getestet mit:** Example OCR Library 3.2.1 (Java)  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -318,11 +309,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java Beispiel – Text aus Bild erkennen](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Bildvorverarbeitung Ocr in Java – Genauigkeit steigern, Text extrahieren](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Wie man GPU für Ocr in Java aktiviert – Text aus Bild erkennen](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

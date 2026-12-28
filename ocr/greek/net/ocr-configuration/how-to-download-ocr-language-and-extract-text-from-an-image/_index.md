@@ -76,10 +76,6 @@ title: Πώς να κατεβάσετε τη γλώσσα OCR και να εξά
 url: /el/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κατεβάσετε γλώσσα OCR και να εξάγετε κείμενο από μια εικόνα
 
 Αν χρειάζεστε να **κατεβάσετε γλώσσα OCR** πόρους και να εξάγετε κείμενο από μια εικόνα, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.OCR. Είτε η πηγή είναι ένα PNG που περιέχει κυριλλικούς χαρακτήρες είτε οποιαδήποτε άλλη υποστηριζόμενη μορφή, θα λάβετε μια πλήρη, εκτελέσιμη λύση.
@@ -272,8 +268,3 @@ dotnet run
 - [Πώς να εκτελέσετε OCR σε C# – Αναγνώριση κυριλλικού κειμένου με Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Πώς να κατεβάσετε πόρους OCR και να αναγνωρίσετε κείμενο από εικόνα σε C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [Πώς να κατεβάσετε το μοντέλο Aspose.OCR και να εξάγετε κείμενο από PNG σε C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

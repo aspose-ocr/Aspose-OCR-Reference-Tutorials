@@ -47,10 +47,6 @@ url: /ko/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET을 사용하여 이미지에서 텍스트 추출하는 방법
 
 ## 소개
@@ -193,10 +189,3 @@ A5: 네, 임시 라이선스를 [temporary license request page](https://purchas
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/net/ocr-optimization/)
 - [이미지에서 텍스트 추출 – Aspose.OCR을 이용한 OCR 설정](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

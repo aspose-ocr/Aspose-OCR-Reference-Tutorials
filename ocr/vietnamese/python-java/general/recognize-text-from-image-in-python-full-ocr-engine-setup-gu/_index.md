@@ -50,10 +50,6 @@ title: recognize text from image in Python – Full OCR Engine Setup Guide
 url: /vi/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh trong Python – Hướng dẫn thiết lập đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **recognize text from image** chỉ với vài dòng Python? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ quét biên lai, một phần mềm số hoá tài liệu, hay một dự án sở thích đơn giản, khả năng trích xuất văn bản từ hình ảnh là một kỹ năng mang lại lợi ích nhanh chóng.  
@@ -253,8 +249,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Nhận dạng Dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

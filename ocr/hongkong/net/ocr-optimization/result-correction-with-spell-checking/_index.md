@@ -13,10 +13,6 @@ url: /zh-hant/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 OCR 準確度：影像中的拼寫檢查
 
 當您使用光學字符辨識 (OCR) 時，最終目標是**提升 OCR 準確度**，使擷取的文字與原始影像完全相符。拼寫錯誤是常見的錯誤來源，尤其在來源影像雜訊較多或使用不常見字型時更是如此。Aspose.OCR for .NET 提供內建的拼寫檢查功能，不僅能校正這些錯誤，還允許您透過自訂字典擴充引擎。在本教學中，您將學習如何使用拼寫檢查提升 OCR 結果，查看前後對照的輸出，並了解如何依照特定語言需求調整校正流程。
@@ -166,10 +162,3 @@ A5：請前往[Aspose.OCR 論壇](https://forum.aspose.com/c/ocr/16)尋求社群
 **最後更新：** 2026-04-29  
 **測試環境：** Aspose.OCR for .NET 最新版本  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

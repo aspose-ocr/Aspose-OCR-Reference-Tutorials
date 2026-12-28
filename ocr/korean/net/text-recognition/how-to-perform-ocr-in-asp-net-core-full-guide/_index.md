@@ -30,10 +30,6 @@ title: ASP.NET Core에서 OCR을 수행하는 방법 – 전체 가이드
 url: /ko/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core에서 OCR 수행 방법 – 전체 가이드
 
 현대적인 웹 API에서 **OCR을 수행하는 방법**을 고민해 본 적 있나요? 머리카락이 빠질 정도로 복잡하게 만들 필요는 없습니다. 개발자들은 사용자에게 사진—예를 들어 영수증, 여권 스캔, 손글씨 메모—을 업로드하게 하고, 그 이미지에서 추출한 원시 텍스트를 JSON 형태로 반환해야 합니다.
@@ -237,8 +233,3 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 - [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [스트림에서 이미지 인식을 위해 Aspose 사용 방법 – OCR 이미지 인식](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

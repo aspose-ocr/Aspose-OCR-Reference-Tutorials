@@ -42,10 +42,6 @@ title: การประมวลผล OCR แบบชุดใน Python –
 url: /th/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผล OCR แบบชุดใน Python – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **การประมวลผล OCR แบบชุด** แต่ไม่แน่ใจว่าจะรันอย่างมีประสิทธิภาพบนหลายสิบหน้าแบบสแกนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อต้องสกัดข้อความจากชุดภาพโดยไม่ทำให้ CPU ทำงานหนักเกินไป  
@@ -251,8 +247,3 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

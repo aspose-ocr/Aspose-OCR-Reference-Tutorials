@@ -26,10 +26,6 @@ title: Come correggere l'inclinazione di un'immagine in C# – Guida completa al
 url: /it/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come deskeware un'immagine in C# – Guida completa al pre‑processing OCR
 
 Ti sei mai chiesto **come deskeware un'immagine** prima di inviarla a un motore OCR? Non sei l'unico. I documenti scansionati sono spesso inclinati, rumorosi o a basso contrasto, e questo compromette qualsiasi tentativo di riconoscimento del testo.  
@@ -240,8 +236,3 @@ Abbiamo coperto **come deskeware un'immagine** usando Aspose.OCR, dimostrato una
 Prossimi passi? Prova a sperimentare con diverse intensità dei filtri, aggiungi un `BinarizationFilter` per un output in puro bianco‑e‑nero, o invia l'immagine pulita a una pipeline NLP successiva. Lo stesso schema funziona per ricevute, passaporti e documenti storici.  
 
 Hai altre domande su **come usare OCR** in altri linguaggi o framework? Lascia un commento, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

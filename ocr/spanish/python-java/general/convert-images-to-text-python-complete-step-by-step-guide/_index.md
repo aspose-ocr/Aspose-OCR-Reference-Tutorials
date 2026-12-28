@@ -46,10 +46,6 @@ title: Convertir imágenes a texto con Python – Guía completa paso a paso
 url: /es/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir imágenes a texto con Python – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **convertir imágenes a texto python** sin buscar entre docenas de bibliotecas? No eres el único. Ya sea que estés digitalizando recibos antiguos, extrayendo datos de facturas escaneadas, o creando un archivo searchable de PDFs, convertir imágenes en archivos de texto plano es una tarea diaria para muchos desarrolladores.
@@ -254,8 +250,3 @@ Desde aquí podrías:
 - [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extraer texto de imágenes usando la operación OCR en carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

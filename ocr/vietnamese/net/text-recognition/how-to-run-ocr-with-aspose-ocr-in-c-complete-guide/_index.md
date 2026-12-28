@@ -24,10 +24,6 @@ title: Cách chạy OCR với Aspose OCR trong C# – Hướng dẫn đầy đ�
 url: /vi/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chạy OCR với Aspose OCR trong C# – Hướng dẫn toàn diện
 
 Nếu bạn đang thắc mắc **cách chạy OCR** trên ảnh biên lai bằng C#, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng ta sẽ thực hiện **trích xuất văn bản từ ảnh** và sau đó **chuyển ảnh sang JSON** hoặc **chuyển ảnh sang XML** bằng Aspose OCR—tất cả trong một chương trình tự chứa duy nhất.
@@ -255,8 +251,3 @@ Bây giờ bạn đã có thể **cách trích xuất văn bản** và nhận d�
 - Kết hợp Aspose OCR với mô hình máy học để tự động phân loại loại chi phí.
 
 Hãy thoải mái thử nghiệm—thay `receipt.png` bằng hoá đơn, danh thiếp, hoặc ghi chú viết tay. Mẫu này hoạt động đồng nhất cho
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

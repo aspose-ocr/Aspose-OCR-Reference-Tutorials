@@ -71,10 +71,6 @@ title: كيفية تحويل صورة إلى نص باستخدام OCR في Java
 url: /ar/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل صورة إلى نص باستخدام OCR في Java مع ملاحظات مكتوبة بخط اليد
 
 هل تساءلت يومًا **كيفية تحويل صورة إلى نص باستخدام OCR** عندما يكون المصدر قائمة بقالة مكتوبة بخط عشوائي أو مخطط محضر اجتماع؟ لست وحدك. في العديد من التطبيقات الواقعية، يحتاج المطورون إلى قراءة الملاحظات المكتوبة بخط اليد وتحويلها إلى نص قابل للبحث—دون الحاجة إلى إعادة كتابة يدوية.
@@ -329,11 +325,3 @@ public class SpellCorrectExample {
 - [How To Ocr Image In Java Handwritten Notes With Spell Check](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

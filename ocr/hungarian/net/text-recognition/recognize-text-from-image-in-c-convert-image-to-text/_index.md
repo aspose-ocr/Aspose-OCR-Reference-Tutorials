@@ -45,10 +45,6 @@ title: Szöveg felismerése képről C#-ban – Kép konvertálása szöveggé
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről C#‑ban – Kép konvertálása szöveggé
 
 Valaha szükséged volt **szöveg felismerésére képről**, de nem tudtad, melyik könyvtár teszi ezt meg egy nagy licencdíj nélkül? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk az Aspose OCR ingyenes Community módjának használatán, hogy **képet szöveggé konvertáljunk**, szöveget nyerjünk ki jpg fájlokból, és akár **beállítsuk az OCR nyelvet** többnyelvű helyzetekhez.
@@ -238,8 +234,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [szöveg felismerése képről több nyelven az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Képszöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

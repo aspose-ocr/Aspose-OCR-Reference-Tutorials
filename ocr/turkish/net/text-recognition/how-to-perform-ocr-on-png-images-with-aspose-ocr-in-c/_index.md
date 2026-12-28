@@ -54,10 +54,6 @@ title: C#'ta Aspose.OCR ile PNG görüntülerinde OCR nasıl yapılır
 url: /tr/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG görüntülerinde Aspose.OCR ile OCR Nasıl Yapılır (C#)
 
 Bir PNG dosyasında **OCR nasıl yapılır** ihtiyacınız varsa, bu kılavuz Aspose.OCR kullanarak PNG'yi metne dönüştürmek için tam adımları gösterir. Tarama belgelerinden Kiril alfabesi metni çıkartıyor olun ya da sadece PNG ekran görüntülerinden metin tanımlıyor olun, çözüm kutudan çıkar çıkmaz çalışır ve yalnızca birkaç satır C# kodu gerektirir.
@@ -315,8 +311,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C#'ta Aspose.OCR Modelini İndirme ve PNG'den Metin Çıkarma](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [C#'ta OCR Nasıl Yapılır – Aspose ile Kiril Metni Tanıma](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [C#'ta Toplu OCR – PNG Dosyalarından Metin Çıkarma İçin Hızlı Yöntem](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

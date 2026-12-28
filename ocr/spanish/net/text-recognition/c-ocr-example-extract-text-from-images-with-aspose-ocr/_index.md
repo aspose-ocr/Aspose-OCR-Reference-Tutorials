@@ -23,10 +23,6 @@ title: Ejemplo de OCR en C# – Extraer texto de imágenes con Aspose OCR
 url: /es/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ejemplo c# ocr – Extraer texto de imágenes con Aspose OCR
 
 ¿Alguna vez te has preguntado cómo **extraer texto de imagen c#** en tus proyectos sin volverte loco? Tal vez tengas un lote de recibos escaneados, PDFs multilingües o algunas capturas de pantalla que necesiten ser buscables. ¿La buena noticia? Con un solo **c# ocr example** puedes convertir esas imágenes en cadenas editables en segundos.
@@ -270,8 +266,3 @@ Si quieres seguir aprendiendo, prueba:
 - Experimentar con las propiedades de `Config` para afinar la precisión en escaneos de baja resolución.
 
 ¡Feliz codificación, y que tus resultados de OCR sean siempre precisos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

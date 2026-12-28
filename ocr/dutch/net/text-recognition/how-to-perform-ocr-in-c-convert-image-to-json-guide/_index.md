@@ -25,10 +25,6 @@ title: Hoe OCR uit te voeren in C# – Gids voor het converteren van een afbeeld
 url: /nl/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in C# – Afbeelding naar JSON gids
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een bon, factuur of een ander gescand document met C#? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze tekst moeten extraheren *en* de lay-out moeten behouden zonder uren te besteden aan het schrijven van aangepaste parsers.  
@@ -243,8 +239,3 @@ We hebben **hoe je OCR uitvoert** in C# van begin tot eind behandeld, laten zien
 Wat nu? Probeer de JSON in een database te laden, de begrenzingsvakken te visualiseren in een UI, of meerdere OCR‑runs te koppelen voor batchverwerking. Je kunt ook experimenteren met andere Aspose‑functies zoals handschrift‑herkenning of barcode‑detectie—beide passen natuurlijk in dezelfde pipeline.
 
 Als je tegen problemen aanloopt, bekijk dan opnieuw de foutoplossingstips in de “Load Image File C#” sectie, of verken de uitgebreide documentatie van Aspose voor geavanceerde instellingen. Veel plezier met coderen, en geniet van het omzetten van afbeeldingen naar gestructureerde data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

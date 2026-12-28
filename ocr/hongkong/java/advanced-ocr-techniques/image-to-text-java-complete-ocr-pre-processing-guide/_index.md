@@ -21,10 +21,6 @@ title: 圖像轉文字 Java – 完整 OCR 前處理指南
 url: /zh-hant/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – 完整 OCR 前處理指南
 
 有沒有需要把晃動、雜訊多的掃描檔轉成乾淨、可搜尋文字的時候，使用 **image to text java**？你並不孤單——開發者常常要對付傾斜的相片、斑點以及低對比度的列印，這些都會破壞 OCR 結果。好消息是，只要寫幾行 Aspose OCR Java 程式碼，就能顯著 **提升 OCR 準確度**，即使是最雜亂的圖片也不例外。
@@ -187,8 +183,3 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 接下來可以嘗試把擷取的文字匯入搜尋索引、送給語言模型做摘要，或是實驗其他前處理濾鏡（如對比度增強）。可能性無窮，而有了本篇奠定的基礎，擴充功能將變得輕而易舉。
 
 祝開發順利，願你的 OCR 永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

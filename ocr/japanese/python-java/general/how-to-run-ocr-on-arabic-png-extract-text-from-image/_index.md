@@ -20,10 +20,6 @@ title: アラビア語PNGでOCRを実行する方法 – 画像からテキス�
 url: /ja/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アラビア語 PNG で OCR を実行する方法 – 画像からテキストを抽出
 
 アラビア文字が含まれる画像で **OCR を実行する方法** を知りたくありませんか？スキャンした領収書や歴史的な写本、あるいはソーシャルメディアの投稿のスクリーンショットなど、検索可能な形式でテキストが必要になることがあります。右から左へ書く言語を扱う際に、この問題に直面する開発者は世界中にいます。
@@ -220,8 +216,3 @@ A: できます。`ocr_result` は通常 `get_confidences()` メソッドを提�
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

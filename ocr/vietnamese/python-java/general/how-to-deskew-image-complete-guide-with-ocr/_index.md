@@ -24,10 +24,6 @@ title: Cách chỉnh nghiêng ảnh – Hướng dẫn toàn diện với OCR
 url: /vi/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Thẳng Ảnh – Hướng Dẫn Đầy Đủ Với OCR
 
 Bạn đã bao giờ tự hỏi **cách định thẳng ảnh** xuất từ một máy quét rẻ tiền chưa? Bạn không phải là người duy nhất. Một trang lệch trông không chuyên nghiệp, và quan trọng hơn, độ nghiêng có thể làm rối bất kỳ engine OCR nào đang cố **nhận dạng văn bản từ ảnh**.  
@@ -202,8 +198,3 @@ Hãy thoải mái thử nghiệm các ngưỡng, bán kính giảm nhiễu khác
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới—tôi sẽ sẵn sàng giúp bạn tinh chỉnh pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

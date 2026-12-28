@@ -22,10 +22,6 @@ title: hướng dẫn OCR C# – Trích xuất văn bản tiếng Ả Rập từ
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Trích xuất văn bản tiếng Ả Rập từ hình ảnh
 
 Bạn đã bao giờ cần một **c# ocr tutorial** thực sự hoạt động trên tài liệu tiếng Ả Rập chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, chúng tôi gặp khó khăn khi cố gắng **extract arabic text** từ một bức ảnh đã quét, và các đoạn mã “image to text c#” thông thường thường bỏ qua ngôn ngữ hoặc yêu cầu cấu hình phức tạp.  
@@ -231,8 +227,3 @@ Bây giờ bạn có nền tảng vững chắc cho các nhiệm vụ **recogniz
 Có câu hỏi hoặc hình ảnh khó xử lý? Để lại bình luận, chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ, và tận hưởng việc biến hình ảnh thành văn bản có thể tìm kiếm!
 
 ![hướng dẫn c# ocr trích xuất văn bản tiếng Ả Rập từ hình ảnh](https://example.com/placeholder-image.jpg "hướng dẫn c# ocr – trích xuất văn bản tiếng Ả Rập từ hình ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

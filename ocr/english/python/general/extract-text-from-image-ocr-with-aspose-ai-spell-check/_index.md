@@ -23,10 +23,6 @@ title: extract text from image – OCR with Aspose AI Spell‑Check
 url: /python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image – Complete OCR & Spell‑Check Guide
 
 Ever needed to **extract text from image** but weren't sure which library would give you both speed and accuracy? You're not the only one. In many real‑world projects—think invoice processing, receipt digitisation, or scanning contracts—getting clean, searchable text from a picture is the first hurdle.
@@ -221,8 +217,3 @@ A: Roughly 1.5 GB for the quantised `q4_k_m` version. It’s cached after the 
 In this tutorial we demonstrated how to **extract text from image** using Aspose OCR, configure a tiny AI model, apply a spell‑check post‑processor, and safely **release GPU resources**. The workflow covers everything from loading the picture to cleaning up after yourself, giving you a reliable pipeline for **recognize text from invoice** scenarios.
 
 Next steps? Try swapping the spell‑check for a custom entity‑extraction model
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

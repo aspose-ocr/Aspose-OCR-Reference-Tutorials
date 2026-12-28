@@ -31,10 +31,6 @@ title: Ekstrak Teks dari Gambar dengan Python – Kenali Teks dengan Cepat
 url: /id/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Python – Kenali Teks dengan Cepat
 
 Pernah butuh **ekstrak teks dari gambar** tetapi tidak tahu pustaka mana yang harus dipilih? Jika Anda pernah bertanya pada diri sendiri *bagaimana cara mengenali teks dari gambar* tanpa harus menggunakan alat eksternal, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membuat sebuah mesin OCR kecil, mengarahkannya ke sebuah gambar, dan mengambil teksnya—tidak lebih, tidak kurang.
@@ -202,8 +198,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑demi‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ubah Gambar menjadi Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

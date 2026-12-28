@@ -24,12 +24,6 @@ title: Aspose AI के साथ OCR कैसे चलाएँ – चरण
 url: /hi/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI के साथ OCR चलाने का तरीका – पूर्ण गाइड
 
 क्या आपने कभी **OCR कैसे चलाएँ** स्कैन किए गए इनवॉइस पर और बिना टाइपो सुधारने में घंटों खर्च किए साफ़ नंबर प्राप्त करने के बारे में सोचा है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में क्लासिक OCR इंजन से निकला कच्चा टेक्स्ट अभी भी अनचाहे अक्षर, टूटे हुए मुद्रा प्रतीक, या गड़बड़ अंकों को रखता है—विशेषकर जब स्रोत छवि शोरयुक्त हो।  
@@ -222,8 +216,3 @@ ai.free_resources()
 हमने **how to run OCR** को Aspose के साथ कवर किया, ऑन‑डिमांड Hugging Face मॉडल डाउनलोड किया, एक प्रॉम्प्ट तैयार किया जो **corrects OCR errors** करता है, और अंत में **free gpu memory** किया ताकि आपका वर्कस्टेशन उत्तरदायी बना रहे। पूरा वर्कफ़्लो एक ही, स्व-निहित Python फ़ाइल में फिट हो जाता है—कोई बाहरी स्क्रिप्ट नहीं, कोई मैन्युअल मॉडल हैंडलिंग नहीं, और कोई लटकी हुई GPU अलोकेशन नहीं।
 
 अगले कदम? `financial_prompt` को किसी अन्य प्रॉम्प्ट से बदलकर देखें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

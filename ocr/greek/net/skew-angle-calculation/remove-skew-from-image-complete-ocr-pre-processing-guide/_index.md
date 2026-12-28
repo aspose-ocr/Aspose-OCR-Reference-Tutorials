@@ -24,10 +24,6 @@ title: Αφαίρεση κλίσης από την εικόνα – Πλήρης
 url: /el/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση Κλίσης από Εικόνα – Πλήρης Οδηγός Προεπεξεργασίας OCR
 
 Έχετε ποτέ χρειαστεί να **αφαιρέσετε κλίση από εικόνα** πριν τη δώσετε σε μια μηχανή OCR; Δεν είστε ο μόνος—σκανάρισμα εγγράφων, φωτογραφίες αποδείξεων ή στιγμιότυπα συχνά έρχονται κεκλιμένα, και αυτή η μικρή γωνία μπορεί να υπονομεύσει την αναγνώριση κειμένου.  
@@ -221,8 +217,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσθέσετε ένα `BinarizeFilter` για εξαναγκασμό εξόδου μαύρο‑άσπρου, ή πειραματιστείτε με διαφορετικά επίπεδα `ContrastBoostFilter` για να δείτε πώς επηρεάζουν την ακρίβεια αναγνώρισης. Όσο περισσότερο παίζετε με την αλυσίδα, τόσο καλύτερα θα καταλάβετε πώς κάθε φίλτρο συμβάλλει σε ένα καθαρό αποτέλεσμα OCR.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι οι εικόνες σας να παραμένουν πάντα ευθυγραμμισμένες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

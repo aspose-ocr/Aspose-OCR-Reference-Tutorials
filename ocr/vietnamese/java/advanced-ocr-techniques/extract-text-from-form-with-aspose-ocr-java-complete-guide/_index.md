@@ -50,10 +50,6 @@ title: Trích xuất văn bản từ mẫu bằng Aspose OCR Java – Hướng d
 url: /vi/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Mẫu với Aspose OCR Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ mẫu** nhưng không chắc cách chỉ định đúng các trường mình quan tâm? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn khi một mẫu được quét có nền ồn ào hoặc lề không mong muốn. Tin tốt là gì? Với Aspose OCR cho Java, bạn có thể tập trung vào một hình chữ nhật cụ thể, tự động chỉnh sửa góc nghiêng và lấy ra văn bản sạch chỉ trong vài dòng code.
@@ -249,8 +245,3 @@ Tiếp theo bạn muốn làm gì? Hãy thử mở rộng ROI để bắt nhiề
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

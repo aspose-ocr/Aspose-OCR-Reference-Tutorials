@@ -55,10 +55,6 @@ title: Αναγνώριση κειμένου από εικόνα με χρήση
 url: /el/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα χρησιμοποιώντας Aspose OCR GPU
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναγνωρίσετε κείμενο από εικόνα** χωρίς να γράψετε χίλιες γραμμές κώδικα; Δεν είστε ο μόνος. Είτε σαρώνετε αποδείξεις για εκθέσεις εξόδων είτε μετατρέπετε χειρόγραφες σημειώσεις σε αναζητήσιμα PDF, η λήψη καθαρού απλού κειμένου από μια εικόνα είναι μια κοινή ανάγκη.
@@ -256,8 +252,3 @@ ocrEngine.Settings.Language = OcrLanguage.French;
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

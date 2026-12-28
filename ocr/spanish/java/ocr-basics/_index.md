@@ -10,10 +10,6 @@ url: /es/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer Imágenes de Texto – Conceptos Básicos de OCR
 
 ## Introducción
@@ -176,10 +172,3 @@ Aprende a ejecutar OCR en una imagen con Aspose.OCR para Java paso a paso.
 **Última actualización:** 2025-12-08  
 **Probado con:** Aspose.OCR para Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

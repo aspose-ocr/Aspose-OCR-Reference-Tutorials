@@ -24,10 +24,6 @@ title: Como Ler Recibo em C# – Guia Completo para Extrair Texto de Imagem
 url: /pt/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler Recibo em C# – Guia Completo
 
 Já se perguntou **how to read receipt** imagens programaticamente? Talvez você esteja construindo um aplicativo de controle de despesas e precise extrair itens de linha de uma foto de um recibo de supermercado. Na minha experiência, o maior ponto crítico é transformar aquele JPEG borrado em dados estruturados que você realmente pode usar. A boa notícia? Com algumas linhas de C# e Aspose OCR você pode **extract text from image**, então **convert image to JSON** de uma forma que parece quase mágica.
@@ -257,8 +253,3 @@ Próximos passos que você pode explorar:
 - **Swap Aspose OCR** por outro motor (Tesseract, Microsoft Azure OCR) se a licença for um problema — apenas mantenha o mesmo padrão “load image file C#”.
 
 Sinta‑se à vontade para experimentar, quebrar coisas e depois voltar aqui para um refresco. Se você encontrar algum problema, a comunidade (e os fóruns da Aspose) são ótimos lugares para perguntar. Feliz codificação, e aproveite transformar esses recibos de papel em dados limpos e pesquisáveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

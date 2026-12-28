@@ -69,12 +69,6 @@ url: /hi/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR इमेज पहचान में थ्रेशोल्ड मान सेट करें
 
 Aspose.OCR for .NET की रोमांचक दुनिया में आपका स्वागत है! इस ट्यूटोरियल में आप **थ्रेशोल्ड कैसे सेट करें** सीखेंगे, Aspose.OCR की क्षमताओं में गहराई तक उतरेंगे—एक शक्तिशाली टूल जो .NET एप्लिकेशन्स में ऑप्टिकल कैरेक्टर रिकग्निशन को आसान बनाता है। चाहे आप अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, हम आपको हर कदम पर मार्गदर्शन करेंगे ताकि आप OCR की सटीकता बढ़ा सकें और इमेज OCR परिणामों को भरोसेमंद तरीके से पहचान सकें।
@@ -234,10 +228,3 @@ A5: सभी फीचर्स अनलॉक करने के लिए �
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

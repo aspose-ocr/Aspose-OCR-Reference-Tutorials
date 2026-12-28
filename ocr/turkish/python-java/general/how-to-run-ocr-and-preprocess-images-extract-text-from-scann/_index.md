@@ -24,10 +24,6 @@ title: OCR Nasıl Çalıştırılır ve Görüntüler Nasıl Ön İşlenir – T
 url: /tr/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Nasıl Çalıştırılır – Görsellerden Metin Çıkarma İçin Tam Kılavuz
 
 Hiç **OCR nasıl çalıştırılır** diye merak ettiniz mi, dağınık taranmış bir formdan temiz, aranabilir metin elde etmek? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede ham görüntü, lekeler, dengesiz aydınlatma ve OCR’ın kutudan çıktığı gibi zorlanmasına neden olan diğer tuhaflıklarla dolu.  
@@ -176,8 +172,3 @@ Bu genişletmeler, çözümünüzü tek bir formdan kurumsal ölçekli belge al�
 **OCR nasıl çalıştırılır** konusunu baştan sona ele aldık, **görüntüyü ön‑işleme** ile **gürültüyü azaltma** yöntemlerini gösterdik ve **görüntüden metin çıkarma** için temiz, tekrarlanabilir bir betik sunduk. Ana çıkarım? Birkaç basit filtre—ikilileştirme ve median blur—gürültülü bir taramayı güvenilir bir veri kaynağına dönüştürerek saatlerce manuel temizlikten tasarruf sağlar.
 
 Kendi belgelerinizle betiği deneyin, eşik değerlerini ayarlayın ve doğruluğun nasıl yükseldiğini izleyin. Hazır olduğunuzda toplu işleme keşfedin ya da çıktıyı bir veritabanına entegre ederek aranabilir arşivler oluşturun. İyi kodlamalar, OCR’ınız daima kusursuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

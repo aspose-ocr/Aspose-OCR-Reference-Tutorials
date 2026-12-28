@@ -20,10 +20,6 @@ title: Pythonで手書き文字を認識する – OCRエンジンチュート�
 url: /ja/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで手書き文字を認識する – OCRエンジンチュートリアル
 
 手書き文字を**認識**したくて、でも「どこから始めればいいの？」で行き詰まったことはありませんか？ あなただけではありません。会議のメモをデジタル化したり、スキャンしたフォームからデータを抽出したりする場合、信頼できるOCR結果を得るのはユニコーンを追いかけるように感じるかもしれません。  
@@ -193,8 +189,3 @@ python handwriting_ocr.py
 - **UI統合:** Flask や FastAPI と組み合わせて、ウェブベースのアップロードサービスを提供します。  
 
 特定の画像フォーマットについて質問がある、またはモデルのチューニングが必要ですか？下にコメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

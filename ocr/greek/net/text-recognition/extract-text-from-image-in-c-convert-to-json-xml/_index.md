@@ -25,10 +25,6 @@ title: Ανάκτηση κειμένου από εικόνα σε C# – Μετ�
 url: /el/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από εικόνα σε C# – Μετατροπή σε JSON & XML
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** σε ένα έργο .NET αλλά να νιώσατε κολλημένοι στο “πώς θα πάρω πραγματικά τα δεδομένα έξω;” Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—σκεφτείτε επεξεργασία τιμολογίων, σάρωση αποδείξεων ή επαλήθευση ταυτοτήτων—η λήψη των ακατέργαστων χαρακτήρων από μια εικόνα είναι το πρώτο, κρίσιμο βήμα.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Να γνωρίζετε ότι τα ευρύτερα σύνολα γλωσσών μπορεί να
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

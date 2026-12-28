@@ -71,10 +71,6 @@ title: Comment OCR une image en texte en Java avec des notes manuscrites
 url: /fr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer la reconnaissance OCR d'image en texte en Java avec des notes manuscrites
 
 Vous vous êtes déjà demandé **comment faire de l'OCR d'image en texte** lorsque la source est une liste de courses griffonnée ou un croquis de compte‑rendu de réunion ? Vous n'êtes pas seul. Dans de nombreuses applications réelles, les développeurs doivent lire des notes manuscrites et les transformer en texte indexable — sans saisie manuelle requise.  
@@ -315,11 +311,3 @@ Des questions sur un cas particulier, ou vous souhaitez partager comment vous av
 - [Comment faire de l'OCR d'image en Java avec des notes manuscrites et correction orthographique](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Prétraiter l'image OCR en Java pour améliorer la précision et extraire le texte](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extraire le texte d'une image avec Aspose OCR Java – Guide rapide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

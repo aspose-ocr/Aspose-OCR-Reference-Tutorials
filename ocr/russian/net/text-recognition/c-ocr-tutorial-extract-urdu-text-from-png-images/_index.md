@@ -23,10 +23,6 @@ title: C# OCR‑урок – извлечение текста на урду и�
 url: /ru/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Извлечение текста на урду из PNG‑изображений
 
 Когда‑нибудь вам нужен был **c# ocr tutorial**, который действительно извлекает текст на урду из PNG‑файла? Вы не одиноки. Во многих проектах — обработка счетов, архивирование документов или даже быстрый инструмент перевода — вы столкнётесь с задачей распознавания текстовых данных изображения, и язык имеет значение.  
@@ -225,8 +221,3 @@ class Program
 Далее попробуйте экспериментировать с **recognize text image** на многостраничных PDF (сначала конвертируйте каждую страницу в PNG) или интегрировать API перевода, чтобы автоматически преобразовывать извлечённый урду‑текст в английский. Возможности безграничны, как только вы освоите этот базовый рабочий процесс.
 
 Счастливого кодинга, и пусть результаты OCR будут кристально‑чистыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

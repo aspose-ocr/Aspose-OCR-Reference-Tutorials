@@ -52,10 +52,6 @@ title: Java에서 Aspose를 사용한 OCR 이미지 전처리 – 가이드
 url: /ko/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 Java OCR용 이미지 전처리 – 가이드
 
 노이즈가 많은 스캔에서 텍스트를 추출하려고 하면 OCR 정확도가 얼마나 빠르게 떨어지는지 경험해 보셨을 겁니다. **이미지 전처리 for OCR**은 인식 엔진이 실행되기 전에 사진을 정리하는 일련의 단계이며, 점을 제거하고, 기울어진 페이지를 바로잡으며, 대비를 선명하게 합니다. 이 튜토리얼에서는 Aspose OCR을 사용해 이러한 필터를 적용하는 완전한 실행 가능한 Java 예제를 단계별로 살펴보고, 각 필터가 왜 중요한지, 그리고 어떤 결과를 기대할 수 있는지 설명합니다.
@@ -225,8 +221,3 @@ A: 예. 유효한 Aspose OCR 라이선스는 평가 제한을 해제하고 전�
 - [Aspose OCR 전체 Java OCR 튜토리얼로 이미지 텍스트 인식](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose 전체 Java 가이드로 OCR에서 이미지 노이즈 감소](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Aspose.OCR 감지 영역 모드로 Java 이미지에서 텍스트 추출](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

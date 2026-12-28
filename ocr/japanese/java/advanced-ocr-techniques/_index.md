@@ -7,10 +7,6 @@ weight: 22
 url: /ja/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高度な OCR 技術
 
 ## 導入
@@ -251,11 +247,3 @@ Aspose.OCR for Java を使用して、大量の文書から高速かつ正確に
 画像を前処理して OCR の精度を高め、テキスト抽出を最適化する方法を解説します。
 ### [Aspose OCR を使用して Java で画像からテキストを認識する方法](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Java と Aspose OCR を使用して画像からテキストを認識する方法を学びましょう。このガイドでは、jpg からテキストを抽出する方法と OCR の精度を向上させる方法も紹介しています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

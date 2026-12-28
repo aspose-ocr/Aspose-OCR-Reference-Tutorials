@@ -23,10 +23,6 @@ title: Hur man räta upp en bild och extrahera text i C# – Komplett guide
 url: /sv/net/ocr-optimization/how-to-deskew-image-and-extract-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här deskewar du en bild och extraherar text i C# – Komplett guide
 
 Har du någonsin funderat **hur man deskewar bild**‑filer innan de matas in i en OCR‑motor? Du är inte ensam. En sned skanning kan förvandla ett perfekt textutdrag till ett gissningsspel, särskilt när bilden också är brusig eller har låg kontrast. I den här handledningen går vi igenom exakt hur du räta upp, rensar och ljusar upp en bild så att du kan **extrahera text från bild** på ett pålitligt sätt. På vägen täcker vi också **hur man tar bort brus**, **hur man ökar kontrasten**, och slutligen **hur man extraherar text** med Aspose.OCR.
@@ -241,8 +237,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

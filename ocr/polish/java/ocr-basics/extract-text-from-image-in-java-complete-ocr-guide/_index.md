@@ -51,10 +51,6 @@ title: Wyodrębnianie tekstu z obrazu w Javie – Kompletny przewodnik OCR
 url: /pl/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Javie – Kompletny przewodnik OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, którą bibliotekę Java wybrać? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz paragony, skanujesz pliki PDF, czy tworzysz przeszukiwalne archiwum, wyciąganie tekstu z pliku PNG jest codziennym problemem dla wielu programistów.
@@ -320,8 +316,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

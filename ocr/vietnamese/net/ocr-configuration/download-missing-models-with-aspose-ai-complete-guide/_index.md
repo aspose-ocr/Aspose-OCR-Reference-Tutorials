@@ -36,10 +36,6 @@ title: Tải xuống các mô hình thiếu với Aspose AI – hướng dẫn �
 url: /vi/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải xuống các mô hình còn thiếu với Aspose AI – hướng dẫn đầy đủ
 
 Nếu bạn cần **download missing models** cho Aspose AI, hướng dẫn này sẽ chỉ cho bạn cách bật việc tự động lấy mô hình và gắn một post‑processor trong C#. Bạn sẽ thấy SDK có thể **auto‑download AI models**, cấu hình một bộ xử lý kiểm tra chính tả, và chạy nó trên bất kỳ đoạn văn bản nào.
@@ -257,17 +253,10 @@ Thử nghiệm với các nguồn đầu vào khác nhau — PDF, Word, hoặc c
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Calculate OCR with Aspose.OCR for .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

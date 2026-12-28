@@ -66,10 +66,6 @@ title: Aspose OCR을 사용하여 이미지에서 표 추출 – 완전한 C# �
 url: /ko/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 표 추출 – 완전한 C# 가이드
 
 이미지에서 **표를 추출**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 혼자가 아닙니다; 많은 개발자들이 스캔한 청구서나 영수증을 사용 가능한 데이터로 변환하려 할 때 이 장벽에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 C# 코드만으로 **이미지를 표로 변환**할 수 있습니다.
@@ -336,8 +332,3 @@ class Program
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

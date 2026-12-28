@@ -24,10 +24,6 @@ title: C#'ta Görüntünün Eğikliğini Düzeltme ve OCR Çalıştırma – Tam
 url: /tr/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Eğriltmeyi Düzeltme ve C#'ta OCR Çalıştırma – Tam Kılavuz
 
 Eğer OCR çalıştırmadan önce **görüntüyü eğriltmeyi düzeltme** hakkında hiç merak ettiyseniz, doğru yerdesiniz. Bu öğreticide kontrast artırma, OCR için bir görüntüyü yükleme ve sonunda Aspose OCR ile **taramadan metin çıkarma** adımlarını göstereceğiz.  
@@ -212,8 +208,3 @@ Bunların tümü, ele aldığımız temel kavramlar üzerine kuruludur: **görü
 C#'ta **görüntüyü eğriltmeyi düzeltme** ve OCR çalıştırma için eksiksiz, üretime hazır bir yöntemi yeni gösterdik. Bir eğriltme filtresi, bir gürültü azaltma adımı, bir kontrast artırma ve bir ikilileştiriciyi zincirleyerek, Aspose OCR'nin güvenilir bir şekilde **taramadan metin çıkarma** yapmasını sağlayan temiz bir girdi elde edersiniz.  
 
 Kodu çalıştırın, filtre parametrelerini kendi belgeleriniz için ayarlayın ve tanıma doğruluğunun ne kadar hızlı arttığını görün. Sorularınız mı var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

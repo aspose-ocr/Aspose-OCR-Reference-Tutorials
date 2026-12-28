@@ -27,10 +27,6 @@ title: Jak przeprowadzić wsadowe OCR przy użyciu Aspose OCR – Pełny przewod
 url: /pl/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonywać OCR wsadowo przy użyciu Aspose OCR – Pełny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś **jak wykonywać OCR wsadowo** na całym folderze zeskanowanych PDF‑ów lub zdjęć, nie pisząc osobnego skryptu dla każdego pliku? Nie jesteś sam. W wielu rzeczywistych pipeline’ach będziesz musiał **wyodrębniać tekst z obrazów**, usuwać błędy ortograficzne i w końcu zwolnić wszelkie zasoby AI, które przydzieliłeś. Ten tutorial pokazuje dokładnie, jak to zrobić przy użyciu Aspose OCR, lekkiego post‑procesora AI oraz kilku linijek Pythona.
@@ -210,8 +206,3 @@ Z tego miejsca możesz:
 Wykonywanie OCR wsadowo nie musi być uciążliwe. Korzystając z Aspose OCR razem z lekkim modelem AI, otrzymujesz **kompleksowe rozwiązanie**, które **wyodrębnia tekst z obrazów**, **stosuje sprawdzanie pisowni**, **koryguje błędy OCR** i **czysto zwalnia zasoby AI**. Wypróbuj skrypt na folderze testowym, dostosuj liczbę warstw GPU do swojego sprzętu i będziesz mieć gotowy do produkcji pipeline w kilka minut.
 
 Masz pytania dotyczące dostosowywania modelu, obsługi PDF‑ów lub integracji tego w usłudze webowej? zostaw komentarz poniżej lub napisz do mnie na GitHubie. Szczęśliwego kodowania i niech Twój OCR będzie zawsze precyzyjny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

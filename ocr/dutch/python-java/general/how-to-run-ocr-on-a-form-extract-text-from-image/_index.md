@@ -23,10 +23,6 @@ title: hoe OCR op een formulier uit te voeren – tekst uit afbeelding extrahere
 url: /nl/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe OCR uit te voeren op een formulier – tekst uit afbeelding halen
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een gescand document zonder uren te verspillen aan obscure bibliotheken? Je bent niet de enige. In veel projecten—of het nu gaat om het digitaliseren van facturen, het archiveren van contracten, of het halen van gegevens uit handgeschreven formulieren—is het kunnen **tekst uit afbeelding halen** een dagelijks pijnpunt.
@@ -152,8 +148,3 @@ We hebben alles behandeld wat je nodig hebt om **hoe OCR uit te voeren** op een 
 Volgende stappen? Probeer de JPEG te vervangen door een multi‑page TIFF, experimenteer met verschillende confidence‑drempels, of integreer de output in een database voor geautomatiseerde gegevensinvoer. De mogelijkheden zijn net zo breed als de documenten die je moet verwerken.
 
 Heb je meer vragen over OCR, beeld‑preprocessing, of licenties? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

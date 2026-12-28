@@ -73,10 +73,6 @@ title: Voer OCR uit op een afbeelding met Python – Complete stap‑voor‑stap
 url: /nl/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding met Python – Complete stap‑voor‑stap gids
 
 Heb je ooit **OCR uitvoeren op afbeelding** bestanden nodig gehad, maar wist je niet hoe je er betrouwbare tekst uit kon halen? Je bent niet de enige—veel ontwikkelaars stuiten op hetzelfde probleem wanneer de geëxtraheerde woorden er wankel uitzien en de vertrouwensscore een mysterie is.
@@ -323,8 +319,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe drempelwaarde in OCR‑beeldherkenning instellen](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Hoe Aspose OCR gebruiken voor JSON‑resultaat in beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

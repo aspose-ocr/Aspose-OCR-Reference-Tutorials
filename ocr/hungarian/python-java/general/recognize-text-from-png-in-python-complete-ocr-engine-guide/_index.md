@@ -51,10 +51,6 @@ title: Szöveg felismerése PNG-ből Pythonban – Teljes OCR motor útmutató
 url: /hu/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg felismerése PNG‑ből Pythonban – Teljes OCR motor útmutató
 
 Szükséged volt már **szöveg felismerésére PNG** fájlokból, de nem tudtad, melyik Python könyvtárat válaszd? Nem vagy egyedül. Legyen szó beolvasott kézikönyvek digitalizálásáról, sorozatszámok kinyeréséről termékcímkékről, vagy adatok kinyeréséről egy technikai dokumentum képből, egy megbízható OCR csővezeték órákat takaríthat meg a kézi másolás‑beillesztés helyett.
@@ -218,8 +214,6 @@ Ez hasznos, ha a **extract text from technical document image** többnyelvű tá
 
 Az alábbiakban a teljes, azonnal futtatható szkript látható, amely mindent összekapcsol. Mentsd `ocr_technical_doc.py` néven, és cseréld le a `YOUR_DIRECTORY/technical_doc.png`‑t a saját PNG‑ed elérési útjára.
 
-
-
 ## Mit tanulj meg legközelebb?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -227,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

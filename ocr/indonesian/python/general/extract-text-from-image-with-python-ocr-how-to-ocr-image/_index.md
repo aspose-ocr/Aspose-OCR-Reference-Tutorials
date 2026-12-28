@@ -57,10 +57,6 @@ title: Ekstrak Teks dari Gambar dengan Python OCR – Cara Melakukan OCR pada Ga
 url: /id/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Python OCR – Cara OCR Gambar
 
 Pernahkah Anda perlu **ekstrak teks dari gambar** tetapi tidak yakin perpustakaan mana yang dapat menangani simbol aneh seperti “Ł”, “Ž”, atau “ß”? Anda tidak sendirian. Dalam banyak proyek dunia‑nyata—pikirkan kwitansi yang dipindai, tanda multibahasa, atau dokumen bersejarah—kemampuan untuk **mengenali karakter khusus** dapat menjadi perbedaan antara dataset yang dapat digunakan dan jalan buntu.
@@ -292,8 +288,3 @@ Cobalah, sesuaikan pengaturan bahasa, dan saksikan data Anda menjadi dapat dicar
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

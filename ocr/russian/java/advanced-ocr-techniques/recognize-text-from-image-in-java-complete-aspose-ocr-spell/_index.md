@@ -59,10 +59,6 @@ title: Распознавание текста с изображения в Java
 url: /ru/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание текста с изображения в Java – Полное руководство по проверке орфографии Aspose OCR
 
 Когда‑нибудь вам нужно было **распознать текст с изображения**, но вы боялись, что вывод будет полон опечаток? Вы не одиноки. Во многих проектах сканирования чеков или оцифровки документов необработанный OCR‑текст выглядит так, будто его печалил сонный кот. Хорошая новость? С Aspose OCR вы можете превратить этот шумный дамп в чистый, проверенный орфографией текст — прямо в Java.
@@ -277,8 +273,3 @@ Total: $12.99
 - [распознавание текста с изображения с Aspose OCR – Полный учебник по Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Как выполнять OCR текста изображения с выбором языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

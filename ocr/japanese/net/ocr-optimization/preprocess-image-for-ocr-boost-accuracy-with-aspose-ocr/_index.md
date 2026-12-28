@@ -21,10 +21,6 @@ title: OCR用画像の前処理 – Aspose OCRで精度向上
 url: /ja/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 用画像前処理 – 完全な C# チュートリアル
 
 スキャンした画像を **OCR 用に前処理** したいけれど、どのフィルターが実際に効果があるのか分からないことはありませんか？ あなただけではありません――スキャンしたページはしばしば傾いていたり、斑点があったり、単にノイズが多かったりして、どんな OCR エンジンでも認識が困難になります。  
@@ -171,8 +167,3 @@ Thank you for your business!
 次のステップに進みませんか？認識結果を CSV に書き出したり、検索インデックスに投入したり、`ContrastFilter` や `SharpenFilter` といった他の Aspose フィルターを試したりしてみてください。堅実な前処理と強力な OCR エンジンを組み合わせれば、可能性は無限大です。
 
 Happy coding, and may your scans always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

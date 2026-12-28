@@ -53,10 +53,6 @@ title: Maak In‑Memory Stream BytesIO Python – Volledige gids voor Aspose OCR
 url: /nl/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In‑Memory Stream BytesIO Python – Volledige gids voor Aspose OCR‑licenties
 
 Heb je ooit moeten **create in‑memory stream BytesIO Python** zodat je een licentie direct in een bibliotheek kunt laden zonder het bestandssysteem aan te raken? Je bent niet de enige. Bij het werken met de Aspose OCR Python SDK stuiten veel ontwikkelaars op de fout “license file not found” omdat ze proberen een licentie van schijf te laden in plaats van een in‑memory bron.
@@ -231,8 +227,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Afbeeldingstekst extraheren in C# met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

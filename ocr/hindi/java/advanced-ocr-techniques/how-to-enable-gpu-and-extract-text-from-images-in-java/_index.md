@@ -48,10 +48,6 @@ title: जावा में GPU को सक्षम कैसे करे�
 url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-and-extract-text-from-images-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में GPU सक्षम करने और छवियों से टेक्स्ट निकालने का तरीका
 
 यदि आपको ऑप्टिकल कैरेक्टर रिकग्निशन के लिए **GPU कैसे सक्षम करें** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। GPU एक्सेलेरेशन को चालू करके आप **छवि से टेक्स्ट पहचान** फ़ाइलों को CPU‑केवल प्रोसेसिंग की तुलना में कई गुना तेज़ी से कर सकते हैं। उदाहरण में Aspose OCR for Java का उपयोग किया गया है, लेकिन ये अवधारणाएँ किसी भी GPU‑संगत OCR लाइब्रेरी पर लागू होती हैं।
@@ -236,8 +232,3 @@ public class GpuEnabledOcrExample {
 - [Java में Aspose OCR का उपयोग करके छवि से टेक्स्ट पढ़ने का तरीका – पूर्ण गाइड](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [image to text java: Aspose.OCR के साथ छवि को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak vypsat modely v Aspose OCR AI – průvodce pro Python
 url: /cs/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypsat modely v Aspose OCR AI – Průvodce pro Python
 
 Už jste se někdy zamysleli **nad tím, jak vypsat modely**, které jsou již nainstalovány ve vašem počítači při práci s Aspose OCR AI? Nejste v tom jediní. V mnoha projektech potřebujete ověřit složku s modely, potvrdit, které modely jsou přítomny, nebo dokonce ladit problém s chybějícím modelem – a to vše bez opuštění Python REPL.
@@ -243,8 +239,3 @@ Další kroky? Zkuste vyměnit výchozí model za model pro ručně psaný text,
 ![Snímek obrazovky jak vypsat modely](https://example.com/images/how-to-list-models.png "Jak vypsat modely")
 
 *Text obrázku:* **snímek obrazovky jak vypsat modely** (splňuje požadavek na primární klíčové slovo).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

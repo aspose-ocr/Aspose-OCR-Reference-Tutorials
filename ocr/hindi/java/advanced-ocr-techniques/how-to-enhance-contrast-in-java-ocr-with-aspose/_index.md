@@ -63,10 +63,6 @@ title: Aspose के साथ जावा OCR में कंट्रास�
 url: /hi/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR में कॉन्ट्रास्ट कैसे बढ़ाएँ Aspose के साथ
 
 क्या आपने कभी **कॉन्ट्रास्ट बढ़ाने** के बारे में सोचा है जब आप हिलती-डुलती, शोर वाली फोटो पर OCR चला रहे हों? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे मोबाइल फोन पर रसीद स्कैन करना या स्कैन किए गए फॉर्म से डेटा निकालना—कच्ची छवि बिल्कुल भी परिपूर्ण नहीं होती। सौभाग्य से, Aspose OCR for Java आपको एक साफ‑सुथरा प्री‑प्रोसेसिंग पाइपलाइन देता है जो **छवि से टेक्स्ट पहचान** सकता है भले ही स्रोत एक खराब सेल्फी जैसा दिखे।
@@ -233,8 +229,3 @@ public class FilterPipelineDemo {
 - [Aspose OCR के साथ टेक्स्ट इमेज पहचान – पूर्ण Java OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR का उपयोग करके Java में स्क्यू एंगल कैसे निकालें](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

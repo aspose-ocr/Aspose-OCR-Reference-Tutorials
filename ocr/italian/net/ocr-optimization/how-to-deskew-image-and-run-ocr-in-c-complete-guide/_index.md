@@ -26,10 +26,6 @@ title: Come correggere l'inclinazione di un'immagine ed eseguire OCR in C# – G
 url: /it/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine ed eseguire OCR in C# – Guida completa
 
 Se ti sei mai chiesto **come correggere l'inclinazione di un'immagine** prima di eseguire l'OCR, sei nel posto giusto. In questo tutorial ti guideremo attraverso l'aumento del contrasto, il caricamento di un'immagine per l'OCR e infine **estrarre il testo dalla scansione** con Aspose OCR.  
@@ -214,8 +210,3 @@ Tutti questi si basano sui concetti fondamentali trattati: **come correggere l'i
 Abbiamo appena dimostrato un modo completo e pronto per la produzione per **correggere l'inclinazione dell'immagine** ed eseguire OCR in C#. Concatenando un filtro di correzione dell'inclinazione, un passo di riduzione del rumore, un aumento del contrasto e un binarizzatore, ottieni un input pulito che permette ad Aspose OCR di **estrarre il testo dalla scansione** in modo affidabile.  
 
 Prova il codice, regola i parametri dei filtri per i tuoi documenti e vedrai quanto rapidamente migliora l'accuratezza del riconoscimento. Hai domande? Lascia un commento e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

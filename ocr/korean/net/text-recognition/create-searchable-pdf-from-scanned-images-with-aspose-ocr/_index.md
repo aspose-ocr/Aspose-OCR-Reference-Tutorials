@@ -22,10 +22,6 @@ title: Aspose OCR을 사용하여 스캔 이미지에서 검색 가능한 PDF �
 url: /ko/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스캔 이미지로부터 검색 가능한 PDF 만들기 (Aspose OCR 사용)
 
 종이 청구서만 있는 **검색 가능한 PDF**를 만들어야 했지만 어디서 시작해야 할지 몰랐나요? Aspose OCR을 사용하면 몇 줄의 C# 코드만으로 **검색 가능한 PDF**를 만들 수 있습니다—외부 서비스도 필요 없고, 수동 복사‑붙여넣기도 필요 없습니다.  
@@ -201,8 +197,3 @@ A: 무료 체험은 문서당 20 페이지까지 제한됩니다. 정식 라이�
 ## Conclusion
 
 이제 **검색 가능한 PDF**를 만드는 방법을 알게 되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

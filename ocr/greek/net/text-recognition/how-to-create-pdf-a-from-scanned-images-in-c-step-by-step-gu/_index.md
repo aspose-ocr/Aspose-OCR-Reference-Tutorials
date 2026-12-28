@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε PDF/A από σαρωμένες ε
 url: /el/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Δημιουργήσετε PDF/A από Σαρωμένες Εικόνες σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε PDF/A** από μια σαρωμένη εικόνα χωρίς να ψάχνετε για ασαφή εργαλεία γραμμής εντολών; Δεν είστε μόνοι. Σε πολλά έργα διαχείρισης εγγράφων η ανάγκη **μετατροπής εικόνας σε PDF** ενώ το αρχείο παραμένει αναζητήσιμο εμφανίζεται συχνά, και η απαίτηση συμμόρφωσης (PDF/A‑2b) μπορεί να φαίνεται σαν απρόσμενο εμπόδιο.  
@@ -220,8 +216,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 Μη διστάσετε να πειραματιστείτε με ρυθμίσεις γλώσσας, επιλογές προεπεξεργασίας ή ακόμη και ενσωμάτωση προσαρμοσμένων μεταδεδομένων. Το μόνο όριο είναι το πρότυπο PDF—και η φαντασία σας.
 
 Έχετε κάποιο κόλπο που θέλετε να μοιραστείτε; Αφήστε ένα σχόλιο ή στείλτε μου μήνυμα στο GitHub. Καλή προγραμματιστική, και απολαύστε τα νεο‑αρχειοθετημένα PDFs σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

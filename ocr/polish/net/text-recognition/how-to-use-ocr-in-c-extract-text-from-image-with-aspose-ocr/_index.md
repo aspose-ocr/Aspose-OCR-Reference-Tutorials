@@ -24,10 +24,6 @@ title: Jak używać OCR w C# – wyodrębniaj tekst z obrazu za pomocą Aspose O
 url: /pl/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w C# – Wyodrębnić tekst z obrazu
 
 Zastanawiałeś się kiedyś **jak używać OCR**, aby wyciągnąć tekst z obrazu bez ręcznego wpisywania? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą *wyodrębnić tekst z obrazu* w plikach takich jak PNG, a tradycyjne kopiowanie‑wklejanie po prostu nie wystarcza.  
@@ -252,8 +248,3 @@ Omówiliśmy **jak używać OCR** w C# od początku do końca: instalację Aspos
 Gotowy na kolejne wyzwanie? Spróbuj wprowadzić wynik OCR do indeksu Azure Cognitive Search, lub poeksperymentuj z wielojęzycznym OCR, dodając `OcrLanguage.Spanish | OcrLanguage.French` do silnika. Nie ma granic, gdy wiesz **jak odczytywać dane obrazu** programowo.  
 
 *Jeśli ten przewodnik był pomocny, wystaw gwiazdkę na GitHubie, podziel się nim z zespołem lub zostaw komentarz poniżej z własnymi trikami OCR. Szczęśliwego kodowania!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'c# OCR 튜토리얼: 이미지와 DJVU 파일에서 텍스트 추출'
 url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – 이미지 및 DJVU 파일에서 텍스트 추출
 
 이미지 파일에서 텍스트를 추출하는 것이 머리카락을 뽑을 정도로 어려운 일이라고 생각한 적 있나요? 이 **c# OCR tutorial**에서는 일반 사진 *및* DJVU 문서에서 텍스트를 추출하는 완전한 실행 가능한 예제를 단계별로 안내합니다.
@@ -246,8 +242,3 @@ Hello World
 추가 질문이 있나요? 댓글을 남기고, 직접 문서에 코드를 적용해 보세요. 즐거운 코딩 되세요! 
 
 ![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

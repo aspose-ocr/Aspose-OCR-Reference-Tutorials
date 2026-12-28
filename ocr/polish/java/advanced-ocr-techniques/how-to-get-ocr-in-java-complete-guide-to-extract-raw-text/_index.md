@@ -44,10 +44,6 @@ title: Jak uzyskać OCR w Javie – Kompletny przewodnik po wyodrębnianiu surow
 url: /pl/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać OCR w Javie – Kompletny przewodnik po wyodrębnianiu surowego tekstu
 
 Zastanawiałeś się kiedyś **jak uzyskać OCR** bez automatycznego czyszczenia przez bibliotekę? Być może masz do czynienia z odręczną notatką i potrzebujesz dokładnych znaków, które silnik zobaczył, a nie „ładnie sformatowanej” wersji. W tym tutorialu przeprowadzimy praktyczny przykład, który pokaże dokładnie **jak uzyskać OCR**, **wyodrębnić surowy tekst** oraz dlaczego warto **wyłączyć korektę pisowni** przy rozpoznawaniu odręcznego tekstu. Na koniec dowiesz się także, **jak wczytać obraz** do silnika Aspose OCR bez problemów.
@@ -284,8 +280,3 @@ Wypróbuj je i zostaw pytania w komentarzach. Powodzenia w kodowaniu i niech Tw�
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

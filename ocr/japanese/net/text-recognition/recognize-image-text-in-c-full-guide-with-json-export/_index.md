@@ -20,10 +20,6 @@ title: C#で画像テキストを認識する – JSONエクスポート付き�
 url: /ja/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像テキストを認識する – 完全ステップバイステップガイド
 
 スキャンしたレシートから **画像テキストを認識** したいと思ったことはありませんか？どのライブラリを選べば良いか分からないこともあるでしょう。実際のアプリ—経費トラッカー、請求書処理ツール、アクセシビリティ支援ツール—でも、画像から文字を抽出することが最初のハードルです。  
@@ -245,8 +241,3 @@ C# で **画像テキストを認識** する一連の流れを実装しまし�
 ---
 
 ![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

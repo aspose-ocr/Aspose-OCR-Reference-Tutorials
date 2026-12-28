@@ -68,8 +68,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -80,10 +80,6 @@ tags:
 title: Java OCR에서 이미지 대비 높이기 – 완전한 프로그래밍 가이드
 url: /ko/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCR에서 이미지 대비 증가 – 완전 프로그래밍 가이드
 
@@ -335,8 +331,3 @@ A: 과도한 대비 상승은 문자 간 경계를 합쳐 버리는 강한 가�
 
 **Q: 디노이징과 샤프닝은 어떻게 다르나요?**  
 A: 디노이징은 무작위 픽셀 스파이크를 부드럽게 만들고, 샤프닝은 가장자리를 강조합니다. 이 순서대로 실행하면 (디
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

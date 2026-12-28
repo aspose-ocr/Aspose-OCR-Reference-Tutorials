@@ -69,10 +69,6 @@ title: Java에서 손글씨 메모를 포함한 이미지 OCR을 텍스트로 �
 url: /ko/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 손글씨 메모로 이미지에서 텍스트로 OCR하는 방법
 
 소스가 낙서된 장보기 목록이나 회의 메모 스케치일 때 **how to OCR image to text**를 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션에서는 개발자들이 손글씨 메모를 읽어 검색 가능한 텍스트로 변환해야 합니다—수동으로 다시 입력할 필요가 없습니다.  
@@ -324,11 +320,3 @@ Java에서 **how to OCR image to text**를 처음부터 끝까지 구현하는 �
 - [Java 손글씨 메모 OCR 및 맞춤법 검사 방법](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Java에서 이미지 OCR 전처리로 정확도 향상 및 텍스트 추출](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose OCR Java 빠른 가이드로 이미지에서 텍스트 추출](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Jak povolit GPU v Java Inference Engine – Kompletní průvodce
 url: /cs/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU v Java Inference Engine – Kompletní průvodce
 
 Už jste se někdy zamysleli nad **how to enable GPU** pro váš Java inference engine, ale uvízli jste v konfigurační fázi? Nejste v tom sami. V mnoha projektech strojového učení je úzkým místem CPU a přepnutí na GPU může ušetřit sekundy – nebo dokonce minuty – u každé predikce.  
@@ -191,8 +187,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat OCR – Pokročilé techniky s Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Python'da Aspose OCR ve AI post‑işlemci ile görüntüde OCR nasıl ya
 url: /tr/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose OCR ve AI post‑işlemci kullanarak görüntü üzerinde OCR nasıl yapılır
 
 Python'da **görüntü dosyaları üzerinde OCR gerçekleştirmek** istiyorsanız, bu öğretici size tamamen çalıştırılabilir bir çözüm sunar. **Görüntüyü OCR için yükleme**, Aspose OCR motorunu çalıştırma ve **fiş belgelerinden metin tanıma** işlemlerini isteğe bağlı AI destekli post‑işlemle nasıl yapacağınızı öğreneceksiniz.
@@ -221,17 +217,10 @@ Artık **görüntü dosyaları üzerinde OCR gerçekleştirmek**, **görüntüy�
 
 İyi kodlamalar!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose.OCR ile Dil Seçimi Yaparak Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

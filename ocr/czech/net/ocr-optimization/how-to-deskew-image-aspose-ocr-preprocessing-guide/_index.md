@@ -23,10 +23,6 @@ title: Jak vyrovnat obrázek – Průvodce předzpracováním OCR Aspose
 url: /cs/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak narovnat obrázek – Kompletní průvodce Aspose OCR
 
 Už jste se někdy zamýšleli, **jak narovnat obrázek** před tím, než jej předáte OCR enginu? Nejste v tom sami. Šikmý sken nebo foto pořízené pod úhlem může narušit rozpoznávání textu a zanechat vás s nečitelným výstupem.  
@@ -217,8 +213,3 @@ Jste připraveni na další výzvu? Zkuste předat multi‑page PDF do stejné p
 Máte otázky nebo podivný okrajový případ? Zanechte komentář a pojďme to společně vyřešit. Šťastné kódování!  
 
 ![příklad jak narovnat obrázek](deskew-example.png "příklad jak narovnat obrázek")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

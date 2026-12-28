@@ -24,10 +24,6 @@ title: Hur man OCR:ar bild i Python – Konvertera handskriven anteckning till t
 url: /sv/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man OCR:ar bild i Python – Konvertera handskriven anteckning till text
 
 Har du någonsin funderat på **how to OCR image**‑filer som innehåller rörig handstil? Du är inte ensam. Många utvecklare fastnar när de måste omvandla en skannad anteckning till redigerbar text, särskilt när anteckningen är skriven för hand snarare än maskinskriven. Den goda nyheten? Med några få rader Python kan du extrahera text från bildfiler, konvertera anteckning till text och till och med finjustera motorn för handskrivna tecken.
@@ -286,8 +282,3 @@ A: Prova förbehandling av bilden: öka kontrasten, applicera ett medianfilter e
 ## Slutsats
 
 Vi har besvarat kärnfrågan **how to OCR image** i Python, demonstrerat hur man **extract text from image**, och visat ett praktiskt sätt att **convert note to text** med ett koncist **python OCR example**. Genom att växla motorn till
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ PNG trong C# – Hướng dẫn toàn diệ
 url: /vi/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ png – Hướng dẫn toàn diện C# OCR & Kiểm tra chính tả
 
 Bạn đã bao giờ cần **recognize text from png** nhưng không chắc thư viện nào nên chọn? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên xử lý trích xuất dữ liệu từ hình ảnh. Tin tốt? Với Aspose OCR, bạn có thể tải một tệp hình ảnh trong C#, trích xuất văn bản và thậm chí chạy bộ kiểm tra chính tả tích hợp—tất cả chỉ trong vài dòng mã.
@@ -232,8 +228,3 @@ Mỗi mục trên dựa trên các bước cốt lõi chúng ta đã đề cập
 Chúng tôi đã hướng dẫn qua một ví dụ hoàn chỉnh, từ đầu đến cuối, cho thấy cách **recognize text from png** trong C#, **load image file C#** một cách chính xác, và sau đó **extract text from image C#** đồng thời phát hiện lỗi chính tả. Mã nguồn độc lập, giải thích bao phủ cả “cách thực hiện” và “lý do”, và bạn giờ đã có nền tảng vững chắc cho bất kỳ tính năng nào dựa trên OCR.
 
 Hãy thử nghiệm, điều chỉnh các tùy chọn tiền xử lý, và xem văn bản đã trích xuất của bạn trở nên sạch sẽ như thế nào. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới—chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

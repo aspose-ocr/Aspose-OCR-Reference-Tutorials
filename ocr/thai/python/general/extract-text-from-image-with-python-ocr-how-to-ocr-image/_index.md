@@ -55,10 +55,6 @@ title: ดึงข้อความจากรูปภาพด้วย Pyt
 url: /th/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Python OCR – วิธี OCR รูปภาพ
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าคลังใดจะจัดการกับสัญลักษณ์แปลก ๆ อย่าง “Ł”, “Ž”, หรือ “ß” ได้หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น ใบเสร็จสแกน, ป้ายหลายภาษา, หรือเอกสารประวัติศาสตร์—ความสามารถในการ **จดจำอักขระพิเศษ** สามารถเป็นความแตกต่างระหว่างชุดข้อมูลที่ใช้ได้และความล้มเหลว
@@ -292,8 +288,3 @@ A: ทำได้แน่นอน ใส่ฟังก์ชัน `main` �
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

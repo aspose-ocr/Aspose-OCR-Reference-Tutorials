@@ -23,10 +23,6 @@ title: Como Corrigir Erros de OCR com Aspose OCR AI em Python – Guia Passo a P
 url: /pt/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Corrigir Erros de OCR com Aspose OCR AI em Python
 
 Já se perguntou **como corrigir OCR** sem passar horas editando manualmente? Você não está sozinho. Na minha experiência, a maioria dos desenvolvedores encontra o mesmo obstáculo: o motor de OCR gera texto repleto de erros de digitação, e a lógica subsequente para de funcionar.  
@@ -229,8 +225,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

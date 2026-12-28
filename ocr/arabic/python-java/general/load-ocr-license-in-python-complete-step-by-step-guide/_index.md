@@ -27,10 +27,6 @@ title: تحميل ترخيص OCR في بايثون – دليل شامل خطو�
 url: /ar/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل رخصة OCR في بايثون – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا كيف **تحمّل رخصة OCR** دون إعادة تشغيل التطبيق؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يتغيّر ملف الترخيص أثناء التشغيل، وينتهي بهم المطاف بمطاردة رسائل الأخطاء التي كان يمكن تجنّبها. في هذا الدرس سنستعرض الشيفرة الدقيقة التي تحتاجها لتحميل رخصة OCR، ثم **تطبيق الترخيص المحدث** فورًا، وأخيرًا **تعيين ملف الترخيص** بشكل صحيح حتى يبقى محرك OCR سعيدًا.
@@ -206,8 +202,3 @@ load_license_from_path(user_selected_path)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

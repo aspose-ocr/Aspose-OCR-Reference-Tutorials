@@ -22,10 +22,6 @@ title: Popraw błędy OCR za pomocą Aspose OCR i HuggingFace – pełny przewod
 url: /pl/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popraw błędy OCR – Kompletny samouczek Aspose OCR i HuggingFace
 
 Czy kiedykolwiek potrzebowałeś **poprawić błędy OCR**, ale utknąłeś po otrzymaniu surowego wyniku? Nie jesteś sam. Wielu programistów napotyka na zniekształcone znaki przy wyodrębnianiu tekstu ze skanowanych dokumentów, szczególnie gdy źródło zawiera odręczne pismo lub czcionki o niskim kontraście.  
@@ -175,8 +171,3 @@ Następnie rozważ eksperymentowanie z:
 - Łączeniem poprawionego tekstu z dalszymi zadaniami NLP (streszczanie, ekstrakcja encji).
 
 Szczęśliwego kodowania i niech wyniki OCR będą bezbłędne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

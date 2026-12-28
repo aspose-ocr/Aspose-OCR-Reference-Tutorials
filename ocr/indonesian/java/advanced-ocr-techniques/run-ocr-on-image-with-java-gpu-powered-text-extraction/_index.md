@@ -25,10 +25,6 @@ title: Jalankan OCR pada Gambar dengan Java – Ekstraksi Teks Berbasis GPU
 url: /id/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar dengan Java – Ekstraksi Teks Berbasis GPU
 
 Pernahkah Anda perlu **run OCR on image** file tetapi tidak yakin harus mulai dari mana di Java? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika pertama kali mencoba mengekstrak teks dari kwitansi yang dipindai atau screenshot PNG.  
@@ -206,8 +202,3 @@ Langkah selanjutnya? Coba matikan flag GPU untuk melihat perbedaan performa, ber
 Selamat coding, semoga kwitansi Anda selalu dapat dibaca!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

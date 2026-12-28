@@ -24,10 +24,6 @@ title: GPU-versnelling inschakelen voor OCR in C# – Tekst extraheren uit bonne
 url: /nl/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU-versnelling inschakelen voor OCR in C# – Tekst extraheren uit bonnen
 
 Heb je je ooit afgevraagd hoe je **GPU-versnelling kunt inschakelen** bij het uitvoeren van OCR op een bonafbeelding? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun CPU‑gebonden OCR‑pijplijnen traag worden, vooral bij scans met hoge resolutie.  
@@ -226,8 +222,3 @@ We hebben een compleet C# console‑applicatie doorgenomen die **GPU‑versnelli
 Probeer het met je eigen bonnen, pas de taalinstellingen aan, en zie de prestatie‑sprong. Als je ergens tegenaan loopt, laat dan gerust een reactie achter—veel plezier met coderen! 
 
 ![Diagram GPU‑versnelling inschakelen](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

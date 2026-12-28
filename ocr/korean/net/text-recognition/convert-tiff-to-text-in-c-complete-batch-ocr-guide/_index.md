@@ -46,10 +46,6 @@ title: C#에서 TIFF를 텍스트로 변환 – 완전한 배치 OCR 가이드
 url: /ko/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 TIFF를 텍스트로 변환 – 완전한 배치 OCR 가이드
 
 Ever needed to **convert TIFF to text** but weren’t sure where to start? You’re not alone—many developers stumble over batch OCR when dealing with scanned documents. In this tutorial we’ll walk through a hands‑on solution that **extracts text from TIFF** files using Aspose.OCR, and we’ll do it in parallel so large folders finish in seconds.
@@ -207,8 +203,3 @@ Now that you can **extract text from TIFF** files in bulk, you might want to:
 - [폴더에서 OCR 작업을 사용하여 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 사용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

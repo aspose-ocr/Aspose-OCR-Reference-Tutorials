@@ -23,10 +23,6 @@ title: Wyodrębnianie tekstu z obrazu w Javie – samouczek OCR w Javie
 url: /pl/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Javie – Kompletny przewodnik OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, od czego zacząć w Javie? Nie jesteś jedyny — programiści ciągle napotykają ten problem, gdy zamieniają zeskanowane znaki, paragony lub odręczne notatki w przeszukiwalne ciągi znaków.  
@@ -230,8 +226,3 @@ Każdy z tych tematów opiera się na podstawowych koncepcjach omówionych w tym
 Przeszliśmy przez kompletny przykład w Javie, który **wyodrębnia tekst z obrazu**, pokazując dokładnie, jak **wczytać obraz do OCR**, skonfigurować ustawienia języka i **użyć OCR w Javie**, aby uzyskać czytelne ciągi znaków. Fragment jest samodzielny, elegancko obsługuje błędy i może być wstawiony do dowolnego projektu Java z minimalnym wysiłkiem.  
 
 Wypróbuj go, zmień kod języka i wkrótce będziesz przekształcać zeskanowane dokumenty w przeszukiwalne dane bez wysiłku. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

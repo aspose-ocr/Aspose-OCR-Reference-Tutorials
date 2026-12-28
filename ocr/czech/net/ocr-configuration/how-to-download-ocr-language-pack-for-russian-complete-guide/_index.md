@@ -25,10 +25,6 @@ title: Jak stáhnout jazykový balíček OCR pro ruštinu – kompletní průvod
 url: /cs/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stáhnout OCR jazykový balíček pro ruštinu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak stáhnout OCR** jazyková data, aby vaše aplikace mohla číst cyrilické texty? Nejste v tom sami. V mnoha projektech je první překážkou získání správného jazykového balíčku, zejména když potřebujete **rozpoznávat ruské** znaky bez nutnosti připojení k internetu při každém použití.  
@@ -187,8 +183,3 @@ Pokud vás zajímají strategie **stahování jazykových balíčků** pro rozs�
 ---
 
 *Šťastné programování! Pokud narazíte na potíže při **stahování OCR** jazykových balíčků nebo potřebujete pomoc s konkrétním obrázkem, zanechte komentář níže. Odpovím vám rychleji, než neuronová síť dokáže odhadnout štítek.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

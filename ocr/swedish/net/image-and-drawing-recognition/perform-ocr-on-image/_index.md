@@ -10,10 +10,6 @@ url: /sv/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man OCR:ar bild – Utför OCR på bild i OCR bildigenkänning
 
 ## Introduktion
@@ -140,10 +136,3 @@ Genom att följa stegen ovan vet du nu **how to OCR image** filer med Aspose.OCR
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

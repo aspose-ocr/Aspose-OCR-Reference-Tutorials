@@ -53,10 +53,6 @@ title: معالجة الصورة مسبقًا للتعرف الضوئي على �
 url: /ar/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصورة للتعرف الضوئي على الحروف – دليل بايثون كامل
 
 هل تساءلت يوماً كيف **preprocess image for OCR** بحيث يكون النص واضحاً كالكريستال؟ لست وحدك—الكثير من المطورين يواجهون مشكلة عندما تُخرج محركات OCR أحرفاً مشوشة، خاصةً مع مسحات سيريليكية مائلة أو صاخبة. الخبر السار؟ أن خط أنابيب معالجة الصورة المصمم جيداً يمكنه رفع معدلات التعرف بشكل كبير.
@@ -286,8 +282,3 @@ def batch_extract(folder: str):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

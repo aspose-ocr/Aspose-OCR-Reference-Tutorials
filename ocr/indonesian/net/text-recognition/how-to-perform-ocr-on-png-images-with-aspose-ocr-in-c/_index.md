@@ -53,10 +53,6 @@ title: Cara melakukan OCR pada gambar PNG dengan Aspose.OCR di C#
 url: /id/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan OCR pada gambar PNG dengan Aspose.OCR di C#
 
 Jika Anda perlu **how to perform OCR** pada file PNG, panduan ini menunjukkan langkah‑langkah tepat untuk mengonversi PNG ke teks menggunakan Aspose.OCR. Baik Anda mengekstrak teks Cyrillic dari dokumen yang dipindai atau sekadar mengenali teks dari screenshot PNG, solusi ini langsung dapat digunakan dan hanya memerlukan beberapa baris kode C#.
@@ -314,8 +310,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengunduh Model Aspose.OCR dan Mengekstrak Teks dari PNG di C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Cara Batch OCR di C# – Cara Cepat Mengekstrak Teks dari File PNG](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

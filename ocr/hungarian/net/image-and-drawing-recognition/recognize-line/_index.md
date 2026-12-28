@@ -10,10 +10,6 @@ url: /hu/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése – Sor felismerése az Aspose.OCR-rel
 
 ## Introduction
@@ -156,10 +152,3 @@ A lépések követésével megtanultad, hogyan **nyerj ki szöveget képfájlokb
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

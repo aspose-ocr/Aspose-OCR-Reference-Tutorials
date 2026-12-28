@@ -23,10 +23,6 @@ title: इमेज पर OCR चलाएँ – संरचित टेक�
 url: /hi/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on image – Structured Text Extraction का पूरा गाइड
 
 क्या आपको कभी **run OCR on image** फ़ाइलों को प्रोसेस करना पड़ा है लेकिन शब्दों की सटीक पोज़िशन नहीं रख पाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—जैसे रसीद स्कैनिंग, फ़ॉर्म डिजिटाइज़ेशन, या UI टेस्टिंग—में आपको न केवल कच्चा टेक्स्ट चाहिए बल्कि बाउंडिंग बॉक्स भी चाहिए जो बताता है कि प्रत्येक लाइन इमेज में कहाँ स्थित है।  
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 अब क्या अगला कदम? `aocr` इंजन को किसी अन्य लाइब्रेरी (Tesseract, EasyOCR) से बदलें और देखें कि उनका structured आउटपुट कैसे अलग है। विभिन्न पोस्ट‑प्रोसेसिंग स्ट्रेटेजी जैसे स्पेल‑चेकिंग या कस्टम रेगेक्स फ़िल्टर आज़माएँ ताकि आपके डोमेन की एक्यूरेसी बढ़े। और यदि आप बड़ा पाइपलाइन बना रहे हैं, तो `(text, bounds)` पेयर्स को डेटाबेस में स्टोर करने पर विचार करें ताकि बाद में एनालिटिक्स आसान हो सके।
 
 Happy coding, और आपके OCR प्रोजेक्ट्स हमेशा सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

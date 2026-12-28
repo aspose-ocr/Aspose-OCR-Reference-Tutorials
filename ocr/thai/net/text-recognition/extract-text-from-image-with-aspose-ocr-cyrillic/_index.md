@@ -51,10 +51,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR �
 url: /th/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR – Cyrillic
 
 เคยสงสัยไหมว่า **ดึงข้อความจากรูปภาพ** เมื่อรูปนั้นมีอักขระ Cyrillic? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นการสแกนพาสปอร์ต, การดิจิไทซ์เอกสารเก่า, หรือการสร้างแชทบอทหลายภาษา—คุณจะเจอจุดที่ต้องดึงข้อความ Cyrillic ออกจากภาพโดยไม่ต้องคัดลอก‑วางด้วยมือ  
@@ -249,14 +245,8 @@ using (OcrEngine engine = new OcrEngine())
 |-----|--------|
 | Re
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 - [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [จดจำข้อความรูปภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

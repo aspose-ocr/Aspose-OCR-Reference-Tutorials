@@ -24,10 +24,6 @@ title: Chạy OCR trên hình ảnh với Aspose trong C# – Hướng dẫn chi
 url: /vi/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh với Aspose trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **chạy OCR trên hình ảnh** nhưng không chắc thư viện nào sẽ cho kết quả ngay lập tức? Bạn không phải là người duy nhất—các nhà phát triển luôn phải cân bằng việc tiền xử lý hình ảnh, gói ngôn ngữ và thỉnh thoảng thiếu tài nguyên.
@@ -205,8 +201,3 @@ A: Đặt `ocrEngine.Language = OcrLanguage.MultiLanguage;` và tùy chọn truy
 A: Chắc chắn—chỉ cần đảm bảo gói `libgdiplus` được cài đặt vì `System.Drawing.Common` phụ thuộc vào nó trên các nền tảng không phải Windows.
 
 **Sẵn sàng áp dụng kỹ năng OCR mới của bạn?** Thu thập một vài biển hiệu đa ngôn ngữ, điều chỉnh thuộc tính `Language`, và xem Aspose biến ảnh thành văn bản có thể tìm kiếm trong vài giây. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

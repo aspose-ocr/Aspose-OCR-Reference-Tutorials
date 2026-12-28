@@ -65,10 +65,6 @@ title: Создайте процессор проверки орфографии
 url: /ru/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание процессора проверки орфографии с Aspose OCR AI – Полное руководство
 
 Когда‑то вам **нужно создать процессор проверки орфографии** для вашего OCR‑конвейера, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах автоматизации документов необработанный вывод OCR полон опечаток, а исправлять их вручную противоречит цели автоматизации.
@@ -300,8 +296,6 @@ This is an example
 
 Если модель потребовалась загрузить, вы увидите короткую строку лога вроде:
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -309,8 +303,3 @@ This is an example
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

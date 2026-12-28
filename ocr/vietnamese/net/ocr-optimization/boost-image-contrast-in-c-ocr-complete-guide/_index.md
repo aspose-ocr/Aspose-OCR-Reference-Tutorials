@@ -24,10 +24,6 @@ title: Tăng Độ Tương Phản Hình Ảnh trong OCR C# – Hướng Dẫn To
 url: /vi/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tăng Độ Tương Phản Ảnh trong C# OCR – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ **tăng độ tương phản ảnh** trên một bản scan rung lắc mà chỉ nhận được văn bản rối loạn chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, ảnh bị xoay, nhiễu và vô cùng nhợt nhạt, khiến OCR gặp khó khăn. Tin tốt là gì? Một vài bộ lọc được đặt đúng chỗ có thể biến hỗn loạn thành văn bản sạch sẽ, dễ đọc. Trong hướng dẫn này, chúng ta sẽ đi qua cách **tăng độ tương phản ảnh**, **loại bỏ nhiễu ảnh**, và **cải thiện độ chính xác OCR** bằng Aspose OCR trong C#. Khi kết thúc, bạn sẽ biết cách **load image OCR**, chạy pipeline, và cuối cùng trả lời câu hỏi lâu đời “**how to OCR C#**?” mà không gặp khó khăn.
@@ -248,8 +244,3 @@ Chúng ta bắt đầu với một JPEG mờ, xoay và, thông qua một pipelin
 Bước tiếp theo? Thử thay `ContrastBoostFilter` bằng `GammaCorrectionFilter` nếu bạn cần kiểm soát chi tiết hơn, hoặc thử nghiệm **từ điển ngôn ngữ‑specific** để đẩy độ chính xác lên cao hơn. Bạn cũng có thể lưu ảnh đã làm sạch ra đĩa (`inputImage.Save("cleaned.png")`) trước khi nhận dạng—rất hữu ích cho việc gỡ lỗi.
 
 Hãy tự do tùy chỉnh pipeline cho dữ liệu của mình, và chúc bạn lập trình vui vẻ! Nếu gặp bất kỳ vấn đề nào, để lại bình luận bên dưới—cùng nhau giải quyết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

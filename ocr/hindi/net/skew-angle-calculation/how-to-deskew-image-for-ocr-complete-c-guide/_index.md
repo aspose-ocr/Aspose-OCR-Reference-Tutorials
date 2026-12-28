@@ -22,10 +22,6 @@ title: OCR के लिए इमेज को डेस्क्यू कै�
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के लिए इमेज को डेस्क्यू कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू** करने के बारे में सोचा है इससे पहले कि आप उन्हें OCR इंजन को दें? आप अकेले नहीं हैं—अधिकांश डेवलपर्स को वही समस्या आती है जब स्कैन की गई फोटो थोड़ी झुकी, शोरयुक्त, या पढ़ने में कठिन होती है। अच्छी खबर? Aspose OCR के साथ आप इमेज को सीधा, साफ कर सकते हैं, और फिर कुछ ही C# लाइनों में टेक्स्ट निकाल सकते हैं।
@@ -243,8 +239,3 @@ Hello World
 कोडिंग का आनंद लें, और आपकी इमेज हमेशा पूरी तरह सीधी रहें! 
 
 ![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

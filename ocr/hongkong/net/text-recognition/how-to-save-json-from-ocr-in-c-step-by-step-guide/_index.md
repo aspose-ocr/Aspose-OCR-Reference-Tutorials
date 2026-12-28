@@ -21,10 +21,6 @@ title: 如何在 C# 中從 OCR 儲存 JSON – 步驟指南
 url: /zh-hant/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中從 OCR 保存 JSON – 完整教學
 
 在 C# 中從 OCR 結果保存 json 是將掃描文件轉換為結構化資料的常見需求。在本指南中，你將看到如何從影像提取文字、轉換為 json，最後以 C# 方式寫入 json 檔案——不囉嗦，僅提供可運作的解決方案。
@@ -247,8 +243,3 @@ class JsonExport
 現在你已了解 **如何保存 json**，接下來可能想要：
 
 - **儲存**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

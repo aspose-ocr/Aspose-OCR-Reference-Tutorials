@@ -8,10 +8,6 @@ url: /ja/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG からテキストを抽出する方法（テキスト領域検出なし）
 
 ## はじめに
@@ -172,10 +168,3 @@ A: はい、`AsposeOcr` インスタンスの `Language` と `RecognitionOptions
 **最終更新日:** 2026-02-22  
 **テスト環境:** Aspose.OCR for .NET 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

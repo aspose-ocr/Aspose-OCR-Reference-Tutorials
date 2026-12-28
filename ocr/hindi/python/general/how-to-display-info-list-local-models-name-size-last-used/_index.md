@@ -24,10 +24,6 @@ title: जानकारी कैसे दिखाएँ – स्थान
 url: /hi/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जानकारी कैसे दिखाएँ – स्थानीय मॉडल सूचीबद्ध करें, नाम, आकार, अंतिम उपयोग
 
 क्या आपने कभी सोचा है कि **जानकारी कैसे दिखाएँ** अपने AsposeAI इंस्टॉलेशन से बिना लॉग या UI देखे? आप अकेले नहीं हैं। कई डेटा‑साइंस पाइपलाइनों में सबसे पहले आपको यह जल्दी से देखना होता है कि कौन से मॉडल आपके मशीन पर हैं, उनका नाम क्या है, उनका आकार कितना है, और आप ने उन्हें आखिरी बार कब छुआ था।
@@ -180,8 +176,3 @@ if __name__ == "__main__":
 याद रखें, अपने मॉडल इन्वेंट्री की स्पष्ट दृश्यता समय बचाती है, स्टोरेज ब्लोट कम करती है, और आपके AI सर्विसेज़ को सुचारू रूप से चलाती है। स्क्रिप्ट को चलाएँ, फ़ॉर्मेटिंग को अपनी पसंद के अनुसार बदलें, और इसे अपने टूलबॉक्स में एक मुख्य भाग बनाएं।
 
 Happy coding, and may your models always be fresh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

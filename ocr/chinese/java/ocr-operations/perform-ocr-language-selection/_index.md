@@ -74,10 +74,6 @@ url: /zh/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.OCR 执行 OCR 倾斜校正和语言选择
 
 ## 介绍
@@ -287,11 +283,3 @@ A: Aspose.OCR 不能直接处理 PDF。请先将 PDF 页面转换为图像（例
 - [如何使用 Aspose.OCR 计算 Java 倾斜角度](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [如何使用 Aspose.OCR 进行语言选择的图像文本 OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/java/ocr-operations/recognize-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

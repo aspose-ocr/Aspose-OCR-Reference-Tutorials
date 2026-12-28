@@ -23,10 +23,6 @@ title: Wsadowkie OCR obrazów w Javie – szybkie wyodrębnianie tekstu z plikó
 url: /pl/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR obrazów w Javie – szybkie wyodrębnianie tekstu z plików PNG
 
 Czy kiedykolwiek musiałeś uruchomić **batch image OCR** na folderze skanów PNG, ale obawiałeś się o szybkość? Nie jesteś sam. W wielu rzeczywistych projektach — digitalizacja faktur, archiwizacja zeskanowanych książek czy przetwarzanie paragonów — programiści muszą **extract text from PNG** obrazy szybko i niezawodnie.  
@@ -225,8 +221,3 @@ Gotowy na kolejny krok? Spróbuj zamienić język na francuski, eksperymentuj z 
 Szczęśliwego kodowania i niech Twoje wyodrębnianie tekstu będzie szybkie i precyzyjne! 
 
 ![Diagram przedstawiający równoległych pracowników OCR obsługujących wiele plików PNG](/images/batch-ocr-diagram.png){: .center alt="Diagram przetwarzania batch image OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

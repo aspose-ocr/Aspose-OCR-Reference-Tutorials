@@ -21,10 +21,6 @@ title: PDF에서 텍스트 추출 – Python으로 PDF OCR
 url: /ko/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 텍스트 추출 – Python으로 OCR PDF
 
 PDF에서 **텍스트를 추출**해야 하는데 파일이 스캔된 이미지일 때가 있나요? 혼자가 아닙니다—많은 개발자들이 PDF를 검색 가능한 데이터로 변환하려다 이 문제에 부딪힙니다. 좋은 소식은? Aspose OCR for Python을 사용하면 몇 줄의 코드로 스캔된 PDF 텍스트를 변환할 수 있고, 파일이 수십 개일 때는 **배치 OCR PDF 처리**도 실행할 수 있습니다.
@@ -210,8 +206,3 @@ engine.dispose()
 ## 전체 엔드‑투‑엔드 예제
 
 모든 내용을 하나로 합치면, 다음과 같은 단일 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

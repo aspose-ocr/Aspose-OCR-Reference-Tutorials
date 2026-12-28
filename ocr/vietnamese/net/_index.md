@@ -54,10 +54,6 @@ url: /vi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ hình ảnh với Aspose.OCR cho .NET
 
 ## Giới thiệu
@@ -171,10 +167,3 @@ Mở khóa sức mạnh của Aspose.OCR cho .NET với các hướng dẫn Cài
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/net/ocr-optimization/)
 - [Trích xuất Hình ảnh Văn bản – Cài đặt OCR](/ocr/net/ocr-settings/)
 - [Tiền xử lý OCR Hình ảnh với Bộ lọc Aspose.OCR cho .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

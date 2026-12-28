@@ -44,10 +44,6 @@ title: كيفية تشغيل OCR في بايثون – دليل شامل
 url: /ar/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR في بايثون – دليل كامل
 
 هل تساءلت يومًا **كيف تشغّل OCR** على مجموعة من ملفات PDF الممسوحة دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. في العديد من المشاريع العقبة الأولى هي ببساطة استخراج نص موثوق من صورة، والفرق بين نتيجة متذبذبة واستخلاص نظيف غالبًا ما يعود إلى بضع خطوات ذكية.
@@ -290,8 +286,3 @@ Total $60.50
 - [كيفية استخراج نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية استخدام OCR - تقنيات متقدمة مع Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/)
 - [تحسين دقة OCR – وضع اكتشاف المناطق في OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

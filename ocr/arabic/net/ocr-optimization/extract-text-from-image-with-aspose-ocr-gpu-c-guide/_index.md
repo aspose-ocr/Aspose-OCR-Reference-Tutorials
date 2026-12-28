@@ -50,10 +50,6 @@ title: التعرف الضوئي على الأحرف عالي الدقة باس�
 url: /ar/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف الضوئي على الأحرف عالي الدقة مع Aspose OCR & GPU في C#
 
 هل احتجت أبدًا إلى **استخراج النص من ملفات الصور** التي تكون ضخمة، أو تحتوي على نصوص معقدة، أو تستغرق وقتًا طويلاً للمعالجة على وحدة المعالجة المركزية؟ لست وحدك—المطورون يواجهون غالبًا جدرانًا في الأداء عند إجراء OCR على مسحات عالية الدقة، خاصةً مع الأحرف الصينية. الخبر السار هو أن Aspose OCR يوفر مسار **التعرف الضوئي على الأحرف عالي الدقة** الذي يستفيد من وحدات معالجة الرسومات (GPU) المدعومة بـ CUDA، محولًا مهمة بطيئة إلى عملية شبه فورية.
@@ -248,11 +244,3 @@ namespace AsposeOcrGpuDemo
 - [استخراج النص من الصورة باستخدام Aspose OCR GPU دليل C](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/)
 - [استخراج النص من الصور – إعدادات OCR مع Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

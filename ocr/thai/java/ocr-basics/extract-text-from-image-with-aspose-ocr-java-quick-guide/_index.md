@@ -68,10 +68,6 @@ title: วิธีแปลงรูปภาพเป็นสตริงด�
 url: /th/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงรูปภาพเป็นสตริงด้วย Aspose OCR ใน Java
 
 หากคุณต้องการ **convert image to string** อย่างรวดเร็วและเชื่อถือได้, Aspose OCR สำหรับ Java เป็นหนึ่งในโซลูชันที่แม่นยำที่สุดและพร้อมใช้งานทันที ไม่ว่าคุณจะมีใบเสร็จสแกน, ภาพ PNG ของป้าย, หรือ PDF หลายหน้า ที่ต้องการแปลงเป็นข้อความที่ค้นหาได้ บทแนะนำนี้จะพาคุณผ่านทุกขั้นตอน — ตั้งแต่การเพิ่มไลบรารีไปยังโปรเจกต์, การโหลดรูปภาพ, การจดจำอักขระ, และสุดท้ายการใช้สตริงที่ได้ในแอปพลิเคชันของคุณ.
@@ -279,10 +275,3 @@ A: ไม่จำเป็น. Aspose OCR เป็นไลบรารี Jav
 - [Aspose Ocr Java แปลงรูปภาพเป็น HTML ขั้นตอนเต็ม](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [OCR รูปภาพแบบแบตช์ใน Java สกัดข้อความจากไฟล์ PNG อย่างรวดเร็ว](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [ตรวจจับภาษาภาพด้วย Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

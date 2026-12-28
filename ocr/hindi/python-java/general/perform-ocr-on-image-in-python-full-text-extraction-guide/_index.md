@@ -65,8 +65,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -78,10 +78,6 @@ tags:
 title: Python में इमेज पर OCR करें – पूर्ण टेक्स्ट एक्सट्रैक्शन गाइड
 url: /hi/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में इमेज पर OCR करें – पूर्ण टेक्स्ट एक्सट्रैक्शन गाइड
 
@@ -281,8 +277,3 @@ A: `engine.recognize` से पहले शार्पनिंग फ़ि�
 
 **Q: क्या स्क्रिप्ट बैच प्रोसेसिंग सपोर्ट करती है?**  
 A: हाँ। `perform_ocr` को फ़ाइल पाथ की सूची पर लूप में रैप करें,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

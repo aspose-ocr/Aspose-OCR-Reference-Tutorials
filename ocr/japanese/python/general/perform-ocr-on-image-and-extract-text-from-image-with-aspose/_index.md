@@ -30,10 +30,6 @@ title: Asposeで画像のOCRを実行し、画像からテキストを抽出す�
 url: /ja/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像でOCRを実行し、Asposeで画像からテキストを抽出する
 
 Pythonで画像ファイルに対して **perform OCR on image** を行う必要がある場合、このガイドではエンドツーエンドの完全なソリューションを示します。Aspose OCR と Aspose AI ポストプロセッサを組み合わせることで、**extract text from image** ファイルを確実に抽出し、軽量言語モデルで生の OCR 出力を改善できます。
@@ -244,8 +240,3 @@ ai_processor.free_resources()
 - [Aspose OCR & AI で画像テキスト抽出 – 完全ステップバイステップガイド](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
 - [OCR エラー修正方法 – Aspose OCR で画像テキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Python で画像からテキスト抽出 – 完全 Aspose OCR ガイド](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

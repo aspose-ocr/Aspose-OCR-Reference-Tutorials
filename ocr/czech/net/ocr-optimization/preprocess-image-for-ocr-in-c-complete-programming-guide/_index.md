@@ -71,10 +71,6 @@ title: Předzpracování obrázku pro OCR v C# – kompletní programovací prů
 url: /cs/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **předzpracovat obrázek pro OCR**, když je zdrojová fotografie nízkokontrastní nebo šumová? Nejste v tom sami. V mnoha reálných projektech—například skenované faktury, rozmazané účtenky nebo staré dokumenty—není surový obrázek dostatečně dobrý pro spolehlivé získávání textu.
@@ -340,8 +336,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít AspOCR: Preprocess Image OCR Filters pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak nastavit hodnotu prahu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

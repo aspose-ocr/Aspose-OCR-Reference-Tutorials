@@ -25,10 +25,6 @@ title: C#'de OCR'ı Nasıl Devre Dışı Bırakılır – Çevrimdışı Aspose 
 url: /tr/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR'ı Devre Dışı Bırakma – Offline Aspose OCR Rehberi
 
 Gerçekten çevrim dışı bir çözüm gerektiğinde **OCR'ı nasıl devre dışı bırakacağınızı** hiç merak ettiniz mi? Belki ağ bağlantısına güvenemeyen güvenli bir masaüstü uygulaması geliştiriyorsunuzdur ya da beklenmedik indirmelerden kaçınmak istiyorsunuzdur. Her iki durumda da güzel haber, Aspose OCR'ın otomatik kaynak indirmesini kapatmanıza, yerel bir klasöre yönlendirmenize ve her şeyi şirket içinde tutmanıza izin vermesidir. Bu öğreticide ayrıca **görüntüden metin çıkarma** dosyalarını ve **OCR için görüntüyü yükleme** işlemini sorunsuz bir şekilde nasıl yapacağınızı göreceksiniz.
@@ -163,8 +159,3 @@ Artık Aspose OCR için C#'ta **OCR'ı nasıl devre dışı bırakacağınızı*
 Bir sonraki adıma hazır mısınız? Taranmış PDF'lerin tamamını işleyin, farklı dil paketleriyle deney yapın veya OCR sonucunu aranabilir bir veritabanına entegre edin. Bugün oluşturduğunuz çevrim dışı yapı, herhangi bir şirket içi belge işleme akışı için sağlam bir temel oluşturur.
 
 Kodlamanın tadını çıkarın ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: สกัดข้อความจากภาพ PNG ด้วย C# �
 url: /th/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากภาพ PNG ด้วย C# – การทำ OCR เป็นชุดโดยใช้ Aspose OCR
 
 เคยต้อง **ดึงข้อความจากภาพ** จากโฟลเดอร์ที่มี PNG สแกนหลายไฟล์แล้วรู้สึกติดขัดที่คำถาม “จะทำให้เร็วขึ้นได้อย่างไร?” หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง ๆ นักพัฒนาต้อง **ตั้งค่าการทำงานขนานสูงสุด** เพื่อให้หลายสิบหน้าได้รับการประมวลผลในไม่กี่วินาทีแทนที่จะเป็นนาที  
@@ -215,8 +211,3 @@ class BatchExample
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยนรายการ PNG ให้เป็นลูป `Directory.GetFiles` แบบไดนามิก, ทดลองกับจำนวนเธรดต่าง ๆ, หรือส่งผลลัพธ์ไปยัง PDF ที่ค้นหาได้ รูปแบบเดียวกันสามารถสเกลได้หลายร้อยหน้าโดยแทบไม่มีโค้ดเพิ่ม
 
 มีคำถามหรือกรณีขอบที่ซับซ้อน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

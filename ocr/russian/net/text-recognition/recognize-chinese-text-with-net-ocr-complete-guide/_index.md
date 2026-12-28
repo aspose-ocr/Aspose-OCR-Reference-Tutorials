@@ -31,10 +31,6 @@ title: Распознавание китайского текста с помо�
 url: /ru/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание китайского текста с помощью .NET OCR – Полное руководство
 
 Когда‑нибудь вам нужно было **распознать китайский текст** из отсканированного документа, но вы не хотели никакой сетевой задержки? Вы не одиноки. Независимо от того, создаёте ли вы многоязычный сканер чеков или инструмент для сохранения наследия, возможность **извлекать текст из изображения** локально — это настоящий прорыв.
@@ -234,8 +230,3 @@ Arabic OCR Output:
 - [распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Извлечение текста из изображения – распознавание строк с Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

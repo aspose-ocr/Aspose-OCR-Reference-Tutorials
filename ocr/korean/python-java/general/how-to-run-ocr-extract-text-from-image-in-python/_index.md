@@ -22,10 +22,6 @@ title: OCR 실행 방법 – 파이썬에서 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 실행 방법 – 파이썬에서 이미지에서 텍스트 추출하기
 
 스캔한 청구서나 스크린샷에서 **OCR을 실행하는 방법**을 궁금해 본 적 있나요? 깨끗하고 검색 가능한 텍스트를 얻고 싶으신가요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 병목 현상은 단순히 OCR용 이미지를 로드하고 엔진이 도메인‑특정 단어를 이해하도록 유도하는 것입니다.  
@@ -251,8 +247,3 @@ python run_ocr.py
 `invoice_terms.txt`를 의료 용어 목록으로 교체하고, 그리스 문자를 추가하거나, 저해상도 사진을 엔진에 입력해 정확도가 얼마나 향상되는지 확인해 보세요. 실험을 많이 할수록 전처리, 사용자 정의 어휘, 엔진 설정 간의 트레이드오프를 더 잘 이해하게 됩니다.
 
 코딩 즐겁게 하시고, OCR 결과가 언제나 선명하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

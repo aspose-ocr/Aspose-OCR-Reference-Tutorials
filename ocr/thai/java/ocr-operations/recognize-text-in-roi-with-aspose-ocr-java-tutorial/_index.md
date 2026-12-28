@@ -25,10 +25,6 @@ title: แยกข้อความใน ROI ด้วย Aspose OCR – บ�
 url: /th/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความใน ROI ด้วย Aspose OCR – Java Tutorial
 
 เคยต้องการ **จดจำข้อความใน ROI** แต่ไม่แน่ใจว่าจะทำอย่างไรให้แยกส่วนที่ต้องการออกมาได้หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นการดึงฟิลด์ชื่อจากแบบฟอร์มที่สแกนหรือการจับหมายเลขซีเรียลจากป้าย การมุ่งเน้น OCR ไปที่พื้นที่เฉพาะช่วยประหยัดเวลาและเพิ่มความแม่นยำ
@@ -193,8 +189,3 @@ System.out.println(testEngine.recognize());
 - [วิธีการจดจำสี่เหลี่ยมหน้ากระดาษสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [ดึงข้อความจากรูปภาพ Java ด้วยโหมด Detect Areas ของ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [แปลงรูปภาพเป็นข้อความ – จดจำข้อความจากรูปภาพและดึงสี่เหลี่ยมพื้นที่ข้อความ](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

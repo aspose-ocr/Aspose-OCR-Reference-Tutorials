@@ -21,10 +21,6 @@ title: สกัดข้อความจากภาพใน Java – บท
 url: /th/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน Java – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ไม่รู้จะเริ่มต้นอย่างไรใน Java หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อต้องแปลงสัญญาณ, ใบเสร็จ, หรือโน้ตมือเป็นสตริงที่ค้นหาได้  
@@ -224,8 +220,3 @@ SDK ส่วนใหญ่รับรายการคอมม่า‑แ�
 เราได้เดินผ่านตัวอย่าง Java ครบชุดที่ **ดึงข้อความจากรูปภาพ**, แสดงวิธี **โหลดรูปภาพสำหรับ OCR**, ตั้งค่าภาษา, และ **ใช้ OCR ใน Java** เพื่อรับสตริงที่อ่านได้ โค้ดสั้นกระชับ, จัดการข้อผิดพลาดอย่างเหมาะสม, และสามารถนำไปวางในโปรเจกต์ Java ใดก็ได้โดยไม่ยุ่งยาก  
 
 ลองรัน, ปรับรหัสภาษา, แล้วคุณจะเปลี่ยนเอกสารสแกนเป็นข้อมูลที่ค้นหาได้โดยไม่ต้องเสียแรง. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

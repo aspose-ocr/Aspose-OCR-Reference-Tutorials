@@ -23,10 +23,6 @@ title: إجراء التعرف الضوئي على الأحرف في ملفات 
 url: /ar/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء التعرف الضوئي على الأحرف (OCR) على ملفات PDF باستخدام Aspose OCR – دليل شامل
 
 هل احتجت يومًا إلى **perform OCR on PDF** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع الواقعية—مثل معالجة الفواتير تلقائيًا أو رقمنة التقارير المؤرشفة—يعد استخراج النص من ملف PDF ممسوح ضوئيًا أمرًا ضروريًا.  
@@ -250,8 +246,3 @@ Parallel.ForEach(pageIndices, pageIdx =>
 لقد غطينا كل ما تحتاجه **perform OCR on PDF** باستخدام Aspose OCR في C#. من تثبيت المكتبة، تحميل PDF، تعيين لغات لكل صفحة، تشغيل محرك التعرف، وأخيرًا **extract text from PDF** وحفظه، يقدم الدليل حلاً متكاملًا وجاهزًا للإنتاج.  
 
 لا تتردد في تجربة المعالجة المتوازية، مجموعات لغات مختلفة، أو حتى دمج نص OCR مع مكتبات معالجة المستندات الأخرى. إذا واجهت مشكلة، راجع جدول استكشاف الأخطاء أعلاه أو اترك تعليقًا—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

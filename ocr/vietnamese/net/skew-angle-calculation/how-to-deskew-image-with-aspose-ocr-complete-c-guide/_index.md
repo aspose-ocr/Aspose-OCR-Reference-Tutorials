@@ -23,10 +23,6 @@ title: Cách chỉnh nghiêng ảnh bằng Aspose OCR – Hướng dẫn C# đ�
 url: /vi/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Thẳng Ảnh với Aspose OCR – Hướng Dẫn Toàn Diện C# 
 
 Việc định thẳng ảnh là một rào cản phổ biến khi bạn cố gắng trích xuất văn bản từ một bức ảnh bị nghiêng. Nếu bạn từng gặp khó khăn trong việc **preprocess image for OCR**, bạn sẽ đánh giá cao một tệp sạch, được căn chỉnh thẳng và cũng **reduces noise** trước khi bạn **recognize text from image**.  
@@ -217,8 +213,3 @@ Dưới đây là một hình minh họa placeholder cho thấy ảnh gốc bị
 Chúng tôi đã trình bày **how to deskew image** bằng Aspose OCR, hướng dẫn **preprocess image for OCR** với giảm nhiễu, và minh họa cách sạch sẽ để **recognize text from image** trong C#. Bằng cách nối chuỗi `AdaptiveDeskewFilter`, `NoiseReductionFilter`, và một `ColorChannelFilter` tùy chọn, bạn có được một pipeline mạnh mẽ hoạt động trên hầu hết các ảnh thực tế.
 
 Tiếp theo? Hãy thử thay thế bộ lọc kênh màu đỏ bằng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

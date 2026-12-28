@@ -22,10 +22,6 @@ title: Aspose와 Hugging Face로 OCR 실행하기 – 완전 가이드
 url: /ko/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose & Hugging Face로 OCR 실행하기 – 완전 가이드
 
 스캔한 문서가 한 무더기 쌓여 있을 때 **OCR을 어떻게 실행**해야 하는지 고민해 본 적 있나요? 설정을 조정하느라 시간을 허비하고 계신가요? 많은 프로젝트에서 개발자는 **스캔에서 텍스트를 인식**해야 하지만 모델 다운로드와 후처리에서 어려움을 겪습니다.  
@@ -173,8 +169,3 @@ ocr_engine.dispose()
 ---
 
 *코딩 즐겁게! 문제가 발생하면 아래 댓글을 남기거나 Aspose OCR 문서를 참고해 더 깊은 설정 옵션을 확인하세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

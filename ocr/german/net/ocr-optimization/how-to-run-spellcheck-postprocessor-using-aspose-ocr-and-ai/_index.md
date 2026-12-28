@@ -51,10 +51,6 @@ title: Wie man den Rechtschreibprüfungs-Postprozessor mit Aspose OCR und KI aus
 url: /de/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den spellcheck‑Postprozessor mit Aspose OCR und KI ausführt
 
 Wenn Sie einen **spellcheck‑Postprozessor** auf OCR‑Ausgaben ausführen müssen, zeigt Ihnen dieser Leitfaden eine komplette, sofort einsatzbereite Lösung. Egal, ob Sie gescannte Rechnungen bereinigen, Formulare verarbeiten oder Text, der aus Fotos extrahiert wurde, verbessern – die nachfolgenden Schritte ermöglichen es Ihnen, Asposes KI‑gestützten spell‑check‑Prozessor an jedes `OcrResult`‑Objekt anzuhängen.
@@ -294,8 +290,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Spell‑Check‑Prozessor mit Aspose OCR AI erstellen – Vollständige Anleitung](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Wie man OCR mit Aspose ausführt – Vollständige Anleitung zum Hinzufügen eines Postprozessors](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [Wie man OCR mit Aspose AI ausführt – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

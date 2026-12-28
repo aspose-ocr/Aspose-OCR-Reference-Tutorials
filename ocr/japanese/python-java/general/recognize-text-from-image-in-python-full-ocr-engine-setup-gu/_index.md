@@ -46,10 +46,6 @@ title: Pythonで画像からテキストを認識する – 完全OCRエンジ�
 url: /ja/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで画像からテキストを認識する – 完全セットアップチュートリアル
 
 画像からテキストを **認識** したいと思ったことはありませんか？数行の Python だけで実現できます。レシートスキャナー、文書デジタライザー、シンプルな趣味プロジェクトなど、画像からテキストを抽出できるスキルはすぐに役立ちます。  
@@ -263,8 +259,3 @@ Python で画像からテキストを **recognize text from image** するため
 - [Aspose OCR で画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR で画像からテキストを抽出 – 行認識](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

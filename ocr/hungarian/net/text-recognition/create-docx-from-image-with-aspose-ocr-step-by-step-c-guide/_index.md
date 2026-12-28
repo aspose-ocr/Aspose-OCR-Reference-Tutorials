@@ -24,10 +24,6 @@ title: Docx létrehozása képből az Aspose OCR segítségével – Lépésről
 url: /hu/net/text-recognition/create-docx-from-image-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX létrehozása képből – Teljes Aspose OCR C# útmutató
 
 Szükséged van arra, hogy **docx-et hozz létre képből** gyorsan? Az Aspose OCR segítségével ezt pontosan megteheted néhány C# sorral. Akár beolvasott szerződéseket digitalizálsz, akár kézírásos jegyzeteket alakítasz szerkeszthető Word fájlokká, ez az útmutató végigvezet a teljes folyamaton – nincs rejtély, csak tiszta kód.
@@ -199,8 +195,3 @@ Most megtanultad, hogyan **hozz létre docx-et képből** az Aspose OCR segíts�
 Ezzel az alapokkal **kivonhatsz szöveget képből**, **átalakíthatod a képet Word-be**, és magabiztosan válaszolhatsz arra, hogy “**hogyan használjuk az Aspose‑t** OCR kép‑docx konverzióhoz” a saját projektjeidben. Kísérletezz különböző képfájlformátumokkal, finomítsd a mentési beállításokat, és figyeld, ahogy az automatizálás drámaian felgyorsul.  
 
 Van még ötleted? Írj egy megjegyzést, oszd meg a kísérleteidet, vagy fedezd fel a következő fejezetet – például egy teljes körű dokumentumkonverziós API felépítését. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

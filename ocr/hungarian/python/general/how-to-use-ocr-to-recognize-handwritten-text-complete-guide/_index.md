@@ -24,10 +24,6 @@ title: Hogyan használjuk az OCR-t kézírásos szöveg felismerésére – Telj
 url: /hu/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t kézírásos szöveg felismerésére – Teljes útmutató
 
 Az OCR kézírásos jegyzetekhez való használata sok fejlesztő kérdése, amikor vázlatokat, értekezleti jegyzeteket vagy gyors ötleteket kell digitalizálni. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan lehet felismerni a kézírásos szöveget, kinyerni a kézírásos szöveget, és egy kézírásos képet tiszta, kereshető karakterláncokká alakítani.  
@@ -218,8 +214,3 @@ Mindezek az ötletek továbbra is a **kézírásos szöveg felismerése**, **ké
 Bemutattuk, hogyan **használjuk az OCR-t** a kézírásos szöveg felismerésére, annak kinyerésére, és a végeredmény finomítására egy használható karakterláncba. A teljes szkript készen áll a futtatásra, a munkafolyamat lépésről lépésre van magyarázva, és most már van egy ellenőrzőlistád a gyakori szélsőséges esetekhez. Készíts egy fényképet a következő értekezleti jegyzetedről, add a szkriptnek, és hagyd, hogy a gép gépelje helyetted.  
 
 Boldog kódolást, és legyenek a jegyzeteid mindig olvashatóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

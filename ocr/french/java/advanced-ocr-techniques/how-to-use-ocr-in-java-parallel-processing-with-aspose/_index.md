@@ -51,10 +51,6 @@ title: Comment réaliser l'OCR sur PDF en Java avec traitement parallèle
 url: /fr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer la reconnaissance optique de caractères (OCR) sur PDF en Java avec traitement parallèle
 
 Vous êtes‑vous déjà demandé **comment utiliser l'OCR** pour extraire du texte d'un document numérisé sans effort ? Dans ce tutoriel, vous apprendrez comment **effectuer l'OCR sur PDF** en Java en utilisant le traitement parallèle intégré d'Aspose OCR. L'approche fonctionne à la fois pour les sources PDF et TIFF, réduit considérablement le temps de traitement et vous offre un contrôle fin sur l'utilisation des threads. À la fin, vous disposerez d’une classe Java prête à l’emploi capable d’extraire le texte d’image de n’importe quel PDF numérisé ou TIFF multi‑pages en une fraction du temps qu’une solution mono‑threadée nécessiterait.
@@ -259,11 +255,6 @@ R : Oui, une licence Aspose valide supprime les limites d'évaluation et activ
 **Tested With:** Aspose.OCR 24.10 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -361,11 +352,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [Comment utiliser l'OCR en Java pour extraire du texte d'un PDF avec Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [Reconnaître le texte PDF avec Aspose OCR en Java – Guide complet](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [Comment activer le GPU pour l'OCR en Java afin d'extraire du texte d'une image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

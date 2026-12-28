@@ -23,10 +23,6 @@ title: Как выпрямить изображение – Полное рук
 url: /ru/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения – Полное руководство на C# для предобработки OCR
 
 Когда‑то задумывались **как исправить наклон изображения**, полученного со сканера под странным углом? Вы не одиноки; многие разработчики сталкиваются с этой проблемой, пытаясь передать фото в OCR‑движок. Хорошая новость: с помощью нескольких строк C# и Aspose OCR можно выпрямить, избавиться от шума и повысить контраст в одном удобном конвейере — без Photoshop.
@@ -215,8 +211,3 @@ Hello World!
 Есть вопросы или «упрямое» изображение, которое всё ещё не поддаётся? Оставьте комментарий ниже, и мы разберёмся вместе. Счастливого кодинга! 
 
 ![пример исправления наклона изображения](/images/deskew-example.png "Иллюстрация того, как исправить наклон изображения с помощью Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

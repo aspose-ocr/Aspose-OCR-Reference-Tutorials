@@ -24,10 +24,6 @@ title: C# ile Görüntüden Excel Oluşturma – Tam Aspose OCR Rehberi
 url: /tr/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüden Excel Oluşturma – Tam Aspose OCR Rehberi
 
 Hiç **create excel from image** ihtiyacınız oldu mu ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici taranmış faturalar, makbuzlar veya PDF'lerden çıkarılmış tablolarla çalışırken bu engelle karşılaşıyor. İyi haber, Aspose.OCR ile sadece birkaç C# satırıyla **convert image to excel** yapabilirsiniz — manuel kopyala‑yapıştır gerektirmez.
@@ -194,8 +190,3 @@ C: Çalışma kitabını oluşturduktan sonra, `Microsoft.Office.Interop.Excel` 
 Artık **convert image to excel**, **extract table from image** yapabilir ve ham metin dönüşümlerini bile minimum çabayla yönetebilirsiniz. Bir sonraki adım, bu rutini bir dosya izleyici servisiyle zincirleyerek klasöre düşen yeni taranmış faturaların otomatik olarak bir elektronik tabloya dönüşmesini sağlayabilirsiniz. Ya da oluşturulan çalışma kitabını programlı olarak biçimlendirmek için Aspose.Cells'i keşfedin.
 
 Daha fazla OCR, Excel otomasyonu veya başka konularda sorunuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

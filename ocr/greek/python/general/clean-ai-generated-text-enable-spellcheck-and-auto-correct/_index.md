@@ -27,10 +27,6 @@ title: Καθαρό κείμενο που δημιουργήθηκε από AI �
 url: /el/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθαρό Κείμενο που Παράγεται από AI – Ενεργοποίηση Ορθογραφικού Ελέγχου και Αυτόματης Διόρθωσης
 
 Έχετε ποτέ λάβει μια παράγραφο από ένα LLM που φαίνεται καλή με την πρώτη ματιά αλλά είναι γεμάτη κρυφά τυπογραφικά λάθη; Αυτό είναι το κλασικό πρόβλημα **clean ai generated text**, και συμβαίνει πιο συχνά απ' ό,τι νομίζετε. Σε αυτό το tutorial θα δούμε ακριβώς **how to enable spellcheck**, θα συνδέσουμε τον ενσωματωμένο post‑processor, και θα καταλήξουμε σε γυαλισμένο, αυτόματα διορθωμένο αποτέλεσμα που μπορείτε να ενσωματώσετε απευθείας στην εφαρμογή σας.
@@ -197,8 +193,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Καλή προγραμματιστική! Αν συναντήσετε οποιεσδήποτε ιδιομορφίες ενώ **cleaning AI generated text**, αφήστε ένα σχόλιο παρακάτω ή στείλτε μου μήνυμα στο Twitter. Ας κρατήσουμε αυτά τα αποτελέσματα λαμπερά.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

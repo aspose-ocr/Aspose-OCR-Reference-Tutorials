@@ -24,10 +24,6 @@ title: Cara OCR Arab – Panduan C# untuk Mengekstrak Teks Arab
 url: /id/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Bahasa Arab – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara OCR Bahasa Arab** langsung dari kontrak yang dipindai atau tangkapan layar? Anda bukan satu-satunya—para pengembang terus bertanya, “Bisakah saya benar‑benar mengekstrak karakter Arab dari PNG tanpa kehilangan arah tulisan?” Jawab singkatnya adalah ya, dan panduan ini akan membawa Anda melalui seluruh proses, mulai dari memuat gambar hingga mencetak hasilnya.
@@ -198,8 +194,3 @@ Siap untuk tantangan berikutnya? Cobalah menggabungkan ini dengan **mengekstrak 
 Jika Anda mengalami kendala atau memiliki optimasi cerdas untuk dibagikan, tinggalkan komentar di bawah. Selamat coding!  
 
 ![how to ocr arabic example](arabic-ocr-example.png){alt="contoh cara OCR Arab"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

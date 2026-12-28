@@ -24,10 +24,6 @@ title: 'Tutorial de OCR en Python: Extraer texto de tablas de imágenes'
 url: /es/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de OCR en Python: Extraer texto de tabla de imágenes
 
 ¿Alguna vez necesitaste un **tutorial de OCR en Python** que realmente te muestre cómo extraer una tabla de un formulario escaneado? No eres el único. La mayoría de los tutoriales se detienen en la extracción de texto genérica, dejándote adivinando cómo aislar esa cuadrícula ordenada de datos que te interesa.  
@@ -232,8 +228,3 @@ Cada una de estas extensiones se basa en los conceptos centrales cubiertos en es
 ---
 
 *¡Feliz codificación! Si encuentras algún problema, deja un comentario abajo—estaré encantado de ayudarte a afinar la extracción.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

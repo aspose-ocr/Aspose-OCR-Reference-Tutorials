@@ -32,10 +32,6 @@ title: Kép OCR-vel történő feldolgozása és helytelen szavak felismerése C
 url: /hu/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR végrehajtása és helyesírási hibák észlelése C#-ban
 
 Gondolkodtál már azon, hogyan **perform OCR on image** fájlokon anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Akár régi leveleket digitalizálsz, számlákat szkennelsz, vagy egy intelligens dokumentumfolyamot építesz, a képekből tiszta szöveget kinyerni az első akadály. A jó hír? Az Aspose.OCR segítségével percek alatt felállíthatsz egy megoldást, és ráadásul **detect misspelled words** és **get spelling suggestions** is elvégezhető egy futtatásban.
@@ -229,17 +225,10 @@ Készen állsz a következő lépésre? Próbáld ki a nyelvet spanyolra állít
 
 Ha bármilyen problémába ütköztél, vagy ötleteid vannak a kiterjesztésre, hagyj egy megjegyzést alább. Boldog kódolást!
 
-
 ## What Should You Learn Next?
-
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

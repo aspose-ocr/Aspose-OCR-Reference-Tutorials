@@ -73,10 +73,6 @@ title: Exécuter l'OCR sur une image avec Python – Guide complet étape par é
 url: /fr/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter l'OCR sur une image avec Python – Guide complet étape par étape
 
 Vous avez déjà eu besoin d'**exécuter l'OCR sur une image** mais vous ne saviez pas comment obtenir un texte fiable à partir de celle‑ci ? Vous n'êtes pas seul·e — de nombreux développeurs rencontrent le même problème lorsque les mots extraits semblent incertains et que le score de confiance reste un mystère.  
@@ -332,8 +328,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Comment définir la valeur du seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Comment utiliser Aspose OCR pour obtenir un résultat JSON dans la reconnaissance d'image](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

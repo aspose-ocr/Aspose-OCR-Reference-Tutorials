@@ -37,10 +37,6 @@ title: วิธีแยกข้อความจากรูปภาพด�
 url: /th/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรับรู้ข้อความจากรูปภาพด้วย Python และ Aspose OCR
 
 หากคุณต้องการ **recognize text from image python** บทแนะนำนี้จะแสดงวิธีแก้ไขที่ครบถ้วนพร้อมใช้งาน การใช้ Aspose OCR ร่วมกับ AI post‑processor ทางเลือกจะให้ผลลัพธ์คุณภาพสูงขึ้นโดยไม่ต้องออกจากระบบนิเวศของ Python คุณจะได้เห็นวิธีตั้งค่าการดาวน์โหลดโมเดลอัตโนมัติ การกำหนดโฟลเดอร์แคชแบบกำหนดเอง และการใช้ post‑processor สำหรับการทำให้ตัวอักษรเป็นตัวพิมพ์ใหญ่แบบง่าย
@@ -263,8 +259,3 @@ ai.free_resources()
 - [แปลงรูปภาพเป็นข้อความ: ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [วิธีรัน OCR บนใบแจ้งหนี้ – ดึงข้อความจากรูปภาพด้วย Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [แปลงรูปภาพเป็นข้อความ: ดึงข้อความจากรูปภาพด้วย Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

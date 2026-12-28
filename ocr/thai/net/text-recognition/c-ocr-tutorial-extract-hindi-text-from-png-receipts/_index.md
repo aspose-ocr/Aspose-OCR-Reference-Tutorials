@@ -23,10 +23,6 @@ title: c# OCR tutorial – ดึงข้อความฮินดีจา�
 url: /th/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – ดึงข้อความภาษาฮินดีจาก PNG ใบเสร็จ
 
 เคยสงสัยหรือไม่ว่า **read text from PNG** อย่างไรในแอปพลิเคชัน C#? บางทีคุณอาจมีใบเสร็จภาษาฮินดีหลายใบและต้องการดึงจำนวนเงินโดยอัตโนมัติ. นั่นคือสิ่งที่ c# ocr tutorial นี้ทำ—เปนภาพให้เป็นข้อความที่ค้นหาได้ด้วยเพียงไม่กี่บรรทัดของโค้ด.
@@ -210,8 +206,3 @@ if (amountMatch.Success)
 ### Happy Coding!
 
 อย่าลังเลที่จะฝากคอมเมนต์หากเจออุปสรรค, หรือแชร์วิธีที่คุณขยาย **c# ocr tutorial** นี้ในโปรเจกต์ของคุณเอง. จำไว้ว่า OCR เป็นเพียงขั้นตอนแรก—ข้อมูลที่สะอาดคือที่ที่ความมหัศจรรย์จริง ๆ เกิดขึ้น. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

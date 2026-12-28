@@ -26,10 +26,6 @@ title: c# OCR-handledning – Extrahera text från bilder och exportera som inde
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extrahera text från bilder och exportera som indenterad JSON
 
 Har du någonsin behövt en **c# ocr tutorial** som går från en bild av text direkt till en snyggt formaterad JSON‑fil? Du är inte ensam. I många projekt – tänk fakturaskanning, kvitto‑parsing eller till och med enkel meme‑textutdragning – slutar du med en PNG‑fil och undrar hur du får ut orden utan att skriva en egen igenkännare.  
@@ -243,8 +239,3 @@ Lycklig kodning, och må dina OCR‑pipelines alltid vara exakta!
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram som illustrerar OCR-flöde")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: 使用 Aspose OCR 与 AI 后处理器提升 OCR 准确率
 url: /zh/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 OCR 准确率，使用 Aspose OCR 与 AI 后处理器
 
 想要在不花大价钱的云服务的情况下**提升 OCR 准确率**吗？在本教程中，我们将逐步演示如何**加载用于 OCR 的图像**、运行 Aspose OCR，并**提取 OCR 表格**，同时利用 AI 拼写检查后处理器来清理结果。  
@@ -295,8 +291,3 @@ ai_processor.set_dictionary(custom_dict)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

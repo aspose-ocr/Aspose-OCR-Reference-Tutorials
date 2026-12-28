@@ -23,10 +23,6 @@ title: Как выпрямить изображение для OCR – Руко�
 url: /ru/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения для OCR – Руководство по предобработке на Java
 
 Вы когда‑нибудь задумывались **как исправить наклон изображения** файлов, полученных со сканера под странным углом? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда пытаются извлечь текст из документов, насыщенных изображениями. Хорошая новость? С несколькими строками кода на Java и Aspose OCR вы можете выпрямить, удалить шум и получить чистый текст без усилий.
@@ -176,8 +172,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 Попробуйте эти идеи, поэкспериментируйте с разными силами фильтров, и у вас скоро будет надёжный конвейер для любого проекта по оцифровке документов.
 
 *Счастливого кодинга! Если возникнут проблемы, оставьте комментарий ниже — я помогу вам точно настроить параметры выравнивания и удаления шума.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

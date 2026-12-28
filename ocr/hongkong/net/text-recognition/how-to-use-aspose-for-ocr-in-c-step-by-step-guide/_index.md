@@ -22,10 +22,6 @@ title: 如何在 C# 中使用 Aspose 進行 OCR – 逐步指南
 url: /zh-hant/net/text-recognition/how-to-use-aspose-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose 進行 OCR – 步驟指南
 
 有沒有想過 **如何使用 Aspose** 在 C# 專案中執行 OCR 任務？你並非唯一有此疑問——開發者常常詢問如何將西里爾字母標誌的圖片轉換成純文字、可搜尋的文字。好消息是 Aspose.OCR 讓這件事變得輕而易舉，即使你從未處理過語言套件。
@@ -189,8 +185,3 @@ Extracted Russian text:
 我們已說明了在 C# 中使用 **how to use aspose** 進行 OCR 所需的全部知識：安裝套件、初始化引擎、載入影像、選擇俄文語言套件、執行辨識，最後印出擷取的字串。此 **c# ocr example** 為你提供堅實的基礎，可延伸至其他語言、較大的資料集，甚至即時相機串流。
 
 試著執行、調整影像來源，觀察 Aspose 如何將圖片轉換為可搜尋的文字。若遇到任何問題，請回顧上方的故障排除表格或留下評論——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

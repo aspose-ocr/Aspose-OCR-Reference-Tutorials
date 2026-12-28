@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása beolvasott képekből az Aspose OCR használ
 url: /hu/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása beolvasott képekből az Aspose OCR-rel
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy csak papíron lévő számlából, de nem tudtad, hol kezdjed? Az Aspose OCR segítségével **kereshető PDF**-et hozhatsz létre néhány C# sorral—külső szolgáltatások nélkül, manuális másolás‑beillesztés nélkül.  
@@ -204,8 +200,3 @@ A: Az ingyenes próba legfeljebb 20 oldalt engedélyez dokumentumonként. A telj
 ## Összegzés
 
 Most már tudod, hogyan kell **kereshető PDF**‑et létrehozni
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

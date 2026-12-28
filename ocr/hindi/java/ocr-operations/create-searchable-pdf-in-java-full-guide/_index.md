@@ -53,10 +53,6 @@ title: जावा में खोज योग्य PDF बनाएं – 
 url: /hi/java/ocr-operations/create-searchable-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में सर्चेबल PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **सर्चेबल PDF** फ़ाइलें स्कैन किए गए इमेज से बनानी पड़ीं, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी आपको बहुत सारा बायलर‑प्लेट कोड लिखे बिना यह काम कर देगी? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे रसीद की PNG को ऐसे PDF में बदलना चाहते हैं जिसे आप वास्तव में खोज सकें।
@@ -257,8 +253,3 @@ Searchable PDF created.
 - [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java में PDF डॉक्यूमेंट्स की OCR पहचान](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

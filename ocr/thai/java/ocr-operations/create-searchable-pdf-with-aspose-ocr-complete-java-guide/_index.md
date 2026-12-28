@@ -54,10 +54,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Aspose 
 url: /th/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้ด้วย Aspose OCR – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PDF ที่สามารถค้นหาได้** จากใบเสร็จสแกน แต่ไม่แน่ใจว่าควรใช้ไลบรารีใด? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องแปลงภาพธรรมดาให้เป็น PDF ที่สามารถค้นหาได้  
@@ -262,8 +258,3 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

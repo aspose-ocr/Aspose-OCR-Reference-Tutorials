@@ -47,10 +47,6 @@ title: इमेज से सर्चेबल PDF बनाएं – पू�
 url: /hi/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सर्चेबल PDF बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि स्कैन किए गए इनवॉइस से **searchable PDF बनाएं** कैसे बनाएं बिना GUI टूल में घंटों बिताए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें एक इमेज को ऐसे PDF में बदलना होता है जो मूल जैसा दिखे और उपयोगकर्ता टेक्स्ट को कॉपी या सर्च कर सकें।  
@@ -237,8 +233,3 @@ namespace SearchablePdfDemo
 - [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
 - [इमेज को PDF में बदलें C# – मल्टीपेज OCR परिणाम सहेजें](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR लागू करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

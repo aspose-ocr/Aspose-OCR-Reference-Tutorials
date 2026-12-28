@@ -22,10 +22,6 @@ title: كيفية تصحيح ميل الصورة وزيادة دقة OCR في C#
 url: /ar/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة وزيادة دقة OCR في C#
 
 **كيفية تصحيح إمالة الصورة** هي عقبة شائعة كلما احتجت لاستخراج النص من صورة غير محاذاة تمامًا. في هذا الدليل سنستعرض تحميل الصورة، معالجتها مسبقًا، وأخيرًا **التعرف على نص الصورة** باستخدام سلسلة الفلاتر القوية في Aspose.OCR.
@@ -189,8 +185,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذه السلسلة في واجهة ويب API، أو جرب التعرف على الملاحظات المكتوبة يدويًا بإضافة `new BinarizationFilter()` قبل تصحيح الإمالة. الاحتمالات لا حصر لها—برمجة سعيدة!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

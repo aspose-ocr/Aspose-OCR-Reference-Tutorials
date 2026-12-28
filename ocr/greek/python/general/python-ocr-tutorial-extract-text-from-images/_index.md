@@ -24,10 +24,6 @@ title: Python OCR Tutorial – Εξαγωγή κειμένου από εικόν
 url: /el/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Εξαγωγή κειμένου από εικόνες
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε μια ακατάστατη φωτογραφία από απόδειξη σε καθαρό, αναζητήσιμο κείμενο; Δεν είστε ο μόνος. Κατά την εμπειρία μου, το μεγαλύτερο εμπόδιο δεν είναι η μηχανή OCR, αλλά η μετατροπή της εικόνας στη σωστή μορφή και η εξαγωγή του απλού κειμένου χωρίς προβλήματα.  
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 Μη διστάσετε να πειραματιστείτε: δοκιμάστε διαφορετικές μορφές εικόνας, ρυθμίστε την αντίθεση ή αλλάξτε γλώσσες. Το πεδίο του OCR είναι ευρύ, και οι δεξιότητες που μόλις αποκτήσατε αποτελούν μια ισχυρή βάση για οποιοδήποτε έργο αυτοματοποίησης εγγράφων.
 
 Καλό προγραμματισμό, και εύχομαι το κείμενό σας πάντα να είναι αναγνώσιμο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe JSON van OCR in C# op te slaan – Stapsgewijze gids
 url: /nl/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JSON van OCR opslaan in C# – Complete tutorial
 
 Hoe JSON van OCR‑resultaten opslaan in C# is een veelvoorkomende behoefte wanneer je gescande documenten omzet in gestructureerde data. In deze gids zie je precies hoe je tekst uit een afbeelding haalt, deze naar JSON converteert, en uiteindelijk een JSON‑bestand schrijft in C#‑stijl—geen poespas, alleen een werkende oplossing.
@@ -252,8 +248,3 @@ Deze snelle controles houden je **write json file c#** workflow soepel en voorko
 Nu je weet **hoe JSON op te slaan**, wil je misschien:
 
 - **Store the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

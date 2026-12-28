@@ -24,10 +24,6 @@ title: cómo hacer OCR de texto árabe e hindi con Aspose OCR
 url: /es/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo hacer OCR de texto árabe y hindi con Aspose OCR
 
 ¿Alguna vez te has preguntado **cómo hacer OCR de árabe** caracteres que fluyen de derecha a izquierda, mientras también extraes glifos hindi de un recibo? No estás solo. Muchos desarrolladores se encuentran con el mismo problema cuando necesitan **reconocer texto árabe** y **reconocer texto hindi** en el mismo flujo de trabajo.  
@@ -193,8 +189,3 @@ A partir de aquí podrías explorar:
 * **Detección híbrida de idioma** – alimentar el mapa de bits crudo a un modelo de identificación de idioma antes de elegir el enum.  
 
 Pruébalo, ajusta los pasos de preprocesamiento, y verás que la precisión del OCR mejora rápidamente. Si encuentras algún problema, envía
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

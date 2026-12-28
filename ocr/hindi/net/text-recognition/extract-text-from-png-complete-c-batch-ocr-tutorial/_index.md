@@ -24,10 +24,6 @@ title: PNG से टेक्स्ट निकालें – पूर्�
 url: /hi/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG से टेक्स्ट निकालें – पूर्ण C# बैच OCR ट्यूटोरियल
 
 क्या आपको कभी **PNG से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार स्क्रीनशॉट्स के फ़ोल्डर पर OCR करने की कोशिश में यही समस्या आती है। अच्छी खबर यह है कि कुछ ही C# और Aspose OCR की लाइनों के साथ आप इमेजेज़ को टेक्स्ट में बदल सकते हैं, PNG फ़ाइलें पढ़ सकते हैं, इमेजेज़ के माध्यम से लूप कर सकते हैं, और सब कुछ एक साथ बैच‑प्रोसेस कर सकते हैं।  
@@ -274,8 +270,3 @@ class Program
 यदि आप अगले कदमों के बारे में जिज्ञासु हैं, तो कोशिश करें:
 
 - **इमेजेज़ को टेक्स्ट में बदलें** अन्य फ़ॉर्मैट्स (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

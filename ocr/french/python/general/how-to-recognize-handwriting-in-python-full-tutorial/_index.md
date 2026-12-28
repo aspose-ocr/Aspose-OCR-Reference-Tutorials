@@ -22,10 +22,6 @@ title: Comment reconnaître l'écriture manuscrite en Python – Tutoriel comple
 url: /fr/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment reconnaître l'écriture manuscrite en Python – Tutoriel complet
 
 Vous avez déjà eu besoin de **comment reconnaître l'écriture manuscrite** dans un projet Python mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — les développeurs demandent constamment « Puis‑je extraire du texte d'une note numérisée ? ». La bonne nouvelle, c’est que les bibliothèques OCR modernes rendent cela très simple. Dans ce guide, nous allons parcourir **comment reconnaître l'écriture manuscrite** en utilisant Aspose OCR, et vous apprendrez également à **extraire du texte manuscrit** de façon fiable.
@@ -271,8 +267,3 @@ Nous avons couvert **comment reconnaître l'écriture manuscrite** en Python du 
 Ensuite, vous pourrez explorer la **reconnaissance de texte manuscrit python** pour des notes multilingues, ou combiner l’OCR avec le traitement du langage naturel pour résumer automatiquement les comptes‑rendus de réunion. Le ciel est la limite — essayez et laissez votre code donner vie aux griffonnages.
 
 Bon codage, et n’hésitez pas à poser vos questions dans les commentaires !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

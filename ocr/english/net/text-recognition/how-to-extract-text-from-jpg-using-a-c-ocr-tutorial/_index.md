@@ -63,12 +63,6 @@ title: Extract text from JPG using Aspose.OCR C# API – step‑by‑step tutori
 url: /net/text-recognition/how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract text from JPG using a C# OCR tutorial
 
 If you need to extract text from JPG images in a .NET application, this guide shows you exactly how to do it. You’ll load an image for OCR, set the OCR language, and retrieve the recognized text with Aspose.OCR—all in a single, self‑contained C# program.
@@ -299,13 +293,6 @@ Feel free to adapt the code to your own projects, and share your results in the 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract image text C# with language selection using Aspose.OCR]({{< relref "ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/" >}})
-- [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)]({{< relref "ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/" >}})
-- [Extract Text from Image in C# – Complete Aspose OCR Guide]({{< relref "ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Extract image text C# with language selection using Aspose.OCR](../../ocr-configuration/ocr-operation-with-language-selection/)
+- [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](../extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
+- [Extract Text from Image in C# – Complete Aspose OCR Guide](../extract-text-from-image-in-c-complete-aspose-ocr-guide/)

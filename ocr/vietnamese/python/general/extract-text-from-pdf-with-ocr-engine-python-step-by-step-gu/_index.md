@@ -23,10 +23,6 @@ title: Trích xuất văn bản từ PDF bằng công cụ OCR Python – Hướ
 url: /vi/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PDF bằng Động cơ OCR Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ PDF** nhưng tệp chỉ là một hình ảnh được quét chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, PDF bạn nhận được không có văn bản có thể chọn, vì vậy cách duy nhất là **đọc PDF bằng OCR**.  
@@ -258,8 +254,3 @@ Chúng tôi vừa trình bày một cách hoàn chỉnh, sẵn sàng cho sản x
 - Tích hợp với `pdf2image` để tiền xử lý các PDF có bố cục phức tạp.  
 
 Hãy thử trên một lô hoá đơn đa trang, điều chỉnh ngưỡng độ tin cậy, và xem bạn có thể nhanh chóng chuyển các PDF đã quét thành văn bản có thể tìm kiếm, chỉnh sửa như thế nào. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—chúc bạn OCR vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

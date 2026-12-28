@@ -44,10 +44,6 @@ title: ตั้งค่าไดเรกทอรีโมเดลใน Asp
 url: /th/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าไดเรกทอรีโมเดลใน AsposeAI – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **การตั้งค่าไดเรกทอรีโมเดล** สำหรับ AsposeAI อย่างไรโดยไม่ต้องตามหาไฟล์ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว เมื่อเปิดใช้งานการดาวน์โหลดอัตโนมัติ ไลบรารีจะดึงโมเดลล่าสุดแบบเรียลไทม์ให้คุณ แต่คุณยังต้องมีที่เก็บไฟล์ที่เป็นระเบียบ ในบทแนะนำนี้เราจะพาคุณผ่านการกำหนดค่า AsposeAI เพื่อให้ **ดาวน์โหลดโมเดลโดยอัตโนมัติ** และ **แคชไว้** ในตำแหน่งที่คุณต้องการ
@@ -253,8 +249,3 @@ except Exception as e:
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

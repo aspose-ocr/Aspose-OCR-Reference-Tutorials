@@ -57,10 +57,6 @@ title: Hoe OCR uit te voeren met Aspose OCR Python
 url: /nl/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren met Aspose OCR Python
 
 Heb je je ooit afgevraagd **hoe je OCR** kunt uitvoeren op een bon, factuur of elk gescand document met Python? Je bent niet de enige. In veel real‑world projecten is het extraheren van tekst uit afbeeldingen de eerste stap naar automatisering, analyse of archivering.  
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Hoe afbeeldingstekst‑extractie uit stream uit te voeren met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

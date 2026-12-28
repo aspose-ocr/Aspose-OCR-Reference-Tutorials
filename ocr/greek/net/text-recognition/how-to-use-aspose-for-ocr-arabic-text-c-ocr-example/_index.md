@@ -27,10 +27,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose για OCR αρα�
 url: /el/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose για OCR αραβικό κείμενο – C# OCR Example
 
 Το πώς να χρησιμοποιήσετε το Aspose για OCR αραβικού κειμένου είναι μια συχνή ερώτηση όταν χρειάζεται να εξάγετε αναγνώσιμους χαρακτήρες από μια πινακίδα, μια απόδειξη ή οποιοδήποτε γραφικό από δεξιά προς αριστερά. Αν έχετε ποτέ κοίταξει μια θολή φωτογραφία καταστήματος και αναρωτηθείτε γιατί τα γράμματα φαίνονται σαν ακαταλαβίστικα, δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από ένα **c# ocr example** που εξάγει κείμενο από αρχεία εικόνας και αναγνωρίζει αξιόπιστα αραβικό κείμενο χρησιμοποιώντας τη βιβλιοθήκη Aspose OCR.
@@ -223,8 +219,3 @@ ocrEngine.Configuration.Language = Language.Korean; // for Korean images
 A: Ναι, το Aspose.OCR υποστηρίζει .NET Framework 4.5+· απλώς αναφέρετε τα κατάλληλα DLLs.
 
 **Q: Τι γίνεται αν η εικόνα μου είναι σε αποχρώσεις του γκρι**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

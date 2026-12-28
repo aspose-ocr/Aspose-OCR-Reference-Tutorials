@@ -54,10 +54,6 @@ title: Wczytaj URL licencji OCR w Javie – Usuń znak wodny wersji próbnej
 url: /pl/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj URL licencji OCR w Javie – Usuń znak wodny wersji próbnej
 
 Czy kiedykolwiek potrzebowałeś **load OCR license URL** w projekcie Java, ale ciągle widziałeś irytujący znak wodny wersji próbnej na każdym wyniku? Nie jesteś jedyny. W wielu scenariuszach korporacyjnych znak wodny nie tylko wygląda nieprofesjonalnie — może nawet zakłócić dalsze przepływy pracy.  
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Oblicz pochylenie z Aspose OCR Java – Pełny przewodnik](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

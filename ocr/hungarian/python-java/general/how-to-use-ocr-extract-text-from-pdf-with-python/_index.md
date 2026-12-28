@@ -25,10 +25,6 @@ title: Hogyan használjuk az OCR-t – Szöveg kinyerése PDF-ből Python segít
 url: /hu/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t – Szöveg kinyerése PDF-ből Python segítségével
 
 Gondoltad már valaha, **hogyan használjuk az OCR-t**, hogy szöveget nyerjünk ki egy beolvasott szerződésből, nyugtából vagy e‑könyvből? Nem vagy egyedül. Sok valós projektben a kapott PDF csak egy kép, és OCR nélkül nem tudod keresni, indexelni vagy elemezni a tartalmát.  
@@ -226,8 +222,3 @@ Boldog kódolást, és legyenek a PDF-jeid mindig kereshetők!
 ![OCR használatának példája](/images/ocr_workflow.png "OCR használata")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

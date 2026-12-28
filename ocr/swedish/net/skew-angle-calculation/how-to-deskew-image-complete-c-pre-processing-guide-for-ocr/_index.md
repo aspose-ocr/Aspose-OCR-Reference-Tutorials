@@ -22,10 +22,6 @@ title: hur man räta upp bild – komplett C#‑förbehandlingsguide för OCR
 url: /sv/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man räta upp bild – Komplett C# förbehandlingsguide för OCR
 
 Har du någonsin undrat **hur man räta upp bild**‑filer innan du matar dem till en OCR‑motor? Du är inte ensam. I många verkliga scenarier—skannade kontrakt, kvitton eller gamla fotokopior—ligger texten i en liten vinkel, bilden ser kornig ut och kontrasten är ojämn. Den goda nyheten? Några rader C#‑kod kan räta ut den snedvridningen, ta bort bildbrus och öka kontrasten, vilket ger ditt OCR en solid grund.
@@ -220,8 +216,3 @@ Vi har just gått igenom **hur man räta upp bild**‑filer i C# samtidigt som v
 Redo för nästa steg? Prova att byta ut `ContrastFilter` mot ett `BinarizeFilter` för att se hur binär (svart‑vit) konvertering påverkar resultatet, eller experimentera med `ResizeFilter` för att mata in en högupplöst bild i motorn. Samma mönster gäller oavsett vilka filter du väljer, så du har en flexibel grund för alla framtida OCR‑projekt.
 
 Har du frågor om hantering av PDF‑filer, flerspråkig OCR eller integration i ett ASP.NET‑API? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

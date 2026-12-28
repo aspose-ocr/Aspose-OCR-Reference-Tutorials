@@ -57,10 +57,6 @@ title: Создайте экземпляр AsposeAI в Python — Кратко�
 url: /ru/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание экземпляра AsposeAI в Python – Быстрое руководство
 
 Задумывались ли вы, как **создать экземпляр AsposeAI** в Python, не тонув в документации? Вы не одиноки. Будь то прототипирование чат‑бота или добавление возможностей компьютерного зрения в приложение, запуск библиотеки Aspose AI — первая преграда, которую нужно преодолеть.
@@ -266,8 +262,3 @@ With Logging health: True
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

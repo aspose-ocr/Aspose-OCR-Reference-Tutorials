@@ -32,10 +32,6 @@ title: Reconnaître le texte manuscrit en C# – Guide complet étape par étape
 url: /fr/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaître le texte manuscrit en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **reconnaître du texte manuscrit** mais vous ne saviez pas quelle API choisir ? Vous n'êtes pas seul—les notes manuscrites sont partout, des griffonnages de réunion aux tableaux blancs en classe, et les transformer en chaînes recherchables peut sembler magique.  
@@ -243,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire du texte d’une image – Reconnaître une ligne avec Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment extraire du texte d’une image en préparant des rectangles dans l’OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

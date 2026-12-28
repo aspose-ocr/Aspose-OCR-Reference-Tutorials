@@ -27,10 +27,6 @@ title: Nettoyer le texte généré par IA – Activer la vérification orthograp
 url: /fr/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texte AI généré propre – Activer la vérification orthographique et la correction automatique
 
 Vous avez déjà reçu un paragraphe d'un LLM qui semble correct à première vue mais qui est truffé de fautes subtiles ? C'est le problème classique du **clean ai generated text**, et cela arrive plus souvent qu'on ne le pense. Dans ce tutoriel, nous allons voir exactement **how to enable spellcheck**, brancher le post‑processor intégré, et obtenir une sortie polie, auto‑corrigée, que vous pouvez intégrer directement dans votre application.
@@ -197,8 +193,3 @@ N’hésitez pas à expérimenter : remplacez la vérification orthographique 
 ---
 
 *Bon codage ! Si vous rencontrez des problèmes en **cleaning AI generated text**, laissez un commentaire ci‑dessous ou contactez‑moi sur Twitter. Gardons ces sorties étincelantes.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

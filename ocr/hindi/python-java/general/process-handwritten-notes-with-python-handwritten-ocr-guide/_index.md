@@ -23,10 +23,6 @@ title: Python के साथ हस्तलिखित नोट्स क�
 url: /hi/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ हस्तलिखित नोट्स प्रोसेस करें – Handwritten OCR गाइड
 
 यदि आपको Python में **हस्तलिखित नोट्स प्रोसेस** करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे करना है। चाहे नोट्स स्कैन किए हुए रसीद पर हों, कक्षा की व्हाइटबोर्ड फोटो पर, या टू‑डू लिस्ट की तेज़ सेल्फी पर, आप इन छवियों से **टेक्स्ट निकालना** सीखेंगे बिना किसी कठिनाई के।  
@@ -201,8 +197,3 @@ Aspose OCR स्वचालित रूप से फ़ॉर्मेट �
 अब आप विभिन्न इमेज प्री‑प्रोसेसिंग तकनीकों के साथ प्रयोग कर सकते हैं, कन्फिडेंस थ्रेशोल्ड बढ़ा सकते हैं, या समाधान को सैकड़ों नोट्स को बैच‑प्रोसेस करने के लिए स्केल कर सकते हैं। संभावनाएँ असीमित हैं, और आपने जो कोड सीखा है वह आपका लॉन्चपैड है।  
 
 *कोडिंग का आनंद लें, और आपकी हस्तलिखित नोट्स अंततः सर्चेबल टेक्स्ट बन जाएँ!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

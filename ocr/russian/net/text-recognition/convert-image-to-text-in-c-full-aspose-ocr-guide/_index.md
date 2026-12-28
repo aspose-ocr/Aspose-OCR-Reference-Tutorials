@@ -52,10 +52,6 @@ title: Преобразование изображения в текст на C#
 url: /ru/net/text-recognition/convert-image-to-text-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в текст на C# – Полное руководство по Aspose OCR
 
 Когда‑нибудь задумывались, как **преобразовать изображение в текст** в приложении C# без борьбы с низкоуровневой обработкой изображений? Вы не одиноки. Будь то сканер чеков, архиватор документов или просто любопытство к извлечению слов из скриншотов, возможность читать текст из файлов изображений — полезный приём в вашем арсенале.
@@ -259,8 +255,3 @@ class CompleteImageToText
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Как выполнить извлечение текста из изображения из потока с помощью Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

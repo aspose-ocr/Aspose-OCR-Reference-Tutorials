@@ -48,10 +48,6 @@ title: Jak wykonać OCR na paragonach – przewodnik po sprawdzaniu pisowni
 url: /pl/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR na paragonach – Przewodnik po sprawdzaniu pisowni
 
 Zastanawiałeś się kiedyś **jak wykonać OCR** na paragonie, nie tracąc włosów? Nie jesteś sam. W wielu rzeczywistych aplikacjach — monitorach wydatków, narzędziach księgowych czy nawet prostym skanerze listy zakupów — musisz **wyodrębnić tekst z obrazu paragonu** i upewnić się, że tekst jest czytelny. Dobre wieści? Kilka linijek Pythona i Aspose AI wystarczy, aby w kilka sekund uzyskać czysty, sprawdzony pod kątem pisowni ciąg znaków.
@@ -246,8 +242,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

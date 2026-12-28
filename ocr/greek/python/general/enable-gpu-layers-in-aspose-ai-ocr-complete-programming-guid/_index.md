@@ -32,10 +32,6 @@ title: Ενεργοποίηση Στρωμάτων GPU στο Aspose AI OCR – 
 url: /el/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Στρωμάτων GPU στο Aspose AI OCR – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **ενεργοποιήσετε τα στρώματα GPU** κατά την εκτέλεση του Aspose AI‑enhanced OCR; Συνοπτικά, μπορείτε να μεταφέρετε τα πρώτα λίγα στρώματα transformer στην κάρτα γραφικών, κάτι που συχνά μειώνει τον χρόνο εκτέλεσης στο μισό. Αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα σε όλη τη διαδικασία — από τη λήψη του μοντέλου **download model HuggingFace**, μέχρι το **configure LLM model**, και τελικά το **improve OCR accuracy** με έναν μικρό επεξεργαστή ορθογραφικού ελέγχου.
@@ -243,8 +239,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

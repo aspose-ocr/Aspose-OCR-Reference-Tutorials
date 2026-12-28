@@ -23,10 +23,6 @@ title: OCR için Görüntüyü Düzeltme – Adım Adım C# Rehberi
 url: /tr/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Düzleştirme – Tam C# OCR Öğreticisi
 
 Hiç **görüntüyü nasıl düzleştireceğinizi** merak ettiniz mi, böylece OCR motorunuz gerçekten metni okuyabilsin? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—taratılmış makbuzlar, fotoğraflanmış sözleşmeler veya telefon kamerasından çekilmiş bulanık makbuzlar—resim tam olarak dik değildir. Eğik bir sayfa karakter tanıyıcıyı yanıltır ve sonuç anlamsız bir karışıma dönüşür.
@@ -250,8 +246,3 @@ Bu adımlar aynı `FilterBuilder` zincirine eklenebilir, böylece **OCR için g�
 ## Sonuç
 
 **Görüntüyü nasıl düzleştireceğinizi**, kontrast ayarlamanın **OCR doğruluğunu artırmadaki** etkisini ve temiz, yeniden kullanılabilir bir pipeline ile **görüntüden metin tanıma** işlemini nasıl yapacağınızı kapsamlı bir şekilde ele aldık.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

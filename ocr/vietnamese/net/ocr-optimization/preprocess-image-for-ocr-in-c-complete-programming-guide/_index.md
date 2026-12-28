@@ -72,10 +72,6 @@ title: Tiền xử lý hình ảnh cho OCR trong C# – Hướng dẫn lập tr�
 url: /vi/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **preprocess image for OCR** khi ảnh nguồn có độ tương phản thấp hoặc nhiễu không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như hoá đơn đã quét, biên lai mờ, hoặc tài liệu cũ—ảnh thô không đủ tốt để trích xuất văn bản một cách đáng tin cậy.
@@ -341,8 +337,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách sử dụng AspOCR: Bộ lọc OCR tiền xử lý hình ảnh cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

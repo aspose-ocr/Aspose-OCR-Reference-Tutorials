@@ -23,10 +23,6 @@ title: Szöveg kinyerése képből az Aspose OCR-rel – Lépésről‑lépésre
 url: /hu/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre bemutató
 
 Valaha szükséged volt **extract text from image**-re, de nem tudtad, hol kezdj? Nem vagy egyedül — sok fejlesztő szembesül ezzel, amikor először próbálja meg a nyugták beolvasását vagy a személyazonosító ellenőrzését. A jó hír? Az Aspose OCR-rel betölthetsz egy képet, meghatározhatod a pontos területet, ahol a szöveg található, és néhány sor kóddal kinyerheted a karaktereket.
@@ -208,8 +204,3 @@ Innen tovább felfedezheted:
 * **Post‑processing** — regex vagy fuzzy matching alkalmazása az OCR hibák tisztításához.
 
 Próbáld ki ezeket az ötleteket, állítsd be a téglalapot a saját dokumentumaidhoz, és hamarosan egy robusztus szövegkinyerő csővezetéked lesz. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

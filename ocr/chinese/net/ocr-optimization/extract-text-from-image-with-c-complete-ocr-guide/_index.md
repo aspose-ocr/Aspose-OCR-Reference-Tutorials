@@ -20,10 +20,6 @@ title: 使用 C# 从图像提取文本 – 完整 OCR 指南
 url: /zh/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本 – 完整 OCR 指南
 
 是否曾需要**从图像中提取文本**但结果充满错误？你并不孤单；噪声大、倾斜的照片会让即使是最好的 OCR 引擎也变成猜测游戏。好消息是？只需几个预处理步骤，就能显著提升准确率，最终获得干净、可搜索的文本。
@@ -224,8 +220,3 @@ A: 当然可以。Aspose.OCR 跨平台；只需在 Linux 机器上安装 .NET �
 准备好接受下一个挑战了吗？尝试将提取的文本导入全文搜索索引，或通过调节去噪强度来实验手写笔记。一旦掌握了 OCR 预处理的基础，可能性无限。
 
 如果你觉得本教程有帮助，请在 GitHub 上给它加星，分享给同事，或在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

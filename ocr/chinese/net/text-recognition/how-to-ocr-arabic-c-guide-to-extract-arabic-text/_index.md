@@ -21,10 +21,6 @@ title: 如何 OCR 阿拉伯语 – C# 提取阿拉伯文本指南
 url: /zh/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何 OCR 阿拉伯语 – 完整 C# 指南
 
 有没有想过 **如何 OCR 阿拉伯语** 文本，直接从扫描的合同或截图中提取？你并不是唯一的提问者——开发者们经常问：“我真的可以从 PNG 中提取阿拉伯字符而不丢失方向性吗？”简短的答案是可以，本指南将带你一步步完成整个流程，从加载图像到打印结果。
@@ -197,8 +193,3 @@ OCR 准确率在低于 150 dpi 时会急剧下降。可使用图像增强库�
 如果遇到问题或有巧妙的优化想分享，欢迎在下方留言。祝编码愉快！  
 
 ![how to ocr arabic example](arabic-ocr-example.png){alt="如何 OCR 阿拉伯语示例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

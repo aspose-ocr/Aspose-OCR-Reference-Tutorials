@@ -23,10 +23,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR �
 url: /th/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือ Python
 
 เคยต้อง **ดึงข้อความจากภาพ** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่เชื่อถือได้บนไฟล์ PNG สแกนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องจัดการกับ PDF ที่สแกนหรือรูปถ่ายใบเสร็จ ข่าวดีคือ? ด้วย Aspose OCR สำหรับ Python คุณสามารถจดจำข้อความจากไฟล์ PNG, แปลงภาพเป็นข้อความแบบ Python‑style, และโหลดภาพสำหรับ OCR ได้ในไม่กี่บรรทัด
@@ -215,8 +211,3 @@ python extract_text.py
 ขั้นตอนต่อไป? ลองนำชุดภาพใบเสร็จสแกนหลายไฟล์เข้าไปในสคริปต์, ส่งออกผลลัพธ์เป็น CSV, หรือรวมขั้นตอน OCR นี้เข้าไปใน workflow การประมวลผลเอกสารที่ใหญ่ขึ้น (เช่น auto‑populate ฐานข้อมูล) คุณอาจอยากสำรวจไลบรารี Aspose PDF เพื่อแปลง PDF สแกนเป็นเอกสารที่ค้นหาได้—เป็นการต่อยอดที่ชัดเจนหากคุณต้องจัดการกับ PDF **อ่านข้อความจากภาพที่สแกน** 
 
 ขอให้สนุกกับการเขียนโค้ด และอย่ากลัวทดลองตั้งค่าภาษา, เทคนิคการเตรียมภาพ, หรือแม้กระทั่งผสาน Aspose OCR กับ Tesseract เพื่อแนวทางไฮบริด หากเจออุปสรรคใด ๆ แสดงความคิดเห็นด้านล่าง—มาช่วยกันแก้ไขกันเถอะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: วิธีทำ OCR แบบกลุ่มด้วย Aspose OCR �
 url: /th/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ด้วย Aspose OCR – คู่มือ Python ฉบับเต็ม
 
 เคยสงสัย **วิธีทำ batch OCR** โฟลเดอร์เต็มของไฟล์ PDF หรือรูปสแกนโดยไม่ต้องเขียนสคริปต์แยกสำหรับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของโลกจริง คุณจะต้อง **ดึงข้อความจากรูปภาพ**, ทำความสะอาดข้อผิดพลาดการสะกด, และสุดท้ายปล่อยทรัพยากร AI ที่คุณได้จัดสรรไว้ บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไรด้วย Aspose OCR, post‑processor AI ที่เบา, และไม่กี่บรรทัดของ Python.
@@ -208,8 +204,3 @@ ai_processor.free_resources()
 การทำ Batch OCR ไม่จำเป็นต้องเป็นภาระหนัก ด้วยการใช้ Aspose OCR ร่วมกับโมเดล AI ที่เบา คุณจะได้ **โซลูชันครบวงจร** ที่ **ดึงข้อความจากรูปภาพ**, **ใช้การตรวจสอบการสะกด**, **แก้ไขข้อผิดพลาด OCR**, และ **ปล่อยทรัพยากร AI** อย่างสะอาด ให้สคริปต์ทำงานบนโฟลเดอร์ทดสอบ, ปรับจำนวนชั้น GPU ให้ตรงกับฮาร์ดแวร์ของคุณ, แล้วคุณจะมี pipeline พร้อมใช้งานในไม่กี่นาที.
 
 มีคำถามเกี่ยวกับการปรับโมเดล, การจัดการ PDF, หรือการรวมเข้ากับบริการเว็บ? แสดงความคิดเห็นด้านล่างหรือทักมาผมบน GitHub. โค้ดดิ้งอย่างสนุกสนาน, และขอให้ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

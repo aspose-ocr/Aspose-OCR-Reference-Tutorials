@@ -20,10 +20,6 @@ title: Python OCR 教程：使用 Aspose 从图像中提取文本
 url: /zh/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教程 – 将图像转换为可编辑文本
 
 在寻找一个真正可用的 **python ocr tutorial** 吗？在本指南中，我们将手把手教您使用 Aspose OCR 从图像中提取文本，让您只需几行代码即可实现 **convert image to text python** 风格的转换。无论源文件是 JPEG、BMP，还是带有西里尔字符的棘手 PNG，步骤都是相同的。
@@ -187,8 +183,3 @@ if __name__ == "__main__":
 接下来可以尝试将 Aspose 替换为开源的 Tesseract，以比较准确率，或将 OCR 步骤与自然语言处理（NLTK、spaCy）结合，从扫描文档中抽取实体。可能性无限，有了本教程，您已经准备好去探索更多可能。
 
 有问题或遇到奇怪的图像？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

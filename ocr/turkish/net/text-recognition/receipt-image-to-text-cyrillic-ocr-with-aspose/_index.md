@@ -25,10 +25,6 @@ title: Fiş görüntüsünden metne – Aspose ile Kiril OCR
 url: /tr/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # receipt image to text – Cyrillic OCR with Aspose
 
 Hiç **fiş görüntüsünden metne** dönüştürmek istediğinizde karakterlerin tamamen Kiril alfabesinde olduğunu gördünüz mü? Bu konuda yalnız değilsiniz. Birçok perakende veya muhasebe uygulamasında fişler Rusça, Bulgarca ya da Sırpça karakterlerle gelir ve yine de temiz, aranabilir bir dize elde etmek istersiniz.  
@@ -218,8 +214,3 @@ Programı (`dotnet run` komutunu proje klasöründen çalıştırarak) çalışt
 Artık Aspose OCR kullanarak **fiş görüntüsünden metne**—özellikle Kiril alfabesi için—tam bir uçtan uca çözümünüz var. **OCR motoru oluşturma**, **görüntüyü OCR için yükleme**, **Kiril metni çıkarma** ve **Kiril karakterlerini tanıma** işlemlerini sadece birkaç C# satırıyla gerçekleştirdik.  
 
 Sonraki adımlar? Bir klasördeki birden çok fişi işleyin, doğruluğu artırmak için `ImagePreprocessor` ile deneyler yapın ya da OCR çıktısını otomatik muhasebe için bir veritabanıyla birleştirin. Başka alfabelerle çalışmanız gerekirse `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

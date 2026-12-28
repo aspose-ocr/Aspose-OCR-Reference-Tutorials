@@ -64,10 +64,6 @@ title: C# OCR öğreticisi kullanarak JPG'den metin nasıl çıkarılır
 url: /tr/net/text-recognition/how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG'den Metin Çıkarma: C# OCR Öğreticisi
 
 .NET uygulamanızda JPG görüntülerinden metin çıkarmanız gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Bir görüntüyü OCR için yüklersiniz, OCR dilini ayarlarsınız ve Aspose.OCR ile tanınan metni tek bir, bağımsız C# programı içinde alırsınız.
@@ -294,17 +290,10 @@ Bundan sonra şunları yapabilirsiniz:
 
 Kodu kendi projelerinize uyarlamaktan çekinmeyin ve sonuçlarınızı yorumlarda ya da sosyal medyada paylaşın. İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

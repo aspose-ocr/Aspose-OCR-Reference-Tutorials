@@ -33,10 +33,6 @@ title: استخراج النص من ملفات PDF الصور – دليل با�
 url: /ar/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من ملفات PDF التي تحتوي على صور – دليل بايثون لتحويل المستندات الممسوحة ضوئياً إلى نص
 
 هل احتجت يوماً إلى **استخراج النص من ملفات PDF التي تحتوي على صور** دون قضاء ساعات في إعادة الكتابة؟ في هذا الدليل سنوضح لك كيفية **تحويل المستندات الممسوحة ضوئياً إلى نص** باستخدام سير عمل OCR غير متزامن بسيط في بايثون.  
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [استخراج النص من الصور باستخدام Aspose.OCR – الأحرف المسموح بها](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

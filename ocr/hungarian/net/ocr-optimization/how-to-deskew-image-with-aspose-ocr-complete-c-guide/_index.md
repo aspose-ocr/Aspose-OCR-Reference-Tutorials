@@ -24,10 +24,6 @@ title: Hogyan egyenesítsük a képet az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan korrigáljuk a kép dőlését az Aspose OCR-rel – Teljes C# útmutató
 
 Gondoltad már valaha, **hogyan korrigáljuk a kép dőlését** mielőtt OCR motorba adnád? Nem vagy egyedül — ferde beolvasott dokumentumok, szögletes szögben készített fényképek vagy akár enyhén görbe PDF-ek is összezavarhatják bármely szövegfelismerő könyvtárat.  
@@ -209,8 +205,3 @@ Készen állsz a következő kihívásra? Próbáld meg több képet láncolni, 
 Van kérdésed egy konkrét fájltípussal kapcsolatban, vagy segítségre van szükséged a `ContrastBoost` érték finomhangolásához? Hagyj kommentet alább, vagy lépj be az Aspose fórumokra. Boldog kódolást, és legyen az OCR‑d mindig pontos!  
 
 ![Diagram, amely bal oldalon az eredeti ferde képet, jobb oldalon a korrigált, megtisztított eredményt mutatja](deskew-diagram.png "Diagram, amely az eredeti ferde képet és a korrigált eredményt mutatja – hogyan korrigáljuk a kép dőlését példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

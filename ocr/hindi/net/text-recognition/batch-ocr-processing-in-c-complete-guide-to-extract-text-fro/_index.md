@@ -52,10 +52,6 @@ title: C# में बैच OCR प्रोसेसिंग – छवि�
 url: /hi/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR प्रोसेसिंग – इमेज से टेक्स्ट निकालने की पूरी गाइड
 
 क्या आपने कभी सोचा है कि **बैच OCR प्रोसेसिंग** C# में बिना हर चित्र के लिए अलग लूप लिखे कैसे की जाए? आप अकेले नहीं हैं। जब आपके पास दर्जनों—या यहाँ तक कि सैकड़ों—स्कैन किए हुए रसीदें, इनवॉइस या हाथ से लिखे नोट्स हों, तो प्रत्येक फ़ाइल को मैन्युअली OCR इंजन में फीड करना जल्दी ही एक दुःस्वप्न बन जाता है।  
@@ -271,8 +267,3 @@ ocrBatchProcessor.OnError += (sender, args) =>
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

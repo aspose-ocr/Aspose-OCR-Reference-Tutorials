@@ -24,10 +24,6 @@ title: Kép szöveggé alakítása Aspose OCR Java segítségével – Lépésr�
 url: /hu/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Text with Aspose OCR Java – Complete Tutorial
 
 Szükséged volt már **kép szöveggé konvertálásra**, de az eredmény csak egy kusza kusza szöveg volt? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a falba, amikor az OCR kimenet hibákat, hiányzó karaktereket vagy egyszerűen csak érthetetlen szöveget tartalmaz.  
@@ -246,8 +242,3 @@ Want to go deeper? Try experimenting with:
 If you hit any snags or have ideas for extensions, drop a comment below. Happy coding, and enjoy turning pictures into searchable text! 
 
 ![convert image to text example](image-placeholder.png "convert image to text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

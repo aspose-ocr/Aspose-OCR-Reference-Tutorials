@@ -20,10 +20,6 @@ title: 如何使用 Aspose OCR 進行阿拉伯文與印地文文字的 OCR
 url: /zh-hant/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 進行阿拉伯文與印地文文字辨識
 
 有沒有想過 **如何 OCR 阿拉伯文**（從右至左書寫）同時從收據中擷取印地文字符？你並不孤單。許多開發者在同一工作流程中需要 **辨識阿拉伯文字** 與 **辨識印地文字** 時，常會碰到相同的問題。  
@@ -189,8 +185,3 @@ class MultiLangDemo
 * **Hybrid language detection** – 在選擇列舉前，先將原始位圖送入語言辨識模型。  
 
 試試看，調整前置處理步驟，你會看到 OCR 準確度快速提升。若遇到任何怪異情況，請隨時聯絡
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

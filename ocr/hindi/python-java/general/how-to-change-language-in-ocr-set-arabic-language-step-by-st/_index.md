@@ -44,10 +44,6 @@ title: OCR में भाषा कैसे बदलें – अरबी 
 url: /hi/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR में भाषा कैसे बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 OCR इंजन में भाषा बदलना एक आम बाधा है जब आप बहुभाषी दस्तावेज़ों से निपटना शुरू करते हैं। इस ट्यूटोरियल में हम आपको सटीक चरणों के माध्यम से ले जाएंगे ताकि OCR भाषा को अरबी पर सेट किया जा सके, साथ ही एक चलाने योग्य कोड नमूना और प्रत्येक पंक्ति की व्याख्याएँ हों। यदि आपने कभी सोचा है *“how to set OCR* को किसी अलग लिपि पर बिना पाइपलाइन टूटे सेट करने के बारे में*, तो आप सही जगह पर हैं*।
@@ -279,8 +275,3 @@ Current OCR language: ar
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

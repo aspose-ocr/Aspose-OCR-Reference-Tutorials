@@ -24,10 +24,6 @@ title: Maak doorzoekbare PDF van gescande bestanden – Java‑gids
 url: /nl/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van gescande bestanden – Java-gids
 
 Heb je ooit **doorzoekbare PDF** moeten maken van een stapel gescande afbeeldingen, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer hun documentworkflow tekstdoorzoekbaarheid vereist. Het goede nieuws? Met een paar regels Java en Aspose OCR kun je een gewone gescande PDF in enkele seconden omzetten in een volledig doorzoekbaar document.
@@ -191,8 +187,3 @@ We begonnen met het probleem om een gewone gescande document om te zetten in iet
 * **Combineer met tekstanalyse** – voer de geëxtraheerde tekst in NLP‑pijplijnen voor automatische classificatie of redactie.
 
 Voel je vrij om te experimenteren met verschillende talen, GPU‑instellingen aan te passen, of de code te koppelen aan je bestaande document‑pipeline. Als je tegen problemen aanloopt, laat dan een reactie achter—veel plezier met OCRen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

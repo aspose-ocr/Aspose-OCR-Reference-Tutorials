@@ -36,10 +36,6 @@ title: Mengenali gambar teks dengan Aspose OCR di C#
 url: /id/net/text-recognition/recognize-text-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Gambar Teks dengan Aspose OCR di C#
 
 Jika Anda perlu **recognize text image** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.OCR. Baik Anda sedang membangun pemindai dokumen, layanan pemrosesan kwitansi, atau chatbot multibahasa, langkah-langkah di bawah ini memungkinkan Anda memuat gambar, menjalankan OCR, dan mengekstrak teks yang dihasilkan—semua dalam C# murni.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

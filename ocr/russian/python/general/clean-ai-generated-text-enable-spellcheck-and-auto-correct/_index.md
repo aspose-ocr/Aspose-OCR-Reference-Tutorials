@@ -25,10 +25,6 @@ title: Очистить сгенерированный ИИ текст – вк�
 url: /ru/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clean AI Generated Text – Включение проверки орфографии и автокоррекции
 
 Когда‑нибудь получали абзац от LLM, который на первый взгляд выглядит хорошо, но полон скрытых опечаток? Это классическая проблема **clean ai generated text**, и она происходит чаще, чем вы думаете. В этом руководстве мы подробно разберём **how to enable spellcheck**, подключим встроенный post‑processor и получим отшлифованный, автоматически исправленный вывод, который можно сразу вставить в ваше приложение.
@@ -195,8 +191,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Happy coding! Если столкнётесь с какими‑либо нюансами при **cleaning AI generated text**, оставьте комментарий ниже или напишите мне в Twitter. Давайте сделаем выводы блестящими.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

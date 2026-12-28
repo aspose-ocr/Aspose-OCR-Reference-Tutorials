@@ -23,10 +23,6 @@ title: Aspose OCR을 사용한 C# 이미지 텍스트 변환 – 단계별 가�
 url: /ko/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 텍스트 변환 – 완전한 Aspose OCR 튜토리얼
 
 이미지를 텍스트로 변환해야 했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이미지 파일, 특히 다양한 글꼴과 노이즈가 섞인 JPEG에서 텍스트를 추출하려고 할 때 벽에 부딪힙니다.  
@@ -195,8 +191,3 @@ namespace ImageToTextDemo
 한 번 실행해 보고 설정을 조정해 보세요. OCR이 무거운 작업을 대신해 줄 것입니다. 즐거운 코딩 되세요!  
 
 ![이미지를 텍스트로 변환 예시](placeholder-image.png){alt="이미지를 텍스트로 변환 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

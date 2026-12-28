@@ -25,10 +25,6 @@ title: Hogyan forgassuk el a képet és végezzünk OCR-t az Aspose-szal Pythonb
 url: /hu/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan forgassunk képet és végezzünk OCR-t az Aspose segítségével Pythonban
 
 Gondolkodtál már azon, **hogyan forgassunk képet**, hogy egy OCR motor valóban el tudja olvasni a szöveget? Lehet, hogy beolvastál egy űrlapot, ami oldalra került, vagy egy kamera felvétel 90°-kal az óramutató járásával megegyező irányban fordult. Ebben az esetben a szöveg emberi szemmel rendben látszik, de az OCR motor egy káoszt lát. A jó hír? Gyerekjáték a tájolás javítása, a kívánt terület kivágása, majd a szöveg kinyerése – mindezt néhány Python és Aspose könyvtár sorával.
@@ -240,8 +236,3 @@ Ha készen állsz a továbblépésre, próbálj ki a következőkkel:
 - **Integráció** a downstream rendszerekkel (pl. a kinyert adatok adatbázisba való betáplálása)
 
 Nyugodtan igazítsd a kódot a saját felhasználási esetedhez, és jó kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

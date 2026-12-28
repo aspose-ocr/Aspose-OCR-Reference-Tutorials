@@ -84,10 +84,6 @@ title: Cách thực hiện OCR trên hình ảnh với Aspose OCR trong Java
 url: /vi/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh – hướng dẫn Java đầy đủ
 
 Nếu bạn đang tìm kiếm một cách đáng tin cậy để **how to perform OCR** trên các tệp hình ảnh bằng Java, bạn đã đến đúng nơi. Với Aspose OCR cho Java, bạn có thể trích xuất văn bản từ các tài nguyên hình ảnh chỉ trong vài dòng mã, tăng độ chính xác với từ điển tùy chỉnh và bật tính năng sửa lỗi chính tả để làm sạch các bản quét nhiễu. Hướng dẫn này sẽ đưa bạn qua từng bước — từ việc tải hình ảnh để OCR đến việc in ra văn bản đã được sửa — để bạn có thể tích hợp chuyển đổi hình ảnh‑to‑văn bản vào ứng dụng của mình ngay hôm nay.
@@ -308,11 +304,3 @@ public class SpellCorrectDemo {
 - [Thực hiện OCR trên hình ảnh với Aspose OCR Java Hướng dẫn từng bước](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [Tiền xử lý hình ảnh OCR trong Java để tăng độ chính xác và trích xuất văn bản](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Cách bật GPU cho OCR trong Java để nhận dạng văn bản từ hình ảnh](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: OCR végrehajtása PDF-en Python segítségével – Teljes útmutató
 url: /hu/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása PDF-en Python‑nal – Teljes útmutató
 
 Szükséged volt már **OCR végrehajtására PDF** fájlokon, de nem tudtad, hol kezdjed? Lehet, hogy egy hegynyi beolvasott szerződésed van, vagy egy hatalmas kézikönyv, ami nem hajlandó együttműködni a szokásos szöveg‑kivonóddal. Röviden, **PDF betöltése OCR‑hez**, a szöveg kinyerése, és egy gyors előnézet megjelenítése – mindezt anélkül, hogy a géped memóriáját túlterhelnéd.
@@ -304,8 +300,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek tov�
 - [Hogyan OCR PDF-et .NET-ben az Aspose.OCR használatával](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hogyan végezz képszöveg‑kivonást stream‑ből Aspose OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Hogyan nyerj ki szöveget egy URL‑ről származó képből Aspose.OCR‑val Java-ban](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

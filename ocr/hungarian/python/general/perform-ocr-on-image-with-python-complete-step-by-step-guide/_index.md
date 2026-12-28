@@ -31,10 +31,6 @@ title: OCR végrehajtása képen Python segítségével – Teljes lépésről�
 url: /hu/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Python – Complete Step‑by‑Step Guide
 
 Gondolkodtál már azon, hogyan **perform OCR on image** fájlokon anélkül, hogy egy harmadik fél szolgáltatására bízod őket? Nem vagy egyedül. Sok projektben—útlevél‑szkennerek, nyugta‑digitalizálók vagy archiváló eszközök—az első akadály a nyers szöveg kinyerése egy képből.  
@@ -239,8 +235,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

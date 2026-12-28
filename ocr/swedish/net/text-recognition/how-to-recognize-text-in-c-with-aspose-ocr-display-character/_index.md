@@ -23,10 +23,6 @@ title: Hur man känner igen text i C# med Aspose OCR – Visa teckenantal och la
 url: /sv/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här känner du igen text i C# med Aspose OCR – Fullständig genomgång
 
 Har du någonsin undrat **hur man känner igen text** från ett foto utan att rycka ur håret? Du är inte ensam. Många utvecklare stöter på problem när de måste extrahera strängar från skannade kvitton, ID‑kort eller skärmdumpar, och de vet inte vilket API de ska välja eller hur de ska hålla sig inom utvärderingsgränserna.
@@ -191,8 +187,3 @@ Vi har gått igenom **hur man känner igen text** med Aspose OCR, visat dig exak
 Redo för nästa steg? Prova att mata in PDF‑filer (konvertera varje sida till en bild först), experimentera med andra språk, eller integrera detta kodsnutt i ett ASP.NET Core‑API som returnerar JSON‑svar. Himlen är gränsen – håll bara koll på utvärderingskvoten.
 
 Lycka till med kodandet, och må din OCR alltid vara exakt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

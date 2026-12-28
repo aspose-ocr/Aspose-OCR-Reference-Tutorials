@@ -47,10 +47,6 @@ title: วิธีดึงข้อความจากไฟล์ PNG ใ�
 url: /th/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจาก PNG ใน Java ด้วย OCR แบบขนาน
 
 ## คำตอบเร็ว
@@ -294,11 +290,3 @@ public class ParallelOcrExample {
 - [Aspose Ocr Java ตัวอย่างแปลงภาพเป็นข้อความอย่างรวดเร็ว](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [แปลงภาพเป็นข้อความใน Java คู่มือการประมวลผล OCR แบบแบช](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose Ocr Java ตัวอย่างดึงข้อความจากภาพด้วย GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

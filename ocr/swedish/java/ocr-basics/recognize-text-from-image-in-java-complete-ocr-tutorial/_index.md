@@ -23,10 +23,6 @@ title: Känn igen text från bild i Java – Komplett OCR-handledning
 url: /sv/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild i Java – Komplett OCR‑handledning
 
 Har du någonsin behövt **recognize text from image** men varit osäker på vilket Java‑bibliotek som skulle göra det tunga arbetet? Du är inte ensam. Många utvecklare stöter på samma problem när de försöker extrahera data från skannade fakturor eller kvitton.  
@@ -232,8 +228,3 @@ Du har nu en konkret, end‑to‑end **java ocr tutorial** som visar hur man **r
 Vad blir nästa steg? Prova att utöka lösningen:
 
 - Analysera den igenkända texten till strukturerade fält (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

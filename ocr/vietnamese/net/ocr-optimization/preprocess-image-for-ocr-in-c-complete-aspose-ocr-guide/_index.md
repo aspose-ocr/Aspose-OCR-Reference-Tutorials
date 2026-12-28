@@ -29,10 +29,6 @@ title: Tiền xử lý hình ảnh cho OCR trong C# – Hướng dẫn toàn di�
 url: /vi/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR trong C# – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn có bao giờ tự hỏi làm thế nào để **preprocess image for OCR** để engine đọc mọi ký tự một cách hoàn hảo? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như biên lai đã quét, ảnh CMND mờ, hoặc hoá đơn bị xoay—hình ảnh thô đơn giản không đủ. Tin tốt? Với thư viện Aspose OCR, bạn có thể làm sạch, cân chỉnh và giảm nhiễu ảnh chỉ trong vài dòng code, sau đó chuyển cho engine OCR để có kết quả chính xác.
@@ -215,8 +211,3 @@ Hiểu những tinh tế này giúp bạn quyết định **when to preprocess i
 ## Kết luận
 
 Chúng tôi vừa mới trình bày cách **preprocess image for OCR** trong C# bằng Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

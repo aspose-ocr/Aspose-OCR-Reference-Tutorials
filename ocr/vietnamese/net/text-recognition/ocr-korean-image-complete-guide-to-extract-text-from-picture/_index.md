@@ -24,10 +24,6 @@ title: 'OCR Hình ảnh Hàn Quốc: Hướng dẫn toàn diện để trích xu
 url: /vi/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Korean Image – Hướng Dẫn Toàn Diện Để Trích Xuất Văn Bản Từ Hình Ảnh
 
 Bạn đã bao giờ cần **OCR Korean image** nhưng không chắc thư viện nào có thể xử lý Hangul một cách đáng tin cậy? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng **how to extract text** từ các biển hiệu Hàn Quốc, thực đơn, hoặc tài liệu đã quét.  
@@ -211,8 +207,3 @@ Bây giờ bạn có thể **how to extract text** từ biển hiệu Hàn Quố
 **Ready to level up?** Hãy thử thay `Language.Korean` bằng `Language.Arabic` hoặc `Language.Tamil` để xem cách pipeline tương tự **recognize text from image** trong các chữ viết khác. Hoặc thử nghiệm các thuộc tính `ocrEngine.Config` để tinh chỉnh hiệu năng cho các bản quét nhiễu.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn sắc nét và chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

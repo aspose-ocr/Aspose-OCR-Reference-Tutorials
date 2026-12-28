@@ -39,12 +39,6 @@ url: /pt/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR de Página Específica Java – Tutorial de Reconhecimento Óptico de Caracteres Java
 
 Se você precisa **extrair texto de uma imagem em Java**, especialmente quando só se importa com uma única página, este tutorial mostra exatamente como fazer isso com o Aspose.OCR. Vamos percorrer a configuração do ambiente, a importação dos pacotes corretos e a escrita do código Java que executa **ocr specific page java** instantaneamente. Ao final, você entenderá por que direcionar uma única página pode **melhorar o desempenho do OCR**, e terá um trecho reutilizável para qualquer projeto que precise de extração de texto precisa.
@@ -171,10 +165,3 @@ Agora você dominou **como executar OCR de página específica Java usando Aspos
 - [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Como Reconhecer Retângulos de Página para Reconhecimento de Texto OCR no Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Exemplo Aspose OCR Java – Reconhecendo Linhas em Imagens](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

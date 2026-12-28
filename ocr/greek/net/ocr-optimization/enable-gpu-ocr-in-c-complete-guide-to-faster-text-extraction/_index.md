@@ -64,10 +64,6 @@ title: Ενεργοποίηση GPU OCR σε C# – Πλήρης Οδηγός γ
 url: /el/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση GPU OCR σε C# – Πλήρης Οδηγός για Ταχύτερη Εξαγωγή Κειμένου
 
 Έχετε αναρωτηθεί ποτέ πώς να **enable GPU OCR** σε ένα έργο C# χωρίς να παλεύετε με κώδικα χαμηλού επιπέδου CUDA; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—σκεφτείτε σαρωτές τιμολογίων ή μαζική ψηφιοποίηση αρχείων—το OCR μόνο με CPU δεν μπορεί να τα καταφέρει. Ευτυχώς, το Aspose.OCR σας παρέχει έναν καθαρό, διαχειριζόμενο τρόπο για να ενεργοποιήσετε την επιτάχυνση GPU, και μπορείτε να **recognize text from image C#** με λίγες μόνο γραμμές.
@@ -298,8 +294,3 @@ A: Δημιουργήστε πολλαπλά στιγμιότυπα `OcrEngine`,
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

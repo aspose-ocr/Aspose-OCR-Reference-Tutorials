@@ -74,10 +74,6 @@ url: /pt/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como melhorar a precisão do OCR – calcular o ângulo de inclinação a partir da URI
 
 ## Introdução
@@ -206,15 +202,8 @@ A: Consulte a [documentation](https://reference.aspose.com/ocr/net/) para inform
 **Testado com:** Aspose.OCR for .NET 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais relacionados
 
 - [Calcular ângulo de inclinação para pré‑processamento de imagem OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Extrair texto de imagem – Otimização de OCR com Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [Melhorar a precisão do OCR com verificação ortográfica em imagens](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

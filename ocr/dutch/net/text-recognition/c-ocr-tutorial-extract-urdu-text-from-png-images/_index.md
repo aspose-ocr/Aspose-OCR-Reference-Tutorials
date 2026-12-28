@@ -23,10 +23,6 @@ title: c# OCR-tutorial – Urdu-tekst extraheren uit PNG-afbeeldingen
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Urdu-tekst extraheren uit PNG-afbeeldingen
 
 Heb je ooit een **c# ocr tutorial** nodig gehad die daadwerkelijk Urdu-tekst uit een PNG‑bestand haalt? Je bent niet de enige. In veel projecten—factuurverwerking, documentarchivering, of zelfs een snelle vertaaltool—kom je op een punt waar je tekst‑beeldgegevens moet herkennen, en de taal is van belang.  
@@ -227,8 +223,3 @@ Je hebt zojuist een **c# ocr tutorial** voltooid die laat zien hoe je **urdu-tek
 Vervolgens kun je experimenteren met **recognize text image** op meer‑pagina‑PDF's (zet elke pagina eerst om naar PNG) of een vertaal‑API integreren om de geëxtraheerde Urdu automatisch naar Engels te vertalen. De mogelijkheden zijn eindeloos zodra je deze kernworkflow onder de knie hebt.
 
 Veel plezier met coderen, en moge je OCR‑resultaten kristalhelder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

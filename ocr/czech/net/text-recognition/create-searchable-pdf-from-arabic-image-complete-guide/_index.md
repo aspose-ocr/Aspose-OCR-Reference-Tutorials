@@ -26,10 +26,6 @@ title: Vytvořte prohledávatelný PDF z arabského obrázku – kompletní prů
 url: /cs/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z arabského obrázku – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenované arabské faktury, ale nebyli jste si jisti, jak zachovat původní vzhled a zároveň učinit text výběratelným? Nejste v tom sami. V mnoha projektech automatizace dokumentů není výzvou jen převod obrázku na PDF, ale také zachování vizuálního rozvržení a přidání skryté textové vrstvy, kterou mohou indexovat vyhledávače.
@@ -261,8 +257,3 @@ Nyní, když víte, jak **vytvořit prohledávatelné PDF** z arabského obrázk
 - **Integrace s Azure Blob Storage** – ukládejte vygenerovaná PDF přímo do cloudu pro následné pracovní postupy.
 
 Každé z těchto témat přirozeně zahrnuje sekundární klíčová slova **convert image to pdf**, **extract**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

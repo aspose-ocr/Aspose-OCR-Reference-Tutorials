@@ -25,10 +25,6 @@ title: Как использовать многопоточность для з�
 url: /ru/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать многопоточность для загрузки изображения для OCR
 
 Когда‑нибудь задавались вопросом **как использовать многопоточность** для загрузки изображения для OCR без заморозки вашего приложения? Такая ситуация возникает, будь то настольный сканер, веб‑служба или простой скрипт, обрабатывающий огромные картинки. Хорошая новость? Пара строк кода на Python и правильный шаблон многопоточности позволят UI оставаться отзывчивым, пока движок OCR делает своё волшебство.
@@ -206,8 +202,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

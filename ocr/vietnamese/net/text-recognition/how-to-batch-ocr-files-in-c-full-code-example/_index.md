@@ -26,10 +26,6 @@ title: Cách xử lý OCR hàng loạt các tệp trong C# – Ví dụ mã đ�
 url: /vi/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách batch OCR các tệp trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi **cách batch OCR** một đống PDF và ảnh scan mà không phải viết vòng lặp riêng cho từng tệp chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn này khi cần lấy văn bản từ hàng chục trang cùng một lúc. Tin tốt là gì? Với Aspose OCR, bạn có thể đưa một tập hợp các tệp vào một engine duy nhất và để nó thực hiện công việc nặng.  
@@ -217,8 +213,3 @@ Chạy `dotnet run` từ thư mục dự án và quan sát console hiện ra vă
 - **Thư viện thay thế**: So sánh Aspose OCR với Tesseract.NET nếu bạn muốn một giải pháp mã nguồn mở—cả hai đều có thể **extract text scanned pdf** nhưng khác nhau về giấy phép và độ chính xác ngay từ đầu.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

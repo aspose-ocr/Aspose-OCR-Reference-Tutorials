@@ -24,10 +24,6 @@ title: Wyodrębnianie tabel z obrazu – Kompletny przewodnik Aspose OCR Java
 url: /pl/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tabel z obrazu – Kompletny przewodnik Aspose OCR Java
 
 Czy kiedykolwiek potrzebowałeś **extract tables from image** plików, ale napotykałeś na przeszkody? Być może masz zeskanowany paragon lub sfotografowaną fakturę, a dane tabelaryczne są ukryte w pliku PNG. W tym samouczku zobaczysz dokładnie, jak *load image for OCR*, przekształcić to zdjęcie w ustrukturyzowane wiersze i **convert image table text** na coś, z czym możesz pracować w Javie.  
@@ -245,8 +241,3 @@ Masz pytania dotyczące obsługi paragonów o niskiej rozdzielczości lub skalow
 ![Wyodrębnianie tabel z obrazu – przykład](https://example.com/assets/extract-tables-from-image.png "Wyodrębnianie tabel z obrazu – przykładowy wynik")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

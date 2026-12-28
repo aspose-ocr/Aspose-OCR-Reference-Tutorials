@@ -23,10 +23,6 @@ title: Как извлечь таблицы из изображений с по�
 url: /ru/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь таблицы из изображений с помощью Aspose OCR (C#)
 
 Когда‑нибудь задумывались **как извлечь таблицы** из отсканированного счета или скриншота таблицы? Вы не одиноки. Во многих реальных проектах нам нужно превратить изображение таблицы в данные, которые можно запросить — обычно CSV или DataTable. Хорошая новость? Aspose OCR делает это проще простого, и вы можете выполнить задачу всего в несколько строк C#.
@@ -258,8 +254,3 @@ extractedTables[0].SaveXls(@"C:\Output\invoice_table.xls");
 ---
 
 *Счастливого кодинга! Если столкнётесь с проблемами или у вас есть идеи по улучшению, оставьте комментарий ниже. Разберёмся вместе.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

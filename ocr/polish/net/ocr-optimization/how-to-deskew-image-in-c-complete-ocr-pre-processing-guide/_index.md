@@ -44,10 +44,6 @@ title: Jak prostować obraz w C# – Kompletny przewodnik po przetwarzaniu wstę
 url: /pl/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz w C# – Kompletny przewodnik po przetwarzaniu wstępnym OCR
 
 Zastanawiałeś się kiedyś **jak prostować obraz** przed przekazaniem go do silnika OCR? Być może próbowałeś rozpoznać tekst z obrazu, a otrzymałeś zniekształcony wynik, ponieważ zdjęcie zostało zrobione pod kątem. To powszechny problem, szczególnie przy skanach paragonów, formularzy czy jakiegokolwiek dokumentu, który nie jest idealnie płaski.
@@ -226,14 +222,8 @@ Wszystko to w mniej niż 30 linijkach C# i bez zewnętrznych natywnych zależno�
 
 Miłego kodowania i niech Twoje wyniki OCR będą krystalicznie czyste!
 
-
 ## Powiązane tutoriale
 
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

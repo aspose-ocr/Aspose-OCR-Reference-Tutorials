@@ -19,10 +19,6 @@ title: C#で画像にOCRを実行する – 完全なAspose OCRチュートリ�
 url: /ja/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像の OCR を実行 – 完全 Aspose OCR チュートリアル
 
 画像ファイルに対して **run OCR on image** が必要だったことはありませんか？ 開始地点が分からずに戸惑うのはあなただけではありません。スキャンした文書やレシート、多言語の看板を扱う開発者は常にこの壁に直面しています。朗報です！ Aspose OCR を使えば、数行のコードで **run OCR on image** が可能になり、クリーンで検索可能なテキストが取得できます。
@@ -209,8 +205,3 @@ Aspose OCR を使って C# で **run OCR on image** ファイルを処理する�
 ぜひ実験してみてください。ヒンディー語を英語に置き換えたり、前処理を調整したり、マイクロサービスとしてラップしたりしてみましょう。問題が発生したら、Aspose フォーラムや公式ドキュメントが有力な情報源です。
 
 Happy coding, and may your images always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

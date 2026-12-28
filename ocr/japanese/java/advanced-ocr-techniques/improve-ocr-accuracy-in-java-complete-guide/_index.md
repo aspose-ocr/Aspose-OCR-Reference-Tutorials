@@ -43,10 +43,6 @@ title: JavaでOCRの精度を向上させる – 完全ガイド
 url: /ja/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCR精度を向上させる – 完全ガイド
 
 古い書籍のスキャンやぼやけたレシートを扱うときに **improve OCR accuracy** が必要だと感じたことはありませんか？ あなただけではありません。実務での多くのプロジェクトでは、OCRエンジンからの生データが暗号のように乱雑に見えることが多く、これは通常、 **perform OCR image** を実行する前に画像が適切に前処理されていないためです。
@@ -255,8 +251,3 @@ Java で **improve OCR accuracy** を実現するために、正しく **load im
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

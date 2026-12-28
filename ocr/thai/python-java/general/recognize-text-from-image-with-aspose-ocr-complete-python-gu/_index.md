@@ -46,10 +46,6 @@ title: แปลงข้อความจากภาพด้วย Aspose OC
 url: /th/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ Python ฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจากภาพ** แต่ไม่แน่ใจว่าควรใช้ไลบรารีใดที่จะให้ความเร็วและความแม่นยำพร้อมกันหรือไม่? คุณไม่ได้เป็นคนเดียว ในโลกของการทำงานอัตโนมัติเอกสาร การ **ทำ OCR บนภาพ** เป็นความต้องการประจำวัน—ไม่ว่าจะเป็นการแปลงใบเสร็จรับเงินให้เป็นดิจิทัล, สแกนพาสปอร์ต, หรือดึงข้อมูลจากป้ายหลายภาษา
@@ -262,8 +258,3 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

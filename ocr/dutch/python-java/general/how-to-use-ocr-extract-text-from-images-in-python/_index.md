@@ -24,10 +24,6 @@ title: 'Hoe OCR te gebruiken: Tekst extraheren uit afbeeldingen in Python'
 url: /nl/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken: Tekst extraheren uit afbeeldingen in Python
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** wanneer je een rommelige screenshot of een gescande bon hebt? Je bent niet de enige—ontwikkelaars moeten voortdurend leesbare tekst uit afbeeldingen halen, vooral PNG's die afkomstig zijn van mobiele apps of webuploads. In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien hoe je **tekst uit afbeelding** kunt **extraheren**, **tekst uit PNG** kunt **herkennen**, en zelfs **een afbeelding voor OCR kunt laden** met slechts een paar regels Python.
@@ -270,8 +266,3 @@ Vanaf hier kun je:
 - Post‑processing toevoegen (bijv. regex‑opschoning, spell‑checking) om de nauwkeurigheid te verbeteren.
 
 Onthoud dat de kwaliteit van OCR afhankelijk is van de helderheid van de afbeelding, de juiste taalpakketten en soms een beetje pre‑processing—dus experimenteer
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

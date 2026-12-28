@@ -71,10 +71,6 @@ title: Jak wykonać OCR obrazu na tekst w Javie z notatkami odręcznymi
 url: /pl/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR obrazu na tekst w Javie z odręcznymi notatkami
 
 Zastanawiałeś się kiedyś **jak wykonać OCR obrazu na tekst**, gdy źródłem jest zakreślona lista zakupów lub szkic protokołu spotkania? Nie jesteś sam. W wielu rzeczywistych aplikacjach programiści muszą odczytywać odręczne notatki i przekształcać je w przeszukiwalny tekst — bez ręcznego przepisywania.  
@@ -329,11 +325,3 @@ Masz pytania dotyczące konkretnego przypadku brzegowego lub chcesz podzielić s
 - [Jak wykonać OCR obrazu w Javie odręczne notatki z korektą ortograficzną](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Wstępne przetwarzanie obrazu OCR w Javie zwiększające dokładność wyodrębniania tekstu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR Java – szybki przewodnik](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

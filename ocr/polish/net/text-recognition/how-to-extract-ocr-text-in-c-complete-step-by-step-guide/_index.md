@@ -22,10 +22,6 @@ title: Jak wyodrębnić tekst OCR w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst OCR w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak wyodrębnić OCR** ze zeskanowanego formularza, nie tracąc godzin na pisanie własnych parserów? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o przetwarzaniu faktur, skanowaniu paszportów czy digitalizacji starych archiwów — potrzebujesz niezawodnego sposobu na wyciągnięcie tekstu z pliku obrazu. Dobra wiadomość? Dzięki Aspose.OCR możesz to zrobić w zaledwie kilku linijkach C#.
@@ -251,8 +247,3 @@ Gotowy na kolejny krok? Spróbuj przetworzyć partię zeskanowanych faktur w tym
 Jeśli ten przewodnik okazał się pomocny, podziel się nim z zespołem, wystaw gwiazdkę repozytorium lub zostaw komentarz z własnymi historiami sukcesu OCR. Szczęśliwego kodowania! 
 
 ![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

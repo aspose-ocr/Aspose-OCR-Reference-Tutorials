@@ -44,10 +44,6 @@ title: Cómo reconocer escritura a mano en Python – Guía completa de OCR
 url: /es/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reconocer escritura a mano en Python – Guía completa de OCR
 
 ¿Alguna vez te has preguntado **cómo reconocer escritura a mano** en una foto que tomaste con tu teléfono? No eres el único. Muchos desarrolladores se topan con el mismo obstáculo cuando necesitan extraer notas manuscritas, firmas o garabatos para ingresarlos como datos. ¿La buena noticia? Con unas pocas líneas de Python puedes convertir un escaneo desordenado en texto limpio y buscable.
@@ -214,8 +210,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo extraer texto de imagen desde un flujo usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Hướng dẫn OCR bằng C#: Trích xuất văn bản từ hình ảnh 
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn OCR c# – Trích xuất văn bản từ hình ảnh và tệp DJVU
 
 Bạn đã bao giờ tự hỏi làm sao để trích xuất văn bản từ các tệp hình ảnh mà không phải rối bời? Trong **hướng dẫn OCR c#** này, chúng tôi sẽ hướng dẫn qua một ví dụ hoàn chỉnh, sẵn sàng chạy, giúp lấy văn bản từ một bức ảnh thông thường *và* một tài liệu DJVU.  
@@ -246,8 +242,3 @@ Tiếp theo, bạn có thể khám phá **cách trích xuất văn bản** từ 
 Có câu hỏi nào thêm? Để lại bình luận, thử mã trên tài liệu của bạn, và chúc lập trình vui vẻ! 
 
 ![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

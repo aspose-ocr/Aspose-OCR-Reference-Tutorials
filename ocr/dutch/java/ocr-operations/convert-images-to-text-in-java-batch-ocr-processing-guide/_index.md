@@ -55,10 +55,6 @@ title: Hoe tekst uit png in Java te extraheren – batch OCR-gids
 url: /nl/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit png extraheren in Java – batch OCR-gids
 
 Als je ooit **tekst uit png** bestanden moest extraheren maar niet wist hoe je de operatie kon opschalen voorbij een handvol afbeeldingen, ben je hier op de juiste plek. Veel ontwikkelaars beginnen met een OCR‑aanroep voor één afbeelding en lopen al snel tegen prestatie‑limieten aan wanneer de map groeit tot tientallen of honderden bestanden. Met Aspose OCR voor Java kun je een robuuste batch‑OCR‑pipeline opzetten die een directory doorloopt, alleen de afbeeldings‑types filtert die je nodig hebt, herkenning parallel uitvoert en de resultaten in dezelfde volgorde als de bronbestanden teruggeeft. Aan het einde van deze gids heb je een kant‑klaar Java‑fragment dat **batch OCR processing** betrouwbaar en efficiënt afhandelt.
@@ -433,10 +429,3 @@ public class BatchParallelExample {
 - [Afbeeldingen naar tekst converteren in Java batch OCR-verwerkingsgids](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Tekst lezen van afbeelding in Java volledige Aspose OCR-gids](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Tekst extraheren uit afbeeldingen met Aspose.OCR – Toegestane tekens](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

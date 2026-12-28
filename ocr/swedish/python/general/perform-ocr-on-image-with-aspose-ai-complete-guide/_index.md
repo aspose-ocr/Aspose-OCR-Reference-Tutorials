@@ -46,10 +46,6 @@ title: Utför OCR på bild med Aspose AI – Komplett guide
 url: /sv/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild med Aspose AI – Komplett guide
 
 Har du någonsin funderat på hur du **utför OCR på bild**‑filer utan att kämpa med tunga bibliotek? I många verkliga applikationer behöver du bara dra ut texten från en skannad faktura eller ett kvitto, och sedan eventuellt rensa den med en stavningskontroll. Den goda nyheten är att Aspose AI gör detta till en barnlek, och du kan också **extrahera ren text från bild** i ett enda, läsbart skript.
@@ -240,8 +236,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

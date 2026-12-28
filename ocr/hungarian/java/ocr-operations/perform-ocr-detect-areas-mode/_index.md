@@ -58,12 +58,6 @@ url: /hu/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java kép szöveggé konvertálása az Aspose.OCR Detect Areas Mode használatával
 
 ## Bevezetés
@@ -215,10 +209,3 @@ A: Igen, támogatást és közösségi részvételt találsz a [Aspose.OCR fóru
 - [Szöveg felismerése képről az Aspose OCR teljes Java OCR tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Kép konvertálása szöveggé – Szöveg felismerése képről és szövegtartományok téglalapjainak lekérése](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

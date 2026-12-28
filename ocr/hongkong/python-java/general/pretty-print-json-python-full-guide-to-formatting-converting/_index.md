@@ -26,10 +26,6 @@ title: Python 美化列印 JSON – 完整格式化與轉換指南
 url: /zh-hant/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 美化 JSON Python – 完整格式化與轉換指南
 
 是否曾經需要 **pretty print JSON Python**，卻發現輸出總是只有一行、難以閱讀？你並不孤單。在許多專案中，原始的 JSON 字串往往雜亂無章，讓除錯彷彿在大海撈針。  
@@ -301,8 +297,3 @@ python pretty_json_demo.py
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

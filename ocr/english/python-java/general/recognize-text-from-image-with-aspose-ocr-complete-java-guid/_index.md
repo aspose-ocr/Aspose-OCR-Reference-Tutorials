@@ -23,10 +23,6 @@ title: recognize text from image with Aspose OCR – Complete Java Guide
 url: /python-java/general/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image with Aspose OCR – Complete Java Guide
 
 Ever needed to **recognize text from image** but weren’t sure which library would give you reliable results? You’re not alone—many developers hit that wall when they first try to extract data from scanned PDFs, receipts, or lab reports. The good news is that Aspose OCR for Java makes the whole process a piece of cake, and you can even **convert image to text** with just a handful of lines.
@@ -228,8 +224,3 @@ Happy coding! If you ran into any snags, feel free to leave a comment below—le
 ![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "recognize text from image example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Konwertuj odręczną notatkę na tekst przy użyciu silnika OCR w Pythoni
 url: /pl/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie odręcznej notatki na tekst przy użyciu silnika OCR w Pythonie
 
 Zastanawiałeś się kiedyś, jak **convert handwritten note to text** bez spędzania godzin na pisaniu? Nie jesteś jedyny — studenci, badacze i pracownicy biurowi również zadają to samo pytanie. Dobra wiadomość? Kilka linijek kodu w Pythonie, w połączeniu z solidnym silnikiem OCR, może wykonać ciężką pracę za Ciebie.
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

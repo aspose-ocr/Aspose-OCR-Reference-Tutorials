@@ -25,10 +25,6 @@ title: Como corrigir OCR com AsposeAI – guia passo a passo
 url: /pt/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como corrigir ocr – um tutorial completo de AsposeAI
 
 Já se perguntou **como corrigir ocr** resultados que parecem uma bagunça? Você não está sozinho. Em muitos projetos do mundo real, o texto bruto que um motor OCR gera está repleto de erros ortográficos, quebras de linha erradas e puro nonsense. A boa notícia? Com o pós‑processador de IA do Aspose.OCR você pode limpar isso automaticamente—sem necessidade de exercícios manuais de regex.
@@ -258,8 +254,3 @@ Tente aumentar `context_size` para `4096`. Um contexto mais longo permite que o 
 
 ### 4. *Posso usar um modelo HuggingFace diferente?*  
 Claro. Basta substituir `hugging_face_repo_id` por outro repositório que contenha um arquivo GGUF compatível com a quantização `int8`. Mantenha
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

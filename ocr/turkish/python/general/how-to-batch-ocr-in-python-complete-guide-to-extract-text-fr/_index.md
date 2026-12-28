@@ -28,10 +28,6 @@ title: Python'da Toplu OCR Nasıl Yapılır – Görsellerden Metin Çıkarma İ
 url: /tr/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Toplu OCR Nasıl Yapılır – Görsellerden Metin Çıkarma Tam Kılavuzu
 
 Python'da **toplu OCR nasıl yapılır** diye merak ediyorsanız, doğru yerdesiniz. Bu öğretici, **görsellerden metin çıkarmanın** ve **taratılmış sayfaları metne dönüştürmenin** tek bir OCR motoru örneği kullanarak hızlı bir yolunu gösterir. Artık bir dosyayı bir bir kopyalayıp yapıştırmak yok—kod ağır işi halletsin.
@@ -200,8 +196,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Klasörlerde OCR İşlemi Kullanarak Görsellerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫ
 url: /vi/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh Python – Hướng dẫn Aspose OCR đầy đủ
 
 Bạn đã bao giờ cần **extract text from image python** nhưng không chắc thư viện nào có thể xử lý hỗn hợp ký tự Latin và Cyrillic? Bạn không phải là người duy nhất—các nhà phát triển liên tục gặp khó khăn này khi OCR các ảnh chụp màn hình đa ngôn ngữ.  
@@ -216,8 +212,3 @@ Có trường hợp sử dụng khác hoặc gặp vấn đề? Để lại bìn
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

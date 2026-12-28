@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 將圖像轉換為文字 – C# 指南
 url: /zh-hant/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 轉換影像為文字 – C# 指南
 
 想在 C# 應用程式中 **convert image to text** 嗎？將影像轉換為文字是一項常見任務，尤其當你需要 **extract text from picture** 檔案且其中包含非拉丁文字時。本教學將逐步示範完整、可直接執行的範例，說明 **how to extract Arabic text**、**load image for OCR** 的方式，以及使用 Aspose.OCR 函式庫 **recognize Arabic** 字元的精確步驟。
@@ -224,8 +220,3 @@ class ConvertImageToText
 - 利用 `ocrResult.Confidence` 屬性過濾低信心的行，再進行持久化
 
 對於邊緣案例或效能調校有任何疑問？歡迎在討論串留下評論或提問。祝開發順利，願你的影像總能產生乾淨、可搜尋的文字！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Spusťte OCR na PNG v C# – Kompletní průvodce s Aspose
 url: /cs/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na PNG v C# – Kompletní průvodce s Aspose
 
 Už jste někdy potřebovali **spustit OCR na PNG** soubory, ale nebyli jste si jisti, kde začít? Nejste v tom sami — vývojáři se neustále ptají, *jak extrahovat text* z vysoce rozlišených snímků obrazovky, účtenek nebo naskenovaných diagramů. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které vám umožní **spustit OCR na PNG** pomocí knihovny Aspose.OCR, vše v čistém C#.
@@ -242,8 +238,3 @@ Nyní máte robustní workflow **spustit OCR na PNG**, který funguje ihned po i
 Co dál? Zkuste vyměnit `LanguageModel.English` za jiný jazyk, experimentujte s `PreprocessOptions` pro špinavé skeny nebo integrujte výsledek do full‑textového vyhledávacího indexu. Možnosti jsou neomezené a kód, který jste právě napsali, je znovupoužitelným základem pro všechny tyto projekty.
 
 Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte dokumentaci Aspose pro podrobnější možnosti konfigurace. Šťastné kódování a užívejte si převod těchto neústupných PNG na editovatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

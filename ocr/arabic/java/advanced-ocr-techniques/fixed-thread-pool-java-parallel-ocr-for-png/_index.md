@@ -55,10 +55,6 @@ title: Fixed thread pool java – OCR متوازي لملفات PNG
 url: /ar/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مجموعة خيوط ثابتة في جافا – OCR متوازي لملفات PNG
 
 إذا كنت بحاجة إلى **تسريع OCR على مجموعة كبيرة من ملفات PNG**، فإن **مجموعة خيوط ثابتة في جافا** توفر لك التزامن الذي تحتاجه مع الحفاظ على استهلاك الموارد بشكل يمكن التنبؤ به. في هذا الدرس ستتعلم كيفية **استخراج النص من صور PNG** بشكل متوازي، **تحويل نص الصفحات الممسوحة** إلى سلاسل نظيفة، وإغلاق **خدمة الـ executor** بشكل صحيح حتى يخرج تطبيقك بسلاسة. سترى لماذا يتوسع هذا النهج على المعالجات متعددة النوى وكيف تجعل Aspose OCR التنفيذ بسيطًا.
@@ -237,10 +233,3 @@ if (!threadPool.awaitTermination(60, TimeUnit.SECONDS)) {
 - [إنشاء مجموعة خيوط ثابتة لمعالجة OCR المتوازية في جافا](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [OCR للصور دفعةً في جافا استخراج النص من ملفات PNG بسرعة](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [تحويل الصور إلى نص في جافا دليل معالجة OCR دفعةً](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

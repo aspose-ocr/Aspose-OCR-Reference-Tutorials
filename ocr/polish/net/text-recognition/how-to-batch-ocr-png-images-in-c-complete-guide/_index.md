@@ -23,10 +23,6 @@ title: Jak wykonać wsadowe OCR obrazów PNG w C# – Kompletny przewodnik
 url: /pl/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przetwarzać wsadowo obrazy PNG OCR w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak przetwarzać wsadowo OCR** folder pełen zrzutów ekranu bez ręcznego otwierania każdego pliku? Nie jesteś sam – programiści często pytają, jak wsadowo OCR‑ować duże kolekcje PNG, zwłaszcza gdy celem jest wyodrębnienie tekstu z plików PNG do dalszej analizy.  
@@ -188,8 +184,3 @@ Właśnie omówiliśmy **jak przetwarzać wsadowo OCR** obrazy PNG w C# od pocz�
 Co dalej? Spróbuj zamienić dostawcę OCR, dodaj wielowątkowe przetwarzanie post‑OCR (np. sprawdzanie pisowni) lub wprowadź pliki `.txt` do indeksu wyszukiwania. Niebo jest granicą, gdy opanujesz przepływ wsadowy.
 
 Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

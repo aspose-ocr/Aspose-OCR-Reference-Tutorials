@@ -25,10 +25,6 @@ title: Αναγνώριση κειμένου από εικόνα – Οδηγό�
 url: /el/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου από εικόνα – Πλήρης Οδηγός Python OCR
 
 Κάποτε χρειάστηκε να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήξερατε από πού να ξεκινήσετε; Ίσως έχετε μια σαρωμένη φόρμα, μια απόδειξη ή ένα στιγμιότυπο οθόνης και θέλετε μόνο τις λέξεις μέσα σε ένα συγκεκριμένο πλαίσιο. Τα καλά νέα είναι ότι με λίγες γραμμές Python μπορείτε να φορτώσετε την εικόνα για OCR, να εστιάσετε σε μία περιοχή και να εξάγετε το ακριβές κείμενο που χρειάζεστε—χωρίς χειροκίνητη αντιγραφή.
@@ -200,8 +196,3 @@ if __name__ == "__main__":
 - Μετάβαση σε υπηρεσία OCR βασισμένη στο cloud (Google Vision, Azure Computer Vision) όταν χρειάζεστε μεγαλύτερη αξιοπιστία σε κλίμακα.
 
 Δοκιμάστε το, προσαρμόστε τις συντεταγμένες του ορθογωνίου ώστε να ταιριάζουν στις δικές σας φόρμες, και παρακολουθήστε την αυτοματοποίηση να παίρνει τη θέση της. Καλό προγραμματισμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java'da OCR Nasıl Kullanılır – Tam Adım Adım Rehber
 url: /tr/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR Nasıl Kullanılır – Tam Adım‑Adım Kılavuz
 
 Titrek bir ekran görüntüsünde **how to use OCR** yapmanız gerektiğinde ve çıktının neden karışık göründüğünü merak ettiğiniz oldu mu? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—fiş tarama, formları dijitalleştirme veya memlerden metin çekme—güvenilir sonuçlar elde etmek birkaç basit ayara bağlıdır.
@@ -197,8 +193,3 @@ Bir sonraki adıma hazır mısınız? ROI dikdörtgenini değiştirerek görünt
 OCR, görüntü ön işleme veya Java entegrasyonu hakkında daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar! 
 
 ![OCR kullanma örneği](/images/ocr-demo.png "how to use OCR – Java örneği, ön işleme ve sonucu gösteriyor")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

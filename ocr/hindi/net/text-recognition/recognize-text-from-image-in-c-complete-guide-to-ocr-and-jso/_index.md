@@ -22,10 +22,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण C# OCR ट्यूटोरियल
 
 क्या आपको कभी इमेज से टेक्स्ट पहचानने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे खर्च ट्रैकर, रसीद स्कैनर, या दस्तावेज़ आर्काइवर—में टेक्स्ट को विश्वसनीय रूप से निकालना पहला बाधा है।  
@@ -288,8 +284,3 @@ namespace ReceiptOcrDemo
 OCR, Aspose, या JSON हैंडलिंग के बारे में और प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें! 
 
 ![इमेज से टेक्स्ट पहचानने के लिए रसीद इमेज उदाहरण](receipt.jpg "रसीद इमेज उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

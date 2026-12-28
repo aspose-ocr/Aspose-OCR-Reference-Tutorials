@@ -21,10 +21,6 @@ title: การจดจำข้อความจากรูปภาพใ�
 url: /th/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความในรูปภาพด้วย C# – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **จดจำข้อความในรูปภาพ** จากใบเสร็จสแกนแต่ไม่แน่ใจว่าจะใช้ไลบรารีไหนไหม? คุณไม่ได้เป็นคนเดียว ในหลายแอปจริง—เช่น ตัวติดตามค่าใช้จ่าย, ตัวประมวลผลใบแจ้งหนี้, หรือเครื่องมือช่วยการเข้าถึง—การดึงคำออกจากรูปภาพเป็นอุปสรรคแรก  
@@ -246,8 +242,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 ---
 
 ![Screenshot of OCR JSON output – ตัวอย่างการจดจำข้อความในรูปภาพ](https://example.com/ocr-example.png "ตัวอย่างการจดจำข้อความในรูปภาพ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Afbeelding laden uit bytes – Complete Python OCR-gids
 url: /nl/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding laden vanuit bytes – Complete Python OCR-gids
 
 Heb je ooit **afbeelding laden vanuit bytes** in Python nodig gehad, maar wist je niet hoe je de tekst eruit kon halen? Je bent niet de enige. In veel real‑world projecten ontvang je afbeeldingen als ruwe byte‑streams—denk aan API‑reacties, berichtqueues of database‑blobs—en de volgende stap is meestal om **tekst uit afbeelding te extraheren**.  
@@ -211,8 +207,3 @@ Voel je vrij om de code aan te passen, logging toe te voegen of te integreren in
 --- 
 
 *Happy coding, and may your bytes always turn into readable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

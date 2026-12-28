@@ -50,10 +50,6 @@ title: Come estrarre testo da un'immagine con Aspose OCR in Java
 url: /it/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre testo da un'immagine con Aspose OCR in Java
 
 Se hai bisogno di **estrarre testo da un'immagine** file che contengono un mix di caratteri inglesi, ucraini e arabi, Aspose OCR lo rende semplice. In questo tutorial vedrai un esempio completo, pronto‑da‑eseguire, che mostra come **caricare l'immagine per OCR**, abilitare *OCR multilingue*, e infine **eseguire OCR sull'immagine** per ottenere testo pulito e leggibile. I passaggi sono spiegati in modo chiaro, così capirai sia *cosa* fare sia *perché* è importante.
@@ -295,11 +291,3 @@ Sentiti libero di sperimentare, rompere le cose e poi sistemarle—è così che 
 - [Guida passo passo per caricare immagine per OCR in Java](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Guida passo passo per il rilevamento automatico della lingua in OCR Java](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Come abilitare GPU per OCR in Java per estrarre testo da immagine](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

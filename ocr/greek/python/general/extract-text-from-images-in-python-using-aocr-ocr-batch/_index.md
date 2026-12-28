@@ -61,10 +61,6 @@ title: Εξαγωγή κειμένου από εικόνες σε Python χρη�
 url: /el/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνες σε Python Χρησιμοποιώντας aocr OCR Batch
 
 Ποτέ χρειάστηκε να **εξάγετε κείμενο από εικόνες** και νιώσατε καταβεβλημένοι από δεκάδες μικρά βήματα; Δεν είστε οι μόνοι. Είτε ψηφιοποιείτε σαρωμένες φόρμες, εξάγετε δεδομένα από αποδείξεις, είτε δημιουργείτε ένα αναζητήσιμο αρχείο, η απόκτηση αξιόπιστων αποτελεσμάτων OCR σε μεγάλη κλίμακα μπορεί να μοιάζει με ανάβαση σε απότομο λόφο.
@@ -328,8 +324,3 @@ That’s it—you now have a solid
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Πώς να Batch OCR Εικόνες με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

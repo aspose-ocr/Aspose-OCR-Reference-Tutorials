@@ -33,10 +33,6 @@ title: OCR Gedraaid Document Handleiding – Automatische scheefcorrectie en rot
 url: /nl/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Rotated Document Tutorial – Volledige gids voor C#-ontwikkelaars  
 
 Ben je ooit een **ocr rotated document tutorial** tegengekomen wanneer een gescand formulier scheef of scheef stond? Je bent niet de enige. Die scheve afbeeldingen kunnen een schone teksteextractie verpesten, maar het goede nieuws is dat Aspose OCR dit automatisch voor je kan rechtzetten.  
@@ -264,8 +260,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [ocr documentmodus – Detect Areas-modus in OCR-afbeeldingsherkenning](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optische tekenherkenning](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

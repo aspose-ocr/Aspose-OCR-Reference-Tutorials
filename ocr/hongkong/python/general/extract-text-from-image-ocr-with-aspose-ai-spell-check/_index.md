@@ -23,10 +23,6 @@ title: 從圖片提取文字 – 結合 Aspose AI 拼寫檢查的 OCR
 url: /zh-hant/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – 完整 OCR 與拼寫檢查指南
 
 是否曾需要 **從圖像提取文字**，卻不確定哪個函式庫能同時提供速度與準確度？你並不孤單。在許多實務專案中——例如發票處理、收據數位化或合約掃描——從圖片取得乾淨、可搜尋的文字是第一道關卡。
@@ -221,8 +217,3 @@ A: 量化的 `q4_k_m` 版本約 1.5 GB。首次執行後會快取於本機，�
 本教學示範了如何使用 Aspose OCR **從圖像提取文字**、設定微型 AI 模型、套用拼寫檢查後處理器，並安全 **釋放 GPU 資源**。整個流程涵蓋從載入圖片到清理資源的全部步驟，為 **辨識發票文字** 場景提供可靠的管線。
 
 接下來的步驟？可以嘗試將拼寫檢查換成自訂的實體抽取模型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

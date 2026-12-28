@@ -45,10 +45,6 @@ title: استخراج جدول من صورة – تحويل الصورة إلى 
 url: /ar/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج جدول من صورة – تحويل الصورة إلى TSV باستخدام بايثون
 
 هل تساءلت يومًا كيف تستخرج جدولًا من صورة دون أن تفقد أعصابك؟ في هذا الدرس سنستعرض **كيفية استخراج بيانات الجدول** من صورة باستخدام مكتبة `aocr`، ثم نحول تلك البيانات إلى ملف TSV منظم. لا سحر، مجرد بضع أسطر من بايثون وقليل من المعالجة اللاحقة المدعومة بالذكاء الاصطناعي.
@@ -261,7 +257,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
         writer = csv.writer(tsv_file, delimiter="\
 ```
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -269,8 +264,3 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج جدول من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [كيفية استخراج النص من صورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

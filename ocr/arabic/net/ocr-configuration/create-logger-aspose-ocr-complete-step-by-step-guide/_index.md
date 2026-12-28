@@ -46,10 +46,6 @@ title: إنشاء مسجل Aspose OCR – دليل خطوة بخطوة كامل
 url: /ar/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مسجل Aspose OCR – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **إنشاء مسجل Aspose OCR** لكنك لم تكن متأكدًا من مكان وجود المسجل في خط أنابيب الذكاء الاصطناعي؟ لست وحدك. في العديد من المشاريع الواقعية، يقوم محرك OCR بالعمل الشاق، ولكن بدون مسجل مناسب تفقد التشخيصات القيمة، خاصةً عندما تضيف معالج التدقيق الإملائي **Aspose OCR AI** بعد المعالجة.
@@ -284,8 +280,3 @@ class Program
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

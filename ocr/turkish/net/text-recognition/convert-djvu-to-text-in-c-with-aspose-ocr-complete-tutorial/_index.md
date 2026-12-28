@@ -22,10 +22,6 @@ title: Aspose OCR ile C#'ta Djvu'yu Metne Dönüştürme – Tam Kılavuz
 url: /tr/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose OCR Kullanarak Djvu'yu Metne Dönüştürme – Tam Kılavuz
 
 Hiç **Djvu'yu metne dönüştürmek** gerektiğinde, hangi kütüphanenin bunu yapabileceğinden emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, taranmış DjVu belgelerinden aranabilir metinler çıkarmaya çalışırken bu engelle karşılaşıyor. İyi haber? Aspose OCR tüm süreci çocuk oyuncağı haline getiriyor ve **görüntüden metin tanıma** dosyalarını—DjVu dahil—düşük seviyeli piksel manipülasyonuyle uğraşmadan yapmanızı sağlıyor.
@@ -195,8 +191,3 @@ Bundan sonra şunları yapabilirsiniz:
 ---
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—birlikte çözüm bulalım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

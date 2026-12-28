@@ -23,10 +23,6 @@ title: 'Živý OCR tutoriál: Detekce textu ve videu v C#'
 url: /cs/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Live OCR tutoriál: Detekce textu ve videu pomocí C#
 
 Už jste někdy potřebovali **live OCR tutorial**, který skutečně funguje na video kanálu? Možná vytváříte aplikaci pro chytrou kameru nebo překladový overlay v reálném čase a uvízli jste u otázky „jak získat text z každého snímku?“. Dobrá zpráva je, že nemusíte vymýšlet kolo znovu. V tomto průvodci projdeme kompletním, spustitelným příkladem, který **sets OCR language**, zachytává snímky z kamery a **detects text video** streamy za běhu.
@@ -267,8 +263,3 @@ Každé z těchto rozšíření stále vychází ze základních konceptů, kter
 - Výše uvedený kompletní program je připraven ke spuštění a slouží jako solidní základ pro jakýkoli projekt detekce textu v reálném čase.
 
 Vyzkoušejte to, dolaďte předzpracovatelnou pipeline a sledujte, jak vaše aplikace začne číst svět po jednom snímku. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Create Searchable PDF with OCR – Full Guide
 url: /ko/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR로 검색 가능한 PDF 만들기 – 전체 가이드
 
 배치된 스캔 이미지에서 **create searchable PDF** 를 만들어야 했지만 어떤 설정을 바꿔야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—대부분의 개발자가 출력물이 거대한 읽을 수 없는 덩어리가 되는 같은 벽에 부딪힙니다.  
@@ -214,8 +210,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

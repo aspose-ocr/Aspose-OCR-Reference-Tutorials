@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar dengan C# – Panduan OCR Lengkap
 url: /id/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar – Panduan OCR Lengkap
 
 Pernah perlu **ekstrak teks dari gambar** tetapi hasilnya penuh dengan kesalahan? Anda tidak sendirian; foto yang berisik dan miring dapat membuat mesin OCR terbaik sekalipun menjadi tebak‑tebakan. Kabar baiknya? Dengan beberapa langkah pra‑pemrosesan, Anda dapat meningkatkan akurasi secara dramatis dan akhirnya mendapatkan teks bersih yang dapat dicari.
@@ -228,8 +224,3 @@ Kami telah membahas semua yang Anda perlukan untuk **ekstrak teks dari gambar** 
 Siap untuk tantangan berikutnya? Cobalah mengirim teks yang diekstrak ke indeks pencarian full‑text, atau bereksperimen dengan catatan tulisan tangan dengan menyesuaikan kekuatan denoise. Langit adalah batasnya setelah Anda menguasai dasar‑dasar pra‑pemrosesan OCR.
 
 Jika tutorial ini membantu Anda, beri bintang di GitHub, bagikan kepada rekan, atau tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

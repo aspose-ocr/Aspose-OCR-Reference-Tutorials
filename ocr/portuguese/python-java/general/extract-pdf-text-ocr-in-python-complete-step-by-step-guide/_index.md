@@ -31,10 +31,6 @@ title: Extrair Texto de PDF com OCR em Python – Guia Completo Passo a Passo
 url: /pt/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de PDF com OCR em Python – Guia Completo Passo a Passo
 
 Já precisou **extrair texto de PDF com OCR** mas não sabia qual biblioteca suportava PDFs de várias páginas sem complicação? Você não está sozinho. Em muitos projetos reais—contratos legais, notas fiscais escaneadas ou relatórios arquivados—obter texto limpo e pesquisável de um PDF é uma habilidade essencial.
@@ -210,7 +206,6 @@ Se encontrar dificuldades, verifique se o PDF realmente contém imagens raster (
 
 **Bom código!** Se este guia ajudou você a **extrair texto de PDF com OCR** para seu projeto, sinta‑se à vontade para compartilhar seus resultados nos comentários ou abrir uma issue na página do Aspose OCR no GitHub para solicitar recursos. Continue experimentando, e em breve você terá um pipeline robusto que transforma qualquer PDF escaneado em texto pesquisável e editável.
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -218,8 +213,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair Texto de Imagens – Noções Básicas de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Como Fazer OCR de Texto em Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

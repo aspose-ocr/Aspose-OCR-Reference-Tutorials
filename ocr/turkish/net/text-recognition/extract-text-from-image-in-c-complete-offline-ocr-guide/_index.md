@@ -25,10 +25,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Tam Offline OCR Rehberi
 url: /tr/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Tam Offline OCR Kılavuzu
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu ama ağ gecikmesi ya da lisans kısıtlamaları konusunda endişeli miydiniz? Tek başınıza değilsiniz. Birçok geliştirici, uygulamalarının izole bir ortamda çalışması gerektiğinde ve yine de güvenilir OCR'a ihtiyaç duyduklarında bir duvara çarpar. İyi haber? Aspose OCR ile tüm işlem hattını yerel olarak çalıştırabilir, **görüntüden metin çıkarma** işlemini internete hiç dokunmadan yapabilirsiniz.
@@ -202,8 +198,3 @@ NuGet paketini kurmaktan eksik dil paketleri gibi uç durumları ele almaya kada
 Sırada ne var? PDF'leri beslemeyi, birden fazla sayfayı taramayı ya da çıktıyı bir arama indeksine entegre etmeyi deneyin. Offline OCR'ı ustalaştığınızda sınır yoktur.
 
 Kodlamaktan keyif alın, ve görüntüleriniz her zaman kristal‑net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

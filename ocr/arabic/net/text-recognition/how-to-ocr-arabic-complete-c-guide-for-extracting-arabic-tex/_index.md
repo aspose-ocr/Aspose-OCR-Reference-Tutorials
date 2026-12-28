@@ -23,10 +23,6 @@ title: كيفية التعرف الضوئي على العربية – دليل C
 url: /ar/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الأحرف العربية – دليل C# الكامل لاستخراج النص العربي
 
 هل تساءلت يومًا **how to OCR Arabic** من صورة لعلامة شارع دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يتحول اتجاه اللغة إلى اليمين‑إلى‑اليسار ولا تكون مجموعة الأحرف لاتينية. الخبر السار؟ مع Aspose.OCR يمكنك **load image for OCR**، **convert image arabic text**، و **recognize arabic characters** في بضع أسطر فقط من C#.
@@ -214,8 +210,3 @@ namespace ArabicOcrSample
 *نص بديل للصورة: مثال ناتج OCR للغة العربية في الطرفية*
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبة أو اكتشفت طريقة معالجة مسبقة ذكية. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

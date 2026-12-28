@@ -23,10 +23,6 @@ title: Spusťte OCR na obrázku v Javě – Extrahujte thajský text z PNG
 url: /cs/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku v Javě – Kompletní tutoriál
 
 Už jste se někdy zamýšleli, jak **run OCR on image** soubory spustit přímo z Java kódu? Možná máte sbírku thajských účtenek, naskenovaných dokumentů nebo screenshotů a potřebujete získat text, aniž byste ho museli ručně přepisovat. To je častý problém, zejména když je zdrojovým souborem PNG a jazyk není latinský.  
@@ -213,8 +209,3 @@ Odtud můžete:
 Vyzkoušejte to na vlastních obrázcích – upravte nastavení předzpracování, experimentujte s různými formáty souborů a zjistěte, jak robustní je řešení ve vašem reálném workflow.
 
 Šťastné programování a ať jsou vaše OCR pipeline vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

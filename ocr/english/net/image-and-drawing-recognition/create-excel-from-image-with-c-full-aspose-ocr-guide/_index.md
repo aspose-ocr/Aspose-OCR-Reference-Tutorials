@@ -23,10 +23,6 @@ title: Create Excel from Image with C# – Full Aspose OCR Guide
 url: /net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel from Image with C# – Full Aspose OCR Guide
 
 Ever needed to **create excel from image** but weren't sure where to start? You're not alone; many developers hit this roadblock when dealing with scanned invoices, receipts, or tables ripped from PDFs. The good news is that with Aspose.OCR you can **convert image to excel** in just a few lines of C#—no manual copy‑pasting required.
@@ -195,8 +191,3 @@ We’ve just walked through a practical, **create excel from image** workflow us
 Now you can **convert image to excel**, **extract table from image**, and even handle raw text conversions with minimal effort. Next up, try chaining this routine with a file‑watcher service so that any new scanned invoice dropped into a folder automatically turns into a spreadsheet. Or explore Aspose.Cells to style the generated workbook programmatically.
 
 Got more questions about OCR, Excel automation, or anything else? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

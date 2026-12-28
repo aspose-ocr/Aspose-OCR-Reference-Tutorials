@@ -23,10 +23,6 @@ title: Εκτέλεση OCR σε εικόνα – Πλήρης οδηγός γι
 url: /el/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα – Πλήρης Οδηγός για Εξαγωγή Δομημένου Κειμένου
 
 Κάποτε χρειάστηκε να **run OCR on image** αρχεία αλλά δεν ήξερες πώς να διατηρήσεις τις ακριβείς θέσεις κάθε λέξης; Δεν είσαι μόνος σου. Σε πολλά έργα—σάρωση αποδείξεων, ψηφιοποίηση φορμών ή δοκιμές UI—χρειάζεσαι όχι μόνο το ακατέργαστο κείμενο αλλά και τα bounding boxes που δείχνουν πού βρίσκεται κάθε γραμμή στην εικόνα.  
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 Τι θα κάνεις μετά; Δοκίμασε να αντικαταστήσεις τη μηχανή `aocr` με άλλη βιβλιοθήκη (Tesseract, EasyOCR) και δες πώς διαφέρουν τα δομημένα αποτελέσματά τους. Πειραματίσου με διαφορετικές στρατηγικές post‑processing, όπως ορθογραφικό έλεγχο ή προσαρμοσμένα regex φίλτρα, για να αυξήσεις την ακρίβεια στο domain σου. Και αν χτίζεις μεγαλύτερη pipeline, σκέψου την αποθήκευση των ζευγών `(text, bounds)` σε βάση δεδομένων για μελλοντική ανάλυση.
 
 Καλή προγραμματιστική δουλειά, και οι OCR προσπάθειές σου να είναι πάντα ακριβείς!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

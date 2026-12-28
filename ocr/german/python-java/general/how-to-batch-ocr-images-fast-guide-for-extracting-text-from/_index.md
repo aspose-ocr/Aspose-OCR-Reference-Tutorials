@@ -22,10 +22,6 @@ title: Wie man Bilder stapelweise OCR verarbeitet – Schnelle Anleitung zum Ext
 url: /de/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR‑Bilder stapelt – Schnell‑Leitfaden zum Extrahieren von Text aus JPEG‑Dateien
 
 Haben Sie sich jemals gefragt, **wie man OCR‑Bilder stapelt**, ohne für jede Datei ein separates Skript zu schreiben? Sie sind nicht allein. In vielen Projekten – Rechnungsscan, Archivdigitalisierung oder Inhaltsmoderation – müssen wir Text aus Dutzenden oder Hunderten von JPEG‑Dateien auf einmal extrahieren. Die gute Nachricht: Das geht mit nur wenigen Zeilen Python, und Sie erhalten eine wiederverwendbare Engine, die Sie in jede Pipeline einbinden können.
@@ -210,8 +206,3 @@ Sie wissen jetzt **wie man OCR‑Bilder stapelt** und zuverlässig **Text aus JP
 Bereit für den nächsten Schritt? Probieren Sie die `ocr`‑Bibliothek gegen Tesseract aus, experimentieren Sie mit verschiedener Bild‑Vorverarbeitung (Schwellwertsetzung, Skalierung) oder leiten Sie den extrahierten Text an ein Natural‑Language‑Processing‑Modell zur automatischen Kategorisierung weiter. Der Himmel ist die Grenze, und Sie haben ein solides Fundament zum Weiterbauen.
 
 Viel Spaß beim Coden, und mögen Ihre OCR‑Batches immer fehlerfrei sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

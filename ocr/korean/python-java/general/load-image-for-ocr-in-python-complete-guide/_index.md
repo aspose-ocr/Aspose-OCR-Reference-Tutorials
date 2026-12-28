@@ -29,10 +29,6 @@ title: Python에서 OCR을 위한 이미지 로드 – 완전 가이드
 url: /ko/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 OCR을 위한 이미지 로드 – 완전 가이드
 
 이미 **OCR을 위한 이미지를 로드**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 처음으로 사진에서 텍스트를 추출하려 할 때 이 장벽에 부딪힙니다. 이번 튜토리얼에서는 **OCR 라이브러리 사용 방법**을 보여주는 전체 실행 가능한 예제를 단계별로 살펴보겠습니다. 패키지 설치부터 모든 문자 추출, 성능 측정까지 모두 포함합니다.
@@ -266,8 +262,3 @@ python ocr_demo.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

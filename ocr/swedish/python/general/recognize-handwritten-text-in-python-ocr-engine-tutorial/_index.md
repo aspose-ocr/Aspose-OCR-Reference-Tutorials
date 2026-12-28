@@ -23,10 +23,6 @@ title: Känn igen handskriven text i Python – OCR-motorhandledning
 url: /sv/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen handskriven text i Python – OCR Engine Tutorial
 
 Har du någonsin behövt **recognize handwritten text** men känt dig fast på “var börjar jag?”? Du är inte ensam. Oavsett om du digitaliserar mötesklotter eller extraherar data från ett skannat formulär, kan det kännas som att jaga en enhörning att få ett pålitligt OCR‑resultat.  
@@ -196,8 +192,3 @@ I ett enda, självständigt skript kan du gå från ett suddigt foto av ett möt
 - **UI integration:** Kombinera med Flask eller FastAPI för att erbjuda en webb‑baserad uppladdningstjänst.
 
 Har du frågor om ett specifikt bildformat eller behöver hjälp med att finjustera modellen? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用Python对图像进行OCR – 完整指南
 url: /zh/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 对图像执行 OCR – 完整指南
 
 是否曾经需要**对图像执行 OCR**但在模型下载或 GPU 内存清理阶段卡住了？你并不是唯一遇到这种情况的人——许多开发者在首次尝试将光学字符识别与大型语言模型结合时都会碰到这个难题。  
@@ -199,8 +195,3 @@ ocr_engine.dispose()
 下一步？尝试将 Qwen 2.5 模型换成更大的 LLaMA 变体，实验不同的后处理器，或将清理后的输出集成到可搜索的 Elasticsearch 索引中。可能性无限，而你已经拥有了坚实的基础。
 
 祝编码愉快，愿你的 OCR 流水线始终保持干净且显存友好！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

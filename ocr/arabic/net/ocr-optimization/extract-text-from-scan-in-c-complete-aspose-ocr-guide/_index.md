@@ -19,10 +19,6 @@ title: استخراج النص من المسح الضوئي في C# – دليل
 url: /ar/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من المسح الضوئي – دليل Aspose OCR الكامل
 
 هل احتجت يومًا إلى **extract text from scan** ملفات ولكنك استمرّ في الحصول على مخرجات مشوشة؟ لست وحدك. في العديد من المشاريع الواقعية—مثل رقمنة الفواتير أو أرشفة المستندات القديمة—الحصول على نص نظيف من صورة ممسوحة هو العائق الأول. الخبر السار؟ ببضع أسطر من C# و Aspose OCR يمكنك تحويل صورة JPEG مشوشة إلى أحرف قابلة للقراءة، ومعالجة بسيطة مسبقة تُحدث الفارق بين “meh” و “wow”.
@@ -187,8 +183,3 @@ We’ve covered everything you need to **extract text from scan** images with As
 - اجمع مخرجات OCR مع معالجة اللغة الطبيعية لاستخراج الحقول الرئيسية تلقائيًا.
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات أو اكتشفت تعديلًا ذكيًا. Happy coding, and may your scans always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

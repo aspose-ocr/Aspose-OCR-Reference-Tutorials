@@ -63,10 +63,6 @@ url: /sv/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# exempel – Känn igen textbild med Aspose OCR i .NET
 
 ## Introduktion
@@ -181,15 +177,8 @@ A: Även om Aspose.OCR fokuserar på tryckt text, kan du förbättra resultatet 
 **Testat med:** Aspose.OCR 24.12 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera textbilder – OCR‑inställningar](/ocr/net/ocr-settings/)
 - [Extrahera text från bild med Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

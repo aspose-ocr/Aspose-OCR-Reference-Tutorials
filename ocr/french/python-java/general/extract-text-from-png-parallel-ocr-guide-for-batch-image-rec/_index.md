@@ -27,10 +27,6 @@ title: Extraire le texte d’un PNG – Guide OCR parallèle pour la reconnaissa
 url: /fr/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'un PNG – Guide OCR parallèle pour la reconnaissance d'images par lots
 
 Vous avez déjà eu besoin d'**extraire du texte d'un PNG** mais vous êtes resté bloqué au moment où une seule image prend une éternité à être traitée ? Vous n'êtes pas seul. Dans de nombreux projets réels — pensez aux scanners de factures, aux numériseurs de reçus ou aux outils d'archivage — la vitesse compte, et traiter chaque PNG un par un ne suffit pas.  
@@ -275,8 +271,3 @@ def main():
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

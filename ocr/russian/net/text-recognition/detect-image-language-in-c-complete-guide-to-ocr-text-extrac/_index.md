@@ -25,10 +25,6 @@ title: Определение языка изображения в C# – По�
 url: /ru/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # определение языка изображения в C# – Полное руководство по OCR и извлечению текста
 
 Когда‑то вам нужно было определить язык изображения перед тем, как извлекать из него текст? Вы не одиноки. Во многих реальных приложениях — например, сканерах чеков или считывателях многоязычных вывесок — сначала необходимо знать, *какой* язык содержится на картинке, а уже потом безопасно извлекать символы.  
@@ -242,8 +238,3 @@ All done! You've successfully detected image language and extracted text.
 Дальше попробуйте заменить `Language.Ukrainian` на другие поддерживаемые языки или передать результат OCR в API перевода. Хотите обрабатывать PDF‑файлы или отсканированные документы? Тот же шаблон применим — просто передайте битмап, извлечённый со страницы PDF.
 
 Экспериментируйте, делитесь результатами или задавайте вопросы в комментариях. Приятного кодинга и точных OCR‑проектов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: '무료 AI 리소스: 파이썬에서 OCR 엔진으로 이미지에서 �
 url: /ko/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 무료 AI 리소스: Python에서 OCR 엔진을 사용해 이미지에서 텍스트 추출하기
 
 비싼 SaaS 플랫폼에 비용을 지불하지 않고 **텍스트 이미지 추출** 파일을 추출하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 영수증, 신분증, 손글씨 메모 등 많은 프로젝트에서 사진에서 텍스트를 읽는 신뢰할 수 있는 방법이 필요하고, 파이프라인을 가볍게 유지하고 싶을 것입니다.  
@@ -302,8 +298,3 @@ Hello World On 2026
 - [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출하는 방법](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 (언어 선택 포함)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

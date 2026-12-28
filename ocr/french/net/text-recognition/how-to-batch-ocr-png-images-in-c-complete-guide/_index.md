@@ -23,10 +23,6 @@ title: Comment effectuer une OCR par lots d'images PNG en C# – Guide complet
 url: /fr/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer un OCR par lots d'images PNG en C# – Guide complet
 
 Vous vous êtes déjà demandé **how to batch OCR** sur un dossier rempli de captures d'écran sans ouvrir chaque fichier manuellement ? Vous n'êtes pas le seul—les développeurs demandent constamment comment faire de l'OCR par lots sur de grandes collections de PNG, surtout lorsque le but est d'extraire du texte PNG files pour une analyse en aval.  
@@ -188,8 +184,3 @@ Nous venons de couvrir **how to batch OCR** des images PNG en C# du début à la
 Et ensuite ? Essayez de remplacer le fournisseur OCR, ajoutez un post‑traitement multithread (par ex., la correction orthographique), ou alimentez les fichiers `.txt` dans un index de recherche. Le ciel est la limite une fois que vous avez maîtrisé le flux de travail par lots.
 
 Vous avez une variante à partager ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: OCR Teks Rusia di C# – Panduan Lengkap Menggunakan Aspose OCR
 url: /id/net/text-recognition/ocr-russian-text-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Teks Rusia dalam C# – Panduan Lengkap Menggunakan Aspose OCR
 
 Pernah perlu melakukan OCR teks Rusia di C# tetapi tidak yakin pustaka mana yang dapat dipercaya? Anda tidak sendirian. Mendapatkan karakter yang bersih dan dapat dibaca dari gambar Cyrillic dapat terasa seperti memecahkan pesan rahasia—terutama jika Anda belum mengatur model bahasa yang tepat.
@@ -300,8 +296,3 @@ Ada pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar di 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [mengenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

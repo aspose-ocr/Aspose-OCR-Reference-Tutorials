@@ -23,10 +23,6 @@ title: Jak provádět hromadné OCR – Efektivně extrahovat text ze skenů
 url: /cs/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR – Efektivně extrahovat text ze skenů
 
 Už jste se někdy zamýšleli **jak provádět hromadné OCR** na hromadě naskenovaných PDF, aniž byste ztratili rozum? Nejste jediní — vývojáři se neustále ptají, *„Jak mohu extrahovat text ze skenů najednou?“* Dobrou zprávou je, že několik řádků Pythonu může tuto nudnou práci proměnit v plynulý, automatizovaný proces.
@@ -227,8 +223,3 @@ Měli byste vidět surový OCR‑extrahovaný text vytištěný v konzoli.
 Právě jsme probrali **jak provádět hromadné OCR** na celém adresáři naskenovaných obrázků a **extrahovat text ze skenů** do čistých, strojově čitelných JSON souborů. Přístup je úmyslně jednoduchý: nastavit engine jednou, nasměrovat ho na složku a nechat knihovnu udělat těžkou práci. Odtud můžete:
 
 - Připojit JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

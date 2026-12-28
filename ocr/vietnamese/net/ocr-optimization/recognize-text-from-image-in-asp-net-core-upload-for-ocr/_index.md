@@ -46,10 +46,6 @@ title: Nhận dạng văn bản từ hình ảnh trong ASP.NET Core – tải l�
 url: /vi/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh trong ASP.NET Core – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **recognize text from image** trong một web API mà không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như máy quét hoá đơn, theo dõi biên lai, hoặc thậm chí một tính năng “read‑me” đơn giản—việc có được kết quả OCR đáng tin cậy là một kỹ năng cần có.
@@ -207,7 +203,6 @@ Nếu bạn quên gửi tệp, bạn sẽ nhận được:
 | **Language selection** | Độ chính xác OCR cải thiện khi bạn cho engine biết ngôn ngữ mong đợi. | `_ocrEngine.Language = OcrLanguage.English;` |
 | **Image preprocessing** | Điều chỉnh độ sáng/độ tương phản có thể cứu các bản quét chất lượng thấp. | `ocrImage = OcrImage.FromBitmap(ImageProcessor`
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -215,8 +210,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách thực hiện trích xuất văn bản hình ảnh từ Stream bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment faire de l'OCR d'un PDF en C# – Guide étape par étape
 url: /fr/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR sur un PDF en C# – Guide étape par étape
 
 Vous êtes-vous déjà demandé **comment faire de l'OCR sur des fichiers PDF** directement depuis votre application C# ? Peut‑être avez‑vous une pile de factures numérisées et vous devez extraire le texte sans copier‑coller manuellement. C’est un problème fréquent, surtout lorsque les PDF sont basés sur des images et que les méthodes d’extraction de texte traditionnelles échouent.  
@@ -251,8 +247,3 @@ Prêt pour l’étape suivante ? Essayez d’alimenter la sortie OCR dans un m
 ---
 
 ![exemple de comment faire de l'ocr pdf](image-placeholder.png "Illustration du traitement OCR sur une page PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

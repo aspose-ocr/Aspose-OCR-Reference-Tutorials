@@ -31,10 +31,6 @@ title: Распознавание текста на изображении с п
 url: /ru/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении с помощью Python – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **выполнять OCR на изображениях** без обращения к сторонним сервисам? Вы не одиноки. Во многих проектах — сканеры паспортов, цифровизаторы чеков или архивные инструменты — получение чистого текста из картинки является первой преградой.  
@@ -241,8 +237,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Извлечь текст из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Преобразовать изображение в текст – Выполнить OCR на изображении из URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

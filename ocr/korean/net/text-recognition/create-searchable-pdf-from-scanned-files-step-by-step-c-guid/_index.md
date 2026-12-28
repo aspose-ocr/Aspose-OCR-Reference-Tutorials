@@ -23,10 +23,6 @@ title: 스캔 파일에서 검색 가능한 PDF 만들기 – 단계별 C# 가�
 url: /ko/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 검색 가능한 PDF 만들기 – 완전 C# 튜토리얼
 
 스캔한 페이지들을 한 무더기로부터 **검색 가능한 PDF**를 만들어야 할 때가 있었나요? 오래된 계약서를 디지털화하고 있거나, Windows Explorer에서 PDF를 검색 가능하게 만들고 싶을 수도 있습니다. 어느 쪽이든, **스캔된 pdf를 변환**하여 실제로 검색할 수 있는 형태로 만드는 방법이 궁금할 겁니다.  
@@ -252,8 +248,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 이제 스캔된 문서를 **검색 가능한 pdf 만들기** 마스터피스로 변환할 수 있는 완전하고 프로덕션 수준의 레시피를 갖추었습니다. OCR 엔진을 구성하고, 소스를 로드하고, 인식을 실행하고, 결과를 저장함으로써 원시 이미지에서 검색 가능하고 텍스트 추출이 가능한 PDF까지 전체 파이프라인을 마무리했습니다.  
 
 자신만의 파일로 직접 시도해 보고, DPI나 언어 설정을 조정하면 됩니다.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

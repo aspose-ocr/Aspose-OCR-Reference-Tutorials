@@ -52,10 +52,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – Kiril
 url: /tr/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüden Metin Çıkarma – Kiril
 
 Hiç **görüntüden metin çıkarma** işlemini, o görüntünün Kiril karakterleri içerdiği zaman nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Pasaport tarama, eski arşivleri dijitalleştirme ya da çok dilli bir sohbet botu oluşturma gibi birçok projede, manuel kopyala‑yapıştırmadan bir resimden Kiril metni çekmeniz gereken bir noktaya ulaşacaksınız.  
@@ -255,8 +251,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

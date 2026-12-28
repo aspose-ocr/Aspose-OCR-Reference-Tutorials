@@ -35,10 +35,6 @@ title: Διαμόρφωση διαδρομής μοντέλου OCR με το As
 url: /el/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση Διαδρομής Μοντέλου OCR με Aspose AI – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **διαμορφώσετε τη διαδρομή μοντέλου OCR** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλά έργα η θέση του μοντέλου είναι μια κρυφή πηγή σφαλμάτων, ειδικά όταν θέλετε αυτόματη λήψη και προσαρμοσμένη επεξεργασία μετά την αναγνώριση. Αυτό το tutorial σας δείχνει, βήμα προς βήμα, πώς να ορίσετε τον φάκελο του μοντέλου, να ενεργοποιήσετε τη λήψη κατόπιν ζήτησης και να ενσωματώσετε έναν επεξεργαστή‑συλλαβισμού‑στυλ post processor χρησιμοποιώντας τον βοηθό **Aspose AI OCR**.
@@ -204,8 +200,3 @@ ai.free_resources()
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Εξαγωγή κειμένου από εικόνες χρησιμοποιώντας Aspose.OCR – Επιτρεπόμενοι χαρακτήρες](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

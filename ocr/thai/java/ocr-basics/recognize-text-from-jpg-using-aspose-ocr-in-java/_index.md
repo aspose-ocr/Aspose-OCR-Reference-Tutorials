@@ -50,10 +50,6 @@ title: จดจำข้อความจากไฟล์ JPG ด้วย A
 url: /th/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก jpg ด้วย Aspose OCR ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจาก jpg** แต่ไม่แน่ใจว่าควรใช้ไลบรารีอะไรให้ทำงานได้ง่าย ๆ หรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังแปลงใบแจ้งหนี้เก่าเป็นดิจิทัล ดึงข้อมูลจากแบบฟอร์มสแกน หรือแค่อยากเปลี่ยนรูปภาพให้เป็นข้อความที่ค้นหาได้ บทแนะนำนี้จะแสดงวิธี **โหลดภาพสำหรับ OCR**, **ดึงข้อความจากภาพ**, และ **แปลงภาพเป็นข้อความ** ด้วย Aspose OCR ใน Java อย่างชัดเจน
@@ -245,8 +241,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (เหมือนกับสแนปก่อนหน้า, เพิ่มการปรับแต่งตามต้องการ)
 
-
-
 ## What Should You Learn Next?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโปรเจกต์ของคุณเอง
@@ -254,8 +248,3 @@ my-ocr-project/
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

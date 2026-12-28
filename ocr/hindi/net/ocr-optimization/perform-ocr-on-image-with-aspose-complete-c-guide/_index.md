@@ -60,10 +60,6 @@ title: Aspose के साथ इमेज पर OCR करें – पू�
 url: /hi/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ इमेज पर OCR करें – पूर्ण C# गाइड
 
 क्या आपको कभी **इमेज पर OCR करना** पड़ा है लेकिन परिणाम धुंधले, अक्षर गायब या बिल्कुल गलत रहे हैं? आप अकेले नहीं हैं—रसीदें, इनवॉइस या हाथ से लिखे नोट स्कैन करना अक्सर एक अनुमान लगाने का खेल बन जाता है। इस गाइड में हम एक व्यावहारिक तरीका दिखाएंगे जिससे **OCR के लिए इमेज लोड** करें, उसे साफ़ करें, और अंत में **रसीद से टेक्स्ट निकालें** जिससे स्पष्ट रूप से **OCR की सटीकता में सुधार** हो।
@@ -272,7 +268,6 @@ namespace ReceiptOcrDemo
 
 ---
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
@@ -280,8 +275,3 @@ namespace ReceiptOcrDemo
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR अनुकूलन](/ocr/english/net/ocr-optimization/)
 - [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

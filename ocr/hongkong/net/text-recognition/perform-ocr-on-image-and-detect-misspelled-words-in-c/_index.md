@@ -28,10 +28,6 @@ title: 在 C# 中對圖像執行 OCR 並偵測拼寫錯誤的字詞
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中對圖像執行 OCR 並偵測拼寫錯誤
 
 有沒有想過如何 **perform OCR on image** 而不至於抓狂？你並不是唯一的疑問者。無論是數位化舊信件、掃描收據，或是構建智慧文件工作流程，從圖片中提取乾淨文字都是第一道關卡。好消息是，只要使用 Aspose.OCR，你可以在幾分鐘內完成解決方案，且同時 **detect misspelled words** 並 **get spelling suggestions**。
@@ -232,8 +228,3 @@ class SpellCheckDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

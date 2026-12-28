@@ -51,10 +51,6 @@ title: Képből szöveg kinyerése Java-ban – Teljes OCR útmutató
 url: /hu/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből Java-ban – Teljes OCR útmutató
 
 Valaha is szükséged volt **extract text from image**-re, de nem tudtad, melyik Java könyvtárat válaszd? Nem vagy egyedül. Akár nyugtákat digitalizálsz, PDF-eket szkennelsz, vagy kereshető archívumot építesz, egy PNG-ből szöveget kinyerni sok fejlesztő számára mindennapi problémát jelent.
@@ -320,8 +316,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Kép konvertálása szöveggé az Aspose.OCR segítségével](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

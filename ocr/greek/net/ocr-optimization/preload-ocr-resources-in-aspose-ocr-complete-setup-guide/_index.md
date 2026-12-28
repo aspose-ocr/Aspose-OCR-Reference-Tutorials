@@ -47,10 +47,6 @@ title: Προφόρτωση πόρων OCR στο Aspose.OCR – Πλήρης ο
 url: /el/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προφόρτωση Πόρων OCR στο Aspose.OCR – Οδηγός Πλήρους Ρύθμισης
 
 Έχετε αναρωτηθεί ποτέ πώς να **preload OCR resources** ώστε η εφαρμογή σας να αναγνωρίζει κείμενο άμεσα, ακόμη και offline; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν η πρώτη κλήση OCR προσπαθεί να κατεβάσει τα πακέτα γλώσσας on‑the‑fly, προκαλώντας περιττή καθυστέρηση. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για **setup OCR engine** με το Aspose.OCR και επίσης θα σας δείξουμε πώς να **download OCR data** για επιπλέον γλώσσες όταν χρειάζεται.
@@ -278,8 +274,3 @@ A: Ναι, η μηχανή υλοποιεί το `IDisposable`. Σε μια πρ
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Πώς να εκτελέσετε εξαγωγή κειμένου εικόνας από ροή χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

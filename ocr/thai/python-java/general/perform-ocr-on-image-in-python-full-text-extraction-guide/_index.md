@@ -63,8 +63,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -76,10 +76,6 @@ tags:
 title: ทำ OCR บนรูปภาพด้วย Python – คู่มือการสกัดข้อความเต็มรูปแบบ
 url: /th/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำ OCR บนรูปภาพด้วย Python – คู่มือการสกัดข้อความเต็มรูปแบบ
 
@@ -277,8 +273,3 @@ A: พิจารณาเพิ่มฟิลเตอร์ทำให้�
 
 **Q: Does the script support batch processing?**  
 A: ใช่. ห่อ `perform_ocr` ไว้ในลูปที่วนผ่านรายการของพาธไฟล์,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

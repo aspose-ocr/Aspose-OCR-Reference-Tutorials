@@ -24,10 +24,6 @@ title: Wyodrębnij tekst z PNG – Kompletny samouczek OCR wsadowego w C#
 url: /pl/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PNG – Kompletny samouczek C# Batch OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z plików PNG**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka tę przeszkodę, gdy po raz pierwszy próbują OCR na folderze zrzutów ekranu. Dobrą wiadomością jest to, że kilka linijek C# i Aspose OCR pozwala konwertować obrazy na tekst, odczytywać pliki PNG, iterować po obrazach i przetwarzać wszystko w trybie wsadowym.
@@ -274,8 +270,3 @@ Masz teraz **kompletny, gotowy do produkcji sposób wyodrębniania tekstu z plik
 Jeśli jesteś ciekawy kolejnych kroków, wypróbuj:
 
 - **Konwertuj obrazy na tekst** dla innych formatów (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

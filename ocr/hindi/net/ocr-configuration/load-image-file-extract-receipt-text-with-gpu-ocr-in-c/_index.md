@@ -25,10 +25,6 @@ title: इमेज फ़ाइल लोड करें और C# में G
 url: /hi/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज फ़ाइल लोड करें और GPU OCR के साथ रसीद का टेक्स्ट निकालें C# में
 
 क्या आपको कभी **load image file** करके रसीद से सटीक टेक्स्ट निकालना पड़ा लेकिन OCR चरण पर अटक गए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—खर्च ट्रैकर, इन्वेंटरी सिस्टम, या यहाँ तक कि सरल रसीद‑स्कैनिंग बॉट्स—में रसीद की इमेज को जल्दी पढ़ने की क्षमता एक गेम‑चेंजर हो सकती है।  
@@ -233,8 +229,3 @@ gpuEngine.Language = OcrLanguage.French;
 अब जब आप बुनियादी बातों में निपुण हो गए हैं, तो आगे की खोज करें:
 
 * **Fine‑tuning OCR accuracy** – `gpuEngine.RecognitionOptions` जैसे `EnableDeskew` या `ContrastEnhancement` के साथ प्रयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

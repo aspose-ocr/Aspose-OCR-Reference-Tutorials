@@ -45,10 +45,6 @@ title: วิธีทำ OCR ใน Java – คู่มือครบวง�
 url: /th/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน Java – คู่มือเต็มสำหรับการดึงข้อความจากรูปภาพ
 
 เคยสงสัย **how to perform OCR** บนรูปภาพที่คุณถ่ายด้วยโทรศัพท์ของคุณหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างแอปสแกนใบเสร็จหรือแค่ต้องการดึงข้อความจาก PDF ที่สแกน, **how to perform OCR** ใน Java เป็นทักษะที่ให้ผลตอบแทนอย่างรวดเร็ว ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่ **extracts text from image** ไฟล์, **converts image to text**, และแม้แต่แสดงวิธี **read text from jpg** ด้วยเพียงไม่กี่บรรทัดของโค้ด.
@@ -239,8 +235,3 @@ for (File img : new File("batchFolder").listFiles()) {
 - [ดึงข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-basics/)
 - [แปลงรูปภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

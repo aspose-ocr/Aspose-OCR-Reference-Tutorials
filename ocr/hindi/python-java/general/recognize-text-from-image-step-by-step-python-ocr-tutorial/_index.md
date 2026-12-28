@@ -23,10 +23,6 @@ title: छवि से टेक्स्ट पहचानें – चर�
 url: /hi/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण Python OCR वॉकथ्रू
 
 क्या आपको कभी **recognize text from image** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? शायद आपके पास कोई स्कैन किया हुआ फ़ॉर्म, रसीद, या स्क्रीनशॉट है और आप केवल एक विशेष बॉक्स के भीतर शब्द चाहते हैं। अच्छी ख़बर यह है कि कुछ ही Python लाइनों के साथ आप OCR के लिए इमेज लोड कर सकते हैं, एक ही क्षेत्र पर फोकस कर सकते हैं, और आवश्यक सटीक टेक्स्ट निकाल सकते हैं—बिना मैन्युअल कॉपी किए।
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - स्केल पर अधिक विश्वसनीयता की आवश्यकता होने पर क्लाउड‑आधारित OCR सेवा (Google Vision, Azure Computer Vision) पर स्विच करना।
 
 इसे आज़माएँ, अपने फ़ॉर्म के अनुसार आयताकार निर्देशांक को समायोजित करें, और देखें कि ऑटोमेशन कैसे काम करता है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

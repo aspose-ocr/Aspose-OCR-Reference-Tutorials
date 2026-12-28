@@ -24,10 +24,6 @@ title: Wie man ein Bild entzerrt und OCR in C# ausführt – Komplettanleitung
 url: /de/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entneigt und OCR in C# ausführt – Komplettanleitung
 
 Wenn Sie sich jemals gefragt haben, **wie man ein Bild entneigt** bevor Sie OCR ausführen, sind Sie hier genau richtig. In diesem Tutorial führen wir Sie durch das Erhöhen des Kontrasts, das Laden eines Bildes für OCR und schließlich das **Extrahieren von Text aus einem Scan** mit Aspose OCR.  
@@ -214,8 +210,3 @@ All dies baut auf den Kernkonzepten auf, die wir behandelt haben: **how to deske
 Wir haben gerade einen vollständigen, produktionsreifen Weg gezeigt, **how to deskew image** und OCR in C# auszuführen. Durch das Ketten eines Deskew‑Filters, eines Denoise‑Schritts, einer Kontrastverstärkung und eines Binärisierers erhalten Sie eine saubere Eingabe, die Aspose OCR zuverlässig **extract text from scan** lässt.  
 
 Probieren Sie den Code aus, passen Sie die Filterparameter an Ihre eigenen Dokumente an, und Sie werden sehen, wie schnell sich die Erkennungsgenauigkeit verbessert. Fragen? Hinterlassen Sie einen Kommentar, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

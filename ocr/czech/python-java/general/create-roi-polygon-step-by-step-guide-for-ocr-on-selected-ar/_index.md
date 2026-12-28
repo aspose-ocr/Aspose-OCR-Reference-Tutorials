@@ -23,10 +23,6 @@ title: Vytvořit ROI polygon – krok‑po‑kroku průvodce pro OCR ve vybrané
 url: /cs/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření ROI polygonu – kompletní tutoriál pro OCR ve vybrané oblasti
 
 Už jste někdy potřebovali **vytvořit ROI polygon**, abyste mohli spustit OCR jen na té části obrázku, která je podstatná? Možná skenujete účtenky a zajímají vás jen součty, nebo máte formulář, kde stačí přečíst pouze pole s podpisem. V takových případech **ocr on selected area** šetří čas a zvyšuje přesnost.  
@@ -216,8 +212,3 @@ Právě jsme **vytvořili ROI polygon** objekty, zaregistrovali je v OCR enginu 
 Vyzkoušejte to na vlastních obrázcích – upravit souřadnice, přidat další polygony nebo napojit výstup do databáze. Možnosti jsou neomezené, jakmile ovládnete OCR založené na regionech.  
 
 Máte otázky nebo chcete sdílet zajímavý případ užití? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

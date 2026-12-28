@@ -49,10 +49,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Εικόνα –
 url: /el/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **create searchable PDF** από ένα σαρωμένο τιμολόγιο χωρίς να ξοδεύετε ώρες σε ένα εργαλείο GUI; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να μετατρέψουν μια εικόνα σε PDF που να μοιάζει με το πρωτότυπο και να επιτρέπει στους χρήστες να αντιγράψουν ή να αναζητήσουν το κείμενο.
@@ -239,8 +235,3 @@ namespace SearchablePdfDemo
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελίδας Αποτελέσματος OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Πώς να κάνετε OCR Εικόνας – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

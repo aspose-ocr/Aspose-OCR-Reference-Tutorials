@@ -25,10 +25,6 @@ title: Hogyan aszinkron OCR-t C#-ban – Teljes lépésről lépésre útmutató
 url: /hu/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan végezzünk aszinkron OCR-t C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál **hogyan végezzünk aszinkron OCR-t C#‑ban** anélkül, hogy blokkolnád a UI szálat? Nem vagy egyedül. Amikor szkennelt dokumentumokból kell szöveget kinyerni, miközben a felhasználói felület reagálók marad, az aszinkron OCR a titkos összetevő. Ebben a tutorialban végigvezetünk a pontos lépéseken, hogyan hajtsunk végre aszinkron OCR-t az Aspose OCR‑al, megmagyarázzuk, miért fontos minden részlet, és egy azonnal futtatható mintát adunk, amelyet bármely .NET projektbe beilleszthetsz.
@@ -184,8 +180,3 @@ Mi a következő lépés? Próbálj meg egy köteg PDF‑et feldolgozni, kísér
 Van kérdésed az **Aspose OCR async**‑ról, vagy segítségre van szükséged a kódod testreszabásához? Írj egy megjegyzést alább, és jó kódolást kívánunk! 
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

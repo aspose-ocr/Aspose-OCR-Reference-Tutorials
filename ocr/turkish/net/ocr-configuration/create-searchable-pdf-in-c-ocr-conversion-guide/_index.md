@@ -25,10 +25,6 @@ title: C#'te aranabilir PDF oluşturma – OCR dönüşüm rehberi
 url: /tr/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta aranabilir PDF oluşturma – Tam OCR Dönüştürme Rehberi
 
 Tarama belgesinden **create searchable pdf** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok geliştirici, gerçek metin yerine resim gibi görünen PDF'ler veya görüntüler yığınıyla aynı duvara çarpar.
@@ -204,8 +200,3 @@ Aspose OCR ile **create searchable pdf** nasıl yapılacağını öğrendiğiniz
 
 - `Aspose.Pdf` kullanarak oluşturulan PDF'den programlı olarak metin **Extracting text programmatically** – aranabilir indeksler oluşturmak için mükemmel.  
 - **Batch conversion pipelines** bir klasörü izleyerek **Batch conversion pipelines** –  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

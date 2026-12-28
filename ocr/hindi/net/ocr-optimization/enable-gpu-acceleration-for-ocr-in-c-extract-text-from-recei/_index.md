@@ -24,10 +24,6 @@ title: C# में OCR के लिए GPU त्वरण सक्षम क
 url: /hi/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR के लिए GPU एक्सेलेरेशन सक्षम करें – रसीदों से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है कि रसीद की छवि पर OCR चलाते समय **GPU एक्सेलेरेशन** कैसे **सक्षम** किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनका CPU‑बाउंड OCR पाइपलाइन धीमी हो जाता है, विशेषकर हाई‑रिज़ॉल्यूशन स्कैन के साथ।
@@ -210,8 +206,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 इसे अपनी रसीदों के साथ आज़माएँ, भाषा सेटिंग्स को समायोजित करें, और प्रदर्शन में उछाल देखें। यदि आपको कोई समस्या आती है, तो टिप्पणी छोड़ने में संकोच न करें—हैप्पी कोडिंग!
 
 ![GPU एक्सेलेरेशन आरेख](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

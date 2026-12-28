@@ -53,10 +53,6 @@ title: إجراء التعرف الضوئي على الحروف في ملفات 
 url: /ar/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على ملفات PDF باستخدام Python – دليل شامل
 
 هل احتجت يومًا إلى **perform OCR on PDF** لكن لم تكن متأكدًا من أين تبدأ؟ ربما لديك جبل من العقود الممسوحة ضوئيًا، أو دليل واحد ضخم يرفض التعاون مع أداة استخراج النصوص المعتادة لديك. باختصار، تريد **load PDF for OCR**، استخراج النص، والحصول على معاينة سريعة—كل ذلك دون استهلاك ذاكرة جهازك.
@@ -289,8 +285,3 @@ A: بالطبع. استبدل استدعاءات `aocr` بـ `pytesseract.image_
 - [كيفية OCR ملفات PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

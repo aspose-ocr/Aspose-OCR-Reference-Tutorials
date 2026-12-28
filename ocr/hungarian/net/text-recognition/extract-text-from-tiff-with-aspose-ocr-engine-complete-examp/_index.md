@@ -24,10 +24,6 @@ title: Szöveg kinyerése TIFF-fájlból az Aspose OCR motorral – Teljes péld
 url: /hu/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése TIFF‑ből – Teljes OCR motor példa C#‑ban
 
 Valaha is szükséged volt **szöveg kinyerésére TIFF** képekből, de nem tudtad, melyik könyvtár tudja kezelni a többoldalas fájlokat anélkül, hogy körülményes megoldásokat kellene alkalmazni? Nem vagy egyedül. Sok régi rendszerben a dokumentumok többoldalas TIFF‑szkenként érkeznek, és a nyers szöveg kinyerése elengedhetetlen a keresés, a megfelelőség vagy az adatbevitel automatizálása szempontjából.
@@ -256,8 +252,3 @@ Ha érdekelnek más képformátumok, ugyanaz a minta működik PDF‑ekkel (csak
 ## Összegzés
 
 Áttekintettünk egy **teljes OCR motor példát**, amely lehetővé teszi a **szöveg kinyerését TIFF** fájlokból az Aspose OCR segítségével, tiszta JSON‑t és opcionális XML‑t generálva bármely downstream munkafolyamat számára. A kód önálló, a magyarázatok pedig lefedik az egyes lépések „miértjeit”.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

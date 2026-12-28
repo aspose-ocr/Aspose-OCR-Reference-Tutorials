@@ -23,10 +23,6 @@ title: इमेज पर OCR करें – Aspose OCR के साथ स�
 url: /hi/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें – Aspose OCR के साथ सटीकता बढ़ाएँ
 
 क्या आपको कभी **इमेज पर OCR करना** पड़ा लेकिन आउटपुट गड़बड़ आया? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, शोरयुक्त, तिरछा स्कैन सबसे अच्छे OCR इंजन को भी भ्रमित कर सकता है, जिससे आपको ऐसा टेक्स्ट मिलता है जैसे कीबोर्ड पर बिल्ली ने टाइप किया हो।
@@ -238,8 +234,3 @@ class Program
 फ़िल्टर स्ट्रेंथ्स के साथ प्रयोग करें, अलग‑अलग इमेज फ़ॉर्मेट आज़माएँ, या इस कोड को बड़े डॉक्यूमेंट‑प्रोसेसिंग सर्विस में इंटीग्रेट करें। OCR पाइपलाइन मजबूत हो जाने पर संभावनाएँ असीम हैं।
 
 कोई सवाल या कूल यूज़‑केस है? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

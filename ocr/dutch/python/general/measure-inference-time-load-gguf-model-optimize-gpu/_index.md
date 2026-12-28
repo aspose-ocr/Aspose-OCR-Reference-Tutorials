@@ -23,10 +23,6 @@ title: Meet inferentietijd – Laad GGUF‑model & optimaliseer GPU
 url: /nl/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meet inferentietijd – Laad GGUF‑model & optimaliseer GPU
 
 Heb je ooit **inferentietijd willen meten** voor een groot taalmodel, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst een GGUF‑bestand van Hugging Face halen en proberen uit te voeren op een gemengde CPU/GPU‑setup.
@@ -219,8 +215,3 @@ Wat je hierna kunt doen:
 - Het model combineren met een echte OCR‑pipeline in plaats van de dummy‑tekst die we hier hebben gebruikt.
 
 Veel programmeerplezier, en moge je latency‑cijfers altijd laag blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

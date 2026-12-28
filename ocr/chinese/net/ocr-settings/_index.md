@@ -14,10 +14,6 @@ url: /zh/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # 从图像中提取文本 – Aspose.OCR OCR 设置  
 
 ## 介绍  
@@ -142,9 +138,3 @@ A: 该库能够轻松处理高达 **500 MB** 的图像；对于更大的文件
 - [从图像中提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/net/ocr-optimization/)
 - [设置线程数以提升 .NET 中的 OCR 准确率](/ocr/net/ocr-settings/set-threads-count/)
 - [使用 Aspose OCR 识别多语言文本图像](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

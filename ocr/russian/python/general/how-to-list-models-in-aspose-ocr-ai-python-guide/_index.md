@@ -24,10 +24,6 @@ title: Как вывести список моделей в Aspose OCR AI – р
 url: /ru/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вывести список моделей в Aspose OCR AI – Руководство для Python
 
 Когда‑то задавались вопросом **как вывести список моделей**, уже установленных на вашем компьютере, при работе с Aspose OCR AI? Вы не одиноки. Во многих проектах нужно проверить папку с моделями, убедиться, какие модели присутствуют, или даже отладить проблему с отсутствующей моделью — и всё это без выхода из Python REPL.
@@ -246,8 +242,3 @@ A: Вызовите `list_remote()`, чтобы проверить, предла
 ![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
 
 *Image alt text:* **how to list models screenshot** (fulfills primary keyword requirement).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

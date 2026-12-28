@@ -24,10 +24,6 @@ title: สร้าง PDF ที่ค้นหาได้จากภาพ�
 url: /th/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้จากภาพภาษาอาหรับ – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง PDF ที่สามารถค้นหาได้** จากใบแจ้งหนี้ภาษาอาหรับที่สแกนแล้วแต่ไม่แน่ใจว่าจะรักษารูปแบบเดิมไว้ได้อย่างไรในขณะที่ทำให้ข้อความสามารถเลือกได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติเอกสาร ความท้าทายไม่ได้อยู่แค่การแปลงภาพเป็น PDF เท่านั้น แต่ยังต้องคงรูปแบบการแสดงผลและเพิ่มชั้นข้อความที่ซ่อนอยู่ซึ่งเครื่องมือค้นหาสามารถทำดัชนีได้
@@ -256,8 +252,3 @@ class Program
 - **การเชื่อมต่อกับ Azure Blob Storage** – เก็บ PDF ที่สร้างขึ้นโดยตรงในคลาวด์เพื่อใช้ในกระบวนการต่อไป
 
 แต่ละหัวข้อเหล่านี้โดยธรรมชาติจะเกี่ยวข้องกับคีย์เวิร์ดรอง **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

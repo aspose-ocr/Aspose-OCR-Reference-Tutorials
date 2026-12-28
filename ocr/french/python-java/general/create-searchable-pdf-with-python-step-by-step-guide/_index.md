@@ -51,10 +51,6 @@ title: Créer un PDF consultable avec Python – Guide étape par étape
 url: /fr/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable avec Python – Guide pas à pas
 
 Vous êtes‑vous déjà demandé comment **créer un PDF interrogeable** à partir d’une page numérisée sans jongler avec des dizaines d’outils ? Vous n’êtes pas seul. Dans de nombreux flux de travail de bureau, un TIFF ou JPEG numérisé atterrit sur un lecteur partagé, et la personne suivante doit copier‑coller le texte manuellement — fastidieux, source d’erreurs et perte de temps.  
@@ -234,8 +230,3 @@ Vous avez d’autres questions sur **how to run OCR** dans d’autres langages o
 - [Comment faire de l’OCR d’un PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convertir des images en PDF C# – Enregistrer le résultat OCR multi‑pages](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Comment faire de l’OCR de texte d’image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: How to OCR invoice image in Python and improve OCR accuracy
 url: /python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR invoice image in Python and improve OCR accuracy
 
 If you need to **ocr invoice image** in a Python project, this guide shows you a complete, ready‑to‑run solution. By attaching a lightweight AI post‑processor you’ll **improve OCR accuracy** without paying for cloud services, thanks to **free AI resources**.  
@@ -232,17 +228,10 @@ Happy coding, and enjoy the boost in invoice‑processing reliability!
 
 ![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="Diagram showing OCR invoice image processing pipeline with AI post‑processor"}
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to recognize text from image python with Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: How to Extract Text from an Image with an OCR Engine in](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

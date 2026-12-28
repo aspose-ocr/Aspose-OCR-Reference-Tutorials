@@ -26,10 +26,6 @@ title: Создание поискового PDF из арабского изо�
 url: /ru/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из арабского изображения – Полное руководство
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из отсканированного арабского счета, но вы не знали, как сохранить оригинальный вид и при этом сделать текст выделяемым? Вы не одиноки. Во многих проектах автоматизации документов проблема заключается не только в преобразовании изображения в PDF, но и в сохранении визуального макета и добавлении скрытого текстового слоя, который могут индексировать поисковые системы.
@@ -258,8 +254,3 @@ class Program
 - **Интеграцию с Azure Blob Storage** – сохранять сгенерированные PDF‑файлы напрямую в облаке для последующих рабочих процессов.
 
 Каждая из этих тем естественно включает вторичные ключевые слова **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

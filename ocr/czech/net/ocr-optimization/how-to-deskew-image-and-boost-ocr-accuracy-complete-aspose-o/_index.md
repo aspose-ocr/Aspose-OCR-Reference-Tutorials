@@ -73,10 +73,6 @@ title: Jak vyrovnat zkosení obrazu a zvýšit přesnost OCR – Kompletní prů
 url: /cs/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narovnat obrázek a zvýšit přesnost OCR – Kompletní průvodce Aspose OCR
 
 Jak narovnat obrázek je často první překážkou, když potřebujete spolehlivé výsledky OCR. V tomto průvodci vás provedeme, jak předzpracovat obrázek pro OCR pomocí knihovny Aspose.OCR, od načtení obrázku až po rozpoznání textu a nakonec jak zlepšit přesnost OCR pomocí chytrého filtračního řetězce.
@@ -300,8 +296,3 @@ Vyzkoušejte to, experimentujte s dalšími filtry a sledujte, jak vaše OCR vý
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Python'da OCR Nasıl Yapılır – Tam Adım Adım Öğretici
 url: /tr/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Nasıl Yapılır – Tam Adım‑Adım Öğretici  
 
 Telefonunuzla yeni çektiğiniz bir resimde **OCR nasıl yapılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler her yerde, karmaşık yerel kütüphanelerle uğraşmadan görüntü dosyalarından metin tanımanın güvenilir bir yoluna ihtiyaç duyuyor.  
@@ -175,8 +171,3 @@ Bu adımlar, **convert image to text** temel fikrini genişleterek OCR iş akı�
 ### TL;DR  
 
 Python’da **OCR nasıl yapılır** konusundaki her şeyi kapsadık: deneme lisansını etkinleştirin, bir motor oluşturun, PNG’yi yükleyin, tanıma işlemini çalıştırın ve sonucu yazdırın. Birkaç satır kodla **recognize text from image**, **extract text from PNG** ve **convert image to text** işlemlerini gerçekleştirebilir, ardından istediğiniz uygulamaya yönlendirebilirsiniz. DPI veya dil ayarlarını değiştirin, motorun ağır işini size bıraksın. İyi kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

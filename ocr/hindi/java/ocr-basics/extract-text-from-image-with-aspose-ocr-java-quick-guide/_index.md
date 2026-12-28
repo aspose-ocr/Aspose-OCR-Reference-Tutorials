@@ -70,10 +70,6 @@ title: Aspose OCR का उपयोग करके जावा में छ
 url: /hi/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ जावा में इमेज को स्ट्रिंग में कैसे बदलें
 
 यदि आपको **convert image to string** जल्दी और विश्वसनीय तरीके से करना है, तो जावा के लिए Aspose OCR सबसे सटीक, आउट‑ऑफ़‑द‑बॉक्स समाधान में से एक है। चाहे आपके पास स्कैन किया हुआ रसीद हो, लेबल की PNG स्क्रीनशॉट हो, या कई‑पृष्ठीय PDF हो जिसे आप खोज योग्य टेक्स्ट में बदलना चाहते हों, यह ट्यूटोरियल आपको हर चरण से ले जाता है—लाइब्रेरी को प्रोजेक्ट में जोड़ने से लेकर, इमेज लोड करने, कैरेक्टर पहचानने, और अंत में प्राप्त स्ट्रिंग को आपके एप्लिकेशन में उपयोग करने तक।
@@ -272,10 +268,3 @@ A: नहीं। Aspose OCR एक शुद्ध जावा लाइब�
 - [Aspose OCR जावा इमेज को HTML में बदलने का पूर्ण चरण-दर-चरण गाइड](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [जावा में बैच इमेज OCR - PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Aspose OCR जावा ट्यूटोरियल के साथ इमेज की भाषा पहचानें](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

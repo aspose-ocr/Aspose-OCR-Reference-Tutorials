@@ -48,10 +48,6 @@ title: reconocer texto de una imagen con Aspose OCR – Guía completa de Python
 url: /es/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto de imagen con Aspose OCR – Guía completa de Python
 
 ¿Alguna vez necesitaste **reconocer texto de imagen** pero no estabas seguro de qué biblioteca te ofrecería tanto velocidad como precisión? No estás solo. En el mundo de la automatización de documentos, poder **realizar OCR en imágenes** es un requisito diario—ya sea que estés digitalizando recibos, escaneando pasaportes o extrayendo datos de señales multilingües.
@@ -257,7 +253,6 @@ Las posibilidades son tan amplias como los documentos que necesites digitalizar.
 
 ![ejemplo de reconocimiento de texto de imagen](/images/ocr_example.png "reconocer texto de imagen – salida de Aspose OCR")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -265,8 +260,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Cómo establecer el valor de umbral en el reconocimiento OCR de imágenes](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

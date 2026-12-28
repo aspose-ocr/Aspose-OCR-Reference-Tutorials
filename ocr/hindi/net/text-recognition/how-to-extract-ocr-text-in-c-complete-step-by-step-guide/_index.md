@@ -23,10 +23,6 @@ title: C# में OCR टेक्स्ट कैसे निकालें
 url: /hi/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR टेक्स्ट कैसे निकालें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **how to extract OCR** को स्कैन किए गए फ़ॉर्म से बिना घंटों कस्टम पार्सर लिखे निकालना? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे इनवॉइस प्रोसेसिंग, पासपोर्ट स्कैनिंग, या पुराने अभिलेखों को डिजिटल बनाना—आपको इमेज फ़ाइल से टेक्स्ट निकालने का एक भरोसेमंद तरीका चाहिए। अच्छी खबर? Aspose.OCR के साथ आप इसे सिर्फ कुछ ही C# लाइनों में कर सकते हैं।
@@ -252,8 +248,3 @@ Aspose.OCR इमेज पर काम करता है, लेकिन �
 यदि आपको यह गाइड उपयोगी लगा, तो इसे टीम के साथ शेयर करें, रेपो को स्टार दें, या अपने OCR सफलता की कहानियों के साथ कमेंट डालें। Happy coding! 
 
 ![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

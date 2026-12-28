@@ -24,10 +24,6 @@ title: Cách thực hiện OCR ảnh với Aspose OCR – Hướng dẫn C# tăn
 url: /vi/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hình ảnh với Aspose OCR – Hướng dẫn C# tăng tốc GPU
 
 Bạn đã bao giờ tự hỏi **cách OCR hình ảnh** khi tệp là một bản quét khổng lồ, 300 DPI và bạn cần kết quả trong vài giây chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đấu tranh với các engine OCR chỉ dùng CPU, đặc biệt là với ảnh độ phân giải cao. Tin tốt là gì? Aspose OCR cho phép bạn tận dụng GPU, giảm thời gian xử lý đáng kể trong khi vẫn duy trì độ chính xác cao.
@@ -187,8 +183,3 @@ Hãy thử chạy mã trên một vài tệp khác nhau—ví dụ biên lai m�
 Tiếp theo, bạn có thể khám phá **xử lý hàng loạt** (lặp qua một thư mục các bản quét) hoặc tích hợp kết quả OCR vào **chỉ mục tìm kiếm** để truy xuất tài liệu nhanh chóng. Cả hai chủ đề đều mở rộng tự nhiên từ những khái niệm ở đây và là các dự án tiếp theo hoàn hảo.
 
 Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn nhanh và hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

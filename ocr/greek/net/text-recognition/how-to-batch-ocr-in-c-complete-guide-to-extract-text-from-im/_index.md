@@ -23,10 +23,6 @@ title: Πώς να κάνετε ομαδική OCR σε C# – Πλήρης οδ
 url: /el/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε C# – Πλήρης Οδηγός για Εξαγωγή Κειμένου από Εικόνες
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** σε μια δέκαδα σαρωμένων αποδείξεων χωρίς να γράψετε ξεχωριστό πρόγραμμα για κάθε αρχείο; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα η ανάγκη για **εξαγωγή κειμένου από εικόνες** γρήγορα και αξιόπιστα αποτελεί καθημερινό πρόβλημα.  
@@ -191,8 +187,3 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 Μάθατε **πώς να κάνετε batch OCR** σε C# χρησιμοποιώντας το `OcrEngine` της Aspose. Δημιουργώντας το engine μία φορά, προετοιμάζοντας μια λίστα αρχείων εικόνας και καλώντας το `RecognizeBatch` με μια απλή callback προεπισκόπηση, μπορείτε αποδοτικά να **εξάγετε κείμενο από εικόνες** σε κλίμακα. Ρυθμίστε τις παραμέτρους του engine για μεγαλύτερη ακρίβεια, προσθέστε διαχείριση σφαλμάτων, και έχετε μια παραγωγική γραμμή **batch εξαγωγής κειμένου**.
 
 Καλή προγραμματιστική, και εύχομαι οι OCR εκτελέσεις σας να είναι γρήγορες και χωρίς σφάλματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

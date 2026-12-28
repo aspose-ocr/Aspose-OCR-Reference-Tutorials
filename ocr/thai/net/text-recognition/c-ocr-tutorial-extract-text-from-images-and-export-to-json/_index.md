@@ -22,10 +22,6 @@ title: บทเรียน OCR ด้วย C# – ดึงข้อควา
 url: /th/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – ดึงข้อความจากรูปภาพและส่งออกเป็น JSON
 
 เคยสงสัยไหมว่าจะแยกข้อความจากใบแจ้งหนี้ที่สแกนได้อย่างไรโดยไม่ต้องใช้เวลาหลายชั่วโมงในการเขียนตัวแยกข้อมูลแบบกำหนดเอง? คุณไม่ได้เป็นคนเดียว ใน **c# OCR tutorial** นี้เราจะสาธิตวิธีโหลดรูปภาพสำหรับ OCR, เรียกใช้เอนจินการจดจำ, และจากนั้น **write JSON to file** เพื่อให้คุณสามารถส่งข้อมูลไปยังระบบ downstream ได้
@@ -212,8 +208,3 @@ class JsonExportDemo
 ใน **c# OCR tutorial** นี้เราได้อธิบายขั้นตอนทั้งหมดที่จำเป็นเพื่อ **load image for OCR**, **how to extract text**, แปลงผลลัพธ์เป็น payload **OCR image to JSON**, และสุดท้าย **write JSON to file** ตัวอย่างโค้ดเต็มพร้อมใช้งานสามารถนำไปใส่ในโปรเจกต์ .NET ใดก็ได้, และคำอธิบายให้บริบทที่คุณต้องการเพื่อปรับใช้ในสถานการณ์จริง
 
 ลองใช้กับชุดใบเสร็จหรือใบแจ้งหนี้ของคุณเอง—ปรับการประมวลผลภาพ, ทดลองภาษาอื่น ๆ, แล้วดูผลลัพธ์ JSON เติบโต หากเจออุปสรรคใด ๆ, กลับไปดูตารางข้อผิดพลาดหรือแสดงความคิดเห็นด้านล่าง ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

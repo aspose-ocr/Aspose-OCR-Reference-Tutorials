@@ -24,10 +24,6 @@ title: Riconoscere il testo da un'immagine con Aspose OCR – Tutorial Java
 url: /it/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere testo da immagine con Aspose OCR – Tutorial Java
 
 Ti è mai capitato di dover **riconoscere testo da immagine** senza sapere quale libreria scegliere? Non sei solo. In molti progetti reali—ad esempio la scansione di fatture, la digitalizzazione di appunti scritti a mano o l'estrazione di didascalie da screenshot—ottenere risultati OCR accurati è fondamentale.  
@@ -193,8 +189,3 @@ Ora sai come **riconoscere testo da immagine** usando Aspose OCR per Java, com
 Pronto per il passo successivo? Prova a elaborare un PDF multi‑pagina, sperimenta con un dizionario personalizzato per terminologia specifica del settore, o incatena l'output a un'API di traduzione. Le possibilità sono infinite, e il modello di base—licenza → motore → lingua → correttore ortografico → input → riconoscimento → output—rimane lo stesso.
 
 Happy coding, and may your OCR results always be spot‑on!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

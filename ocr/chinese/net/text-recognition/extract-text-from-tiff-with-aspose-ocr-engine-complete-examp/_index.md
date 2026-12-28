@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 引擎从 TIFF 提取文本 – 完整示例
 url: /zh/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 TIFF 中提取文本 – 完整的 OCR 引擎示例（C#）
 
 是否曾经需要**从 TIFF 图像中提取文本**，但不确定哪个库能够在没有繁琐变通方案的情况下处理多页文件？你并非唯一有此需求的人。在许多遗留系统中，文档以多页 TIFF 扫描件的形式出现，而提取原始文本是搜索、合规或数据录入自动化的必备功能。
@@ -253,8 +249,3 @@ namespace TiffOcrDemo
 ## 结论
 
 我们已经完整演示了一个**OCR 引擎示例**，使用 Aspose OCR **从 TIFF 文件中提取文本**，并输出整洁的 JSON 与可选的 XML，供任何下游工作流使用。代码自包含，解释覆盖了每一步背后的“为什么”。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

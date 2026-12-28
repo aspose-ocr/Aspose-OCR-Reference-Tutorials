@@ -29,10 +29,6 @@ title: OCR-teckenuppsättning – Hämta och använd OCR-motor i Python
 url: /sv/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-teckenuppsättning – Hämta och Använd OCR-motor i Python
 
 Vill du veta **ocr character set** som ditt bibliotek stöder? I den här handledningen visar vi hur du **use OCR engine** för att fråga efter stödda tecken för olika skript, och varför det är viktigt för verkliga projekt.
@@ -227,7 +223,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -235,8 +230,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

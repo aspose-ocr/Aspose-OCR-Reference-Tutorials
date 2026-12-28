@@ -24,10 +24,6 @@ title: OCR için Görüntüyü Düzeltme – Tam C# Kılavuzu
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntüyü Düzeltme – Tam C# Rehberi
 
 Bir OCR motoruna göndermeden önce **görüntüyü nasıl düzeltir** (deskew) merak ettiniz mi? Yalnız değilsiniz—çoğu geliştirici, taranmış bir fotoğraf hafifçe eğik, gürültülü veya okunması zor olduğunda aynı sorunla karşılaşıyor. İyi haber? Aspose OCR ile birkaç C# satırıyla görüntüyü düzeltip temizleyebilir ve ardından metni çıkarabilirsiniz.
@@ -245,8 +241,3 @@ Bir sonraki meydan okumaya hazır mısınız? **Dil algılama** adımı ekleyin 
 Kodlamanın tadını çıkarın, ve görüntüleriniz her zaman mükemmel düz olsun!
 
 ![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

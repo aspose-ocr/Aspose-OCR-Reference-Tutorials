@@ -29,10 +29,6 @@ title: Aspose OCR Java 예제 – GPU를 사용한 이미지에서 텍스트 추
 url: /ko/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 예제 – GPU를 사용한 이미지에서 텍스트 추출
 
 CPU를 멈출 정도로 과부하를 주지 않고 **Java에서 이미지에서 텍스트 추출**을 할 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 영수증 스캔, 신분증 확인, 대량 문서 보관 등 많은 실제 시나리오에서 병목 현상은 OCR 엔진 자체입니다.  
@@ -224,8 +220,3 @@ Total          $5.85
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

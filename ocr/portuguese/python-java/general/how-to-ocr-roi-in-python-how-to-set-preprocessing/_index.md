@@ -22,10 +22,6 @@ title: Como fazer OCR de ROI em Python – Como definir o pré-processamento
 url: /pt/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR de ROI em Python – Como definir pré-processamento
 
 Já se perguntou **como fazer OCR de ROI** em uma imagem de nota fiscal ruidosa sem carregar a página inteira na memória? Você não está sozinho. Em muitos projetos do mundo real, precisamos apenas de alguns campos — nome do cliente, endereço, totais — então escanear o documento inteiro é excessivo.  
@@ -210,8 +206,3 @@ Agora você tem um exemplo completo e executável que mostra **como fazer OCR de
 Pronto para o próximo passo? Tente ajustar as coordenadas das ROIs para um tipo de documento diferente, ou experimente flags adicionais de pré‑processamento como `sharpen` ou `noise_reduction`. A flexibilidade do Aspose OCR permite que você ajuste o pipeline para praticamente qualquer qualidade de imagem.
 
 Se encontrar algum problema, verifique a saída do console para regiões vazias e revise as configurações de pré‑processamento. Boa codificação, e que seu OCR seja sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: كيفية معالجة الصور مسبقًا للتعرف الضوئي
 url: /ar/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية معالجة الصور قبل OCR – دليل بايثون كامل
 
 هل تساءلت يومًا **كيف تُعالج الصور قبل OCR** لتظهر النصوص واضحة كالكريستال؟ لست وحدك. المستندات الممسوحة ضوئيًا—وخاصة الصفحات الألمانية المزعجة—يمكن أن تكون كابوسًا لأي محرك OCR. الخبر السار؟ بعض خطوات المعالجة الذكية يمكن أن تحول مسحًا ضبابيًا ومبقعًا إلى صورة نظيفة قابلة للقراءة آليًا.
@@ -227,8 +223,3 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

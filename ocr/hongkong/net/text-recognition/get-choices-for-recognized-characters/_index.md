@@ -47,10 +47,6 @@ url: /zh-hant/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 後處理 – 取得字元選項
 
 ## 介紹
@@ -212,15 +208,8 @@ A：官方 Aspose 文件與 GitHub 倉庫中提供更多範例，以及完整的
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/net/text-recognition/get-recognition-result/)
 - [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/net/ocr-optimization/)
 - [指定允許字元 OCR – 使用 Aspose.OCR for .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

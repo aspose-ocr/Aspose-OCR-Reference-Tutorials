@@ -21,10 +21,6 @@ title: Cara Memproses OCR Gambar Secara Batch – Panduan Cepat untuk Mengekstra
 url: /id/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR Gambar – Panduan Cepat untuk Mengekstrak Teks dari File JPEG
 
 Pernah bertanya-tanya **bagaimana cara batch OCR gambar** tanpa menulis skrip terpisah untuk setiap file? Anda tidak sendirian. Dalam banyak proyek—pemindaian faktur, digitalisasi arsip, atau moderasi konten—kita perlu mengambil teks dari puluhan atau ratusan file JPEG sekaligus. Kabar baiknya, Anda dapat melakukannya dengan hanya beberapa baris Python, dan Anda akan memiliki mesin yang dapat dipakai ulang yang dapat dimasukkan ke dalam pipeline apa pun.
@@ -209,8 +205,3 @@ Anda kini tahu **bagaimana cara batch OCR gambar** dan secara andal **mengekstra
 Siap untuk langkah berikutnya? Coba ganti pustaka `ocr` dengan Tesseract, bereksperimen dengan pra‑pemrosesan gambar (thresholding, resizing), atau alirkan teks yang diekstrak ke model pemrosesan bahasa alami untuk kategorisasi otomatis. Langit adalah batasnya, dan Anda kini memiliki fondasi yang kuat untuk dibangun.
 
 Selamat coding, semoga batch OCR Anda selalu bebas error!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

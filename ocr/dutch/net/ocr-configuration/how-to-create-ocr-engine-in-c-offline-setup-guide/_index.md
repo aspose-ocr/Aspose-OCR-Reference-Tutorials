@@ -22,10 +22,6 @@ title: Hoe een OCR‑engine maken in C# – Offline installatiegids
 url: /nl/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-engine te maken in C# – Offline Installatiegids
 
 Heb je je ooit afgevraagd **hoe OCR te maken** die nooit verbinding maakt met het internet? Misschien bouw je een beveiligde desktopapplicatie, of je houdt gewoon niet van onstabiele netwerkverzoeken. Hoe dan ook, je wilt een OCR-engine die volledig op de clientmachine draait.  
@@ -221,8 +217,3 @@ We hebben alles behandeld wat je moet weten over **hoe OCR te maken** in een C#�
 Klaar voor de volgende uitdaging? Probeer het Engelse model te vervangen door een andere taal, of experimenteer met verschillende beeld‑preprocessing‑stappen (grijstintenconversie, deskewing) om de nauwkeurigheid te verhogen. Hetzelfde patroon geldt — wijs de engine gewoon naar een andere resource‑map.
 
 Als je ergens vastloopt, bekijk dan opnieuw de bovenstaande randgevallen‑tabel of laat een reactie achter; happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

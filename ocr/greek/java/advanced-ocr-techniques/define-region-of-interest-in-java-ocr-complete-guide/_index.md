@@ -51,10 +51,6 @@ title: Πώς να προσθέσετε την εξάρτηση Java OCR Maven �
 url: /el/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε την εξάρτηση Java OCR Maven και να ορίσετε ROI
 
 Αν χρειάζεστε **να αναγνωρίσετε κείμενο σε Java** αλλά θέλετε να περιορίσετε τη σάρωση σε ένα συγκεκριμένο τμήμα μιας εικόνας, το πρώτο βήμα είναι να προσθέσετε την **java ocr maven dependency** για το Aspose OCR. Αυτό το tutorial σας καθοδηγεί στην προσθήκη του Maven artifact, στη διαμόρφωση μιας περιοχής ενδιαφέροντος (ROI) και στην εξαγωγή του επιθυμητού κειμένου — ιδανικό για επεξεργασία αποδείξεων, τιμολογίων ή οποιουδήποτε εγγράφου όπου το σχετικό κείμενο βρίσκεται σε προβλέψιμη θέση.
@@ -195,11 +191,6 @@ A: Δεν υπάρχει σκληρό όριο· η μηχανή επιστρέ�
 **Tested With:** Aspose.OCR 24.10 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
 ```
 ROI text: TOTAL $12.34
 ```
@@ -209,11 +200,3 @@ ROI text: TOTAL $12.34
 - [Εξαγωγή κειμένου από εικόνα με Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Παράδειγμα Aspose Ocr Java: Εξαγωγή κειμένου από περιοχή](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [Φόρτωση εικόνας για Ocr: Εξαγωγή κειμένου από περιοχή Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

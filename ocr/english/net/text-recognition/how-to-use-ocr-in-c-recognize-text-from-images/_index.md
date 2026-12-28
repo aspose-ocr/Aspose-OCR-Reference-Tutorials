@@ -22,10 +22,6 @@ title: How to Use OCR in C# – Recognize Text from Images
 url: /net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR in C# – Recognize Text from Images
 
 Ever wondered **how to use OCR** to turn a screenshot into editable text? You're not alone. Many developers hit a wall when they need to *recognize text from image* files but lack a clear, ready‑to‑run example.  
@@ -236,8 +232,3 @@ Ready for the next challenge? Try adding region‑of‑interest cropping, integr
 ---
 
 ![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

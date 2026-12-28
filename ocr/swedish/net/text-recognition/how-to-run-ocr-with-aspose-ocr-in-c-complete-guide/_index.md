@@ -24,10 +24,6 @@ title: så här kör du OCR med Aspose OCR i C# – Komplett guide
 url: /sv/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man kör OCR med Aspose OCR i C# – Komplett guide
 
 Om du undrar **hur man kör OCR** på en kvittobild med C#, har du kommit till rätt ställe. I den här handledningen går vi igenom **extrahera text från bild** och sedan **konvertera bild till JSON** eller **konvertera bild till XML** med Aspose OCR—allt i ett enda, fristående program.
@@ -253,8 +249,3 @@ Nu när du kan **extrahera text** och få strukturerad data, fundera på dessa u
 - Kombinera Aspose OCR med en maskininlärningsmodell för att automatiskt kategorisera utgiftstyper.
 
 Känn dig fri att experimentera—byt ut `receipt.png` mot fakturor, visitkort eller handskrivna anteckningar. Samma mönster fungerar över
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

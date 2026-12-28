@@ -25,10 +25,6 @@ title: Cách thực hiện OCR trong C# – Hướng dẫn trích xuất văn b�
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trong C# – Hướng dẫn trích xuất văn bản offline
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trong một ứng dụng C# mà không gửi bất kỳ dữ liệu nào lên đám mây chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách đáng tin cậy để *trích xuất văn bản từ hình ảnh* trong khi giữ mọi thứ trên máy—đặc biệt khi làm việc với các tài liệu nhạy cảm.
@@ -182,8 +178,3 @@ Bạn giờ đã có một giải pháp toàn diện, đầu‑cuối cho **how 
 Hãy nhớ, chìa khóa để OCR thành công là tài nguyên tốt, tiền xử lý hợp lý, và xử lý các trường hợp đặc biệt như tài liệu đa trang. Đừng ngại thử nghiệm các ngôn ngữ khác, tinh chỉnh cài đặt engine, hoặc tích hợp mã vào quy trình làm việc lớn hơn.
 
 Chúc lập trình vui vẻ, và hy vọng văn bản của bạn luôn dễ đọc! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

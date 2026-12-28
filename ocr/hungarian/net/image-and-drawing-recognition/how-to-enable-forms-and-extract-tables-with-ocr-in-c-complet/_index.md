@@ -50,10 +50,6 @@ title: Hogyan engedélyezzük a forms c#-t, és táblázatokat nyerjünk ki OCR-
 url: /hu/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az űrlapok C#-ban és táblázatokat vonjunk ki OCR-rel C#-ban
 
 ## Gyors válaszok
@@ -329,11 +325,3 @@ public class OcrDemo
 - [Hogyan alkalmazzunk licencet az Aspose OCR lépésről lépésre C útmutatóban](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Hogyan engedélyezzük a GPU-t az Aspose OCR lépésről lépésre útmutatóban](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

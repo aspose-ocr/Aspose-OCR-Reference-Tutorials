@@ -51,10 +51,6 @@ title: Cara Menggunakan OcrEngine di C# – Panduan OCR Lengkap
 url: /id/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OcrEngine di C# – Panduan OCR Lengkap
 
 Pernah bertanya-tanya **how to use OcrEngine** ketika Anda perlu mengambil teks dari PDF yang dipindai atau TIFF multi‑halaman? Anda bukan satu-satunya—para pengembang terus‑menerus menemui kendala saat mencoba mengotomatisasi digitalisasi dokumen. Kabar baiknya, dengan hanya beberapa baris C# Anda dapat menjalankan sebuah mesin OCR, mengarahkannya ke sebuah file, dan mendapatkan teks setiap halaman dalam sekejap.
@@ -317,8 +313,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
 - [Cara Melakukan OCR pada Gambar Arsip dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

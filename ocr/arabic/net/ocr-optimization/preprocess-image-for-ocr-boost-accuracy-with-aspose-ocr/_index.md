@@ -26,10 +26,6 @@ title: معالجة الصورة مسبقًا للتعرف الضوئي على �
 url: /ar/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصورة قبل OCR – دليل كامل بلغة C#
 
 هل احتجت يوماً إلى **معالجة الصورة قبل OCR** لكن لم تكن متأكداً أي الفلاتر تُحدث فرقاً فعلياً؟ لست وحدك—الصفحات الممسوحة ضوئياً غالباً ما تكون مائلة، مليئة بالبقع، أو صاخبة، وهذا يعطل أي محرك OCR.  
@@ -176,8 +172,3 @@ Thank you for your business!
 هل أنت مستعد للخطوة التالية؟ جرّب إرسال الناتج إلى كاتب CSV، أو إدخاله في فهرس بحث، أو تجربة فلاتر Aspose أخرى مثل `ContrastFilter` أو `SharpenFilter`. السماء هي الحد عندما تجمع بين معالجة مسبقة قوية ومحرك OCR قوي.
 
 برمجة سعيدة، ولتظل مسحاتك دائمًا واضحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

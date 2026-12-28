@@ -24,10 +24,6 @@ title: Πώς να κάνετε OCR PDF σε C# – Οδηγός βήμα‑πρ
 url: /el/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να OCR PDF σε C# – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να OCR PDF** αρχεία απευθείας από την εφαρμογή σας C#; Ίσως έχετε μια στοίβα σαρωμένων τιμολογίων και χρειάζεται να εξάγετε το κείμενο χωρίς χειροκίνητη αντιγραφή‑επικόλληση. Αυτό είναι ένα κοινό πρόβλημα, ειδικά όταν τα PDF είναι βασισμένα σε εικόνες και η παραδοσιακή εξαγωγή κειμένου αποτυγχάνει.  
@@ -256,8 +252,3 @@ foreach (var region in ocrResult.Regions)
 ---
 
 ![παράδειγμα OCR PDF](image-placeholder.png "Εικονογράφηση της επεξεργασίας OCR σε μια σελίδα PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

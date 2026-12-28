@@ -49,10 +49,6 @@ title: Erstelle ein durchsuchbares PDF aus einem Bild – Vollständige Schritt�
 url: /de/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF erstellen – Komplettes C#‑Tutorial
 
 Haben Sie sich jemals gefragt, wie man **durchsuchbare PDFs** aus einer gescannten Rechnung erstellt, ohne Stunden in einem GUI‑Tool zu verbringen? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie ein Bild in ein PDF umwandeln müssen, das sowohl wie das Original aussieht als auch das Kopieren oder Suchen von Text ermöglicht.  
@@ -239,8 +235,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Bilder zu PDF in C# konvertieren – Mehrseitiges OCR‑Ergebnis speichern](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Wie man Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung anwenden](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

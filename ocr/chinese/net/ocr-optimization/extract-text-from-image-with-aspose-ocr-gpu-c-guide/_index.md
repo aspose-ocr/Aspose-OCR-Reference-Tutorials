@@ -48,10 +48,6 @@ title: 在 C# 中使用 Aspose OCR 与 GPU 进行高分辨率 OCR
 url: /zh/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高分辨率 OCR 与 Aspose OCR & GPU 在 C# 中
 
 是否曾需要**从图像中提取文本**文件，这些文件体积庞大、包含复杂的文字或在 CPU 上处理时间极长？你并不孤单——开发者在对高分辨率扫描进行 OCR 时经常遇到性能瓶颈，尤其是中文字符。好消息是 Aspose OCR 提供了一条**高分辨率 OCR**路径，利用支持 CUDA 的 GPU，将缓慢的任务转变为几乎瞬间完成的操作。
@@ -246,10 +242,3 @@ A: 最新的 Aspose OCR 版本支持 .NET 6.0、 .NET 5.0、 .NET Core 3
 - [从图像中提取文本（使用 Aspose OCR GPU C 指南）](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [从图像中提取文本 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/net/ocr-optimization/)
 - [从图像中提取文本 – Aspose.OCR 的 OCR 设置](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

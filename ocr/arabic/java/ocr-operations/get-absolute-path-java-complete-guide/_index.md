@@ -72,10 +72,6 @@ title: الحصول على المسار المطلق في جافا – دليل 
 url: /ar/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على المسار المطلق java – دليل شامل
 
 إذا كنت بحاجة إلى **الحصول على المسار المطلق java** لمجلد يخزن موارد OCR، يوضح لك هذا الدليل الشيفرة الدقيقة لتكوين وقراءة الموقع. بحلول نهاية الجملتين الأوليين سترى كيف تقوم API الموارد (Resources API) بحل المسار إلى موقع مطلق على نظام الملفات.
@@ -259,8 +255,3 @@ Verified: directory exists.
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

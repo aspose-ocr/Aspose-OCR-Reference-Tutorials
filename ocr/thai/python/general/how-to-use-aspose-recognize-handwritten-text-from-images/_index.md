@@ -22,10 +22,6 @@ title: 'วิธีใช้ Aspose: จดจำข้อความเขี
 url: /th/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose: จดจำข้อความลายมือจากรูปภาพ
 
 เคยต้อง **อ่านบันทึกลายมือ** ที่อยู่ในรูปภาพแต่ไม่รู้จะเริ่มอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนามักต้องต่อสู้กับการแปลงสเก็ตช์การประชุมที่เบลอให้เป็นข้อความที่ค้นหาได้ ข่าวดีคือ **วิธีใช้ Aspose** สำหรับงานนี้ค่อนข้างตรงไปตรงมา โดยเฉพาะกับไลบรารี Aspose OCR สำหรับ Python
@@ -180,8 +176,3 @@ if __name__ == "__main__":
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

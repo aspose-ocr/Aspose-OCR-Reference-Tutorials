@@ -28,10 +28,6 @@ title: 在 Python 中将图像转换为文本 – 完整的 OCR 引擎 Python �
 url: /zh/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中将图像转换为文本 – 完整的 OCR 引擎 Python 教程
 
 是否曾经需要**将图像转换为文本**但不确定该信任哪个库？你并不是唯一遇到这种情况的人——许多开发者在首次尝试从扫描的收据或标志照片中提取字符时都会碰壁。好消息是？Python 的 OCR 生态系统让这项工作几乎毫不费力。
@@ -172,8 +168,6 @@ ocr_result = ocr_engine.recognize(clean_image)
 
 下面是完整的、可直接运行的脚本，将所有步骤整合在一起。将其保存为 `convert_image_to_text.py` 并执行 `python convert_image_to_text.py`。
 
-
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都提供完整的可运行代码示例和一步步的解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -181,8 +175,3 @@ ocr_result = ocr_engine.recognize(clean_image)
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

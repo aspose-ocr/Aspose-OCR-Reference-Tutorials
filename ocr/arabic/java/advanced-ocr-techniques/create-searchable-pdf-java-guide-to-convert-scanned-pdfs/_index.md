@@ -74,10 +74,6 @@ title: إنشاء PDF قابل للبحث – دليل Java لتحويل ملف�
 url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث – دليل Java لتحويل ملفات PDF الممسوحة ضوئياً
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من مجموعة من المستندات الممسوحة ضوئياً؟ إنها مشكلة شائعة—ملفات PDF الخاصة بك تبدو جيدة، لكن لا يمكنك الضغط على *Ctrl + F* للعثور على أي شيء. الخبر السار؟ باستخدام بضع أسطر من Java و Aspose OCR يمكنك تحويل تلك ملفات PDF التي تحتوي على صور فقط إلى ملفات قابلة للبحث بالكامل، **تحويل PDF الممسوح ضوئياً** إلى نص، وحتى تقليل الحجم عن طريق **ضغط صور PDF**.  
@@ -276,10 +272,3 @@ public class PdfToSearchableDemo {
 - [استخراج وتعرف على نص PDF باستخدام Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [ضغط صور PDF باستخدام Java دليل OCR دفعي كامل إلى PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [إنشاء محرك OCR Java للتعرف على النص من صور كبيرة](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

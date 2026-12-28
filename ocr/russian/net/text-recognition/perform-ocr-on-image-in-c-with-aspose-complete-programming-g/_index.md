@@ -48,10 +48,6 @@ title: Выполнить OCR изображения в C# с Aspose – П�
 url: /ru/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение OCR на изображении в C# – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **perform OCR on image** файлы, но вы не знали, как превратить сырые пиксели в пригодный текст? Вы не одиноки. Независимо от того, сканируете ли вы чеки, извлекаете данные из паспортов или оцифровываете старые документы, возможность **perform OCR on image** данных программно меняет правила игры для любого разработчика .NET.
@@ -254,8 +250,3 @@ class JsonResultDemo
 - [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Преобразовать изображение в текст – выполнить OCR на изображении по URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

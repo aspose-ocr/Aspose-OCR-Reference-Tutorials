@@ -8,10 +8,6 @@ weight: 13
 url: /net/image-and-drawing-recognition/recognize-image-without-text-area-detection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract text from images without text area detection
 
 ## Introduction
@@ -172,10 +168,3 @@ By following these steps you now know **how to use OCR** in a .NET environment t
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

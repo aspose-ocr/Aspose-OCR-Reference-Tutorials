@@ -22,10 +22,6 @@ title: วิธีทำ OCR ด้วย Python – ดึงข้อคว�
 url: /th/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน Python – ดึงข้อความอย่างรวดเร็ว
 
 เคยสงสัยไหมว่า **how to perform OCR** บนใบเสร็จสแกนหรือ PDF ที่เบลอ? คุณไม่ได้เป็นคนเดียว ในหลายโครงการความต้องการ **extract text from image** ปรากฏขึ้นเร็วกว่าเดิมและวิธี “hand‑type everything” ปกติไม่สามารถขยายได้  
@@ -227,8 +223,3 @@ if __name__ == "__main__":
 ต่อไปคืออะไร? ลองป้อนไฟล์หลายไฟล์ในลูป, ทดลองกับภาษาต่าง ๆ, หรือเชื่อมต่อผลลัพธ์กับไลบรารีการสร้าง PDF เพื่อสร้าง PDF ที่ค้นหาได้ ความเป็นไปได้ไม่มีขีดจำกัด และโค้ดที่คุณเพิ่งเห็นเป็นฐานที่มั่นคง
 
 มีคำถามเกี่ยวกับรูปแบบไฟล์เฉพาะหรืออยากปรับค่าเกณฑ์ความมั่นใจ? แสดงความคิดเห็นด้านล่าง—ยินดีช่วยคุณปรับแต่ง pipeline OCR ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

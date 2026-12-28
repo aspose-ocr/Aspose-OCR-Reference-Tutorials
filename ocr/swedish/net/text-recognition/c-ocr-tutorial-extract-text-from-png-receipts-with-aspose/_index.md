@@ -48,10 +48,6 @@ title: 'c# OCR-handledning: Extrahera text från PNG‑kvitton med Aspose'
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR‑handledning – Extrahera text från PNG‑kvitton med Aspose
 
 Har du någonsin behövt en **c# OCR‑handledning** som faktiskt får jobbet gjort utan oändligt Googlande? Du är på rätt plats. I den här guiden kommer vi att **load image file c#**, **recognize png text** och **read receipt OCR**‑resultat, samtidigt som vi visar hur du **perform OCR image**‑bearbetning med Aspose OCR.
@@ -208,14 +204,8 @@ Känn dig fri att justera koden, lägga till fler bilder eller byta till ett ann
 
 Lycka till med kodandet, och må dina kvitton alltid vara läsbara!
 
-
 ## Relaterade handledningar
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

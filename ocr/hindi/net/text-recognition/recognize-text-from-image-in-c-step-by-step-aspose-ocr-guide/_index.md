@@ -52,10 +52,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-step-by-step-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें C# में – चरण‑दर‑चरण Aspose OCR गाइड
 
 यदि आपको .NET एप्लिकेशन में **इमेज से टेक्स्ट पहचानना** है, तो यह ट्यूटोरियल आपको एक पूर्ण, तुरंत चलाने योग्य समाधान देता है। आप देखेंगे कि PNG फ़ाइलों से टेक्स्ट कैसे निकालें, इमेज को टेक्स्ट में कैसे बदलें, और सायरिलिक अक्षरों को कैसे संभालें—सभी Aspose.OCR लाइब्रेरी for C# के साथ।
@@ -248,8 +244,3 @@ Happy coding!
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

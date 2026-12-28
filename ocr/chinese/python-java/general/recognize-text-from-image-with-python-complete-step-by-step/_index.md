@@ -41,10 +41,6 @@ title: 使用 Python 识别图像中的文本 – 完整分步指南
 url: /zh/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别图像中的文字 – 完整 Python OCR 教程
 
 有没有想过 **在不付费使用云服务的情况下识别图像中的文字**？你并不是唯一有这种想法的人。无论是数字化旧收据，还是从截图中提取字幕，将图片转换为可编辑文本都是一项实用技能。
@@ -256,8 +252,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

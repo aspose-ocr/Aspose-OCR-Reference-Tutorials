@@ -20,10 +20,6 @@ title: 如何在 Python 中进行 OCR – 完整的逐步教程
 url: /zh/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中执行 OCR – 完整分步教程  
 
 有没有想过 **如何对手机刚拍的图片进行 OCR**？你并不孤单——全球的开发者都需要一种可靠的方式，从图像文件中识别文字，而不必与复杂的本地库纠缠。  
@@ -174,8 +170,3 @@ python run_ocr.py
 我们已经覆盖了在 Python 中 **如何执行 OCR** 所需的全部步骤：激活试用许可证、创建引擎、加载 PNG、运行识别并打印结果。只需几行代码，你就可以 **从图像中识别文字**、**从 PNG 中提取文本**，以及 **将图像转换为文本**，供后续任何应用使用。  
 
 尝试一下，调节 DPI 或语言设置，让引擎为你完成繁重的工作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

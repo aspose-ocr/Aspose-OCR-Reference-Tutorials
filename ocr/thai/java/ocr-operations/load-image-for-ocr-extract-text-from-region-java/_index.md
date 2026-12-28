@@ -52,10 +52,6 @@ title: โหลดภาพสำหรับ OCR, ดึงข้อควา�
 url: /th/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดภาพสำหรับ OCR, ดึงข้อความจากพื้นที่ – Java
 
 เคยต้องการ **load image for OCR** แต่ไม่แน่ใจว่าจะจำกัดการสแกนให้เฉพาะส่วนที่คุณสนใจได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น ใบแจ้งหนี้, แบบฟอร์ม, หรือบัตรประจำตัว—คุณต้องการเพียง **extract text from region** ที่มีข้อมูลจริง ๆ ไม่ใช่ภาพทั้งหมด
@@ -232,8 +228,3 @@ public class RoiOcr {
 - [ดึงข้อความจากภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

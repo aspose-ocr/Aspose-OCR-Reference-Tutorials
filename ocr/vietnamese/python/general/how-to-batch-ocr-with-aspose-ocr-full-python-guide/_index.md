@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt với Aspose OCR – Hướng dẫn 
 url: /vi/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt với Aspose OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** cho một thư mục đầy các tệp PDF hoặc ảnh đã quét mà không cần viết một script riêng cho mỗi tệp chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình thực tế, bạn sẽ cần **trích xuất văn bản từ hình ảnh**, sửa lỗi chính tả, và cuối cùng giải phóng bất kỳ tài nguyên AI nào bạn đã cấp phát. Hướng dẫn này sẽ chỉ cho bạn cách thực hiện điều đó với Aspose OCR, một bộ xử lý hậu AI nhẹ, và một vài dòng Python.
@@ -208,8 +204,3 @@ Từ đây bạn có thể:
 Thực hiện OCR hàng loạt không cần phải là một công việc nặng nhọc. Bằng cách kết hợp Aspose OCR với một mô hình AI nhẹ, bạn có được **giải pháp một cửa** có thể **trích xuất văn bản từ hình ảnh**, **áp dụng kiểm tra chính tả**, **sửa lỗi OCR**, và **giải phóng tài nguyên AI** một cách sạch sẽ. Hãy chạy script trên một thư mục thử nghiệm, điều chỉnh số lớp GPU cho phù hợp với phần cứng của bạn, và bạn sẽ có một pipeline sẵn sàng sản xuất trong vài phút.
 
 Có câu hỏi về việc tùy chỉnh mô hình, xử lý PDF, hoặc tích hợp vào dịch vụ web? Để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub. Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

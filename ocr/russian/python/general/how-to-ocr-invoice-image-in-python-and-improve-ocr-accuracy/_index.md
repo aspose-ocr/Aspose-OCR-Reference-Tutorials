@@ -33,10 +33,6 @@ title: Как распознать изображение счета в Python �
 url: /ru/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR изображения счета в Python и повысить точность OCR
 
 Если вам нужно **ocr invoice image** в проекте на Python, это руководство покажет вам полное, готовое к запуску решение. Подключив лёгкий AI‑постпроцессор, вы **повысите точность OCR** без оплаты облачных сервисов, благодаря **бесплатным AI‑ресурсам**.  
@@ -238,8 +234,3 @@ Total Amount: $1,250.00
 - [Как распознать текст с изображения python с помощью Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [Преобразовать изображение в текст: извлечь текст из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Бесплатные AI‑ресурсы: Как извлечь текст из изображения с помощью OCR‑движка](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

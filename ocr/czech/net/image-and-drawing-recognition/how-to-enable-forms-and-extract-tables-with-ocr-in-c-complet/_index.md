@@ -50,10 +50,6 @@ title: Jak povolit formuláře c# a extrahovat tabulky pomocí OCR v C#
 url: /cs/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit formuláře c# a extrahovat tabulky pomocí OCR v C#
 
 Pokud potřebujete **povolit formuláře c#** při zpracování faktur, účtenek nebo jakéhokoli strukturovaného skenu, tento průvodce vám přesně ukáže, jak na to. Také se naučíte **jak extrahovat tabulky c#** ze stejného obrázku a spustit OCR na obrázku v jediném volání. Na konci tutoriálu budete mít připravený spustitelný C# konzolový program, který detekuje tabulky, vytáhne páry klíč‑hodnota a vše vypíše do konzole.
@@ -331,10 +327,3 @@ public class OcrDemo
 - [Jak aplikovat licenci v Aspose OCR krok za krokem C průvodce](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Jak povolit GPU pro Aspose OCR krok za krokem průvodce](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

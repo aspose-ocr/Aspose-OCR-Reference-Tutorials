@@ -33,10 +33,6 @@ title: Aspose OCR Java Örneği – Görüntüyü Yükleme, Yazım Düzeltme ve 
 url: /tr/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – Görüntü Yükleme, Yazım Düzeltme ve OCR İşleme İçin Tam Kılavuz
 
 Hiç **Aspose OCR Java example**'ı kutudan çıkar çıkmaz çalışan bir örnek aradınız mı? Yalnız değilsiniz—geliştiriciler sık sık bulanık bir ekran görüntüsüne bakıp çıkarılan metnin neden karışık olduğunu merak ederler. İyi haber, Aspose'un OCR motoru zaten yerleşik yazım düzeltme ile geliyor ve hatta kendi kelime listenizi ekleyebilirsiniz. Bu öğreticide bir görüntü OCR'ı yüklemeyi, düzeltme özelliğini etkinleştirmeyi, isteğe bağlı olarak özel bir sözlük ayarlamayı ve sonunda görüntü OCR'ını işleyerek temiz, okunabilir metin elde etmeyi adım adım göstereceğiz.
@@ -170,8 +166,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java'da Lisans Ayarlama ve Aspose.OCR Lisansını Doğrulama](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lama](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Görüntülerde Satırları Tanıma](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

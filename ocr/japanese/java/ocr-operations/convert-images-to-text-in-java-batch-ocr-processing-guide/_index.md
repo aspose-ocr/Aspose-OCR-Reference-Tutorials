@@ -52,10 +52,6 @@ title: Javaでpngからテキストを抽出する方法 – batch OCR guide
 url: /ja/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでpngからテキストを抽出する方法 – バッチOCRガイド
 
 pngファイルからテキストを抽出する必要があったが、数枚以上の画像に対してスケールさせる方法が分からない場合、ここが適切な場所です。多くの開発者は単一画像のOCR呼び出しから始めますが、フォルダーが数十、数百のファイルに増えるとすぐにパフォーマンスの壁にぶつかります。Aspose OCR for Java を使用すれば、ディレクトリを走査し、対象とする画像タイプだけをフィルタリングし、並列で認識を実行し、結果を元のファイル順と同じ順序で返す堅牢なバッチOCRパイプラインを構築できます。このガイドの最後までに、**バッチOCR処理** を信頼性かつ効率的に行う、すぐに使用できる Java スニペットが手に入ります。
@@ -422,10 +418,3 @@ public class BatchParallelExample {
 - [Java バッチ OCR 処理ガイドで画像をテキストに変換](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Java で画像からテキストを読み取る 完全 Aspose OCR ガイド](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose.OCR を使用して画像からテキストを抽出 – 許可文字](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

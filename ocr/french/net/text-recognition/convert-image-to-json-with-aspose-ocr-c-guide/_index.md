@@ -25,10 +25,6 @@ title: Convertir une image en JSON avec le guide Aspose OCR C#
 url: /fr/net/text-recognition/convert-image-to-json-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une image en JSON avec le guide Aspose OCR C# 
 
 Vous avez déjà eu besoin de **convertir une image en JSON** mais vous ne saviez pas quelle bibliothèque pouvait vous fournir à la fois le texte brut et les coordonnées exactes des mots ? Vous n'êtes pas seul. De nombreux développeurs rencontrent cet obstacle lorsqu'ils essaient d'extraire du texte à partir de fichiers image—en particulier des reçus—tout en ayant besoin d'une charge utile JSON lisible par machine pour le traitement en aval.
@@ -273,8 +269,3 @@ Nous venons de vous montrer comment **convertir une image en JSON** en utilisant
 Et ensuite ? Essayez d’alimenter le JSON dans un visualiseur front‑end qui met en surbrillance chaque mot, ou envoyez les données à un modèle d’apprentissage automatique qui classe les lignes d’articles sur les reçus. Vous pouvez également expérimenter d’autres langues, des réglages DPI plus élevés, ou le traitement par lots de plusieurs images dans une boucle.
 
 Si vous rencontrez des problèmes, rappelez‑vous les astuces concernant les chemins de fichiers, le DPI et les tableaux de langues. N’hésitez pas à laisser un commentaire ou à ouvrir une issue sur le dépôt GitHub que vous créerez pour cette démo. Bon codage, et profitez de la transformation d’images en JSON structuré !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

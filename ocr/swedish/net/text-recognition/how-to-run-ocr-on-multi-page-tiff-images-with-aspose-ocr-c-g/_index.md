@@ -24,10 +24,6 @@ title: Hur man kör OCR på flersidiga TIFF‑bilder med Aspose OCR – C#‑gui
 url: /sv/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör OCR på flersidiga TIFF‑bilder med Aspose OCR
 
 Har du någonsin undrat **how to run OCR** på en skannad TIFF som innehåller flera sidor? Du är inte ensam—många utvecklare stöter på detta problem när de behöver extrahera sökbar text från gamla dokument. Den goda nyheten? Med Aspose OCR kan du känna igen text från bildfiler med bara några rader C#‑kod, och du får en enkel sammansatt text klar för indexering eller vidare bearbetning.
@@ -224,8 +220,3 @@ Du har nu en komplett, end‑to‑end‑lösning för **how to run OCR** på fle
 Redo för nästa steg? Prova att kombinera detta tillvägagångssätt med en mapp‑övervakningstjänst för att automatiskt **perform OCR on image**‑filer när de landar i en drop‑mapp, eller integrera outputen i ett sökindex för omedelbar fulltextsökning. Möjligheterna är oändliga, och koden du just har sett är en solid grund.
 
 Om du stöter på några problem, lämna en kommentar nedan eller skriv till mig på GitHub. Lycka till med kodandet, och njut av att förvandla envisa TIFF‑filer till sökbar text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

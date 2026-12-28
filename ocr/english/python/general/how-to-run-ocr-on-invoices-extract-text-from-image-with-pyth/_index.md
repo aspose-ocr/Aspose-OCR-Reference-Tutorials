@@ -22,10 +22,6 @@ title: How to Run OCR on Invoices – Extract Text from Image with Python
 url: /python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Run OCR on Invoices – Extract Text from Image with Python
 
 Ever wondered **how to run OCR** on a scanned invoice and get clean, searchable text? You're not alone. Many developers hit a wall when the raw OCR output is riddled with misspellings, broken line breaks, and missing punctuation. In this tutorial we’ll walk through a full‑stack solution that not only **extracts text from image** but also **improves OCR accuracy** by post‑processing with an Aspose AI model.
@@ -302,8 +298,3 @@ We’ve covered **how to run OCR** on invoices, from loading the image to polish
 Give it a spin with a few different invoice layouts—maybe a handwritten receipt or a scanned contract. The same pipeline adapts with minimal tweaks, proving that a well‑structured OCR + AI combo is a versatile tool for any document‑automation project.
 
 If you found this guide helpful, consider sharing it with teammates or starring the repository that hosts the Aspose packages
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Cách thực hiện OCR trong C# – Chuyển đổi hình ảnh thành v
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trong một ứng dụng C# mà không phải vật lộn với xử lý ảnh mức thấp chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách đáng tin cậy để **chuyển đổi ảnh thành văn bản**, đặc biệt khi làm việc với tài liệu đã quét hoặc ảnh biên lai. Trong tutorial này, chúng tôi sẽ hướng dẫn chi tiết các bước tải ảnh cho OCR, chạy engine nhận dạng, và cuối cùng đọc văn bản đã trích xuất — tất cả đều với Aspose OCR.
@@ -234,14 +230,8 @@ Hãy để lại bình luận nếu bạn gặp khó khăn hoặc khám phá ra 
 
 ![Ví dụ thực hiện OCR](/images/ocr-example.png "Cách thực hiện OCR trong C# – tổng quan trực quan")
 
-
 ## Các Tutorial Liên Quan
 
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Chuyển đổi ảnh thành văn bản – Thực hiện OCR trên ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách OCR ảnh – Thực hiện OCR trên ảnh trong Nhận dạng ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

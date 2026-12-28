@@ -20,10 +20,6 @@ title: 在 C# 中识别图像文字 – 使用 Aspose 的阿拉伯语 OCR
 url: /zh/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别图像文字 – 使用 Aspose 的阿拉伯语 OCR
 
 是否曾经需要从用阿拉伯语书写的收据中**识别图像文字**，但不知从何入手？你并非唯一遇到这种情况的开发者——在处理从右到左的脚本时，许多开发者都会碰壁。在本教程中，我们将逐步演示一个完整、可直接运行的 C# OCR 示例，提取阿拉伯语文本，自动下载所需的语言模型，并将结果打印到控制台。
@@ -213,8 +209,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - 将该方案扩展到其他从右到左的语言，如希伯来语或波斯语。
 
 动手试一试，调整预处理选项，让 OCR 完成繁重的工作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

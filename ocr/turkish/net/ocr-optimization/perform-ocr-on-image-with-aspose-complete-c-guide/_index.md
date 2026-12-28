@@ -61,10 +61,6 @@ title: Aspose ile Görüntüde OCR Yapın – Tam C# Rehberi
 url: /tr/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görselde OCR Yapma – Aspose ile Tam C# Rehberi
 
 Ever needed to **perform OCR on image** files but the results were fuzzy, missing characters, or just plain wrong? You're not alone—scanning receipts, invoices, or handwritten notes often turns into a guessing game. In this guide we’ll walk through a practical way to **load image for OCR**, clean it up, and finally **extract text from receipt** with noticeably **improve OCR accuracy**.
@@ -270,8 +266,3 @@ Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsaya
 - [Görselden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [AspOCR Nasıl Kullanılır: .NET için Görsel OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görsel Metni C#'ta Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

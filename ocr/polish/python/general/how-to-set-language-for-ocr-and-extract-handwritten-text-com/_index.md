@@ -22,10 +22,6 @@ title: Jak ustawić język w OCR i wyodrębnić tekst odręczny – Kompletny pr
 url: /pl/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić język dla OCR i wyodrębnić tekst odręczny – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak ustawić język** w swoim silniku OCR, aby naprawdę rozumiał potrzebne Ci znaki? Może masz zdjęcie listy zakupów, notatki ze spotkania lub nieczytelnego diagramu i po prostu nie możesz wydobyć z niego tekstu. Dobra wiadomość? Nie potrzebujesz doktoratu z wizji komputerowej — wystarczy kilka linijek Pythona i odpowiednie flagi.
@@ -206,8 +202,3 @@ Omówiliśmy **jak ustawić język** w silniku OCR, włączyliśmy flagę rozpoz
 Następnie spróbuj eksperymentować z różnymi pakietami językowymi, przetwarzać wsadowo folder obrazów lub zintegrować tę logikę z usługą internetową zwracającą wyniki w formacie JSON. Podstawy pozostają niezmienne, a elastyczność biblioteki `ocr` pozwala dostosować się do prawie każdego scenariusza.
 
 Masz pytania dotyczące przypadków brzegowych, wydajności lub rozszerzenia skryptu na inne języki? zostaw komentarz lub napisz do mnie na GitHubie – powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

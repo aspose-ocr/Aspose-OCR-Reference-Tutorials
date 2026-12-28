@@ -43,10 +43,6 @@ title: OCR Περιοχή Ενδιαφέροντος – Εξαγωγή Κειμ
 url: /el/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Περιοχή Ενδιαφέροντος – Εξαγωγή Κειμένου από Ορθογώνιο σε Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **ocr region of interest** ένα συγκεκριμένο τμήμα μιας σαρωμένης απόδειξης χωρίς να τροφοδοτείτε ολόκληρη τη σελίδα στη μηχανή; Δεν είστε ο πρώτος που κοιτάζει ένα θολό απόδειξη και σκέφτεται, “Πώς μπορώ να εξάγω το ποσό που βρίσκεται κάπου κάτω δεξιά;” Τα καλά νέα είναι ότι μπορείτε να πείτε στη βιβλιοθήκη OCR ακριβώς πού να κοιτάξει, βελτιώνοντας δραματικά τόσο την ταχύτητα όσο και την ακρίβεια.
@@ -227,14 +223,8 @@ Amount: 1,245.67
 
 ![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
 
-
 ## Τι Θα Πρέπει να Μάθετε Στη Σειρά;
 
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

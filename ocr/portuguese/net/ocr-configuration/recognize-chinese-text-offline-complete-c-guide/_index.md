@@ -26,10 +26,6 @@ title: Reconhecer texto chinês offline – Guia completo de C#
 url: /pt/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto chinês offline – Guia Completo em C#
 
 Já precisou **reconhecer texto chinês** de um documento escaneado, mas seu aplicativo roda em uma máquina sem internet? Você não é o único a enfrentar esse obstáculo. Em muitos cenários corporativos ou de dispositivos de borda, a rede está bloqueada por firewall ou simplesmente indisponível, então você precisa fazer o motor OCR funcionar totalmente offline.  
@@ -208,8 +204,3 @@ Tem mais cenários que você tem curiosidade — como lidar com PDFs de várias 
 ---  
 
 ![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

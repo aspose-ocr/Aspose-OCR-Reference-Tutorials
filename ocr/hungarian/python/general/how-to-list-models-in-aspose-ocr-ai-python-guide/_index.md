@@ -24,10 +24,6 @@ title: Hogyan listázhatók a modellek az Aspose OCR AI-ban – Python útmutat�
 url: /hu/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan listázhatók a modellek az Aspose OCR AI‑ban – Python útmutató
 
 Gondolkodtál már azon, **hogyan listázhatók a modellek**, amelyek már telepítve vannak a gépeden az Aspose OCR AI használata közben? Nem vagy egyedül ezzel a problémával. Sok projektben ellenőrizned kell a modell mappát, meg kell erősítened, mely modellek vannak jelen, vagy akár egy hiányzó modell hibáját is nyomon kell követned – mindezt anélkül, hogy elhagynád a Python REPL‑t.
@@ -246,8 +242,3 @@ Boldog kódolást, és legyen a modelllistád mindig naprakész!
 ![Hogyan listázzuk a modelleket képernyőkép](https://example.com/images/how-to-list-models.png "Hogyan listázzuk a modelleket")
 
 *Kép alternatív szöveg:* **hogyan listázzuk a modelleket képernyőkép** (teljesíti az elsődleges kulcsszó követelményt).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

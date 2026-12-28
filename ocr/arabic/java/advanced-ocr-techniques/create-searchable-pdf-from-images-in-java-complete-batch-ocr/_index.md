@@ -31,10 +31,6 @@ title: إنشاء ملف PDF قابل للبحث من الصور في جافا �
 url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من الصور في Java – دليل OCR دفعي كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من مجموعة من الصور الممسوحة ضوئيًا؟ لست وحدك—فالشركات تحوّل باستمرار الأرشيفات الورقية إلى ملفات PDF قابلة للبحث لتصبح بياناتها قابلة للاكتشاف فورًا.  
@@ -220,8 +216,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

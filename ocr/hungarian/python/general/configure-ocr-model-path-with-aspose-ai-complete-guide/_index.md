@@ -35,10 +35,6 @@ title: Az OCR modell útvonal beállítása az Aspose AI-val – Teljes útmutat
 url: /hu/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR modellútvonal konfigurálása az Aspose AI-val – Teljes útmutató
 
 Valaha szükséged volt **OCR modellútvonal konfigurálására**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok projektben a modell helye rejtett hibaforrás, különösen, ha automatikus letöltést és egyedi utófeldolgozást szeretnél. Ez az útmutató lépésről lépésre megmutatja, hogyan állítsd be a modell könyvtárát, engedélyezd a kérésre történő letöltést, és csatlakoztass egy helyesírás‑ellenőrző stílusú utófeldolgozót a **Aspose AI OCR** segédprogrammal.
@@ -204,8 +200,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Szöveg kinyerése képekből az Aspose.OCR használatával – Engedélyezett karakterek](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Hogyan nyerjünk ki szöveget URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

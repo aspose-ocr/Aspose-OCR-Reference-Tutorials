@@ -32,10 +32,6 @@ title: Kép betöltése OCR-hez Aspose OCR Java-val – Teljes útmutató
 url: /hu/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép betöltése OCR-hez Aspose OCR Java – Teljes útmutató
 
 Szükséged van **kép betöltésére OCR-hez** egy Java alkalmazásban? Nem vagy egyedül, aki ezen agyal. Szerencsére az Aspose OCR for Java szinte fájdalommentessé teszi a folyamatot, különösen, ha helyesírás‑javítást is bevetünk.
@@ -171,8 +167,3 @@ Jó kódolást, és legyen az OCR eredményed mindig kristálytiszta!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,12 +68,6 @@ url: /pl/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw wartość progu w rozpoznawaniu obrazu OCR
 
 Witamy w ekscytującym świecie Aspose.OCR dla .NET! W tym samouczku nauczysz się **jak ustawić próg** w rozpoznawaniu obrazu OCR, zagłębiając się w możliwości Aspose.OCR — potężnego narzędzia, które sprawia, że rozpoznawanie znaków optycznych jest proste w aplikacjach .NET. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, przeprowadzimy Cię przez każdy krok, abyś mógł poprawić dokładność OCR i z pewnością rozpoznawać wyniki OCR obrazu.
@@ -228,10 +222,3 @@ Gratulacje z ukończenia tego obszernego samouczka o Aspose.OCR dla .NET! Odkry�
 - [Ustawienia rozpoznawania obrazu OCR – określ ignorowane znaki](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

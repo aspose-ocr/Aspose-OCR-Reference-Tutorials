@@ -61,10 +61,6 @@ title: Python में OCR की सटीकता बढ़ाएँ – स
 url: /hi/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR की सटीकता बढ़ाएँ – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **OCR की सटीकता** कैसे **बेहतर** की जाए जब स्कैन किया गया टेक्स्ट अजीब प्रतीक, प्रोडक्ट कोड या ब्रांड नामों से भरा हो? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में डिफ़ॉल्ट इंजन बस बकवास आउटपुट देता है, और यह उत्पादकता को गंभीर रूप से प्रभावित करता है।
@@ -303,7 +299,6 @@ python improve_ocr_accuracy.py
 
 ![improve OCR accuracy
 
-
 ## आगे क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -311,8 +306,3 @@ python improve_ocr_accuracy.py
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

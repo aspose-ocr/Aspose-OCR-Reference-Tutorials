@@ -24,10 +24,6 @@ title: 'Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OC
 url: /cs/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na text – Kompletní průvodce v Pythonu
 
 Už jste někdy potřebovali **convert image to text**, ale nebyli jste si jisti, kterou knihovnu použít? Nejste v tom sami. Mnoho vývojářů bojuje s extrakcí textu z obrazových souborů, zejména když je zdrojem PNG nebo naskenovaný dokument. Dobrou zprávou je, že Aspose OCR celý proces zjednodušuje.
@@ -241,8 +237,3 @@ Probrali jsme vše, co potřebujete k **convert image to text** pomocí Aspose O
 Jste připraveni na další krok? Zkuste nasadit skript na složku s naskenovanými účtenkami, nebo integrovat OCR výstup do prohledávatelné SQLite databáze. Možnosti jsou nekonečné a s Aspose OCR máte pod kapotou spolehlivý engine.
 
 Pokud narazíte na problémy, zanechte komentář níže nebo si projděte dokumentaci Aspose OCR pro pokročilé konfigurační možnosti. Šťastné kódování a užívejte si převod obrázků na prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

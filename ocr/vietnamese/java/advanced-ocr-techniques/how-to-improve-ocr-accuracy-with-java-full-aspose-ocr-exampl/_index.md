@@ -68,10 +68,6 @@ title: Cách cải thiện độ chính xác OCR với Java – Ví dụ đầy 
 url: /vi/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cải Thiện Độ Chính Xác OCR với Java – Ví Dụ Đầy Đủ Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách cải thiện OCR** khi các bản quét của bạn trông hỗn loạn chưa? Bạn không phải là người duy nhất. Các tài liệu nhiễu, ánh sáng không đồng đều và văn bản có độ tương phản thấp có thể biến một engine OCR hoàn hảo thành một trò chơi đoán. Tin tốt? Một pipeline tiền xử lý thông minh có thể biến những hình ảnh rung rinh thành văn bản sạch, có thể đọc được bởi máy.
@@ -278,8 +274,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách Đặt License và Xác Minh License Aspose.OCR trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách Tính Góc Nghiêng trong Java bằng Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

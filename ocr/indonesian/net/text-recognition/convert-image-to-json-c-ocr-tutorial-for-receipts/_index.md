@@ -25,10 +25,6 @@ title: Mengonversi Gambar ke JSON – Tutorial OCR C# untuk Resi
 url: /id/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke JSON – Tutorial OCR C# untuk Struk
 
 Pernah membutuhkan untuk **convert image to JSON** tetapi tidak yakin harus mulai dari mana? Dalam panduan ini kami akan memandu Anda melalui tutorial OCR C# yang lengkap, end‑to‑end, yang mengambil foto struk, mengenali teks, dan menghasilkan payload JSON yang rapi.  
@@ -209,8 +205,3 @@ Poin pentingnya adalah:
 Silakan bereksperimen dengan format gambar berbeda (PNG, TIFF) atau coba alur **process receipt with OCR** pada foto yang diambil dengan ponsel. Langit adalah batasnya setelah Anda memiliki cara yang andal untuk **convert image to JSON**.
 
 Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

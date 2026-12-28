@@ -20,10 +20,6 @@ title: 如何在发票上进行 OCR – 使用 Python 从图像中提取文本
 url: /zh/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在发票上运行 OCR – 使用 Python 从图像中提取文本
 
 是否曾想过 **如何在扫描的发票上运行 OCR** 并获得干净、可搜索的文本？你并不孤单。许多开发者在原始 OCR 输出充斥拼写错误、断裂的换行以及缺失标点时卡住了。本文将演示一个全栈解决方案，不仅 **从图像中提取文本**，还能通过 Aspose AI 模型的后处理 **提升 OCR 准确率**。
@@ -300,8 +296,3 @@ ai.set_post_processor([simple_spell_check, extract_totals], None)
 不妨尝试不同的发票版式——手写收据或扫描合同均可。相同的流水线只需微调即可适配，证明结构良好的 OCR + AI 组合是任何文档自动化项目的多功能利器。
 
 如果本指南对你有帮助，欢迎分享给团队成员或给托管 Aspose 包的仓库点星。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

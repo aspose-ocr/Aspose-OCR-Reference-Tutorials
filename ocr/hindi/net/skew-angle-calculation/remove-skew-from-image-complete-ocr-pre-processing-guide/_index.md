@@ -22,10 +22,6 @@ title: इमेज से स्क्यू हटाएँ – पूर्�
 url: /hi/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से स्क्यू हटाएँ – पूर्ण OCR प्री‑प्रोसेसिंग गाइड
 
 क्या आपको कभी OCR इंजन को फ़ीड करने से पहले **इमेज से स्क्यू हटाने** की ज़रूरत पड़ी है? आप अकेले नहीं हैं—स्कैन किए गए दस्तावेज़, रसीदों की फ़ोटो, या स्क्रीनशॉट अक्सर टिल्टेड आते हैं, और वह छोटा एंगल टेक्स्ट रिकग्निशन को बिगाड़ सकता है।  
@@ -219,8 +215,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 अगले कदम के लिए तैयार हैं? ब्लैक‑एंड‑व्हाइट आउटपुट के लिए `BinarizeFilter` जोड़ें, या विभिन्न `ContrastBoostFilter` लेवल्स के साथ प्रयोग करें कि वे पहचान की सटीकता को कैसे प्रभावित करते हैं। जितना अधिक आप पाइपलाइन के साथ खेलेंगे, उतना ही बेहतर आप समझेंगे कि प्रत्येक फ़िल्टर साफ़ OCR परिणाम में कैसे योगदान देता है।  
 
 कोडिंग का आनंद लें, और आपकी इमेजेस हमेशा सीधी रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

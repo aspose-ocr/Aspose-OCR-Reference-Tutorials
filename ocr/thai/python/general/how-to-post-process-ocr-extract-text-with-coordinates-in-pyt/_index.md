@@ -22,10 +22,6 @@ title: วิธีการประมวลผลต่อ OCR – ดึง�
 url: /th/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการประมวลผลต่อ OCR – ดึงข้อความพร้อมพิกัดใน Python
 
 เคยต้องการ **how to post‑process OCR** ผลลัพธ์หรือไม่ เพราะผลลัพธ์ดิบเต็มไปด้วยเสียงรบกวนหรือจัดตำแหน่งไม่ตรง? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—การสแกนใบแจ้งหนี้, การแปลงใบเสร็จเป็นดิจิทัล, หรือแม้กระทั่งการเสริมประสบการณ์ AR—เครื่อง OCR จะให้คำศัพท์ดิบแก่คุณ แต่คุณยังต้องทำความสะอาดและติดตามตำแหน่งของแต่ละคำบนหน้า นั่นคือจุดที่โหมดผลลัพธ์แบบโครงสร้างร่วมกับตัวประมวลผลหลังที่ขับเคลื่อนด้วย AI จะโดดเด่น
@@ -246,8 +242,3 @@ python ocr_postprocess_demo.py
 คุณมีสูตรครบวงจรสำหรับ **how to post‑process OCR** และ **extract text with coordinates** อย่างมั่นคงแล้ว ด้วยการเปิดใช้งาน structured output, ส่งผลลัพธ์ผ่านชั้นการแก้ไขด้วย AI, และรักษา bounding box ดั้งเดิม คุณสามารถเปลี่ยนสแกน OCR ที่มีเสียงรบกวนให้เป็นข้อความที่สะอาดและรับรู้เชิงพื้นที่ พร้อมใช้งานในงานต่อไปเช่น การสร้าง PDF, การอัตโนมัติการป้อนข้อมูล, หรือการวางข้อความเสริมในความเป็นจริงเสมือน
 
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเปลี่ยน stub AI เป็นการเรียก OpenAI `gpt‑4o‑mini`, หรือรวม pipeline นี้เข้ากับ FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: โหลดภาพสำหรับ OCR – คู่มือคร�
 url: /th/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดรูปภาพสำหรับ OCR – คู่มือฉบับเต็มสำหรับทำ OCR บนไฟล์ PNG
 
 เคยต้อง **โหลดรูปภาพสำหรับ OCR** แต่ไม่แน่ใจว่าจะตั้งค่าการดีบักอย่างไรใช่ไหม? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอุปสรรคแรกคือการนำไฟล์ PNG เข้าไปในเอนจินพร้อมกับยังคงมองเห็นว่ากำลังเกิดอะไรขึ้นเบื้องหลัง  
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

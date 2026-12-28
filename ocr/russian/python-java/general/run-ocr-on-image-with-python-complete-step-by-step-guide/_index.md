@@ -73,10 +73,6 @@ title: Запуск OCR на изображении с помощью Python —
 url: /ru/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении с помощью Python – Полное пошаговое руководство
 
 Когда‑то вам нужно **выполнить OCR на изображении**, но вы не знали, как получить надёжный текст? Вы не одиноки — многие разработчики сталкиваются с тем же: извлечённые слова выглядят «дрожащими», а показатель уверенности остаётся загадкой.  
@@ -332,8 +328,3 @@ Low‑confidence word: 'imgae' (57.90%)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

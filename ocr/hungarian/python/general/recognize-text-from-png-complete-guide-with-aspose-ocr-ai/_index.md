@@ -57,10 +57,6 @@ title: szöveg felismerése PNG-ből – Teljes útmutató az Aspose OCR és AI 
 url: /hu/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szövegfelismerés png‑ből – Teljes körű Aspose OCR & AI útmutató
 
 Valaha is szükséged volt **recognize text from png** fájlok szövegének felismerésére, de a beállítási részletekben elakadtál? Nem vagy egyedül. Akár nyugtákat digitalizálsz, űrlapokat szkennelsz, vagy képernyőképeket alakítasz kereshető szöveggé, a **batch OCR images** Python‑ban való elsajátítása órákat takaríthat meg.
@@ -309,8 +305,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

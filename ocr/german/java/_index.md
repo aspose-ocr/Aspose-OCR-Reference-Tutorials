@@ -52,10 +52,6 @@ url: /de/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Tutorial – Umfassende Anleitungen & Beispiele
 
 ## Einleitung
@@ -154,11 +150,3 @@ A: Bildvorverarbeitung (Binarisierung, Rauschunterdrückung), Schräglage berech
 - [Text aus Bild mit Aspose Ocr Full Java Ocr Tutorial erkennen](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Text aus Bild Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java verifiziert](/ocr/java/ocr-basics/set-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Kereshető PDF létrehozása beolvasott képből – Teljes Python OCR ú
 url: /hu/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása beolvasott képből – Teljes Python OCR útmutató
 
 Gondolkodtál már azon, hogyan **hozhatsz létre kereshető PDF-et** egy beolvasott képből anélkül, hogy drága szoftvert kellene vásárolnod? Nem vagy egyedül. Sok irodában a PDF-ek lapos képként érkeznek – nehezen kereshetők, lehetetlen másolni‑beilleszteni, és rémálom a megfelelőségi auditok során. A jó hír? Néhány Python sorral ezt a statikus PNG‑t teljesen kereshető PDF‑vé alakíthatod, és a folyamat egyszerűbb, mint gondolnád.
@@ -270,7 +266,6 @@ python create_searchable_pdf.py
 
 Látnod kell egy
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass, illetve alternatív megvalósítási módokat fedezhess fel.
@@ -278,8 +273,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR‑zz PDF‑et .NET‑ben az Aspose.OCR‑val](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Képek PDF‑vé konvertálása C# – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR PDF dokumentumok felismerése Aspose.OCR‑val Java‑ban](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

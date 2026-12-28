@@ -25,10 +25,6 @@ title: Créer un PDF interrogeable à partir d'une image en C# – Guide complet
 url: /fr/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'une image en C# – Guide complet
 
 Vous avez déjà eu besoin de **créer des PDF consultables** à partir d'une poignée d'images numérisées ? Vous n'êtes pas seul—les équipes juridiques, les comptables et les développeurs rencontrent tous ce problème lorsqu'ils essaient de transformer des contrats papier en quelque chose que vous pouvez rechercher avec Ctrl‑F.  
@@ -247,8 +243,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **créer des PDF consultab
 Essayez-le avec vos propres contrats, factures ou tout document numérisé. Une fois que vous maîtrisez ce flux, vous trouverez facile de **convertir des lots de documents numérisés**, **d’extraire du texte d’une numérisation**, et **d’effectuer une OCR sur une image** pour toute tâche de traitement de données en aval.  
 
 Si vous rencontrez un problème ou avez des idées pour une automatisation supplémentaire, laissez un commentaire ci‑dessus. Bon codage, et profitez de transformer ces piles de papier en actifs numériques consultables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

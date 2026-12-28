@@ -48,10 +48,6 @@ title: Batch‑OCR‑behandling i C# – Konvertera bilder till text snabbt
 url: /sv/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch-OCR-behandling i C# – Konvertera bilder till text snabbt
 
 Har du någonsin undrat hur man **batch OCR processing** en hel mapp med skanningar utan att skriva en separat loop för varje fil? Du är inte ensam. I många projekt—tänk fakturautomatiering, arkivering av gamla dokument, eller till och med ett enkelt personligt foto‑till‑text‑verktyg—behöver du **convert images to text** i stor skala.  
@@ -293,8 +289,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hur man batch‑OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Hur man extraherar text från ZIP‑arkiv med Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

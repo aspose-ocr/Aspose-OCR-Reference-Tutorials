@@ -23,10 +23,6 @@ title: วิธีจดจำข้อความใน C# ด้วย Aspos
 url: /th/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจดจำข้อความใน C# ด้วย Aspose OCR – การสาธิตเต็มขั้น
 
 เคยสงสัย **how to recognize text** จากรูปภาพโดยไม่ต้องบิดผมของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องดึงสตริงจากใบเสร็จสแกน, บัตรประจำตัว, หรือภาพหน้าจอ, และพวกเขาไม่รู้ว่าจะเลือก API ไหนหรือจะอยู่ในขีดจำกัดการประเมินอย่างไร.  
@@ -191,8 +187,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองป้อน PDF (แปลงแต่ละหน้าเป็นรูปภาพก่อน), ทดลองกับภาษาต่าง ๆ, หรือรวมสคริปต์นี้เข้าใน ASP.NET Core API ที่ส่งคืน JSON. ไม่มีขีดจำกัด—แค่ตรวจสอบโควตาการประเมินของคุณ.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

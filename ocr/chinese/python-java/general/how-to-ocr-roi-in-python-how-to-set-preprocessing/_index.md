@@ -20,10 +20,6 @@ title: 如何在Python中对ROI进行OCR – 如何设置预处理
 url: /zh/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中 OCR ROI – 如何设置预处理
 
 是否曾想过 **如何在嘈杂的发票图像中 OCR ROI**，而不必将整页加载到内存中？你并不是唯一有此困扰的人。在许多真实项目中，我们只需要少数几个字段——客户姓名、地址、总额——因此扫描整份文档显得多余。
@@ -208,8 +204,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 准备好进一步探索了吗？尝试为不同文档类型调整 ROI 坐标，或实验 `sharpen`、`noise_reduction` 等额外预处理标志。Aspose OCR 的灵活性让你几乎可以针对任何图像质量定制流水线。
 
 如果遇到问题，请检查控制台输出是否有空区域，并重新审视预处理设置。祝编码愉快，愿你的 OCR 永远精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

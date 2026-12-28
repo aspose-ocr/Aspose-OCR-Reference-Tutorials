@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng OCR tăng tốc GPU tron
 url: /vi/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh bằng OCR tăng tốc GPU trong C#
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng CPU của mình lại chậm chạp khi xử lý một bản quét độ phân giải cao? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như số hoá hoá đơn hoặc lưu trữ các tờ báo cũ—một tệp TIFF duy nhất có thể làm ngừng trệ pipeline của bạn trong vài phút. Tin tốt là gì? Aspose.OCR cho phép bạn bật một công tắc và giao toàn bộ công việc nặng cho GPU, biến một thao tác chậm chạp thành gần như tức thì.
@@ -223,8 +219,3 @@ Bước tiếp theo? Hãy thử kết hợp đoạn mã này với một trình 
 Chúc lập trình vui vẻ, và chúc các lần chạy OCR của bạn luôn nhanh như chớp!
 
 ![ví dụ nhận dạng văn bản từ hình ảnh](https://example.com/ocr-demo.png "nhận dạng văn bản từ hình ảnh bằng OCR tăng tốc GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

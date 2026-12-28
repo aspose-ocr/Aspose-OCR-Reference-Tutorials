@@ -46,10 +46,6 @@ title: 如何提升 OCR——提升准确率的完整指南
 url: /zh/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提升 OCR – 完整指南提升准确率
 
 是否曾经想过 **如何提升 OCR**，当输出看起来像一团乱麻时？你并不孤单。大多数开发者在面对图像中的原始文本充斥错别字、缺失字符或奇怪换行时都会卡住。好消息是？一个轻量级的后处理器就能把这些嘈杂的文本转化为干净、可搜索的文本，而无需更换 OCR 引擎。
@@ -310,8 +306,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR for .NET 优化 OCR](/ocr/english/net/ocr-optimization/)
 - [提升 OCR 准确率 – 检测区域模式](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

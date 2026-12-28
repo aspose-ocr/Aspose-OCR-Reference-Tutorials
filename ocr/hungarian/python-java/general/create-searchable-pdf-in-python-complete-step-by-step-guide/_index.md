@@ -47,10 +47,6 @@ title: Kereshető PDF létrehozása Pythonban – Teljes lépésről‑lépésre
 url: /hu/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Pythonban – Teljes lépés‑ről‑lépésre útmutató
 
 Valaha szükséged volt **kereshető PDF** létrehozására egy beolvasott nyugtából, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor először próbálja a szövegképet kereshető PDF‑vé alakítani.  
@@ -288,8 +284,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

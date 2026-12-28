@@ -24,10 +24,6 @@ title: เตรียมภาพสำหรับ OCR – เพิ่มค�
 url: /th/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพสำหรับ OCR – คำแนะนำเต็มรูปแบบด้วย C#
 
 เคยต้อง **เตรียมภาพสำหรับ OCR** แต่ไม่แน่ใจว่าตัวกรองใดทำให้ผลลัพธ์ดีขึ้นจริงหรือไม่? คุณไม่ได้อยู่คนเดียว—หน้าสแกนมักจะเอียง มีจุดรบกวน หรือมีสัญญาณรบกวนมาก ซึ่งทำให้เครื่อง OCR ใด ๆ ทำงานได้ยาก  
@@ -174,8 +170,3 @@ Thank you for your business!
 พร้อมก้าวต่อไปหรือยัง? ลองส่งผลลัพธ์ไปยังตัวเขียน CSV, ใส่ในดัชนีการค้นหา, หรือทดลองใช้ตัวกรอง Aspose อื่น ๆ เช่น `ContrastFilter` หรือ `SharpenFilter` ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณผสานการเตรียมภาพที่ดีเข้ากับ OCR engine ที่ทรงพลัง
 
 ขอให้เขียนโค้ดอย่างสนุกและสแกนของคุณเป็นภาพที่คมชัดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

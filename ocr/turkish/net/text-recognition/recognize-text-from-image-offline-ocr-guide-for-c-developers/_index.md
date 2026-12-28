@@ -21,10 +21,6 @@ title: Görüntüden Metin Tanıma – C# Geliştiricileri için Çevrimdışı 
 url: /tr/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam Çevrimdışı OCR Öğreticisi
 
 Uygulamanızın internet bağlantısına güvenemediği bir durumda **görüntüden metin tanıma** ihtiyacınız oldu mu? Belki dayanıklı tabletlerde çalışan bir saha hizmeti aracı geliştiriyorsunuzdur ya da verilerin cihazdan asla çıkmaması gereken güvenli bir ortamda çalışıyorsunuzdur. Bu gibi durumlarda çevrimdışı bir OCR motoru çözüm olur.  
@@ -189,8 +185,3 @@ Artık çevrimdışı bir C# ortamında **görüntüden metin tanıma**, **OCR i
 Bir sonraki meydan okumaya hazır mısınız? Polonya dilini İngilizce ile değiştirin, `System.Drawing` ile basit bir ön‑işleme adımı ekleyin ya da çıktıyı aranabilir bir PDF’e entegre edin. Gökyüzü sınır, ve temel yapı taşlarına sahipsiniz.  
 
 İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR
 url: /vi/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR Offline
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng lại không muốn gửi tệp qua internet? Bạn không đơn độc. Trong nhiều ngành công nghiệp có quy định chặt chẽ, dữ liệu không được phép rời khỏi cơ sở, vì vậy giải pháp OCR offline trở nên thiết yếu. Hướng dẫn này sẽ chỉ cho bạn cách trích xuất văn bản từ hình ảnh trong C# bằng chế độ offline của Aspose OCR—không có cuộc gọi mạng, chỉ xử lý cục bộ thuần túy.
@@ -189,8 +185,3 @@ Mỗi mở rộng này cũng sẽ liên quan tới việc tải tệp hình ản
 - Gọi `Recognize()` và bạn đã thành công **trích xuất văn bản từ hình ảnh**.
 
 Hãy thử ngay, điều chỉnh mảng ngôn ngữ, và xem bạn có thể nhanh chóng biến tài liệu scan thành văn bản có thể tìm kiếm như thế nào. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

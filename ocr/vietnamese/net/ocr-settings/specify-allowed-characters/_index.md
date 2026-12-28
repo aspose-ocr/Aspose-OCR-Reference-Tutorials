@@ -63,10 +63,6 @@ url: /vi/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cải Thiện OCR – Đặt Các Ký Tự Được Cho Phép với Aspose.OCR cho .NET
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách cải thiện OCR** bằng cách **chỉ định các ký tự được cho phép** khi sử dụng Aspose.OCR cho .NET. Việc hạn chế công cụ OCR chỉ nhận các ký tự trong danh sách trắng đã biết—chẳng hạn chỉ các chữ số—tăng độ chính xác, rút ngắn thời gian xử lý và loại bỏ các ký hiệu không mong muốn. Dù bạn đang trích xuất số sê-ri, ID hoá đơn hay chỉ số đồng hồ, các bước dưới đây sẽ giúp bạn áp dụng kỹ thuật này trong vài phút.
@@ -202,11 +198,3 @@ Bằng cách thực hiện các bước trên, bạn đã học được **cách
 - [Cài đặt Nhận dạng Hình ảnh OCR - Chỉ định Ký tự Bị Bỏ qua](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Tiền xử lý OCR Hình ảnh với Bộ lọc Aspose.OCR cho .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cách Đặt Giá trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

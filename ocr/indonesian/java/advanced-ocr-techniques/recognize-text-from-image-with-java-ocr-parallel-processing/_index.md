@@ -24,10 +24,6 @@ title: Mengenali teks dari gambar dengan Java OCR – Panduan Pemrosesan Paralel
 url: /id/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar dengan Java OCR – Panduan Pemrosesan Paralel
 
 Pernah perlu **mengenali teks dari file gambar** tetapi terhambat oleh bottleneck performa? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mesin OCR satu‑thread melahap file TIFF multi‑halaman, mengubah tugas cepat menjadi maraton.  
@@ -199,8 +195,3 @@ Selanjutnya, Anda dapat mengeksplor:
 - Menyebarkan solusi sebagai microservice di belakang endpoint REST untuk OCR on‑demand.
 
 Cobalah, sesuaikan jumlah thread, dan lihat seberapa cepat pipeline Anda menjadi. Jika mengalami kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

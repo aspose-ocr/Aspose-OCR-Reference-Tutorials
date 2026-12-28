@@ -22,10 +22,6 @@ title: Rozpoznat text z PNG v Javě – tutoriál Aspose OCR
 url: /cs/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznání textu z PNG v Javě – kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **recognize text from png**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste sami – mnoho vývojářů Java narazí na tento problém, když poprvé řeší extrakci dat z obrázků. Dobrou zprávou je, že Aspose OCR dělá celý proces téměř bezbolestný, a v tomto průvodci uvidíte přesně, jak **extract text from image java** projekty, zatímco **process image with OCR** provádíte způsobem bezpečným pro vlákna.
@@ -210,8 +206,3 @@ Právě jsme **recognize text from png** pomocí stručného Java programu, uká
 Neváhejte experimentovat – vyměňte obrázek, upravte počet vláken nebo změňte jazyk. OCR engine je dostatečně flexibilní pro většinu scénářů a s touto základnou je jeho rozšíření hračkou.
 
 Máte otázky nebo jste objevili chytrou optimalizaci? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

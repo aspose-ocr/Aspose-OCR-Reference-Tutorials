@@ -24,10 +24,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaných obrázků pomocí Aspose 
 url: /cs/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF ze skenovaných obrázků pomocí Aspose OCR
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** z faktury, která existuje jen na papíře, ale nevěděli jste, kde začít? S Aspose OCR můžete **vytvořit prohledávatelné PDF** během několika řádků C#—bez externích služeb, bez ručního kopírování a vkládání.  
@@ -203,8 +199,3 @@ A: Bezplatná zkušební verze omezuje na 20 stránek na dokument. Plná licence
 ## Závěr
 
 Nyní víte, jak **vytvořit prohledávatelné PDF**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

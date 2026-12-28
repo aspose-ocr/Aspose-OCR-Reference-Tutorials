@@ -23,10 +23,6 @@ title: OCR uitvoeren op afbeelding in C# – Complete Aspose OCR-tutorial
 url: /nl/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding in C# – Complete Aspose OCR‑tutorial
 
 Heb je ooit **OCR op afbeelding**‑bestanden moeten uitvoeren, maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars lopen vaak tegen die muur aan bij gescande documenten, bonnetjes of meertalige borden. Het goede nieuws? Met Aspose OCR kun je **OCR op afbeelding**‑bestanden uitvoeren in slechts een paar regels code, en krijg je schone, doorzoekbare tekst terug.
@@ -213,8 +209,3 @@ Je hebt zojuist geleerd hoe je **OCR op afbeelding**‑bestanden kunt uitvoeren 
 Voel je vrij om te experimenteren — verwissel de Hindi‑taal voor Engels, pas de pre‑processing aan, of verpak de code in een microservice. Als je ergens tegenaan loopt, zijn de Aspose‑forums en de officiële documentatie uitstekende plekken om dieper te duiken.
 
 Happy coding, en moge je afbeeldingen altijd kristalhelder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

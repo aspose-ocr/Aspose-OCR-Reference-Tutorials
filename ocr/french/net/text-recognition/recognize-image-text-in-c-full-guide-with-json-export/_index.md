@@ -23,10 +23,6 @@ title: Reconnaître le texte d'image en C# – Guide complet avec export JSON
 url: /fr/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître le texte d'image en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **reconnaître le texte d'image** à partir d'un reçu numérisé mais vous ne saviez pas quelle bibliothèque choisir ? Vous n'êtes pas le seul. Dans de nombreuses applications réelles — suiveurs de dépenses, processeurs de factures, même outils d'accessibilité — extraire les mots d'une image est le premier obstacle.  
@@ -248,8 +244,3 @@ Des questions sur la mise à l’échelle, la gestion des erreurs ou l’intégr
 ---
 
 ![Capture d’écran de la sortie JSON OCR – exemple de reconnaissance de texte d'image](https://example.com/ocr-example.png "exemple de reconnaissance de texte d'image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

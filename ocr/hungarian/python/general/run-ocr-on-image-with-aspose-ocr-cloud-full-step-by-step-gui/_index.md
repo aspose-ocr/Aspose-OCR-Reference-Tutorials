@@ -25,10 +25,6 @@ title: OCR futtatása képen az Aspose OCR Cloud használatával – Teljes lép
 url: /hu/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR futtatása – Teljes Aspose OCR Cloud bemutató
 
 Volt már szükséged arra, hogy képfájlokon OCR-t futtass, de a nyers kimenet egy összegabalyodott kusza szövegnek tűnt? Tapasztalatom szerint a legnagyobb gond nem maga a felismerés – a tisztítás. Szerencsére az Aspose OCR Cloud lehetővé teszi, hogy egy LLM post‑processzort csatolj, amely automatikusan *tisztítja az OCR szöveget*. Ebben a bemutatóban végigvezetünk mindenen, amire szükséged van: a **Hugging Face modell letöltésétől** a LLM konfigurálásáig, az OCR motor futtatásáig, és végül az eredmény finomításáig.
@@ -215,8 +211,3 @@ Ha már magabiztos vagy ebben a csővezetékben, gondolkodj el a következő kí
 Nyugodtan módosítsd a `gpu_layers` értékét, cseréld le a modellt, vagy csatlakoztasd a saját promptodat. A lehetőségek határtalanok, és a jelenlegi kód a kiindulópont.
 
 Boldog kódolást, és legyenek az OCR kimeneteid mindig tiszták! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

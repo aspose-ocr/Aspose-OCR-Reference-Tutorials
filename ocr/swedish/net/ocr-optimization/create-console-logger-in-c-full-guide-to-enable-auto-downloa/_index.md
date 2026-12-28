@@ -62,10 +62,6 @@ title: Skapa konsolloggare i C# – Fullständig guide för att möjliggöra aut
 url: /sv/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa konsolloggare i C# – Fullständig guide för att aktivera automatisk nedladdning & korrigera OCR‑text
 
 Har du någonsin funderat på hur du **skapar konsolloggare** i en .NET‑konsollapp samtidigt som du låter Aspose AI‑motorn ladda ner sin modell automatiskt? Om du kämpar med svajig OCR‑utdata är du inte ensam. I den här tutorialen kopplar vi in en enkel logger, slår på **enable auto download** för AI‑modellen och slutligen **correct OCR text** med Asposes stavningskontroll‑postprocessor. I slutet har du ett färdigt exempel som gör alla tre saker utan några mystiska steg.
@@ -354,8 +350,3 @@ De följande tutorialerna behandlar närliggande ämnen som bygger på teknikern
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

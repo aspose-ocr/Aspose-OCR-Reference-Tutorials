@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖像提取文字 – 逐步示範
 url: /zh-hant/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字（使用 Aspose OCR） – 步驟示範
 
 曾經需要**extract text from image**卻不知從何入手嗎？你並不孤單——許多開發者在首次處理收據掃描或身分驗證時都會遇到這個難題。好消息是？使用 Aspose OCR，你可以載入圖像、定義文字所在的精確區域，並在幾行程式碼內提取字元。
@@ -207,8 +203,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **Post‑processing** – 套用正規表達式或模糊比對，清理 OCR 的異常。  
 
 試試這些想法，調整矩形以符合你的文件，你將很快擁有穩健的文字提取管線。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

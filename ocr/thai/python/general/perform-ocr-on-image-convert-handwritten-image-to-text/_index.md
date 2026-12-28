@@ -22,10 +22,6 @@ title: ทำ OCR บนภาพ – แปลงภาพที่เขีย
 url: /th/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพ – การสกัดข้อความที่เขียนด้วยมือแบบ Full‑Stack
 
 เคยต้องการ **perform OCR on image** ไฟล์แต่ไม่แน่ใจว่าเอนจินจะอ่านลายมือที่ยุ่งยากได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันหลายกรณีในโลกจริง—เช่นสแกนเนอร์ใบเสร็จค่าใช้จ่ายหรือเครื่องมือจดบันทึก—คุณจะเจอรูปถ่ายของลายมือที่ต้องแปลงเป็นข้อความธรรมดา  
@@ -221,8 +217,3 @@ Meeting notes:
 จากนี้คุณอาจ **extract text from jpg** ไฟล์เป็นจำนวนมาก, ส่งผลลัพธ์ไปยังแอปจดบันทึก, หรือรวมกับการสังเคราะห์เสียงสำหรับการเข้าถึง ความเป็นไปได้ไม่มีขีดจำกัด และโค้ดข้างบนให้พื้นฐานที่มั่นคงสำหรับการทดลอง  
 
 มีวิธีการหรือฟอร์แมตไฟล์อื่นที่คุณอยากแชร์? หรือเทคนิค preprocessing ที่แปลกใหม่? แสดงความคิดเห็นและเราจะคุยต่อกันต่อไป ขอให้สนุกกับการเขียนโค้ดและเปลี่ยนลายมือเป็นทองดิจิทัล!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

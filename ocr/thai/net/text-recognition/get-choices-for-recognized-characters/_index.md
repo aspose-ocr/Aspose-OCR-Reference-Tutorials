@@ -49,10 +49,6 @@ url: /th/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลหลัง OCR – รับตัวเลือกอักขระ
 
 ## บทนำ
@@ -209,14 +205,8 @@ A: เอกสารอย่างเป็นทางการของ Aspo
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสกัดข้อความจากภาพโดยใช้ Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [ระบุอักขระที่อนุญาต OCR – ใช้ Aspose.OCR for .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

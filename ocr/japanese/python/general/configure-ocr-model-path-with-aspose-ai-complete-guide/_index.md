@@ -31,10 +31,6 @@ title: Aspose AIでOCRモデルパスを設定する – 完全ガイド
 url: /ja/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI で OCR モデルパスを設定する – 完全ガイド
 
 OCR モデルパスの **設定** が必要だったけど、どこから始めればいいか分からないことはありませんか？ 多くのプロジェクトで、モデルの場所はバグの隠れた原因になりがちです。特に自動ダウンロードやカスタムの後処理を行いたい場合は注意が必要です。このチュートリアルでは、モデルディレクトリの設定、オンデマンドダウンロードの有効化、そして **Aspose AI OCR** ヘルパーを使ったスペルチェッカー風の後処理プラグインの手順を、ステップバイステップで解説します。
@@ -200,8 +196,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

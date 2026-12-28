@@ -23,10 +23,6 @@ title: วิธีทำ OCR แบบเป็นชุดใน Java ด้�
 url: /th/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีทำ batch OCR** เมื่อคุณมีภาพ PNG หลายสิบภาพที่ต้องประมวลผลหรือไม่? คุณไม่ได้อยู่คนเดียว. นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อการสาธิตแบบภาพเดียวทำงานได้และงานจริงที่มีไฟล์หลายร้อยไฟล์เริ่มทำให้ CPU ทำงานหนักเกินไป.  
@@ -218,8 +214,3 @@ From here you might:
 ---
 
 ![แผนภาพแสดงกระบวนการ OCR แบบขนาน – วิธีทำ batch OCR บนหลายคอร์ของ CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

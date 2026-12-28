@@ -20,10 +20,6 @@ title: バッチOCRの方法 – スキャンからテキストを効率的に�
 url: /ja/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バッチ OCR の方法 – スキャンから効率的にテキストを抽出する
 
 大量のスキャンした PDF を正気でいながら **バッチ OCR** したいと思ったことはありませんか？ あなただけではありません—開発者は常に「スキャンから一括でテキストを抽出するにはどうすればいいのか？」と質問しています。 良いニュースは、数行の Python でその面倒な作業をスムーズな自動パイプラインに変えられることです。
@@ -224,8 +220,3 @@ print(data["text"])
 私たちは、スキャン画像のディレクトリ全体を **バッチ OCR** し、**スキャンからテキストを抽出** してクリーンな機械可読 JSON ファイルに変換する方法を紹介しました。アプローチは意図的にシンプルです—エンジンを一度設定し、フォルダを指すだけで、ライブラリが重い処理を担います。ここからは、
 
 - JSON を接続する
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

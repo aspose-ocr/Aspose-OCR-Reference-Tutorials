@@ -31,10 +31,6 @@ title: C#'da OCR güven puanları – Tam Kılavuz
 url: /tr/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'de OCR güven puanları – Tam Kılavuz
 
 Bir görüntüden *extract text from image* gerektiğinde **OCR confidence scores** merak ettiniz mi? Belki harcama takibi için **read receipt image** dosyalarını okumaya çalışıyorsunuz ve motorun hangi karakterlerden emin olmadığını bilmek istiyorsunuz. İyi haber? Aspose.OCR ile sadece birkaç C# satırıyla bir JPG'den confidence percentages, bounding boxes ve plain text alabilirsiniz.
@@ -254,14 +250,8 @@ Kodlamaktan keyif alın ve confidence score'larınız her zaman yüksek olsun!
 
 ![Console output showing OCR confidence scores and bounding boxes for a receipt
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 - [Aspose.OCR kullanarak dil seçimiyle C#'de görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntü Tanıma'da Tanınan Karakterler İçin OCR Karakter Seçeneklerini Nasıl Alırsınız](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Görüntü Tanıma'da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية استخدام OCR في C# – استخراج النص من ا
 url: /ar/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في C# – استخراج النص من المسح الضوئي بسرعة
 
 هل تساءلت يومًا **كيفية استخدام OCR** لاستخراج نص قابل للقراءة من مجموعة من ملفات TIFF الممسوحة ضوئيًا؟ لست الوحيد. في العديد من المشاريع الواقعية—مثل رقمنة الفواتير، أرشفة الوثائق التاريخية، أو ببساطة جعل ملفات PDF قابلة للبحث—يحتاج المطورون إلى طريقة موثوقة **لاستخراج النص من المسح الضوئي** دون عناء.
@@ -256,8 +252,3 @@ class Program
 | **GPU غير مكتشف** رغم ضبط `UseGpu = true` | المحرك يعود صامتًا إلى CPU، لكن يمكنك التحقق من `ocrEngine.IsGpuAvailable` بعد الإنشاء. |
 | **حزمة اللغة الخاطئة** تؤدي إلى مخرجات مشوشة | دائمًا اضبط `ocrEngine.Language` صراحةً؛ الافتراضي قد يكون `Language.Unknown`. |
 | **مسار الملف يحتوي على أحرف Unicode** | استخدم `Path.GetFullPath` للتطبيع، أو أضف البادئة `@"\\?\"` على Windows إذا تجاوزت المسارات |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

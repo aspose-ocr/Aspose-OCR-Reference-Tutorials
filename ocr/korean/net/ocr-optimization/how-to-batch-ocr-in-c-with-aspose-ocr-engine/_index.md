@@ -51,10 +51,6 @@ title: C#와 .NET을 사용하여 Aspose OCR GPU로 배치 OCR 수행하는 방�
 url: /ko/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU를 사용한 C# .NET 배치 OCR 방법
 
 수백 개의 스캔 페이지를 빠르게 **batch OCR** 해야 한다면, Aspose OCR GPU 엔진은 이미지와 TIFF 파일에서 텍스트를 한 번에 인식할 수 있는 빠르고 안정적인 방법을 제공합니다. 이 가이드에서는 .NET 프로젝트를 설정하고, GPU 가속을 활성화하며, 직접 보일러플레이트 코드를 작성하지 않고 전체 이미지 폴더를 처리하는 방법을 보여줍니다.
@@ -277,8 +273,3 @@ class GpuBatchDemo
 
 - [GPU 가속을 사용한 C#에서 OCR 사용 방법: 이미지에서 텍스트 추출](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Aspose OCR GPU 가속 C#로 이미지에서 텍스트 인식](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

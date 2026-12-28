@@ -21,10 +21,6 @@ title: Batch PDF OCR with GPU – Fast Text Extraction Guide
 url: /net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch PDF OCR with GPU – Fast Text Extraction Guide
 
 Need to run **batch PDF OCR with GPU** to speed up massive document processing? In this guide we’ll show you how to **extract text from PDF** files using Aspose.OCR’s **GPU‑accelerated OCR** engine. Whether you’re handling thousands of invoices or scanning legal archives, the ability to set OCR language and fire up the GPU can shave minutes—or even hours—off your workload.
@@ -254,8 +250,3 @@ You’ve just mastered **batch PDF OCR with GPU**, learned how to **extract text
 Give it a spin on your own dataset—tweak the language list, experiment with different GPU devices, or wrap the logic in a background service. The sky’s the limit when you combine high‑performance OCR with modern .NET tooling.
 
 Got questions, or ran into an edge case not covered here? Drop a comment or open an issue on the Aspose forums. Happy coding, and may your OCR runs be fast and error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

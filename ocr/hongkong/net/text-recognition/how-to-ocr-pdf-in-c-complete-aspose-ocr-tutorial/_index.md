@@ -20,10 +20,6 @@ title: 如何在 C# 中對 PDF 進行 OCR – 完整的 Aspose OCR 教程
 url: /zh-hant/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何 OCR PDF – 完整的 Aspose OCR 教程（C#）
 
 有沒有想過 **如何 OCR PDF** 檔案，當內建的文字層缺失或損壞時？也許你有一本巨大的電子書，需要 **從 PDF 中擷取文字**，而不必逐頁手動複製。在本教學中，我們將逐步說明一個實用的解決方案，使用 Aspose OCR for C#。完成後，你將能夠 **執行 OCR PDF** 在任何文件——無論大小——並取得乾淨、可搜尋的文字。
@@ -237,8 +233,3 @@ A: 將密碼作為第三個參數傳入：`ocrEngine.RecognizePdf(path, selected
 試著在自己的 PDF 上執行，調整頁面清單，看看多快就能將無法閱讀的掃描檔轉換為可搜尋的文字。祝開發愉快！
 
 ![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

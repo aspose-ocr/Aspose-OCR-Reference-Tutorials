@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث من PNG – دليل Java ال
 url: /ar/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من PNG – دليل Java الكامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئياً لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يواجهون هذه المشكلة باستمرار عند بناء خطوط معالجة المستندات. الخبر السار؟ ببضع أسطر من Java و Aspose OCR يمكنك **تحويل الصورة إلى PDF**، وإدراج نص مخفي، والحصول على مستند قابل للبحث تمامًا.
@@ -194,8 +190,3 @@ Searchable PDF created at: YOUR_DIRECTORY/output.pdf
 ما الخطوة التالية؟ جرّب معالجة دفعة من الفواتير الممسوحة في حلقة، خزن النص المخفي في قاعدة بيانات للبحث النصي الكامل، أو جرب لغات مختلفة وتقنيات ما قبل معالجة الصور. نفس النمط يعمل مع صيغ أخرى—فقط استبدل ملف الإدخال وستتمكن من **تحويل الصورة إلى PDF قابل للبحث** في لحظات.
 
 هل لديك أسئلة أو تواجه مشاكل؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

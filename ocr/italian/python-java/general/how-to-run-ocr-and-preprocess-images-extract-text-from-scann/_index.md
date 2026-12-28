@@ -23,10 +23,6 @@ title: Come eseguire OCR e pre‑elaborare le immagini – Estrarre il testo da 
 url: /it/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR – Guida completa per estrarre testo dalle immagini
 
 Ti sei mai chiesto **come eseguire OCR** su un modulo scansionato disordinato e ottenere testo pulito e ricercabile? Non sei l'unico. In molti progetti reali l'immagine grezza è piena di macchie, illuminazione non uniforme e altre stranezze che fanno inciampare l'OCR pronto all'uso.  
@@ -175,8 +171,3 @@ Queste estensioni ti permettono di scalare la soluzione da un singolo modulo a u
 Abbiamo coperto **come eseguire OCR** dall'inizio alla fine, mostrato **come pre‑elaborare l'immagine** per **ridurre il rumore**, e dimostrato **come estrarre testo dall'immagine** con uno script pulito e riproducibile. Il punto chiave? Alcuni filtri semplici—binarizzazione e median blur—possono trasformare una scansione rumorosa in una fonte affidabile di dati, risparmiandoti ore di pulizia manuale.
 
 Prova lo script con i tuoi documenti, regola le soglie e osserva la precisione migliorare. Quando sei pronto, esplora l'elaborazione batch o integra l'output in un database per archivi ricercabili. Buona programmazione, e che il tuo OCR sia sempre impeccabile!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

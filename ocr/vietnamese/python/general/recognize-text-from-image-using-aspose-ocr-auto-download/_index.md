@@ -34,10 +34,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – tự đ�
 url: /vi/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh với Aspose OCR – hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng kết quả OCR lại rối tung như một đống hỗn độn? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, đầu ra thô thường thiếu dấu câu, nhầm lẫn các con số, hoặc thậm chí thất bại hoàn toàn trên các bản quét chất lượng thấp.  
@@ -100,8 +96,6 @@ Nếu đường dẫn file sai, bạn sẽ nhận được lỗi `FileNotFoundEr
 
 Đây là phần “ma thuật”. Bằng cách bật một vài thuộc tính, bạn chỉ đạo Aspose tải mô hình Qwen2.5‑3B‑Instruct mới nhất từ Hugging Face lần đầu chạy. Các lần chạy tiếp theo sẽ sử dụng bản đã cache, vì vậy không còn chi phí mạng sau lần tải đầu tiên.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -109,8 +103,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cách OCR Văn bản Hình ảnh theo Ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

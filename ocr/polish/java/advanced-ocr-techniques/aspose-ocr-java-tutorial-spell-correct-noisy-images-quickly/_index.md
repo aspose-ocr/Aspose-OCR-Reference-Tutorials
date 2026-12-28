@@ -29,10 +29,6 @@ title: aspose ocr java tutorial – Szybko koryguj pisownię zaszumionych obraz�
 url: /pl/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Szybka korekta pisowni w zaszumionych obrazach
 
 Zastanawiałeś się kiedyś, jak zamienić rozmyte, pełne plamek skany w wyraźny, czytelny tekst przy użyciu Javy? Nie jesteś sam. W tym **aspose ocr java tutorial** przeprowadzimy Cię przez dokładne kroki, aby załadować licencję, włączyć korektę pisowni i wyciągnąć czyste ciągi znaków z zaszumionego obrazu.  
@@ -197,7 +193,6 @@ Wypróbuj kod, eksperymentuj z różnymi obrazami i pozwól, aby silnik korekty 
 
 ![Zrzut ekranu wyniku OCR w konsoli – aspose ocr java tutorial](/images/ocr-console-output.png "wynik aspose ocr java tutorial")
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -205,8 +200,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które budują na tech
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-basics/)
 - [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

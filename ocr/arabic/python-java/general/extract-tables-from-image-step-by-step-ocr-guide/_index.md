@@ -22,10 +22,6 @@ title: استخراج الجداول من الصورة – دليل OCR خطوة
 url: /ar/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الجداول من الصورة – دليل OCR كامل
 
 هل احتجت يوماً إلى **استخراج الجداول من صورة** لكن لم تعرف من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتوي ملف PDF أو لقطة شاشة على بيانات جدولة يجب تحويلها إلى صفوف وأعمدة قابلة للتحرير. الخبر السار؟ بضع أسطر من كود Python، مقترنة بمحرك OCR قوي، يمكنها تحويل تلك الصورة إلى جدول بيانات قابل للاستخدام في ثوانٍ.
@@ -255,8 +251,3 @@ Row2Col1   Row2Col2   Row2Col3
 ما الخطوة التالية؟ جرّب إمداد محرك OCR بصفحة PDF محوّلة إلى صورة، أو جرب لغات وخطوط مختلفة. يمكنك أيضًا توجيه الـ DataFrames مباشرة إلى قاعدة بيانات أو أداة تقارير—الخيال هو الحد.
 
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في مشاركته، وضع نجمة على المستودع الذي يستضيف الـ SDK، أو ترك تعليق بأفكارك الخاصة. برمجة سعيدة، ولتكون جداولك دائمًا مُستخرجة بدقة! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

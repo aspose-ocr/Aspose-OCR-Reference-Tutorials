@@ -50,10 +50,6 @@ title: วิธีแสดงรายการโมเดลด้วย Asp
 url: /th/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแสดงรายการโมเดลด้วย Aspose AI – คู่มือฉบับเต็ม
 
 วิธีการแสดงรายการโมเดลด้วย Aspose AI เป็นคำถามที่มักเกิดขึ้นทันทีที่คุณเริ่มทดลองใช้โมเดลภาษาใหญ่ใน Python ในบทเรียนนี้เราจะอธิบายการเปิด **auto download**, การกำหนดค่าแคชในเครื่อง, และการดึงโมเดลโดยตรงจาก Hugging Face—เพื่อให้คุณเริ่มทำงานได้โดยไม่ต้องค้นหาไฟล์ด้วยตนเอง
@@ -282,8 +278,3 @@ if __name__ == "__main__":
 - [วิธีการประมวลผลภาพ OCR เป็นชุดด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [วิธีการตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
 - [วิธีการดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

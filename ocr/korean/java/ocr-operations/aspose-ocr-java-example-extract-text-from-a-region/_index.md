@@ -19,10 +19,6 @@ title: 'Aspose OCR Java 예제: 영역에서 텍스트 추출'
 url: /ko/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 예제: 영역에서 텍스트 추출
 
 이미지에서 필요한 부분만 추출할 수 있는 **Aspose OCR Java 예제**를 찾고 계신가요? 이 가이드에서는 **OCR을 위한 이미지 로드**와 **영역에서 텍스트 추출**을 단계별로 살펴보겠습니다. 인보이스 번호, 양식 필드 또는 큰 이미지 안에 숨겨진 데이터 조각을 추출하는 데 적합합니다.
@@ -165,8 +161,3 @@ java -cp ".:aspose-ocr-23.10.jar" RegionOcrExample
 ---
 
 *행복한 코딩 되세요! 문제가 발생하면 아래에 댓글을 남기거나, 커뮤니티가 실제 레이아웃에 대한 팁을 공유하는 Aspose 포럼을 확인해 보세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

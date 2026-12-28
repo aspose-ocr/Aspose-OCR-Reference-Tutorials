@@ -23,10 +23,6 @@ title: استخراج النص من ملفات TIFF باستخدام OCR دفع�
 url: /ar/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من ملفات TIFF – دليل كامل لمعالجة OCR دفعة
 
 هل احتجت يوماً إلى **استخراج النص من ملفات TIFF** لكن شعرت بأن مرحلة المعالجة الدفعة عائق؟ لست وحدك. في العديد من مشاريع أتمتة المستندات، يمكن أن يصبح التعامل مع عشرات الصور عالية الدقة بصيغة TIF عبئاً كبيراً—خاصةً عندما تريد الحصول على تغذية راجعة مباشرة حول التقدم.
@@ -245,8 +241,3 @@ class BatchDemo
 من هنا يمكنك دمج المخرجات في قواعد بيانات، إنشاء ملفات PDF قابلة للبحث، أو تمرير النص إلى خطوط أنابيب NLP لاحقة. السماء هي الحد—جرّب إعدادات اللغة، تعديل DPI، والتنفيذ المتوازي لتناسب عبء عملك الخاص.
 
 هل لديك أسئلة أو تريد مشاركة تعديلك للدفعة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

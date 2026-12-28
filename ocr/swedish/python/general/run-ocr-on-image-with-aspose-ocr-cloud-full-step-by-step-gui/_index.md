@@ -22,10 +22,6 @@ title: Kör OCR på bild med Aspose OCR Cloud – Fullständig steg‑för‑ste
 url: /sv/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör OCR på bild – Komplett Aspose OCR Cloud-handledning
 
 Har du någonsin behövt köra OCR på bildfiler men den råa utskriften såg ut som en rörig röra? Enligt min erfarenhet är den största smärtan inte igenkänningen i sig – det är rengöringen. Lyckligtvis låter Aspose OCR Cloud dig bifoga en LLM‑postprocessor som automatiskt kan *rensa OCR‑text* . I den här handledningen går vi igenom allt du behöver: från **nedladdning av en Hugging Face-modell** till konfiguration av LLM, körning av OCR‑motorn och slutligen polering av resultatet.
@@ -194,8 +190,3 @@ Om du är bekväm med detta pipeline, överväg att experimentera med:
 Känn dig fri att justera `gpu_layers`‑värdet, byta modell eller ansluta din egen prompt. Himlen är gränsen, och koden du har nu är startplattan.
 
 Lycka till med kodandet, och må dina OCR‑resultat alltid vara rena! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

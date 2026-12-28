@@ -22,10 +22,6 @@ title: 'Tutorial de OCR em C#: Reconhecer Texto em Imagens PNG'
 url: /pt/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Reconhecer Texto de Imagens PNG
 
 Já precisou de um **c# ocr tutorial** que possa transformar uma fatura escaneada em texto editável em apenas algumas linhas de código? Você não está sozinho. Seja construindo uma ferramenta de automação de faturamento ou apenas tentando extrair dados de uma captura de tela, reconhecer texto de imagens PNG é um ponto crítico comum. Neste guia, percorreremos um exemplo completo, pronto‑para‑executar que mostra *como extrair texto de arquivos de imagem*, carrega automaticamente o módulo de idioma cirílico e imprime o resultado no console.
@@ -209,8 +205,3 @@ A partir daqui você pode expandir: integrar a saída OCR em um banco de dados, 
 Se você encontrar algum problema — seja uma DLL ausente, um timeout de rede ao buscar o módulo cirílico, ou caracteres inesperados — consulte novamente a tabela “Variações Comuns e Casos de Borda”. E, claro, a documentação da Aspose (linkada nos comentários do código) é um próximo passo sólido para personalizações mais avançadas.
 
 Feliz codificação, e que seus resultados de OCR sejam sempre cristalinos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 C# 中从图像提取文本 – 完整 OCR 教程
 url: /zh/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本（C#） – 完整 OCR 教程
 
 是否曾经需要 **extract text from image**，但不确定哪个库能够兼顾速度 *和* 准确性？你并不孤单——许多开发者在构建文档数字化流水线时都会遇到这个难题。好消息是？使用 Aspose OCR，你几乎可以从任何位图中提取文本，并且只需几行代码，就能让 GPU 加速在后台嗡嗡作响。
@@ -197,8 +193,3 @@ A: 在调用 `RecognizeImage` 之前，将 `ocrEngine.Language = OcrLanguage.Spa
 现在你拥有了一套完整的 **C# OCR tutorial**，准确演示了 **how to extract text** 的方法，利用 GPU 加速，并优雅地处理多页文件。按照上述步骤，你可以将 Aspose OCR 集成到任何 .NET 项目中，快速将图片转换为可搜索、可编辑的文本。
 
 准备好迎接下一个挑战了吗？尝试关闭 GPU 标志以观察性能差异，或尝试不同的图像格式，如 PNG 或 JPEG。无限可能，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

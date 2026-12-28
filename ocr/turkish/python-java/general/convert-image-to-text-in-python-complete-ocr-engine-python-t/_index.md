@@ -31,10 +31,6 @@ title: Python’da Görüntüyü Metne Dönüştür – Tam OCR Motoru Python E�
 url: /tr/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Metne Dönüştürme Python’da – Tam OCR Motoru Python Öğreticisi
 
 Hiç **convert image to text** yapmanız gerektiğinde hangi kütüphaneye güveneceğinizi bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, taranmış bir makbuzdan ya da bir işaret levhasının fotoğrafından karakter çıkarmaya ilk kez çalıştıklarında bu engelle karşılaşıyor. İyi haber? Python'un OCR ekosistemi işi neredeyse ağrısız hale getiriyor.
@@ -173,8 +169,6 @@ Bu ince ayarlar, genellikle vasat bir **python ocr example**'ı üretim‑düzey
 
 Aşağıda, tüm parçaları bir araya getiren eksiksiz, çalıştırmaya hazır betik bulunmaktadır. `convert_image_to_text.py` olarak kaydedin ve `python convert_image_to_text.py` komutuyla çalıştırın.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
@@ -182,8 +176,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntüye OCR Uygula](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

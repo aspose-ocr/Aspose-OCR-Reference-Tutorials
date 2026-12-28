@@ -60,10 +60,6 @@ title: 使用 Aspose OCR 与 AI 提取图像文字 – 完整分步指南
 url: /zh/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 与 AI 提取文本图像 – 完整分步指南
 
 有没有想过如何在不花大价钱购买云服务的情况下 **提取文本图像** 内容？你并不孤单。许多开发者在原始 OCR 输出看起来像一团乱麻时会卡住，尤其是在噪声较大的扫描件上。
@@ -281,8 +277,3 @@ def fix_with_formatting(text, _):
 - [从图像中提取文本 – Aspose.OCR .NET OCR 优化](/ocr/english/net/ocr-optimization/)
 - [使用 Aspose.OCR 在 C# 中进行语言选择的图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

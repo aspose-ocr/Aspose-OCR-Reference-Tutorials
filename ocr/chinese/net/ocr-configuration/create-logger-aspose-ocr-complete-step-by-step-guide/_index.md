@@ -44,10 +44,6 @@ title: 创建日志记录器 Aspose OCR – 完整的逐步指南
 url: /zh/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Logger Aspose OCR – 完整分步指南
 
 是否曾经需要 **create logger Aspose OCR**，但不确定日志记录器在 AI 流程中的位置？你并不孤单。在许多真实项目中，OCR 引擎承担了大部分工作，但如果没有合适的日志记录器，你将错失宝贵的诊断信息，尤其是在添加 **Aspose OCR AI** 拼写检查后处理器时。
@@ -282,8 +278,3 @@ class Program
 - [Aspose OCR 教程 – 光学字符识别](/ocr/english/)
 - [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 提取图像文字（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

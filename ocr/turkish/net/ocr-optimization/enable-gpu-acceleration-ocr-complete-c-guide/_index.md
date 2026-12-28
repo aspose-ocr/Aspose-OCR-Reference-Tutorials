@@ -50,10 +50,6 @@ title: GPU Hızlandırmalı OCR'yi Etkinleştir – Tam C# Rehberi
 url: /tr/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU Hızlandırmalı OCR'yi Etkinleştirme – Tam C# Kılavuzu
 
 C# projesinde **GPU hızlandırmalı OCR'yi etkinleştirmek** için hiç kendinizi kaybettiğiniz oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, özellikle TIF dosyalarından büyük taramalarda yüksek verimli metin çıkarımı gerektiğinde bir duvara çarpar. İyi haber? Aspose.OCR ile sadece birkaç satırda **GPU hızlandırmalı OCR'yi etkinleştirebilir**, **OCR dilini ayarlayabilir** ve **TIF** görüntülerinden metin tanıyabilirsiniz.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile çoklu dillerde görüntü metni tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Hur man utför OCR i Java – Komplett guide för att extrahera text frå
 url: /sv/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i Java – Komplett guide för att extrahera text från bilder
 
 Har du någonsin undrat **how to perform OCR** på en bild du tog med din telefon? Du är inte ensam. Oavsett om du bygger en kvittoskanningsapp eller bara behöver dra ut text från en skannad PDF, **how to perform OCR** i Java är en färdighet som snabbt lönar sig. I den här handledningen går vi igenom ett praktiskt exempel som **extracts text from image**‑filer, **converts image to text**, och till och med visar hur du **read text from jpg** med bara några rader kod.
@@ -237,8 +233,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: التعرف على النص في الصورة باستخدام Aspose OC
 url: /ar/net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text image with Aspose OCR – دليل C# الكامل
 
 هل احتجت يوماً إلى **recognize text image** لكن النتائج كانت غير واضحة أو بطيئة بشكل مؤلم؟ لست وحدك. سواءً كنت تمسح فاتورة عالية الدقة أو تستخرج بيانات من عقد ممسوح، الحصول على مخرجات نظيفة وموثوقة أمر حاسم. في هذا الدرس سنستعرض مثالاً كاملاً جاهزاً للتنفيذ يقوم بـ **recognize text image** من ملف عالي الدقة، **extract text image**، وحتى **set OCR language** للحصول على أفضل دقة—كل ذلك مع الاستفادة من تسريع الـ GPU.
@@ -282,8 +278,3 @@ Amount Due: $2,340.00
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

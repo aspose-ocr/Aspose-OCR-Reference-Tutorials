@@ -22,10 +22,6 @@ title: วิธีปรับแนวภาพ – คู่มือ OCR เ
 url: /th/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการ Deskew รูปภาพ – คู่มือ OCR เร่งความเร็วด้วย GPU
 
 เคยสงสัย **วิธีการ deskew รูปภาพ** เมื่อใบเสร็จของคุณมุมเอียงแปลก ๆ ไหม? คุณไม่ได้อยู่คนเดียว; ภาพเอียงอาจทำให้ใบเสร็จที่อ่านได้ชัดเจนกลายเป็นข้อความสับสน ข่าวดีคือด้วยโค้ด Python เพียงไม่กี่บรรทัดคุณสามารถทำ auto‑deskew, เพิ่มคอนทราสต์, และดึงข้อความล้วนออกมาได้—ไม่ต้องใช้ Photoshop ด้วยตนเอง  
@@ -200,8 +196,3 @@ python deskew_and_ocr.py
 ลองใช้กับใบเสร็จของคุณเอง ปรับระดับคอนทราสต์ตามต้องการ แล้วปล่อยให้ OCR ทำงานหนัก หากเจอปัญหาให้กลับไปดูตารางกรณีขอบด้านบน—ส่วนใหญ่แก้ได้ด้วยการปรับค่าเล็กน้อย
 
 ขอให้สนุกกับการเขียนโค้ด และขอให้ภาพของคุณตรงและสว่างเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

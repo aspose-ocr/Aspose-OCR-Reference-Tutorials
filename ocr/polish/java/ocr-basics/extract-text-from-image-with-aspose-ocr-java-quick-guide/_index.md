@@ -71,10 +71,6 @@ title: Jak przekonwertować obraz na ciąg znaków przy użyciu Aspose OCR w Jav
 url: /pl/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować obraz na ciąg znaków przy użyciu Aspose OCR w Javie
 
 Jeśli potrzebujesz **convert image to string** szybko i niezawodnie, Aspose OCR dla Javy jest jednym z najdokładniejszych, gotowych rozwiązań. Niezależnie od tego, czy masz zeskanowany paragon, zrzut ekranu PNG etykiety, czy wielostronicowy PDF, który chcesz przekształcić w przeszukiwalny tekst, ten samouczek przeprowadzi Cię przez każdy krok — od dodania biblioteki do projektu, załadowania obrazu, rozpoznania znaków, aż po użycie otrzymanego ciągu w Twojej aplikacji.
@@ -280,11 +276,3 @@ A: Nie. Aspose OCR jest czystą biblioteką Java; wszystkie komponenty natywne s
 - [Aspose OCR Java Konwersja obrazu do HTML – pełny przewodnik krok po kroku](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Wsadowe OCR obrazów w Javie – szybkie wyodrębnianie tekstu z plików PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Wykrywanie języka obrazu przy użyciu Aspose OCR – samouczek Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

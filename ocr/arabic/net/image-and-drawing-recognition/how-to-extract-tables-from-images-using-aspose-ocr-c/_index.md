@@ -23,10 +23,6 @@ title: كيفية استخراج الجداول من الصور باستخدام
 url: /ar/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج الجداول من الصور باستخدام Aspose OCR (C#)
 
 هل تساءلت يومًا **كيفية استخراج الجداول** من فاتورة ممسوحة ضوئيًا أو لقطة شاشة لجدول بيانات؟ لست وحدك. في العديد من المشاريع الواقعية نحتاج إلى تحويل صورة جدول إلى شيء يمكننا الاستعلام عنه—عادةً ملف CSV أو DataTable. الخبر السار؟ Aspose OCR يجعل ذلك سهلًا للغاية، ويمكنك القيام به ببضع أسطر من C# فقط.
@@ -258,8 +254,3 @@ extractedTables[0].SaveXls(@"C:\Output\invoice_table.xls");
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات أو لديك أفكار لتحسين الشرح، اترك تعليقًا أدناه. سنحلها معًا.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

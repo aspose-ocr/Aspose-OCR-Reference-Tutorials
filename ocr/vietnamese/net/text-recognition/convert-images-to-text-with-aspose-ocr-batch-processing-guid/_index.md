@@ -53,10 +53,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản Với Aspose OCR – Hướ
 url: /vi/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản với Aspose OCR – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi hình ảnh thành văn bản** mà không cần mở từng tệp một bằng tay? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **xử lý hình ảnh với OCR** ở quy mô lớn, đặc biệt khi yêu cầu đầu ra chỉ là dòng đầu tiên của mỗi tài liệu.  
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Batch OCR Hình Ảnh với Danh Sách trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Trích Xuất Văn Bản từ Hình Ảnh bằng OCR trên Thư Mục](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Trích Xuất Văn Bản Hình Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

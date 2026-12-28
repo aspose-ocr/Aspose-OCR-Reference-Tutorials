@@ -72,10 +72,6 @@ url: /sv/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man förbättrar OCR‑noggrannhet – beräkna snedvinkel från URI
 
 ## Introduktion
@@ -104,8 +100,6 @@ Att beräkna snedvinkeln bestämmer hur mycket en bild är roterad, vilket gör 
 - **Förbättrad noggrannhet:** Räta upp bilder ger upp till 30 % färre igenkänningsfel.  
 - **Automationsvänligt:** Att känna till rotationen låter dig **auto‑rotera bilder** innan vidare bearbetning.  
 - **Prestandaförbättring:** Minskar behovet av manuell bildkorrigering och snabbar upp batch‑jobb med i genomsnitt 20 %.
-
-
 
 ## Förutsättningar
 
@@ -206,15 +200,8 @@ A: Se [dokumentationen](https://reference.aspose.com/ocr/net/) för detaljerad i
 **Testad med:** Aspose.OCR för .NET 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Beräkna snedvinkel för OCR‑bildförbehandling](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/net/ocr-optimization/)
 - [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

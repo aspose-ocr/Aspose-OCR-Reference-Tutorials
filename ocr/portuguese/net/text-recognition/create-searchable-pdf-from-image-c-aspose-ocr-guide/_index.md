@@ -24,10 +24,6 @@ title: Criar PDF pesquisável a partir de imagem – Guia de OCR Aspose em C#
 url: /pt/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie PDF pesquisável a partir de Imagem – Guia C# Aspose OCR
 
 Já precisou **criar PDF pesquisável** a partir de uma foto escaneada, mas não sabia por onde começar? Talvez você tenha um recibo em PNG, um JPEG de um contrato ou qualquer bitmap que queira transformar em um PDF que realmente possa ser pesquisado. Esse é um ponto de dor comum, especialmente quando você lida com escaneamentos antigos que ficam parados em uma pasta.
@@ -230,8 +226,3 @@ Agora você tem uma receita completa e pronta para produção para **criar PDF p
 Qual o próximo passo? Experimente adicionar uma marca d’água, criptografar o PDF ou alimentar o texto extraído em um índice de busca como Elasticsearch. As possibilidades são infinitas, e o mesmo padrão — carregar → reconhecer → salvar — servirá bem para qualquer fluxo de trabalho orientado a OCR.
 
 Se encontrar algum obstáculo ou tiver um caso de uso interessante para compartilhar, deixe um comentário abaixo. Boa codificação e aproveite para transformar aqueles escaneamentos teimosos em ouro pesquisável!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από εικόνα σε C# – Οδηγ�
 url: /el/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από εικόνα σε C# – Οδηγός βήμα‑βήμα για Offline OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από εικόνα** αλλά η εφαρμογή σας δεν μπορεί να βασιστεί σε σύνδεση στο διαδίκτυο; Ίσως δημιουργείτε έναν ασφαλή σαρωτή που τρέχει σε περιβάλλον sandbox, ή απλώς θέλετε να αποφύγετε τις καθυστερήσεις. Σε κάθε περίπτωση, το καλό νέο είναι ότι το Aspose.OCR σας επιτρέπει να **αναγνωρίζετε κείμενο από png** αρχεία εντελώς offline.  
@@ -189,8 +185,3 @@ image = image.ConvertToGrayscale();
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε το English language pack με άλλη γλώσσα, πειραματιστείτε με προεπεξεργασία εικόνας (thresholding, deskew), ή τροφοδοτήστε το OCR output σε pipeline φυσικής γλώσσας για ανάλυση συναισθήματος. Οι δυνατότητες είναι απεριόριστες όταν συνδυάζετε offline OCR με σύγχρονα εργαλεία .NET.
 
 Καλή προγραμματιστική, και εύχομαι τα scans σας να είναι πάντα crystal clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何在 C# 中非同步 OCR – 完整逐步指南
 url: /zh-hant/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中非同步 OCR – 完整步驟指南
 
 Ever wondered **how to async OCR in C#** without blocking your UI thread? You're not the only one. When you need to pull text from scanned documents while keeping a responsive app, asynchronous OCR is the secret sauce. In this tutorial we’ll walk through the exact steps to perform async OCR with Aspose OCR, explain why each piece matters, and give you a ready‑to‑run sample that you can drop into any .NET project.
@@ -180,8 +176,3 @@ Total elapsed time: 842 ms
 對 **Aspose OCR async** 有任何疑問，或需要針對特定情境調整程式碼，歡迎在下方留言，祝開發順利！
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

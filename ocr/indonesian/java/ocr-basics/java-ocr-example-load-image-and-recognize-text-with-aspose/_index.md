@@ -42,10 +42,6 @@ title: Contoh OCR Java – Muat Gambar dan Kenali Teks dengan Aspose
 url: /id/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Java OCR – Memuat Gambar dan Mengenali Teks dengan Aspose
 
 Pernah bertanya-tanya bagaimana cara **java ocr example** dengan cepat mengambil teks dari sebuah gambar? Anda bukan satu-satunya—para pengembang terus-menerus perlu mengubah struk yang dipindai, kartu ID, atau bahkan tangkapan layar menjadi string yang dapat diedit. Kabar baiknya? Dengan Aspose.OCR untuk Java Anda dapat memuat gambar, menjalankan OCR, dan mendapatkan teks bersih hanya dalam beberapa baris.
@@ -229,8 +225,3 @@ Ada pertanyaan lebih lanjut atau ingin berbagi kasus penggunaan menarik? Tinggal
 - [mengenali gambar teks dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 從 PNG 識別文字 – Aspose OCR C# JSON‑L 教程
 url: /zh-hant/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 png 識別文字 – 完整 Aspose OCR C# 指南
 
 有沒有曾經需要 **從 png 識別文字** 檔案，但不確定哪個函式庫能提供乾淨、逐行的結果？你並不孤單。在許多小型企業應用程式中，收據以 PNG 圖片形式存在，提取金額、日期或商家名稱是每日的痛點。
@@ -242,8 +238,3 @@ class JsonLExample
 試著用幾張範例收據跑一遍，調整信心門檻，你會發現雜亂的影像堆疊很快就能變成可供分析的結構化資料。熟練後，可探索批次處理或加入小型機器學習模型，自動分類費用類別。
 
 有任何問題或發現妙招嗎？歡迎在下方留言——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

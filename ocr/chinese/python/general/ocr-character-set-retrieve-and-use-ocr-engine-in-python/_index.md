@@ -27,10 +27,6 @@ title: OCR字符集 – 在Python中检索和使用OCR引擎
 url: /zh/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR字符集 – 在Python中检索和使用OCR引擎
 
 想了解您的库支持的 **ocr character set** 吗？在本教程中，我们将向您展示如何 **use OCR engine** 查询不同脚本的支持字符，以及这对实际项目为何重要。
@@ -225,7 +221,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -233,8 +228,3 @@ def plot_character_grid(chars, title="OCR Character Set"):
 - [Aspose OCR 教程 – 光学字符识别](/ocr/english/)
 - [OCR 后处理 – 获取字符选项](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Recognize Text from Image in C# – Full OCR Example
 url: /net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recognize Text from Image in C# – Full OCR Example
 
 Ever wondered how to **recognize text from image** in a C# application without pulling your hair out over blurry scans? You’re not alone. Whether you’re digitizing receipts, extracting data from forms, or just playing with AI‑powered image tricks, getting clean OCR results hinges on proper preprocessing—think auto deskew image and noise reduction.  
@@ -270,17 +266,10 @@ Now you can take this skeleton, plug in your own images, and start extracting da
 
 If this guide helped you get unstuck, drop a comment, share your results, or ping me on GitHub—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

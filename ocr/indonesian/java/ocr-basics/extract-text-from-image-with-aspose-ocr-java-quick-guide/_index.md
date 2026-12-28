@@ -70,10 +70,6 @@ title: Cara mengonversi gambar menjadi string dengan Aspose OCR di Java
 url: /id/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi gambar menjadi string dengan Aspose OCR di Java
 
 Jika Anda perlu **mengonversi gambar menjadi string** dengan cepat dan andal, Aspose OCR untuk Java adalah salah satu solusi paling akurat yang siap pakai. Baik Anda memiliki kwitansi yang dipindai, tangkapan layar PNG dari label, atau PDF multi‑halaman yang ingin diubah menjadi teks yang dapat dicari, tutorial ini akan memandu Anda melalui setiap langkah—dari menambahkan pustaka ke proyek, memuat gambar, mengenali karakter, hingga akhirnya menggunakan string hasil dalam aplikasi Anda.
@@ -282,11 +278,3 @@ A: Tidak. Aspose OCR adalah perpustakaan Java murni; semua komponen native diser
 - [Aspose Ocr Java Mengonversi Gambar ke HTML Langkah demi Langkah Lengkap](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [OCR Gambar Batch di Java Ekstrak Teks dari File PNG dengan Cepat](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Deteksi Bahasa Gambar dengan Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

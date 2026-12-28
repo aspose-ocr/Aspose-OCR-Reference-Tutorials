@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Formulir dengan Aspose OCR – Panduan Langkah demi Lan
 url: /id/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Formulir dengan Aspose OCR – Panduan Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **mengekstrak teks dari formulir** tetapi seluruh halaman berantakan? Anda bukan satu-satunya—para pengembang terus berjuang dengan PDF, faktur yang dipindai, atau survei tulisan tangan di mana hanya satu bidang yang penting. Kabar baiknya? Anda dapat memberi tahu Aspose OCR untuk melihat hanya bagian yang Anda butuhkan, mengabaikan sisanya.  
@@ -255,8 +251,3 @@ Jika Anda berencana menjalankan ini sebagai layanan latar belakang, bungkus logi
 ## Kesimpulan
 
 Anda kini memiliki cara yang solid dan siap produksi untuk **mengekstrak teks dari formulir** gambar menggunakan Aspose OCR. Dengan memfokuskan pada persegi panjang tertentu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

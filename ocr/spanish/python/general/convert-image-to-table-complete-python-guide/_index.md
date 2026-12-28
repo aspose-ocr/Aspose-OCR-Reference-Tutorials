@@ -22,10 +22,6 @@ title: Convertir imagen a tabla – Guía completa de Python
 url: /es/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir imagen a tabla – Guía completa de Python
 
 ¿Alguna vez necesitaste **convertir imagen a tabla** pero te quedaste atascado mirando una captura borrosa? No eres el único. En muchos proyectos impulsados por datos, la forma más rápida de obtener números en un dataframe es tomar una foto de una tabla impresa y dejar que un script haga el trabajo pesado. ¿La buena noticia? Con un motor OCR moderno combinado con un pequeño post‑procesador de IA, puedes extraer una tabla limpia y estructurada de casi cualquier imagen.
@@ -175,8 +171,3 @@ Captura una captura de pantalla de cualquier hoja de cálculo, apunta el script 
 ¿Listo para el próximo desafío? Prueba alimentar la canalización con fotogramas de video en vivo, o experimenta con post‑procesadores basados en modelos de lenguaje que puedan inferir nombres de columnas faltantes. El cielo es el límite, y ahora tienes una base sólida sobre la que construir.
 
 ¡Feliz codificación! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

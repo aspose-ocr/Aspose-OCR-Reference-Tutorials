@@ -24,10 +24,6 @@ title: Durchsuchbares PDF in C# erstellen – TIFF in PDF konvertieren
 url: /de/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF in C# erstellen – TIFF in PDF konvertieren
 
 Haben Sie jemals **durchsuchbare PDF** aus einem gescannten Dokument erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Büro‑Automatisierungsprojekten besteht die Anforderung, ein mehrseitiges TIFF in ein PDF zu verwandeln, das Sie durchsuchen, kopieren und indizieren können.
@@ -200,8 +196,3 @@ Wir haben alles behandelt, was Sie benötigen, um **create searchable PDF** aus 
 Fühlen Sie sich frei zu experimentieren – tauschen Sie das Eingabeformat aus, probieren Sie verschiedene OCR‑Sprachen oder leiten Sie das PDF in ein Dokumenten‑Management‑System weiter. Der Himmel ist die Grenze, wenn Sie wissen, wie man **convert tiff to pdf** und **write pdf to file** programmgesteuert ausführt.
 
 Viel Spaß beim Programmieren, und mögen Ihre PDFs immer durchsuchbar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何去除图像倾斜 – Aspose OCR 预处理指南
 url: /zh/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜 – 完整的 Aspose OCR 指南
 
 是否曾经想过在将图像文件送入 OCR 引擎之前**如何校正图像倾斜**？你并不是唯一有此困惑的人。歪斜的扫描件或倾斜拍摄的照片会导致文字识别出错，产生乱码。  
@@ -214,8 +210,3 @@ class PreprocessDemo
 有疑问或遇到奇怪的边缘案例？留下评论，让我们一起排查。祝编码愉快！  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

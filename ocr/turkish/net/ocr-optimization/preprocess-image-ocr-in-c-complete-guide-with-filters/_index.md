@@ -24,10 +24,6 @@ title: C#'ta Görüntü OCR Ön İşleme – Filtrelerle Tam Kılavuz
 url: /tr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntü OCR Ön İşleme – Filtrelerle Tam Kılavuz
 
 Tarama dosyalarınız eğri, grenli ya da okunması çok zor olduğu için **görüntü OCR ön işleme** yapmakta zorlandınız mı? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede, bir makbuzun titrek fotoğrafı ya da gürültülü taranmış bir form, OCR motorunun faydalı veri yerine anlamsız karakterler üretmesine neden olabilir.
@@ -177,8 +173,3 @@ Bu rehberde, bir dizi yerleşik filtre ekleyerek **görüntü OCR ön işleme** 
 Unutmayın, iyi bir OCR için anahtar sadece güçlü bir motor değil—temiz bir girdi. Görüntü gürültüsünü azaltarak ve metni doğru hizalayarak tanıyıcıya başarılı olma şansını en üst düzeye çıkarırsınız.
 
 Filtre değerleriyle denemeler yapmaktan, farklı görüntü formatlarını denemekten veya bu yaklaşımı diğer Aspose kütüphaneleriyle birleştirmekten çekinmeyin. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da her bir filtre sınıfı hakkında daha derin bilgi için Aspose'un resmi belgelerine bakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

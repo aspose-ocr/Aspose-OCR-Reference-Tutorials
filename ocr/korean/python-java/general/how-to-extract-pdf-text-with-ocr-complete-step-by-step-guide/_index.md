@@ -22,10 +22,6 @@ title: OCR로 PDF 텍스트 추출하는 방법 – 완전 단계별 가이드
 url: /ko/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR을 사용해 PDF 텍스트 추출하기 – 완전 단계별 가이드
 
 스캔 이미지뿐인 **PDF 파일을 어떻게 추출할지** 궁금하셨나요? 혼자가 아닙니다—검색 가능한 콘텐츠가 필요하지만 이미지 전용 PDF만 가지고 있는 개발자들이 많이 겪는 문제입니다. 좋은 소식은? 몇 줄의 코드와 강력한 OCR 라이브러리만 있으면 사진‑PDF를 순식간에 일반 텍스트로 바꿀 수 있다는 것입니다.  
@@ -218,8 +214,3 @@ python extract_pdf_ocr.py
 ![how to extract pdf example](images/ocr_flowchart.png){alt="PDF 추출 워크플로우 다이어그램"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

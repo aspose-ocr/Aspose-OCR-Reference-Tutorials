@@ -22,10 +22,6 @@ title: Python OCR tutoriál – Extrahování textu z obrázku pomocí Aspose
 url: /cs/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutoriál – Extrahování textu z obrázku pomocí Aspose
 
 Už jste se někdy zamysleli, jak vytáhnout text z rozmazané účtenky nebo naskenovaného formuláře, aniž byste strávili hodiny psaním vlastních regulárních výrazů? Nejste v tom sami. V tomto **python ocr tutorial** vás provedeme načtením obrázku pro OCR, provedením OCR v Pythonu a nakonec rozpoznáním textu z souborů s účtenkami pomocí knihovny Aspose OCR.  
@@ -222,8 +218,3 @@ Co dál? Zvažte řetězení filtrů Aspose Imaging pro zlepšení nízkokontras
 Máte otázky ohledně zpracování vícestránkových PDF nebo ne‑latinských skriptů? Zanechte komentář — rád pomohu!  
 
 **Připraveni posunout automatizaci dokumentů na vyšší úroveň?** Vezměte si kód, experimentujte s různými obrázky a nechte OCR engine udělat těžkou práci. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

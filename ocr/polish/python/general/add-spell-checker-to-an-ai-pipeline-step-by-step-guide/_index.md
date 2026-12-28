@@ -53,10 +53,6 @@ title: Dodaj korektor ortograficzny do potoku AI – przewodnik krok po kroku
 url: /pl/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj sprawdzacz pisowni do potoku AI – przewodnik krok po kroku
 
 Jeśli potrzebujesz **add spell checker** do potoku AI, ten tutorial pokazuje dokładnie, jak to zrobić. Zobaczysz, jak ustawić post processor, dodać post processing i zastosować spell checking przy minimalnej ilości kodu.
@@ -210,8 +206,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Popraw dokładność OCR przy użyciu sprawdzania pisowni na obrazach](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Post Processing OCR – Uzyskaj wybory znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak używać AspOCR: Preprocess Image OCR Filters dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: टेक्स्ट निकालें OCR – Aspose OCR के स
 url: /hi/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Aspose OCR के साथ पूर्ण गाइड
 
 क्या आपको कभी **extract text ocr** को एक धुंधली स्कैन से निकालना पड़ा है लेकिन परिणाम गड़बड़ क्यों दिख रहे थे, समझ नहीं आया? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या तब आती है जब इमेज टिल्टेड, नॉइज़ी, या बस कम कॉन्ट्रास्ट वाली हो। अच्छी खबर यह है कि कुछ कॉन्फ़िगरेशन ट्यूनिंग से गंदे चित्र को साफ़, सर्चेबल टेक्स्ट में बदला जा सकता है। इस ट्यूटोरियल में हम एक पूर्ण, एंड‑टू‑एंड उदाहरण के माध्यम से दिखाएंगे कि कैसे **ocr accuracy** को सुधारा जाए, **load image ocr** किया जाए, **preprocess image ocr** किया जाए, और अंत में Aspose OCR for Python के साथ OCR स्कैन चलाया जाए।
@@ -170,8 +166,3 @@ processed_image.save("processed_debug.png")
 - **बैच प्रोसेसिंग** का अन्वेषण करें—सैकड़ों स्कैन के लिए स्टेप्स को फ़ंक्शन में रैप करें और इमेज फ़ोल्डर को फीड करें।
 
 कोड को अपनी पसंद के अनुसार ट्यून करें, अपना लॉगिंग जोड़ें, या इसे बड़े डॉक्यूमेंट‑मैनेजमेंट पाइपलाइन में प्लग करें। यदि कोई समस्या आती है, तो नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

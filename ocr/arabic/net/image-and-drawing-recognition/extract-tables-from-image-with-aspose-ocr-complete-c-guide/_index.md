@@ -66,10 +66,6 @@ title: استخراج الجداول من الصورة باستخدام Aspose O
 url: /ar/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الجداول من الصورة – دليل C# الكامل
 
 هل احتجت يومًا إلى **استخراج الجداول من الصورة** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عند محاولة تحويل الفواتير أو الإيصالات الممسوحة ضوئيًا إلى بيانات قابلة للاستخدام. الخبر السار؟ باستخدام Aspose OCR يمكنك **تحويل الصورة إلى جدول** في بضع أسطر فقط من كود C#.
@@ -338,8 +334,3 @@ class Program
 - [كيفية استخراج جدول من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

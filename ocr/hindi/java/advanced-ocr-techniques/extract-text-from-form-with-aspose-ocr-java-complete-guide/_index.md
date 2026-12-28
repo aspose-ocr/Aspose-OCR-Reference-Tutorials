@@ -51,10 +51,6 @@ title: Aspose OCR Java के साथ फ़ॉर्म से टेक्�
 url: /hi/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java के साथ फ़ॉर्म से टेक्स्ट निकालें – पूर्ण गाइड
 
 क्या आपको कभी **फ़ॉर्म से टेक्स्ट निकालना** पड़ा है लेकिन यह नहीं पता था कि केवल वही फ़ील्ड्स कैसे टार्गेट करें जिनकी आपको ज़रूरत है? आप अकेले नहीं हैं—अधिकांश डेवलपर्स को वही समस्या आती है जब स्कैन किया गया फ़ॉर्म शोरयुक्त बैकग्राउंड या अनचाहे मार्जिन के साथ आता है। अच्छी खबर? Aspose OCR for Java के साथ आप एक विशिष्ट आयत (rectangle) पर ज़ीरो‑इन कर सकते हैं, घुमाव (rotation) को ऑटो‑करेक्ट कर सकते हैं, और कुछ ही लाइनों में साफ़ टेक्स्ट निकाल सकते हैं।
@@ -250,8 +246,3 @@ John Doe
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

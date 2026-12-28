@@ -24,10 +24,6 @@ title: Tạo PDF có thể tìm kiếm từ hình ảnh đã quét – Hướng 
 url: /vi/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ ảnh quét – Hướng dẫn C#
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ các hợp đồng giấy, biên lai, hoặc các tài liệu lưu trữ cũ chưa? Bạn không phải là người duy nhất—hầu hết các nhà phát triển gặp phải rào cản này khi khách hàng giao cho họ một đống các tệp TIFF quét và mong muốn một PDF có thể tìm kiếm là sản phẩm cuối cùng.
@@ -184,8 +180,3 @@ Hãy thử nghiệm các ý tưởng này, và bạn sẽ nhanh chóng trở th�
 ### TL;DR
 
 Bây giờ bạn đã biết cách **tạo PDF có thể tìm kiếm** từ ảnh quét bằng Aspose OCR trong C#. Quy trình là: khởi tạo engine, tải ảnh, thực hiện OCR, và lưu với `PdfSearchable`. Điều chỉnh cài đặt ngôn ngữ, DPI và nén để xử lý các trường hợp đặc biệt, và bạn đã sẵn sàng **chuyển đổi ảnh quét**, **trích xuất văn bản từ ảnh**, và thậm chí **chuyển đổi TIFF sang PDF** ở quy mô lớn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

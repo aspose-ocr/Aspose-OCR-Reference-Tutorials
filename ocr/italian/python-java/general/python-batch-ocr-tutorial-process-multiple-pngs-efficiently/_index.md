@@ -47,10 +47,6 @@ title: 'Tutorial OCR batch in Python: elabora più PNG in modo efficiente'
 url: /it/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – OCR multithread veloce per immagini PNG
 
 Ti sei mai chiesto come **python batch ocr tutorial** attraversare centinaia di screenshot PNG senza vedere la tua CPU sciogliersi? Non sei l'unico. Che tu stia digitalizzando moduli scansionati, estraendo testo da ricevute o creando un archivio ricercabile, una solida pipeline OCR batch ti fa risparmiare ore.
@@ -237,7 +233,6 @@ Hai domande? Sentiti libero di commentare qui sotto, e buona programmazione!
 
 ---
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -245,8 +240,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Tutorial Aspose OCR – Riconoscimento Ottico dei Caratteri](/ocr/english/)
 - [Come eseguire OCR batch di immagini con List in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

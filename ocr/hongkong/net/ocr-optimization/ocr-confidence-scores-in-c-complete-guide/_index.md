@@ -28,10 +28,6 @@ title: C# 中的 OCR 信心分數 – 完整指南
 url: /zh-hant/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的 OCR 信心分數 – 完整指南
 
 有沒有想過在需要 *從圖像中提取文字* 時，如何取得 **OCR 信心分數**？也許你正嘗試 **讀取收據圖像** 以進行費用追蹤，並想了解引擎對哪些字元不確定。好消息是？使用 Aspose.OCR 只需幾行 C# 程式碼，即可從 JPG 取得信心百分比、邊界框以及純文字。
@@ -254,8 +250,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 - [使用 Aspose.OCR 以語言選擇方式提取 C# 圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [取得圖像辨識中已辨識字元的 OCR 候選字元](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [在圖像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

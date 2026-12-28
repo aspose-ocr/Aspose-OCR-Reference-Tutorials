@@ -23,10 +23,6 @@ title: Hoe een afbeelding rechtzetten – Complete C#‑gids voor OCR‑voorverw
 url: /nl/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Complete C# gids voor OCR‑pre‑processing
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** die uit een scanner komt met een vreemde hoek? Je bent niet de enige; veel ontwikkelaars lopen tegen dit probleem aan wanneer ze een foto in een OCR‑engine willen stoppen. Het goede nieuws is dat je met een paar regels C# en Aspose OCR de afbeelding kunt rechtzetten, ruis verwijderen en het contrast verhogen in één nette pijplijn—geen Photoshop nodig.
@@ -213,8 +209,3 @@ Klaar voor de volgende uitdaging? Probeer de pijplijn uit te breiden om multi‑
 Heb je vragen of een lastig beeld dat nog steeds niet meewerkt? Laat een reactie achter hieronder, en we lossen het samen op. Veel plezier met coderen! 
 
 ![voorbeeld van hoe een afbeelding recht te zetten](/images/deskew-example.png "Illustratie van hoe een afbeelding recht te zetten met Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap dengan OCR
 url: /id/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap dengan OCR
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** yang dihasilkan oleh pemindai murah? Anda tidak sendirian. Halaman yang miring terlihat tidak profesional, dan yang lebih penting, kemiringan tersebut dapat mengacaukan mesin OCR mana pun yang mencoba **mengenali teks dari gambar**.  
@@ -203,8 +199,3 @@ Silakan bereksperimen dengan ambang batas, radius denoise, atau bahkan mengganti
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah—saya akan dengan senang hati membantu menyempurnakan pipeline Anda.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

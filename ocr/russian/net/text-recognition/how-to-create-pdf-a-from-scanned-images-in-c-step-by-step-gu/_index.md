@@ -22,10 +22,6 @@ title: Как создать PDF/A из отсканированных изоб�
 url: /ru/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF/A из отсканированных изображений на C# – Полный учебник
 
 Когда‑нибудь задавались вопросом **how to create PDF/A** из отсканированного изображения без необходимости искать obscure command‑line tools? Вы не одиноки. Во многих проектах управления документами возникает потребность **convert image to PDF**, при этом сохранять файл поисковым, а требование соответствия (PDF/A‑2b) может выглядеть как неожиданная задача.  
@@ -218,8 +214,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 Экспериментируйте с настройками языка, параметрами предобработки или даже встраиванием пользовательских метаданных. Единственное ограничение – спецификация PDF и ваша фантазия.
 
 Есть интересный кейс, которым хотите поделиться? Оставьте комментарий или напишите мне на GitHub. Приятного кодинга и наслаждайтесь новыми архивными PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

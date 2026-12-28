@@ -23,10 +23,6 @@ title: Aspose का उपयोग कैसे करें – C# में 
 url: /hi/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग कैसे करें – C# में छवियों से रसीद डेटा निकालें
 
 क्या आपने कभी **Aspose का उपयोग कैसे करें** यह सोचा है ताकि रसीद की फोटो से संरचित जानकारी निकाली जा सके? आप अकेले नहीं हैं। चाहे आप खर्च‑ट्रैकिंग ऐप बना रहे हों या इनवॉइस एंट्री को ऑटोमेट कर रहे हों, समस्या एक ही है: आपके पास एक PNG या JPEG है, और आपको मर्चेंट का नाम, तारीख, और कुल राशि बिना मैन्युअल टाइपिंग के चाहिए।
@@ -243,8 +239,3 @@ namespace ReceiptExtractor
 अगला कदम? निकाले गए वैल्यूज़ को डेटाबेस में स्टोर करें, PDF रसीद सारांश जेनरेट करें, या उन्हें एक्स्पेंस क्लासिफिकेशन के लिए मशीन‑लर्निंग मॉडल में फीड करें। आप इनवॉइस या शिपिंग लेबल जैसे अन्य स्ट्रक्चर्ड डॉक्यूमेंट टाइप्स के साथ भी प्रयोग कर सकते हैं—Aspose का `ExtractInvoiceData` बहुत समान तरीके से काम करता है।
 
 एज केस या मल्टी‑पेज PDF को हैंडल करने के बारे में सवाल हैं? कमेंट करें या उन्नत परिदृश्यों के लिए आधिकारिक Aspose.OCR डॉक्यूमेंटेशन देखें। Happy coding, और **Aspose का उपयोग कैसे करें** के साथ रसीद ऑटोमेशन की सरलता का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

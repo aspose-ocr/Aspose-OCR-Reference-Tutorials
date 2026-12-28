@@ -22,10 +22,6 @@ title: Cómo ejecutar OCR con Aspose y Hugging Face – Guía completa
 url: /es/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo ejecutar OCR con Aspose y Hugging Face – Guía completa
 
 ¿Alguna vez te has preguntado **cómo ejecutar OCR** en una pila de documentos escaneados sin pasar horas ajustando configuraciones? No estás solo. En muchos proyectos, los desarrolladores necesitan **reconocer texto de escaneos** rápidamente, pero se tropiezan con la descarga de modelos y el post‑procesamiento.  
@@ -173,8 +169,3 @@ Siéntete libre de experimentar—cambia el modelo, ajusta `gpu_layers`, o agreg
 ---
 
 *¡Feliz codificación! Si encuentras un problema, deja un comentario abajo o consulta la documentación de Aspose OCR para opciones de configuración más avanzadas.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

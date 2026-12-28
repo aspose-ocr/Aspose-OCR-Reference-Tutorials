@@ -77,10 +77,6 @@ url: /vi/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cải thiện độ chính xác OCR – chế độ phát hiện vùng trong nhận dạng hình ảnh OCR
 
 ## Giới thiệu
@@ -217,8 +213,6 @@ Bằng cách nắm vững **ocr document mode** và các tùy chọn Detect Area
 **Kiểm tra với:** Aspose.OCR 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -255,7 +249,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/net/text-recognition/recognize-table/)
 - [Cải thiện độ chính xác OCR với kiểm tra chính tả trong hình ảnh](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

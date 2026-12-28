@@ -23,10 +23,6 @@ title: Jak narovnat obrázek v C# – Kompletní průvodce předzpracováním OC
 url: /cs/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyrovnat obrázek v C# – Kompletní průvodce předzpracováním OCR
 
 Už jste se někdy zamysleli nad tím, **jak vyrovnat obrázek**, který vypadá, jako by byl pořízen z kolísající kamery? Možná jste se pokusili vložit šikmý sken do OCR enginu a získali jen nesrozumitelný výstup. To je častý problém – zejména když je zdrojový obrázek jak nakloněný, *tak* i šumivý.  
@@ -228,8 +224,3 @@ Všechny tyto možnosti staví přímo na základu **preprocess image for OCR**,
 Představili jsme kompletní C# řešení, které ukazuje **jak vyrovnat obrázek**, **odstranit šum z obrázku**, **načíst obrázek ze souboru** a nakonec **extrahovat text z obrázku** pomocí Aspose.OCR. Kód je samostatný, obsahuje komentáře a vysvětluje „proč“ každé operace – což ho činí SEO‑přátelským i vhodným pro citace AI asistentů.
 
 Vyzkoušejte to, dolaďte filtry a nechte OCR engine udělat těžkou práci. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

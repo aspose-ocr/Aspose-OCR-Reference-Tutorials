@@ -25,10 +25,6 @@ title: كيفية تنفيذ OCR لصور JPEG دفعة واحدة في C# – �
 url: /ar/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعي لصور JPEG في C# – دليل كامل
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعي** لمجلد مليء بالصور دون كتابة برنامج منفصل لكل ملف؟ في هذا الدليل سنوضح لك بالضبط **كيف تقوم بعمل OCR دفعي** لملفات JPEG باستخدام Aspose.OCR، بحيث يمكنك **استخراج النص من jpg** و**تحويل jpg إلى txt** ببضع أسطر من الشيفرة.  
@@ -258,8 +254,3 @@ class Program
 لا تتردد في التجربة—غيّر اللغة، أوقف تشغيل GPU، أو صل النص بقاعدة بيانات. النمط الأساسي يبقى هو نفسه، والآن لديك أساس صلب للبناء عليه.
 
 برمجة سعيدة، ولتكن خطوط أنابيب OCR لديك سريعة ودقيقة دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

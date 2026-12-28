@@ -23,10 +23,6 @@ title: สกัดข้อความจากแบบฟอร์มด้�
 url: /th/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากฟอร์มด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้องการ **ดึงข้อความจากฟอร์ม** แต่หน้าทั้งหมดเต็มไปด้วยเสียงรบกวนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องต่อสู้กับ PDF, ใบแจ้งหนี้ที่สแกน, หรือแบบสำรวจที่เขียนด้วยมือซึ่งมีเพียงฟิลด์เดียวที่สำคัญ ข่าวดีคือ? คุณสามารถบอก Aspose OCR ให้มองเฉพาะส่วนที่คุณสนใจโดยไม่สนใจส่วนอื่น  
@@ -254,8 +250,3 @@ using (var conn = new SqlConnection(connectionString))
 ## สรุป
 
 คุณมีวิธีที่มั่นคงและพร้อมใช้งานในระดับ production เพื่อ **ดึงข้อความจากฟอร์ม** ด้วย Aspose OCR โดยการมุ่งเน้นที่สี่เหลี่ยมเฉพาะส่วน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

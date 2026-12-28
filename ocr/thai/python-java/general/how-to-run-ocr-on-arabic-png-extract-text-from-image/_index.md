@@ -22,10 +22,6 @@ title: วิธีทำ OCR บนไฟล์ PNG ภาษาอารบิ
 url: /th/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน OCR บน PNG ภาษาอารบิก – แยกข้อความจากภาพ
 
 เคยสงสัย **วิธีการรัน OCR** บนภาพที่มีอักษรอารบิกหรือไม่? บางทีคุณอาจมีใบเสร็จสแกน, ต้นฉบับประวัติศาสตร์, หรือเพียงแค่ภาพหน้าจอของโพสต์ในโซเชียลมีเดียและคุณต้องการข้อความในรูปแบบที่สามารถค้นหาได้ คุณไม่ได้เป็นคนเดียว—นักพัฒนาทั่วโลกต่างเจอปัญหานี้เมื่อต้องจัดการกับภาษาที่เขียนจากขวาไปซ้าย
@@ -222,8 +218,3 @@ A: ได้ `ocr_result` มักมีเมธอด `get_confidences()` ใ
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

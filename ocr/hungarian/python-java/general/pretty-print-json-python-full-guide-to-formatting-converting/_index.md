@@ -29,10 +29,6 @@ title: JSON szép kiírás Pythonban – Teljes útmutató a formázáshoz és k
 url: /hu/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON Python Szép Kiíratása – Teljes Útmutató a Formázáshoz és Átalakításhoz
 
 Valaha is szükséged volt **pretty print JSON Python**-ra, és azon tűnődtél, miért néz ki a kimenet mindig egyetlen, olvashatatlan sorban? Nem vagy egyedül. Sok projektben a nyers JSON‑string egy kusza kusza szöveg, ami a hibakeresést olyan nehézzé teszi, mintha egy tűt keresnél egy szénakazalban.  
@@ -299,14 +295,8 @@ A kimenetben a pretty‑printelt JSON, a szótár típusa, minden szó a biztons
 
 ## Mit Tanulj Meg Következőként?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

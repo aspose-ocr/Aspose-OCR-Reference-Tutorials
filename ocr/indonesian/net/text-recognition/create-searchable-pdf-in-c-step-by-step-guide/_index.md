@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari di C# – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari di C# – Tutorial Lengkap
 
 Pernah perlu **membuat PDF yang dapat dicari** dari dokumen yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami hal yang sama ketika alur kerja mereka membutuhkan arsip yang dapat dicari bukan sekadar gambar datar. Kabar baiknya? Dengan beberapa baris kode C# dan Aspose OCR Anda dapat mengubah TIFF yang dipindai (atau gambar lain) menjadi file PDF/A‑2b yang langsung dapat dicari dan siap untuk ekstraksi teks.
@@ -210,8 +206,3 @@ Kami baru saja membahas cara **membuat PDF yang dapat dicari** di C# menggunakan
 Apa selanjutnya? Coba proses batch puluhan TIFF, bereksperimen dengan bahasa OCR yang berbeda, atau integrasikan hasilnya ke dalam sistem manajemen dokumen. Anda juga dapat menjelajahi penambahan watermark, tanda tangan digital, atau mengompresi PDF akhir untuk efisiensi penyimpanan.
 
 Jangan ragu meninggalkan komentar jika menemukan kendala, atau bagikan bagaimana Anda memperluas contoh ini dalam proyek Anda sendiri. Selamat coding, dan nikmati mengubah pemindaian statis menjadi PDF yang dapat dicari dan tahan masa depan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

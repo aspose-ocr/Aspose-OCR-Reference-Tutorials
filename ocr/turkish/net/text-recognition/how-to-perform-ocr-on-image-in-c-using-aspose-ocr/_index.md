@@ -35,10 +35,6 @@ title: Aspose.OCR kullanarak C#'ta görüntüde OCR nasıl yapılır
 url: /tr/net/text-recognition/how-to-perform-ocr-on-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.OCR kullanarak Görüntüde OCR Nasıl Yapılır
 
 Bir .NET uygulamasında **görüntüde OCR gerçekleştirmek** istiyorsanız, bu kılavuz size eksiksiz bir çözüm sunar. Aspose.OCR kullanarak JPG gibi **resim dosyalarından metin tanıyabilir** ve sonucu bir konsol penceresinde görüntüleyebilirsiniz.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C#'ta Görüntüden Metin Çıkarma – Tam Aspose OCR Kılavuzu](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
 - [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

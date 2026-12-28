@@ -26,10 +26,6 @@ title: Membaca Sumber Daya Tersemat di .NET – Panduan Lengkap untuk Mengatur L
 url: /id/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Sumber Daya Tersemat – Panduan Lengkap untuk Menetapkan Lisensi Aspose
 
 Pernahkah Anda perlu **read embedded resource** pada runtime dan bertanya-tanya bagaimana cara melisensikan perpustakaan Aspose OCR Anda tanpa menuliskan jalur secara keras? Anda bukan satu-satunya. Dalam banyak aplikasi perusahaan, file lisensi berada di dalam assembly sehingga Anda tidak perlu mengirim file tambahan atau khawatir tentang izin yang hilang. Tutorial ini menunjukkan secara tepat cara membaca sumber daya tersemat dan menetapkan lisensi Aspose menggunakan metode .NET `GetManifestResourceStream`.
@@ -232,8 +228,3 @@ Silakan bereksperimen—mungkin Anda akan menyematkan beberapa lisensi untuk mod
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa forum Aspose untuk contoh lebih lanjut.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

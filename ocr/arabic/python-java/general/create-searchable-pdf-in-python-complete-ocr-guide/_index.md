@@ -54,10 +54,6 @@ title: إنشاء ملف PDF قابل للبحث في بايثون – دليل 
 url: /ar/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في بايثون – دليل OCR كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من عقد ممسوح ضوئياً لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يحاولون لأول مرة تحويل صورة bitmap إلى مستند يمكن البحث فيه نصيًا. الخبر السار هو أنه باستخدام سكريبت بايثون صغير يمكنك **تحويل الصورة إلى PDF**، والسماح لمحرك OCR بالتعرف على كل كلمة، والحصول في النهاية على ملف قابل للبحث بشكل كامل.
@@ -284,8 +280,3 @@ if __name__ == "__main__":
 - [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [كيفية OCR PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

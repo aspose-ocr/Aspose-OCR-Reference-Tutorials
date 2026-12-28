@@ -55,10 +55,6 @@ title: معالجة مسبقة للصورة للتعرف الضوئي على ا�
 url: /ar/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصورة قبل OCR – دليل بايثون كامل
 
 هل تساءلت يوماً كيف **تُعالج الصورة قبل OCR** بحيث يقرأ المحرك ما تراه فعلياً؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما تكون المستندات الممسوحة ضبابية. الخبر السار؟ بضع خطوات مُحكمة—التدوير التلقائي، التحويل إلى ثنائي، وإزالة الضوضاء—يمكنها تحويل صورة فوضوية إلى نص نظيف يمكن للآلة قراءته.
@@ -223,8 +219,3 @@ print(f"Structured OCR result saved to {output_path}")
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

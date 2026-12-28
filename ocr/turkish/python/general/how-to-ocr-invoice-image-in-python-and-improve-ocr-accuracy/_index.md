@@ -32,10 +32,6 @@ title: Python'da fatura görüntüsünü OCR ile işlemek ve OCR doğruluğunu a
 url: /tr/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da fatura görselini OCR ile okuma ve OCR doğruluğunu artırma
 
 Bir Python projesinde **ocr invoice image** (fatura görselini OCR ile okuma) yapmanız gerekiyorsa, bu kılavuz size tamamen çalıştırılabilir bir çözüm sunar. Hafif bir AI post‑processör ekleyerek **improve OCR accuracy** (OCR doğruluğunu artırabilirsiniz) ve bulut hizmetlerine ödeme yapmadan, **free AI resources** (ücretsiz AI kaynakları) sayesinde bunu başarabilirsiniz.  
@@ -234,14 +230,8 @@ Keyifli kodlamalar ve fatura‑işleme güvenilirliğinizdeki artışı deneyiml
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose OCR ile Python’da görüntüden metin tanıma nasıl yapılır](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Ücretsiz AI Kaynakları: OCR Motoru ile Görüntüden Metin Çıkarma](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

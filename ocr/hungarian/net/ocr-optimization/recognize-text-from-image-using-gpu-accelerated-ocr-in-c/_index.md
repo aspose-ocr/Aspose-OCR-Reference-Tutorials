@@ -23,10 +23,6 @@ title: Szöveg felismerése képről GPU‑gyorsított OCR‑rel C#‑ban
 url: /hu/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szövegfelismerés képről GPU‑gyorsított OCR-rel C#-ban
 
 Valaha szükséged volt **szövegfelismerésre képről**, de a CPU-d elakadt egy nagy felbontású beolvasásnál? Nem vagy egyedül. Sok valós projektben—gondoljunk csak számlák digitalizálására vagy régi újságok archiválására—egyetlen TIFF fájl is leállíthatja a folyamatot percekre. A jó hír? Az Aspose.OCR lehetővé teszi, hogy egy kapcsolóval a GPU-ra bízd a nehéz munkát, így a lassú művelet szinte azonnal lefut.
@@ -221,8 +217,3 @@ Következő lépések? Próbáld meg összekapcsolni ezt a kódot egy PDF gener�
 Boldog kódolást, és legyen az OCR futtatásod villámgyors!
 
 ![szövegfelismerés képről példa](https://example.com/ocr-demo.png "szövegfelismerés képről GPU‑gyorsított OCR használatával")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

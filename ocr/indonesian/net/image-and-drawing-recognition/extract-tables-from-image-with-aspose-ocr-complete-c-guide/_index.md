@@ -68,10 +68,6 @@ title: Ekstrak Tabel dari Gambar dengan Aspose OCR – Panduan Lengkap C#
 url: /id/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Tabel dari Gambar – Panduan Lengkap C#
 
 Pernah perlu **mengekstrak tabel dari gambar** tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami hal ini saat mencoba mengubah faktur atau kwitansi yang dipindai menjadi data yang dapat dipakai. Kabar baiknya? Dengan Aspose OCR Anda dapat **mengonversi gambar menjadi tabel** hanya dengan beberapa baris kode C#.
@@ -335,14 +331,8 @@ class Program
 
 Kami baru saja menunjukkan cara
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

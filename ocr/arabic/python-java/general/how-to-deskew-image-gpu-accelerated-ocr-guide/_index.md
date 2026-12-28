@@ -22,10 +22,6 @@ title: كيفية تصحيح ميل الصورة – دليل OCR المعزز �
 url: /ar/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تُصحّح انحراف الصورة – دليل OCR مع تسريع GPU
 
 هل تساءلت يومًا **كيف تُصحّح انحراف الصورة** عندما تأتي إيصالاتك بزاوية غريبة؟ لست وحدك؛ الصورة المائلة يمكن أن تحول إيصالًا مقروءًا إلى فوضى غير مفهومة. الخبر السار هو أنه ببضع أسطر من بايثون يمكنك تصحيح الانحراف تلقائيًا، تعزيز التباين، واستخراج نص نظيف—بدون الحاجة إلى فوتوشوب يدوي.
@@ -200,8 +196,3 @@ python deskew_and_ocr.py
 جرّبه على بعض إيصالاتك، عدّل مستوى التباين، ودع OCR يتولى العمل الشاق. إذا واجهت أي مشاكل، ارجع إلى جدول حالات الحافة أعلاه—معظم القضايا تُحل بتعديل بسيط.
 
 برمجة سعيدة، ولتكن صورك دائمًا مستقيمة ومضيئة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

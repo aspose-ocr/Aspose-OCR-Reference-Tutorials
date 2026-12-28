@@ -48,10 +48,6 @@ title: 'पायथन बैच OCR ट्यूटोरियल: कई PNG
 url: /hi/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – PNG छवियों के लिए तेज़ मल्टीथ्रेडेड OCR
 
 क्या आपने कभी सोचा है कि **python batch ocr tutorial** का उपयोग करके सैकड़ों PNG स्क्रीनशॉट्स को CPU को गरम हुए देखे बिना कैसे प्रोसेस किया जाए? आप अकेले नहीं हैं। चाहे आप स्कैन किए हुए फॉर्म को डिजिटल बना रहे हों, रसीदों से टेक्स्ट निकाल रहे हों, या एक सर्चेबल आर्काइव बना रहे हों, एक ठोस बैच OCR पाइपलाइन आपको घंटों की बचत कराती है।
@@ -238,7 +234,6 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 ---
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -246,8 +241,3 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Учебник по OCR на Python – извлечение текста
 url: /ru/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial – Извлечение текста из изображения с Aspose
 
 Задумывались когда‑нибудь, как извлечь текст из размытого чека или отсканированной формы, не тратя часы на написание собственных регулярных выражений? Вы не одиноки. В этом **python ocr tutorial** мы пройдём процесс загрузки изображения для OCR, выполнения OCR в Python и, наконец, распознавания текста из файлов чеков с использованием библиотеки Aspose OCR.  
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 Есть вопросы по работе с многостраничными PDF или нелатинскими скриптами? Оставьте комментарий — с радостью помогу!  
 
 **Готовы вывести автоматизацию документов на новый уровень?** Возьмите код, поэкспериментируйте с разными изображениями и позвольте OCR‑движку выполнить тяжёлую работу. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

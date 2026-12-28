@@ -22,10 +22,6 @@ title: كيفية تحسين OCR – استخراج النص من الصور ب�
 url: /ar/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين OCR – استخراج النص من الصور باستخدام Aspose
 
 هل تساءلت يومًا **كيف تحسن نتائج OCR** عندما تكون الصورة المصدرية مليئة بالحبيبات، مائلة، أو مجرد ضوضاء؟ لست وحدك. في العديد من المشاريع الواقعية، يمكن لإيصال غير واضح أو بطاقة هوية مائلة أن تجعل محرك OCR القياسي يفشل تمامًا.
@@ -195,8 +191,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![مثال تحسين OCR](/images/aspose-ocr-example.png "تحسين OCR – قبل وبعد تطبيق الفلتر")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

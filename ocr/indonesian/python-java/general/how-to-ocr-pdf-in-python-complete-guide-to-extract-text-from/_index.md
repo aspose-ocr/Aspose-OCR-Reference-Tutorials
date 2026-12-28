@@ -49,10 +49,6 @@ title: Cara OCR PDF di Python – Panduan Lengkap untuk Mengekstrak Teks dari PD
 url: /id/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF di Python – Panduan Lengkap untuk Mengekstrak Teks dari PDF
 
 Pernah bertanya-tanya **bagaimana cara OCR PDF** tanpa harus berurusan dengan alat desktop yang berat? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata—seperti otomatisasi faktur atau mendigitalisasi pemindaian arsip—Anda memerlukan cara yang andal untuk mengubah PDF yang dipindai menjadi teks yang dapat dicari dan diedit.
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Cara Mengekstrak Teks dari Arsip ZIP Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

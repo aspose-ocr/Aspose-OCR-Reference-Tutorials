@@ -50,10 +50,6 @@ title: Lakukan OCR pada Gambar di Java – Panduan Lengkap Langkah demi Langkah
 url: /id/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **perform OCR on image** file tetapi tidak yakin pustaka Java mana yang harus dipilih? Anda tidak sendirian. Baik Anda sedang membangun pemindai struk, pengarsip dokumen, atau hanya penasaran tentang mengubah gambar menjadi teks yang dapat dicari, mempelajari cara **perform OCR on image** dengan Java adalah keterampilan yang berguna.
@@ -319,8 +315,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [mengenali teks gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

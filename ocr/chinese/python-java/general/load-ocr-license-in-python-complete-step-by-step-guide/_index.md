@@ -25,10 +25,6 @@ title: 在 Python 中加载 OCR 许可证——完整的逐步指南
 url: /zh/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中加载 OCR 许可证 – 完整分步指南
 
 是否曾想过如何在不重启应用程序的情况下**加载 OCR 许可证**？你并不孤单。许多开发者在运行期间许可证文件更改时会遇到困难，结果要追踪本可以避免的错误信息。在本教程中，我们将逐步演示加载 OCR 许可证所需的完整代码，然后**即时应用更新的许可证**，最后正确**设置许可证文件**，让你的 OCR 引擎保持正常。
@@ -202,8 +198,3 @@ load_license_from_path(user_selected_path)
 - [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR 进行语言识别的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose.OCR for Java 从 tiff 中提取文本](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

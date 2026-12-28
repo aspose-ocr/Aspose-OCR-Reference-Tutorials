@@ -47,10 +47,6 @@ title: Tải mô hình Hugging Face để nâng cao OCR bằng Aspose OCR
 url: /vi/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải mô hình Hugging Face cho việc nâng cao OCR bằng Aspose OCR
 
 Bạn đã bao giờ tự hỏi cách **tải mô hình hugging face** và biến một bản quét OCR rung rinh thành văn bản sạch sẽ, dễ đọc chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một vấn đề khi đầu ra OCR thô đầy lỗi chính tả và dấu câu sai vị trí.  
@@ -263,8 +259,3 @@ Có câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình l
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

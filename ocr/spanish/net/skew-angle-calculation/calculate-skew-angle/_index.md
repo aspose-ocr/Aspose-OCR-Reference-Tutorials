@@ -59,10 +59,6 @@ url: /es/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen – Calcular el ángulo de sesgo para OCR
 
 Bienvenido al mundo de Aspose.OCR para .NET, una biblioteca potente que le permite agregar **ocr image preprocessing** directamente a sus proyectos C#. En este tutorial le mostraremos **how to deskew image** calculando su ángulo de sesgo, un paso crucial que mejora drásticamente la **precisión del OCR**. Al final comprenderá todo el flujo de trabajo, desde cargar una imagen hasta obtener el valor de rotación y aplicarlo a su documento.
@@ -193,7 +189,6 @@ R: ¡Claro! Descargue los binarios de prueba desde la [versión de prueba gratui
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -204,8 +199,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [Tutorial de reconocimiento de imágenes en C# – Calcular ángulo de sesgo desde Stream](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Cómo usar OCR – Calcular ángulo de sesgo desde URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Preprocesar imágenes OCR con filtros Aspose.OCR para .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

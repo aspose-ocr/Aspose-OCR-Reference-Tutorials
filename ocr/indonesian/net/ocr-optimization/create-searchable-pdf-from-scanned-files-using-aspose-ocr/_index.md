@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dari File yang Dipindai Menggunakan Aspose OCR
 url: /id/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Dapat Dicari dari File yang Dipindai Menggunakan Aspose OCR
 
 Pernah perlu **membuat PDF yang dapat dicari** dari tumpukan dokumen yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang menemui hambatan ini saat membangun pipeline manajemen dokumen. Kabar baiknya? Dengan Aspose OCR Anda dapat **mengonversi PDF yang dipindai**, menambahkan OCR, dan menyesuaikan kualitas gambar hanya dengan beberapa baris C#.
@@ -231,8 +227,3 @@ Apa selanjutnya? Cobalah bereksperimen dengan:
 Jangan ragu meninggalkan komentar jika Anda menemukan kendala atau menemukan trik cerdas. Selamat coding, dan nikmati PDF yang langsung dapat dicari!
 
 ![Diagram alur membuat PDF yang dapat dicari menunjukkan OCR engine → konfigurasi bahasa → opsi penyimpanan PDF → output PDF yang dapat dicari](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: สร้างตัวประมวลผลหลัง OCR แบ�
 url: /th/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง post‑processor OCR แบบกำหนดเองใน Python ด้วย Aspose AI
 
 หากคุณต้องการ **สร้าง post‑processor OCR แบบกำหนดเอง** ใน Python คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่าต้องทำอย่างไรด้วย Aspose OCR AI คุณจะได้เรียนรู้วิธีเปิดใช้งานการดาวน์โหลดโมเดลอัตโนมัติ, กำหนดฟังก์ชัน post‑processor, ลงทะเบียนมัน, และเรียกใช้กระบวนการ OCR ที่ได้รับการปรับปรุง
@@ -209,8 +205,3 @@ print(enhanced)   # Output: SMAPLE TXT
 - [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

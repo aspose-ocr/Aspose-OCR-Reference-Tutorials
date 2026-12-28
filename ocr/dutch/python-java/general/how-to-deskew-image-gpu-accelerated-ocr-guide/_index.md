@@ -23,10 +23,6 @@ title: Hoe een afbeelding rechtzetten – GPU-versnelde OCR-gids
 url: /nl/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – GPU‑versnelde OCR‑gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** wanneer je bonnetjes onder een gekke hoek binnenkomen? Je bent niet de enige; een scheve foto kan een perfect leesbaar bonnetje veranderen in een warboel. Het goede nieuws is dat je met een paar regels Python automatisch kunt rechtzetten, het contrast kunt verhogen en schone platte tekst kunt extraheren—geen handmatige Photoshop nodig.  
@@ -201,8 +197,3 @@ We hebben stap voor stap **hoe je een afbeelding rechtzet** met een GPU‑versne
 Probeer het met een paar eigen bonnetjes, pas het contrastniveau aan, en laat de OCR het zware werk doen. Als je tegen eigenaardigheden aanloopt, kijk dan nog eens naar de tabel met randgevallen—de meeste problemen zijn slechts een kleine aanpassing verwijderd.
 
 Happy coding, en moge je afbeeldingen altijd recht en helder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

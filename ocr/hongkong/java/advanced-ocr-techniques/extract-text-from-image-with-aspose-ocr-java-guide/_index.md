@@ -44,10 +44,6 @@ title: 使用 Aspose OCR 的 Java 圖像文字提取 – 指南
 url: /zh-hant/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 的 Java 圖像文字提取 – 教學
 
 曾經需要**從圖像提取文字**，卻不得不解析整張圖片，浪費 CPU 資源且得到雜訊結果嗎？你並非唯一遇到此情況的人。在許多實際應用中——例如發票掃描器、護照讀取器或資料輸入表單——你只關心少數欄位，而不是整個畫布。
@@ -296,8 +292,3 @@ A: 需要。Aspose OCR 提供免費試用，但部署時必須購買商業授權
 - [使用 Aspose.OCR 偵測區域模式的 Java 圖像文字提取](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [在 Java 中前處理圖像 OCR 提升準確度的文字提取](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [使用 Aspose OCR 的 Java 教學：偵測圖像語言](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

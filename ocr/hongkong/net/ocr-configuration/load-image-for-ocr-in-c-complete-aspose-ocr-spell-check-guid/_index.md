@@ -21,10 +21,6 @@ title: 載入圖像以供 OCR（C#）– 完整 Aspose OCR 與拼寫檢查指南
 url: /zh-hant/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中載入圖像進行 OCR – 完整 Aspose OCR 與拼寫檢查教學
 
 有沒有想過如何在 C# 主控台應用程式中 **load image for ocr** 而不讓人抓狂？你並不是唯一遇到這個問題的人。大多數開發者在嘗試將原始 OCR 輸出與智慧拼寫檢查結合時會卡住，尤其是使用像 **Aspose OCR** 這樣的第三方函式庫時。
@@ -237,8 +233,3 @@ class SpellCheckTutorial
 |----------|--------|
 | **如果圖像是以串流而非檔案形式提供，該怎麼辦？** | 使用 `OcrImage.FromStream(yourStream)` —— 其餘流程保持相同。 |
 | **我可以在迴圈中處理多張圖像嗎？** | 絕對可以。建立一個 `OcrEngine` 與一個 `Asp |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

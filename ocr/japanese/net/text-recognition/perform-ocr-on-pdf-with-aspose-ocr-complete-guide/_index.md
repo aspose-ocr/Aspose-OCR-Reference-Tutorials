@@ -20,10 +20,6 @@ title: Aspose OCRでPDFのOCRを実行する – 完全ガイド
 url: /ja/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR で PDF の OCR を実行する – 完全ガイド
 
 スキャンした **PDF に OCR を実行** したいけど、どこから始めればいいかわからないことはありませんか？同じ悩みを持つ人は多いです。実務では、請求書の自動処理やアーカイブされたレポートのデジタル化など、スキャンされた PDF からテキストを抽出できることが必須です。  
@@ -261,8 +257,3 @@ Parallel.ForEach(pageIndices, pageIdx =>
 本稿では、Aspose OCR を使用して C# で **PDF に OCR を実行** し、**PDF からテキストを抽出** するために必要な手順をすべて網羅しました。ライブラリのインストール、PDF のロード、ページ単位の言語設定、認識エンジンの実行、そして最終的なテキスト保存まで、実務でそのまま使える生産性の高いソリューションをご紹介しました。  
 
 並列処理や言語コンビネーションの実験、他の文書処理ライブラリとの組み合わせなど、自由にカスタマイズしてみてください。問題が発生したら上記のトラブルシューティング表を参照するか、コメントで質問を残してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

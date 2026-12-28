@@ -50,10 +50,6 @@ title: Cách khởi tạo AI với tải xuống tự động và các lớp GPU
 url: /vi/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khởi tạo AI với tải tự động và các lớp GPU
 
 Cách khởi tạo AI là bước đầu tiên khi bạn muốn chạy các mô hình ngôn ngữ lớn trên phần cứng của mình. Kích hoạt tải tự động đảm bảo các tệp mô hình cần thiết được tải về mà không cần thao tác thủ công, giúp rút ngắn chu kỳ phát triển. Hướng dẫn này chỉ cho bạn cách cấu hình AsposeAI, đặt đường dẫn mô hình, bật tải tự động và chỉ định số lớp GPU để tăng tốc suy luận.
@@ -251,17 +247,10 @@ Mỗi chủ đề này dựa trên các khái niệm cấu hình đã được t
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: วิธีตรวจจับภาษาจากภาพด้ว�
 url: /th/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับภาษาภายในภาพด้วย Java – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจจับภาษาภายในภาพ** โดยไม่ต้องระบุแต่ละภาษาเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันจริง—เช่น เครื่องสแกนใบเสร็จ, ตัวอ่านป้ายหลายภาษา, หรือการวิเคราะห์ภาพในโซเชียลมีเดีย—การที่สามารถตรวจจับภาษาโดยอัตโนมัติและดึงข้อความออกมานั้นเป็นการเปลี่ยนเกมอย่างมาก  
@@ -309,8 +305,3 @@ Happy coding, and may your applications always read the world correctly!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hoe Aspose OCR te gebruiken om een afbeelding naar tekst te converteren i
 url: /nl/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose OCR te gebruiken om afbeelding naar tekst te converteren in C#
 
 Heb je je ooit afgevraagd **hoe je Aspose gebruikt** om tekst uit een afbeelding te halen zonder een eigen neuraal netwerk te schrijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *convert image to text* in één keer moeten uitvoeren—vooral wanneer de brontaal Cyrillische tekens gebruikt. Het goede nieuws? Aspose OCR maakt dat probleem bijna triviaal.
@@ -215,8 +211,3 @@ Klaar voor de volgende uitdaging? Probeer deze OCR‑output te koppelen aan een 
 Veel plezier met coderen, en moge je afbeeldingen altijd kristalhelder zijn!
 
 ![Voorbeeld van hoe je Aspose OCR gebruikt](/images/aspose-ocr-demo.png "screenshot van hoe je Aspose OCR gebruikt, toont console‑output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

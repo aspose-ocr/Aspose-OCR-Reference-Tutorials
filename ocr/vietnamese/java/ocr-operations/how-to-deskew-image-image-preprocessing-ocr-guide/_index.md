@@ -28,10 +28,6 @@ title: Cách chỉnh nghiêng ảnh – Hướng dẫn tiền xử lý ảnh OCR
 url: /vi/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Hướng Lại Hình Ảnh – Hướng Dẫn Tiền Xử Lý Ảnh OCR
 
 Bạn đã bao giờ tự hỏi **cách định hướng lại hình ảnh** để công cụ OCR của bạn thực sự đọc được văn bản chưa? Bạn không phải là người duy nhất. Một bản scan nghiêng có thể biến một tài liệu hoàn hảo thành một mớ hỗn độn, và hầu hết các nhà phát triển đều gặp phải vấn đề này ít nhất một lần.
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Ảnh OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Tính Góc Nghiêng cho Tiền Xử Lý Ảnh OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

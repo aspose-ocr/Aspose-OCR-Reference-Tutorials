@@ -30,10 +30,6 @@ title: Extraire du texte d’une image manuscrite avec OCR Python – Guide éta
 url: /fr/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d’une image manuscrite avec Python OCR – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment reconnaître du texte manuscrit** sur une photo prise avec votre téléphone ? Vous n’êtes pas seul. Dans de nombreux projets—que ce soit pour numériser des notes de cours ou extraire des données de formulaires signés—vous avez besoin d’**extraire du texte d’une image manuscrite** rapidement et sans prise de tête.  
@@ -209,8 +205,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR dans Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Comment utiliser OCR - Reconnaître une image sans détection de zone de texte](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

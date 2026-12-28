@@ -62,10 +62,6 @@ title: Python'da OCR'den Sınırlama Kutusu Koordinatlarını Alın – Tam Rehb
 url: /tr/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR’dan Sınır Kutusu Koordinatlarını Al – Tam Kılavuz
 
 Tar scanned bir faturadaki her kelime için **sınır kutusu koordinatlarını** almanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok otomasyon projesinde, metni bir görüntü üzerinde vurgulamak, gizlemek ya da sonraki analizlere beslemek için konumunu bulmanız gerekir. İyi haber? Birkaç satır Python ve Aspose.OCR ile metni **ve** tam konumunu tek bir geçişte elde edebilirsiniz.
@@ -300,17 +296,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: كيفية تشغيل التعرف الضوئي على الأحرف (OCR)
 url: /ar/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على صور الفواتير – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **how to run OCR** على فاتورة ممسوحة ضوئيًا والحصول على نص نظيف وقابل للبحث دون قضاء ساعات في تنظيفه؟ لست وحدك. في العديد من المشاريع الواقعية يكون ناتج OCR الخام مليئًا بالأخطاء—مثل استبدال “O” بـ “0”، “l” بـ “1”، أو حتى كلمات كاملة مشوهة. الخبر السار؟ ببضع أسطر من Python يمكنك ليس فقط **perform OCR on image** للملفات ولكن أيضًا تصحيح **OCR errors** تلقائيًا باستخدام نموذج خفيف الوزن من Hugging Face.
@@ -247,8 +243,3 @@ model_cfg = AsposeAIModelConfig(
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
 
 ![كيفية تشغيل OCR على صورة فاتورة](ocr_invoice_example.png "كيفية تشغيل OCR على الفاتورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

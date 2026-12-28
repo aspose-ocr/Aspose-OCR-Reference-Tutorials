@@ -23,10 +23,6 @@ title: Aspose OCR ile görüntüden metin tanıma – GPU Hızlandırmalı C# Ö
 url: /tr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam GPU‑Hızlandırmalı C# Rehberi
 
 Hiç **görüntüden metin tanıma** yapmanız gerekti, ancak CPU sürümünün ağrılı derecede yavaş olduğunu mu fark ettiniz? Belki **fişlerden metin çıkarma** dosyalarıyla uğraşıyorsunuz ve gecikme kullanıcı deneyiminizi öldürüyor. İyi haber şu ki, yavaş performansa razı olmak zorunda değilsiniz—Aspose OCR’un GPU paketi süreci turbo‑şarj edebilir ve kod sadece birkaç satır uzunluğunda.
@@ -185,8 +181,3 @@ Bir sonraki meydan okumaya hazır mısınız? `GpuOcrEngine` ile canlı video ak
 *İyi kodlamalar, OCR’unuz daima hızlı olsun!*
 
 ![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

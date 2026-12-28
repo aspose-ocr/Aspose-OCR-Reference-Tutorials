@@ -47,10 +47,6 @@ title: Αρχικοποίηση Μηχανής OCR – Πλήρης Οδηγός
 url: /el/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αρχικοποίηση Μηχανής OCR – Πλήρης Οδηγός για Εξαγωγή Κειμένου από PDF
 
 Έχετε χρειαστεί ποτέ να **initialize OCR engine** για μια δέσμη βιετναμέζικων τιμολογίων αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα το πρώτο εμπόδιο είναι να κάνετε τη βιβλιοθήκη OCR να «μιλήσει» με τα PDF σας, ειδικά όταν πρέπει να ρυθμίσετε τη γλώσσα, την προεπεξεργασία ή ένα προσαρμοσμένο λεξικό.  
@@ -283,17 +279,10 @@ for page_index, page in enumerate(pages, start=1):
 
 Μόλις μάθατε **
 
-
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη Στιγμή;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

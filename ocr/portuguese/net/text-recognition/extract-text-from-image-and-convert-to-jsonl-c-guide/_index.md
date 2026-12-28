@@ -20,10 +20,6 @@ title: Extrair Texto de Imagem e Converter para JSONL – Guia C#
 url: /pt/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Imagem e Converter para JSONL – Tutorial Completo em C#
 
 Já precisou **extrair texto de imagem** mas não tinha certeza de qual biblioteca forneceria uma saída limpa e estruturada? Você não está sozinho. Em muitos projetos de processamento de recibos ou digitalização de documentos, o gargalo é transformar um bitmap em texto pesquisável *e* em um formato legível por máquina.  
@@ -251,8 +247,3 @@ Agora você tem uma solução sólida, de ponta a ponta, para **extrair texto de
 Experimente com seus próprios recibos, faturas ou formulários digitalizados — veja o motor OCR transformar pixels em dados pesquisáveis e estruturados por linha em segundos. Se encontrar casos extremos (ex., digitalizações inclinadas ou texto multilíngue), revisite a seção *RecognitionOptions* e ajuste idioma ou etapas de pré‑processamento.
 
 Boa codificação, e que seus pipelines de dados estejam sempre limpos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

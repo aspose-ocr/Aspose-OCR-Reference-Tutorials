@@ -24,10 +24,6 @@ title: Przykład Aspose OCR – Włącz sprawdzanie pisowni i napraw błędy w C
 url: /pl/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład Aspose OCR – Włącz sprawdzanie pisowni i napraw błędy w C#
 
 Czy kiedykolwiek potrzebowałeś **przykładu Aspose OCR**, który nie tylko odczytuje tekst z obrazu, ale także usuwa te uciążliwe błędy ortograficzne? Nie jesteś jedyny. W wielu projektach rzeczywistych surowe wyniki OCR są pełne literówek, szczególnie gdy źródłowy obraz zawiera mało kontrastowe czcionki lub odręczne notatki.  
@@ -212,8 +208,3 @@ Masz teraz **kompletny przykład Aspose OCR**, który pokazuje **jak włączyć 
 Gotowy na kolejny krok? Spróbuj zmienić język na hiszpański, podać wielostronicowy PDF lub zintegrować wynik z przeszukiwalnym indeksem Azure Cognitive Search. Ten sam schemat ma zastosowanie — wystarczy dostosować flagę języka i ewentualnie rozszerzyć niestandardowy słownik.
 
 Jeśli ten przewodnik okazał się przydatny, wystaw mu gwiazdkę na GitHubie, podziel się nim z zespołem lub zostaw komentarz poniżej. Szczęśliwego kodowania i niech wyniki OCR zawsze będą wolne od błędów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 Aspose OCR C# 識別俄文文本 – 完整多頁 PDF 指南
 url: /zh-hant/net/text-recognition/recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR C# 辨識俄文文字 – 完整多頁 PDF 教學
 
 是否曾需要在混合語言的 PDF 中 **辨識俄文文字**，並且想知道如何在不為每一頁都使用不同工具的情況下完成？你並不孤單。在許多實務專案中，你會收到一個包含英文、俄文，甚至中文的單一 PDF，且仍希望得到一個乾淨的文字輸出。
@@ -214,8 +210,3 @@ ocrEngine.Settings.Language = lang;
 歡迎將此模式套用至更大型的文件，加入錯誤處理，或將結果匯入搜尋索引。每頁語言選擇的核心概念，使得在混合語言 PDF 中可靠 **辨識俄文文字** 成為可能。
 
 如果你的情境是掃描圖像而非 PDF，使用方式相同，只需將 `OcrImage.FromFile` 改為 `OcrImage.FromStream` 或 `FromBitmap` 即可。祝開發順利，OCR 準確率天天提升！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

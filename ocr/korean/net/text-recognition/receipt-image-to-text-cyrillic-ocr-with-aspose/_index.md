@@ -23,10 +23,6 @@ title: 영수증 이미지 텍스트 변환 – Aspose를 활용한 키릴어 OC
 url: /ko/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 영수증 이미지 텍스트 변환 – Aspose와 함께하는 키릴 문자 OCR
 
 영수증 이미지를 **텍스트로 변환**해야 하는데 모든 문자가 키릴 문자라면 고민이 되시나요? 이런 경우는 혼자만 겪는 일이 아닙니다. 많은 소매점이나 회계 앱에서 영수증이 러시아어, 불가리아어, 세르비아어 등으로 제공되며, 여전히 깔끔하고 검색 가능한 문자열이 필요합니다.  
@@ -216,8 +212,3 @@ class CyrillicDemo
 이제 Aspose OCR을 사용해 **영수증 이미지 텍스트 변환**—특히 키릴 문자 스크립트에 대한—완전한 엔드‑투‑엔드 솔루션을 갖추었습니다. **OCR 엔진 생성**, **이미지 로드**, **키릴 텍스트 추출**, **키릴 문자 인식**을 몇 줄의 C# 코드로 구현했습니다.  
 
 다음 단계는? 영수증 폴더 전체를 처리해 보거나, `ImagePreprocessor`를 실험해 정확도를 높이거나, OCR 결과를 데이터베이스와 연동해 자동 장부 처리 시스템을 구축해 보세요. 다른 알파벳을 처리해야 한다면 `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

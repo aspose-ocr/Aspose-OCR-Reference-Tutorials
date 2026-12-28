@@ -22,10 +22,6 @@ title: Aspose OCR으로 PNG 텍스트 인식 – 전체 Python 가이드
 url: /ko/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 텍스트 PNG 인식 – 전체 Python 가이드
 
 Ever needed to **recognize text png** files but weren’t sure which library would actually read Cyrillic letters? You’re not alone—many developers hit that wall when they try to extract text from image files that contain non‑Latin scripts.  
@@ -208,8 +204,3 @@ You now have a solid, end‑to‑end solution to **recognize text png** files wi
 What’s next? Try feeding the OCR output into a translation API, or combine it with a PDF generator to create searchable documents. You might also explore Aspose’s other modules—like `aspose.pdf`—to embed the extracted text directly into PDFs. Keep experimenting, and happy coding!
 
 다음은? OCR 출력 결과를 번역 API에 전달하거나 PDF 생성기와 결합해 검색 가능한 문서를 만들어 보세요. `aspose.pdf`와 같은 Aspose의 다른 모듈을 탐색해 추출된 텍스트를 PDF에 직접 삽입할 수도 있습니다. 계속 실험해 보시고, 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

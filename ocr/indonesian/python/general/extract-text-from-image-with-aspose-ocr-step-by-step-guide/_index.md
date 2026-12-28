@@ -25,10 +25,6 @@ title: Cara Memperbaiki Kesalahan OCR – Mengekstrak Teks dari Gambar dengan As
 url: /id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memperbaiki Kesalahan OCR – Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah
 
 Jika Anda pernah perlu **mengekstrak teks dari gambar** dalam proyek Python dan berakhir dengan output OCR yang berantakan, Anda berada di tempat yang tepat. Dalam banyak skenario otomasi—pemrosesan faktur, pemindaian struk, atau digitalisasi dokumen bersejarah—tantangan pertama adalah mengubah gambar menjadi teks bersih yang dapat dicari. Tutorial ini menunjukkan **cara memperbaiki kesalahan OCR** menggunakan AI‑powered spell‑check milik Aspose, sekaligus membahas langkah penting untuk **memuat gambar untuk OCR** dan mendapatkan hasil yang dapat diandalkan.
@@ -202,11 +198,6 @@ J: Ya. Gunakan `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"
 ---
 
 ![Contoh ekstrak teks dari gambar](extract_text_image.png "Ekstrak teks dari gambar dengan Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

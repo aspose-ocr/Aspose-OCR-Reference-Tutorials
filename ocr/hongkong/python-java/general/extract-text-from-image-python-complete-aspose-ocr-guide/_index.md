@@ -20,10 +20,6 @@ title: 使用 Python 從圖像提取文字 – 完整的 Aspose OCR 指南
 url: /zh-hant/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 Python – 完整 Aspose OCR 指南
 
 是否曾需要 **extract text from image python** 但不確定哪個函式庫能處理拉丁文與西里爾文混合的字符？你並非唯一遇到此問題的人——開發者在對多語言截圖進行 OCR 時常會卡住這個難題。  
@@ -200,8 +196,3 @@ Aspose OCR 內建去斜與降噪功能，但對於嚴重退化的照片，建議
 ![Extract text from image python 範例](/images/extract-text-from-image-python.png "顯示 OCR 輸出的螢幕截圖 – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 C# 中提取俄文文本并设置资源路径 – Aspose OCR 指南
 url: /zh/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中提取俄文文本并设置资源路径 – Aspose OCR 指南
 
 是否曾需要从扫描的护照中**提取俄文文本**却不知从何入手？在本教程中，我们将一步步演示整个过程——如何使用 Aspose OCR 提取俄文文本、如何设置资源路径，以及如何正确加载图像，以便快速读取俄文护照数据。
@@ -238,8 +234,3 @@ class Program
 本指南展示了如何使用 Aspose OCR 从护照图像中**提取俄文文本**，一步步从**设置资源路径**到**加载图像 OCR**再到**读取俄文护照**数据。完整的可复制粘贴代码让您在几分钟内快速上手，故障排查技巧帮助您避免常见的死胡同。
 
 欢迎随意修改示例，尝试不同的图像质量，或将输出集成到更大的身份验证流水线中。如果遇到问题，请重新查看清单或在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

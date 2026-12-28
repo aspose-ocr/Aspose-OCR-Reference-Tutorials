@@ -23,10 +23,6 @@ title: 'How to Use Aspose: Recognize Handwritten Text from Images'
 url: /python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose: Recognize Handwritten Text from Images
 
 Ever needed to **read handwritten notes** that live inside a photo but didn’t know where to start? You’re not alone—developers constantly wrestle with turning a blurry meeting sketch into searchable text. The good news? **How to use Aspose** for this job is pretty straightforward, especially with the Aspose OCR library for Python.
@@ -181,8 +177,3 @@ Ready for the next challenge? Try feeding the OCR output into a searchable datab
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

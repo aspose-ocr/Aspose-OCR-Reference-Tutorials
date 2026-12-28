@@ -21,10 +21,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Çevrimdışı OCR Rehberi
 url: /tr/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# – Çevrim Dışı OCR Rehberi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu ama dosyaları internet üzerinden göndermeyi sevmiyor musunuz? Yalnız değilsiniz. Birçok düzenlenmiş sektörde veriler tesis dışına çıkamaz, bu yüzden çevrim dışı bir OCR çözümü vazgeçilmez hâle gelir. Bu öğreticide, Aspose OCR’ın çevrim dışı modunu kullanarak C#’ta görüntüden metin nasıl çıkarılır, adım adım gösteriyoruz—hiç ağ çağrısı yok, sadece tamamen yerel işleme.
@@ -189,8 +185,3 @@ Bu uzantıların her biri de görüntü dosyalarını C#’ta yüklemeyi ve muht
 - `Recognize()` metodunu çağırın ve **görüntüden metin çıkarma** işlemini başarıyla tamamlayın.
 
 Deneyin, dil dizisini değiştirin ve taranmış belgeleri nasıl hızlıca aranabilir metne dönüştürebileceğinizi görün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

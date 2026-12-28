@@ -49,10 +49,6 @@ title: OCRによる自動言語検出 – 完全Pythonガイド
 url: /ja/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRによる自動言語検出 – 完全Pythonガイド
 
 スキャンした文書の言語を、何を探すべきか指示しなくてもOCRエンジンに*推測*させたいと思ったことはありませんか？それがまさに**自動言語検出**の役割で、マルチリンガルPDFや道路標識の写真、スクリプトが混在する画像を扱う際に大きな変化をもたらします。  
@@ -234,8 +230,3 @@ python automatic_language_detection_ocr.py
 - [Aspose.OCRを使用した言語付き画像テキストのOCR方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCRを使用したC#での言語選択付き画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCRで複数言語のテキスト画像を認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

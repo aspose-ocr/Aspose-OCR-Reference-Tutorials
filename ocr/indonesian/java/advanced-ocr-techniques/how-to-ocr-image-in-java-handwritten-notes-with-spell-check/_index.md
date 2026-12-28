@@ -71,10 +71,6 @@ title: Cara OCR gambar menjadi teks di Java dengan handwritten notes
 url: /id/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR gambar menjadi teks di Java dengan catatan tulisan tangan
 
 Pernah bertanya-tanya **bagaimana cara OCR gambar menjadi teks** ketika sumbernya adalah daftar belanja yang berantakan atau sketsa notulen rapat? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata, pengembang perlu membaca catatan tulisan tangan dan mengubahnya menjadi teks yang dapat dicari—tanpa harus mengetik ulang secara manual.  
@@ -329,11 +325,3 @@ Ada pertanyaan tentang kasus tepi tertentu, atau ingin berbagi bagaimana Anda me
 - [How To Ocr Image In Java Handwritten Notes With Spell Check](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

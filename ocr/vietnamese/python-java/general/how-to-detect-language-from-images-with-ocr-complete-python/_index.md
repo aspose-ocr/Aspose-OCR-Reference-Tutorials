@@ -52,10 +52,6 @@ title: Cách phát hiện ngôn ngữ từ hình ảnh bằng OCR – Hướng d
 url: /vi/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Phát Hiện Ngôn Ngữ Từ Hình Ảnh Bằng OCR – Hướng Dẫn Python Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách phát hiện ngôn ngữ** trong một bức ảnh mà không cần mở nó lên thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như máy quét hoá đơn, kho lưu trữ tài liệu đa ngôn ngữ, hoặc một ứng dụng chuyển ảnh thành văn bản đơn giản—bạn cần biết *ngôn ngữ* của văn bản là gì trước khi có thể xử lý tiếp.  
@@ -287,17 +283,10 @@ Có câu hỏi về các trường hợp đặc biệt, hoặc muốn chia sẻ 
 
 ![cách phát hiện ngôn ngữ từ hình ảnh](ocr-demo.png "Ảnh chụp màn hình cho thấy cách phát hiện ngôn ngữ từ hình ảnh bằng Python OCR")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

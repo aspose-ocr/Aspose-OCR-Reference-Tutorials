@@ -24,10 +24,6 @@ title: Προεπεξεργασία OCR εικόνας σε Java – Βελτι�
 url: /el/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία OCR Εικόνας – Πλήρης Οδηγός Java
 
 Έχετε ποτέ δυσκολευτεί να **προεπεξεργαστείτε OCR εικόνας** ώστε το κείμενο που εξάγετε να είναι άψογο; Δεν είστε μόνοι. Σε πολλά έργα, η ακατέργαστη σάρωση είναι γεμάτη παραμόρφωση, κηλίδες ή χαμηλή αντίθεση, και αυτές οι μικρές ατέλειες μπορούν να καταστρέψουν ολόκληρη τη διαδικασία εξαγωγής.
@@ -192,8 +188,3 @@ System.out.println("Cleaned text: " + cleaned);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αποθηκεύσετε το εξαγόμενο κείμενο σε βάση δεδομένων, να δημιουργήσετε αναζητήσιμα PDFs με το Aspose PDF, ή να πειραματιστείτε με πολυγλωσσική υποστήριξη. Η ίδια ροή προεπεξεργασίας λειτουργεί για PDFs, PNG και JPEG, ώστε να μπορείτε να κλιμακώσετε αυτό το πρότυπο σε οποιοδήποτε έργο ψηφιοποίησης εγγράφων.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι τα OCR αποτελέσματά σας να είναι πάντα κρυστάλλινα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

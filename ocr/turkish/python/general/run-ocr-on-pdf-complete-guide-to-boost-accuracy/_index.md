@@ -44,10 +44,6 @@ title: PDF'de OCR Çalıştırma – Doğruluğu Artırmak İçin Tam Rehber
 url: /tr/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF üzerinde OCR Çalıştırma – Doğruluğu Artırmak İçin Tam Kılavuz
 
 Hiç **PDF üzerinde OCR çalıştırmanın** ticari SDK'lara para harcamadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Faturaları dijitalleştiriyor, taranmış raporlardan veri çıkarıyor ya da sadece AI destekli metin çıkarımıyla ilgileniyor olun, **PDF üzerinde OCR çalıştırmak** verimli bir şekilde modern geliştiriciler için vazgeçilmez bir beceridir.
@@ -250,17 +246,10 @@ Deney yapmaktan çekinmeyin—model repo kimliğini daha yeni bir LLM ile deği�
 
 Eğer bu adımları izlediyseniz, artık sağlam, AI‑destekli belge işleme çözümleri geliştirmek için sağlam bir temele sahipsiniz.
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: วิธีเปิดใช้งาน GPU สำหรับเค�
 url: /th/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU สำหรับ Python OCR Engine – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** เมื่อคุณทำงานกับ Python OCR engine หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อการสกัดข้อความของพวกเขาเดินช้าเท่าความเร็วของ CPU ข่าวดีคือ? เพียงไม่กี่บรรทัดของโค้ดคุณก็สามารถสลับสวิตช์, เปิดการเร่งความเร็วด้วย GPU OCR, และเห็น workflow **convert scan to text** ของคุณวิ่งเร็วขึ้น  
@@ -243,8 +239,3 @@ engine.load_image(downscaled_path)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

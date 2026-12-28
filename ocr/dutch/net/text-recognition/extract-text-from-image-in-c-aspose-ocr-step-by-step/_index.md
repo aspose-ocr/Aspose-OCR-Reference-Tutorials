@@ -24,10 +24,6 @@ title: tekst uit afbeelding extraheren in C# – Aspose OCR stap voor stap
 url: /nl/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding extraheren in C# – Complete Aspose OCR-gids
 
 Heb je ooit **tekst uit afbeelding** moeten extraheren maar wist je niet welke bibliotheek betrouwbare resultaten zou leveren? Misschien heb je een batch DJVU‑scans en wil je gewoon de platte tekst zonder te rommelen met tools van derden. In deze tutorial lossen we dat probleem in een paar minuten op met Aspose OCR voor .NET.
@@ -242,8 +238,3 @@ Dat is het volledige recept om elke ondersteunde afbeelding—incl. DJVU—om te
 Voel je vrij om te experimenteren met verschillende afbeeldingsformaten, pre‑processing instellingen aan te passen, of deze code te combineren met andere Aspose‑bibliotheken. Als je tegen een probleem aanloopt, laat dan een reactie achter—veel plezier met coderen!
 
 ![extract text from image example](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

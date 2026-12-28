@@ -21,10 +21,6 @@ title: przykład aspose ocr java – szybka konwersja obrazu na tekst
 url: /pl/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example – Szybko konwertuj obraz na tekst
 
 Czy kiedykolwiek potrzebowałeś **aspose ocr java example**, które naprawdę działa od razu? Nie jesteś jedyny — programiści ciągle pytają, *jak wyodrębnić tekst* ze zrzutów ekranu, zeskanowanych faktur lub odręcznych notatek, nie tracąc przy tym włosów.  
@@ -211,8 +207,3 @@ Co dalej? Spróbuj zamienić kod języka na `"en"` dla angielskiego, eksperyment
 Masz pytania lub trudny obraz, który nie współpracuje? Dodaj komentarz poniżej — powodzenia w kodowaniu!  
 
 ![aspose ocr java example output](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

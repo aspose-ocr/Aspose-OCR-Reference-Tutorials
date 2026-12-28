@@ -79,10 +79,6 @@ title: Jak převést naskenovanou stránku na PDF v C# s OCR
 url: /cs/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést naskenovanou stránku na PDF v C# s OCR
 
 Pokud potřebujete **převést naskenovanou stránku na PDF** a zároveň zachovat text prohledávatelný, jste na správném místě. Tento tutoriál vás provede používáním Aspose OCR k **předzpracování obrázku pro OCR**, **rozpoznání korejského textu na obrázku** a nakonec **vytvoření prohledávatelného PDF obrázku** – vše z jednoduché C# konzolové aplikace.
@@ -294,11 +290,3 @@ Máte další otázky? Zanechte komentář a šťastné kódování!
 - [Vytvořit prohledávatelné PDF ze skenovaných souborů pomocí Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [OCR předzpracovací pipeline – jak rozpoznat text z obrázku](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Rozpoznat text z obrázku s Aspose Ocr – kompletní C průvodce](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

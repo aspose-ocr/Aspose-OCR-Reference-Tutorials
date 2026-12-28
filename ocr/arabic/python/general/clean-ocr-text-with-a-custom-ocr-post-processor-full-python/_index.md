@@ -29,10 +29,6 @@ title: تنظيف نص OCR باستخدام معالج ما بعد OCR مخصص 
 url: /ar/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنظيف نص OCR باستخدام معالج ما بعد OCR مخصص – دليل Python كامل
 
 هل احتجت يوماً إلى **تنظيف نص OCR** لكن المخرجات الخام كانت مليئة بفواصل الأسطر، والمسافات العشوائية، والأحرف ذات الثقة المنخفضة؟ لست وحدك. في العديد من خطوط الأنابيب الواقعية، يمنحك محرك OCR كتلة نصية مع درجة الثقة، وتبقى لك مهمة تحويلها إلى شيء مفيد.  
@@ -262,8 +258,3 @@ print("Structured JSON:", structured_result.text)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

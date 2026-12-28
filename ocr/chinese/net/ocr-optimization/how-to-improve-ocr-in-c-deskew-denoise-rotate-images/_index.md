@@ -21,10 +21,6 @@ title: 如何在 C# 中改进 OCR——去倾斜、去噪声和旋转图像
 url: /zh/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中提升 OCR – 去倾斜、去噪声与旋转图像
 
 是否曾经好奇在处理歪斜、颗粒感强的扫描件时，**如何提升 OCR** 的结果？你并不孤单。大多数开发者在 OCR 引擎因为源图像倾斜或充斥噪点而返回乱码时都会卡住。好消息是，只需几行 C# 代码，就能自动校正页面、去除噪声，并显著提升识别准确率。
@@ -207,8 +203,3 @@ A: 有，像 Tesseract 这样的库可以配合开源去倾斜工具使用，但
 ---
 
 就这样！现在你已经掌握了一套稳健、可投入生产的 **how to improve OCR** 方法。尝试不同设置，加入更多图像，观察识别质量的提升。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

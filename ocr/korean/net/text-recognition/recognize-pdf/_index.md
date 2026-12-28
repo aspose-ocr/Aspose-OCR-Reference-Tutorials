@@ -38,10 +38,6 @@ url: /ko/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Aspose.OCR을 사용하여 PDF OCR 하는 방법 (how to ocr pdf)
 
 ## 소개
@@ -175,14 +171,8 @@ A: You can create a new searchable PDF by overlaying the OCR text on the origina
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR for .NET을 사용하여 이미지에서 표 추출하는 방법](/ocr/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

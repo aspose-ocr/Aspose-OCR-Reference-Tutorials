@@ -61,10 +61,6 @@ title: ทำ OCR บนภาพด้วย Aspose OCR Java – คู่ม�
 url: /th/python-java/general/perform-ocr-on-image-with-aspose-ocr-java-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพด้วย Aspose OCR Java – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **ทำ OCR บนรูปภาพ** แต่ไม่แน่ใจว่าคลังไหนให้ผลลัพธ์ที่เชื่อถือได้โดยไม่ต้องตั้งค่ามากมายหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น การสแกนพาสปอร์ต, การแปลงใบแจ้งหนี้เป็นดิจิทัล, หรือการดึงข้อความจากภาพหน้าจอ—ความสามารถในการจดจำข้อความจากข้อมูลภาพอย่างรวดเร็วเป็นตัวเปลี่ยนเกม
@@ -262,8 +258,3 @@ engine.getRecognitionOptions().setExtractAreas(true);   // get bounding boxes
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Java'da Aspose ile OCR için Görüntü Ön İşleme – rehber
 url: /tr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Aspose ile OCR için Görüntü Ön İşleme – kılavuz
 
 Gürültülü bir taramadan metin çıkarmaya çalıştıysanız, OCR doğruluğunun ne kadar hızlı düşebileceğini biliyorsunuz. **Image preprocessing for OCR**, tanıma motoru çalışmadan önce bir resmi temizleyen adımlar bütünüdür – lekeleri kaldırmak, eğik sayfaları düzeltmek ve kontrastı artırmak. Bu öğreticide, Aspose OCR ile bu filtrelerin nasıl uygulanacağını, her bir filtrenin neden önemli olduğunu ve ne tür sonuçlar bekleyebileceğinizi gösteren tam, çalıştırılabilir bir Java örneği üzerinden ilerleyeceğiz.
@@ -222,8 +218,3 @@ Aspose OCR for Java kullanarak bir görüntüden metin çıkarmadan önce **gör
 - [Aspose Ocr Tam Java Ocr Öğreticisi ile Metin Görüntüsü Tanıma](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose Tam Java Kılavuzu ile OCR'da Görüntü Gürültüsünü Azaltma](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

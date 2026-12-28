@@ -25,10 +25,6 @@ title: Come migliorare il contrasto nell'OCR – Guida completa alla pre‑elabo
 url: /it/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come migliorare il contrasto in OCR – Guida completa al pre‑processing Java
 
 Ti sei mai chiesto **come migliorare il contrasto** affinché il tuo motore OCR legga davvero il testo invece di produrre spazzatura? Non sei solo. La maggior parte degli sviluppatori si blocca quando l'immagine di origine è scura, inclinata o piena di macchie, e il risultato è un frustrante fallimento del “recognize text from image”.
@@ -213,8 +209,3 @@ Se sei curioso di altri trucchi di miglioramento dell'immagine—come la soglia 
 ### Buon coding!
 
 Ora sai **how to enhance contrast** e l'intera storia di pre‑processing che trasforma una scansione caotica in testo pulito e ricercabile. Lascia un commento se incontri difficoltà, o condividi come hai personalizzato la pipeline per i tuoi progetti. Continuiamo la conversazione sull'OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

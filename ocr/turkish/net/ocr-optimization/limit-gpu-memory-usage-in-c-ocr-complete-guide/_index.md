@@ -24,10 +24,6 @@ title: C# OCR'de GPU bellek kullanımını sınırlama – Tam Kılavuz
 url: /tr/net/ocr-optimization/limit-gpu-memory-usage-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU bellek kullanımını sınırlama C# OCR – Tam Kılavuz
 
 Bir grup fişi işlerken **limit GPU memory usage** yapmanız gerektiğinde hiç zorlandınız mı? Tek başınıza değilsiniz—geliştiriciler, GPU'ya aynı anda çok fazla görüntü vermeye çalıştıklarında sık sık bellek dışı hatalarla karşılaşıyor. İyi haber şu ki, Aspose.OCR tek bir kod satırıyla bellek ayak izini sınırlamanıza **ve** GPU hızlandırmasını etkinleştirmenize olanak tanıyor.  
@@ -220,8 +216,3 @@ Aspose.OCR kullanarak C# içinde **limit GPU memory usage** yaparken **run OCR o
 Sonraki adımda daha ileri **c# OCR tutorial** konularına—örneğin toplu işleme, özel dil paketleri ya da sonuçları bir veritabanına entegre etme—bakabilirsiniz. `GpuMemoryLimitMb` değerleriyle deney yaparak iş yükünüz için en uygun noktayı bulun ve bellek‑kullanımı tanılayıcısını izleyerek sürprizlerden kaçının.
 
 İyi kodlamalar, GPU'nuz serin, OCR'unuz keskin olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan utófeldolgozzuk az OCR‑t – Szöveg kinyerése koordinátákka
 url: /hu/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kell utófeldolgozni az OCR‑t – Szöveg kinyerése koordinátákkal Pythonban
 
 Volt már, hogy **hogyan kell utófeldolgozni az OCR** eredményeket, mert a nyers kimenet zajos vagy rosszul igazított volt? Nem vagy egyedül. Sok valós projektben – számlabeolvasás, nyugták digitalizálása vagy akár AR‑élmények kiegészítése – az OCR motor nyers szavakat ad, de neked még mindig tisztítanod kell őket, és nyomon kell követned, hogy a szó hol helyezkedik el az oldalon. Itt jön képbe a strukturált kimeneti mód egy AI‑vezérelt utófeldolgozóval kombinálva.
@@ -266,8 +262,3 @@ Ha a valódi könyvtárak telepítve vannak, a szkript feldolgozza a `input.png`
 Most már van egy szilárd, vég‑től‑végig recept a **hogyan kell utófeldolgozni az OCR**-t és megbízhatóan **szöveget kinyerni koordinátákkal**. A strukturált kimenet engedélyezésével, az eredmény AI‑korrekciós rétegen való áthaladásával és az eredeti körülhatároló dobozok megőrzésével a zajos OCR beolvasásokat tiszta, térbeli információval rendelkező szöveggé alakíthatod, amely készen áll downstream feladatokra, mint PDF generálás, adatbevitel automatizálás vagy augmentált valóság overlay‑k.
 
 Készen állsz a következő lépésre? Próbáld ki a stub AI helyett egy OpenAI `gpt‑4o‑mini` hívással, vagy integráld a pipeline‑t egy FastAPI‑ba
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

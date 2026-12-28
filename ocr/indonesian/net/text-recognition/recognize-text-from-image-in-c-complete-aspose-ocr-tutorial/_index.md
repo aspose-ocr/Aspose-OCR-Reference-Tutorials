@@ -22,10 +22,6 @@ title: Mengenali teks dari gambar di C# – Tutorial Lengkap Aspose OCR
 url: /id/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar di C# – Tutorial Lengkap Aspose OCR
 
 Pernahkah Anda perlu **mengenali teks dari gambar** tetapi tidak yakin perpustakaan mana yang memberikan kecepatan dan akurasi? Anda bukan satu-satunya—para pengembang terus bertanya, “Bagaimana saya dapat mengekstrak teks dari pemindaian tanpa menulis jaringan saraf khusus?” Kabar baiknya, Aspose OCR melakukan pekerjaan berat, dan dengan ekstensi GPU-nya Anda dapat mempercepat proses.
@@ -204,8 +200,3 @@ Anda kini memiliki **contoh lengkap yang dapat dijalankan** yang menunjukkan car
 Siap untuk tantangan berikutnya? Coba proses sekumpulan gambar secara paralel, bereksperimen dengan paket bahasa, atau gabungkan output OCR dengan pemrosesan bahasa alami untuk mengkategorikan faktur secara otomatis. Tidak ada batasnya—selamat coding!
 
 ![mengenali teks dari gambar](/images/ocr-sample.png "contoh mengenali teks dari gambar")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

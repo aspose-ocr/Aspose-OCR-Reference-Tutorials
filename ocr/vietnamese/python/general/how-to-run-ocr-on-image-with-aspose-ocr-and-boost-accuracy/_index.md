@@ -34,10 +34,6 @@ title: Cách chạy OCR trên hình ảnh với Aspose OCR và tăng độ chín
 url: /vi/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trên ảnh với Aspose OCR và tăng độ chính xác
 
 Nếu bạn cần **chạy OCR trên ảnh** trong Python, hướng dẫn này sẽ cho bạn một quy trình hoàn chỉnh, sẵn sàng cho môi trường sản xuất. Bạn sẽ thấy cách cấu hình mô hình OCR, trích xuất văn bản từ ảnh hoá đơn, và cải thiện độ chính xác OCR bằng bộ xử lý hậu‑xử lý AI của Aspose.
@@ -235,17 +231,10 @@ Bằng cách thử nghiệm các ý tưởng này, bạn sẽ biến một demo 
 
 *Bạn đã biết cách **chạy OCR trên ảnh** với Aspose OCR, cấu hình mô hình OCR để đạt hiệu năng tối ưu, và cải thiện độ chính xác OCR bằng bộ xử lý hậu‑xử lý AI. Áp dụng các bước này vào quy trình xử lý hoá đơn của bạn để có được kết quả trích xuất văn bản sạch hơn, đáng tin cậy hơn.*
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

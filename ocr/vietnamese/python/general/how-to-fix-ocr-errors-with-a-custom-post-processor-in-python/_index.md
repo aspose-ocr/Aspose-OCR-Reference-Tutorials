@@ -37,10 +37,6 @@ title: Cách sửa lỗi OCR bằng bộ xử lý hậu kỳ tùy chỉnh trong 
 url: /vi/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khắc phục lỗi OCR bằng bộ xử lý hậu xử lý tùy chỉnh trong Python
 
 Nếu bạn cần **cách khắc phục lỗi OCR**, cách tiếp cận đáng tin cậy nhất là thêm một bộ xử lý hậu xử lý tùy chỉnh để sửa các lỗi thường gặp do engine OCR tạo ra. Hướng dẫn này sẽ dẫn bạn qua việc đăng ký bộ xử lý hậu, làm sạch văn bản OCR thô, xử lý đầu ra OCR có cấu trúc, và cuối cùng giải phóng tài nguyên mô hình. Khi hoàn thành, bạn sẽ có một pipeline có thể tái sử dụng, biến kết quả OCR nhiễu thành văn bản sạch, có thể tìm kiếm.
@@ -280,7 +276,6 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -288,8 +283,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo bộ xử lý hậu OCR tùy chỉnh trong Python với Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Làm sạch văn bản OCR với bộ xử lý hậu OCR tùy chỉnh – Hướng dẫn Python đầy đủ](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Cách cải thiện độ chính xác OCR với bộ xử lý hậu Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

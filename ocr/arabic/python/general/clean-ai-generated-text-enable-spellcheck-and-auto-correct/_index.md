@@ -25,10 +25,6 @@ title: نص مُولَّد بالذكاء الاصطناعي نظيف – تمك
 url: /ar/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نص AI المُولد النظيف – تمكين التدقيق الإملائي والتصحيح التلقائي
 
 هل صادفت فقرة من نموذج لغة كبيرة تبدو جيدة للوهلة الأولى لكنها مليئة بالأخطاء الخفية؟ هذه هي مشكلة **clean ai generated text** الكلاسيكية، وتحدث أكثر مما تتصور. في هذا الدرس سنستعرض بالضبط **كيفية تمكين التدقيق الإملائي**، ربط المعالج المدمج بعد‑المعالجة، والحصول على مخرجات مصقولة ومصححة تلقائيًا يمكنك إدماجها مباشرة في تطبيقك.
@@ -195,8 +191,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *برمجة سعيدة! إذا واجهت أي شذوذ أثناء **cleaning AI generated text**، اترك تعليقًا أدناه أو راسلني على تويتر. لنحافظ على مخرجاتنا لامعة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

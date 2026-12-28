@@ -23,10 +23,6 @@ title: ekstrak teks Rusia & atur jalur sumber daya di C# – panduan Aspose OCR
 url: /id/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ekstrak teks Rusia & atur jalur sumber daya di C# – Panduan Aspose OCR
 
 Pernah perlu **mengekstrak teks Rusia** dari paspor yang dipindai tetapi tidak yakin harus mulai dari mana? Dalam tutorial ini kami akan memandu Anda melalui seluruh proses—cara mengekstrak teks Rusia menggunakan Aspose OCR, cara mengatur jalur sumber daya, dan cara memuat gambar dengan benar sehingga Anda dapat membaca data paspor Rusia dalam sekejap.
@@ -241,8 +237,3 @@ Setiap ide ini bergantung pada langkah inti yang telah kita bahas: mengatur jalu
 Dalam panduan ini kami menunjukkan cara **mengekstrak teks Rusia** dari gambar paspor menggunakan Aspose OCR, langkah demi langkah—dari **menetapkan jalur sumber daya** hingga **memuat gambar ocr** dan akhirnya **membaca data paspor Rusia**. Kode lengkap yang siap salin‑tempel memungkinkan Anda memulai dalam hitungan menit, dan tips pemecahan masalah membantu menghindari jalan buntu yang umum.
 
 Silakan modifikasi contoh, bereksperimen dengan kualitas gambar yang berbeda, atau integrasikan output ke dalam pipeline verifikasi identitas yang lebih besar. Jika Anda menemui kendala, tinjau kembali daftar periksa atau tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

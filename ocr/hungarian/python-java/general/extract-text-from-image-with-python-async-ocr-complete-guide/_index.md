@@ -24,10 +24,6 @@ title: Képből szöveg kinyerése Python aszinkron OCR-rel – Teljes útmutat�
 url: /hu/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése Python aszinkron OCR-rel – Teljes útmutató
 
 Gyorsan szeretnél **szöveget kinyerni a képből**? A Python aszinkron OCR-jével néhány sor kóddal megteheted. Akár egy hatalmas .tif beolvasásról, akár néhány JPEG-ről van szó, ez a bemutató megmutatja, hogyan konvertálj tif-et szöveggé, **tölts be képet OCR-hez**, és végül ismerd fel a szöveget a képen anélkül, hogy blokkolnád az eseményciklust.
@@ -248,8 +244,3 @@ Az Aspose több mint 60 nyelvet támogat; nézd meg a dokumentációt a pontos a
 Most már egy robusztus, **kép szövegének kinyerése** megoldással rendelkezel, amely a Python `asyncio`‑ját és az Aspose OCR Cloud aszinkron API-ját használja. A fenti lépések követésével **tif-et szöveggé konvertálhatsz**, **betölthetsz képet OCR-hez**, és **szöveget ismerhetsz fel a képen** nem‑blokkoló módon—tökéletes mind parancssori segédprogramokhoz, mind nagy forgalmú webszolgáltatásokhoz.
 
 Mi a következő? Próbálj meg egy mappát kötegelt beolvasásokkal feldolgozni, kísérletezz a nyelvi beállításokkal, vagy irányítsd az OCR kimenetet egy downstream NLP csővezetékbe. Az ég
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

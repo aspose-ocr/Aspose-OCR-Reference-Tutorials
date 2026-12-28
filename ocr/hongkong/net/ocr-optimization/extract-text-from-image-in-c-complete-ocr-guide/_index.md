@@ -21,10 +21,6 @@ title: 在 C# 中從圖像提取文字 – 完整 OCR 指南
 url: /zh-hant/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#）– 完整 OCR 指南
 
 曾經需要 **extract text from image** 但結果看起來像亂碼嗎？你並不是唯一一個。 在許多實際應用中——想像收據掃描、筆記數位化或舊文件遷移——從圖片中取得乾淨的文字是第一步，且往往是最難的關卡。
@@ -232,8 +228,3 @@ Hello world, this is a test 123
 ## 結論
 
 我們剛剛示範了一種實用的方式，使用 Aspose OCR 在 C# 中 **extract text from image**，同時說明了如何 **load image for OCR**、**improve OCR accuracy**，以及如何利用內建的拼寫檢查器與簡易的正規表達式清理 **fix OCR errors**。完整範例即開即用，只需一個 NuGet 套件，且可擴充以符合幾乎所有文件數位化的情境。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

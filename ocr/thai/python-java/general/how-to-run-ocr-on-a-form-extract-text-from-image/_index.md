@@ -21,10 +21,6 @@ title: วิธีรัน OCR บนแบบฟอร์ม – แยกข
 url: /th/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรัน OCR บนฟอร์ม – ดึงข้อความจากภาพ
 
 เคยสงสัย **วิธีรัน OCR** บนเอกสารสแกนโดยไม่ต้องเสียเวลาหลายชั่วโมงกับไลบรารีที่ซับซ้อนหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นการแปลงใบแจ้งหนี้เป็นดิจิทัล, การจัดเก็บสัญญา, หรือการดึงข้อมูลจากฟอร์มที่เขียนด้วยมือ—การ **ดึงข้อความจากไฟล์ภาพ** เป็นปัญหาที่ต้องเผชิญทุกวัน
@@ -150,8 +146,3 @@ Aspose OCR มีคลาส `TableRecognizer` แต่เกินขอบ
 ขั้นตอนต่อไป? ลองเปลี่ยน JPEG เป็น TIFF หลายหน้า, ทดลองปรับค่าเกณฑ์ความเชื่อมั่น, หรือรวมผลลัพธ์เข้าฐานข้อมูลเพื่อทำการป้อนข้อมูลอัตโนมัติ ความเป็นไปได้กว้างขวางเท่ากับเอกสารที่คุณต้องประมวลผล
 
 มีคำถามเพิ่มเติมเกี่ยวกับ OCR, การเตรียมภาพ, หรือไลเซนส์? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

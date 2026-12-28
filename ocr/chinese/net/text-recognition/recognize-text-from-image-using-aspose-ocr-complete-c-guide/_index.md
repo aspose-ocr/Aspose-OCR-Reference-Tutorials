@@ -51,10 +51,6 @@ title: 使用 Aspose OCR 从图像识别文本 – 完整 C# 指南
 url: /zh/net/text-recognition/recognize-text-from-image-using-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像识别文本 – 完整 C# 指南
 
 有没有想过如何 **从图像识别文本**，而不因语言怪癖而抓狂？你并不是第一个。开发者在图片包含西里尔字母时常会碰壁，默认的 OCR 引擎只会输出乱码。在本教程中，我们将手把手演示一个解决方案，让你在几秒钟内获得干净、可读的文本。
@@ -247,8 +243,3 @@ engine.Language = Language.Arabic;             // For Arabic script
 - [提取图像文本 C# 并选择语言使用 Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 识别多语言图像文本](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

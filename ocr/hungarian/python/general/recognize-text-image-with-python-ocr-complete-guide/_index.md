@@ -31,10 +31,6 @@ title: Szövegkép felismerése Python OCR-rel – Teljes útmutató
 url: /hu/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szövegkép felismerése Python OCR-rel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **szövegképet lehet felismerni** egy Python szkriptben anélkül, hogy nehézkes keretrendszert kellene bevetni? Nem vagy egyedül. Sok fejlesztőnek gyors megoldásra van szüksége a *load image OCR* egy képernyőképről, egy beolvasott nyugtáról vagy egy egyszerű PNG‑ről, hogy visszakapja a szöveget.  
@@ -244,7 +240,6 @@ Próbáld ki a saját képernyőképeiddel, kísérletezz a kép előfeldolgozá
 
 ![szövegkép felismerés példája](placeholder.png)
 
-
 ## Mit tanulj meg legközelebb?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -252,8 +247,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép szövegkivonás végrehajtása streamből Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

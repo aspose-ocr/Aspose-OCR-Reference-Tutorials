@@ -45,10 +45,6 @@ title: Hogyan futtass OCR-t Pythonban – Teljes útmutató
 url: /hu/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan futtass OCR-t** egy sor beolvasott PDF-en anélkül, hogy órákat töltenél a beállítások finomhangolásával? Nem vagy egyedül. Sok projektben az első akadály egyszerűen a megbízható szöveg kinyerése a képből, és a bizonytalan eredmény és a tiszta kinyerés közötti különbség gyakran néhány okos lépésen múlik.
@@ -271,8 +267,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan használjunk OCR-t – Haladó technikák az Aspose.OCR-rel Java-ban](/ocr/english/java/advanced-ocr-techniques/)
 - [OCR pontosság javítása – Területek felismerése mód OCR-ban](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

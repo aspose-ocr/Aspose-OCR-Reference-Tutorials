@@ -23,10 +23,6 @@ title: Wie man ein Bild für OCR entzerrt – Java‑Vorverarbeitungsleitfaden
 url: /de/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild für OCR entneigt – Java‑Vorverarbeitungs‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man ein Bild entneigt** Dateien, die aus einem Scanner in einem seltsamen Winkel kommen? Sie sind nicht der Einzige – viele Entwickler stoßen auf dieses Problem, wenn sie versuchen, Text aus bildlastigen Dokumenten zu extrahieren. Die gute Nachricht? Mit ein paar Zeilen Java und Aspose OCR können Sie das Bild begradigen, entrauschen und sauberen Text extrahieren, ohne ins Schwitzen zu geraten.
@@ -176,8 +172,3 @@ Was kommt als Nächstes? Betrachten Sie diese Erweiterungen:
 Probieren Sie diese Ideen aus, experimentieren Sie mit verschiedenen Filterstärken, und Sie werden bald eine robuste Pipeline für jedes Dokument‑Digitalisierungsprojekt haben.
 
 *Viel Spaß beim Coden! Wenn Sie auf ein Problem stoßen, hinterlassen Sie unten einen Kommentar – ich helfe Ihnen, die Entneigungs‑ und Entrauschungs‑Parameter fein abzustimmen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Szöveg kinyerése képből C#-ban – Aszinkron OCR útmutató
 url: /hu/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése – Teljes C# Aszinkron OCR útmutató
 
 Valaha is szükséged volt **kép szövegének kinyerésére**, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül. Sok valós projektben – gondolj csak a számlaszkánerre, nyugtákat feldolgozó alkalmazásokra vagy gyors‑nézetes segédeszközökre – a kép szövegének kinyerése mindennapi követelmény.
@@ -221,8 +217,3 @@ Most már egy szilárd, vég‑től‑végig tartó példád van, amely megmutat
 Készen állsz a következő lépésre? Próbálj meg PDF‑et használni, kísérletezz különböző nyelvekkel, vagy irányítsd az OCR kimenetet egy keresőindexbe. A lehetőségek gyakorlatilag végtelenek, és az aszinkron minta segítségével nem blokkolod a fő szálat, miközben a nehéz munka a háttérben zajlik.
 
 Boldog kódolást, és legyenek a képeid mindig elég élesek a pontos OCR‑hez!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

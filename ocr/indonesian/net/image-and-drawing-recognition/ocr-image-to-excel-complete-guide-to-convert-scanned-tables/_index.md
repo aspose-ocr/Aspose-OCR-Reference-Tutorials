@@ -32,10 +32,6 @@ title: OCR Gambar ke Excel – Panduan Lengkap Mengonversi Tabel yang Dipindai k
 url: /id/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – Panduan Lengkap Mengonversi Tabel yang Dipindai ke Excel
 
 Pernah bertanya-tanya bagaimana cara **OCR image to Excel** tanpa menghabiskan berjam‑jam mengetik data secara manual? Anda bukan satu‑satunya—banyak pengembang mengalami hal yang sama ketika seorang klien menyerahkan tabel yang dipindai dan mengharapkan spreadsheet yang rapi. Kabar baiknya? Dengan beberapa baris C# dan Aspose.OCR Anda dapat mengubah gambar tersebut menjadi workbook Excel yang bersih dalam hitungan detik.
@@ -227,14 +223,8 @@ Ada pertanyaan tentang kasus tepi atau ingin berbagi cerita sukses? Tinggalkan k
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

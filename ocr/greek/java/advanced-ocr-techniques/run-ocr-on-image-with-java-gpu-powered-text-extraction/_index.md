@@ -25,10 +25,6 @@ title: Τρέξτε OCR σε εικόνα με Java – Εξαγωγή κειμ�
 url: /el/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα με Java – Εξαγωγή Κειμένου με GPU
 
 Κάποτε χρειάστηκε να **εκτελέσετε OCR σε αρχεία εικόνας** αλλά δεν ήξερες από πού να ξεκινήσεις στη Java; Δεν είσαι μόνος σου—πολλοί προγραμματιστές συναντούν το ίδιο εμπόδιο όταν προσπαθούν για πρώτη φορά να εξάγουν κείμενο από μια σαρωμένη απόδειξη ή ένα στιγμιότυπο PNG.  
@@ -206,8 +202,3 @@ TOTAL           $8.30
 Καλή προγραμματιστική δουλειά, και εύχομαι οι αποδείξεις σας να είναι πάντα αναγνώσιμες!  
 
 ![παράδειγμα εκτέλεσης OCR σε εικόνα](/images/run-ocr-on-image.png "παράδειγμα εκτέλεσης OCR σε εικόνα – Java παράδειγμα")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

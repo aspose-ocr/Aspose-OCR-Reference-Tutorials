@@ -23,10 +23,6 @@ title: recognize handwritten text in Python – OCR Engine Tutorial
 url: /python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize handwritten text in Python – OCR Engine Tutorial
 
 Ever needed to **recognize handwritten text** but felt stuck at the “where do I start?”? You’re not the only one. Whether you’re digitizing meeting scribbles or pulling data from a scanned form, getting a reliable OCR result can feel like chasing a unicorn.  
@@ -198,8 +194,3 @@ In a single, self‑contained script you can go from a blurry photo of a meeting
 - **UI integration:** Combine with Flask or FastAPI to offer a web‑based upload service.
 
 Got questions about a particular image format or need help tuning the model? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

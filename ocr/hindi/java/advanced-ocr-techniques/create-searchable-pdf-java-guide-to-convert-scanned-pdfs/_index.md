@@ -74,10 +74,6 @@ title: सर्चेबल PDF बनाएं – Java गाइड स्क
 url: /hi/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सर्चेबल PDF बनाएं – स्कैन किए गए PDF को बदलने के लिए जावा गाइड
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ों के ढेर से **सर्चेबल PDF** बनाने की जरूरत पड़ी है? यह एक सामान्य समस्या है—आपके PDF ठीक दिखते हैं, लेकिन आप *Ctrl + F* दबाकर कुछ भी नहीं ढूँढ पाते। अच्छी खबर? कुछ जावा लाइनों और Aspose OCR के साथ आप उन इमेज‑केवल PDF को पूरी तरह सर्चेबल फाइलों में बदल सकते हैं, **स्कैन किए गए PDF** को टेक्स्ट में बदल सकते हैं, और **PDF इमेज को कंप्रेस** करके परिणाम को छोटा भी कर सकते हैं।  
@@ -286,11 +282,3 @@ A: परीक्षण के लिए एक मुफ्त इवैल्
 - [Aspose.OCR जावा API का उपयोग करके PDF टेक्स्ट निकालें और पहचानें](/ocr/java/ocr-operations/)
 - [जावा पूर्ण बैच OCR से PDF गाइड के साथ PDF इमेज को कंप्रेस करें](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [OCR इंजन जावा बनाएं और बड़े इमेज से टेक्स्ट पहचानें](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

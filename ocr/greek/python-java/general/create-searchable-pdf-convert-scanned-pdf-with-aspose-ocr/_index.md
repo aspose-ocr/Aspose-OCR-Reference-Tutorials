@@ -26,10 +26,6 @@ title: Δημιουργία PDF με δυνατότητα αναζήτησης �
 url: /el/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF – Οδηγός Βήμα‑βήμα  
 
 Έχετε ποτέ χρειαστεί να **create searchable PDF** από μια στοίβα σαρωμένων σελίδων αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν το πρώτο σκανάρισμα φτάνει στον διακομιστή τους.  
@@ -238,8 +234,3 @@ if __name__ == "__main__":
 Στη συνέχεια, ίσως θελήσετε να εξερευνήσετε σενάρια **convert image pdf** όπου η πηγή είναι μια σειρά JPEG που έχουν συσκευαστεί σε PDF, ή να εμβαθύνετε στην OCR ειδικά για γλώσσες ώστε να βελτιώσετε την ακρίβεια σε πολυγλωσσικά έγγραφα. Σε κάθε περίπτωση, το μοτίβο παραμένει το ίδιο: ορίστε τις επιλογές, τρέξτε `recognize()`, και αποθηκεύστε.
 
 Πειραματιστείτε ελεύθερα—αλλάξτε το εύρος σελίδων, ρυθμίστε το DPI, ή προσθέστε ένα προσαρμοσμένο λεξικό. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα επίσημα docs του Aspose για τις πιο πρόσφατες λεπτομέρειες του API. Καλή OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

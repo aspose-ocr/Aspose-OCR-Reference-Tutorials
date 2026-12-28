@@ -35,10 +35,6 @@ title: जावा OCR के साथ टेक्स्ट PNG इमेज�
 url: /hi/java/ocr-operations/how-to-recognize-text-png-images-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR के साथ टेक्स्ट PNG छवियों को पहचानें
 
 यदि आपको Java एप्लिकेशन में **recognize text PNG** फ़ाइलों को पहचानने की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे एक छवि लोड करें, OCR चलाएँ, और निकाले गए स्ट्रिंग को आउटपुट करें—सिर्फ कुछ लाइनों के कोड में।
@@ -212,8 +208,3 @@ System.out.println(text);
 - [Aspose OCR का उपयोग करके Java में PNG छवियों से टेक्स्ट कैसे पहचानें – टेक्स्ट को प्रभावी ढंग से निकालें](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
 - [Java में बैच इमेज OCR – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [छवि से टेक्स्ट निकालें – Java में PNG को टेक्स्ट में बदलें](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

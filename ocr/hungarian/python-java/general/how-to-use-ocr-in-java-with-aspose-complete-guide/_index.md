@@ -49,10 +49,6 @@ title: Hogyan használjunk OCR-t Java-ban az Aspose segítségével – Teljes �
 url: /hu/python-java/general/how-to-use-ocr-in-java-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t Java-ban az Aspose-szal – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan használjuk az OCR-t** egy Java projektben anélkül, hogy a konfiguráció miatt a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyorsan kell **extract text image** adatot kinyerni, különösen ha a forrás szkennelések ferdeek vagy ismeretlen nyelven íródtak.
@@ -245,7 +241,6 @@ Van kérdésed vagy szeretnéd megosztani az eredményeidet? Hagyj egy megjegyz�
 
 ![Hogyan használjuk az OCR-t Java példában](/images/ocr-java-example.png "Hogyan használjuk az OCR-t Java – Aspose demo képernyőkép")
 
-
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -253,8 +248,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan használjuk az OCR-t – Fejlett technikák az Aspose.OCR for Java-val](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe de licentie in Aspose OCR instellen – Complete C#‑gids
 url: /nl/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een licentie instellen in Aspose OCR – Complete C#-gids
 
 Het instellen van een licentie in Aspose OCR is een veelvoorkomende hindernis voor ontwikkelaars. In deze tutorial lopen we de exacte stappen door om de licentie in te stellen, deze als resource in te sluiten en te laden vanuit een stream—zodat je OCR kunt gebruiken zonder het vervelende trial‑mode watermerk.
@@ -227,8 +223,3 @@ Elk van deze onderwerpen bouwt voort op de hier behandelde basisprincipes en hel
 We hebben je **hoe een licentie in te stellen** in Aspose OCR laten zien met drie betrouwbare technieken: laden vanuit een bestand, het `.lic`‑bestand insluiten als resource, en toepassen via een stream. Volg de code, houd rekening met de valkuilen, en je OCR‑engine zal op volle snelheid draaien—geen trial‑watermerken, geen verrassingen.
 
 Veel plezier met coderen, en moge je OCR‑resultaten kristalhelder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

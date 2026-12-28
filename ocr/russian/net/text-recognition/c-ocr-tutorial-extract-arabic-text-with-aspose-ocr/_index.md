@@ -25,10 +25,6 @@ title: c# OCR учебник – извлечение арабского тек�
 url: /ru/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extract Arabic Text with Aspose OCR
 
 Когда‑то вам нужен был **c# ocr tutorial**, который действительно умеет извлекать арабские надписи с фотографии, не сводя вас к отчаянию? Вы не одиноки. Во многих проектах главная преграда — не библиотека, а подготовка изображения, достаточного для корректного чтения справа‑налево. Это руководство предоставляет готовое решение, объясняет, почему каждый параметр важен, и показывает, как **extract arabic text** надёжно.
@@ -220,8 +216,3 @@ class ArabicDemo
 Экспериментируйте: пробуйте разные уровни шумоподавления, используйте сканы высокого разрешения или комбинируйте с API перевода. Основной шаблон — инициализация, предобработка, распознавание, вывод — остается неизменным независимо от языка или источника.
 
 Есть вопросы по работе с документами, содержащими смешанные скрипты, или нужна консультация по лицензированию? Оставляйте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

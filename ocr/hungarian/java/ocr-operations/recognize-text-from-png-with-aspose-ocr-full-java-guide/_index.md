@@ -22,10 +22,6 @@ title: Szöveg felismerése PNG-ből az Aspose OCR-rel – Teljes Java útmutat�
 url: /hu/java/ocr-operations/recognize-text-from-png-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése png-ből az Aspose OCR-rel – Teljes Java útmutató
 
 Valaha szükséged volt **szöveg felismerésére png** fájlokból, de nem tudtad, melyik könyvtár kezeli elegánsan a vegyes nyelveket? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor alkalmazásaiknak számlákat, útleveleket vagy többnyelvű táblákat kell olvasniuk.  
@@ -205,8 +201,3 @@ Nyugodtan kísérletezz: próbáld meg hozzáadni a `setDetectOrientation(true)`
 Most már egy szilárd, vég‑től‑végig példát kaptál, amely megmutatja, hogyan **ismerjünk fel szöveget png‑ből** az Aspose OCR segítségével, **kivonjuk a szöveget a képből**, és **engedélyezzük az automatikus nyelvfelismerést** vegyes nyelvű tartalom esetén. A kód teljes, a magyarázatok lefedik a „hogyan” és a „miért” kérdéseket, és láttad a várt kimenetet, így ellenőrizheted, hogy minden működik a gépeden.
 
 Másik felhasználási eseted van? Hagyj megjegyzést, oszd meg a tapasztalataidat, vagy fedezd fel a fentiekben szereplő következő lépéseket. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

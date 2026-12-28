@@ -56,10 +56,6 @@ title: Comment utiliser OcrEngineConfig – Configuration du moteur OCR en C#
 url: /fr/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser OcrEngineConfig – Configuration du moteur OCR en C#
 
 Comment utiliser OcrEngineConfig est une question fréquente pour les développeurs qui ont besoin d’un contrôle fin de leurs pipelines OCR. Que vous traitiez des factures numérisées, que vous digitalisiez des manuscrits arabes historiques, ou que vous construisiez un scanner multilingue, maîtriser la configuration du moteur OCR peut vous faire gagner du temps et éviter des maux de tête.
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment extraire OCR – Configuration OCR](/ocr/english/net/ocr-configuration/)
 - [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment définir la valeur du seuil dans la reconnaissance d’image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

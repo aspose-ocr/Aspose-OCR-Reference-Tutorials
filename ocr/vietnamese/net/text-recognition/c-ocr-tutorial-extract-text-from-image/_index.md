@@ -23,10 +23,6 @@ title: Hướng dẫn OCR bằng C# – Trích xuất văn bản từ hình ản
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn OCR c# – Trích xuất văn bản từ hình ảnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để lấy các từ ra khỏi một bức ảnh bằng C# chưa? Bạn không phải là người duy nhất. Trong **hướng dẫn OCR c#** này, chúng tôi sẽ hướng dẫn chi tiết các bước bạn cần để **trích xuất văn bản từ hình ảnh** các tệp, dù chúng là JPEG, PNG, hay thậm chí là PDF đã quét.  
@@ -159,8 +155,3 @@ Nhớ rằng, ý tưởng cốt lõi vẫn giống nhau: **load image for OCR**,
 Trong **c# ocr tutorial** này, chúng tôi đã bao quát mọi thứ từ cài đặt Aspose.OCR đến việc trích xuất các chuỗi có thể đọc được từ tệp JPEG. Bây giờ bạn đã biết cách **extract text from image**, **recognize text from jpg**, và **convert image to text** chỉ với vài dòng mã.  
 
 Hãy chạy thử mẫu, điều chỉnh ngôn ngữ, thử loại tệp khác, và bạn sẽ nhanh chóng thấy tại sao OCR là công cụ mạnh mẽ trong các ứng dụng C# hiện đại. Có câu hỏi hoặc hình ảnh khó xử lý? Để lại bình luận bên dưới—chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

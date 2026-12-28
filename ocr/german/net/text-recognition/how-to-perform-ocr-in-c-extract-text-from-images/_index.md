@@ -58,10 +58,6 @@ title: Wie man OCR in C# ausführt – Text aus Bildern extrahieren
 url: /de/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in C# durchführt – Text aus Bildern extrahieren
 
 Wenn Sie **wie man OCR durchführt** in einer .NET‑Anwendung benötigen, bietet dieses Tutorial eine komplette, sofort einsatzbereite Lösung. Mit Aspose.OCR können Sie **Text aus Bild**‑Dateien, **Bild in Text umwandeln** und **Text aus JPEG erkennen** mit nur wenigen Codezeilen.
@@ -243,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man OCR in C# verwendet – Text aus Bilddateien extrahieren](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Bild in Text konvertieren in C# mit Aspose OCR – Schritt‑für‑Schritt‑Anleitung](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Wie man OCR in C# durchführt – Text extrahieren und JSON schreiben](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

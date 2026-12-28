@@ -25,10 +25,6 @@ title: Jak przeprowadzić OCR i utworzyć przeszukiwalny PDF w C#
 url: /pl/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR i utworzyć przeszukiwalny PDF w C#
 
 Kiedykolwiek potrzebowałeś **wykonać OCR** na zeskanowanym dokumencie, ale nie wiedziałeś, jak zamienić wynik w przeszukiwalny PDF? Nie jesteś sam — wielu programistów napotyka ten problem przy pracy z archiwami TIFF lub PDF‑ami zawierającymi jedynie obrazy. Dobra wiadomość? Kilka linijek C# i biblioteka Aspose.OCR pozwolą Ci w kilka sekund przekonwertować TIFF lub dowolny obraz na w pełni przeszukiwalny PDF.
@@ -197,8 +193,3 @@ Omówiliśmy **jak wykonać OCR** na TIFF (lub dowolnym obrazie) i płynnie **ko
 Od tego momentu możesz eksperymentować z ustawieniami językowymi, przetwarzaniem dużych partii lub łączyć wynik z innymi zadaniami manipulacji PDF. Ten sam schemat działa dla **tiff to searchable pdf**, **searchable pdf from image**, a także dla zeskanowanych PDF‑ów.
 
 Gotowy na kolejny wyzwanie? Spróbuj wbudować OCR w interfejs web API, aby użytkownicy mogli przesyłać skany i natychmiast otrzymywać przeszukiwalne PDF‑y, lub zbadaj OCR dla odręcznych notatek przy użyciu zaawansowanych ustawień `OcrEngine`. Możliwości są nieograniczone — powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

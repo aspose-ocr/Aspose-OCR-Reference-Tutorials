@@ -71,10 +71,6 @@ title: List Cached AI Models in Python – Complete Guide
 url: /python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # List Cached AI Models in Python – Complete Guide
 
 Ever wondered how to **list cached AI models** on your workstation without digging through obscure folders? You're not alone. Many developers hit a wall when they need to verify which models are already stored locally, especially when working with limited bandwidth or offline deployments. In this tutorial you’ll see a quick, no‑fluff way to query the AI SDK, print the cache contents, and discover exactly where those files live.
@@ -303,17 +299,10 @@ Ready for the next step? Try extending the script to automatically download miss
 
 Happy coding, and may your caches stay lean!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Bild für OCR in C# vorverarbeiten – Vollständiger Programmierleitfade
 url: /de/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild für OCR in C# vorverarbeiten – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, wie man **preprocess image for OCR** durchführt, wenn das Ausgangsbild kontrastarm oder verrauscht ist? Sie sind nicht allein. In vielen realen Projekten – denken Sie an gescannte Rechnungen, verschwommene Quittungen oder alte Dokumente – ist das Rohbild einfach nicht gut genug für eine zuverlässige Texterkennung.
@@ -342,8 +338,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wie man den Schwellenwert bei der OCR‑Bilderkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Wie man Text aus einem Bild mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

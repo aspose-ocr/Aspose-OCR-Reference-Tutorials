@@ -31,10 +31,6 @@ title: Определение области интереса в OCR – Пол
 url: /ru/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение области интереса в OCR – Полный учебник по Python
 
 Вы когда‑нибудь задумывались, как **определить область интереса в OCR**, чтобы читать только ту часть изображения, которая вам действительно нужна? В этом учебнике мы подробно покажем, как это сделать, а также продемонстрируем, как **загрузить изображение для OCR** и извлечь испанский текст с удостоверения личности всего в несколько строк кода на Python.  
@@ -209,8 +205,3 @@ if __name__ == "__main__":
 - [Как извлечь текст из изображения, подготавливая прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

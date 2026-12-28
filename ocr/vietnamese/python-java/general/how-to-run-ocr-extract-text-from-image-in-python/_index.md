@@ -23,10 +23,6 @@ title: Cách chạy OCR – Trích xuất văn bản từ hình ảnh trong Pyth
 url: /vi/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chạy OCR – Trích Xuất Văn Bản Từ Hình Ảnh trong Python
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một hoá đơn đã quét hoặc một ảnh chụp màn hình và nhận được văn bản sạch, có thể tìm kiếm chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, nút thắt chỉ là việc tải ảnh lên để OCR và sau đó thuyết phục engine hiểu các từ ngữ chuyên ngành.  
@@ -252,8 +248,3 @@ Nếu bạn muốn khám phá các chủ đề nâng cao hơn, hãy xem các tut
 Hãy thử thay `invoice_terms.txt` bằng danh sách thuật ngữ y tế, thêm ký tự Hy Lạp, hoặc đưa engine một bức ảnh độ phân giải thấp để xem độ chính xác có thể đạt tới mức nào. Bạn càng tinkering, bạn sẽ càng hiểu rõ các đánh đổi giữa tiền xử lý, từ vựng tùy chỉnh, và các thiết lập engine.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

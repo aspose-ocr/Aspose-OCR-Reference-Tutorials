@@ -32,10 +32,6 @@ title: Aspose OCR Java Example – Complete Guide to Load Image, Spell‑Correct
 url: /java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – Complete Guide to Load Image, Spell‑Correct, and Process OCR
 
 Ever needed an **Aspose OCR Java example** that actually works out‑of‑the‑box? You’re not alone—developers often stare at a blurry screenshot and wonder why the extracted text is a mess. The good news is that Aspose’s OCR engine already ships with built‑in spell‑correction, and you can even plug in your own word list. In this tutorial we’ll walk through loading an image OCR, enabling the correction feature, optionally setting a custom dictionary, and finally processing image OCR to get clean, readable text.  
@@ -178,17 +174,10 @@ What’s next? Try feeding the engine a low‑resolution photo, add a list of pr
 
 Feel free to drop a comment if you hit any snags or have ideas for further enhancements. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Python OCR tutoriál – Extrahování textu z obrázků
 url: /cs/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutoriál – Extrahování textu z obrázků
 
 Už jste se někdy zamýšleli, jak převést nepořádnou fotografii účtenky na čistý, prohledávatelný text? Nejste v tom jediní. Podle mé zkušenosti není největší překážkou samotný OCR engine, ale získání obrázku do správného formátu a vytažení čistého textu bez problémů.  
@@ -225,8 +221,3 @@ Nyní, když jste zvládli **python ocr tutorial**, zvažte prozkoumání:
 Neváhejte experimentovat: vyzkoušejte různé formáty obrázků, upravte kontrast nebo změňte jazyk. Oblast OCR je široká a dovednosti, které jste právě získali, jsou solidním základem pro jakýkoli projekt automatizace dokumentů.
 
 Šťastné programování a ať je váš text vždy čitelný!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Afbeelding voor OCR voorbewerken – Stapsgewijze Python‑gids
 url: /nl/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding voor OCR voorbewerken – Volledige Python‑tutorial
 
 Als je **preprocess image for OCR** moet uitvoeren, ben je waarschijnlijk al tegen ruisende scans, scheve pagina’s of foto’s met weinig contrast aangelopen die gewoon niet willen meewerken. Heb je ooit geprobeerd tekst uit een afbeelding te halen en kreeg je alleen maar een warboel? Dan is een degelijke voorbewerkingsketen het verschil tussen een handvol leesbare woorden en een volledige transcriptie‑nachtmerrie.
@@ -247,8 +243,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe AspOCR te gebruiken: OCR‑filters voor afbeelding voorbewerken voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

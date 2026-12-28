@@ -45,10 +45,6 @@ title: Licencpéldány létrehozása Pythonban – Lépésről lépésre útmuta
 url: /hu/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencpéldány létrehozása Pythonban – Teljes beállítási útmutató
 
 Szükséged van **licencpéldány létrehozására** az Aspose OCR-hez Pythonban? Jó helyen vagy. Ebben az útmutatóban megmutatjuk, hogyan **állítsd be a licenc útvonalát**, hogy az SDK megtalálja a `.lic` fájlodat.
@@ -235,8 +231,3 @@ Kérdésed van a telepítéssel, Dockerrel vagy több licenc kezelésével kapcs
 - [Aspose OCR Bemutató – Optikai Karakterfelismerés](/ocr/english/)
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan OCR-ozz képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

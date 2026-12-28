@@ -24,10 +24,6 @@ title: Verhoog het beeldcontrast in C# OCR – Complete gids
 url: /nl/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingscontrast Verhogen in C# OCR – Complete Gids
 
 Heb je ooit geprobeerd om **afbeeldingscontrast** te **verhogen** op een wiebelige scan, alleen om onsamenhangende tekst te krijgen? Je bent niet de enige. In veel real‑world projecten is de foto gedraaid, ruisig en gewoonweg dof, waardoor OCR hapert. Het goede nieuws? Een paar goed geplaatste filters kunnen die rommel omzetten in schone, leesbare tekst. In deze tutorial lopen we precies door hoe je **afbeeldingscontrast** kunt **verhogen**, **beeldruis** kunt **verwijderen**, en **OCR‑nauwkeurigheid** kunt **verbeteren** met Aspose OCR in C#. Aan het einde weet je hoe je **afbeelding OCR laadt**, de pipeline uitvoert, en eindelijk de eeuwenoude vraag “**how to OCR C#**?” beantwoordt zonder een zweetdruppel.
@@ -248,8 +244,3 @@ We begonnen met een wazige, gedraaide JPEG en hebben via een beknopte filter‑p
 Volgende stappen? Vervang `ContrastBoostFilter` door `GammaCorrectionFilter` als je fijnere controle nodig hebt, of experimenteer met **taalspecifieke woordenboeken** om de nauwkeurigheid nog hoger te krijgen. Je kunt ook overwegen de opgeschoonde afbeelding op schijf op te slaan (`inputImage.Save("cleaned.png")`) vóór herkenning—handig voor debugging.
 
 Voel je vrij de pipeline aan je eigen data aan te passen, en happy coding! Als je tegen eigenaardigheden aanloopt, laat dan een reactie achter—laten we samen troubleshootten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

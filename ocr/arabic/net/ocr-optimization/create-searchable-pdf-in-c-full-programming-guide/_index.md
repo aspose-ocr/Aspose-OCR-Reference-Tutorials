@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث في C# – دليل برمجي
 url: /ar/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في C# – دليل برمجة كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئياً لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يحاولون أول مرة تحويل PNG مشوش إلى PDF قابل للبحث وأرشفة. الخبر السار؟ باستخدام Aspose OCR يمكنك القيام بذلك ببضع أسطر، وستتعلم أيضًا كيفية **تحويل الصورة إلى PDF**، **تعيين بيانات تعريف PDF**، و**تحسين دقة OCR** أثناء ذلك.
@@ -211,8 +207,3 @@ class Program
 لا تتردد في التجربة، وكسر الأشياء، ثم إصلاحها—فهكذا يولد أفضل الكود. إذا واجهت أي عائق، اترك تعليقًا أدناه أو تحقق من منتديات مجتمع Aspose؛ المجتمع سريع الاستجابة.
 
 برمجة سعيدة، واستمتع بتحويل تلك المسحات الثابتة إلى PDFs قابلة للبحث، قابلة للبحث!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

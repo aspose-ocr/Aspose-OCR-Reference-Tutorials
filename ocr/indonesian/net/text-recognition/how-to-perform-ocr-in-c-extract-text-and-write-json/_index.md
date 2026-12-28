@@ -23,10 +23,6 @@ title: Cara Melakukan OCR di C# – Ekstrak Teks dan Tulis JSON
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Panduan Lengkap
 
 Cara melakukan OCR di C# adalah tantangan umum ketika Anda perlu **ekstrak teks dari gambar**. Dalam panduan ini kami akan membahas cara mengenali teks dari PNG, mengekspor hasil detail ke string JSON, dan akhirnya **menulis file JSON C#**. Pernah melihat formulir yang dipindai dan bertanya‑tanya bagaimana mengubah goresan‑goresan itu menjadi teks yang dapat dicari? Anda tidak sendirian; banyak pengembang mengalami kendala ini di awal.
@@ -217,8 +213,3 @@ Kami telah menelusuri **cara melakukan OCR** di C# dari awal hingga akhir, menun
 Selanjutnya, Anda dapat menjelajahi pipeline OCR batch, mengintegrasikan output JSON dengan Azure Cognitive Search, atau bereksperimen dengan model bahasa khusus. Langit adalah batasnya setelah Anda menguasai dasar‑dasar OCR di C#.
 
 Jika Anda mengalami kendala atau memiliki ide untuk ekstensi lebih lanjut, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah pemindaian berpixel menjadi data bersih yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: OCR végrehajtása képen – Kézírásos kép átalakítása szöveggé
 url: /hu/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képen történő OCR – Teljes körű kézírásos szövegkivonás
 
 Szükséged volt már **képen történő OCR** végrehajtására, de nem tudtad, hogy a motor képes‑e olvasni a kusza kézírást? Nem vagy egyedül. Sok valós alkalmazásban – gondolj a költségnyugta‑szkennerekre vagy a jegyzetkészítő segédeszközökre – előfordulnak karcolt fényképek, amelyeket egyszerű szöveggé kell alakítani.  
@@ -223,8 +219,3 @@ Ha értelmetlen szöveget látsz, ellenőrizd a kép minőségét (jó megvilág
 Innen már **JPG‑ből szöveget tudsz kinyerni** tömegesen, az eredményt beillesztheted egy jegyzetkészítő alkalmazásba, vagy kombinálhatod beszéd‑szintézissel a hozzáférhetőség érdekében. A lehetőségek végtelenek, a fenti kód pedig szilárd alapot ad a kísérletezéshez.
 
 Van egy saját trükköd – mondjuk más fájlformátum vagy egy különleges előfeldolgozási módszer? Írj egy megjegyzést, és folytassuk a beszélgetést. Boldog kódolást, és élvezd a karikák digitális aranyá alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

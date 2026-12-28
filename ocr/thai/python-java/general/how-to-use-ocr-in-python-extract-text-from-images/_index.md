@@ -47,10 +47,6 @@ title: วิธีใช้ OCR ใน Python – แยกข้อควา�
 url: /th/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Python – แยกข้อความจากรูปภาพ
 
 เคยสงสัย **วิธีใช้ OCR** ในโปรเจกต์ Python หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างสแกนเนอร์ใบเสร็จ, ระบบจัดเก็บเอกสาร, หรือแค่อยากแปลงภาพหน้าจอให้เป็นข้อความที่แก้ไขได้ ความสามารถในการ **แยกข้อความจากรูปภาพ** เป็นการเปลี่ยนเกมอย่างมาก
@@ -265,8 +261,3 @@ print("Recognized text:\n", ocr_result.text)
 - [แยกข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [แยกข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [แยกข้อความจากรูปภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

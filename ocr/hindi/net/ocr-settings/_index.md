@@ -15,10 +15,6 @@ url: /hi/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # छवियों से टेक्स्ट निकालें – Aspose.OCR के साथ OCR सेटिंग्स  
 
 ## परिचय  
@@ -144,9 +140,3 @@ Cyrillic टेक्स्ट पर OCR करने का c# उदाहर
 - [छवि से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/net/ocr-optimization/)
 - [.NET में OCR सटीकता सुधारने के लिए Set Threads Count](/ocr/net/ocr-settings/set-threads-count/)
 - [कई भाषाओं के साथ Aspose OCR का उपयोग करके टेक्स्ट इमेज पहचान](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

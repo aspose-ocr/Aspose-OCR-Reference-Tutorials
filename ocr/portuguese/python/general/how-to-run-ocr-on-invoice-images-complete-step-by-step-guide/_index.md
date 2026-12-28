@@ -25,10 +25,6 @@ title: Como Executar OCR em Imagens de Faturas – Guia Completo Passo a Passo
 url: /pt/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Executar OCR em Imagens de Faturas – Guia Completo Passo a Passo
 
 Já se perguntou **como executar OCR** em uma fatura escaneada e obter texto limpo e pesquisável sem passar horas limpando‑o? Você não está sozinho. Em muitos projetos do mundo real, a saída bruta do OCR está repleta de erros de reconhecimento — pense em “O” por “0”, “l” por “1”, ou até palavras inteiras embaralhadas. A boa notícia? Com algumas linhas de Python você pode não apenas **perform OCR on image** files mas também corrigir automaticamente **correct OCR errors** usando um modelo leve da Hugging Face.
@@ -247,8 +243,3 @@ Next steps? Try extending the pipeline to **extract key fields** (invoice number
 Happy coding, and may your OCR results always be crystal‑clear!
 
 ![como executar OCR em uma imagem de fatura](ocr_invoice_example.png "como executar OCR em fatura")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

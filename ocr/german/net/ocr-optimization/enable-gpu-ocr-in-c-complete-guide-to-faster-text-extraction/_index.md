@@ -64,10 +64,6 @@ title: GPU-OCR in C# aktivieren – Vollständiger Leitfaden für schnellere Tex
 url: /de/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU-OCR in C# aktivieren – Vollständiger Leitfaden für schnellere Textextraktion
 
 Haben Sie sich jemals gefragt, wie man **GPU OCR aktivieren** in einem C#‑Projekt, ohne sich mit Low‑Level‑CUDA‑Code herumzuschlagen? Sie sind nicht allein. In vielen realen Anwendungen – denken Sie an Rechnungsscanner oder massive Archivdigitalisierung – reicht CPU‑only OCR einfach nicht aus. Glücklicherweise bietet Aspose.OCR eine saubere, verwaltete Möglichkeit, die GPU‑Beschleunigung zu aktivieren, und Sie können **Text aus Bild C# erkennen** im Stil mit nur wenigen Zeilen.
@@ -307,7 +303,6 @@ Experimentieren Sie, brechen Sie Dinge und kommen Sie dann zu diesem Leitfaden z
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
@@ -315,8 +310,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Text aus Bild extrahieren mit Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Python과 Aspose OCR을 이용한 이미지에서 텍스트 인식 방법
 url: /ko/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 이미지에서 텍스트 인식하기 - Aspose OCR 사용
 
 Python으로 이미지에서 텍스트를 인식해야 한다면, 이 튜토리얼은 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 선택적인 AI 후처리와 함께 Aspose OCR을 사용하면 Python 환경을 벗어나지 않고도 더 높은 품질의 결과를 얻을 수 있습니다. 자동 모델 다운로드 설정, 사용자 정의 캐시 폴더 지정, 간단한 대문자 변환 후처리 적용 방법을 확인할 수 있습니다.
@@ -259,8 +255,3 @@ ai.free_resources()
 - [이미지를 텍스트로 변환: Aspose OCR (Python) 사용하여 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [청구서에서 OCR 실행 방법 – Python으로 이미지에서 텍스트 추출](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [이미지를 텍스트로 변환: Aspose OCR (Python) 사용하여 이미지에서 텍스트 추출](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

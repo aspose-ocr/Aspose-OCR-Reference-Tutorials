@@ -50,10 +50,6 @@ title: Запуск OCR на документе в Java – Полное рук
 url: /ru/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на документе в Java – Полное руководство
 
 Когда‑нибудь вам нужно было **run OCR on document** файлы, но вы не знали, с чего начать? Вы не одиноки. Будь то оцифровка старых архивов или извлечение данных из отсканированных форм, получение надёжного текста из изображений — распространённая проблема.
@@ -232,8 +228,3 @@ public class OcrDemo {
 - [Извлечение текста из изображений – Основы OCR с Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Как распознать TIFF с Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Как выполнить OCR текста изображения с выбором языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

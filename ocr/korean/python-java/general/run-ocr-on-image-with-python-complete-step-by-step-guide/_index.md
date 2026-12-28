@@ -71,10 +71,6 @@ title: Python으로 이미지에서 OCR 실행 – 완전한 단계별 가이드
 url: /ko/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 이미지에서 OCR 실행 – 완전 단계별 가이드
 
 이미지 파일에서 **run OCR on image** 해야 할 때, 신뢰할 수 있는 텍스트를 추출하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 추출된 단어가 흐릿하게 보이고 confidence 점수가 이해되지 않아 같은 벽에 부딪히곤 합니다.  
@@ -330,8 +326,3 @@ A: 호환 가능한 GPU와 PyTorch가 설치되어 있으면 EasyOCR가 자동�
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

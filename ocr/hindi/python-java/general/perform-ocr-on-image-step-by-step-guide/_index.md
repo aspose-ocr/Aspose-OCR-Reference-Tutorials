@@ -23,10 +23,6 @@ title: छवि पर OCR करें – चरण-दर-चरण मा�
 url: /hi/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **perform OCR on image** करने की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी चुनें या भरोसेमंद परिणाम कैसे प्राप्त करें? आप अकेले नहीं हैं। इस गाइड में हम **extract text from image** करने के लिए आवश्यक सभी चीज़ों को कवर करेंगे, चित्र लोड करने से लेकर भाषा विकल्पों को ट्यून करने तक, ताकि आप हर कदम पर **improve OCR accuracy** कर सकें।
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 | **Wrong language** | डिफ़ॉल्ट भाषा अंग्रेज़ी के अलावा कुछ और सेट हो सकती है | `engine.setLanguage("eng")` को `recognize()` से पहले कॉल करें |
 | **Missing dictionary terms** | डोमेन‑स्पेसिफिक शब्द गड़बड़ हो जाते हैं | Step 3 में दिखाए अनुसार `setDictionary` से जोड़ें |
 | **Blacklisted characters cause** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

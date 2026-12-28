@@ -23,10 +23,6 @@ title: c# OCR учебник – извлечение текста на хинд
 url: /ru/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Извлечение текста на хинди из PNG‑чеков
 
 Задумывались ли вы когда‑нибудь, как **читать текст из PNG** файлов в приложении C#? Возможно, у вас есть множество чеков на хинди, и вам нужно автоматически извлекать суммы. Именно это решает данный c# ocr tutorial — преобразование изображения в поисковый текст с помощью всего нескольких строк кода.
@@ -208,8 +204,3 @@ if (amountMatch.Success)
 ### Приятного кодинга!
 
 Не стесняйтесь оставить комментарий, если столкнётесь с проблемами, или поделиться тем, как вы расширили этот **c# ocr tutorial** в своих проектах. Помните, OCR — лишь первый шаг, чистые данные — где происходит настоящая магия. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

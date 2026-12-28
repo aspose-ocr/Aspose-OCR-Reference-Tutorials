@@ -21,10 +21,6 @@ title: 影像預處理以進行 OCR – 提升 Java 文本提取準確度
 url: /zh-hant/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖像前處理以進行 OCR – 完整的 Java 教學
 
 有沒有試過 **preprocess image for OCR**，結果仍然得到亂碼輸出？你並不孤單。在許多實務專案中，原始掃描或手機拍攝的圖像常帶有傾斜、雜訊或低對比度，會讓即使是最聰明的辨識引擎也失靈。好消息是？只要使用簡短的前處理流程——去傾斜、去雜訊、二值化——就能大幅 **improve OCR accuracy preprocessing**。
@@ -211,8 +207,3 @@ ocrEngine.getRecognitionSettings().setLanguage(OcrLanguage.SPANISH);
 ---
 
 *準備好提升你的 OCR 流程了嗎？取得程式碼、微調濾鏡，觀察準確率提升。如果遇到問題，請在下方留言——祝編程愉快！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong C# – Trích Xuất Văn Bản từ Hình Ảnh và Tệp DJVU
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy các từ ra khỏi một trang đã quét mà không cần gõ tay chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù bạn đang số hoá sách cũ hay trích xuất dữ liệu từ biên lai—việc lấy văn bản từ hình ảnh là một vấn đề thường gặp. Tin tốt là gì? Với Aspose.OCR, bạn có thể thực hiện điều này chỉ trong vài dòng mã, ngay cả khi nguồn là tệp DJVU.
@@ -198,8 +194,3 @@ Tất cả những điều này dựa trên nền tảng bạn vừa thiết l�
 Chúng ta đã đi sâu vào **cách sử dụng OCR** trong C# với Aspose, bao gồm mọi thứ từ tải ảnh, **trích xuất văn bản từ ảnh**, xử lý các tệp **DJVU**, và khắc phục các lỗi thường gặp. Ví dụ hoàn chỉnh, có thể chạy được ở trên cung cấp cho bạn một điểm khởi đầu vững chắc, và các mẹo rải rác trong bài sẽ giúp bạn điều chỉnh giải pháp cho các dự án thực tế.
 
 Hãy thử ngay, tinh chỉnh các cài đặt cho tài liệu của bạn, và bạn sẽ biến các trang đã quét thành văn bản có thể tìm kiếm trong chớp mắt. Có câu hỏi hay tệp khó chịu không hợp? Để lại bình luận—chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: kínai szöveg felismerése Aspose OCR-rel C#-ban
 url: /hu/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kínai szöveg felismerése Aspose OCR-rel C#-ban
 
 Szükséged volt már **kínai szöveg felismerésére** egy fényképről, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor először találkozik mandarin táblákkal, nyugtákkal vagy beolvasott dokumentumokkal. A jó hír? Az Aspose OCR-rel **kínai szöveget felismerhetsz** teljesen offline, és az egész folyamat néhány C#-os sorba illeszkedik.
@@ -241,8 +237,3 @@ Boldog kódolást, és ha elakadsz, ne felejtsd el duplán ellenőrizni, hogy a 
 --- 
 
 ![Diagram az OCR folyamatról a kínai szöveg felismeréséhez](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

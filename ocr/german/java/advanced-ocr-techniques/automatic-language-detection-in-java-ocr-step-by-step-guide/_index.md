@@ -65,10 +65,6 @@ title: Java OCR Maven-Abhängigkeit für automatische Erkennung hinzufügen
 url: /de/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java‑OCR‑Maven‑Abhängigkeit für automatische Erkennung hinzufügen
 
 Die automatische Spracherkennung ist ein echter Wendepunkt, wenn Sie Text aus Bildern extrahieren müssen, die mehr als ein Schriftsystem enthalten – denken Sie an Quittungen, die Englisch und Russisch mischen, oder Social‑Media‑Memes, die lateinische und kyrillische Zeichen kombinieren. In Java kann Aspose OCR for Java die in einem Bild vorhandenen Sprache(n) automatisch erkennen, sodass Sie nie selbst eine Sprache fest codieren müssen. Dieses Tutorial zeigt ein **java ocr example**, das demonstriert, wie man die **java ocr maven dependency** hinzufügt, **automatische Spracherkennung** aktiviert, ein gemischtes PNG verarbeitet und den extrahierten Text in der Konsole ausgibt. Am Ende können Sie **png zu text konvertieren** mit nur wenigen Code‑Zeilen.
@@ -266,11 +262,6 @@ Falls Sie Erkennungsprobleme haben, prüfen Sie, ob das Bild klar ist, ausreiche
 **Getestet mit:** Aspose OCR for Java 24.12  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -284,11 +275,3 @@ Falls Sie Erkennungsprobleme haben, prüfen Sie, ob das Bild klar ist, ausreiche
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extract Text From Image In Java Complete Ocr Example](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Batch Image Ocr In Java Extract Text From Png Files Fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,12 +58,6 @@ url: /hu/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az OCR eredményt dokumentumként
 
 ## Bevezetés
@@ -173,10 +167,3 @@ Csatlakozzon az Aspose.OCR közösséghez a **[Aspose Forum](https://forum.aspos
 - [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/net/image-and-drawing-recognition/)
 - [Képek konvertálása PDF‑re C# – Többoldalas OCR eredmény mentése](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Szöveges képek kinyerése – OCR beállítások](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

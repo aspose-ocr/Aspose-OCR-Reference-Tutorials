@@ -28,10 +28,6 @@ title: Hur man räta upp en bild – Bildförbehandling för OCR-guide
 url: /sv/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild – Bildförbehandling OCR‑guide
 
 Har du någonsin funderat **hur man räta upp bild** så att din OCR‑motor faktiskt läser texten? Du är inte ensam. En sned skanning kan förvandla ett perfekt dokument till ett rörigt kaos, och de flesta utvecklare stöter på det åtminstone en gång.
@@ -220,8 +216,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger vidare 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

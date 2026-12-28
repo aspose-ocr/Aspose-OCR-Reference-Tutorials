@@ -25,10 +25,6 @@ title: Ekstrak teks gambar dari PNG dengan C# – OCR batch menggunakan Aspose O
 url: /id/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ekstrak gambar teks dari PNG dengan C# – Batch OCR menggunakan Aspose OCR
 
 Pernah perlu **mengekstrak gambar teks** dari folder berisi PNG yang dipindai tetapi terhambat pada pertanyaan “bagaimana cara membuatnya cepat?”? Anda tidak sendirian. Dalam banyak proyek dunia nyata, pengembang harus **mengatur max parallelism** sehingga puluhan halaman diproses dalam hitungan detik, bukan menit.  
@@ -216,8 +212,3 @@ Anda kini memiliki resep menyeluruh, ujung‑ke‑ujung, untuk **mengekstrak gam
 Apa selanjutnya? Coba ganti daftar PNG dengan loop dinamis `Directory.GetFiles`, bereksperimen dengan jumlah thread yang berbeda, atau alirkan output ke PDF yang dapat dicari. Pola yang sama dapat diskalakan ke ratusan halaman dengan hampir tidak ada tambahan kode.
 
 Punya pertanyaan atau kasus tepi yang rumit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

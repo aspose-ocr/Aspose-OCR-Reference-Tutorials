@@ -24,10 +24,6 @@ title: كيفية تصحيح إمالة الصورة في C# – دليل شام
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح ميل الصورة في C# – دليل شامل لمعالجة ما قبل OCR
 
 هل تساءلت يومًا **كيف تصحح ميل الصورة** قبل تمريرها إلى محرك OCR؟ لست وحدك. غالبًا ما تكون المستندات الممسوحة ضوئيًا مائلة، أو مشوشة، أو ذات تباين منخفض، وهذا يعيق أي محاولة للتعرف على النص.  
@@ -258,8 +254,3 @@ and the OCR engine has correctly read them.
 ما الخطوات التالية؟ جرّب تعديل قوة الفلاتر، أضف `BinarizationFilter` للحصول على مخرجات بالأبيض والأسود النقي، أو مرّر الصورة المنقاة إلى خط أنابيب NLP لاحق. النمط نفسه يعمل على الإيصالات، وجوازات السفر، والوثائق التاريخية على حد سواء.
 
 هل لديك المزيد من الأسئلة حول **كيفية استخدام OCR** بلغات أو أطر عمل أخرى؟ اترك تعليقًا، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

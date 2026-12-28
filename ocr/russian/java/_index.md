@@ -52,10 +52,6 @@ url: /ru/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Tutorial – Полные руководства и примеры
 
 ## Введение
@@ -159,10 +155,3 @@ Aspose OCR предлагает высокую точность и широку�
 - [Распознавание текста изображения с полным руководством Aspose Ocr Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Извлечение текста из изображения Java с Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

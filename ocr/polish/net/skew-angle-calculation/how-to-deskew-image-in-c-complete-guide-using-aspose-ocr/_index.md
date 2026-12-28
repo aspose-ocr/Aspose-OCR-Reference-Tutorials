@@ -24,10 +24,6 @@ title: Jak wyprostować obraz w C# – Kompletny przewodnik z użyciem Aspose OC
 url: /pl/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyprostować obraz w C# – Kompletny przewodnik z użyciem Aspose OCR
 
 Zastanawiałeś się kiedyś **jak wyprostować obraz** plików, które po zeskanowaniu są przechylone pod dziwnym kątem? Nie jesteś sam — wielu programistów napotyka ten problem, gdy próbują wyodrębnić tekst z paragonów, faktur lub odręcznych notatek. Dobrą wiadomością jest to, że dzięki Aspose OCR możesz skorygować obrót obrazu i uzyskać czysty, przeszukiwalny tekst w zaledwie kilku linijkach.
@@ -214,8 +210,3 @@ Następne kroki, które możesz rozważyć:
 - Eksperymentowanie z różnymi ustawieniami OCR, takimi jak `ocrEngine.Settings.Language` czy `ocrEngine.Settings.RecognitionMode`, aby poprawić dokładność dla dokumentów nie‑angielskich.
 
 Wypróbuj to, dostosuj ustawienia i pozwól silnikowi wykonać ciężką pracę. Jak zawsze, jeśli napotkasz problem lub masz sprytną optymalizację do podzielenia się, zostaw komentarz poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

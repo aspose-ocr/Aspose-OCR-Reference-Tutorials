@@ -22,10 +22,6 @@ title: บทเรียน OCR ด้วย Python – ดึงข้อค�
 url: /th/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทเรียน Python OCR – แยกข้อความจากรูปภาพ
 
 เคยสงสัยไหมว่าจะเปลี่ยนรูปภาพใบเสร็จที่รกเป็นข้อความที่สะอาดและสามารถค้นหาได้? คุณไม่ได้เป็นคนเดียวที่คิดแบบนี้. ตามประสบการณ์ของผม, อุปสรรคที่ใหญ่ที่สุดไม่ใช่เครื่องมือ OCR เอง แต่คือการทำให้รูปภาพอยู่ในรูปแบบที่ถูกต้องและดึงข้อความธรรมดาออกมาโดยไม่มีปัญหา.  
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 ลองทดลองได้เลย: ใช้รูปแบบไฟล์ต่างๆ, ปรับคอนทราสต์, หรือสลับภาษา. โลกของ OCR กว้างขวาง, และทักษะที่คุณเพิ่งเรียนรู้เป็นพื้นฐานที่มั่นคงสำหรับโครงการอัตโนมัติเอกสารใด ๆ.
 
 Happy coding, and may your text always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 C# 中批量 OCR 圖像 – 完整的文字提取指南
 url: /zh-hant/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批次 OCR 圖像於 C# – 完整文字提取指南
 
 是否曾需要**批次 OCR 圖像**卻不知從何開始？你並不孤單——許多開發者在首次嘗試**大量從圖像提取文字**時都會卡關。好消息是，只要幾行 C# 程式碼結合 Aspose.OCR，即可把整個資料夾的圖片快速轉換成整齊的 `.txt` 檔案。
@@ -161,8 +157,3 @@ A: 準確度受圖像品質、字型與語言影響。為獲得最佳效果，�
 祝開發順利，願你的 OCR 批次處理無錯誤！  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

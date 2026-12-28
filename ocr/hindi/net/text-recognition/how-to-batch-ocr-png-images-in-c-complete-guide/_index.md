@@ -23,10 +23,6 @@ title: C# में PNG इमेजेज का बैच OCR कैसे क
 url: /hi/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PNG इमेजेज का बैच OCR कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to batch OCR** एक फ़ोल्डर में मौजूद कई स्क्रीनशॉट्स को बिना प्रत्येक फ़ाइल को मैन्युअली खोले कैसे प्रोसेस किया जाए? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं कि बड़े पैमाने पर PNG संग्रह को कैसे batch OCR किया जाए, विशेषकर जब लक्ष्य downstream analysis के लिए टेक्स्ट PNG फ़ाइलें निकालना हो।  
@@ -182,8 +178,3 @@ File.WriteAllText(outputPath, content);
 अगला क्या? OCR प्रोवाइडर को बदलें, मल्टी‑थ्रेडेड पोस्ट‑प्रोसेसिंग (जैसे स्पेल‑चेकिंग) जोड़ें, या `.txt` फ़ाइलों को सर्च इंडेक्स में फीड करें। एक बार जब आप बैच वर्कफ़्लो में महारत हासिल कर लेते हैं, तो संभावनाएँ असीमित हैं।  
 
 क्या आपके पास कोई ट्विस्ट है जिसे आप साझा करना चाहते हैं? एक टिप्पणी छोड़ें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

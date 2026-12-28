@@ -26,10 +26,6 @@ title: Cara Batch OCR dengan Aspose OCR – Panduan Python Lengkap
 url: /id/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR dengan Aspose OCR – Panduan Python Lengkap
 
 Pernah bertanya-tanya **cara batch OCR** seluruh folder PDF yang dipindai atau foto tanpa menulis skrip terpisah untuk setiap file? Anda tidak sendirian. Dalam banyak alur kerja dunia nyata Anda perlu **mengekstrak teks dari gambar**, membersihkan kesalahan ejaan, dan akhirnya membebaskan sumber daya AI yang telah Anda alokasikan. Tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose OCR, post‑processor AI ringan, dan beberapa baris Python.
@@ -209,8 +205,3 @@ Dari sini Anda dapat:
 Batching OCR tidak harus menjadi pekerjaan yang melelahkan. Dengan memanfaatkan Aspose OCR bersama model AI ringan, Anda mendapatkan **one‑stop solution** yang **extracts text from images**, **applies spell check**, **corrects OCR errors**, dan **frees AI resources** secara bersih. Jalankan skrip pada folder percobaan, sesuaikan jumlah lapisan GPU agar cocok dengan perangkat keras Anda, dan Anda akan memiliki pipeline siap produksi dalam hitungan menit.
 
 Ada pertanyaan tentang menyesuaikan model, menangani PDF, atau mengintegrasikan ini ke layanan web? Tinggalkan komentar di bawah atau hubungi saya di GitHub. Selamat coding, semoga OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

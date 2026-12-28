@@ -50,10 +50,6 @@ title: Hoe AI te initialiseren met automatische download en GPU‑lagen
 url: /nl/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe AI te initialiseren met automatische download en GPU‑lagen
 
 Hoe AI te initialiseren is de eerste stap wanneer je grote taalmodellen op je eigen hardware wilt draaien. Het inschakelen van automatische download zorgt ervoor dat de benodigde modelbestanden worden opgehaald zonder handmatige stappen, wat de ontwikkelingscycli versnelt. Deze tutorial laat zien hoe je AsposeAI configureert, het modelpad instelt, automatische download inschakelt en GPU‑lagen specificeert voor snellere inferentie.
@@ -251,17 +247,10 @@ Elk van deze onderwerpen bouwt voort op de configuratieconcepten die hier behand
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

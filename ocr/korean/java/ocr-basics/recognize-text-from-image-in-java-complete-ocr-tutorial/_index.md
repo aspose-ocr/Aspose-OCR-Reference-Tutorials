@@ -21,10 +21,6 @@ title: Java로 이미지에서 텍스트 인식 – 완전한 OCR 튜토리얼
 url: /ko/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지의 텍스트 인식 – 완전한 OCR 튜토리얼
 
 이미지에서 **텍스트를 인식**해야 하는데 어떤 Java 라이브러리를 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스캔한 청구서나 영수증에서 데이터를 추출하려 할 때 같은 장벽에 부딪힙니다.  
@@ -232,8 +228,3 @@ for (OcrWord word : ocrResult.getWords()) {
 다음 단계는 무엇일까요? 솔루션을 확장해 보세요:
 
 - 인식된 텍스트를 구조화된 필드로 파싱하기 (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

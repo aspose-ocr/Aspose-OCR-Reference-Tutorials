@@ -24,10 +24,6 @@ title: c# OCR οδηγός – Εξαγωγή κειμένου στα Χίντι
 url: /el/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Εξαγωγή κειμένου Hindi από αποδείξεις PNG
 
 Έχετε ποτέ αναρωτηθεί πώς να **διαβάσετε κείμενο από PNG** αρχεία σε μια εφαρμογή C#; Ίσως έχετε μια σειρά από αποδείξεις Hindi και χρειάζεται να εξάγετε τα ποσά αυτόματα. Αυτό ακριβώς αντιμετωπίζει αυτό το c# ocr tutorial—μετατρέποντας μια εικόνα σε αναζητήσιμο κείμενο με λίγες μόνο γραμμές κώδικα.
@@ -209,8 +205,3 @@ if (amountMatch.Success)
 ### Καλό Κώδικα!
 
 Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε προβλήματα, ή να μοιραστείτε πώς έχετε επεκτείνει αυτό το **c# ocr tutorial** στα δικά σας έργα. Θυμηθείτε, το OCR είναι μόνο το πρώτο βήμα—τα καθαρά δεδομένα είναι όπου συμβαίνει η πραγματική μαγεία. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

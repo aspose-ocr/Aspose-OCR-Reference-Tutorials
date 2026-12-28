@@ -45,10 +45,6 @@ title: Jak importovat OCR v Pythonu – Průvodce Aspose OCR Cloud SDK
 url: /cs/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak importovat OCR v Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli **jak importovat OCR** v Python projektu, aniž byste si trhali vlasy? Nejste sami. Mnoho vývojářů narazí na problém, když první řádek kódu je `import …` a interpreter vyhodí záhadnou chybu. Dobrá zpráva? S **Aspose OCR Cloud SDK** je proces téměř bezbolestný a můžete dokonce ověřit nainstalovanou verzi jedním řádkem.
@@ -179,8 +175,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

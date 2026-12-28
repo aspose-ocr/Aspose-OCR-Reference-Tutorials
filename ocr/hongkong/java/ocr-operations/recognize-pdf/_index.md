@@ -49,10 +49,6 @@ url: /zh-hant/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 轉換為文字（使用 Aspose.OCR for Java）
 
 ## 簡介
@@ -204,10 +200,3 @@ A: 有，請從 [here](https://releases.aspose.com/) 下載試用版，以在未
 - [擷取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/java/ocr-basics/)
 - [如何設定 Aspose OCR 授權並在 Java 中驗證](/ocr/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 偵測區域模式在 Java 中從影像擷取文字](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

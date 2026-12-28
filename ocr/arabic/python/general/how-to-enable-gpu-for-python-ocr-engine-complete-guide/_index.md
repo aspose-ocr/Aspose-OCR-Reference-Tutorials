@@ -48,10 +48,6 @@ title: كيفية تمكين الـ GPU لمحرك OCR في بايثون – د�
 url: /ar/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU لمحرك OCR في بايثون – دليل كامل
 
 هل تساءلت يومًا **how to enable GPU** عندما تعمل مع محرك OCR في بايثون؟ لست وحدك—العديد من المطورين يواجهون مشكلة عندما تكون مهام استخراج النص بطيئة على سرعة المعالج. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك تشغيل تسريع GPU للـ OCR، ومراقبة سير عمل **convert scan to text** يتسارع.  
@@ -243,8 +239,3 @@ engine.load_image(downscaled_path)
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-basics/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak załadować model z Hugging Face przy użyciu Aspose AI
 url: /pl/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować model z Hugging Face przy użyciu Aspose AI
 
 Zastanawiałeś się kiedyś **jak załadować model z Hugging Face**, pracując z Aspose AI? Nie jesteś jedyny. W wielu projektach największym problemem jest przeniesienie tego zdalnego modelu na lokalny GPU, bez tracenia włosów.  
@@ -251,8 +247,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak ustawić licencję Aspose OCR i zweryfikować ją w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Jak wykonać OCR tekstu obrazu w określonym języku przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR을 사용한 C# 텍스트 인식 방법 – 문자 수 표시 
 url: /ko/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR로 텍스트 인식하기 – 전체 안내
 
 사진에서 텍스트를 **인식하는 방법**을 고민해 본 적 있나요? 머리카락을 뽑을 필요는 없습니다. 많은 개발자들이 스캔한 영수증, 신분증, 스크린샷에서 문자열을 추출해야 할 때 벽에 부딪히고, 어떤 API를 선택해야 할지 혹은 평가 제한 내에서 어떻게 사용할지 모릅니다.  
@@ -191,8 +187,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 다음 단계가 준비되셨나요? PDF를 입력해 보세요(각 페이지를 먼저 이미지로 변환), 다른 언어를 실험하거나 이 코드를 ASP.NET Core API에 통합해 JSON 응답을 반환하도록 해보세요. 가능성은 무한하지만, 평가 할당량을 계속 주시하세요.
 
 코딩 즐겁게, OCR이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

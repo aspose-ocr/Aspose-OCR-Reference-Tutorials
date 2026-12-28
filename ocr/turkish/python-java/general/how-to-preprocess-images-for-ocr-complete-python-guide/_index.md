@@ -52,10 +52,6 @@ title: OCR için Görüntüleri Nasıl Ön İşlemeye Alırsınız – Tam Pytho
 url: /tr/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntüleri Ön İşleme – Tam Python Rehberi
 
 OCR için görüntüleri nasıl ön işleme yapacağınızı hiç merak ettiniz mi, böylece metin kristal netliğinde çıkar? Tek başınıza değilsiniz. Tarama belgeleri—özellikle gürültülü Almanca sayfalar—herhangi bir OCR motoru için bir kabus olabilir. İyi haber? Birkaç akıllı ön işleme adımı, bulanık, lekeli bir taramayı temiz, makine tarafından okunabilir bir görüntüye dönüştürebilir.
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Görüntüyü OCR Yapma – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

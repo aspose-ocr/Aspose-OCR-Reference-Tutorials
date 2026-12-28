@@ -21,10 +21,6 @@ title: Wyodrębnianie tekstu z TIFF przy użyciu Aspose OCR C# – Pełny poradn
 url: /pl/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z TIFF – Kompletny samouczek Aspose OCR C#
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazów TIFF**, ale nie wiedziałeś, której biblioteki zaufać? Nie jesteś sam. Wielu programistów napotyka trudności, gdy próbują uzyskać przeszukiwalny tekst z wielostronicowych TIFF‑ów, zwłaszcza gdy liczy się wydajność.
@@ -255,8 +251,3 @@ Wszystkie te rozszerzenia opierają się na głównej idei **wyodrębniania teks
 *Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej – postaram się pomóc w dopracowaniu Twojej linii OCR.* 
 
 ![Wyodrębnianie tekstu z TIFF przy użyciu Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Wyodrębnianie tekstu z TIFF przy użyciu Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

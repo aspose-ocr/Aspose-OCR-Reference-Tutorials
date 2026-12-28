@@ -22,10 +22,6 @@ title: Baytlardan Görüntü Yükleme – Tam Python OCR Rehberi
 url: /tr/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baytlardan Görüntü Yükleme – Tam Python OCR Rehberi
 
 Python’da **load image from bytes** yapmanız gerektiğinde ama metni nasıl çıkaracağınızdan emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde görüntüleri ham bayt akışları olarak alırsınız—API yanıtları, mesaj kuyrukları veya veritabanı blob’ları gibi—ve bir sonraki adım genellikle **extract text from image** olur.  
@@ -210,8 +206,3 @@ Kodu istediğiniz gibi değiştirmekten, günlük eklemekten veya bir Flask API'
 --- 
 
 *Kodlamaktan keyif alın, ve baytlarınız her zaman okunabilir metne dönüşsün!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

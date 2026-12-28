@@ -32,10 +32,6 @@ title: Jak získat cestu k prostředkům v Javě a nastavit složku pro stahová
 url: /cs/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat cestu k prostředkům java a nastavit složku pro stahování
 
 Pokud potřebujete **získat cestu k prostředkům java** pro projekt, který stahuje soubory, tento průvodce vám ukáže kompletní, připravené řešení. Naučíte se, jak nastavit složku pro stahování a uložit umístění stažených souborů, aniž by zůstaly nepoužité zbytky.
@@ -181,8 +177,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci Aspose OCR a ověřit ji v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Jak číst text z obrázku v Javě pomocí Aspose OCR – Kompletní průvodce](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Jak povolit OCR v Javě – Průvodce krok za krokem](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

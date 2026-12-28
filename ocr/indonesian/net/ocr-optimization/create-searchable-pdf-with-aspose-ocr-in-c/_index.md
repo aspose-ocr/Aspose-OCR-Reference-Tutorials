@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dengan Aspose OCR di C#
 url: /id/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Dapat Dicari dengan Aspose OCR di C#
 
 Pernah perlu **membuat file PDF yang dapat dicari** dari tumpukan dokumen yang dipindai? Anda bukan satu‑satunya—banyak tim berjuang mengubah PDF yang hanya berisi gambar menjadi aset yang dapat dicari teksnya. Kabar baik? Dengan Aspose OCR Anda dapat **mengonversi PDF yang dipindai** menjadi versi yang sepenuhnya dapat dicari hanya dengan beberapa baris kode C#. Dalam panduan ini kami akan menelusuri seluruh proses, mulai dari menambahkan OCR ke PDF hingga secara opsional **mengaktifkan percepatan GPU** untuk meningkatkan kecepatan.
@@ -240,8 +236,3 @@ Potongan kode ini membuktikan bahwa Anda benar‑benar **convert pdf to searchab
 - **Dukungan bahasa lanjutan:** Jelajahi `ocrEngine.Language = Language.Multilingual` untuk dokumen yang berisi skrip campuran.
 - **Pembersihan pasca‑OCR:** Gunakan `TextFragmentAbsorber` dari Aspose.PDF untuk memperbaiki kesalahan OCR umum (misalnya “0” vs “O”).
 - **Keamanan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Medir el tiempo de inferencia – Cargar modelo GGUF y optimizar GPU
 url: /es/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Medir el Tiempo de Inferencia – Cargar Modelo GGUF y Optimizar GPU
 
 ¿Alguna vez necesitaste **measure inference time** para un modelo de lenguaje grande pero no sabías por dónde empezar? No estás solo—muchos desarrolladores se encuentran con el mismo obstáculo cuando primero descargan un archivo GGUF de Hugging Face y tratan de ejecutarlo en una configuración mixta de CPU/GPU.
@@ -213,8 +209,3 @@ Ahora tienes una solución completa, lista para copiar y pegar, para **measure i
 - Combina el modelo con una canalización OCR real en lugar del texto ficticio que usamos aquí.
 
 ¡Feliz codificación, y que tus números de latencia siempre se mantengan bajos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

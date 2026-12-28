@@ -24,10 +24,6 @@ title: Как распознавать арабский и хинди текст
 url: /ru/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как распознать арабский и хинди текст с помощью Aspose OCR
 
 Когда‑нибудь задавались вопросом, **как распознать арабский** текст, который пишется справа налево, одновременно извлекая хинди‑символы из чека? Вы не одиноки. Многие разработчики сталкиваются с той же проблемой, когда им нужно **распознавать арабский текст** и **распознавать хинди текст** в одном рабочем процессе.  
@@ -181,8 +177,3 @@ class MultiLangDemo
 * **Гибридное определение языка** — передать необработанный битмап модели определения языка перед выбором enum.  
 
 Попробуйте, настройте шаги предобработки, и вы быстро увидите рост точности OCR. Если вы столкнётесь с какими‑либо особенностями, сообщите
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

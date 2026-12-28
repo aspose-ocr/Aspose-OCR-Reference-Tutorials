@@ -24,10 +24,6 @@ title: c# OCR учебник – пакетная обработка OCR отс�
 url: /ru/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Пакетная обработка OCR для отсканированных TIFF
 
 Когда‑то задавались вопросом, как **извлечь текст из отсканированных документов** без ручного ввода? Именно это может решить **c# OCR tutorial**. В этом руководстве мы пройдем процесс преобразования многостраничного TIFF в индексируемый текст с помощью одного чистого вызова — идеально для пакетной обработки OCR.
@@ -191,8 +187,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 Экспериментируйте — подставляйте свои изображения, меняйте формат вывода или подключайте результаты к базе данных. Возможности безграничны, когда вы освоили основы OCR в C#.
 
 Счастливого кодинга, и пусть ваши сканы всегда будут чёткими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

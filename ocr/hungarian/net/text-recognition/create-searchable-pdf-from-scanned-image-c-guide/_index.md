@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása beolvasott képből – C# útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása beolvasott képből – C# útmutató
 
 Szükséged volt már **kereshető PDF** fájlok létrehozására papír szerződésekből, nyugtákból vagy régi archívumokból? Nem vagy egyedül – a legtöbb fejlesztő ebben a helyzetben akad el, amikor egy ügyfél egy csomó TIFF beolvasást ad át, és kereshető PDF-et vár a végső eredményként.  
@@ -182,8 +178,3 @@ Kísérletezz ezekkel az ötletekkel, és hamarosan a legjobb szakember leszel m
 ### TL;DR
 
 Most már tudod, hogyan kell **kereshető PDF** fájlokat létrehozni beolvasott képekből az Aspose OCR C#‑ban használva. A folyamat: motor inicializálása, kép betöltése, OCR futtatása, majd mentés `PdfSearchable`‑vel. Állítsd be a nyelvi beállításokat, a DPI‑t és a tömörítést a speciális esetek kezeléséhez, és készen állsz **beolvasott kép** átalakítására, **szöveg kinyerésére a képből**, sőt **TIFF‑et PDF‑vé** konvertálni nagy mennyiségben. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

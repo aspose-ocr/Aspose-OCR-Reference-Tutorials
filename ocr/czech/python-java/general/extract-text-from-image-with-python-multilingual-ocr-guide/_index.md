@@ -23,10 +23,6 @@ title: extrahování textu z obrázku pomocí Pythonu – Průvodce vícejazyčn
 url: /cs/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahování textu z obrázku pomocí Pythonu – Průvodce vícejazyčným OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna zvládne stránky s více jazyky? Nejste v tom sami. V mnoha reálných aplikacích – například při zpracování faktur, monitorování sociálních médií nebo archivaci vícejazyčných dokumentů – narazíte na obrázky, které obsahují jak latinské, tak cyrilické znaky.  
@@ -220,8 +216,3 @@ Od sem můžete:
 ---  
 
 ![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása beolvasott dokumentumból – Teljes C# útm
 url: /hu/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása beolvasott dokumentumból – Teljes C# útmutató
 
 Valaha is szükséged volt **create searchable PDF** létrehozására egy papírbeolvasásból, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor először találkozik egy csak képeket tartalmazó PDF‑vel. A jó hír, hogy néhány C# sor és az Aspose OCR segítségével **convert scanned PDF**‑t, kinyerheted a rejtett szöveget, és egy olyan fájlt kapsz, amely úgy viselkedik, mint bármely natív PDF.  
@@ -244,8 +240,3 @@ Mindent lefedtünk, ami ahhoz kell, hogy **create searchable PDF** fájlokat ké
 Mi a következő lépés? Próbálj meg kötegelt feldolgozást háttérszolgáltatásban, kísérletezz egyedi képelőfeldolgozással, vagy tápláld a kinyert szöveget egy teljes‑szövegű keresőmotorba. A lehetőségek határtalanok, amint elsajátítottad a **how to OCR PDF** alapjait.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, írj kommentet a felhasználási esetedről, vagy nézd meg a többi PDF‑manipulációval és dokumentum‑automatizálással kapcsolatos tutorialunkat. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

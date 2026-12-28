@@ -53,10 +53,6 @@ title: 'Tutorial de OCR em Python: Extraia Texto de Imagens PNG'
 url: /pt/python-java/general/python-ocr-tutorial-extract-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de OCR em Python – Extrair Texto de Imagens PNG
 
 Já se perguntou como o **python ocr tutorial** pode transformar uma captura de tela de um recibo em texto editável? Você não está sozinho. Em muitos projetos do mundo real precisamos *read text image* arquivos rapidamente, e fazer isso você mesmo supera copiar‑colar de uma GUI toda vez.  
@@ -276,8 +272,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Como Fazer OCR de Texto de Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

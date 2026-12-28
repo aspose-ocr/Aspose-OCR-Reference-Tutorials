@@ -24,10 +24,6 @@ title: C# में रसीद कैसे पढ़ें – छवि स�
 url: /hi/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read Receipt in C# – Complete Guide
 
 क्या आपने कभी **कैसे रसीद पढ़ें** छवियों को प्रोग्रामेटिकली पढ़ने के बारे में सोचा है? शायद आप एक खर्च‑ट्रैकिंग ऐप बना रहे हैं और ग्रॉसरी रसीद की फोटो से लाइन‑आइटम निकालने की जरूरत है। मेरे अनुभव में सबसे बड़ी समस्या वह धुंधली JPEG को संरचित डेटा में बदलना है जिसे आप वास्तव में उपयोग कर सकें। अच्छी खबर? कुछ ही पंक्तियों के C# और Aspose OCR के साथ आप **छवि से टेक्स्ट निकाल सकते हैं**, फिर **छवि को JSON में बदल सकते हैं** ऐसे तरीके से जो लगभग जादुई लगता है।
@@ -269,8 +265,3 @@ namespace ReceiptReaderDemo
 - **Aspose OCR को किसी अन्य इंजन** (Tesseract, Microsoft Azure OCR) से बदलें यदि लाइसेंसिंग चिंता का विषय है—बस वही “load image file C#” पैटर्न रखें।
 
 बिल्कुल प्रयोग करें, चीज़ें तोड़ें, और फिर यहाँ वापस आएँ रिफ्रेशर के लिए। यदि कोई समस्या आती है, तो कम्युनिटी (और Aspose फ़ोरम) मदद के लिए बेहतरीन जगहें हैं। हैप्पी कोडिंग, और उन काग़ज़ी रसीदों को साफ़, सर्चेबल डेटा में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

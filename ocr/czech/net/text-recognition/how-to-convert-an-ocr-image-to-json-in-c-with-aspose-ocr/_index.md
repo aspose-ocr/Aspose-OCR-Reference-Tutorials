@@ -61,10 +61,6 @@ title: Jak převést OCR obrázek na JSON v C# pomocí Aspose.OCR
 url: /cs/net/text-recognition/how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést OCR obrázek na JSON v C# s Aspose.OCR
 
 Pokud potřebujete **ocr image to json** v .NET aplikaci, tento návod vám ukáže, jak to provést pomocí Aspose.OCR. Provedeme vás načtením obrázku pro OCR, rozpoznáním textu z fotografie a konverzí výsledku do JSON, abyste mohli data využít v API nebo databázích.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [recognize text from image in C# – Complete Guide to OCR and JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

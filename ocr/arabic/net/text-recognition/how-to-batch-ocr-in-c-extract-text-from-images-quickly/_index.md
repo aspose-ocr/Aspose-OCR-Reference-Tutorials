@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – استخراج الن�
 url: /ar/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعةً في C# – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا **how to batch OCR** لمجلد كامل من الصور دون كتابة برنامج منفصل لكل ملف؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج النص من العشرات — أو حتى آلاف — من الصفحات الممسوحة ضوئيًا، الإيصالات، أو لقطات الشاشة. الخبر السار؟ باستخدام Aspose.OCR يمكنك أتمتة العملية بأكملها، **extract text from images**، و **convert images to txt** ببضع أسطر فقط.
@@ -221,8 +217,3 @@ ocrBatch.ProcessFolder(@"C:\Images", new[] { ".png", ".tif" });
 ---
 
 **برمجة سعيدة!** لا تتردد في تعديل التوازي، إضافة خطوات ما قبل معالجة إضافية، أو تغليف كل ذلك في خدمة Windows للمراقبة المستمرة. السماء هي الحد عندما تجمع بين قدرات Aspose.OCR الدفعية وقليل من إبداع .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

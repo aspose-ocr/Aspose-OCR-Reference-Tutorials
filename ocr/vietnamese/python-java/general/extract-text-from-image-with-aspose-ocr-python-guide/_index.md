@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn Python
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào sẽ cho kết quả đáng tin cậy trên một tệp PNG đã quét? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi làm việc với PDF đã quét hoặc ảnh biên lai. Tin tốt là gì? Với Aspose OCR cho Python, bạn có thể nhận dạng văn bản từ các tệp PNG, chuyển đổi hình ảnh thành văn bản theo phong cách Python, và tải hình ảnh cho OCR chỉ trong vài dòng mã.
@@ -217,8 +213,3 @@ Bạn giờ đã biết cách **trích xuất văn bản từ hình ảnh** bằ
 Bước tiếp theo? Hãy thử đưa một loạt biên lai đã quét vào script, xuất kết quả ra CSV, hoặc tích hợp bước OCR vào một quy trình xử lý tài liệu lớn hơn (ví dụ, tự động điền dữ liệu vào cơ sở dữ liệu). Bạn cũng có thể khám phá thư viện Aspose PDF để biến các PDF đã quét thành tài liệu có thể tìm kiếm—một mở rộng hiển nhiên nếu bạn đang làm việc với **đọc văn bản từ ảnh đã quét** PDF.
 
 Chúc bạn lập trình vui vẻ, và đừng ngại thử nghiệm các cài đặt ngôn ngữ khác nhau, các thủ thuật tiền xử lý hình ảnh, hoặc thậm chí kết hợp Aspose OCR với Tesseract cho một giải pháp lai. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—cùng nhau khắc phục nhé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

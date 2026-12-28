@@ -34,10 +34,6 @@ title: Создание поискового PDF из изображений в 
 url: /ru/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из изображений в Java – Полное руководство по пакетной OCR
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из кучи отсканированных изображений? Вы не одиноки — компании постоянно преобразуют бумажные архивы в поисковые PDF, чтобы их данные становились мгновенно доступными.  
@@ -223,8 +219,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 - [Распознавание текста PDF – Операции OCR с Aspose.OCR для Java](/ocr/spanish/java/ocr-operations/)
 - [OCR‑распознавание PDF‑документов в Aspose.OCR для Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Распознавание текста PDF – OCR‑операции с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

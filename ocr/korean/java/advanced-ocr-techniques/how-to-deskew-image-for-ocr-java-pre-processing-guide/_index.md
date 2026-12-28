@@ -22,10 +22,6 @@ title: OCR을 위한 이미지 기울기 보정 방법 – Java 전처리 가이
 url: /ko/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 기울기 보정 방법 – Java 전처리 가이드
 
 스캐너에서 이상한 각도로 나온 이미지 파일을 **이미지 기울기 보정 방법** 하는 것이 궁금하셨나요? 당신만 그런 것이 아닙니다—이미지 중심 문서에서 텍스트를 추출하려 할 때 많은 개발자들이 이 문제에 부딪힙니다. 좋은 소식은? Java와 Aspose OCR 몇 줄만으로 이미지를 바로잡고, 노이즈를 제거하며, 깨끗한 텍스트를 손쉽게 추출할 수 있다는 것입니다.
@@ -165,8 +161,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 이 아이디어들을 시도해 보고, 다양한 필터 강도를 실험해 보면, 어느 문서 디지털화 프로젝트에도 견고한 파이프라인을 곧 구축할 수 있을 것입니다.
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남겨 주세요—기울기 보정 및 노이즈 제거 파라미터를 세밀하게 조정하는 데 도움을 드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

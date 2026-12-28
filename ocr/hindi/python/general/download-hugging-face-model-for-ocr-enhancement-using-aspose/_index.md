@@ -48,10 +48,6 @@ title: Aspose OCR का उपयोग करके OCR सुधार के
 url: /hi/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR का उपयोग करके OCR सुधार के लिए Hugging Face मॉडल डाउनलोड करें
 
 क्या आपने कभी सोचा है कि **download hugging face model** कैसे किया जाए और एक अस्थिर OCR स्कैन को साफ़, पठनीय टेक्स्ट में बदला जाए? आप अकेले नहीं हैं—कई डेवलपर्स इसी समस्या का सामना करते हैं जब कच्चा OCR आउटपुट टाइपो और गलत विराम चिह्नों से भरा होता है।  
@@ -264,8 +260,3 @@ ai.free_resources()
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

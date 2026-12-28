@@ -23,10 +23,6 @@ title: 如何使用 Aspose – 在 C# 中將圖像轉換為 ePub
 url: /zh-hant/net/text-recognition/how-to-use-aspose-convert-image-to-epub-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose – 在 C# 中將圖像轉換為 ePub
 
 有沒有想過 **如何使用 Aspose** 將掃描頁面轉換成整齊的 ePub 檔案？你並不孤單。許多開發者在需要 *從 PNG 提取文字*，再將文字打包成可閱讀的電子書格式時，常會卡關。在本教學中，我們將一步步說明如何使用 Aspose.OCR **將圖像轉換為 ePub**，涵蓋從載入 PNG 到寫入最終 ePub 的全部流程。完成後，你將能夠 **從圖像建立 ePub**，甚至 **將掃描書籍轉換為 ePub** 系列，輕鬆無壓。
@@ -208,8 +204,3 @@ ePub created successfully at: C:\MyBooks\book.epub
 準備好接受下一個挑戰了嗎？試試加入 OCR 語言偵測，或將此流程整合至 Web API，讓使用者即時上傳圖像並取得 ePub 檔案。祝開發順利，盡情把那些塵封的掃描稿轉變成精緻的數位書籍！
 
 ![使用 Aspose OCR 建立 ePub 檔案的示意圖](/images/aspose-ocr-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Wyodrębnianie tekstu z formularza przy użyciu Aspose OCR – przewodnik
 url: /pl/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z formularza przy użyciu Aspose OCR – przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z formularza**, ale cała strona była pełna szumu? Nie jesteś jedyny — programiści nieustannie zmagają się z PDF‑ami, zeskanowanymi fakturami lub odręcznymi ankietami, w których istotne jest tylko jedno pole. Dobra wiadomość? Możesz nakazać Aspose OCR, aby patrzył tylko na interesujący Cię fragment, ignorując resztę.
@@ -257,8 +253,3 @@ Jeśli planujesz uruchomić to jako usługę w tle, owiń logikę w metodę `asy
 ## Podsumowanie
 
 Masz teraz solidny, gotowy do produkcji sposób na **wyodrębnianie tekstu z formularzy** przy użyciu Aspose OCR. Skupiając się na konkretnym prostokącie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

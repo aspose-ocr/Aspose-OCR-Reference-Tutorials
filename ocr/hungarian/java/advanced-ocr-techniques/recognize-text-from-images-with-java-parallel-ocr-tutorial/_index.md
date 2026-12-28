@@ -47,10 +47,6 @@ title: Hogyan lehet szöveget kinyerni PNG‑ből Java‑ban párhuzamos OCR has
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni PNG-ből Java-ban párhuzamos OCR használatával
 
 Ha **szöveget kell kinyerni PNG** fájlokból gyorsan és megbízhatóan, jó helyen jársz. Legyen szó számlák digitalizálásáról, képernyőképek kereshető rekordokká alakításáról vagy nagy léptékű archívum építéséről, a képek szöveggé alakítása kritikus lépés. Ebben az útmutatóban egy teljes, azonnal futtatható Java példát kapsz, amely az Aspose OCR beépített párhuzamos motorját használja a **szöveg PNG-ből történő kinyeréséhez** nagy mennyiségben.
@@ -296,11 +292,3 @@ Ha bármilyen furcsaságba ütköztél, vagy ötleteid vannak a tutorial bővít
 - [Aspose Ocr Java példa Kép szöveggé konvertálása gyorsan](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Képek szöveggé konvertálása Java kötegelt OCR feldolgozási útmutató](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose Ocr Java példa Szöveg kinyerése képből GPU‑val](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

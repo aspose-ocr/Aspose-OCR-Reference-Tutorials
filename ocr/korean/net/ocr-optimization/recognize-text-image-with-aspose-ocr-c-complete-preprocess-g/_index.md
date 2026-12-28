@@ -22,10 +22,6 @@ title: Aspose OCR C#를 사용한 텍스트 이미지 인식 – 완전한 전�
 url: /ko/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C#로 텍스트 이미지 인식 – 완전 전처리 가이드
 
 Ever needed to **recognize text image** but the results looked more like gibberish than readable sentences? You’re not alone—noisy scans, skewed receipts, or low‑contrast screenshots can turn OCR into a guessing game. The good news? With Aspose OCR C# you can clean up those problem pictures before the engine even looks at them, and the output becomes dramatically clearer.
@@ -307,8 +303,3 @@ Take this code, point it at your own scans, tweak the thresholds, and you’ll s
 Happy coding, and may your OCR results be ever crystal‑clear!
 
 코딩을 즐기시고, OCR 결과가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

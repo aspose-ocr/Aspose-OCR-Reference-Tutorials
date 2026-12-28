@@ -24,10 +24,6 @@ title: Come raddrizzare l'immagine – Guida completa con OCR
 url: /it/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come raddrizzare un'immagine – Guida completa con OCR
 
 Ti sei mai chiesto **come raddrizzare un'immagine** scansionata con uno scanner economico? Non sei l'unico. Una pagina storta appare poco professionale e, soprattutto, l'inclinazione può compromettere qualsiasi motore OCR che tenta di **riconoscere il testo da un'immagine**.  
@@ -202,8 +198,3 @@ Sentiti libero di sperimentare con soglie diverse, raggi di denoise o persino so
 ---
 
 *Buon coding! Se incontri problemi, lascia un commento qui sotto—sarò felice di aiutarti a perfezionare la pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

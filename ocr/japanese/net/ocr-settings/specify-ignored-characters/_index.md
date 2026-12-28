@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR画像認識で無視する文字を指定する
 
 ## 導入
@@ -106,9 +102,3 @@ A4: Aspose.OCR は幅広い言語をサポートしているため、OCR タス�
 ### Q5: Aspose.OCR の一時ライセンスを購入できますか?
 
  A5: はい、一時ライセンスが必要な場合は取得できます。[ここ](https://purchase.aspose.com/temporary-license/)短期間の使用に。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

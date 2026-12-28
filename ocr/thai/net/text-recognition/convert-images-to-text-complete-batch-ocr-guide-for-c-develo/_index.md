@@ -22,10 +22,6 @@ title: แปลงรูปภาพเป็นข้อความ – ค�
 url: /th/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความ – คู่มือ OCR แบบแบตช์เต็มสำหรับนักพัฒนา C#
 
 เคยต้อง **แปลงรูปภาพเป็นข้อความ** แต่ติดขัดกับคำถาม “จะประมวลผลโฟลเดอร์ทั้งหมดอย่างไร?” หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น การดิจิไทซ์ใบแจ้งหนี้, การเก็บบันทึกใบเสร็จ, หรือแม้กระทั่งการสแกนโน้ตมือเขียน—นักพัฒนาต้อง **ดึงข้อความจากรูปภาพ** เป็นจำนวนมาก ไม่ใช่ไฟล์ละหนึ่งไฟล์  
@@ -206,8 +202,3 @@ Console.ReadLine();
 ขั้นตอนต่อไป? ลองต่อไฟล์ `.txt` ที่สร้างขึ้นกับเครื่องมือค้นหาแบบเต็มข้อความอย่าง **Lucene.NET**, หรือส่งต่อไปยัง pipeline การเรียนรู้ของเครื่องเพื่อวิเคราะห์อารมณ์. คุณยังสามารถสำรวจ **save OCR as text** ในรูปแบบอื่น ๆ (CSV, JSON) เพื่อให้เข้ากับโมเดลข้อมูลต่อไปได้ดียิ่งขึ้น
 
 ขอให้เขียนโค้ดสนุกและรูปภาพของคุณแปลงเป็นข้อความที่สะอาดและค้นหาได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

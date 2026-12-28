@@ -23,10 +23,6 @@ title: जावा में इमेज से सर्चेबल PDF ब�
 url: /hi/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से जावा में सर्चेबल PDF बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी स्कैन की गई तस्वीर से **searchable pdf** बनाना पड़ा लेकिन यह नहीं पता चला कि कौन सा API चुनें? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या तब आती है जब वे पहली बार बिटमैप को ऐसे PDF में बदलने की कोशिश करते हैं जिसे आप वास्तव में खोज सकें। अच्छी खबर? Aspose OCR के साथ आप यह कुछ ही लाइनों में कर सकते हैं, और परिणाम मूल इमेज जैसा ही दिखता है जबकि टेक्स्ट‑सर्चेबल रहता है।
@@ -241,8 +237,3 @@ public class PdfSearchableUtil {
 यदि आपको यह गाइड उपयोगी लगा, तो इसे GitHub पर स्टार दें या नीचे कमेंट छोड़ें। कोडिंग का आनंद लें, और उन बोरिंग स्कैन को पूरी तरह सर्चेबल डॉक्यूमेंट्स में बदलने का मज़ा लें!
 
 ![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

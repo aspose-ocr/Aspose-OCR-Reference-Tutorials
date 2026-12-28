@@ -53,10 +53,6 @@ title: How to Deskew Image in C# – Complete Aspose.OCR Guide
 url: /net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image in C# – Complete Aspose.OCR Guide
 
 Ever wondered **how to deskew image** files before feeding them into an OCR engine? You’re not the only one. Scanned documents often arrive tilted, and that tiny rotation can cripple recognition results. The good news? With Aspose.OCR you can straighten (deskew) and clean up images in just a few lines of C#.
@@ -273,17 +269,10 @@ We’ve covered everything you need to know about **how to deskew image** using 
 
 Give it a try on your own document set, tweak the filter parameters, and watch the OCR accuracy climb. Got questions or a tricky file that refuses to straighten? Drop a comment below—let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

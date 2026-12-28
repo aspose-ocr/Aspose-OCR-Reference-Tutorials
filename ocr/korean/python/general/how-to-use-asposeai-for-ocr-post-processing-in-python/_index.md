@@ -35,10 +35,6 @@ title: Python에서 AsposeAI를 사용한 OCR 후처리 방법
 url: /ko/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 후처리를 위해 AsposeAI 사용 방법
 
 OCR 출력 정리를 위해 **AsposeAI 사용 방법**이 필요하다면, 이 가이드는 전체 워크플로우를 보여줍니다. 자동 모델 다운로드를 활성화하고, 사용자 정의 후처리기를 등록하며, OCR 결과에 적용하고, 리소스를 안전하게 해제하는 방법을 확인할 수 있습니다.
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [How to Free OCR Resources in Python – Step‑by‑Step Guide](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

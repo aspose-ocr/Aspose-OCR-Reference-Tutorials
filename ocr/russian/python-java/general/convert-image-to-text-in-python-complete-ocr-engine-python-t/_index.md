@@ -32,10 +32,6 @@ title: Преобразование изображения в текст на Py
 url: /ru/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в текст на Python – Полный учебник по OCR‑движку Python
 
 Когда‑нибудь вам нужно было **преобразовать изображение в текст**, но вы не знали, какую библиотеку выбрать? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые пытаются извлечь символы из отсканированного чека или фотографии вывески. Хорошая новость? Экосистема OCR для Python делает эту задачу почти безболезненной.
@@ -174,8 +170,6 @@ ocr_result = ocr_engine.recognize(clean_image)
 
 Ниже представлен полный готовый к запуску скрипт, объединяющий все части. Сохраните его как `convert_image_to_text.py` и выполните `python convert_image_to_text.py`.
 
-
-
 ## Что стоит изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
@@ -183,8 +177,3 @@ ocr_result = ocr_engine.recognize(clean_image)
 - [Извлечение текста из изображения с помощью Aspose OCR — пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Преобразование изображения в текст — выполнение OCR над изображением по URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

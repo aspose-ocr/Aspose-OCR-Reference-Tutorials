@@ -24,10 +24,6 @@ title: Python'da el yazısı metni tanıma – OCR Motoru Öğreticisi
 url: /tr/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da el yazısı metni tanıma – OCR Motoru Öğreticisi
 
 Hiç **el yazısı metni tanıma** ihtiyacı hissettiniz ama “nereden başlamalıyım?” sorusunda takıldınız mı? Tek başınıza değilsiniz. Toplantı notlarını dijitalleştiriyor ya da taranmış bir formdan veri çekiyor olun, güvenilir bir OCR sonucu elde etmek bir unicorn peşinde koşmak gibi hissettirebilir.  
@@ -199,8 +195,3 @@ Tek, bağımsız bir betikle toplantı karalama fotoğrafından temiz, aranabili
 - **UI entegrasyonu:** Flask veya FastAPI ile birleştirerek web tabanlı bir yükleme hizmeti sunun.
 
 Belirli bir görüntü formatı hakkında sorularınız mı var ya da modeli ayarlamakta yardıma mı ihtiyacınız var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

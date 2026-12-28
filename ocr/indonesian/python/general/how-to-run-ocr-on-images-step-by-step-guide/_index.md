@@ -24,10 +24,6 @@ title: Cara Menjalankan OCR pada Gambar – Panduan Langkah demi Langkah
 url: /id/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR – Tutorial Lengkap untuk Ekstraksi Teks yang Akurat
 
 Pernah bertanya‑tanya **cara menjalankan OCR** pada screenshot yang penuh dengan typo? Anda tidak sendirian. Dalam banyak proyek, pengembang perlu mengambil teks bersih yang dapat dicari dari dokumen yang dipindai, kwitansi, atau bahkan meme, dan output mentahnya bisa berantakan. Kabar baik? Dengan beberapa baris Python Anda dapat memuat gambar, menjalankan mesin OCR, lalu meningkatkan hasilnya dengan post‑processor berbasis AI.  
@@ -202,8 +198,3 @@ Siap untuk tantangan berikutnya? Coba integrasikan **extract text from image** k
 Selamat coding! 🚀
 
 ![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Cara Mengoreksi Hasil OCR dengan Aspose OCR dan Hugging Face – Panduan 
 url: /id/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Hasil OCR dengan Aspose OCR dan Hugging Face – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **bagaimana cara mengoreksi OCR** yang hasilnya masih terlihat seperti coretan setelah proses pertama? Anda bukan satu‑satunya. Catatan tulisan tangan, pemindaian dengan kontras rendah, atau foto ponsel murah sering membuat mesin OCR menebak‑tebak, dan hasil mentahnya bisa penuh dengan kesalahan ejaan. Dalam tutorial ini kami akan membahas solusi lengkap yang **menjalankan OCR pada gambar**, menggunakan Aspose OCR untuk mengekstrak teks mentah, dan kemudian memanfaatkan **model Hugging Face** untuk membersihkan ejaan dan tata bahasa – secara efektif menjawab pertanyaan “bagaimana cara mengoreksi OCR”.
@@ -255,8 +251,3 @@ Dalam panduan ini kami menunjukkan **bagaimana cara mengoreksi OCR** dengan meng
 Sekarang Anda dapat dengan percaya diri membersihkan catatan tulisan tangan, kwitansi, atau pemindaian berkualitas rendah tanpa harus mengedit setiap baris secara manual. Ingin melangkah lebih jauh? Coba ganti model Qwen dengan varian LLaMA yang lebih besar, atau integrasikan skrip ke dalam API Flask sehingga aplikasi web Anda dapat mengoreksi OCR secara real‑time.  
 
 Punya pertanyaan tentang memuat gambar untuk OCR, menyesuaikan prompt, atau menskalakan solusi? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

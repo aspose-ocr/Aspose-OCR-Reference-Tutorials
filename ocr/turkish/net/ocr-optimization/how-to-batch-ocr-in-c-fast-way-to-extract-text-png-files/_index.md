@@ -24,10 +24,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – PNG Dosyalarından Metin Çıkarma �
 url: /tr/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR Nasıl Yapılır – PNG Dosyalarından Metin Çıkarma İçin Hızlı Yöntem
 
 Her dosya için döngü yazmadan bir klasördeki tüm ekran görüntülerinde **toplu OCR nasıl yapılır** diye merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—örneğin fatura dijitalleştirme veya taranmış makbuzların arşivlenmesi—onlarca, hatta yüzlerce PNG dosyasıyla karşılaşırsınız ve bu dosyaların metinlerinin çıkarılması gerekir. İyi haber? Aspose.OCR ile **extract text PNG** görüntülerini paralel olarak işleyebilir ve tüm süreci sadece birkaç C# satırıyla tamamlayabilirsiniz.
@@ -242,8 +238,3 @@ Artık **how to batch OCR** bir PNG dizini için, **extract text PNG** dosyalar�
 Bir sonraki adım için hazır mısınız? Geri çağırmayı sonuçları bir veritabanına itmek için değiştirin ya da OCR'den önce görüntü ön‑işleme (ör. eğikliği düzeltme) ekleyin. Desen güzel ölçeklenir, böylece karşılaştığınız herhangi bir toplu‑işleme senaryosuna uyarlayabilirsiniz.
 
 Kodlamaktan keyif alın ve OCR işlem hatlarınız hızlı ve hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

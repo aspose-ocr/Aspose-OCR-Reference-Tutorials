@@ -65,10 +65,6 @@ title: Δημιουργία Επεξεργαστή Ορθογραφικού Ελ
 url: /el/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Επεξεργαστή Ορθογραφικού Ελέγχου με Aspose OCR AI – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε επεξεργαστή ορθογραφικού ελέγχου** για τη ροή OCR αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε οι μόνοι. Σε πολλά έργα αυτοματοποίησης εγγράφων η ακατέργαστη έξοδος OCR είναι γεμάτη τυπογραφικά λάθη, και η χειροκίνητη διόρθωσή τους αναιρεί το σκοπό της αυτοματοποίησης.
@@ -300,8 +296,6 @@ This is an example
 
 Αν το μοντέλο χρειάστηκε να ληφθεί, θα δείτε μια σύντομη γραμμή καταγραφής όπως:
 
-
-
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική Σας
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
@@ -309,8 +303,3 @@ This is an example
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

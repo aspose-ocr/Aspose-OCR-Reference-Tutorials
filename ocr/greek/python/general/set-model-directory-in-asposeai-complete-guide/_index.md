@@ -48,10 +48,6 @@ title: Ορισμός Καταλόγου Μοντέλου στο AsposeAI – Π
 url: /el/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Καταλόγου Μοντέλου στο AsposeAI – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **ορίσετε τον κατάλογο μοντέλου** για το AsposeAI χωρίς να ψάχνετε τα αρχεία χειροκίνητα; Δεν είστε ο μόνος. Όταν ενεργοποιείτε τις αυτόματες λήψεις, η βιβλιοθήκη μπορεί να κατεβάσει τα πιο πρόσφατα μοντέλα άμεσα, αλλά εξακολουθείτε να χρειάζεστε ένα τακτοποιημένο μέρος για να τα αποθηκεύσετε. Σε αυτό το σεμινάριο θα περάσουμε από τη διαμόρφωση του AsposeAI ώστε να **κατεβάζει μοντέλα αυτόματα** και να **τα αποθηκεύει** όπου θέλετε.
@@ -257,8 +253,3 @@ except Exception as e:
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

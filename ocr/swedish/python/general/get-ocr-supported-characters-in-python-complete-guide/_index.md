@@ -59,10 +59,6 @@ title: Hämta OCR‑stödda tecken i Python – Komplett guide
 url: /sv/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta OCR‑stödda tecken i Python – Komplett guide
 
 Har du någonsin funderat på hur du **hämtar OCR‑stödda tecken** för ett specifikt språk när du leker med en OCR‑motor? Du är inte ensam. Oavsett om du bygger en kvittoscanner eller en flerspråkig dokumentparser, är det en livräddare att exakt veta vilka glyfer din motor kan känna igen. I den här handledningen går vi igenom hela processen – installation av biblioteket, konfiguration av språket och slutligen listning av tecknen – så att du kan felsöka och finjustera din OCR‑pipeline på några minuter.
@@ -284,8 +280,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

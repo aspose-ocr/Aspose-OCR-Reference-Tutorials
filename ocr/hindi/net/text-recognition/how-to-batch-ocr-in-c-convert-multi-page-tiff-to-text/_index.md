@@ -22,10 +22,6 @@ title: C# में बैच OCR कैसे करें – मल्टी�
 url: /hi/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – मल्टी‑पेज TIFF को टेक्स्ट में बदलें
 
 क्या आप कभी यह सोचते रहे हैं **कैसे बैच OCR** किया जाए बिना हर इमेज के लिए लूप लिखे? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस प्रोसेसिंग या आर्काइव डिजिटलीकरण—**TIFF को टेक्स्ट में बदलने** की जरूरत रोज़ आती है, और एक‑एक पेज को प्रोसेस करना जल्दी ही एक दुःस्वप्न बन जाता है।
@@ -253,8 +249,3 @@ ocrEngine.AutoRotate = true;             // Detects rotated text automatically
 अगला कदम तैयार है? इस अप्रोच को PDF जेनरेशन लाइब्रेरी के साथ जोड़ें ताकि सर्चेबल PDFs बन सकें, या आउटपुट को डेटाबेस में स्टोर करके सर्चेबल आर्काइव बनाएं। आप `Image.FromMultiPageFile` को `Image.FromFile` से बदलकर PNG, JPEG जैसे अन्य इमेज फ़ॉर्मैट्स के साथ भी प्रयोग कर सकते हैं।
 
 OCR, लाइसेंसिंग, या परफ़ॉर्मेंस ट्यूनिंग के बारे में और सवाल हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

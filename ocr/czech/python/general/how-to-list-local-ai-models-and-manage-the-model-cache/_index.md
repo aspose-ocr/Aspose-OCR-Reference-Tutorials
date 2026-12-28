@@ -56,10 +56,6 @@ title: Jak vypsat místní AI modely a spravovat mezipaměť modelů
 url: /cs/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypsat lokální AI modely a spravovat mezipaměť modelů
 
 Pokud potřebujete **vypsat lokální AI modely**, tento návod vám ukáže spolehlivý způsob, jak prozkoumat mezipaměť, najít složku, kde jsou modely uloženy, a potvrdit, že AI engine je připraven k běhu. Ať už ladíte vývojové prostředí nebo vytváříte nástroj, který hlásí dostupnost modelů, níže uvedené kroky pokrývají vše, co potřebujete.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

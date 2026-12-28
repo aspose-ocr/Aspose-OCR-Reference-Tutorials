@@ -44,10 +44,6 @@ title: C#'ta Görüntüde OCR Yapın – Tam Aspose OCR Örneği
 url: /tr/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Yapma C# – Tam Aspose OCR Örneği
 
 Bir C# konsol uygulamasından **perform OCR on image** dosyalarıyla çalışmanız gerektiğinde, metni nasıl çıkarıp düzgün bir şekilde saklayacağınızdan emin olmadınız mı? Tek başınıza değilsiniz. Birçok otomasyon hattında—fatura dijitalleştirme veya çok dilli belge arşivleme gibi—bir resmi aranabilir metne dönüştürme ve ardından **c# write json file** yeteneği gerçek bir verimlilik artışı sağlar.
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# OCR ट्यूटोरियल – स्कैन किए ग�
 url: /hi/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR ट्यूटोरियल – स्कैन किए गए TIFFs के लिए बैच OCR प्रोसेसिंग
 
 क्या आपने कभी सोचा है कि **स्कैन किए गए दस्तावेज़ों से टेक्स्ट कैसे निकाला जाए** बिना मैन्युअल रूप से टाइप किए? यही वह समस्या है जिसे एक **c# OCR ट्यूटोरियल** हल कर सकता है। इस गाइड में हम एक मल्टी‑पेज TIFF को सर्चेबल टेक्स्ट में बदलने की पूरी प्रक्रिया को एक ही साफ़ कॉल के साथ दिखाएंगे—बिल्कुल बैच OCR प्रोसेसिंग के लिए उपयुक्त।
@@ -190,8 +186,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 बिना झिझक प्रयोग करें—अपनी इमेज फ़ाइलें बदलें, आउटपुट फ़ॉर्मेट को समायोजित करें, या परिणामों को डेटाबेस में डालें। जब आप C# में OCR की बुनियादों में महारत हासिल कर लेते हैं, तो संभावनाएँ असीमित हैं।
 
 Happy coding, and may your scans always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

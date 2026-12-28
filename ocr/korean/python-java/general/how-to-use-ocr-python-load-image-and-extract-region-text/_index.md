@@ -42,10 +42,6 @@ title: 'OCR 파이썬 사용 방법: 이미지 로드 및 영역 텍스트 추�
 url: /ko/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Python 사용 방법: 이미지 로드 및 영역 텍스트 추출
 
 **Python에서 OCR을 사용하는 방법**은 생각보다 간단합니다. 스캔한 청구서를 보고 전체 페이지를 파싱하지 않고 청구서 번호만 추출하고 싶었던 적이 있나요? 처음 OCR을 접하는 개발자라면 흔히 겪는 문제입니다. 이 가이드에서는 OCR을 위해 이미지를 로드하고, 사각형을 정의한 뒤, 해당 영역의 텍스트를 인식하고 최종적으로 영역 텍스트를 추출하는 과정을 단계별로 살펴봅니다. 끝까지 따라오면 필요한 텍스트 조각을 바로 추출할 수 있는 실행 가능한 스크립트를 얻게 됩니다.
@@ -236,8 +232,3 @@ A: 각 페이지를 먼저 이미지로 변환(`pdf2image` 등 사용)한 뒤, �
 - [이미지에서 텍스트 추출하기 – Aspose OCR 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

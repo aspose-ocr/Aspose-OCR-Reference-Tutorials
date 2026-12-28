@@ -19,10 +19,6 @@ title: ดึงข้อความจากไฟล์ TIFF – คู่ม
 url: /th/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก TIFF – คู่มือ Python ฉบับสมบูรณ์
 
 ต้องการ **ดึงข้อความจากภาพ TIFF** ในโปรเจกต์ Python ของคุณหรือไม่? คู่มือนี้จะแสดงวิธี **แปลง TIFF เป็นข้อความ** ด้วยไลบรารี Aspose OCR และทำให้เข้าใจง่ายแม้สำหรับผู้เริ่มต้น  
@@ -259,8 +255,3 @@ python extract_tiff_text.py /path/to/your/input.tif
 ![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "ดึงข้อความจาก TIFF ด้วย Python")
 
 *ข้อความแทนภาพ: ดึงข้อความจาก TIFF ด้วย Python*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

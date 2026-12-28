@@ -42,10 +42,6 @@ title: 在 C# 中辨識文字圖像 – 完整 OCR 指南
 url: /zh-hant/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識文字圖像 – 完整 OCR 教學
 
 有沒有想過如何使用 C# 直接從掃描的相片 **recognize text image**？你並不是唯一有此疑問的人。無論是將舊收據數位化、從名片提取資料，或是把低解析度的掃描檔轉成可編輯的文字，從圖像中抽取文字的能力都是每位開發者工具箱中實用的技巧。
@@ -233,8 +229,3 @@ A: 直接支援尚未提供。必須先將每頁 PDF 轉為影像（使用 `PdfS
 - [使用 Aspose.OCR 進行語言選擇的 C# 影像文字抽取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何透過在 OCR 中準備矩形來抽取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

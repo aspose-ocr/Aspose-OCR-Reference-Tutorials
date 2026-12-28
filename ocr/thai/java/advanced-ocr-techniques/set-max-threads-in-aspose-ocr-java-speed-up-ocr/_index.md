@@ -20,10 +20,6 @@ title: กำหนดจำนวนเธรดสูงสุดใน Aspose
 url: /th/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า max threads ใน Aspose OCR Java – เร่งความเร็ว OCR
 
 เคยสงสัยไหมว่า **ตั้งค่า max threads** อย่างไรเมื่อใช้ Aspose OCR ใน Java? การตั้งค่า max threads จะช่วยให้คุณ **เร่งความเร็ว OCR** และ **ดึงข้อความจากรูปภาพ** ได้เร็วขึ้นมากบนเครื่องที่มีหลายคอร์ ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างที่พร้อมรันเต็มรูปแบบ ซึ่งจะแสดงวิธีกำหนดการประมวลผลแบบขนาน ทำไมจึงสำคัญ และผลลัพธ์ที่คุณจะได้คืออะไร
@@ -211,8 +207,3 @@ public class ParallelOcrDemo {
 
 1. **ทำ Profiling ก่อน** – รันแบบไม่มีการตั้งค่าแบบขนานใด ๆ แล้วเปิด `setMaxParallelThreads` เปรียบเทียบเวลา  
 2. **Batch Process** – หากคุณมีหลายสิบรูปภาพ ให้นำเข้าผ่าน `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

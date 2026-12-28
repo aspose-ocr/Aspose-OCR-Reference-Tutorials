@@ -74,10 +74,6 @@ title: OCR言語をダウンロードして画像からテキストを抽出す�
 url: /ja/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 言語をダウンロードし、画像からテキストを抽出する方法
 
 画像からテキストを抽出し、**OCR 言語をダウンロード**する必要がある場合、このガイドでは Aspose.OCR を使用して正確に実行する方法を示します。ソースがキリル文字を含む PNG であろうと、他のサポートされている形式であろうと、完全で実行可能なソリューションが得られます。
@@ -270,8 +266,3 @@ A: 各 `OcrEngine` インスタンスはスレッドセーフではありませ�
 - [C# で OCR を実行する方法 – Aspose を使用したキリル文字の認識](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [C# で OCR リソースをダウンロードし、画像からテキストを認識する方法](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [C# で Aspose.OCR モデルをダウンロードし、PNG からテキストを抽出する方法](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

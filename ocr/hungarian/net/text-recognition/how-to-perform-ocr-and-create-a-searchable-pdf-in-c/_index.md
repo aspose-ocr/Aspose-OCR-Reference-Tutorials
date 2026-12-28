@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t és hozzunk létre kereshető PDF-et C#‑ban
 url: /hu/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t és hozzunk létre kereshető PDF-et C#-ban
 
 Valaha szükséged volt **OCR végrehajtására** egy beolvasott dokumentumon, de nem tudtad, hogyan alakítsd az eredményt kereshető PDF‑é? Nem vagy egyedül — sok fejlesztő ütközik ebbe a problémába, amikor örökölt TIFF archívumokkal vagy csak képeket tartalmazó PDF‑ekkel dolgozik. A jó hír? Néhány C# sorral és az Aspose.OCR könyvtárral egy TIFF‑et vagy bármely képet teljesen kereshető PDF‑vé alakíthatsz néhány másodperc alatt.
@@ -196,8 +192,3 @@ Ha az `extracted` nem üres, akkor sikeresen **made searchable pdf**-et hoztál 
 Ettől kezdve kísérletezhetsz nyelvi beállításokkal, nagy kötegelt feldolgozással, vagy kombinálhatod a kimenetet más PDF‑manipulációs feladatokkal. Ugyanez a minta működik **tiff to searchable pdf**, **searchable pdf from image**, és még beolvasott PDF‑ek esetén is.
 
 Készen állsz a következő kihívásra? Próbáld meg beágyazni az OCR‑t egy web API‑ba, hogy a felhasználók feltölthessék a beolvasott fájlokat és azonnal megkapják a kereshető PDF‑eket, vagy fedezd fel a kézírásos jegyzetek OCR‑ját a `OcrEngine` fejlett beállításaival. A lehetőségek végtelenek — jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

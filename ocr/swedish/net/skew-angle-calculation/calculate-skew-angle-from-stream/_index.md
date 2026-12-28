@@ -63,10 +63,6 @@ url: /sv/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man beräknar snedvinkel från en ström i C# – Bildigenkänningshandledning
 
 ## Introduktion
@@ -187,11 +183,3 @@ A: Aspose.OCR‑communityns [forum](https://forum.aspose.com/c/ocr/16) är en br
 - [Beräkna snedvinkel för OCR‑bildförbehandling](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hur man använder OCR – Beräkna snedvinkel från URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

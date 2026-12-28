@@ -52,10 +52,6 @@ title: แปลงรูปภาพเป็นข้อความด้ว�
 url: /th/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความด้วย Aspose OCR – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะแปลงรูปภาพเป็นข้อความ** อย่างไรโดยไม่ต้องเปิดไฟล์ทีละไฟล์? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง **ประมวลผลรูปภาพด้วย OCR** ในปริมาณมาก โดยเฉพาะเมื่อผลลัพธ์ที่ต้องการเพียงบรรทัดแรกของแต่ละเอกสาร  
@@ -204,8 +200,3 @@ Meeting Minutes – 2024
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: ลบพื้นหลัง OCR ด้วย Aspose OCR – คู่�
 url: /th/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบพื้นหลัง OCR ด้วย Aspose OCR – คู่มือ GPU ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **remove background ocr** ทำอย่างไรเมื่อคุณต้องดึงข้อความจากสแกนที่มีเสียงรบกวน? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ความรกของพื้นหลังทำให้ผลลัพธ์ OCR แทบอ่านไม่ออก และกระบวนการที่ใช้ CPU อย่างเดียวก็ช้าเกินไป คู่มือนี้จะแสดงวิธีที่เร็วและใช้ GPU เพื่อ *remove background ocr* และได้ข้อความที่สะอาดจากภาพ
@@ -206,8 +202,3 @@ Aspose OCR ต้องการ GPU ที่เข้ากันได้ก�
 คุณเพิ่งเชี่ยวชาญ **remove background ocr** ด้วย Aspose OCR บน GPU โดยการเลือก GPU ที่เหมาะสม ตั้งค่า pipeline **preprocess image ocr** ที่เจาะจง และรันขั้นตอนการจดจำ คุณสามารถ **extract text image** จากสแกนที่มีเสียงรบกวนได้อย่างเชื่อถือได้ ตัวอย่างที่ทำงานได้เต็มรูปแบบข้างต้นให้พื้นฐานที่แข็งแรงสำหรับการสร้าง pipeline การประมวลผลเอกสารขนาดใหญ่ ไม่ว่าจะเป็นสัญญา ใบแจ้งหนี้ หรือภาพถ่ายเก่า
 
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองผสานวิธีนี้กับเครื่องมือแปลง PDF ของ Aspose เพื่อ OCR ทั้งพอร์ตโฟลิโอ PDF, หรือทดลองใช้ parallel GPU streams เพื่อความเร็วสูงสุด ไม่จำกัดขีดจำกัด – Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

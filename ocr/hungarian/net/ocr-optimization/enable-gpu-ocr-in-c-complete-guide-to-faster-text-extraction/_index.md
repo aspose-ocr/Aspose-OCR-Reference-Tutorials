@@ -64,10 +64,6 @@ title: GPU OCR engedélyezése C#-ban – Teljes útmutató a gyorsabb szövegki
 url: /hu/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU OCR engedélyezése C#-ban – Teljes útmutató a gyorsabb szövegkinyeréshez
 
 Gondolkodtál már azon, hogyan **enable GPU OCR** egy C# projektben anélkül, hogy alacsony szintű CUDA kóddal kellene küzdeni? Nem vagy egyedül. Sok valós alkalmazásban—gondoljunk csak a számlaszkennerre vagy a hatalmas archívum digitalizálásra—a csak CPU-s OCR egyszerűen nem tud lépést tartani. Szerencsére az Aspose.OCR egy tiszta, kezelt módot biztosít a GPU gyorsítás bekapcsolására, és néhány sorral **recognize text from image C#** stílusban szöveget is fel tudsz ismerni.
@@ -292,8 +288,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/english/net/ocr-optimization/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

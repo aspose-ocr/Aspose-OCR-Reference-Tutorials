@@ -24,10 +24,6 @@ title: Cách Đặt Giấy Phép cho Aspose OCR – Hướng Dẫn C# Toàn Di�
 url: /vi/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Giấy Phép trong Aspose OCR – Hướng Dẫn Đầy Đủ C# 
 
 Cách đặt giấy phép trong Aspose OCR là một rào cản phổ biến đối với các nhà phát triển. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết các bước để đặt giấy phép, nhúng nó dưới dạng tài nguyên và tải nó từ một luồng—để bạn có thể bắt đầu OCR mà không gặp watermark chế độ dùng thử phiền phức.
@@ -227,8 +223,3 @@ Mỗi chủ đề này dựa trên những nền tảng đã đề cập ở tr�
 Chúng tôi đã chỉ cho bạn **cách đặt giấy phép** trong Aspose OCR bằng ba kỹ thuật đáng tin cậy: tải từ file, nhúng `.lic` dưới dạng tài nguyên, và áp dụng qua luồng. Tuân theo mã, lưu ý các lỗi thường gặp, và engine OCR của bạn sẽ chạy ở tốc độ tối đa—không có watermark dùng thử, không có bất ngờ.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn sẽ trong suốt như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

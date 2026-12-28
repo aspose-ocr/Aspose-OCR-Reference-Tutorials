@@ -48,10 +48,6 @@ title: Cách OCR PDF trong Python – Hướng dẫn toàn diện để trích x
 url: /vi/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF trong Python – Hướng Dẫn Toàn Diện để Trích Xuất Văn Bản từ PDF
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** như thế nào mà không phải vật lộn với các công cụ desktop nặng nề? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như tự động hoá hoá đơn hoặc số hoá các bản quét lưu trữ—bạn cần một cách đáng tin cậy để chuyển một PDF đã quét thành văn bản có thể tìm kiếm và chỉnh sửa.
@@ -263,8 +259,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cách Trích Xuất Văn Bản từ Hình Ảnh Sử Dụng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Cách Trích Xuất Văn Bản từ Các Tệp ZIP Sử Dụng Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Načtení obrázku pro OCR v Pythonu – Kompletní průvodce
 url: /cs/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení obrázku pro OCR v Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **load image for OCR** v Pythonu, ale nebyli jste si jisti, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když poprvé řeší extrakci textu z obrázků. V tomto tutoriálu projdeme kompletní, spustitelný příklad, který ukazuje **how to use OCR library**, od instalace balíčku až po získání každého znaku a dokonce i měření výkonu.
@@ -268,8 +264,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

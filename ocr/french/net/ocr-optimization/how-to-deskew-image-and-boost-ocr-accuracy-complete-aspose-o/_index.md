@@ -73,10 +73,6 @@ title: Comment redresser une image et améliorer la précision de l’OCR – Gu
 url: /fr/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image et améliorer la précision de l’OCR – Guide complet Aspose OCR
 
 Redresser une image est souvent le premier obstacle lorsque vous avez besoin de résultats OCR fiables. Dans ce guide, nous vous expliquerons comment pré‑traiter une image pour l’OCR à l’aide de la bibliothèque Aspose.OCR, en couvrant tout, du chargement de l’image à la reconnaissance du texte, jusqu’à l’amélioration de la précision OCR grâce à une chaîne de filtres intelligente.
@@ -300,8 +296,3 @@ Testez‑le, expérimentez avec des filtres supplémentaires, et voyez vos résu
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

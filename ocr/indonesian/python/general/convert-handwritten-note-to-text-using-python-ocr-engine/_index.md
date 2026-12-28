@@ -63,10 +63,6 @@ title: Mengonversi Catatan Tulis Tangan menjadi Teks Menggunakan Mesin OCR Pytho
 url: /id/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Catatan Tulis Tangan ke Teks Menggunakan Python OCR Engine
 
 Pernah bertanya-tanya bagaimana **mengonversi catatan tulisan tangan ke teks** tanpa menghabiskan berjam‑jam mengetik? Anda bukan satu‑satunya—mahasiswa, peneliti, dan pekerja kantor semuanya mengajukan pertanyaan yang sama. Kabar baiknya? Beberapa baris kode Python, dipadukan dengan mesin OCR yang solid, dapat melakukan pekerjaan berat untuk Anda.
@@ -254,17 +250,10 @@ Jika Anda tertarik pada pembahasan lebih mendalam, lihat tutorial tentang **extr
 
 Selamat coding, semoga catatan Anda menjadi dapat dicari secara instan!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

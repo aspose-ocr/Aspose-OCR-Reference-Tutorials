@@ -45,10 +45,6 @@ title: Nhận dạng ảnh văn bản trong C# – Hướng dẫn OCR đầy đ�
 url: /vi/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản trong hình ảnh bằng C# – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào **nhận dạng văn bản trong hình ảnh** trực tiếp từ một bức ảnh đã quét bằng C# chưa? Bạn không phải là người duy nhất. Dù bạn đang số hoá các biên lai cũ, trích xuất dữ liệu từ danh thiếp, hay chỉ đơn giản là chuyển một bản quét độ phân giải thấp thành văn bản có thể chỉnh sửa, khả năng trích xuất văn bản từ hình ảnh là một thủ thuật hữu ích mà mọi nhà phát triển nên có trong bộ công cụ của mình.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất văn bản từ hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Chuyển hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

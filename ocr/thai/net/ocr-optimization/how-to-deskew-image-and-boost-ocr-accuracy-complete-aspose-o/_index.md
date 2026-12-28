@@ -70,10 +70,6 @@ title: วิธีแก้ไขการเอียงของภาพแ�
 url: /th/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพและเพิ่มความแม่นยำของ OCR – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 การแก้ไขการเอียงของภาพมักเป็นอุปสรรคแรกเมื่อคุณต้องการผลลัพธ์ OCR ที่เชื่อถือได้ ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนการเตรียมภาพสำหรับ OCR ด้วยไลบรารี Aspose.OCR ครอบคลุมตั้งแต่การโหลดภาพสำหรับ OCR ไปจนถึงการจดจำข้อความจากภาพและสุดท้ายคือการปรับปรุงความแม่นยำของ OCR ด้วยสายกรองอัจฉริยะ
@@ -297,8 +293,3 @@ class Program
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

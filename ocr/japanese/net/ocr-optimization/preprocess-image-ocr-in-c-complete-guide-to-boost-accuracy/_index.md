@@ -20,10 +20,6 @@ title: C#で画像OCRを前処理する – 精度向上の完全ガイド
 url: /ja/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像 OCR を前処理 – 精度向上の完全ガイド
 
 完璧なテキスト抽出を実現するために **preprocess image OCR** を行う方法、気になったことはありませんか？ あなただけではありません。ノイズが多く、傾いた写真は、優秀な OCR エンジンでも推測ゲームに変えてしまい、信頼できるデータがすぐに必要なときは非常に苛立たしいものです。このチュートリアルでは、画像を **load image C#** するだけでなく、**improve OCR accuracy** するためにスマートなフィルタを適用し、**run OCR on image** ファイルを実行する実践的なソリューションをステップバイステップで解説します。
@@ -181,8 +177,3 @@ Aspose.OCR には `GammaCorrectionFilter`、`ColorInversionFilter`、`CropFilter
 Happy coding, and may your OCR always be crystal clear! 
 
 ![画像 OCR 前処理例](/images/ocr-preprocess-example.png "OCR の前処理手順のイラスト")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /id/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan Koreksi Skew OCR dan Pemilihan Bahasa dengan Aspose.OCR
 
 ## Pendahuluan
@@ -290,10 +286,3 @@ Anda kini telah melihat cara **extract text from image** menggunakan Aspose.OCR 
 - [Cara menghitung sudut skew java menggunakan Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

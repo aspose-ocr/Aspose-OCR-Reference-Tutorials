@@ -51,10 +51,6 @@ title: Đọc Văn Bản Từ Hình Ảnh Bằng Java OCR – Hướng Dẫn To�
 url: /vi/java/ocr-basics/read-text-from-image-with-java-ocr-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Văn Bản Từ Hình Ảnh với Java OCR – Hướng Dẫn Toàn Diện Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **đọc văn bản từ hình ảnh** trong một ứng dụng Java mà không phải vật lộn với xử lý ảnh mức thấp? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi cần trích xuất các từ đã in hoặc viết tay từ ảnh, đặc biệt khi văn bản bao gồm nhiều ngôn ngữ.  
@@ -263,14 +259,8 @@ Có câu hỏi về các ngôn ngữ khác, tối ưu hoá hiệu năng, hoặc 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với hướng dẫn từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

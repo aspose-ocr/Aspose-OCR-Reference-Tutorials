@@ -24,10 +24,6 @@ title: Hindi szöveg felismerése C#‑ban – Teljes Aspose OCR útmutató
 url: /hu/net/text-recognition/recognize-hindi-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hindi szöveg felismerése C#-ban – Teljes Aspose OCR útmutató
 
 Volt már szükséged **hindi szöveg felismerésére** egy beolvasott nyugta képéről, de nem tudtad, melyik könyvtár képes erre? Nem vagy egyedül. Ebben az útmutatóban megmutatjuk, hogyan lehet szöveget kinyerni képfájlokból, letölteni a szükséges nyelvi csomagokat, és még **urdu szöveget is olvasni** egyetlen, rendezett kódmintával.
@@ -195,8 +191,3 @@ Ezek az ötletek mind ugyanazt a magkódrészletet használják, így már kész
 Áttekintettük mindazt, amire szükséged van a **hindi szöveg felismeréséhez** az Aspose OCR segítségével, a csomag telepítésétől és a **nyelvi csomagok letöltésétől** a kép betöltésig és a **plain text kinyeréséig.** A teljes példa azonnal fut, és a magyarázatok betekintést nyújtanak abba, *miért* fontos minden lépés, nem csak *hogyan* kell beírni.
 
 Próbáld ki a saját dokumentumaiddal, finomítsd a nyelvi listát, és figyeld, ahogy a motor közvetlenül a pixeladatokból húzza ki a Unicode karaktereket. Ha bármilyen akadályba ütközöl, nézd át újra a „Gyakori hibák” táblázatot, vagy hagyj megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

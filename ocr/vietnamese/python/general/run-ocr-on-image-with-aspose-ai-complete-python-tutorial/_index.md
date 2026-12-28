@@ -35,10 +35,6 @@ title: Chạy OCR trên hình ảnh với Aspose AI – Hướng dẫn Python đ
 url: /vi/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh với Aspose AI – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chạy OCR trên hình ảnh** mà không phải vật lộn với các API cấp thấp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—xử lý hoá đơn, quét biên lai, hoặc số hoá tài liệu cũ—việc lấy được văn bản sạch, có thể tìm kiếm được từ một bức ảnh là bước đầu tiên, và thường là khó nhất.
@@ -243,17 +239,10 @@ Lưu file này dưới tên `run_ocr_on_image.py`, thay đường dẫn placehol
 
 Chúng ta đã **chạy OCR trên hình ảnh** bằng Aspose OCR, minh họa cách **trích xuất văn bản thuần từ hình ảnh**, và cho thấy cách nhẹ nhàng nâng cao khả năng đọc bằng một bộ xử lý AI. Mô hình cốt lõi—OCR
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

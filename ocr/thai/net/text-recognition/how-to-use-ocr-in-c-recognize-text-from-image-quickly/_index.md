@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – แยกข้อความจากรูปภาพอย่างรวดเร็ว
 
 เคยสงสัย **วิธีใช้ OCR** ในโครงการ .NET เพื่อดึงข้อความออกจากรูปภาพหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง *แยกข้อความจากรูปภาพ* โดยเฉพาะไฟล์ JPEG และมักจะค้นหาโค้ด “มหัศจรรย์” ที่ทำงานได้เลย
@@ -270,8 +266,3 @@ ocrEngine.Settings.PreserveFormatting = true;
 ---
 
 ![ตัวอย่างการใช้ OCR](placeholder-image.png "ตัวอย่างการใช้ OCR ใน C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

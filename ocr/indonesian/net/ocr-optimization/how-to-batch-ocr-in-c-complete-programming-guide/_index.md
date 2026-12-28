@@ -25,10 +25,6 @@ title: Cara melakukan OCR batch di C# – Panduan Pemrograman Lengkap
 url: /id/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan batch OCR di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara batch OCR** tumpukan faktur yang dipindai tanpa menulis skrip terpisah untuk setiap file? Anda tidak sendirian. Dalam banyak proyek dunia nyata, masalahnya bukan akurasi OCR itu sendiri, melainkan volume gambar—seringkali TIFF—yang harus diubah menjadi teks yang dapat dicari.  
@@ -295,8 +291,3 @@ Selanjutnya Anda dapat mengeksplorasi:
 - Menambahkan **penanganan error** untuk TIFF yang korup atau masalah izin.
 
 Coba dulu,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

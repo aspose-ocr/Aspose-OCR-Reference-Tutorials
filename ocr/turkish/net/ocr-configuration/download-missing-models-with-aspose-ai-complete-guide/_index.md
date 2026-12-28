@@ -36,10 +36,6 @@ title: Eksik modelleri Aspose AI ile indirin – tam rehber
 url: /tr/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksik modelleri Aspose AI ile indirin – tam kılavuz
 
 Aspose AI için **eksik modelleri indirme** ihtiyacınız varsa, bu öğretici size otomatik model alma özelliğini nasıl etkinleştireceğinizi ve C#’ta bir post‑processor ekleyeceğinizi adım adım gösterir. SDK’nın AI modellerini otomatik olarak indirebileceğini, bir yazım denetimi işlemcisini yapılandırabileceğinizi ve herhangi bir metin üzerinde çalıştırabileceğinizi göreceksiniz.
@@ -257,17 +253,10 @@ Farklı giriş kaynakları—PDF, Word dosyaları veya ham stringler—ile deney
 
 ---
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı olarak ele alan örnek kodlarla birlikte gelir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalar sunar.
 
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Calculate OCR with Aspose.OCR for .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

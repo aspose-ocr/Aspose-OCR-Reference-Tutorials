@@ -51,10 +51,6 @@ title: Nhận dạng văn bản từ PNG trong Python – Hướng dẫn đầy 
 url: /vi/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng Văn bản từ PNG trong Python – Hướng dẫn Toàn bộ Động cơ OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ các tệp PNG** nhưng không chắc thư viện Python nào nên chọn? Bạn không phải là người duy nhất. Dù bạn đang số hoá các hướng dẫn quét, trích xuất số sê-ri từ nhãn sản phẩm, hay lấy dữ liệu từ hình ảnh tài liệu kỹ thuật, một pipeline OCR đáng tin cậy có thể tiết kiệm cho bạn hàng giờ sao chép‑dán thủ công.
@@ -218,8 +214,6 @@ engine.language = ocr.Language.German
 
 Dưới đây là script đầy đủ, sẵn sàng chạy, kết nối mọi thứ lại với nhau. Lưu lại dưới tên `ocr_technical_doc.py` và thay `YOUR_DIRECTORY/technical_doc.png` bằng đường dẫn tới PNG của bạn.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -227,8 +221,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách thực hiện trích xuất Văn bản Hình ảnh từ Luồng bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Chuyển đổi Hình ảnh thành Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

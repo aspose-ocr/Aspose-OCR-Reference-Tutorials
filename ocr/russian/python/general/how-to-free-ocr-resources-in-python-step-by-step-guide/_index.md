@@ -21,10 +21,6 @@ title: Как освободить ресурсы OCR в Python — пошаго
 url: /ru/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как освободить ресурсы OCR в Python – Полное руководство
 
 Когда‑нибудь задавались вопросом **how to free ocr** ресурсов после завершения обработки изображений? Вы не одиноки; многие разработчики сталкиваются с проблемой, когда движок OCR держит в памяти или открыты файловые дескрипторы задолго после завершения работы. В этом руководстве мы сразу ответим на этот вопрос, а также покажем **how to list ai** модели, находящиеся на диске, и быстрый совет о **how to get ocr** путях к моделям и **list ocr models** для обслуживания.
@@ -257,8 +253,3 @@ Ready for the next challenge? Try swapping the default Aspose model with a custo
 Got questions or a clever tip of your own? Drop a comment, share your experience, and let’s keep the OCR community humming. Happy coding! 
 
 ![Диаграмма, показывающая, как освободить ресурсы OCR после обработки](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

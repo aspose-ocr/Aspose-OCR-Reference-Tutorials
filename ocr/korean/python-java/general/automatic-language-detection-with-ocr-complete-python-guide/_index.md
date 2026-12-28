@@ -51,10 +51,6 @@ title: OCR을 활용한 자동 언어 감지 – 파이썬 완전 가이드
 url: /ko/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR을 이용한 자동 언어 감지 – 완전한 Python 가이드
 
 스캔한 문서의 언어를 직접 지정하지 않아도 OCR 엔진이 *추측*하도록 만든 적 있나요? 바로 **자동 언어 감지**가 하는 일이며, 다국어 PDF, 거리 표지판 사진, 혹은 서로 다른 스크립트가 섞인 이미지를 다룰 때 완전한 게임 체인저입니다.  
@@ -236,8 +232,3 @@ python automatic_language_detection_ocr.py
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

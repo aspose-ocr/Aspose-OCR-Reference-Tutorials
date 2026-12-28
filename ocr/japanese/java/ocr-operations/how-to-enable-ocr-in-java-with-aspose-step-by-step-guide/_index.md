@@ -21,10 +21,6 @@ title: Aspose を使用した Java での OCR の有効化方法 – ステッ�
 url: /ja/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAsposeを使用したOCRの有効化方法 – 完全チュートリアル
 
 ノイズの多い画像をスキャンしてテキストを抽出し、しかも綺麗なスペルで取得したい…そんなとき **OCR を有効化する方法** を探していませんか？同じ悩みを抱える開発者は多いです。このガイドでは、Aspose OCR ライブラリを使って **OCR を有効化する方法** をステップバイステップで解説し、画像を読み込んで組み込みのスペル補正機能を活用する方法を紹介します。
@@ -222,8 +218,3 @@ System.out.println(fullText);
 ---
 
 *Happy coding! 問題があれば下のコメント欄で教えてください。一緒にトラブルシュートします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

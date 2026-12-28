@@ -21,10 +21,6 @@ title: Ví dụ Aspose OCR Java – Chuyển ảnh thành văn bản nhanh
 url: /vi/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example – Chuyển Đổi Hình Ảnh Thành Văn Bản Nhanh
 
 Bạn đã bao giờ cần một **aspose ocr java example** thực sự hoạt động ngay từ đầu chưa? Bạn không phải là người duy nhất—các nhà phát triển liên tục hỏi *cách trích xuất văn bản* từ ảnh chụp màn hình, hoá đơn đã quét, hoặc ghi chú viết tay mà không phải rối bời.  
@@ -223,8 +219,3 @@ Tiếp theo bạn muốn làm gì? Thử đổi mã ngôn ngữ sang `"en"` cho 
 Có câu hỏi hay hình ảnh khó chịu không nhận dạng? Hãy để lại bình luận bên dưới—chúc bạn lập trình vui!  
 
 ![aspose ocr java example output](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

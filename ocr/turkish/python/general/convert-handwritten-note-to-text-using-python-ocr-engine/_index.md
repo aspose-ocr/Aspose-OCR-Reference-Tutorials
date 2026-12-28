@@ -63,10 +63,6 @@ title: El Yazısı Notunu Python OCR Motoru ile Metne Dönüştür
 url: /tr/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Motoru ile El Yazısı Notunu Metne Dönüştürme
 
 Saatlerce yazmak zorunda kalmadan **el yazısı notunu metne dönüştürmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz—öğrenciler, araştırmacılar ve ofis çalışanları da aynı soruyu soruyor. İyi haber? Birkaç satır Python kodu ve sağlam bir OCR motoru, işi sizin yerinize halledebilir.
@@ -261,8 +257,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

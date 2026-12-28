@@ -25,10 +25,6 @@ title: Szöveg felismerése képről – Lépésről lépésre Python OCR útmut
 url: /hu/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Teljes Python OCR útmutató
 
 Valaha szükséged volt **szöveg felismerése képről**, de nem tudtad, hol kezdjed? Lehet, hogy van egy beolvasott űrlapod, egy nyugta, vagy egy képernyőmentés, és csak egy adott mezőben lévő szavakat szeretnéd. A jó hír, hogy néhány Python sorral betöltheted a képet OCR-hez, egyetlen területre fókuszálhatsz, és ki tudod nyerni a pontos szöveget – manuális másolás nélkül.
@@ -200,8 +196,3 @@ Ezután érdemes felfedezni:
 - Átváltás felhőalapú OCR szolgáltatásra (Google Vision, Azure Computer Vision), ha nagyobb megbízhatóságra van szükség nagy méretekben.
 
 Próbáld ki, finomítsd a téglalap koordinátáit a saját űrlapeidhez, és nézd meg, ahogy az automatizálás átveszi a feladatot. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

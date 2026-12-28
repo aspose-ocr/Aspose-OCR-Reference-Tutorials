@@ -45,10 +45,6 @@ title: Rozpoznawanie tekstu na obrazie w C# – Pełny przewodnik OCR
 url: /pl/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu na obrazie w C# – Kompletny samouczek OCR
 
 Zastanawiałeś się kiedyś, jak **rozpoznawać tekst na obrazie** bezpośrednio ze skanowanego zdjęcia przy użyciu C#? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz stare paragony, wyciągasz dane z wizytówki, czy po prostu zamieniasz niskiej rozdzielczości skan w edytowalny tekst, umiejętność wyodrębniania tekstu z obrazu to przydatny trik, który każdy programista powinien mieć w swoim arsenale.
@@ -238,8 +234,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

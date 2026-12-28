@@ -51,10 +51,6 @@ title: Αναγνώριση κειμένου από PNG σε Python – Πλήρ
 url: /el/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Κειμένου από PNG σε Python – Οδηγός Πλήρους Μηχανής OCR
 
 Ποτέ χρειάστηκε να **recognize text from PNG** αρχεία αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη Python να επιλέξετε; Δεν είστε οι μόνοι. Είτε ψηφιοποιείτε σαρωμένα εγχειρίδια, είτε εξάγετε σειριακούς αριθμούς από ετικέτες προϊόντων, είτε εξάγετε δεδομένα από εικόνα τεχνικού εγγράφου, μια αξιόπιστη αλυσίδα OCR μπορεί να σας εξοικονομήσει ώρες χειροκίνητης αντιγραφής‑επικόλλησης.
@@ -218,8 +214,6 @@ engine.language = ocr.Language.German
 
 Παρακάτω βρίσκεται το πλήρες, έτοιμο‑για‑εκτέλεση script που ενώνει όλα τα παραπάνω. Αποθηκεύστε το ως `ocr_technical_doc.py` και αντικαταστήστε το `YOUR_DIRECTORY/technical_doc.png` με τη διαδρομή του PNG σας.
 
-
-
 ## Τι Θα Μάθετε Στη Στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
@@ -227,8 +221,3 @@ engine.language = ocr.Language.German
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

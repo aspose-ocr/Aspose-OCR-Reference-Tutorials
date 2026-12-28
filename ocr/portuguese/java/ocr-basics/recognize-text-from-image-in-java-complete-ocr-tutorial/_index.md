@@ -23,10 +23,6 @@ title: Reconhecer texto a partir de imagem em Java – Tutorial completo de OCR
 url: /pt/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de imagem em Java – Tutorial Completo de OCR
 
 Já precisou **reconhecer texto de imagem** mas não tinha certeza de qual biblioteca Java faria o trabalho pesado? Você não está sozinho. Muitos desenvolvedores encontram o mesmo obstáculo ao tentar extrair dados de faturas ou recibos escaneados.  
@@ -232,8 +228,3 @@ Agora você tem um **tutorial java ocr** concreto, de ponta a ponta, que mostra 
 What’s next? Try expanding the solution:
 
 - Parse the recognized text into structured fields (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

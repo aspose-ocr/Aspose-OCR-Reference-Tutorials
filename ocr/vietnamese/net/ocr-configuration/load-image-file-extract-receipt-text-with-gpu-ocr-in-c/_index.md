@@ -25,10 +25,6 @@ title: Tải tệp hình ảnh & Trích xuất văn bản biên lai bằng OCR G
 url: /vi/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tập Tin Ảnh & Trích Xuất Văn Bản Hóa Đơn Bằng GPU OCR trong C#
 
 Bạn đã bao giờ cần **load image file** và lấy chính xác văn bản từ một hoá đơn nhưng lại gặp khó khăn ở bước OCR? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—theo dõi chi phí, hệ thống quản lý tồn kho, hoặc thậm chí các bot quét hoá đơn đơn giản—khả năng đọc nhanh một ảnh hoá đơn có thể là yếu tố quyết định.
@@ -233,8 +229,3 @@ Engine sẽ áp dụng bộ ký tự phù hợp.
 Giờ bạn đã nắm vững các kiến thức cơ bản, hãy khám phá thêm:
 
 * **Fine‑tuning OCR accuracy** – thử nghiệm với `gpuEngine.RecognitionOptions` như `EnableDeskew` hoặc `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

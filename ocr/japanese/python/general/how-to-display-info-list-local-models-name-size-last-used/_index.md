@@ -20,10 +20,6 @@ title: 情報の表示方法 – ローカルモデルの一覧、名前、サ�
 url: /ja/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 情報の表示方法 – ローカルモデルの一覧、名前、サイズ、最終使用日時
 
 ログや UI を調べずに、AsposeAI のインストールから **情報の表示方法** を知りたくなったことはありませんか？ あなただけではありません。多くのデータサイエンスパイプラインでは、最初に必要なのは、マシン上にどのモデルがあり、名前は何か、サイズはどれくらいか、そして最後にいつ使用したかをすぐに確認できることです。
@@ -176,8 +172,3 @@ From here you might:
 モデル在庫を明確に把握することで、時間を節約し、ストレージの肥大化を防ぎ、AI サービスをスムーズに稼働させ続けられます。スクリプトを試してみて、好みのフォーマットに調整し、ツールキットの必需品にしてください。
 
 コーディングを楽しんで、モデルが常に新鮮でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

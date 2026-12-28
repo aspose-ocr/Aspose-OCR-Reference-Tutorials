@@ -23,10 +23,6 @@ title: Jak provést OCR v C# – Kompletní průvodce s předzpracováním
 url: /cs/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR v C# – Kompletní průvodce s předzpracováním
 
 Už jste se někdy zamysleli **jak provádět OCR** na rozmazaném, nakloněném skenu, aniž byste strávili hodiny laděním nastavení? Nejste v tom sami. V mnoha reálných projektech je zdrojový obrázek šumivý, zkosený nebo prostě jen málo kontrastní, a jeho přímé předání OCR enginu obvykle vede k nečitelné šméře.  
@@ -217,8 +213,3 @@ Nyní víte **jak provádět OCR** v C# s robustním řetězcem předzpracován�
 Jste připraveni na další výzvu? Zkuste experimentovat s různými úrovněmi filtrů, přidejte krok binarizace nebo integrujte detekci jazyka pro zpracování vícejazyčných účtenek. Stejný vzor funguje pro ID, pasy a dokonce i ručně psané poznámky – stačí vyměnit filtry, které odpovídají vizuálním zvláštnostem, na které narazíte.
 
 Pokud se vám tento průvodce hodil, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegou nebo zanechte komentář níže. Šťastné programování a ať je vaše OCR vždy ostré!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

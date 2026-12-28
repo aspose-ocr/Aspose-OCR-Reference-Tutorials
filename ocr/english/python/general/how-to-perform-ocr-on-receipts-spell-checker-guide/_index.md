@@ -47,10 +47,6 @@ title: How to Perform OCR on Receipts – Spell Checker Guide
 url: /python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR on Receipts – Spell Checker Guide
 
 Ever wondered **how to perform OCR** on a receipt without pulling your hair out? You’re not the only one. In many real‑world apps—expense trackers, bookkeeping tools, or even a simple grocery‑list scanner—you need to **extract text from receipt** images and make sure that text is readable. The good news? With a few lines of Python and Aspose AI you can get a clean, spell‑checked string in seconds.
@@ -238,17 +234,10 @@ If you’re looking to **extract text from receipt** at scale, consider adding p
 
 Happy coding, and may your receipts always be readable!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

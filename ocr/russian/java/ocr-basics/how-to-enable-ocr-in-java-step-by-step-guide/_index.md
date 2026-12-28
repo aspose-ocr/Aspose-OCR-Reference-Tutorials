@@ -50,10 +50,6 @@ title: Как включить OCR в Java – Полный учебник
 url: /ru/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить OCR в Java – Полный учебник
 
 Когда‑нибудь задумывались **how to enable OCR** в Java‑проекте, не теряя волосы? Вы не одиноки. Разработчики, создающие конвейеры обработки счетов или сканирующие приложения, постоянно сталкиваются с одной и той же проблемой: движок OCR работает, но текст полон опечаток, особенно для неанглийских языков.  
@@ -244,11 +240,3 @@ A: Движок может обрабатывать изображения до 
 - [Recognize Text Image With Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Read Text From Image In Java Complete Aspose Ocr Guide](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How To Enable Gpu For Ocr In Java Recognize Text From Image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

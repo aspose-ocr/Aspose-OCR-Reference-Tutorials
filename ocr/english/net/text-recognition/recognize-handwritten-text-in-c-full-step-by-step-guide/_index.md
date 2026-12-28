@@ -26,10 +26,6 @@ title: Recognize Handwritten Text in C# with Aspose.OCR – Full Step‑by‑Ste
 url: /net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recognize Handwritten Text in C# – Full Step‑by‑Step Guide
 
 Ever needed to **recognize handwritten text** but weren’t sure which API to pick? You’re not alone—handwritten notes are everywhere, from meeting scribbles to classroom whiteboards, and turning them into searchable strings can feel magic.  
@@ -230,7 +226,6 @@ Got a tricky image that still won’t cooperate? Drop a comment below, and we’
 
 ![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
 
-
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -238,8 +233,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

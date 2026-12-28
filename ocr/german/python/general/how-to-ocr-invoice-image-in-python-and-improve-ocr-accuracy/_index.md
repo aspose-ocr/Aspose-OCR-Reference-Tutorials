@@ -33,10 +33,6 @@ title: Wie man ein Rechnungsbild in Python OCRt und die OCR‑Genauigkeit verbes
 url: /de/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rechnungsbilder in Python OCRt und die OCR‑Genauigkeit verbessert
 
 Wenn Sie **ocr invoice image** in einem Python‑Projekt benötigen, zeigt Ihnen diese Anleitung eine komplette, sofort einsatzbereite Lösung. Durch das Anbinden eines leichten KI‑Post‑Processors werden Sie **improve OCR accuracy** erreichen, ohne für Cloud‑Dienste zu bezahlen, dank **free AI resources**.  
@@ -240,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Text aus Bild mit Python und Aspose OCR erkennt](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [Bild zu Text konvertieren: Text aus Bild mit Aspose OCR (Python) extrahieren](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Kostenlose KI‑Ressourcen: Wie man Text aus einem Bild mit einer OCR‑Engine extrahiert](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

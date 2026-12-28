@@ -20,10 +20,6 @@ title: 如何在 Python 中執行 OCR – 快速提取文字
 url: /zh-hant/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中執行 OCR – 快速提取文字
 
 有沒有想過 **如何在掃描收據或模糊的 PDF 上執行 OCR**？你並不孤單。在許多專案中，**從圖像提取文字**的需求往往很快就會出現，而傳統的「手動輸入全部」方式根本無法擴展。  
@@ -227,8 +223,3 @@ if __name__ == "__main__":
 接下來可以做什麼？試著將一批檔案放入迴圈處理、實驗不同語言，或將輸出接入 PDF 產生函式庫，製作可搜尋的 PDF。沒有極限，而剛才看到的程式碼就是堅實的起跳平台。
 
 對特定檔案格式有疑問，或需要協助微調信心門檻嗎？在下方留言——我們很樂意協助你微調 OCR 流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

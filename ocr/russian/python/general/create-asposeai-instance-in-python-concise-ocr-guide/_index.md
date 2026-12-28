@@ -56,10 +56,6 @@ title: Создание экземпляра AsposeAI в Python — кратко
 url: /ru/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание экземпляра AsposeAI в Python – краткое руководство по OCR
 
 Если вам нужно **создать экземпляр AsposeAI** в Python, это руководство проведёт вас через точные шаги. Независимо от того, создаёте ли вы конвейер обработки документов или экспериментируете с OCR, вы увидите, как инициализировать объект с настройками по умолчанию и пользовательским обратным вызовом логирования.
@@ -207,8 +203,3 @@ OCR succeeded, detected text length: 42
 - [Преобразовать изображение в текст: извлечь текст из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Как вести журнал AI с Aspose OCR – пример пользовательского логгера](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

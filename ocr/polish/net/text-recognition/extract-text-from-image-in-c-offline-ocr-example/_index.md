@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Przykład OCR offline
 url: /pl/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Przykład OCR offline
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale utknąłeś przy zależnych od sieci API? Nie jesteś sam. Wielu programistów napotyka problem, gdy usługa OCR próbuje pobrać pakiety językowe w czasie działania, szczególnie w środowiskach o ograniczonym dostępie.
@@ -222,8 +218,3 @@ Właśnie pokazaliśmy, jak **wyodrębnić tekst z obrazu** przy użyciu w pełn
 Śmiało modyfikuj kod, dodawaj kolejne języki lub podłącz wynik do bazy danych. Nie ma ograniczeń, gdy opanujesz podstawy wczytywania obrazu do OCR i rozpoznawania tekstu ze zdjęcia w stylu paszportu.
 
 Masz pytania lub chcesz podzielić się własnymi modyfikacjami? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

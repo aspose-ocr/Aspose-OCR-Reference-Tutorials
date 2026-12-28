@@ -22,10 +22,6 @@ title: 使用 Aspose 在 C# 中对图像进行 OCR – 完整分步指南
 url: /zh/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 在 C# 中对图像进行 OCR – 完整教程
 
 是否曾经需要**对图像进行 OCR**但不确定哪个库能提供即时结果？你并非唯一面临此问题的开发者——他们经常需要处理图像预处理、语言包以及偶尔缺失的资源。  
@@ -205,8 +201,3 @@ A: 完全可以——只需确保已安装 `libgdiplus` 包，因为 `System.Dra
 ---
 
 **准备好将新的 OCR 技能付诸实践了吗？** 收集一些多语言标识，调整 `Language` 属性，便可看到 Aspose 在几秒钟内将图片转换为可搜索的文本。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

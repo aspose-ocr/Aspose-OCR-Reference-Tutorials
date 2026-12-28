@@ -25,10 +25,6 @@ title: Hoe maak je een doorzoekbare PDF van JPG – Stapsgewijze handleiding
 url: /nl/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een doorzoekbare PDF van JPG – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **how to create searchable pdf** van een foto van een document? Je bent niet de enige—ontwikkelaars moeten voortdurend gescande afbeeldingen omzetten in tekst‑doorzoekbare PDF's zonder al te veel moeite. In deze gids laten we je precies dat zien, plus de extra voordelen van het leren **convert jpg to pdf with ocr**, **create pdf from scanned image**, en **generate pdf from ocr** met Aspose.OCR.
@@ -173,8 +169,3 @@ We begonnen met de vraag **how to create searchable pdf** en liepen door een vol
 Voel je vrij om de code aan te passen aan je eigen workflow—vervang de console‑output eventueel door een logbestand, of koppel de methode aan een ASP.NET Core‑endpoint. De mogelijkheden zijn eindeloos zodra je **how to create searchable pdf** programmatically kent.
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt, laat dan een reactie achter en ik help je met het oplossen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

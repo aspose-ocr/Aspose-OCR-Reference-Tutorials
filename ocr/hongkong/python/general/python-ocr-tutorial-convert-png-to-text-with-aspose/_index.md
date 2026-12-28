@@ -51,10 +51,6 @@ title: Python OCR 教學：使用 Aspose 將 PNG 轉換為文字
 url: /zh-hant/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教學：使用 Aspose 將 PNG 轉換為文字
 
 如果您需要一個 **python OCR tutorial**，將 PNG 圖片轉換為可編輯文字，本指南提供完整、即時可執行的解決方案。您將會看到如何安裝 Aspose OCR 函式庫、載入圖片、執行辨識引擎，並列印結果——只需幾個簡潔步驟。
@@ -257,8 +253,3 @@ python python_ocr_tutorial.py
 
 - [將影像轉換為文字：使用 Aspose OCR (Python) 從影像提取文字](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR 教學：從影像中提取表格文字](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

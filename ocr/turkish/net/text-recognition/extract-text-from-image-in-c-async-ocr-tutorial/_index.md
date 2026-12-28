@@ -24,10 +24,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Asenkron OCR Öğreticisi
 url: /tr/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Tam C# Async OCR Rehberi
 
 Görüntüden **metin çıkarmak** istediğinizde hangi API'yi seçeceğinizden emin olmadınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—fatura tarayıcıları, fiş uygulamaları veya hızlı‑göz atma araçları gibi—bir resimden metin çekebilme günlük bir gereksinimdir.  
@@ -222,8 +218,3 @@ You now have a solid, end‑to‑end example that shows how to **extract text fr
 Ready for the next step? Try swapping in a PDF, experiment with different languages, or pipe the OCR output into a search index. The possibilities are virtually endless, and with the async pattern you won’t block your main thread while the heavy lifting happens behind the scenes.
 
 Happy coding, and may your images always be crisp enough for accurate OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

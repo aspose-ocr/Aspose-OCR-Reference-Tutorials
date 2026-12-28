@@ -25,10 +25,6 @@ title: Cara Melakukan OCR di C# – Panduan Ekstraksi Teks Offline
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Panduan Ekstraksi Teks Offline
 
 Pernah bertanya-tanya **bagaimana cara melakukan OCR** dalam aplikasi C# tanpa mengirim data apa pun ke cloud? Anda tidak sendirian. Banyak pengembang membutuhkan cara yang dapat diandalkan untuk *mengekstrak teks dari gambar* sambil menjaga semuanya tetap di‑lokasi—terutama ketika menangani dokumen sensitif.
@@ -178,8 +174,3 @@ Anda kini memiliki jawaban lengkap, end‑to‑end untuk **bagaimana cara melaku
 Ingat, kunci keberhasilan OCR adalah sumber daya yang baik, pra‑pemrosesan yang tepat, dan penanganan kasus tepi seperti dokumen multi‑halaman. Jangan ragu untuk bereksperimen dengan bahasa lain, menyesuaikan pengaturan mesin, atau mengintegrasikan kode ke dalam alur kerja yang lebih besar.
 
 Selamat coding, semoga teks Anda selalu dapat dibaca! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

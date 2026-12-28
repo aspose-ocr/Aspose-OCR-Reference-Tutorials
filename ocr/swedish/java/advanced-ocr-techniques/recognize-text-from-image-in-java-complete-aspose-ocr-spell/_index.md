@@ -56,10 +56,6 @@ title: Känn igen text från bild i Java – Komplett Aspose OCR stavningskontro
 url: /sv/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känn igen text från bild i Java – Komplett Aspose OCR stavningskontrollguide
 
 Har du någonsin behövt **känna igen text från bild** men oroat dig för att resultatet skulle vara fullt av stavfel? Du är inte ensam. I många kvitto‑skannings‑ eller dokument‑digitaliseringsprojekt ser den råa OCR‑texten ut som om den skrivits av en sömnig katt. De goda nyheterna? Med Aspose OCR kan du förvandla den bullriga dumpen till ren, stavningskontrollerad text—direkt i Java.
@@ -274,8 +270,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [känna igen text bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

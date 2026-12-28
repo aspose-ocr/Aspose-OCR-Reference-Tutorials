@@ -29,10 +29,6 @@ title: Aspose OCR Java‑Tutorial – Rauschebilder schnell rechtschreiblich kor
 url: /de/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Rauschen in Bildern schnell korrigieren
 
 Haben Sie sich jemals gefragt, wie man einen unscharfen, fleckigen Scan mit Java in klaren, lesbaren Text verwandelt? Sie sind nicht allein. In diesem **aspose ocr java tutorial** gehen wir die genauen Schritte durch, um Ihre Lizenz zu laden, die Rechtschreibkorrektur zu aktivieren und saubere Zeichenketten aus einem verrauschten Bild zu extrahieren.  
@@ -204,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java überprüft](/ocr/english/java/ocr-basics/set-license/)
 - [Text aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/english/java/ocr-basics/)
 - [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

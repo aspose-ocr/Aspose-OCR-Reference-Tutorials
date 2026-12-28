@@ -25,10 +25,6 @@ title: Szöveg felismerése képről GPU-val az Aspose OCR (Java) használatáva
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-with-gpu-aspose-ocr-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről GPU Aspose OCR-rel (Java)
 
 Szükséged volt már arra, hogy **szöveget ismerj fel képről** gyorsan egy Java backend-en? Az Aspose OCR GPU gyorsításával néhány másodpercet spórolhatsz minden beolvasásnál – már nincs szükség arra, hogy a CPU megnyomja a megabájtoknyi pixelt. Ebben az útmutatóban végigvezetünk a GPU bekapcsolásán, opcionálisan a **GPU memória limit beállításán**, és végül a **kép betöltésén OCR-hez**, hogy csak néhány kódsorral tiszta szöveges karakterláncot kapj.
@@ -148,8 +144,3 @@ A tényleges szöveged a forrásképtől függően eltérhet, de a fenti formát
 | **Lassú teljesítmény az első futtatáskor** | GPU kontextus inicializálási többlet | Melegítsd fel a motort egy apró dummy kép feldolgozásával a valódi feladat előtt |
 
 Ne feledd, a **set gpu memory limit** opcionális, de
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Criar PDF pesquisável a partir de imagens em Java – Guia completo de O
 url: /pt/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de imagens em Java – Guia completo de OCR em lote
 
 Já precisou **criar PDFs pesquisáveis** a partir de um monte de imagens escaneadas? Você não está sozinho — as empresas constantemente transformam arquivos em papel em PDFs pesquisáveis para que seus dados se tornem instantaneamente encontráveis.  
@@ -222,8 +218,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Reconhecer texto PDF – Operações OCR com Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconhecimento OCR de documentos PDF em Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

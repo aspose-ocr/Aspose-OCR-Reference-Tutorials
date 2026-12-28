@@ -45,10 +45,6 @@ title: Buat PDF yang Dapat Dicari dengan OCR – Panduan Lengkap
 url: /id/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dengan OCR – Panduan Lengkap
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari sekumpulan gambar yang dipindai tetapi tidak yakin pengaturan mana yang harus diubah? Anda bukan satu‑satunya—banyak pengembang mengalami hal yang sama ketika hasilnya menjadi berkas besar yang tidak dapat dibaca.  
@@ -211,14 +207,8 @@ Ada pertanyaan, atau menemukan masalah? Tinggalkan komentar di bawah—selamat c
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

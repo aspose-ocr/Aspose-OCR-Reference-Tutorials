@@ -7,10 +7,6 @@ weight: 20
 url: /zh/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 倾斜角计算
 
 ## 介绍
@@ -57,10 +53,3 @@ url: /zh/net/skew-angle-calculation/
 ### [如何在 C# 中使用 Aspose OCR 进行图像去倾斜 – 完整指南](./how-to-deskew-image-in-c-with-aspose-ocr-full-guide/)
 ### [使用 Aspose OCR 对图像去倾斜 – 完整 C# 指南](./how-to-deskew-image-with-aspose-ocr-complete-c-guide/)
 ### [OCR 旋转文档教程 – 自动倾斜与旋转修复（C#）](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

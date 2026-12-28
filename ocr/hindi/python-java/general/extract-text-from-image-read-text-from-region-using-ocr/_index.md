@@ -33,10 +33,6 @@ title: छवि से पाठ निकालें – OCR का उपय
 url: /hi/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें – रीजन‑आधारित OCR के साथ टेक्स्ट पढ़ें
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है लेकिन केवल एक विशेष भाग ही मायने रखता है—जैसे इनवॉइस पर कुल राशि? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में आपको **रीजन से टेक्स्ट पढ़ना** पड़ता है, पूरी तस्वीर को पार्स करने की बजाय। सौभाग्य से, कुछ ही पंक्तियों के Python कोड से आप इमेज को OCR के लिए लोड कर सकते हैं, एक ROI (Region of Interest) निर्धारित कर सकते हैं, और बिल्कुल वही अक्षर निकाल सकते हैं जो आपको चाहिए।
@@ -258,8 +254,3 @@ for name, rect in fields.items():
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – स्टेप‑बाय‑स्टेप गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

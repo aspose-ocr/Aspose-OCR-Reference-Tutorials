@@ -79,10 +79,6 @@ url: /hu/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR pontosság javítása – területek felismerése mód az OCR képfelismerésben
 
 ## Bevezetés
@@ -221,8 +217,6 @@ A **ocr document mode** és a Detect Areas Mode beállításainak elsajátítás
 **Tesztelve a következővel:** Aspose.OCR 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -259,7 +253,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Hogyan nyerjünk ki táblázatot képből az Aspose.OCR for .NET használatával](/ocr/net/text-recognition/recognize-table/)
 - [OCR pontosság javítása helyesírás-ellenőrzéssel képeken](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

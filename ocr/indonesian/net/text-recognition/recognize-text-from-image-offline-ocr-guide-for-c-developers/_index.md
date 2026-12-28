@@ -23,10 +23,6 @@ title: Mengenali teks dari gambar – Panduan OCR Offline untuk Pengembang C#
 url: /id/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar – Tutorial OCR Offline Lengkap
 
 Pernah perlu **mengenali teks dari gambar** tetapi aplikasi Anda tidak dapat mengandalkan koneksi internet? Mungkin Anda sedang membangun alat layanan lapangan yang berjalan di tablet tahan banting, atau di lingkungan aman di mana data tidak boleh pernah meninggalkan perangkat. Dalam situasi seperti itu, mesin OCR offline adalah solusinya.  
@@ -191,8 +187,3 @@ Sekarang Anda tahu cara **mengenali teks dari gambar** dalam lingkungan C# offli
 Siap untuk tantangan berikutnya? Coba ganti bahasa Polandia dengan bahasa Inggris, tambahkan langkah pra‑proses sederhana dengan `System.Drawing`, atau integrasikan output ke PDF yang dapat dicari. Langit adalah batasnya, dan Anda sudah memiliki blok bangunan inti untuk mencapainya.
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Java projekt Maven-nel fordítása és futtatása a parancssorból
 url: /hu/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java projekt Maven fordítása és futtatása parancssorból
 
 Ha **compile java project maven**-t kell végrehajtania, és a kapott osztályt közvetlenül egy terminálból szeretné indítani, ez az útmutató pontosan megmutatja, hogyan. A tutorial végére képes lesz megtisztítani a régi artefaktusokat, lefordítani a forráskódot, és **execute java class command line**-t egyetlen Maven parancslánc használatával.
@@ -204,8 +200,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Use OCR in Java – Complete Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Run OCR on Image with Java – Complete Aspose OCR Guide](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [How to Perform OCR with Aspose OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Python と Aspose OCR を使ったヘッダー文字抽出 – ステッ�
 url: /ja/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダー文字抽出 OCR – 完全な Python Aspose OCR チュートリアル
 
 スキャンした請求書から **ヘッダー文字抽出 OCR** が必要だったが、ページ全体を処理したくなかったことはありませんか？ あなただけではありません。実際のパイプラインでは、ヘッダーに最も重要な情報（請求書番号、日付、ベンダー名など）が含まれていることが多く、素早く抽出することで下流の作業を大幅に削減できます。
@@ -238,8 +234,3 @@ A: The trial allows up to 10 pages per month. For production, purchase a license
 次は、フッターや明細行など他の領域向けに **特定領域のテキスト抽出** を試したり、PDF‑to‑image コンバータと組み合わせて全文書パイプラインを自動化したりしてみてください。可能性は無限です—ただし ROI の座標を正確に保ち、画像は高解像度にしておくことを忘れずに。
 
 レイアウトが難しい場合はコメントで共有してください。ROI の調整を一緒に行いましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

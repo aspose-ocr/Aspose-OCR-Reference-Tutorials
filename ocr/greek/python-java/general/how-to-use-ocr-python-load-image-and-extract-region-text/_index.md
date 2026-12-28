@@ -46,10 +46,6 @@ title: 'Πώς να χρησιμοποιήσετε το OCR Python: Φόρτωσ
 url: /el/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR Python: Φόρτωση Εικόνας και Εξαγωγή Κειμένου Περιοχής
 
 **How to use OCR in Python** είναι πιο απλό απ' ό,τι νομίζετε. Έχετε ποτέ κολλήσει σε μια σαρωμένη απόδειξη και αναρωτηθείτε πώς να εξάγετε μόνο τον αριθμό της απόδειξης χωρίς να αναλύσετε ολόκληρη τη σελίδα; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αρχίζουν να πειραματίζονται με την οπτική αναγνώριση χαρακτήρων. Σε αυτόν τον οδηγό θα περάσουμε από τη φόρτωση μιας εικόνας για OCR, τον ορισμό ενός ορθογωνίου, την αναγνώριση κειμένου σε εκείνη την περιοχή και, τέλος, την εξαγωγή του κειμένου της περιοχής. Στο τέλος θα έχετε ένα έτοιμο‑για‑εκτέλεση script που απομονώνει οποιοδήποτε κομμάτι κειμένου χρειάζεστε.
@@ -226,8 +222,3 @@ A: Μετατρέψτε πρώτα κάθε σελίδα σε εικόνα (χρ
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια σε OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων OCR Εικόνας για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

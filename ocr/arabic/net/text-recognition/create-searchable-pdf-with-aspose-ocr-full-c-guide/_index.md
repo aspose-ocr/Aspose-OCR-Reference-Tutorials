@@ -45,10 +45,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام Aspose OCR –
 url: /ar/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث باستخدام Aspose OCR – دليل كامل C#
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من مستند ممسوح ضوئيًا لكنك واجهت علامة مائية؟ في هذا الدرس سنوضح لك كيفية **إنشاء PDF قابل للبحث** باستخدام Aspose OCR في C# و**إزالة علامة التقييم** في سير عمل واحد ومنظم.  
@@ -210,8 +206,3 @@ Searchable PDF generated without evaluation watermark.
 - [كيفية التعرف الضوئي على النص في PDF باستخدام Aspose.OCR في .NET](/ocr/english/net/text-recognition/recognize-pdf/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [التعرف الضوئي على النص في مستندات PDF باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

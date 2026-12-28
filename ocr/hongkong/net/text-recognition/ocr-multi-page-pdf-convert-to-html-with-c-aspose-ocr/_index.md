@@ -23,10 +23,6 @@ title: OCR 多頁 PDF – 使用 C# Aspose OCR 轉換為 HTML
 url: /zh-hant/net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr 多頁 pdf – 使用 C# Aspose OCR 轉換為 HTML
 
 是否曾需要 **ocr 多頁 pdf** 檔案，但不確定如何保留原始版面？您並不孤單——許多開發者在嘗試從 PDF 提取文字，同時保留欄位、表格和圖片時，常會碰到這個問題。  
@@ -231,8 +227,3 @@ public class OcrController : ControllerBase
 現在您已擁有一套完整、可投入生產環境的解決方案，能使用 Aspose OCR 於 C# 進行 **ocr 多頁 pdf**、**convert pdf to html** 與 **extract text from pdf**。此方法支援受密碼保護的文件、大批量處理，甚至能順利整合至 Web API，為任何文件處理流程提供彈性基礎。  
 
 接下來可以嘗試加入後處理步驟，移除不必要的 CSS，或將 HTML 輸入搜尋引擎索引器。您也可以進一步實驗
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

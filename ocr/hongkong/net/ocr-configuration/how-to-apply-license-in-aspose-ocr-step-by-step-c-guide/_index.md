@@ -52,10 +52,6 @@ title: 如何在 C# 中設定 Aspose 授權 – 完整指南
 url: /zh-hant/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中設定 Aspose 授權 – 完整指南
 
 如果您需要 **set Aspose license C#** 為 OCR 函式庫並避免預設的試用限制，您來對地方了。本教學將逐步說明從將 `.lic` 檔案讀取為原始位元組、將這些位元組放入 `MemoryStream`，最後呼叫 `License.SetLicense` 的完整流程。完成後，您將擁有可在主控台應用程式、Web 服務、Azure Functions 或任何 .NET 6+ 專案中使用的可重用程式碼片段。
@@ -189,8 +185,6 @@ public static byte[] ReadEmbeddedLicense(string resourceName)
 **測試環境：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose  
 
-
-
 ## 常見問題
 
 **問：我可以在 ASP.NET Core 網頁應用程式中設定授權嗎？**  
@@ -273,11 +267,3 @@ class LicenseDemo
 - [如何檢查 C 中的 OCR 語言支援 – 完整指南](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [如何為 Aspose OCR 啟用 GPU – 步驟指南](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose OCR 從影像擷取文字 – 完整 C 指南](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

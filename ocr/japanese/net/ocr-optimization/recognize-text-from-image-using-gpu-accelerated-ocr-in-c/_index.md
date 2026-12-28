@@ -21,10 +21,6 @@ title: C#でGPUアクセラレートされたOCRを使用して画像からテ�
 url: /ja/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU 加速 OCR を使用した C# での画像からのテキスト認識
 
 画像からテキストを **認識** したいのに、CPU が高解像度スキャンでボトルネックになっていませんか？ あなただけではありません。実務のプロジェクトでは、請求書のデジタル化や古い新聞のアーカイブ化など、単一の TIFF ファイルがパイプラインを数分間停止させることがあります。良いニュースは、Aspose.OCR がスイッチ一つで重い処理を GPU に任せられ、遅い操作をほぼ瞬時に変換できることです。
@@ -219,8 +215,3 @@ Total Amount: $1,235.00
 コーディングを楽しんで、OCR が閃光のように速く動作しますように！
 
 ![画像からテキストを認識する例](https://example.com/ocr-demo.png "GPU 加速 OCR を使用した画像からテキストを認識")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe een afbeelding rechtzetten — Stapsgewijze OCR‑voorverwerkingsgids
 url: /nl/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten — Complete OCR‑pre‑processing‑tutorial
 
 Heb je je ooit afgevraagd **hoe je een afbeelding moet rechtzetten** voordat je deze aan een OCR‑engine geeft? Misschien heb je een stapel bonnetjes gescand en lijken de pagina’s een beetje te leunen, of is de scan bezaaid met willekeurige stippen. Dat is een veelvoorkomend probleem—hellende, ruisende afbeeldingen laten teksterkenning haperen.  
@@ -166,8 +162,3 @@ Voel je vrij om te experimenteren: probeer verschillende denoise‑strategieën,
 - **Geavanceerde filters** – zoals `setContrastStretch` of `setBinarization` voor scans met weinig contrast.  
 
 Heb je meer vragen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

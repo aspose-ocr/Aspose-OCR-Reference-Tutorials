@@ -23,10 +23,6 @@ title: Cómo enderezar una imagen para OCR – Guía de preprocesamiento en Java
 url: /es/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo corregir la inclinación de una imagen para OCR – Guía de pre‑procesamiento en Java
 
 ¿Alguna vez te has preguntado **cómo corregir la inclinación de una imagen** que sale de un escáner en un ángulo extraño? No eres el único: muchos desarrolladores se topan con ese problema cuando intentan extraer texto de documentos con muchas imágenes. ¿La buena noticia? Con unas pocas líneas de Java y Aspose OCR puedes enderezar, eliminar ruido y obtener texto limpio sin sudar.
@@ -178,8 +174,3 @@ Prueba esas ideas, experimenta con diferentes intensidades de filtro y pronto te
 ---
 
 *¡Feliz codificación! Si te encuentras con algún obstáculo, deja un comentario abajo — te ayudaré a afinar los parámetros de corrección de inclinación y eliminación de ruido.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

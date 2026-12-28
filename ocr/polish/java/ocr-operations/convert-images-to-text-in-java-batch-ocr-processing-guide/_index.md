@@ -55,10 +55,6 @@ title: Jak wyodrębnić tekst z png w Javie – przewodnik batch OCR
 url: /pl/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z pliku png w Javie – przewodnik po przetwarzaniu wsadowym OCR
 
 Jeśli kiedykolwiek musiałeś **wyodrębnić tekst z png** i nie wiedziałeś, jak skalować operację poza kilka obrazów, jesteś we właściwym miejscu. Wielu programistów zaczyna od jednorazowego wywołania OCR dla jednego obrazu i szybko napotyka bariery wydajności, gdy katalog rośnie do dziesiątek lub setek plików. Dzięki Aspose OCR for Java możesz uruchomić solidny potok wsadowego OCR, który przegląda katalog, filtruje tylko interesujące Cię typy obrazów, wykonuje rozpoznawanie równolegle i zwraca wyniki w takiej samej kolejności jak pliki źródłowe. Po przeczytaniu tego przewodnika będziesz mieć gotowy fragment kodu Java, który obsługuje **przetwarzanie wsadowe OCR** niezawodnie i wydajnie.
@@ -277,11 +273,6 @@ A: Tak. Przy tworzeniu `ParallelRecognizer` przekaż żądaną maksymalną liczb
 **Tested with:** Aspose OCR for Java 24.10  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -438,11 +429,3 @@ public class BatchParallelExample {
 - [Konwertuj obrazy na tekst w Javie – przewodnik po przetwarzaniu wsadowym OCR](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Odczytaj tekst z obrazu w Javie – kompletny przewodnik Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Wyodrębnij tekst z obrazów przy użyciu Aspose.OCR – dozwolone znaki](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

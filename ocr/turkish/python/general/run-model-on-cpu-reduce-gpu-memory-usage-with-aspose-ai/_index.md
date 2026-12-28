@@ -43,10 +43,6 @@ title: Modeli CPU’da Çalıştır – Aspose AI ile GPU Bellek Kullanımını 
 url: /tr/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modeli CPU'da Çalıştır – Aspose AI ile GPU Bellek Kullanımını Azaltma
 
 Sunucunuzda GPU yokken **modeli CPU'da çalıştırmanın** nasıl olduğunu hiç merak ettiniz mi? Ya da mütevazı bir GPU'da bellek yetersizliği hatalarıyla mücadele ediyor ve **GPU bellek kullanımını** çok fazla hız kaybı yaşamadan azaltmanız mı gerekiyor? Bu rehberde tam olarak bunu adım adım göstereceğiz: bir post‑işlemci eklemek, Aspose AI'yi CPU'da başlatmak ve bellek ayak izini küçültmek için GPU katman sayısını ince ayar yapmak.
@@ -204,8 +200,3 @@ Bu rehberde gösterilen tekniklere dayanan, yakından ilgili konuları kapsayan 
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

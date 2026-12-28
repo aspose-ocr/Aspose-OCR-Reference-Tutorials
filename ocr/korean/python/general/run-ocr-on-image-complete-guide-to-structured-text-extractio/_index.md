@@ -23,10 +23,6 @@ title: 이미지에서 OCR 실행 – 구조화된 텍스트 추출 완전 가�
 url: /ko/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 실행 – 구조화된 텍스트 추출 완전 가이드
 
 이미지 파일에 **OCR을 실행**하고 각 단어의 정확한 위치를 유지하는 방법을 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 영수증 스캔, 양식 디지털화, UI 테스트 등 많은 프로젝트에서 원시 텍스트뿐만 아니라 각 줄이 이미지 상에서 어디에 위치하는지를 알려주는 바운딩 박스가 필요합니다.  
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 다음 단계는 무엇일까요? `aocr` 엔진을 Tesseract, EasyOCR 등 다른 라이브러리로 교체해 구조화된 출력이 어떻게 다른지 실험해 보세요. 도메인에 맞는 맞춤형 정규식 필터나 맞춤법 검사와 같은 후처리 전략을 추가해 정확도를 더욱 높일 수 있습니다. 또한 더 큰 파이프라인을 구축한다면 `(text, bounds)` 쌍을 데이터베이스에 저장해 추후 분석에 활용해 보세요.
 
 코딩을 즐기시고, 여러분의 OCR 프로젝트가 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C# OCRチュートリアル – PNG画像からウルドゥー語テキ�
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr チュートリアル – PNG画像からウルドゥー語テキストを抽出する
 
 実際にPNGファイルからウルドゥー語テキストを抽出する **c# ocr tutorial** が必要だったことはありませんか？ あなたは一人ではありません。多くのプロジェクト—請求書処理、文書アーカイブ、あるいは簡易翻訳ツール—で、テキスト画像データを認識しなければならず、言語が重要になる瞬間に直面します。  
@@ -223,8 +219,3 @@ class Program
 次のステップとして、**recognize text image** をマルチページ PDF（各ページを PNG に変換）に適用したり、翻訳 API と統合して抽出したウルドゥー語を自動で英語に変換したりしてみてください。このコアワークフローをマスターすれば、可能性は無限に広がります。
 
 Happy coding, and may your OCR results be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

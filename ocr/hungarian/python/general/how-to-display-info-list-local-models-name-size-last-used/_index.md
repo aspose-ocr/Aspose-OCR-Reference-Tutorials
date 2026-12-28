@@ -26,10 +26,6 @@ title: Hogyan jelenítsük meg az információt – Helyi modellek listája, né
 url: /hu/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan jelenítsünk meg információkat – Helyi modellek listázása, név, méret, legutóbbi használat
 
 Gondolkodtál már azon, **hogyan jeleníts meg információkat** az AsposeAI telepítésedből anélkül, hogy a naplókat vagy a felhasználói felületet átböngésznéd? Nem vagy egyedül. Sok adat‑tudományi folyamatban az első dolog, amire szükség van, egy gyors pillantás arra, hogy mely modellek vannak a gépeden, mik a nevük, mekkoraak, és mikor használtad őket utoljára.
@@ -182,8 +178,3 @@ Innen tovább:
 Ne feledd, a modellkészlet átláthatósága időt takarít meg, csökkenti a tárolási fölösleget, és biztosítja, hogy az AI szolgáltatásaid zökkenőmentesen működjenek. Próbáld ki a szkriptet, igazítsd a formázást ízlésed szerint, és tedd a mindennapi eszköztárad részévé.
 
 Boldog kódolást, és legyenek mindig friss modelljeid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 离线识别中文文本 – 完整的 C# OCR 教程
 url: /zh/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 离线识别中文文本 – 完整 C# OCR 教程
 
 是否曾需要从扫描的 PNG 中 **识别中文文本**，但你的应用运行的机器没有网络？你并不孤单。在许多企业场景——比如 air‑gapped 服务器或现场设备——依赖云服务根本不可行。  
@@ -199,8 +195,3 @@ class OfflineExample
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

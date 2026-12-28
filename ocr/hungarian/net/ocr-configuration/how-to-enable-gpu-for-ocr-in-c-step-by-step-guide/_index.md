@@ -24,10 +24,6 @@ title: Hogyan engedélyezzük a GPU-t az OCR-hez C#-ban – Lépésről lépésr
 url: /hu/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az OCR-hez C#-ban – Teljes útmutató
 
 Gondoltad már valaha, **hogyan engedélyezzük a GPU-t** az Aspose OCR használatakor? Lehet, hogy teljesítménykorlátba ütköztél, amikor több száz nyugtát dolgoztál fel, és a CPU egyszerűen nem bírja. A jó hír, hogy a GPU gyorsítás bekapcsolása gyerekjáték, és miután be van, látni fogod, hogy az OCR motor száguld a képeken.
@@ -201,8 +197,3 @@ Boldog kódolást, és élvezd a GPU gyorsítás által nyújtott extra teljesí
 ---
 
 ![hogyan engedélyezzük a GPU-t illusztráció](gpu-ocr-diagram.png "hogyan engedélyezzük a GPU-t illusztráció")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: PythonでAspose OCRとAIポストプロセッサを使用して画像のO
 url: /ja/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose OCRとAIポストプロセッサを使用して画像のOCRを実行する方法
 
 Pythonで画像ファイルの**perform OCR on image**（画像のOCRを実行）する必要がある場合、このチュートリアルでは、完全で即座に実行できるソリューションを示します。**load image for OCR**（OCR用に画像をロード）する方法、Aspose OCRエンジンの実行方法、そしてオプションのAI駆動ポストプロセッシングを使用して**recognize text from receipt**（レシートからテキストを認識）する方法を学びます。
@@ -224,8 +220,3 @@ python ocr_receipt.py
 - [画像をテキストに変換: Aspose OCR（Python）を使用して画像からテキストを抽出](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [C# で OCR を実行する方法 – Aspose OCR を使用して画像からテキストを抽出](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

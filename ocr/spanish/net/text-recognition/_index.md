@@ -7,10 +7,6 @@ weight: 21
 url: /es/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconocimiento de texto
 
 ## Introducción
@@ -38,7 +34,6 @@ La eficiencia es clave en las aplicaciones .NET y Aspose.OCR está aquí para ay
 Libere el potencial del OCR en .NET con Aspose.OCR. Extraiga texto de archivos PDF sin esfuerzo e intégrelo perfectamente en sus aplicaciones. Este tutorial proporciona una guía completa para reconocer texto en archivos PDF, garantizando una experiencia de integración perfecta y eficiente.
 
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
-
 
 ### [Cómo hacer OCR de PDF con Aspose: Convertir, Exportar y Buscar](./how-to-ocr-pdf-with-aspose-convert-export-search/)
 Aprenda a convertir, exportar y buscar texto en PDFs usando Aspose OCR en .NET.
@@ -395,12 +390,6 @@ Aprenda a extraer texto de archivos PDF usando Aspose.OCR en C# con una guía pa
 Aprenda a extraer texto de imágenes en C# usando Aspose OCR con una guía paso a paso para mejorar sus aplicaciones.
 ### [Cómo usar Aspose OCR en C# – Reconocer texto coreano de imágenes](./how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/)
 Aprenda a reconocer texto en coreano desde imágenes usando Aspose OCR con C# en pocos pasos.
-
-
-
-
-
-
 
 ### [Tutorial c# OCR: Extraer texto de una imagen con Aspose OCR](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
 Aprenda a extraer texto de imágenes usando Aspose OCR en C# con este tutorial paso a paso.
@@ -866,11 +855,3 @@ Aprenda a reconocer texto de imágenes en C# con Aspose OCR siguiendo esta guía
 Aprende cómo realizar OCR en C# usando Aspose.OCR para extraer texto de archivos de imagen. Esta guía te muestra cómo convertir una imagen a texto y reconocer texto de JPEG.
 ### [Cómo realizar OCR en una imagen en C# usando Aspose.OCR](./how-to-perform-ocr-on-image-in-c-using-aspose-ocr/)
 Aprende cómo realizar OCR en imágenes en C# con Aspose.OCR, incluyendo la instalación de System.Drawing.Common y la extracción de texto de archivos JPG.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

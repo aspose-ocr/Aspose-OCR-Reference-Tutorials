@@ -25,10 +25,6 @@ title: Tekst extraheren uit afbeelding in C# – Complete OCR-gids
 url: /nl/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren in C# – Complete OCR-gids
 
 Heb je ooit **tekst uit afbeelding** moeten extraheren, maar zagen de resultaten eruit als wartaal? Je bent niet de enige. In veel real‑world apps—denk aan kassabon‑scanning, notitie‑digitalisering of migratie van legacy‑documenten—het verkrijgen van schone tekst uit een foto is de eerste, en vaak moeilijkste, hindernis.
@@ -236,8 +232,3 @@ Als je benieuwd bent hoe je de geëxtraheerde strings kunt omzetten naar doorzoe
 ## Conclusie
 
 We hebben zojuist een pragmatische manier getoond om **tekst uit afbeelding** te extraheren in C# met Aspose OCR, terwijl we ook laten zien hoe je **afbeelding laden voor OCR**, **OCR‑nauwkeurigheid kunt verbeteren**, en **OCR‑fouten kunt corrigeren** met een ingebouwde spell‑checker en een kleine regex‑opruiming. Het volledige voorbeeld werkt direct out‑of‑the‑box, vereist slechts één NuGet‑pakket, en kan worden uitgebreid om vrijwel elk document‑digitaliseringsscenario te ondersteunen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

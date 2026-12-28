@@ -68,10 +68,6 @@ url: /sv/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför bild‑till‑text‑konvertering från ström med Aspose OCR
 
 I den här handledningen lär du dig hur du omvandlar en rå bildström till sökbar, redigerbar text med **Aspose.OCR for .NET**. Oavsett om du bygger en dokument‑bearbetningspipeline, automatiserar datainmatning eller bara experimenterar med OCR, så guidar stegen nedan dig från en PNG‑ström till en ren sträng med bara några få rader C#‑kod.
@@ -188,14 +184,8 @@ Du har nu bemästrat **image to text conversion** från en ström med Aspose OCR
 **Testat med:** Aspose.OCR 24.12 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

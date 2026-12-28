@@ -23,10 +23,6 @@ title: Mengenali teks gambar dengan Java OCR – Contoh yang Dipercepat GPU
 url: /id/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks gambar dengan Java OCR – Contoh Dipercepat GPU
 
 Pernah perlu **mengenali teks gambar** dari PNG yang sangat besar tetapi menemukan versi CPU berjalan sangat lambat? Anda bukan satu‑satunya. Dalam banyak alur kerja dunia nyata—misalnya pemindaian faktur atau pengarsipan dokumen bersejarah—ukuran gambar dapat membengkak, dan mesin OCR default tidak dapat mengimbanginya.  
@@ -231,8 +227,3 @@ Anda kini memiliki **contoh java ocr** yang singkat dan menyeluruh yang **recogn
 Siap untuk langkah selanjutnya? Cobalah memasukkan folder berisi kwitansi yang dipindai ke dalam pipeline yang sama, atau bereksperimen dengan API `TextRegion` Aspose untuk mempertahankan tata letak asli. Dan jika Anda mengalami kendala, forum Aspose dan Javadoc adalah sumber daya yang sangat baik—ingat saja dasar‑dasar yang telah kami bahas di sini.
 
 Selamat coding, semoga OCR Anda secepat kilat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

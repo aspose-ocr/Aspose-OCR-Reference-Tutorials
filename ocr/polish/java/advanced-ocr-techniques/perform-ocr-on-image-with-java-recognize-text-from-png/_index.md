@@ -25,10 +25,6 @@ title: Wykonaj OCR na obrazie w Javie – Rozpoznaj tekst z PNG
 url: /pl/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie w Javie – Rozpoznaj tekst z PNG
 
 Czy kiedykolwiek potrzebowałeś **perform OCR on image** plików, ale otrzymywałeś zniekształcone wyniki? Nie jesteś sam — zaszumione skany, niskokontrastowe PNG‑y i dziwne czcionki mogą zamienić czysty dokument w chaos znaków.  
@@ -212,8 +208,3 @@ Zrzut ekranu ilustruje zaszumiony PNG po lewej i czysty, skorygowany wynik po pr
 ## Zakończenie
 
 Właśnie przeszliśmy przez kompletną, kompleksową rozwiązanie, jak **perform OCR on image** pliki przy użyciu Aspose OCR dla Javy. Włączając wbudowaną flagę korekty pisowni, możesz **improve
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

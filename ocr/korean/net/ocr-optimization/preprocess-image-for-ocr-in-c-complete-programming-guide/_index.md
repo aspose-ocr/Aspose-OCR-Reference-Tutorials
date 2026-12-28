@@ -71,10 +71,6 @@ title: C#에서 OCR을 위한 이미지 전처리 – 완전 프로그래밍 가
 url: /ko/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR을 위한 이미지 전처리 – 완전 프로그래밍 가이드
 
 원본 사진이 저대비이거나 노이즈가 많을 때 **OCR을 위한 이미지 전처리** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 스캔한 청구서, 흐릿한 영수증, 오래된 문서 등에서 원본 이미지가 신뢰할 수 있는 텍스트 추출에 충분하지 않은 경우가 많습니다.
@@ -338,8 +334,3 @@ A: `OcrImage.FromFile`은 PNG, JPEG, BMP, TIFF 등 대부분의 일반 포맷을
 - [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Aspose.OCR for .NET을 사용하여 이미지에서 텍스트 추출하기](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak používat Aspose OCR s GPU – průvodce krok za krokem
 url: /cs/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose OCR s GPU – Kompletní programovací průvodce
 
 Už jste někdy potřebovali během okamžiku zpracovat hromadu naskenovaných faktur, ale CPU se dusilo? To je klasický problém, když se snažíte **how to use aspose** pro OCR ve velkém měřítku. V tomto tutoriálu vás provedeme reálným příkladem, který ukazuje **how to use aspose** rozpoznávat text z jpg souborů, extrahovat text z obrázku a vytěžit z vašeho GPU maximum.
@@ -205,8 +201,3 @@ Všechny tyto rozšíření staví na stejné základně, kterou jste právě vy
 ---
 
 *Šťastné kódování! Pokud narazíte na potíže, zanechte komentář níže nebo napište na Aspose komunitní fórum. GPU je připravené — pojďme udělat OCR bleskově rychlé.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

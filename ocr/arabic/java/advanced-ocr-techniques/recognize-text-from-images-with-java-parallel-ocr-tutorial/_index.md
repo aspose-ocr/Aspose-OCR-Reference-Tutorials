@@ -47,10 +47,6 @@ title: كيفية استخراج النص من PNG في Java باستخدام pa
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص من PNG في Java باستخدام OCR المتوازي
 
 إذا كنت بحاجة إلى **استخراج النص من PNG** بسرعة وبشكل موثوق، فقد وجدت المكان المناسب. سواءً كنت تقوم برقمنة الفواتير، أو تحويل لقطات الشاشة إلى سجلات قابلة للبحث، أو بناء أرشيف واسع النطاق، فإن تحويل الصور إلى نص خطوة حاسمة. في هذا الدرس ستحصل على مثال Java كامل وجاهز للتنفيذ يستخدم محرك OCR المتوازي المدمج من Aspose **استخراج النص من PNG** على نطاق واسع.
@@ -297,11 +293,3 @@ public class ParallelOcrExample {
 - [مثال Aspose Ocr Java تحويل الصورة إلى نص بسرعة](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [تحويل الصور إلى نص في Java دليل معالجة OCR دفعي](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [مثال Aspose Ocr Java استخراج النص من الصورة باستخدام GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

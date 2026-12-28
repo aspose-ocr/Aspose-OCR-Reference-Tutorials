@@ -63,10 +63,6 @@ title: Aktifkan OCR GPU di C# – Panduan Lengkap untuk Ekstraksi Teks Lebih Cep
 url: /id/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan GPU OCR di C# – Panduan Lengkap untuk Ekstraksi Teks Lebih Cepat
 
 Pernah bertanya-tanya bagaimana **mengaktifkan GPU OCR** dalam proyek C# tanpa harus berurusan dengan kode CUDA tingkat rendah? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—misalnya pemindai faktur atau digitalisasi arsip berskala besar—OCR hanya CPU tidak dapat mengimbangi kecepatan. Untungnya, Aspose.OCR memberikan cara bersih dan terkelola untuk menyalakan percepatan GPU, dan Anda dapat **mengenali teks dari gambar C#** dengan hanya beberapa baris kode.
@@ -306,17 +302,10 @@ Silakan bereksperimen, coba hal baru, dan kembali ke panduan ini bila diperlukan
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

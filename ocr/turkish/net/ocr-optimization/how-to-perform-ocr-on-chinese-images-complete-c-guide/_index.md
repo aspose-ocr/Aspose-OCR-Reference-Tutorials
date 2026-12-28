@@ -23,10 +23,6 @@ title: Çin Görüntülerinde OCR Nasıl Yapılır – Tam C# Rehberi
 url: /tr/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çince Görüntülerde OCR Nasıl Yapılır – Tam C# Rehberi  
 
 Hiç **OCR nasıl yapılır** sorusunu bir resimdeki Çince karakterler için merak ettiniz mi? Tek başınıza değilsiniz. Birçok uygulamada—makbuz tarama, ders kitabı dijitalleştirme veya çok dilli bir arama motoru oluşturma—bir görüntüden temiz metin elde etmek, özelliğin başarısı ya da başarısızlığı anlamına gelir.  
@@ -260,8 +256,3 @@ Programı çalıştırın, `out.txt` ya da `out.epub` dosyasını açın; temiz,
 ## Sonuç  
 
 Başlangıçtan sona **Çince görüntülerde OCR nasıl yapılır** konusunu ele aldık; **Çince metin çıkarma**, **sonucu ePub’a dönüştürme** ve bir dizi pratik ipucu uyguladık.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Μετατροπή TIFF σε Κείμενο σε C# – Εξαγωγή Κ
 url: /el/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή TIFF σε Κείμενο σε C# – Εξαγωγή Κειμένου από Σαρωμένη Εικόνα
 
 Χρειάζεστε **convert TIFF to text in C#**; Δεν είστε ο μόνος που παλεύει με πολυ‑σελίδες σαρωμένες εικόνες που αρνούνται να γίνουν αναζητήσιμες συμβολοσειρές.  
@@ -233,8 +229,3 @@ namespace TiffToTextDemo
 ```
 
 Αποθηκεύστε το ως `Program.cs`, τρέξτε `dotnet run`, και παρακολουθήστε το κείμενο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

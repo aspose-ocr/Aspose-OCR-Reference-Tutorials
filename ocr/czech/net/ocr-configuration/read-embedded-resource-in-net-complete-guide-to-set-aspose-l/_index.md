@@ -25,10 +25,6 @@ title: Čtení vloženého zdroje v .NET – Kompletní průvodce nastavením li
 url: /cs/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení vloženého zdroje – Kompletní průvodce nastavením licence Aspose
 
 Už jste někdy potřebovali **číst vložený zdroj** za běhu a přemýšleli, jak získat licenci pro knihovnu Aspose OCR bez pevně zakódovaných cest? Nejste v tom sami. V mnoha podnikových aplikacích je soubor licence umístěn uvnitř sestavení, takže nemusíte distribuovat další soubory ani se obávat chybějících oprávnění. Tento tutoriál vám přesně ukáže, jak načíst vložený zdroj a nastavit licenci Aspose pomocí metody .NET `GetManifestResourceStream`.
@@ -231,8 +227,3 @@ Klidně experimentujte — možná vložíte více licencí pro různé moduly, 
 ---
 
 *Šťastné programování! Pokud narazíte na potíže, zanechte komentář níže nebo navštivte fóra Aspose pro další příklady.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

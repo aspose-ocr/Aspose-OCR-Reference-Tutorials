@@ -22,10 +22,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Görsellerden Metin Çıkarma İçin
 url: /tr/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR Nasıl Yapılır – Görsellerden Metin Çıkarma İçin Tam Kılavuz
 
 Bir düzine taranmış sayfayı her dosya için ayrı bir çağrı yazmadan **toplu OCR** yapmanın nasıl olduğunu hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede—fatura otomasyonu, arşiv dijitalleştirme veya sadece ekran görüntülerinden veri çekme—geliştiriciler, **görsellerden metin çıkarma** için güvenilir bir yönteme ihtiyaç duyar.
@@ -242,8 +238,3 @@ Bu senaryoların hepsi, az önce ele aldığımız aynı temel deseni yeniden ku
 Aspose.OCR kullanarak C#'ta **toplu OCR** nasıl yapılır sorusunun gizemini çözdük. Öğreticide **görsellerden metin çıkarma**, özellikle **PNG dosyalarından metin tanıma** ve **toplu OCR işleme**yi hız ve güvenilirlik için nasıl ayarlayacağınızı gösterdik. Tam kod, her ayarın açıklamaları ve birkaç pratik ipucu ile, bunu kendi projelerinize entegre etmeye hazırsınız—makbuzları dijitalleştiriyor, eski kılavuzları arşivliyor ya da aranabilir bir görsel deposu oluşturuyorsanız.
 
 Bir deneyin, paralelliği ayarlayın, dili değiştirin ve metin çıkarma hattınızın canlandığını izleyin. Sorunlarla karşılaşırsanız veya daha fazla optimizasyon fikriniz olursa, aşağıya yorum bırakmaktan çekinmeyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

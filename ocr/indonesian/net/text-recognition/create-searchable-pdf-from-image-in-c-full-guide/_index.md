@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicarikan dari Gambar di C# – Panduan Lengkap
 url: /id/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar di C# – Panduan Lengkap
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari beberapa gambar yang dipindai? Anda tidak sendirian—tim hukum, akuntan, dan pengembang semua menghadapi masalah ini ketika mereka mencoba mengubah kontrak kertas menjadi sesuatu yang dapat Anda Ctrl‑F.  
@@ -227,8 +223,3 @@ Kami telah membahas semua yang Anda perlukan untuk **membuat PDF yang dapat dica
 Cobalah dengan kontrak, faktur, atau dokumen yang dipindai milik Anda. Setelah Anda menguasai alur ini, Anda akan menemukan mudah untuk **mengonversi batch dokumen yang dipindai**, **mengekstrak teks dari pemindaian**, dan **melakukan OCR pada gambar** untuk tugas pemrosesan data selanjutnya.
 
 Jika Anda mengalami masalah atau memiliki ide untuk otomatisasi lebih lanjut, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah tumpukan kertas menjadi aset digital yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

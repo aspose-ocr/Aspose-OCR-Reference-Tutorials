@@ -34,10 +34,6 @@ title: Cara membuat logger konsol dan memeriksa ejaan teks OCR di C#
 url: /id/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat logger konsol dan melakukan spell‑check pada teks OCR di C#
 
 Jika Anda perlu **membuat logger konsol** untuk output diagnostik saat memproses dokumen yang dipindai, panduan ini menunjukkan solusi lengkap. Pada akhir tutorial Anda akan dapat **memperbaiki teks OCR** dengan post‑processor spell‑check bawaan menggunakan Aspose AI SDK.
@@ -186,8 +182,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Membuat PDF yang Dapat Dicari dengan Pemrosesan Batch Aspose OCR – Panduan C#](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

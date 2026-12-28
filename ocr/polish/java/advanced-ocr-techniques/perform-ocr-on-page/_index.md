@@ -38,12 +38,6 @@ url: /pl/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Specyficzna Strona Java – Samouczek Java Optical Character Recognition
 
 Jeśli potrzebujesz **wyodrębnić tekst z obrazu w Javie**, zwłaszcza gdy interesuje Cię tylko jedna strona, ten samouczek pokaże Ci dokładnie, jak zrobić to za pomocą Aspose.OCR. Przejdziemy przez konfigurację środowiska, importowanie odpowiednich pakietów oraz napisanie kodu w Javie, który wykonuje **ocr specific page java** natychmiast. Po zakończeniu zrozumiesz, dlaczego ukierunkowanie na pojedynczą stronę może **poprawić wydajność OCR**, i będziesz mieć gotowy fragment kodu do każdego projektu wymagającego precyzyjnego wyodrębniania tekstu.
@@ -170,10 +164,3 @@ Teraz opanowałeś **sposób wykonywania OCR specific page java przy użyciu Asp
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

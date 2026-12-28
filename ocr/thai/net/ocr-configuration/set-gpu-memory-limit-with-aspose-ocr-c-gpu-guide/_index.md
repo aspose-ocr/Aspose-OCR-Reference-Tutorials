@@ -24,10 +24,6 @@ title: ตั้งค่าขีดจำกัดหน่วยความ�
 url: /th/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าขีดจำกัดหน่วยความจำ GPU ด้วย Aspose OCR – คำแนะนำเต็ม C#
 
 เคยต้องการ **ตั้งค่าขีดจำกัดหน่วยความจำ GPU** สำหรับงาน OCR แล้วไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจอปัญหาเมื่อ GPU ของพวกเขาเต็มหน่วยความจำขณะประมวลผลใบเสร็จหรือใบแจ้งหนี้ความละเอียดสูง ข่าวดีคือการสนับสนุน GPU ของ Aspose OCR ช่วยให้คุณจำกัดการใช้หน่วยความจำได้ด้วยไม่กี่บรรทัดของโค้ด เพื่อให้แอปของคุณทำงานเสถียรและยังคงได้รับประโยชน์จากความเร็วของการเร่งด้วยฮาร์ดแวร์
@@ -216,8 +212,3 @@ class GpuDemo
 ขอให้สนุกกับการเขียนโค้ด และขอให้ GPU ของคุณเย็นสบาย!
 
 ![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

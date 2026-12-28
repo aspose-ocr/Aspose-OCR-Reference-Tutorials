@@ -27,10 +27,6 @@ title: การพิมพ์สวย JSON ด้วย Python – คู่�
 url: /th/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การพิมพ์ JSON Python อย่างสวยงาม – คู่มือเต็มสำหรับการจัดรูปแบบและการแปลง
 
 เคยต้องการ **pretty print JSON Python** แล้วสงสัยว่าทำไมผลลัพธ์มักออกมาเป็นบรรทัดเดียวที่อ่านไม่ออกหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการสตริง JSON ดิบมักเป็นกองรกที่ทำให้การดีบักเหมือนการหาสิ่งที่หายไปในกองหญ้า  
@@ -302,8 +298,3 @@ python pretty_json_demo.py
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

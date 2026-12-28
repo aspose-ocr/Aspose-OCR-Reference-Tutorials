@@ -50,10 +50,6 @@ title: ملف PDF محمي بتقنية OCR في C# – دليل كامل لاس
 url: /ar/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF محمي بـ OCR في C# – دليل كامل لاستخراج النص
 
 هل احتجت يوماً إلى **OCR protected pdf** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون عقبة عندما يكون ملف PDF مقفلًا بكلمة مرور ولا يزالوا بحاجة إلى النص الموجود داخله.  
@@ -284,8 +280,3 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Jak wykonać OCR wsadowo w Pythonie – Kompletny przewodnik po wyodrębn
 url: /pl/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać wsadowe OCR w Pythonie – Kompletny przewodnik po wyodrębnianiu tekstu z obrazów
 
 Jeśli zastanawiasz się **jak wykonać wsadowe OCR w Pythonie**, jesteś we właściwym miejscu. Ten samouczek pokazuje szybki sposób na **wyodrębnianie tekstu z obrazów** oraz **konwertowanie zeskanowanych stron na tekst** przy użyciu jednej instancji silnika OCR. Koniec z kopiowaniem i wklejaniem pliku po pliku — niech kod wykona ciężką pracę.
@@ -202,8 +198,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

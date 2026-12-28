@@ -25,10 +25,6 @@ title: C#'ta GPU ile Görüntü Üzerinde OCR Çalıştırma – Tam Programlama
 url: /tr/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU ile Görüntü Üzerinde OCR Çalıştırma C# – Tam Programlama Rehberi
 
 Hiç **run OCR on image** dosyalarını çalıştırmanız gerekti ve CPU sürümünün acı verici derecede yavaş olduğunu mu düşündünüz? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—örneğin fatura tarayıcıları veya büyük ölçekli belge arşivleri—darboğaz OCR motorudur.  
@@ -277,8 +273,3 @@ class GpuExample
 ## Sonuç
 
 Artık **tam, uçtan uca bir çözüm** elde ettiniz **run OCR on image** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

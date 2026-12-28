@@ -51,10 +51,6 @@ title: Cách OCR ảnh sang văn bản trong Java với Aspose OCR
 url: /vi/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR hình ảnh thành văn bản trong Java với Aspose OCR
 
 Nếu bạn cần **ocr image to text in Java** và cũng muốn khám phá ngôn ngữ mà hình ảnh chứa, Aspose OCR làm cho việc này trở nên dễ dàng. Trong hướng dẫn này, bạn sẽ học cách cấu hình engine, bật phát hiện ngôn ngữ tự động, trích xuất văn bản có thể tìm kiếm từ một file PNG, và lấy mã ngôn ngữ đã phát hiện — tất cả mà không cần viết mô hình machine‑learning tùy chỉnh.
@@ -312,10 +308,3 @@ Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn luôn c
 - [Hướng dẫn phát hiện ngôn ngữ trong hình ảnh bằng Aspose OCR Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Hướng dẫn đầy đủ Aspose OCR đọc văn bản từ hình ảnh trong Java](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Trích xuất văn bản từ hình ảnh Java với chế độ Detect Areas của Aspose OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

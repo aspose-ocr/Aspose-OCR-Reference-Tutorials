@@ -23,10 +23,6 @@ title: Wie man OCR in Java verwendet – Text aus Bild extrahieren mit Rechtschr
 url: /de/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in Java verwendet – Text aus Bild extrahieren mit Rechtschreibkorrektur
 
 Haben Sie sich jemals gefragt, **wie man OCR** verwendet, um ein verschwommenes Belegfoto in sauberen, durchsuchbaren Text zu verwandeln? Sie sind nicht allein. In vielen Projekten – Ausgaben‑Tracking‑Apps, Rechnungs‑Digitalisierungspipelines oder sogar ein schnelles Notiz‑Skript – ist das zuverlässige Extrahieren von Text aus einem Bild das erste Hindernis.  
@@ -211,8 +207,3 @@ Ab hier sollten Sie überlegen, diese Logik mit einem Datenbank‑Write‑Back, 
 Viel Spaß beim Programmieren, und möge Ihr OCR‑Ergebnis immer sauberer sein als Ihre kaffeefleckigen Belege! 
 
 ![Diagramm zur Verwendung von OCR, das Bild → OCR‑Engine → korrigierten Textfluss zeigt]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

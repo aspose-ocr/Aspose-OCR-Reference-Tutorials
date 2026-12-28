@@ -23,10 +23,6 @@ title: 'Tutorial OCR in tempo reale: Rileva il testo nel video con C#'
 url: /it/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR in tempo reale: Rileva il testo in video con C#
 
 Hai mai avuto bisogno di un **tutorial OCR in tempo reale** che funzioni davvero su un flusso video? Forse stai creando un'app per fotocamere intelligenti o una sovrapposizione di traduzione in tempo reale e sei bloccato su “come estrarre il testo da ogni fotogramma?”. La buona notizia è che non devi reinventare la ruota. In questa guida percorreremo un esempio completo e eseguibile che **imposta la lingua OCR**, acquisisce fotogrammi da una fotocamera e **rileva il testo nei video** al volo.
@@ -265,8 +261,3 @@ Ognuna di queste estensioni si basa ancora sui concetti fondamentali trattati: i
 - Il programma completo sopra è pronto per l'esecuzione e costituisce una solida base per qualsiasi progetto di rilevamento del testo in tempo reale.
 
 Provalo, modifica la pipeline di pre‑elaborazione e guarda la tua app iniziare a leggere il mondo fotogramma per fotogramma. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

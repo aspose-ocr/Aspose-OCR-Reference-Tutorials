@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari – Panduan OCR Java
 url: /id/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Panduan Java OCR
 
 Pernahkah Anda perlu **create searchable PDF** dari tumpukan buku yang dipindai tetapi terhenti pada rintangan pertama? Anda tidak sendirian. Kebanyakan pengembang mengalami hal yang sama ketika PDF mereka terlihat seperti gambar statis dan tidak dapat diindeks oleh alat pencarian. Kabar baiknya? Dengan beberapa baris Java dan mesin OCR yang dapat memanfaatkan GPU Anda, Anda dapat mengubah PDF yang hanya berisi gambar menjadi dokumen yang sepenuhnya dapat dicari dalam sekejap.
@@ -243,8 +239,3 @@ Cobalah, sesuaikan pengaturan dengan hardware Anda, dan biarkan PDF yang dapat d
 ---
 
 ![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="create searchable pdf workflow diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 在 Java 中使用 GPU 加速 OCR 識別圖像文字
 url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-image-in-java-with-gpu-accelerated-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 GPU 加速 OCR 的 Java 圖像文字辨識
 
 有沒有想過如何在不寫上千行程式碼的情況下 **recognize text from image** 檔案？你並不是唯一有此疑問的人——開發者常常會問，*「如何有效率地在圖片中 **recognize text***？」好消息是 Aspose OCR 為你提供一個即用的引擎，甚至可以利用 GPU，將緩慢的 CPU 任務變成瞬間完成的操作。  
@@ -252,8 +248,3 @@ for (OcrRegion region : result.getRegions()) {
 - [使用 Aspose OCR 進行文字影像辨識 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR 偵測區域模式在 Java 中抽取影像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 依語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

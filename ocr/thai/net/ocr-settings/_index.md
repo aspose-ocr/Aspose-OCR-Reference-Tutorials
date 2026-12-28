@@ -15,10 +15,6 @@ url: /th/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # ดึงข้อความจากภาพ – การตั้งค่า OCR ด้วย Aspose.OCR  
 
 ## บทนำ  
@@ -148,9 +144,3 @@ A: ไลบรารีสามารถจัดการภาพได้�
 - [ตั้งค่าจำนวนเธรดเพื่อปรับปรุงความแม่นยำ OCR ใน .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [จดจำข้อความจากภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/net/ocr-settings/working-with-different-languages/)
 - [ตัวอย่าง C# OCR Cyrillic – ทำ OCR บนข้อความ Cyrillic](./c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

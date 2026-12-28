@@ -22,10 +22,6 @@ title: 請求書画像でOCRを実行する方法 – 完全ステップバイ�
 url: /ja/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 請求書画像でOCRを実行する方法 – 完全ステップバイステップガイド
 
 スキャンした請求書で **OCRを実行** し、時間をかけずにクリーンで検索可能なテキストを取得したいと思ったことはありませんか？ あなただけではありません。実際のプロジェクトでは、生のOCR出力が誤認識で溢れています—たとえば “O” が “0” と認識されたり、“l” が “1” と認識されたり、さらには単語全体が乱れることもあります。良いニュースは、数行のPythonコードで **画像上でOCRを実行** できるだけでなく、Hugging Face の軽量モデルを使って **OCRエラーを自動的に修正** できることです。
@@ -258,8 +254,3 @@ model_cfg = AsposeAIModelConfig(
 Happy coding, and may your OCR results always be crystal‑clear! 
 
 ![請求書画像でOCRを実行する方法](ocr_invoice_example.png "請求書でOCRを実行する方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

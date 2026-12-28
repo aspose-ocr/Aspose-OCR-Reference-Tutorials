@@ -25,10 +25,6 @@ title: Carica file immagine e estrai il testo della ricevuta con OCR GPU in C#
 url: /it/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica file immagine ed estrai il testo della ricevuta con OCR GPU in C#
 
 Hai mai avuto bisogno di **load image file** e di estrarre il testo esatto da una ricevuta ma ti sei bloccato al passaggio OCR? Non sei l'unico. In molte app reali—tracciatori di spese, sistemi di inventario o anche semplici bot di scansione ricevute—la capacità di leggere rapidamente un'immagine di ricevuta può fare la differenza.  
@@ -229,8 +225,3 @@ gpuEngine.Language = OcrLanguage.French;
 Ora che hai padroneggiato le basi, considera di esplorare:
 
 * **Fine‑tuning OCR accuracy** – sperimenta con `gpuEngine.RecognitionOptions` come `EnableDeskew` o `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

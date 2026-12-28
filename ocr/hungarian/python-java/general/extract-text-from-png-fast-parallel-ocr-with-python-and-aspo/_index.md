@@ -26,10 +26,6 @@ title: Szöveg kinyerése PNG-ből – Gyors párhuzamos OCR Python és Aspose s
 url: /hu/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG‑ből szöveg kinyerése – Gyors párhuzamos OCR Pythonban
 
 Valaha is **szöveget kellett kinyerni PNG** fájlokból, de a egy‑szálas OCR fájdalmasan lassú volt? Nem vagy egyedül. Akár egy csomó beolvasott nyugtát digitalizálsz, akár előadási diákból kereshető PDF‑et szeretnél készíteni, a szűk keresztmetszet általában maga az OCR lépés.  
@@ -244,8 +240,3 @@ Ha tovább szeretnéd fejleszteni, próbáld ki:
 Ne feledd, a magas teljesítményű OCR kulcsa nem csak egy gyorsabb motor – hanem az is, hogy a munkát úgy adod át a motorhoz, hogy a párhuzamosságot maximálisan kihasználd. Ezzel a mintával tucatnyi, vagy akár több száz PNG beolvasást is kezelhetsz minimális kómmódosítással.
 
 Jó kódolást, és legyenek a PDF‑eid mindig kereshetők!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

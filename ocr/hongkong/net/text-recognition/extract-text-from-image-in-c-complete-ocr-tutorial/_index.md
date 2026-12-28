@@ -20,10 +20,6 @@ title: 在 C# 中從圖片提取文字 – 完整 OCR 教學
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字 (C#) – 完整 OCR 教程
 
 曾經需要 **從圖像中提取文字**，卻不確定哪個函式庫能同時兼顧速度與準確度嗎？你並不孤單——許多開發者在建構文件數位化流程時都會碰到這道牆。好消息是：使用 Aspose OCR，你幾乎可以從任何點陣圖中抽取文字，且只需幾行程式碼，即可在背景啟用 GPU 加速。
@@ -201,8 +197,3 @@ A: 在呼叫 `RecognizeImage` 前設定 `ocrEngine.Language = OcrLanguage.Spanis
 準備好迎接下一個挑戰了嗎？試著關閉 GPU 旗標，觀察效能差異，或改用 PNG、JPEG 等不同圖像格式。可能性無限——祝程式開發愉快！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

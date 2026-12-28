@@ -23,10 +23,6 @@ title: C#'ta Doğru Görüntü Döndürme – OCR Doğruluğu İçin Tam Kılavu
 url: /tr/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doğru Görüntü Döndürme – C#'ta OCR Doğruluğunu Artırın
 
 Tarama belgesinden metin almadan önce **görüntü döndürmeyi düzeltme** gerektiğinde hiç oldu mu? Tek başınıza değilsiniz. Çoğu geliştirici, fotoğraf birkaç derece yanlı olduğunda ya da lekelerle dolu olduğunda bir duvara çarpar ve OCR motoru anlamsız bir şeyler üretir.  
@@ -232,8 +228,3 @@ Artık **görüntü döndürmeyi düzeltme** ve **görüntü gürültüsünü ka
 Sonraki adımlar? Daha yüksek `DenoiseStrength` ile denemeler yapın, farklı ikiliye dönüştürme eşiklerini oynayın veya kodu yüklemeleri kabul eden bir ASP.NET Core uç noktasına entegre edin. Bu ilkeler, faturalar, pasaportlar veya el yazısı notlar işlenirken de aynı şekilde geçerlidir.
 
 Kodlamaktan keyif alın ve OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

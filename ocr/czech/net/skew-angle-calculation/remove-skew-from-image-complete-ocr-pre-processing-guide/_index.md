@@ -22,10 +22,6 @@ title: Odstraňte zkosení z obrázku – Kompletní průvodce předzpracování
 url: /cs/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění šikmosti z obrázku – Kompletní průvodce předzpracováním OCR
 
 Už jste někdy potřebovali **remove skew from image** před tím, než jej předáte OCR enginu? Nejste jediní—naskenované dokumenty, fotografie účtenek nebo snímky obrazovky často přicházejí nakloněné a ten malý úhel může zmařit rozpoznávání textu.  
@@ -239,8 +235,3 @@ Ukázali jsme, jak **remove skew from image**, **reduce noise in image** a **pre
 Jste připraveni na další krok? Zkuste přidat `BinarizeFilter`, který vynutí černobílý výstup, nebo experimentujte s různými úrovněmi `ContrastBoostFilter`, abyste viděli, jak ovlivňují přesnost rozpoznávání. Čím více si s pipeline pohráváte, tím lépe pochopíte, jak každý filtr přispívá k čistému OCR výsledku.
 
 Šťastné programování a ať jsou vaše obrázky vždy rovné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

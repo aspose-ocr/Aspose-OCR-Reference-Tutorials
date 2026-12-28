@@ -24,10 +24,6 @@ title: kvittobild till text – kyrillisk OCR med Aspose
 url: /sv/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # receipt image to text – Cyrillic OCR with Aspose
 
 Har du någonsin behövt omvandla en **receipt image to text** men tecknen är alla kyrilliska? Du är inte den enda som kliar sig i huvudet över detta. I många detaljhandels‑ eller bokföringsappar kommer kvitton på ryska, bulgariska eller serbiska skript, och du vill ändå ha en ren, sökbar sträng.  
@@ -217,8 +213,3 @@ Kör programmet (`dotnet run` från projektmappen) så får du en `.txt`‑fil m
 Du har nu en solid, end‑to‑end‑lösning för att omvandla en **receipt image to text**—specifikt för kyrilliska skript—med Aspose OCR. Vi gick igenom hur du **create OCR engine**, **load image for OCR**, **extract Cyrillic text**, och **recognize Cyrillic characters** på bara några rader C#.  
 
 Nästa steg? Prova att bearbeta en mapp med kvitton, experimentera med `ImagePreprocessor` för att öka noggrannheten, eller kombinera OCR‑utdata med en databas för automatiserad bokföring. Om du behöver hantera andra alfabet, swap `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Igenkänna text i bild med Aspose OCR C# – Komplett förbehandlingsguid
 url: /sv/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna textbild med Aspose OCR C# – Komplett förbehandlingsguide
 
 Har du någonsin behövt **igenkänna textbild** men resultaten såg mer ut som nonsens än läsbara meningar? Du är inte ensam—brusiga skanningar, sneda kvitton eller lågkontrastskärmbilder kan göra OCR till ett gissningsspel. De goda nyheterna? Med Aspose OCR C# kan du rengöra de problematiska bilderna innan motorn ens tittar på dem, och resultatet blir dramatiskt tydligare.
@@ -255,8 +251,3 @@ Vi har just visat dig hur du på ett pålitligt sätt **igenkänna textbild** me
 Ta den här koden, peka den på dina egna skanningar, justera tröskelvärdena, så kommer du att se samma förbättring på fakturor, kvitton eller handskrivna anteckningar. Därefter kan du utforska **aspose ocr c#** avancerade funktioner som anpassade ordböcker, regionsbaserad OCR eller integration med Azure Blob‑lagring för storskaliga pipelines.
 
 Lycka till med kodningen, och må dina OCR‑resultat alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

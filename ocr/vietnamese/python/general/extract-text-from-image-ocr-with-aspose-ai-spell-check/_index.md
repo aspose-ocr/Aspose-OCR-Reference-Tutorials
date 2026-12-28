@@ -26,10 +26,6 @@ title: Trích xuất văn bản từ hình ảnh – OCR với Aspose AI Spell�
 url: /vi/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # trích xuất văn bản từ hình ảnh – Hướng dẫn OCR & Kiểm tra chính tả hoàn chỉnh
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào sẽ cung cấp cả tốc độ và độ chính xác? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như xử lý hoá đơn, số hoá biên lai, hoặc quét hợp đồng—việc có được văn bản sạch, có thể tìm kiếm từ một bức ảnh là rào cản đầu tiên.
@@ -224,8 +220,3 @@ A: Khoảng 1.5 GB cho phiên bản lượng tử `q4_k_m`. Nó được lưu 
 Trong hướng dẫn này, chúng tôi đã trình bày cách **trích xuất văn bản từ hình ảnh** bằng Aspose OCR, cấu hình một mô hình AI siêu nhỏ, áp dụng bộ xử lý hậu kỳ kiểm tra chính tả, và an toàn **giải phóng tài nguyên GPU**. Quy trình bao gồm mọi thứ từ tải ảnh đến dọn dẹp sau khi sử dụng, cung cấp cho bạn một pipeline đáng tin cậy cho các trường hợp **nhận dạng văn bản từ hoá đơn**.
 
 Bước tiếp theo? Hãy thử thay thế bộ kiểm tra chính tả bằng một mô hình trích xuất thực thể tùy chỉnh
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

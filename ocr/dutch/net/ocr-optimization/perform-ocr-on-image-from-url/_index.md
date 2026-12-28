@@ -70,12 +70,6 @@ url: /nl/net/ocr-optimization/perform-ocr-on-image-from-url/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar Tekst Converteren – OCR uitvoeren op Afbeelding van URL
 
 ## Introductie
@@ -220,10 +214,3 @@ Met Aspose.OCR voor .NET is het converteren van image to text vanaf een externe 
 - [Hoe afbeeldingstekstextractie uit stream uitvoeren met Aspose OCR](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Tekst uit afbeeldingen extraheren – OCR‑instellingen met Aspose.OCR](/ocr/net/ocr-settings/)
 - [Hoe tekst uit afbeelding extraheren door rechthoeken voor OCR voor te bereiden](/ocr/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

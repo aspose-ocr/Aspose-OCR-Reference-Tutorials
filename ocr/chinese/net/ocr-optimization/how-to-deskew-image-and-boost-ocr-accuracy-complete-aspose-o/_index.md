@@ -69,10 +69,6 @@ title: 如何校正图像倾斜并提升 OCR 准确率——完整的 Aspose OCR
 url: /zh/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜并提升 OCR 准确率 – 完整的 Aspose OCR 指南
 
 图像倾斜校正往往是获得可靠 OCR 结果的第一道难关。在本指南中，我们将手把手演示如何使用 Aspose.OCR 库对图像进行 OCR 前处理，内容涵盖从加载图像进行 OCR、从图像中识别文本，到使用智能过滤管道提升 OCR 准确率的完整流程。
@@ -296,8 +292,3 @@ A: 完全可以。将管道创建封装为方法，对每个文件路径调用�
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

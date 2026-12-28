@@ -25,10 +25,6 @@ title: كيفية تحليل JSON باستخدام محرك OCR في C# – دل
 url: /ar/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحليل JSON باستخدام محرك OCR C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **how to parse json** التي تأتي مباشرةً من محرك OCR؟ لست وحدك. يواجه معظم المطورين نفس المشكلة — الحصول على JSON الخام، ثم معرفة أفضل طريقة لاستخراج الأجزاء المفيدة مثل درجات الثقة أو النص الفعلي. في هذا الدليل سنستعرض تحميل صورة لـ OCR، تشغيل التعرف على النص، وأخيرًا **how to parse json** بطريقة نظيفة وقابلة للصيانة.
@@ -274,8 +270,3 @@ Passport No: 123456789
 ج: بعد استرجاع `result.Text`، استدعِ `File.WriteAllText(@"output.json", result.Text);`. يمكنك بعدها إعادة تحميله باستخدام `JObject.Parse(File.ReadAllText(...))`.
 
 ## التالي
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

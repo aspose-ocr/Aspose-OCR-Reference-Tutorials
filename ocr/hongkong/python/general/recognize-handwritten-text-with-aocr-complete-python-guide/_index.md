@@ -60,10 +60,6 @@ title: 使用 Aocr 辨識手寫文字 – 完整 Python 指南
 url: /zh-hant/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aocr 識別手寫文字 – 完整 Python 指南
 
 有沒有想過如何在照片中 **識別手寫文字** 而不至於抓狂？你並不是唯一有此疑問的人。無論是將會議記錄數位化、處理表格，或只是為了好玩而玩 AI，從塗鴉中獲得乾淨、可搜尋的文字都彷彿是魔法。  
@@ -268,8 +264,3 @@ A: `recognize()` 只回傳純文字，但 Aocr 亦提供 `recognize_with_boxes()
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [使用 Aspose.OCR 偵測區域模式在 Java 中提取圖像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

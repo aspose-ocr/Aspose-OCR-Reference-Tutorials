@@ -50,10 +50,6 @@ url: /vi/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang Văn bản với Aspose.OCR cho Java
 
 ## Giới thiệu
@@ -205,11 +201,3 @@ A: Có, tải bản dùng thử từ [here](https://releases.aspose.com/) để 
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/java/ocr-basics/)
 - [Cách Đặt giấy phép Aspose OCR và Xác minh trong Java](/ocr/java/ocr-basics/set-license/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Chế độ Phát hiện Vùng](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

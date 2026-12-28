@@ -23,10 +23,6 @@ title: Szöveg kinyerése PDF-ből – OCR PDF Python-nal
 url: /hu/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése PDF-ből – OCR PDF Pythonban
 
 Valaha szükséged volt **szöveg kinyerésére PDF-ből**, de a fájl csak egy beolvasott kép? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor a PDF-eket kereshető adatokká szeretnék alakítani. A jó hír? Az Aspose OCR for Python segítségével néhány sorban átalakíthatod a beolvasott PDF szövegét, és akár **csoportos OCR PDF feldolgozást** is futtathatsz, ha tucatnyi fájlt kell kezelned.
@@ -212,8 +208,3 @@ engine.dispose()
 ## Teljes vég‑től‑végig példa
 
 Mindent összevonva, itt egy egyetlen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

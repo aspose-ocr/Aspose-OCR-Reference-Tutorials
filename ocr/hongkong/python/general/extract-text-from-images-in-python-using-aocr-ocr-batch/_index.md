@@ -58,10 +58,6 @@ title: 使用 aocr OCR 批次在 Python 中從圖像提取文字
 url: /zh-hant/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 aocr OCR 批次在 Python 中從圖像提取文字
 
 是否曾需要**從圖像中提取文字**，卻被數十個繁瑣步驟搞得不知所措？你並不孤單。無論是將掃描表格數位化、從收據中提取資料，或是建立可搜尋的檔案庫，在大規模取得可靠的 OCR 結果都可能像爬陡坡般艱難。
@@ -325,8 +321,3 @@ A: 此函式庫附帶語言套件。安裝所需語言模組（例如法語 `pip
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 OCR 操作於資料夾提取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [在 Aspose.OCR for .NET 中使用 List 批次 OCR 圖像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

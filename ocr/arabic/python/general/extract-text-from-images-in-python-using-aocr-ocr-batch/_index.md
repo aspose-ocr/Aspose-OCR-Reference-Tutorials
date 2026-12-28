@@ -62,10 +62,6 @@ title: استخراج النص من الصور في بايثون باستخدا�
 url: /ar/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصور في بايثون باستخدام aocr OCR Batch
 
 هل احتجت يوماً إلى **استخراج النص من الصور** وشعرت بالإرهاق من عشرات الخطوات الصغيرة؟ لست وحدك. سواءً كنت تقوم برقمنة النماذج الممسوحة، أو استخراج البيانات من الإيصالات، أو بناء أرشيف قابل للبحث، فإن الحصول على نتائج OCR موثوقة على نطاق واسع قد يبدو كصعود تلٍّ حاد.
@@ -322,7 +318,6 @@ python batch_ocr.py
 
 هذا كل شيء—الآن لديك أساس قوي
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -330,8 +325,3 @@ python batch_ocr.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

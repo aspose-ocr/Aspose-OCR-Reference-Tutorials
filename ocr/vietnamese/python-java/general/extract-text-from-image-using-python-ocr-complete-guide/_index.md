@@ -51,10 +51,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python OCR – Hướng 
 url: /vi/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Python OCR – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào có thể tự động xử lý đa ngôn ngữ? Bạn không đơn độc—các nhà phát triển luôn hỏi *cách trích xuất văn bản OCR* khi làm việc với tài liệu quốc tế, biên lai, hoặc tờ rơi đã quét. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế bằng Python không chỉ trích xuất văn bản từ hình ảnh mà còn **phát hiện ngôn ngữ** ngay lập tức, biến việc OCR đa ngôn ngữ thành việc nhẹ nhàng.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

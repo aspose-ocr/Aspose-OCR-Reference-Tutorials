@@ -24,10 +24,6 @@ title: 'Comment utiliser Aspose : reconnaître le texte manuscrit à partir d�
 url: /fr/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose : Reconnaître le texte manuscrit à partir d’images
 
 Vous avez déjà eu besoin de **lire des notes manuscrites** présentes dans une photo sans savoir par où commencer ? Vous n’êtes pas seul — les développeurs luttent constamment pour transformer un croquis flou de réunion en texte exploitable. Bonne nouvelle : **Comment utiliser Aspose** pour cette tâche est assez simple, surtout avec la bibliothèque Aspose OCR pour Python.
@@ -182,8 +178,3 @@ Prêt pour le prochain défi ? Essayez d’alimenter la sortie OCR dans une ba
 ---
 
 ![exemple d’utilisation d’Aspose OCR](/images/aspose-ocr-handwriting.png "exemple d’utilisation d’Aspose OCR pour lire des notes manuscrites")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

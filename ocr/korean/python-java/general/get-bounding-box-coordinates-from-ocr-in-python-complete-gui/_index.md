@@ -60,10 +60,6 @@ title: Python에서 OCR을 사용해 경계 상자 좌표 얻기 – 완전 가�
 url: /ko/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR을 사용해 바운딩 박스 좌표 가져오기 – 완전 가이드
 
 스캔한 청구서의 모든 단어에 대해 **바운딩 박스 좌표**를 얻어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 프로젝트에서 텍스트를 이미지 위에 표시하거나 가리거나, 후속 분석에 전달해야 할 때가 있습니다. 좋은 소식은? 몇 줄의 Python 코드와 Aspose.OCR만 있으면 텍스트 **와** 정확한 위치를 한 번에 가져올 수 있다는 것입니다.
@@ -314,17 +310,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제를 제공합니다.
 
 - [Aspose OCR으로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지 인식에서 JSON 결과를 사용하기 위한 Aspose OCR 활용법](/ocr/english/net/text-recognition/get-result-as-json/)
 - [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

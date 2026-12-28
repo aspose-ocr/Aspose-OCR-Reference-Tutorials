@@ -50,10 +50,6 @@ title: Jak włączyć OCR w Javie – Kompletny poradnik
 url: /pl/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć OCR w Javie – Kompletny samouczek
 
 Zastanawiałeś się kiedyś **jak włączyć OCR** w projekcie Java, nie tracąc włosów? Nie jesteś jedyny. Programiści budujący potoki przetwarzania faktur lub aplikacje skanujące stale napotykają ten sam problem: silnik OCR działa, ale tekst jest pełen literówek, szczególnie w językach nieangielskich.  
@@ -244,11 +240,3 @@ Masz pytania lub chcesz podzielić się własnymi modyfikacjami? Dodaj komentarz
 - [Rozpoznaj tekst z obrazu przy użyciu pełnego samouczka Aspose OCR w Javie](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Odczytaj tekst z obrazu w Javie – kompletny przewodnik Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Jak włączyć GPU dla OCR w Javie – rozpoznawanie tekstu z obrazu](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

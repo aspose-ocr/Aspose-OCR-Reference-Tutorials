@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dengan Aspose OCR – Panduan Langkah demi Lan
 url: /id/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Tutorial Lengkap Aspose OCR
 
 Pernah perlu **membuat PDF yang dapat dicari** dari TIFF yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak alur kerja kantor, kemampuan **mengenali teks dari gambar** dan menyematkan font dalam PDF adalah fitur yang menentukan keberhasilan, terutama ketika Anda harus memenuhi kepatuhan PDF/A‑2b untuk arsip.
@@ -216,8 +212,3 @@ Setiap ide ini dibangun di atas konsep inti **ocr image to pdf**, **recognize te
 - Verifikasi penyematan font dan kepatuhan bila diperlukan.
 
 Itulah seluruh cerita. Anda kini memiliki cara yang andal dan siap produksi untuk **convert scanned image to pdf**, memastikan teks dapat dicari dan dokumen tetap tahan lama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

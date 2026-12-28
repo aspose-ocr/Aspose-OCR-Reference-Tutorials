@@ -24,10 +24,6 @@ title: 'Δωρεάν Πόροι AI: OCR κείμενο από PNG με χρήσ�
 url: /el/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δωρεάν Πόροι AI: Κείμενο OCR από PNG χρησιμοποιώντας Aspose Python
 
 Έχετε αναρωτηθεί ποτέ πώς να εξάγετε κείμενο από ένα PNG χωρίς να πληρώνετε για μια υπηρεσία cloud; **Δωρεάν πόροι AI** το καθιστούν δυνατό, και με το Aspose OCR Python μπορείτε να το κάνετε τοπικά με λίγες μόνο γραμμές. Σε αυτόν τον οδηγό θα περάσουμε από ολόκληρη τη διαδικασία — αναγνώριση κειμένου από PNG, λήψη μοντέλου Hugging Face, και απελευθέρωση των δωρεάν πόρων AI όταν τελειώσετε.
@@ -209,8 +205,3 @@ This is a simple text from a PNG image.
 - **Integrate with FastAPI:** Εκθέστε το OCR endpoint ως μικρο‑υπηρεσία, συνεχίζοντας να χρησιμοποιείτε μόνο δωρεάν πόρους AI.  
 
 Αν είστε περίεργοι για **πώς να εξάγετε κείμενο** από PDFs αντί για PNGs
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

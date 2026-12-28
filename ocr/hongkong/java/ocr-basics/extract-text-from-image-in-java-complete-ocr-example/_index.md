@@ -21,10 +21,6 @@ title: 在 Java 中從圖像提取文字 – 完整 OCR 範例
 url: /zh-hant/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（Java） – 完整 OCR 範例
 
 Ever wondered how to **從圖像中提取文字** files without pulling your hair out? Maybe you have a stack of scanned invoices and you need the numbers fast. In my experience, the easiest way is to let a dedicated OCR library do the heavy lifting. This tutorial shows *how to extract text* from a typical invoice image using Aspose OCR for Java, and it even demonstrates a **java ocr example** that outputs the OCR text you can pipe into your downstream system.
@@ -218,8 +214,3 @@ Typical culprits are:
 接下來的步驟？嘗試將 ROI 擴展至包含明細表格、測試不同語言設定，或將提取的字串輸入 PDF 產生庫以產生可搜尋的文件。結合 OCR 與現代 Java 工具，您的可能性無限。
 
 對於其他文件類型的 **how to extract text** 有更多問題，或需要協助微調不尋常版面的 ROI？歡迎在下方留言——祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur man använder trådar för att ladda bild för OCR
 url: /sv/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du trådar för att ladda bild för OCR
 
 Har du någonsin funderat **hur man använder trådar** för att ladda bild för OCR utan att frysa din app? Det är ett scenario som dyker upp oavsett om du bygger en skrivbordsskanner, en webbtjänst eller ett enkelt skript som bearbetar massiva bilder. Den goda nyheten? Några rader Python och rätt trådmönster håller ditt UI snabbt medan OCR‑motorn gör sitt magiska.
@@ -205,8 +201,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 Python 列出机器学习模型 – 快速指南
 url: /zh/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列出机器学习模型 – 完整的 Python 教程
 
 你是否曾想过如何 **列出机器学习模型**，这些模型已经安装在你的工作站上？也许你正在调试一个流水线，或者只想在开始训练前确认模型的正确版本已存在。好消息是，你不需要在文件夹中搜寻或使用命令行技巧猜测——Python 可以直接在脚本中告诉你到底有哪些可用模型。
@@ -184,8 +180,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *祝编码愉快！如果本指南帮助你列出了模型，欢迎在评论中分享你的改动。我们对 AI 模型清单的了解越多，项目运行就会越顺畅。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

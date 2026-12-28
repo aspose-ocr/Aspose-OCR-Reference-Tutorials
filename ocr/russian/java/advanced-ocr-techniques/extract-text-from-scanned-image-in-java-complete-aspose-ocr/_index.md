@@ -63,10 +63,6 @@ title: Извлечение текста из отсканированного �
 url: /ru/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из отсканированного изображения – Полное руководство по Aspose OCR
 
 Когда‑то вам нужно было **извлечь текст из отсканированного изображения**, но вы не знали, как это сделать? Вы не одиноки. Будь то оцифровка старых архивов, извлечение данных из счетов‑фактур или создание библиотеки PDF с возможностью поиска, получение надёжного текста из TIFF‑скана может стать проблемой.  
@@ -267,8 +263,3 @@ System.out.println("Text saved to output.txt");
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

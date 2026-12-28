@@ -24,10 +24,6 @@ title: Cara Mengoreksi Kemiringan Gambar dan Meningkatkan Kontras untuk Akurasi 
 url: /id/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar dan Meningkatkan Kontras untuk Akurasi OCR yang Lebih Baik
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** yang berasal dari pemindai atau smartphone?  
@@ -255,8 +251,3 @@ Selamat coding, semoga hasil OCR Anda selalu jernih seperti kristal!
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 使用 Aspose OCR Python 從 PNG 識別文字 – 完整逐步指南
 url: /zh-hant/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR Python 進行 PNG 文字辨識 – 完整指南
 
 有沒有曾經需要 **recognize text from png**，卻不確定哪個函式庫能在不需要百般設定的情況下提供乾淨的結果？你並不孤單。在許多自動化專案中，第一步往往是 *convert image to text*，讓後續的邏輯能以真實文字而非像素來處理。  
@@ -282,8 +278,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose.OCR 以語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose.OCR for Java 從 URL 擷取影像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

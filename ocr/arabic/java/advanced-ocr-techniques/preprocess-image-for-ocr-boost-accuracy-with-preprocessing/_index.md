@@ -38,10 +38,6 @@ title: معالجة الصورة مسبقًا للتعرف الضوئي على �
 url: /ar/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – تعزيز الدقة باستخدام المعالجة المسبقة
 
 هل تساءلت يومًا لماذا تبدو نتائج الـ OCR لديك فوضى مشوشة رغم أن الصورة المصدر تبدو جيدة؟ في معظم الحالات يكون السبب مخفيًا داخل الصورة — الانحراف، الضوضاء، انخفاض التباين — أشياء تُربك حتى أذكى محرك تعرّف. **Preprocess image for OCR** وستلاحظ قفزة دراماتيكية في الجودة.  
@@ -230,15 +226,8 @@ public class PreprocessDemo {
 
 احفظه كـ `PreprocessDemo.java`، أضف JAR الخاص بـ Aspose OCR إلى مسار الـ classpath (أو أعلن عنه في Maven)، ثم شغّله:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

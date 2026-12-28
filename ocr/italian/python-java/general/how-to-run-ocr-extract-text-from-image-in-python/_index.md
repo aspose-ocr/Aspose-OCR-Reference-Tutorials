@@ -24,10 +24,6 @@ title: Come eseguire OCR – Estrarre testo da un'immagine in Python
 url: /it/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR – Estrarre testo da un'immagine in Python
 
 Ti sei mai chiesto **come eseguire OCR** su una fattura scannerizzata o su uno screenshot e ottenere testo pulito e ricercabile? Non sei solo. In molti progetti il collo di bottiglia è semplicemente caricare l'immagine per l'OCR e poi convincere il motore a comprendere parole specifiche del dominio.  
@@ -253,8 +249,3 @@ Se vuoi approfondire, dai un'occhiata ai tutorial su **caricare immagine per OCR
 Prova a sostituire `invoice_terms.txt` con una lista di terminologia medica, aggiungi caratteri greci, o fornisci al motore una foto a bassa risoluzione per vedere fino a che punto può arrivare la precisione. Più sperimenti, più comprenderai i compromessi tra pre‑elaborazione, vocabolari personalizzati e impostazioni del motore.
 
 Buon coding, e che i tuoi risultati OCR siano sempre nitidi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

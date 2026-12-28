@@ -22,10 +22,6 @@ title: วิธีลบไฟล์ใน Python – สอนทำควา�
 url: /th/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบไฟล์ใน Python – สอนทำความสะอาดแคชโมเดล
 
 เคยสงสัย **วิธีลบไฟล์** ที่คุณไม่ต้องการแล้วหรือไม่ โดยเฉพาะเมื่อตัวไฟล์ทำให้โฟลเดอร์แคชโมเดลรกเกินไป? คุณไม่ได้เป็นคนเดียว; นักพัฒนาหลายคนเจอปัญหานี้เมื่อลองใช้โมเดลภาษาใหญ่และจบลงด้วยไฟล์ *.gguf* กองใหญ่  
@@ -201,8 +197,3 @@ print("\nOld model files removed.")
 ขั้นตอนต่อไป? ลองปรับสคริปต์ให้รองรับนามสกุลอื่น (เช่น `.bin` หรือ `.ckpt`) หรือรวมเข้าเป็นส่วนหนึ่งของกระบวนการทำความสะอาดที่รันหลังจากดาวน์โหลดโมเดลเสร็จ คุณอาจทดลองใช้ `pathlib` เพื่อรับประสบการณ์แบบออบเจกต์‑โอเรียนเทด หรือกำหนดเวลาให้สคริปต์ทำงานอัตโนมัติด้วย `cron`/`Task Scheduler` เพื่อให้พื้นที่ทำงานของคุณสะอาดอยู่เสมอ
 
 มีคำถามเกี่ยวกับกรณีขอบหรืออยากรู้ว่ามันทำงานบน Windows vs. Linux อย่างไร? แสดงความคิดเห็นด้านล่าง แล้วขอให้ทำความสะอาดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

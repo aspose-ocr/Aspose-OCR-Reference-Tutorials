@@ -24,10 +24,6 @@ title: Ekstrak teks dari gambar di C# – Aspose OCR langkah demi langkah
 url: /id/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ekstrak teks dari gambar di C# – Panduan Lengkap Aspose OCR
 
 Pernah perlu **mengekstrak teks dari gambar** tetapi tidak yakin pustaka mana yang memberikan hasil dapat diandalkan? Mungkin Anda memiliki sekumpulan pemindaian DJVU dan hanya menginginkan teks polos tanpa harus berurusan dengan alat pihak ketiga. Dalam tutorial ini kita akan menyelesaikan masalah itu dalam beberapa menit menggunakan Aspose OCR untuk .NET.
@@ -244,8 +240,3 @@ Itulah resep lengkap untuk mengubah gambar apa pun—termasuk DJVU—menjadi tek
 Silakan bereksperimen dengan format gambar lain, sesuaikan pengaturan pra‑pemrosesan, atau rangkaikan kode ini dengan pustaka Aspose lainnya. Jika Anda menemui kendala, tinggalkan komentar di bawah—selamat coding!  
 
 ![contoh ekstrak teks dari gambar](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

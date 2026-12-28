@@ -61,10 +61,6 @@ schemas:
     answer: .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Improve OCR – Set Allowed Characters with Aspose.OCR for .NET
 
 In this tutorial you’ll discover **how to improve OCR** results by **specifying allowed characters** when using Aspose.OCR for .NET. Restricting the OCR engine to a known whitelist—such as digits only—boosts accuracy, trims processing time, and eliminates unwanted symbols. Whether you’re extracting serial numbers, invoice IDs, or meter readings, the steps below will let you apply this technique in minutes.
@@ -204,11 +200,3 @@ By following these steps, you’ve learned **how to improve OCR** accuracy by li
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

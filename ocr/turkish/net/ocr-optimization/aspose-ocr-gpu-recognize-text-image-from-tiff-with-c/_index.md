@@ -44,10 +44,6 @@ title: 'Aspose OCR GPU: C# ile TIFF''ten Metin Görüntüsünü Tanıma'
 url: /tr/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU: TIFF'ten C# ile Metin Görüntüsü Tanıma
 
 Büyük bir TIFF dosyasından **metin görüntüsü** tanımayı, CPU'nuzu durma noktasına getirmeden nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok belge‑işleme hattında darboğaz OCR adımıdır, özellikle gigabaytlarca taranmış sayfayı sade bir motorla işlediğinizde.  
@@ -243,8 +239,3 @@ Belirli bir belge türü hakkında sorularınız mı var ya da çıktıyı bir v
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

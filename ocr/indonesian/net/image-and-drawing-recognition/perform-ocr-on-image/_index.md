@@ -10,10 +10,6 @@ url: /id/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR
 
 ## Introduction
@@ -140,10 +136,3 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini tahu **cara OCR gambar** m
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR untuk .NET 24.12 (terbaru pada saat penulisan)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

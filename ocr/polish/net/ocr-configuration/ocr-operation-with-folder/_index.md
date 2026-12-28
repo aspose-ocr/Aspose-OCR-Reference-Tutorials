@@ -71,12 +71,6 @@ url: /pl/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach
 
 ## Wprowadzenie
@@ -237,10 +231,3 @@ O: Odwiedź [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) dla wsparcia s
 - [Jak przetwarzać wsadowo obrazy OCR z listą w Aspose.OCR dla .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [Wyodrębnianie tekstu z obrazów – ustawienia OCR z Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

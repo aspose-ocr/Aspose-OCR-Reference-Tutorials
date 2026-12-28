@@ -22,10 +22,6 @@ title: Python'da OCR Nasıl Yapılır – Metni Hızlıca Çıkar
 url: /tr/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Yapılır – Metni Hızlı Çıkar
 
 Tarayıcıdan alınmış bir makbuzda ya da bulanık bir PDF'de **OCR nasıl yapılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede **görüntüden metin çıkarma** ihtiyacı erken ortaya çıkar ve her şeyi “elle yazma” yaklaşımı ölçeklenebilir değildir.  
@@ -227,8 +223,3 @@ Artık Python'da **OCR nasıl yapılır** sorusuna sağlam, uçtan uca bir yanı
 Sırada ne var? Dosyaları bir döngüye besleyin, farklı dillerle deney yapın veya çıktıyı bir PDF oluşturma kütüphanesine bağlayarak aranabilir PDF'ler oluşturun. Gökyüzü sınırdır ve az önce gördüğünüz kod sağlam bir başlangıç platformudur.
 
 Belirli bir dosya formatı hakkında sorularınız mı var ya da güven eşiğini ayarlamakta yardıma mı ihtiyacınız var? Aşağıya bir yorum bırakın—OCR hattınızı ince ayar yapmanızda memnuniyetle yardımcı oluruz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

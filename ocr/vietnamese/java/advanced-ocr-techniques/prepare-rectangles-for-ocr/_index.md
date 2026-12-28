@@ -38,12 +38,6 @@ url: /vi/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cải Thiện Độ Chính Xác OCR Bằng Cách Nhận Dạng Các Hình Chữ Nhật Trang Trong Aspose.OCR
 
 ## Câu trả lời nhanh
@@ -176,10 +170,3 @@ import java.util.ArrayList;
 - [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ phát hiện vùng](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Ví dụ Aspose OCR Java – Nhận dạng các dòng trong hình ảnh](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Nhận dạng ký tự quang học Java: Trang OCR cụ thể](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

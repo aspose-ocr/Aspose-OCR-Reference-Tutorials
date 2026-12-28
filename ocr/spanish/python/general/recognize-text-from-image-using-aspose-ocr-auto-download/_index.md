@@ -34,10 +34,6 @@ title: reconocer texto de una imagen usando Aspose OCR – descarga automática
 url: /es/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto de una imagen con Aspose OCR – una guía completa
 
 ¿Alguna vez necesitaste **reconocer texto de una imagen** pero los resultados del OCR parecían un desastre desordenado? No eres el único. En muchos proyectos del mundo real la salida cruda carece de puntuación, confunde números o simplemente falla en escaneos de baja calidad.  
@@ -100,8 +96,6 @@ Si la ruta del archivo es incorrecta, obtendrás un claro `FileNotFoundError`. P
 
 Aquí es donde ocurre la magia. Al activar un par de propiedades le indicas a Aspose que descargue el modelo Qwen2.5‑3B‑Instruct más reciente de Hugging Face la primera vez que se ejecute. Las ejecuciones posteriores reutilizarán la copia en caché, por lo que no habrá penalización de red después de la descarga inicial.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -109,8 +103,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

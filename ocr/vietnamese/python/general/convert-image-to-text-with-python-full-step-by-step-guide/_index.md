@@ -26,10 +26,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản bằng Python – Hướng 
 url: /vi/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ cần **convert image to text** nhưng luôn nhận được kết quả lộn xộn? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi đầu ra OCR đầy lỗi chính tả, ký tự lạ, hoặc ngắt dòng sai. Tin tốt là gì? Chỉ với vài dòng Python và Aspose OCR, bạn có thể lấy văn bản thẳng thắn từ bất kỳ hình ảnh nào **và** tự động làm sạch nó.
@@ -267,8 +263,3 @@ Nếu bạn muốn bước tiếp, hãy cân nhắc:
 * Lưu kết quả vào cơ sở dữ liệu vector để tìm kiếm ngữ nghĩa.
 
 Hãy thử, tùy chỉnh các tham số mô hình, và để pipeline OCR‑to‑text trở thành công cụ không thể thiếu trong hộp công cụ thu thập dữ liệu của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

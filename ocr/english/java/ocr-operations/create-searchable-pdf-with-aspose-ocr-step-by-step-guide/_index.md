@@ -51,10 +51,6 @@ title: Create searchable PDF with Aspose OCR – Step‑by‑Step Guide
 url: /java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create searchable PDF – complete programming tutorial
 
 Ever needed to **create searchable PDF** files from scanned images but weren’t sure where to start? You’re not alone. In many document‑heavy workflows, a plain image‑only PDF is a dead‑end for search and indexing.  
@@ -297,11 +293,3 @@ Feel free to drop a comment if you hit any snags, and happy coding!
 - [Create Searchable Pdf From Png Complete Java Guide](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

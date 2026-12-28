@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ hình ảnh trong Java – Hướng dẫn O
 url: /vi/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh trong Java – Hướng dẫn OCR đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng không chắc thư viện Java nào sẽ thực hiện công việc nặng? Bạn không đơn độc. Nhiều nhà phát triển gặp cùng một khó khăn khi họ cố gắng trích xuất dữ liệu từ các hoá đơn hoặc biên lai đã quét.  
@@ -232,8 +228,3 @@ Bạn giờ đã có một **java ocr tutorial** cụ thể, từ đầu đến 
 What’s next? Try expanding the solution:
 
 - Parse the recognized text into structured fields (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

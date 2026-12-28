@@ -42,10 +42,6 @@ title: 在 C# 中對影像執行 OCR – 完整 Aspose OCR 範例
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中對圖像執行 OCR – 完整 Aspose OCR 範例
 
 有沒有曾經需要在 C# 主控台應用程式中**對圖像執行 OCR**，卻不知如何擷取文字並妥善儲存？你並非唯一遇到這個問題的人。在許多自動化流程中——例如發票數位化或多語言文件歸檔——將圖片轉換為可搜尋文字，然後**c# write json file**，是一項極大的生產力提升。
@@ -275,8 +271,3 @@ JSON saved to C:\Projects\OcrDemo\result.json
 - [如何在圖像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR 以語言選擇方式在 C# 中擷取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

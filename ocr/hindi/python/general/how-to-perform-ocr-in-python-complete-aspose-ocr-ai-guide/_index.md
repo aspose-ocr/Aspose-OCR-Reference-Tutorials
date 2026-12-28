@@ -55,10 +55,6 @@ title: Python में OCR कैसे करें – पूर्ण Aspose
 url: /hi/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR कैसे करें – पूर्ण Aspose OCR & AI गाइड
 
 क्या आपने कभी **Python में OCR** करने के बारे में सोचा है बिना जटिल इमेज ट्रिक्स के? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम इमेज को OCR के लिए लोड करने, साधारण टेक्स्ट एक्सट्रैक्शन चलाने, और फिर Aspose के AI पोस्ट‑प्रोसेसर से आउटपुट को पॉलिश करने की प्रक्रिया को चरण‑दर‑चरण देखेंगे। अंत तक आपके पास एक तैयार‑स्क्रिप्ट होगी जो शोरयुक्त स्कैन को साफ़, सर्चेबल टेक्स्ट में बदल देगी—बिना किसी अतिरिक्त सर्विस के।
@@ -288,8 +284,3 @@ for filename in os.listdir("invoices"):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

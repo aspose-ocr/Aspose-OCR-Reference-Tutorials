@@ -24,10 +24,6 @@ title: Wie man Aspose verwendet – Belegdaten aus Bildern in C# extrahieren
 url: /de/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose verwendet – Belegdaten aus Bildern in C# extrahieren
 
 Haben Sie sich jemals gefragt, **wie man Aspose verwendet**, um strukturierte Informationen aus einem Foto eines Belegs zu extrahieren? Sie sind nicht allein. Egal, ob Sie eine Ausgaben‑Tracking‑App entwickeln oder die Rechnungserfassung automatisieren, das Problem ist dasselbe: Sie haben ein PNG oder JPEG und benötigen den Händlernamen, das Datum und den Gesamtbetrag, ohne alles manuell eingeben zu müssen.
@@ -244,8 +240,3 @@ In diesem Leitfaden haben wir **wie man Aspose verwendet** um **receipt image zu
 Nächste Schritte? Versuchen Sie, die extrahierten Werte in eine Datenbank zu schreiben, eine PDF‑Zusammenfassung des Belegs zu erzeugen oder sie sogar in ein Machine‑Learning‑Modell zur Ausgabenklassifizierung einzuspeisen. Sie können auch mit anderen strukturierten Dokumenttypen wie Rechnungen oder Versandetiketten experimentieren – Asposes `ExtractInvoiceData` funktioniert in sehr ähnlicher Weise.
 
 Haben Sie Fragen zu Randfällen oder möchten Sie sehen, wie man mehrseitige PDFs verarbeitet? Hinterlassen Sie einen Kommentar oder schauen Sie in die offizielle Aspose.OCR‑Dokumentation für erweiterte Szenarien. Viel Spaß beim Programmieren und genießen Sie die Einfachheit von **how to use Aspose** für die Beleg‑Automatisierung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

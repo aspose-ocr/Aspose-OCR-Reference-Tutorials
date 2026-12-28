@@ -24,10 +24,6 @@ title: Ví dụ OCR Java – Nhận dạng hình ảnh văn bản với Aspose O
 url: /vi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java ocr example – Recognize Text Image – Complete Aspose OCR Java Tutorial
 
 Nếu bạn đang tìm kiếm một **java ocr example** cho phép **trích xuất văn bản từ hình ảnh** một cách nhanh chóng và đáng tin cậy, bạn đã đến đúng nơi. Trong nhiều dự án thực tế, rào cản lớn nhất không phải là engine OCR mà là việc cấu hình đúng—đặc biệt khi bạn muốn tăng tốc bằng GPU và đạt độ chính xác cao. Hướng dẫn này sẽ dẫn bạn qua một chương trình Java đầy đủ, có thể chạy được, minh họa **cách tiền xử lý OCR**, tận dụng builder linh hoạt của Aspose OCR, và thậm chí gợi ý cách tạo **PDF có thể tìm kiếm với OCR** sau này.
@@ -205,8 +201,3 @@ A: The `PreprocessFilter` enum includes options like `GaussianBlur`, `MedianFilt
 **Last Updated:** 2026-02-27  
 **Tested With:** Aspose.OCR 23.10 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Převést poznámky na text – opravit chyby s Aspose OCR
 url: /cs/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod poznámek na text – oprava chyb pomocí Aspose OCR
 
 Pokud potřebujete **převést poznámky na text** a máte dost ručního opravování chyb OCR, jste na správném místě. Roury od ručně psaného textu často špatně interpretují písmena, vynechávají znaky nebo zaměňují podobné symboly, což vám zanechá šumivé výstupy vyžadující únavné čištění. Vestavěný engine pro kontrolu pravopisu v Aspose OCR automaticky **extrahuje čistý text** a lze jej rozšířit pomocí **vlastního slovníku** pro doménově specifické slovníky. V tomto **Java OCR tutoriálu** projdeme kompletním, spustitelným příkladem, který načte naskenovaný obrázek vašich poznámek, spustí OCR a vrátí upravený, prohledávatelný text.
@@ -268,10 +264,3 @@ Neváhejte upravit příklad, přidat vlastní slovníky a sdílet své zkušeno
 - [Jak OCR obrázek v Java ručně psaných poznámek s kontrolou pravopisu](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Detekce jazyka obrázku s Aspose OCR Java tutoriál](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extrahování textu z obrázku Java kompletní OCR průvodce s kontrolou pravopisu](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

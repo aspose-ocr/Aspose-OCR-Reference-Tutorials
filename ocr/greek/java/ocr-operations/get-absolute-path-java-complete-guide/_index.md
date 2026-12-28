@@ -73,10 +73,6 @@ title: Απόκτηση απόλυτης διαδρομής Java – πλήρη�
 url: /el/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη απόλυτης διαδρομής Java – πλήρης οδηγός
 
 Αν χρειάζεστε **απόλυτη διαδρομή Java** για έναν φάκελο που αποθηκεύει πόρους OCR, αυτός ο οδηγός σας δείχνει τον ακριβή κώδικα για τη διαμόρφωση και την ανάγνωση της θέσης. Στις πρώτες δύο προτάσεις θα δείτε πώς το Resources API επιλύει μια διαδρομή σε απόλυτη θέση στο σύστημα αρχείων.
@@ -260,8 +256,3 @@ Verified: directory exists.
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

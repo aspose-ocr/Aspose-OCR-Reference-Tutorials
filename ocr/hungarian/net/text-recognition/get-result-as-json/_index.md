@@ -10,10 +10,6 @@ url: /hu/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eredmény lekérése JSON formátumban OCR képfelismerésnél
 
 ## Bevezetés
@@ -127,10 +123,3 @@ A lépések követésével most már tudod, hogyan **használhatod az Aspose** O
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

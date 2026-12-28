@@ -48,10 +48,6 @@ title: Python में OCR का उपयोग कैसे करें –
 url: /hi/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR का उपयोग कैसे करें – छवियों से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **how to use OCR** को Python प्रोजेक्ट में कैसे उपयोग किया जाए? आप अकेले नहीं हैं। चाहे आप रसीद स्कैनर, दस्तावेज़ आर्काइवर बना रहे हों, या सिर्फ स्क्रीनशॉट को संपादन योग्य टेक्स्ट में बदलने के बारे में जिज्ञासु हों, **extract text from image** फ़ाइलों को निकालने की क्षमता एक गेम‑चेंजर है।
@@ -266,8 +262,3 @@ print("Recognized text:\n", ocr_result.text)
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

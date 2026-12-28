@@ -30,10 +30,6 @@ title: C#에서 손글씨 텍스트 인식하기 – 전체 단계별 가이드
 url: /ko/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 손글씨 텍스트 인식하기 – 전체 단계별 가이드
 
 손글씨 텍스트를 **인식**해야 하는데 어떤 API를 골라야 할지 고민되셨나요? 당신만 그런 것이 아닙니다—회의 메모부터 교실 화이트보드까지 손글씨는 어디에나 존재하고, 이를 검색 가능한 문자열로 바꾸는 일은 마법처럼 느껴질 수 있습니다.  
@@ -234,7 +230,6 @@ class Program
 
 ![손글씨 텍스트 인식 예시](/images/recognize-handwritten-text.png "OCR 엔진이 손글씨를 인식하는 스크린샷")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -242,8 +237,3 @@ class Program
 - [이미지에서 텍스트 추출 – Aspose.OCR로 라인 인식](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [언어 선택을 통한 C# 이미지 텍스트 추출 – Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR에서 사각형을 지정해 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

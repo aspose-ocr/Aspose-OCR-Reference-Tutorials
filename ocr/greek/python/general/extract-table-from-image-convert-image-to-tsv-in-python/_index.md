@@ -47,10 +47,6 @@ title: Εξαγωγή Πίνακα από Εικόνα – Μετατροπή Ε
 url: /el/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πίνακα από Εικόνα – Μετατροπή Εικόνας σε TSV με Python
 
 Έχετε αναρωτηθεί ποτέ πώς να εξάγετε έναν πίνακα από μια εικόνα χωρίς να τρελαίνεστε; Σε αυτό το σεμινάριο θα περάσουμε βήμα‑βήμα από το **πώς να εξάγετε δεδομένα πίνακα** από μια εικόνα χρησιμοποιώντας τη βιβλιοθήκη `aocr`, και στη συνέχεια θα μετατρέψουμε αυτά τα δεδομένα σε ένα τακτοποιημένο αρχείο TSV. Δεν υπάρχει μαγεία, μόνο μερικές γραμμές Python και λίγη επεξεργασία με τεχνητή νοημοσύνη.
@@ -263,7 +259,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
         writer = csv.writer(tsv_file, delimiter="\
 ```
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -271,8 +266,3 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να εξάγετε πίνακα από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

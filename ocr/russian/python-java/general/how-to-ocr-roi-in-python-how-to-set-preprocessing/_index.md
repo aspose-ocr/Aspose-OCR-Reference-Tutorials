@@ -22,10 +22,6 @@ title: Как выполнить OCR ROI в Python – Как задать пр
 url: /ru/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR ROI в Python – Как установить предобработку
 
 Когда‑нибудь задумывались **как выполнить OCR ROI** на шумном изображении счета без загрузки всей страницы в память? Вы не одиноки. Во многих реальных проектах нам требуется лишь несколько полей — имя клиента, адрес, итоги — поэтому сканировать весь документ избыточно.  
@@ -210,8 +206,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 Готовы к следующему шагу? Попробуйте скорректировать координаты ROI для другого типа документа или поэкспериментировать с дополнительными флагами предобработки, такими как `sharpen` или `noise_reduction`. Гибкость Aspose OCR позволяет адаптировать конвейер под практически любой уровень качества изображения.
 
 Если возникнут проблемы, проверьте вывод консоли на наличие пустых регионов и пересмотрите настройки предобработки. Приятного кодинга, и пусть ваш OCR будет всегда точным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

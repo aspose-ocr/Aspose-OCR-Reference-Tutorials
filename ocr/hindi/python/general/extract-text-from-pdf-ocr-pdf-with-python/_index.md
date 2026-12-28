@@ -23,10 +23,6 @@ title: PDF से टेक्स्ट निकालें – Python के 
 url: /hi/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF से टेक्स्ट निकालें – Python के साथ OCR PDF
 
 क्या आपको कभी **PDF से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन फ़ाइल सिर्फ एक स्कैन की हुई इमेज है? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब वे PDFs को सर्चेबल डेटा में बदलने की कोशिश करते हैं। अच्छी खबर? Aspose OCR for Python के साथ आप कुछ लाइनों में स्कैन किए गए PDF टेक्स्ट को कन्वर्ट कर सकते हैं, और जब आपके पास दर्जनों फ़ाइलें हों तो **batch OCR PDF processing** भी चला सकते हैं।
@@ -210,8 +206,3 @@ engine.dispose()
 ## पूर्ण एंड‑टू‑एंड उदाहरण
 
 Putting everything together, here’s a single
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

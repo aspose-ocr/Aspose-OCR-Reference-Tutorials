@@ -22,10 +22,6 @@ title: c# OCR 튜토리얼 – 스캔된 TIFF 파일의 배치 OCR 처리
 url: /ko/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 튜토리얼 – 스캔된 TIFF의 배치 OCR 처리
 
 스캔된 문서에서 **텍스트를 추출**하는 방법을 수동으로 입력하지 않고도 궁금해 본 적 있나요? 바로 **c# OCR 튜토리얼**이 해결해 줍니다. 이 가이드에서는 단일하고 깔끔한 호출 하나로 다중 페이지 TIFF를 검색 가능한 텍스트로 변환하는 과정을 단계별로 살펴보며, 배치 OCR 처리에 최적화된 방법을 소개합니다.
@@ -189,8 +185,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 자유롭게 실험해 보세요—자신만의 이미지 파일로 교체하고, 출력 형식을 조정하거나 결과를 데이터베이스에 연결해 보세요. C#에서 OCR 기본기를 마스터하면 가능성은 무한합니다.
 
 코딩 즐겁게, 그리고 스캔이 항상 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

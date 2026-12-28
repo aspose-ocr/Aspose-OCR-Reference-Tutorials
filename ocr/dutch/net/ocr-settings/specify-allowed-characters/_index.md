@@ -64,10 +64,6 @@ url: /nl/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te verbeteren – Toegestane tekens instellen met Aspose.OCR voor .NET
 
 In deze tutorial ontdek je **hoe je OCR** kunt verbeteren door **toegestane tekens op te geven** bij het gebruik van Aspose.OCR voor .NET. Het beperken van de OCR‑engine tot een bekende whitelist—bijvoorbeeld alleen cijfers—verhoogt de nauwkeurigheid, verkort de verwerkingstijd en elimineert ongewenste symbolen. Of je nu serienummers, factuur‑ID’s of meterstanden extraheert, de onderstaande stappen laten je deze techniek in enkele minuten toepassen.
@@ -205,11 +201,3 @@ Door deze stappen te volgen, heb je **geleerd hoe je OCR**‑nauwkeurigheid kunt
 - [OCR-afbeeldingsherkenningsinstellingen - Genegeerde tekens specificeren](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Afbeelding voorbewerken OCR met Aspose.OCR-filters voor .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe drempelwaarde in OCR-afbeeldingsherkenning in te stellen](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

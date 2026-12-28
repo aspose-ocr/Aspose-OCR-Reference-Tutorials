@@ -22,10 +22,6 @@ title: วิธีปรับปรุง OCR – แยกข้อควา�
 url: /th/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุง OCR – ดึงข้อความจากรูปภาพด้วย Aspose
 
 เคยสงสัยไหมว่า **how to improve OCR** จะทำอย่างไรเมื่อภาพต้นทางมีเม็ดสี, เอียง, หรือมีสัญญาณรบกวน? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ใบเสร็จที่เบลอหรือบัตรประจำตัวที่เอียงสามารถทำให้เครื่อง OCR มาตรฐานทำงานได้ล้มเหลวอย่างสิ้นเชิง  
@@ -189,8 +185,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![ตัวอย่างการปรับปรุง OCR](/images/aspose-ocr-example.png "การปรับปรุง OCR – ก่อนและหลังการใช้ตัวกรอง")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Automatikus nyelvfelismerés OCR-rel – Teljes Python útmutató
 url: /hu/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatikus nyelvfelismerés OCR-rel – Teljes Python útmutató
 
 Elgondolkodtál már azon, hogyan lehet egy OCR motor *kitalálni* egy beolvasott dokumentum nyelvét anélkül, hogy megmondanád, mire figyeljen? Pontosan ezt teszi a **automatikus nyelvfelismerés**, és igazi játék‑váltó, ha többnyelvű PDF-ekkel, utcajelzők fényképeivel vagy bármilyen, több írásrendszert keverő képpel dolgozol.  
@@ -236,8 +232,3 @@ Nyugodtan kísérletezz különböző képformátumokkal (`.jpg`, `.tif`), és f
 - [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [szöveg felismerése képen az Aspose OCR-rel több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

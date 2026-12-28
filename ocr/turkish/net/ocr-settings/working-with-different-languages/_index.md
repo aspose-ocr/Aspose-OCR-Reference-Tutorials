@@ -63,10 +63,6 @@ url: /tr/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# örneği – Aspose OCR ile .NET’te Metin Görüntüsü Tanıma
 
 ## Giriş
@@ -181,15 +177,8 @@ C: Aspose.OCR esas olarak basılı metne odaklanır, ancak `RecognizeImage` ça�
 **Test Edilen Sürüm:** Aspose.OCR 24.12 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Metin Görüntülerini Çıkarma – OCR Ayarları](/ocr/net/ocr-settings/)
 - [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

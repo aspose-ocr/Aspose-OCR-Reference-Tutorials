@@ -51,10 +51,6 @@ title: Распознавание текста из PNG в C# – Полный 
 url: /ru/net/text-recognition/recognize-text-from-png-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание текста из PNG в C# – Полный учебник по OCR
 
 Когда‑нибудь вам нужно было **recognize text from png** файлов в приложении C#, но вы не знали, какие шаги выполнить? Вы не одиноки. В этом руководстве мы пройдём процесс загрузки изображения для OCR, **convert image to text**, и, наконец, **extract text from image** — всё с помощью лёгкого OCR‑движка, который работает сразу же.
@@ -259,8 +255,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Извлечение текста из изображения с помощью Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Как использовать OCR — распознавание изображения без обнаружения текстовой области](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

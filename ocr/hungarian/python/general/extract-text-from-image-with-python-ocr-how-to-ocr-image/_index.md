@@ -57,10 +57,6 @@ title: Szöveg kinyerése képből Python OCR-rel – Hogyan OCR-eljük a képet
 url: /hu/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése Python OCR-rel – Hogyan OCR-eljünk képet
 
 Valaha is szükséged volt **kép szövegének kinyerésére**, de nem tudtad, melyik könyvtár kezeli a különös szimbólumokat, mint a “Ł”, “Ž”, vagy “ß”? Nem vagy egyedül. Sok valós projektben – gondolj beolvasott számlákra, többnyelvű táblákra vagy történelmi dokumentumokra – a **különleges karakterek felismerése** döntő lehet a használható adathalmaz és a zsákutca között.
@@ -294,8 +290,3 @@ Próbáld ki, finomítsd a nyelvi beállításokat, és nézd meg, hogyan válik
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

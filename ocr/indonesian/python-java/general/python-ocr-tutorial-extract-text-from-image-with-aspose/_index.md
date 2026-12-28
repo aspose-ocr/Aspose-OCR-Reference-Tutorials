@@ -23,10 +23,6 @@ title: Tutorial OCR Python – Ekstrak Teks dari Gambar dengan Aspose
 url: /id/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python – Ekstrak Teks dari Gambar dengan Aspose
 
 Pernah bertanya-tanya bagaimana cara mengambil teks dari kwitansi yang buram atau formulir yang dipindai tanpa menghabiskan berjam‑jam menulis regex khusus? Anda tidak sendirian. Dalam **python ocr tutorial** ini kami akan membahas cara memuat gambar untuk OCR, melakukan OCR di Python, dan akhirnya mengenali teks dari file kwitansi menggunakan perpustakaan Aspose OCR.  
@@ -223,8 +219,3 @@ Apa selanjutnya? Pertimbangkan menggabungkan filter Aspose Imaging untuk meningk
 Ada pertanyaan tentang penanganan PDF multi‑halaman atau skrip non‑Latin? Tinggalkan komentar—senang membantu!  
 
 **Siap meningkatkan otomatisasi dokumen Anda?** Ambil kode, coba dengan gambar berbeda, dan biarkan engine OCR melakukan pekerjaan berat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Ekstrak Tabel dari Gambar – Panduan OCR Langkah demi Langkah
 url: /id/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Tabel dari Gambar – Tutorial OCR Lengkap
 
 Pernahkah Anda perlu **extract tables from image** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika PDF atau tangkapan layar berisi data tabel yang harus menjadi baris dan kolom yang dapat diedit. Kabar baik? Beberapa baris kode Python, dipadukan dengan mesin OCR yang solid, dapat mengubah gambar itu menjadi spreadsheet yang dapat digunakan dalam hitungan detik.
@@ -240,8 +236,3 @@ Anda kini memiliki solusi lengkap end‑to‑end untuk **extract tables from ima
 Apa selanjutnya? Coba beri mesin OCR halaman PDF yang dirender sebagai gambar, atau bereksperimen dengan bahasa dan font yang berbeda. Anda juga dapat mengalirkan DataFrames langsung ke basis data atau alat pelaporan—imajinasi Anda adalah batasnya.
 
 Jika Anda menemukan panduan ini bermanfaat, silakan bagikan, beri bintang pada repositori yang menyimpan SDK, atau tinggalkan komentar dengan trik Anda sendiri. Selamat coding, semoga tabel Anda selalu terurai dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

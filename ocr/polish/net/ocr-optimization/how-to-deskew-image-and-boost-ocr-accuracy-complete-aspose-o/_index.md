@@ -73,10 +73,6 @@ title: Jak wyprostować obraz i zwiększyć dokładność OCR – Kompletny prze
 url: /pl/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz i zwiększyć dokładność OCR – Kompletny przewodnik Aspose OCR
 
 Prostowanie obrazu jest często pierwszą przeszkodą, gdy potrzebujesz wiarygodnych wyników OCR. W tym przewodniku pokażemy, jak wstępnie przetwarzać obraz pod OCR przy użyciu biblioteki Aspose.OCR, obejmując wszystko od ładowania obrazu do OCR, po rozpoznawanie tekstu z obrazu i w końcu jak poprawić dokładność OCR dzięki inteligentnemu potokowi filtrów.
@@ -300,8 +296,3 @@ Wypróbuj, eksperymentuj z dodatkowymi filtrami i obserwuj, jak wyniki OCR przec
 - [Przetwarzanie obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazu OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

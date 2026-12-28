@@ -52,10 +52,6 @@ title: Как распознавать арабский текст в C# – П
 url: /ru/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознать арабский текст в C# – Полное руководство
 
 Когда‑то задавались вопросом **как распознать арабский текст** с помощью C#, не тратя дни на поиски подходящей библиотеки? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно распознать арабский текст из PNG‑файла, особенно потому, что скрипты справа‑налево требуют особого внимания.  
@@ -252,8 +248,3 @@ engine.Configuration.Language = Language.Arabic | Language.English;
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

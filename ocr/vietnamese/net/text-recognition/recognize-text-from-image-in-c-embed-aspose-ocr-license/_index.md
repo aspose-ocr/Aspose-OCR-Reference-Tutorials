@@ -20,10 +20,6 @@ title: Nhận dạng văn bản từ hình ảnh trong C# – nhúng giấy phé
 url: /vi/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh trong C# – nhúng giấy phép Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** trong một ứng dụng C# chưa? Nhận dạng văn bản từ hình ảnh bằng Aspose OCR trở nên dễ dàng một khi bạn nhúng giấy phép một cách chính xác. Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **trích xuất văn bản bằng OCR** và trả lời câu hỏi còn tồn tại **cách nhúng giấy phép** mà không cần chạm vào hệ thống tệp.
@@ -213,8 +209,3 @@ Bây giờ bạn đã biết cách **nhận dạng văn bản từ hình ảnh**
 Tiếp theo là gì? Hãy thử đưa một loạt tệp vào engine, thử nghiệm các gói ngôn ngữ, hoặc chuyển đầu ra OCR vào một chỉ mục tìm kiếm. Mẫu tương tự—nhúng‑giấy phép → khởi tạo engine → tải hình ảnh → nhận dạng—cũng hoạt động cho PDF, TIFF đa trang và thậm chí các luồng camera trực tiếp.
 
 Có câu hỏi về các trường hợp đặc biệt hoặc cần trợ giúp gỡ lỗi một hình ảnh khó? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

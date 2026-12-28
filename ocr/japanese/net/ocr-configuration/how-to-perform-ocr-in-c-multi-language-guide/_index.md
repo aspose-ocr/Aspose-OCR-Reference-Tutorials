@@ -22,10 +22,6 @@ title: C#でOCRを実行する方法 – 多言語ガイド
 url: /ja/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを実行する方法 – マルチランゲージ ガイド
 
 複数の言語が含まれる画像で **OCR を実行する方法** を疑問に思ったことはありませんか？たとえば、ロシア語のレシートとヒンディー語のチラシが並んでいて、別々のツールを使い分けずに両方のテキストを取得したいとします。これは国際文書を扱う人にとって共通の悩みです。
@@ -235,8 +231,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 コーディングを楽しんで、テキスト抽出の冒険がエラーなく進むことを願っています！
 
 ![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

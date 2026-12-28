@@ -29,10 +29,6 @@ title: Hezké formátování JSON v Pythonu – Kompletní průvodce formátová
 url: /cs/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hezké formátování JSON v Pythonu – Kompletní průvodce formátováním a konverzí
 
 Už jste někdy potřebovali **pretty print JSON Python** a přemýšleli, proč výstup vždy vypadá jako jeden nepřehledný řádek? Nejste v tom sami. V mnoha projektech je surový řetězec JSON zamotaný chaos, což z debugování dělá hledání jehly v kupce sena.  
@@ -304,8 +300,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose OCR pro JSON výsledek při rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Jak používat Aspose OCR pro získání JSON výsledků při rozpoznávání obrázků](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Jak používat Aspose OCR pro JSON‑výsledky při rozpoznávání obrázků](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wstępne przetwarzanie obrazu OCR w C# – Kompletny przewodnik krok po k
 url: /pl/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie wstępne obrazu OCR w C# – Kompletny przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **przetworzyć wstępnie obraz OCR**, ponieważ zeskanowane zdjęcia zwracają zniekształcony tekst? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o paragonach, dowodach tożsamości czy odręcznych notatkach — surowy obraz rzadko jest gotowy do natychmiastowego rozpoznawania. Dobra wiadomość? Kilka prostych kroków przetwarzania wstępnego może znacząco zwiększyć dokładność, a wszystko to możesz zrobić w C# z Aspose.OCR.
@@ -228,8 +224,3 @@ Wypróbuj to na kilku różnych zdjęciach, baw się promieniem filtru i obserwu
 Szczęśliwego kodowania i niech Twój OCR zawsze odczytuje czysto! 
 
 ![przykład przetwarzania obrazu OCR](/images/preprocess-image-ocr.png "przetwarzanie obrazu OCR – przed i po przetworzeniu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

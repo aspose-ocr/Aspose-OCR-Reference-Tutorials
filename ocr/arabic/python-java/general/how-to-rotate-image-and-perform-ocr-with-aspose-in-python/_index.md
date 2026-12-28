@@ -25,10 +25,6 @@ title: كيفية تدوير الصورة وإجراء OCR باستخدام Aspo
 url: /ar/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تدوير الصورة وإجراء OCR باستخدام Aspose في Python
 
 هل تساءلت يومًا **كيفية تدوير الصورة** بحيث يمكن لمحرك OCR قراءة النص فعليًا؟ ربما قمت بمسح نموذج انتهى به الأمر مائلًا، أو أن صورة الكاميرا تحولت 90° باتجاه عقارب الساعة. في هذه الحالة يبدو النص جيدًا للعين البشرية، لكن محرك OCR يرى فوضى. الخبر السار؟ إنه سهل جدًا تصحيح الاتجاه، قص المنطقة التي تهمك، ثم استخراج النص — كل ذلك ببضع أسطر من Python ومكتبات Aspose.
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 - **التكامل** مع الأنظمة اللاحقة (مثال: تغذية البيانات المستخرجة إلى قاعدة بيانات)
 
 لا تتردد في تعديل الكود ليناسب حالتك الخاصة، وتمنياتنا لك بالبرمجة السعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

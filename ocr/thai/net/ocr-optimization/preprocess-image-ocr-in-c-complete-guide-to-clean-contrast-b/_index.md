@@ -22,10 +22,6 @@ title: การเตรียมภาพ OCR ด้วย C# – คู่ม
 url: /th/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพ OCR – การสกัดข้อความที่ทำความสะอาดและเพิ่มคอนทราสต์ใน C#
 
 เคยต้อง **preprocess image OCR** เพราะภาพต้นฉบับเอียง มีสัญญาณรบกวน หรืออ่านยากไหม? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น การสแกนใบเสร็จ, การดิจิไทซ์เอกสารเก่า, หรือการป้อนข้อมูลเข้าสู่ pipeline การเรียนรู้ของเครื่อง—ภาพดิบมักไม่สมบูรณ์แบบ  
@@ -224,8 +220,3 @@ class Program
 
 *Image illustrating the preprocessing pipeline*  
 ![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Çevrimdışı OCR Örneği
 url: /tr/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüden Metin Çıkarma – Çevrimdışı OCR Örneği
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu ama ağ‑bağımlı API'lerde takıldınız mı? Yalnız değilsiniz. Birçok geliştirici, OCR hizmeti çalışma zamanında dil paketlerini indirmeye çalıştığında, özellikle kısıtlı ortamlarda, bir engelle karşılaşıyor.
@@ -222,8 +218,3 @@ Tamamen çevrimdışı bir C# OCR iş akışı kullanarak **görüntüden metin 
 Kodu istediğiniz gibi değiştirmekten, daha fazla dil eklemekten veya çıktıyı bir veritabanına bağlamaktan çekinmeyin. Görüntüyü OCR için yükleme ve pasaport‑stili fotoğraftan metin tanıma temellerini kavradığınızda, sınır yoktur.
 
 Sorularınız mı var ya da kendi değişikliklerinizi paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

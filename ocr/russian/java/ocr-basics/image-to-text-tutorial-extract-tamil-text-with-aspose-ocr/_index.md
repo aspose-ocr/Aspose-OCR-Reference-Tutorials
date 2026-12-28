@@ -54,10 +54,6 @@ title: Извлечение тамильского текста – учебни
 url: /ru/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение тамильского текста – учебник по преобразованию изображения в текст с Aspose OCR
 
 В этом учебнике вы **извлечёте тамильский текст** из изображения с помощью Aspose OCR for Java. К концу руководства у вас будет исполняемая программа, которая преобразует любое чёткое изображение тамильского знака в редактируемые Unicode‑символы, без обращения к внешним облачным сервисам.  
@@ -263,11 +259,3 @@ Happy coding, and may your images always turn into perfect searchable text!
 - [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Получить OCR‑текст в Java: полный пример Aspose OCR](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Извлечение текста из изображений с помощью Aspose.OCR – разрешённые символы](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

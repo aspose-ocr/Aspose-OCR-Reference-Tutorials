@@ -47,10 +47,6 @@ title: 如何在 Java 中使用 Aspose OCR 將影像轉換為文字
 url: /zh-hant/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 的 Java 圖像文字辨識
 
 如果您需要 **ocr image to text in Java** 並且想要發現圖片所包含的語言，Aspose OCR 讓這變得輕鬆。於本教學中您將學習如何設定引擎、啟用自動語言偵測、從 PNG 中提取可搜尋的文字，並取得偵測到的語言代碼——全部不需撰寫自訂機器學習模型。
@@ -317,10 +313,3 @@ A: 是的，生產使用需具備有效的 Aspose OCR 授權；亦提供免費 3
 - [使用 Aspose OCR Java 教學偵測語言影像](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [在 Java 中完整的 Aspose OCR 指南：從影像讀取文字](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [使用 Aspose.OCR 偵測區域模式從影像提取文字（Java）](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

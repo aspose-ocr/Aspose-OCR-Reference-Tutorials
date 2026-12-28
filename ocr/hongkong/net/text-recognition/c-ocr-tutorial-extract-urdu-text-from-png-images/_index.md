@@ -21,10 +21,6 @@ title: C# OCR 教學 – 從 PNG 圖像中提取烏爾都語文字
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 教程 – 從 PNG 圖像提取烏爾都文字
 
 是否曾經需要一個 **c# ocr 教程**，能真正從 PNG 檔案中提取烏爾都文字？你並不孤單。在許多專案——發票處理、文件歸檔，甚至快速翻譯工具——你都會遇到必須辨識圖像文字資料的情況，而語言是關鍵。
@@ -225,8 +221,3 @@ class Program
 接下來，你可以嘗試在多頁 PDF（先將每頁轉為 PNG）上使用 **recognize text image**，或整合翻譯 API，自動將提取的烏爾都文字轉為英文。掌握此核心工作流程後，無所不能。
 
 祝程式開發愉快，願你的 OCR 結果清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

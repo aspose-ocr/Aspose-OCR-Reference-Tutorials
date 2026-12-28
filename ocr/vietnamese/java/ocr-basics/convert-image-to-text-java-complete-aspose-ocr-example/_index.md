@@ -31,10 +31,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản Java – Ví Dụ Toàn Di�
 url: /vi/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản Java – Hướng Dẫn Toàn Diện Aspose OCR
 
 Bạn đã bao giờ cần **convert image to text java** nhưng không chắc thư viện nào thực sự thực hiện công việc nặng? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi cố gắng đọc văn bản từ các tệp image java, chỉ để phát hiện rằng một engine OCR mạnh mẽ tạo ra sự khác biệt giữa một nguyên mẫu không ổn định và một giải pháp sẵn sàng cho sản xuất.
@@ -222,8 +218,3 @@ Có câu hỏi hoặc gặp ảnh khó xử lý? Hãy để lại bình luận b
 - [Nhận dạng văn bản trong ảnh với Aspose OCR – Hướng Dẫn Toàn Diện Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cách trích xuất văn bản từ ảnh từ URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 Aspose OCR 进行日语 OCR – 完整指南
 url: /zh/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 进行日文 OCR – 完整教程
 
 是否曾经想过 **如何进行日文 OCR**，当一张标志、收据或截图摆在你面前时？你并不是唯一遇到这个难题的人；许多开发者在构建多语言应用时都会碰到这个障碍。在本指南中，我们将向你展示 **如何进行日文 OCR**、从图片中 **提取日文文本**，并将该图像转换为可搜索的字符串——只需几行 C# 代码。
@@ -161,8 +157,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 现在，你已经掌握了使用 Aspose OCR 在 C# 中 **如何进行日文 OCR** 的完整、可投入生产的方案。通过创建引擎、启用日文、加载图像、运行 OCR、显示文本这五个步骤，你可以 **提取日文文本**、**将图像转换为文本**，并 **读取日文字符**，仅需几行代码。欢迎尝试批量处理、图像预处理或多语言支持，以便将该解决方案进一步贴合你的项目需求。
 
 祝编码愉快，愿你的下一个应用能够毫不费力地识别所有日文标识！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

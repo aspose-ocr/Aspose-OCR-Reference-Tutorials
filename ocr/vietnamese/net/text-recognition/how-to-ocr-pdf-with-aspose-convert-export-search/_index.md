@@ -24,10 +24,6 @@ title: 'Cách OCR PDF với Aspose: Chuyển đổi, Xuất và Tìm kiếm'
 url: /vi/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF với Aspose: Chuyển đổi, Xuất & Tìm kiếm
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** mà không phải chi tiêu một khoản lớn cho các dịch vụ bên thứ ba chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như tự động hoá hoá đơn, lưu trữ tài liệu cũ, hoặc đơn giản là làm cho hợp đồng đã quét có thể tìm kiếm—bạn cần một cách đáng tin cậy để lấy văn bản từ các hình ảnh ẩn trong PDF.  
@@ -268,8 +264,3 @@ Bước tiếp theo bạn có thể khám phá:
 - Kết hợp OCR với các API tóm tắt AI để tạo bản tóm tắt nhanh cho các hợp đồng dài.
 
 Hãy thử nghiệm, điều chỉnh các tùy chọn cho phù hợp với kịch bản của bạn, và để tự động hoá làm phần việc nặng. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

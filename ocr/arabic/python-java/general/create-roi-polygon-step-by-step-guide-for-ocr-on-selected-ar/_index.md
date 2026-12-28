@@ -22,10 +22,6 @@ title: إنشاء مضلع ROI – دليل خطوة بخطوة للتعرف ا�
 url: /ar/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مضلع ROI – دليل كامل لتقنية OCR على المنطقة المختارة
 
 هل احتجت يومًا إلى **إنشاء مضلع ROI** حتى تتمكن من تشغيل OCR على الجزء فقط من الصورة الذي يهم؟ ربما تقوم بمسح الإيصالات ضوئيًا ولا يهم سوى الإجماليات، أو لديك نموذج حيث لا يلزم قراءة حقل التوقيع فقط. في هذه الحالات، **ocr على المنطقة المختارة** يوفر الوقت ويزيد الدقة.  
@@ -213,8 +209,3 @@ print(result)
 جرّبه مع صورك الخاصة—عدّل الإحداثيات، أضف المزيد من المضلعات، أو اربط الناتج بقاعدة بيانات. السماء هي الحد عندما تتقن OCR القائم على المناطق.  
 
 هل لديك أسئلة أو تريد مشاركة حالة استخدام مميزة؟ اترك تعليقًا أدناه، وبرمجة سعيدة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 이미지에서 텍스트 추출 – 완전한 Aspose OCR 예제
 url: /ko/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지에서 텍스트 추출 – 완전한 Aspose OCR 예제
 
 이미지에서 텍스트를 **추출**해야 했지만 어떤 라이브러리가 UI를 반응형으로 유지할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 데스크톱 또는 웹 앱에서 무거운 OCR 작업을 호출하는 순간 전체 스레드가 멈춥니다—Aspose OCR의 비동기 기능을 발견하기 전까지.  
@@ -246,8 +242,3 @@ class AsyncOcrExample
 ---
 
 *행복한 코딩 되세요! 이미지에서 텍스트를 추출하는 과정에서 이상 현상이 발생했다면 아래에 댓글을 남겨 주세요—함께 문제를 해결해 봅시다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

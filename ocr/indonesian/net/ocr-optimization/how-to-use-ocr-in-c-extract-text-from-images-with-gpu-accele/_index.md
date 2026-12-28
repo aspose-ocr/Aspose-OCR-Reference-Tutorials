@@ -25,10 +25,6 @@ title: Cara Menggunakan OCR di C# – Mengekstrak Teks dari Gambar dengan Aksele
 url: /id/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **how to use OCR** dalam proyek .NET tanpa menulis ribuan baris kode? Mungkin Anda telah memindai file TIFF besar dan membutuhkan teks dengan cepat, atau Anda hanya ingin menghitung karakter untuk dasbor pelaporan. Bagaimanapun, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas cara mengekstrak teks dari gambar, menampilkan jumlah karakter, dan mempercepat proses dengan **GPU acceleration OCR** – semuanya dengan pustaka **C# Aspose OCR**.
@@ -306,8 +302,3 @@ Dari sini Anda dapat memperluas—menyimpan teks ke basis data, mengirimnya ke i
 - Menskalakan solusi di Azure Functions atau AWS Lambda dengan instance yang mendukung GPU.  
 
 Cobalah, pecahkan, lalu tingkatkan. Begitulah proyek OCR dunia nyata dibangun. Selamat coding, semoga pemindaian Anda selalu dapat dibaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

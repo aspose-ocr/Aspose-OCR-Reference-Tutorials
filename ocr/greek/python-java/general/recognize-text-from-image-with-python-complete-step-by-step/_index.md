@@ -45,10 +45,6 @@ title: Αναγνώριση κειμένου από εικόνα με Python –
 url: /el/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου από εικόνα – Πλήρης Python OCR Tutorial
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναγνωρίσετε κείμενο από εικόνα** χωρίς να πληρώνετε για μια υπηρεσία cloud; Δεν είστε ο μόνος. Είτε ψηφιοποιείτε παλιές αποδείξεις είτε εξάγετε λεζάντες από στιγμιότυπα οθόνης, η μετατροπή μιας εικόνας σε επεξεργάσιμο κείμενο είναι μια χρήσιμη δεξιότητα.
@@ -260,8 +256,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

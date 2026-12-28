@@ -57,10 +57,6 @@ title: Многоязычное OCR на Java — Полное пошагово�
 url: /ru/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Смешанное языковое OCR в Java – Полное пошаговое руководство
 
 Когда‑то вам понадобится **смешанное языковое OCR**, но вы не знали, как это реализовать в Java? Вы не одиноки. Будь то оцифровка старых документов, где чередуются английский и малаялам, или создание сканирующего приложения, поддерживающего несколько скриптов — задача реальна. В этом руководстве мы покажем, как **получить OCR‑текст** из bitmap‑изображения, содержащего оба языка, используя лаконичный **image to text Java**‑рабочий процесс.
@@ -267,8 +263,3 @@ mixed-ocr-demo/
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: ภาพเป็นข้อความด้วย Java – คู่
 url: /th/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – คู่มือการเตรียมข้อมูล OCR อย่างครบถ้วน
 
 เคยต้องการแปลงสแกนที่สั่นและมีเสียงรบกวนให้เป็นข้อความที่สะอาดและค้นหาได้ด้วย **image to text java** หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องต่อสู้กับภาพที่เอียง จุดรบกวน และการพิมพ์ที่คอนทราสต์ต่ำซึ่งทำให้ผลลัพธ์ OCR แย่ลง ข่าวดีคือ ด้วยบรรทัดโค้ด Aspose OCR Java เพียงไม่กี่บรรทัด คุณสามารถ **ปรับปรุงความแม่นยำของ OCR** อย่างมาก แม้กับภาพที่สกปรกที่สุด
@@ -189,8 +185,3 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 ต่อไปคุณจะทำอะไร? ลองนำข้อความที่สกัดออกไปใส่ในดัชนีการค้นหา, ป้อนให้โมเดลภาษาเพื่อสรุป, หรือทดลองใช้ฟิลเตอร์เตรียมข้อมูลอื่น ๆ เช่น การเพิ่มคอนทราสต์ ความเป็นไปได้ไม่มีที่สิ้นสุด และด้วยพื้นฐานที่เราตั้งไว้แล้ว การขยายต่อจะเป็นเรื่องง่ายเหมือนเค้ก
 
 ขอให้เขียนโค้ดสนุกและ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

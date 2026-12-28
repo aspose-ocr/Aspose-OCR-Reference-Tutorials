@@ -20,10 +20,6 @@ title: 如何在 Java 中透過進階前處理提升 OCR 效能
 url: /zh-hant/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中透過進階前處理提升 OCR 效能
 
 Ever wondered **how to improve OCR** results when your scans look like a mess?  Maybe the document is rotated, speckled with grainy artifacts, or just too low‑contrast to read.  The good news is that a handful of preprocessing steps can turn a shaky image into clean, machine‑readable text—no magic required.
@@ -201,8 +197,3 @@ Got more questions about OCR tricks or need help integrating this into a larger 
 ![如何改進 OCR 前處理](/images/ocr-preprocess-example.png "如何改進 OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

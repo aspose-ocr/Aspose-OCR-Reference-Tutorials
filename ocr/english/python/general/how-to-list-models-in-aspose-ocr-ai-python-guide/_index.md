@@ -22,10 +22,6 @@ title: How to List Models in Aspose OCR AI – Python Guide
 url: /python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to List Models in Aspose OCR AI – Python Guide
 
 Ever wondered **how to list models** that are already installed on your machine when working with Aspose OCR AI? You're not the only one hitting that wall. In many projects you need to verify the model folder, confirm which models are present, or even debug a missing model issue—all without leaving your Python REPL.
@@ -244,8 +240,3 @@ Happy coding, and may your model list always be up‑to‑date!
 ![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
 
 *Image alt text:* **how to list models screenshot** (fulfills primary keyword requirement).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

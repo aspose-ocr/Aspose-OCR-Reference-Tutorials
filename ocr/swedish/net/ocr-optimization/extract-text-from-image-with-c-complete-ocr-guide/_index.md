@@ -24,10 +24,6 @@ title: Extrahera text från bild med C# – Komplett OCR‑guide
 url: /sv/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – Komplett OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men resultaten var fulla av fel? Du är inte ensam; ett brusigt, snett foto kan göra även den bästa OCR-motorn till ett gissningsspel. Den goda nyheten? Med några förbehandlingssteg kan du dramatiskt förbättra noggrannheten och slutligen få ren, sökbar text.
@@ -226,8 +222,3 @@ Vi har gått igenom allt du behöver för att **extrahera text från bild** med 
 Redo för nästa utmaning? Försök att mata in den extraherade texten i ett fulltextsökindex, eller experimentera med handskrivna anteckningar genom att justera denoise‑styrkan. Himlen är gränsen när du har bemästrat grunderna i OCR‑förbehandling.
 
 Om du fann den här handledningen hjälpsam, ge den en stjärna på GitHub, dela den med en kollega eller lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

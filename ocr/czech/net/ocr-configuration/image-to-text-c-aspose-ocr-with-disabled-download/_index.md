@@ -49,10 +49,6 @@ title: obrázek na text C# – Aspose OCR s vypnutým stahováním
 url: /cs/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – Kompletní průvodce Aspose OCR
 
 Už jste někdy zkoušeli převést naskenovaný obrázek na editovatelný text pomocí **image to text c#**, jen abyste narazili na problém, když se knihovna pokusí za běhu stáhnout jazykové balíčky? Nejste v tom sami. V mnoha produkčních prostředích chcete vše udržet offline – žádné nečekané síťové volání, žádná skrytá latence. Proto vám tento průvodce přesně ukáže, jak **načíst image OCR**, vypnout funkci **disable automatic download** a nakonec **extrahovat cyrilický text** pomocí Aspose OCR.
@@ -230,8 +226,3 @@ Přesnost OCR klesá u špatné kvality obrazu. Před předáním OCR engine pro
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

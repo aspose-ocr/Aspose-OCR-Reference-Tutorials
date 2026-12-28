@@ -36,12 +36,6 @@ title: Extract Cyrillic Text and Convert Images to PDF/HTML with Aspose.OCR in C
 url: /net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use OCR in C# to extract Cyrillic text
 
 If you need to **how to use OCR** in C# for extracting Cyrillic text from scanned documents, this guide shows you a complete, ready‑to‑run solution. You’ll also learn how to **preprocess image for OCR**, and how to **convert image to PDF** or **convert image to HTML** once the text has been recognized.
@@ -177,11 +171,4 @@ You now know **how to use OCR** in C# to **extract Cyrillic text**, **preprocess
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use Aspose OCR: Preprocess Image OCR Filters for .NET]({{< relref "ocr/english/net/ocr-optimization/preprocessing-filters-for-image/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to Use Aspose OCR: Preprocess Image OCR Filters for .NET](../../ocr-optimization/preprocessing-filters-for-image/)

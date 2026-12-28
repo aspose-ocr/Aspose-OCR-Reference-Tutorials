@@ -23,10 +23,6 @@ title: Δημιουργία Πολυγώνου ROI – Οδηγός βήμα‑�
 url: /el/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ROI Polygon – Πλήρης Εκπαίδευση για OCR σε Επιλεγμένη Περιοχή
 
 Έχετε ποτέ χρειαστεί να **create ROI polygon** ώστε να εκτελείτε OCR μόνο στο τμήμα μιας εικόνας που έχει σημασία; Ίσως σαρώνετε αποδείξεις και μόνο τα σύνολα έχουν σημασία, ή έχετε μια φόρμα όπου μόνο το πεδίο υπογραφής χρειάζεται ανάγνωση. Σε αυτές τις περιπτώσεις, **ocr on selected area** εξοικονομεί χρόνο και αυξάνει την ακρίβεια.  
@@ -216,8 +212,3 @@ print(result)
 Δοκιμάστε το με τις δικές σας εικόνες—προσαρμόστε τις συντεταγμένες, προσθέστε περισσότερα πολύγωνα, ή συνδέστε το αποτέλεσμα με μια βάση δεδομένων. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε στην OCR με βάση περιοχών.  
 
 Έχετε ερωτήσεις ή θέλετε να μοιραστείτε μια ενδιαφέρουσα περίπτωση χρήσης; Αφήστε ένα σχόλιο παρακάτω, και καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

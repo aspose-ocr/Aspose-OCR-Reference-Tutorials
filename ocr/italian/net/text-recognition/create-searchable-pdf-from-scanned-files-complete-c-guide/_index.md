@@ -64,10 +64,6 @@ title: Crea PDF ricercabile da file scansionati – Guida completa C#
 url: /it/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da File Scansionati – Guida Completa C#
 
 Ti è mai capitato di **creare PDF ricercabile** da una pila di documenti scansionati senza sapere da dove cominciare? Non sei il solo. In molti flussi di lavoro d'ufficio, convertire un PDF scansionato in uno ricercabile è il collegamento mancante che trasforma immagini statiche in testo modificabile e indicizzabile.  
@@ -263,14 +259,8 @@ Sentiti libero di lasciare un commento se incontri difficoltà o vuoi condivider
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

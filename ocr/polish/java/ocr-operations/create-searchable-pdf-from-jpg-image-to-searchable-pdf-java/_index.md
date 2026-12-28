@@ -24,10 +24,6 @@ title: 'Utwórz przeszukiwalny PDF z JPG – Przewodnik Java: obraz na przeszuki
 url: /pl/java/ocr-operations/create-searchable-pdf-from-jpg-image-to-searchable-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z JPG – Przekształcenie obrazu w przeszukiwalny PDF w Javie
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z zeskanowanego obrazu, ale nie wiedziałeś, od czego zacząć? Nie jesteś jedyny — wielu programistów napotyka ten sam problem, gdy mają JPG, który musi być przeszukiwalny. Dobrą wiadomością jest to, że dzięki Aspose OCR for Java możesz zamienić ten obraz w w pełni przeszukiwalny PDF w zaledwie kilku linijkach kodu.
@@ -179,8 +175,3 @@ Wszystkie te operacje opierają się na tej samej podstawie, którą właśnie z
 Wypróbuj to na własnych dokumentach, dostosuj ustawienia języka w razie potrzeby i pozwól OCR wykonać ciężką pracę za Ciebie. Szczęśliwego kodowania!  
 
 ![Create searchable PDF example](placeholder.png){alt="Utwórz przeszukiwalny PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

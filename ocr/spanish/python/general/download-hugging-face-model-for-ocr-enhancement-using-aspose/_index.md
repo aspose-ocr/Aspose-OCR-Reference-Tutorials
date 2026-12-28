@@ -49,10 +49,6 @@ title: Descargar modelo de Hugging Face para mejorar OCR usando Aspose OCR
 url: /es/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Descargar modelo de Hugging Face para mejorar OCR con Aspose OCR
 
 ¿Alguna vez te has preguntado cómo **descargar un modelo de hugging face** y convertir un escaneo OCR tembloroso en texto limpio y legible? No eres el único: muchos desarrolladores se topan con el mismo problema cuando la salida cruda de OCR está llena de errores tipográficos y puntuación fuera de lugar.  
@@ -265,8 +261,3 @@ Ahora sabes **cómo descargar hugging face model**, conectar un post‑processor
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

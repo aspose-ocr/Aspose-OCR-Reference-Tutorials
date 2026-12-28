@@ -24,10 +24,6 @@ title: Tutorial OCR Python – Ekstrak Teks dari Gambar
 url: /id/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python – Ekstrak Teks dari Gambar
 
 Pernah bertanya-tanya bagaimana mengubah foto struk yang berantakan menjadi teks bersih yang dapat dicari? Anda tidak sendirian. Menurut pengalaman saya, hambatan terbesar bukanlah mesin OCR itu sendiri, melainkan cara menyiapkan gambar dalam format yang tepat dan mengekstrak teks polos tanpa masalah.  
@@ -226,8 +222,3 @@ Sekarang Anda telah menguasai **python ocr tutorial**, pertimbangkan untuk menje
 Silakan bereksperimen: coba format gambar yang berbeda, sesuaikan kontras, atau ganti bahasa. Lanskap OCR sangat luas, dan keterampilan yang baru Anda dapatkan merupakan fondasi yang kuat untuk proyek otomatisasi dokumen apa pun.
 
 Selamat coding, semoga teks Anda selalu dapat dibaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

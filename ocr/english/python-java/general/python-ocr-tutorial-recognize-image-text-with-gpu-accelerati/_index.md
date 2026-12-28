@@ -47,10 +47,6 @@ title: Python OCR Tutorial – Recognize Image Text with GPU Acceleration
 url: /python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Recognize Image Text with GPU Acceleration
 
 Ever wondered how to **recognize image text** in a Python script without spending hours tweaking settings? You're not the only one. In this **python ocr tutorial** we’ll show you a clean, end‑to‑end way to extract Spanish text from a high‑resolution picture, and we’ll throw GPU acceleration into the mix so the process runs lightning‑fast.
@@ -288,17 +284,10 @@ print(final_text)
 ✅ CUDA device detected: NVIDIA GeForce RTX 3080
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

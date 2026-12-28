@@ -23,10 +23,6 @@ title: Jak włączyć OCR w Javie przy użyciu Aspose – Przewodnik krok po kro
 url: /pl/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć OCR w Javie z Aspose – Kompletny poradnik
 
 Zastanawiałeś się kiedyś **jak włączyć OCR** w projekcie Java bez wprowadzania mnóstwa zależności? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą zeskanować zaszumiony obraz, wyodrębnić tekst i jednocześnie uzyskać przyzwoitą ortografię. W tym przewodniku pokażemy dokładnie **jak włączyć OCR** przy użyciu biblioteki Aspose OCR, jak załadować obraz do OCR oraz jak wbudowany korektor pisowni wykona swoją magię.
@@ -224,8 +220,3 @@ Teraz, gdy opanowałeś podstawy, rozważ dalsze eksploracje:
 ---
 
 *Miłego kodowania! Jeśli napotkasz problem, zostaw komentarz poniżej, a pomożemy rozwiązać go razem.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

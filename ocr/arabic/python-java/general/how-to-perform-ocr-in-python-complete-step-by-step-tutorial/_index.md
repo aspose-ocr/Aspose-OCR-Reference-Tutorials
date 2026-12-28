@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR في بايثون – دليل كامل خطو�
 url: /ar/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في بايثون – دليل خطوة بخطوة كامل  
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على صورة التقطتها لتوك على هاتفك؟ لست وحدك—فالمطورون في كل مكان يحتاجون إلى طريقة موثوقة للتعرف على النص من ملفات الصور دون التعامل مع مكتبات أصلية معقدة.  
@@ -177,8 +173,3 @@ python run_ocr.py
 لقد غطينا كل ما تحتاج معرفته لـ **كيفية تنفيذ OCR** في بايثون: تفعيل ترخيص تجريبي، إنشاء محرك، تحميل PNG، تشغيل التعرف، وطباعة النتيجة. ببضع أسطر فقط يمكنك **التعرف على النص من الصورة**، **استخراج النص من PNG**، و**تحويل الصورة إلى نص** لأي تطبيق لاحق.  
 
 جرّبه، عدّل إعدادات DPI أو اللغة، ودع المحرك يتولى الجزء الصعب. برمجة سعيدة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

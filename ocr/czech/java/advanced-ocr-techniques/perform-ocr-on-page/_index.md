@@ -37,12 +37,6 @@ url: /cs/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR konkrétní stránka Java – Java Optical Character Recognition tutoriál
 
 Pokud potřebujete **extrahovat text z obrázku v Javě**, zejména když vás zajímá jen jedna stránka, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.OCR. Provedeme vás nastavením prostředí, importem správných balíčků a psaním Java kódu, který provádí **ocr specific page java** okamžitě. Na konci pochopíte, proč zaměření na jedinou stránku může **zlepšit výkon OCR**, a budete mít znovupoužitelný úryvek pro jakýkoli projekt, který potřebuje přesné extrahování textu.
@@ -155,10 +149,3 @@ Nyní jste zvládli **jak provádět OCR konkrétní stránka java pomocí Aspos
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java příklad – Rozpoznávání řádků na obrázcích](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

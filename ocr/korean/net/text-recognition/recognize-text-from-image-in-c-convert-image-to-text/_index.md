@@ -44,10 +44,6 @@ title: C#에서 이미지의 텍스트 인식 – 이미지에서 텍스트로 �
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 텍스트 인식 – 이미지에서 텍스트 변환
 
 이미지에서 텍스트를 **인식**해야 했지만, 높은 라이선스 비용 없이 사용할 수 있는 라이브러리를 찾지 못하셨나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 Aspose OCR의 무료 Community 모드를 사용하여 **이미지를 텍스트로 변환**하고, jpg 파일에서 텍스트를 추출하며, 다국어 시나리오를 위해 **OCR 언어를 설정**하는 방법을 단계별로 안내합니다.
@@ -237,8 +233,3 @@ Hello World!
 - [Aspose.OCR를 사용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

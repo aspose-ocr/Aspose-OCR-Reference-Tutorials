@@ -20,10 +20,6 @@ title: 使用 Java 在圖像上執行 OCR – 完整 Aspose OCR 指南
 url: /zh-hant/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 執行影像 OCR – 完整 Aspose OCR 指南
 
 有沒有曾經需要 **在影像上執行 OCR** 檔案，但不知從何入手？或許你手上有幾張包含印地語文字的 PNG 截圖，想知道 Java 能否在不使用大型機器學習環境的情況下擷取文字。好消息是：可以，而且使用 Aspose OCR 非常簡單。
@@ -197,8 +193,3 @@ java -Dfile.encoding=UTF-8 -cp "libs/*" LanguageExample
 準備好接受下一個挑戰了嗎？試著將 `Language.HINDI` 換成 `Language.AUTO`，並輸入混合文字的文件，或嘗試 PDF 輸入（Aspose OCR 亦支援 PDF）。你也可以將此程式碼片段整合至 Spring Boot REST 端點，將 OCR 以 Web 服務形式提供。
 
 祝程式開發愉快，願你的影像永遠可讀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python에서 손글씨 인식하기 – OCR 엔진 튜토리얼
 url: /ko/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 손글씨 인식 – OCR Engine 튜토리얼
 
 손글씨를 **recognize handwritten text** 해야 할 때, “어디서 시작해야 할까?” 라는 막막함을 느낀 적 있나요? 당신만 그런 것이 아닙니다. 회의 필기를 디지털화하거나 스캔한 양식에서 데이터를 추출하든, 신뢰할 수 있는 OCR 결과를 얻는 것은 유니콘을 잡는 듯한 느낌일 수 있습니다.  
@@ -197,8 +193,3 @@ python handwriting_ocr.py
 - **UI integration:** Flask 또는 FastAPI와 결합해 웹 기반 업로드 서비스를 제공합니다.
 
 특정 이미지 포맷에 대한 질문이 있거나 모델 튜닝이 필요하면 아래 댓글로 알려 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

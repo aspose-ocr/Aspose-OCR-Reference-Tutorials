@@ -50,10 +50,6 @@ title: كيفية سرد النماذج باستخدام Aspose AI – دليل 
 url: /ar/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية سرد النماذج باستخدام Aspose AI – دليل شامل
 
 كيفية سرد النماذج باستخدام Aspose AI هو سؤال يظهر في اللحظة التي تبدأ فيها تجربة نماذج اللغة الكبيرة في بايثون. في هذا الدرس سنستعرض تمكين **auto download**، تكوين ذاكرة تخزين مؤقت محلية، وجلب نموذج مباشرة من Hugging Face—حتى تتمكن من البدء دون البحث عن الملفات يدوياً.
@@ -262,8 +258,3 @@ if __name__ == "__main__":
 - [كيفية تجميع صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [كيفية تعيين ترخيص Aspose OCR والتحقق منه في Java](/ocr/english/java/ocr-basics/set-license/)
 - [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

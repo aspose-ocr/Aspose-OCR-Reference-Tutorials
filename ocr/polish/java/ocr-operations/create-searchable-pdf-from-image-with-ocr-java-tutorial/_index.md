@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF z obrazu przy użyciu OCR – samouczek Java
 url: /pl/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF z obrazu przy użyciu OCR – Samouczek Java
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z zeskanowanego obrazu, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy próbują zamienić JPEG na PDF, który naprawdę można przeszukiwać.  
@@ -191,8 +187,3 @@ Teraz możesz **konwertować obraz na PDF**, **rozpoznawać tekst z obrazu** i *
 Masz pytania dotyczące przypadków brzegowych, licencjonowania lub optymalizacji wydajności? zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
 ![Diagram ilustrujący potok OCR – tworzenie przeszukiwalnego pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

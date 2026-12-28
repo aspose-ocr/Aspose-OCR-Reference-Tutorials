@@ -56,10 +56,6 @@ title: स्थानीय AI मॉडलों की सूची कैस
 url: /hi/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्थानीय AI मॉडल सूचीबद्ध करने और मॉडल कैश प्रबंधित करने का तरीका
 
 यदि आपको **स्थानीय AI मॉडल सूचीबद्ध** करने की आवश्यकता है, तो यह गाइड आपको कैश की जाँच करने, मॉडल जहाँ संग्रहीत होते हैं उस फ़ोल्डर को खोजने, और यह पुष्टि करने का विश्वसनीय तरीका दिखाता है कि AI इंजन चलाने के लिए तैयार है। चाहे आप विकास पर्यावरण को डिबग कर रहे हों या मॉडल उपलब्धता रिपोर्ट करने वाला टूल बना रहे हों, नीचे दिए गए चरण सभी आवश्यक चीज़ें कवर करते हैं।
@@ -280,8 +276,3 @@ INFO:root:AI engine ready for inference.
 - [कैसे जानकारी प्रदर्शित करें – स्थानीय मॉडल, नाम, आकार, अंतिम उपयोग सूचीबद्ध करें](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [कैश्ड मॉडल सूची – कैश फ़ोल्डर कैसे देखें और कैश डायरेक्टरी दिखाएँ](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [Python में फ़ाइलें कैसे हटाएँ – मॉडल कैश साफ़ करने का ट्यूटोरियल](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

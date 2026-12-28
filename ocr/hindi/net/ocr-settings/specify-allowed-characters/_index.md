@@ -62,10 +62,6 @@ url: /hi/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR को बेहतर बनाएं – Aspose.OCR for .NET के साथ अनुमत अक्षर सेट करें
 
 इस ट्यूटोरियल में आप **OCR को बेहतर बनाने** के लिए **अनुमत अक्षर निर्दिष्ट करने** की विधि सीखेंगे जब आप Aspose.OCR for .NET का उपयोग करेंगे। OCR इंजन को ज्ञात व्हाइटलिस्ट (जैसे केवल अंक) तक सीमित करने से सटीकता बढ़ती है, प्रोसेसिंग समय घटता है, और अनावश्यक प्रतीक हटते हैं। चाहे आप सीरियल नंबर, इनवॉइस आईडी, या मीटर रीडिंग निकाल रहे हों, नीचे दिए गए चरणों से आप इस तकनीक को कुछ ही मिनटों में लागू कर सकते हैं।
@@ -205,11 +201,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [OCR इमेज रिकग्निशन सेटिंग्स - अनदेखे अक्षर निर्दिष्ट करें](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Aspose.OCR फ़िल्टर्स के साथ इमेज OCR को प्री‑प्रोसेस करें](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू सेट करना](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

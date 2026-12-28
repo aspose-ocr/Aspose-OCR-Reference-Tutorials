@@ -24,10 +24,6 @@ title: Extraire du texte d'une image en C# – image en texte C# avec Aspose OCR
 url: /fr/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image en C# – Guide complet Aspose OCR
 
 Vous avez déjà eu besoin d'**extraire du texte d'une image** mais vous ne saviez pas quelle bibliothèque choisir ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à ce problème lorsqu'ils ont une capture d'écran PNG, une facture numérisée ou un panneau multilingue et souhaitent transformer les pixels en texte consultable.  
@@ -222,8 +218,3 @@ Vous venez d'apprendre comment **extraire du texte d'une image** en C# avec Aspo
 Prêt pour le prochain défi ? Essayez d'alimenter la chaîne extraite dans un index de recherche, de la traduire avec Azure Cognitive Services, ou de générer un PDF consultable avec la même couche de texte. Les possibilités sont infinies, et vous avez maintenant une base solide pour tout projet **c# image to text**.
 
 N'hésitez pas à expérimenter, ajuster les paramètres de langue, ou intégrer cet extrait dans une application plus grande. Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Szöveg felismerése képről C#-ban – lépésről‑lépésre Aspose O
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-step-by-step-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről C# – lépésről‑lépésre Aspose OCR útmutató
 
 Ha **szöveget kell felismerni képről** egy .NET alkalmazásban, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan lehet szöveget kinyerni PNG fájlokból, képet szöveggé konvertálni, és kezelni a cirill karaktereket – mindezt az Aspose.OCR könyvtárral C#‑hoz.
@@ -249,8 +245,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET‑hez használatával](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

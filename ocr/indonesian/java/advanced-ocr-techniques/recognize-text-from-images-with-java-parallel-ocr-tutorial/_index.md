@@ -47,10 +47,6 @@ title: Cara mengekstrak teks dari PNG di Java menggunakan OCR paralel
 url: /id/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari PNG di Java menggunakan OCR paralel
 
 Jika Anda perlu **mengekstrak teks dari PNG** dengan cepat dan dapat diandalkan, Anda berada di tempat yang tepat. Baik Anda mendigitalkan faktur, mengubah tangkapan layar menjadi catatan yang dapat dicari, atau membangun arsip berskala besar, mengonversi gambar menjadi teks adalah langkah penting. Dalam tutorial ini Anda akan mendapatkan contoh Java lengkap yang siap dijalankan yang menggunakan mesin paralel bawaan Aspose OCR untuk **mengekstrak teks dari PNG** secara skala.
@@ -296,11 +292,3 @@ Jika Anda menemukan keanehan atau memiliki ide untuk memperluas tutorial ini, ti
 - [Contoh Aspose OCR Java Mengonversi Gambar Menjadi Teks Cepat](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Panduan Pemrosesan Batch OCR Mengonversi Gambar Menjadi Teks di Java](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Contoh Aspose OCR Java Mengekstrak Teks Dari Gambar Dengan GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

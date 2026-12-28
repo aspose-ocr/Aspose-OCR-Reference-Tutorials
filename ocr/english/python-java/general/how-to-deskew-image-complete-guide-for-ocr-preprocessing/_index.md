@@ -29,10 +29,6 @@ title: How to Deskew Image – Complete Guide for OCR Preprocessing
 url: /python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image – Complete Guide for OCR Preprocessing
 
 Ever wondered **how to deskew image** files that look like they were taken from a crooked scanner?  You’re not the only one.  In many real‑world projects the first thing you have to do before you can **extract text from image** is straighten that wobble.  
@@ -215,17 +211,10 @@ What’s next on your OCR journey?  Try experimenting with:
 
 Feel free to drop a comment if you hit a snag, or share your own tweaks for handling especially stubborn scans.  Happy coding, and may your images always stay perfectly level!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

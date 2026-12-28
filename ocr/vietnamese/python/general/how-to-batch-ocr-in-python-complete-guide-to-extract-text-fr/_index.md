@@ -30,10 +30,6 @@ title: Cách thực hiện OCR hàng loạt trong Python – Hướng dẫn đ�
 url: /vi/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện Batch OCR trong Python – Hướng Dẫn Toàn Diện để Trích Xuất Văn Bản từ Hình Ảnh
 
 Nếu bạn đang tự hỏi **cách thực hiện batch OCR trong Python**, bạn đã đến đúng nơi. Bài hướng dẫn này cho bạn một cách nhanh chóng để **trích xuất văn bản từ hình ảnh** và **chuyển các trang đã quét thành văn bản** bằng một thể hiện của engine OCR. Không còn phải sao chép‑dán từng tệp một nữa—để mã thực hiện công việc nặng.
@@ -199,14 +195,8 @@ Những mẹo này giúp bạn mở rộng **xử lý batch OCR** từ vài tran
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

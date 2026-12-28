@@ -20,10 +20,6 @@ title: C#でバッチOCRを行う方法 – 画像からテキストを高速抽
 url: /ja/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でバッチOCRを実行する方法 – 画像からテキストを高速に抽出
 
 フォルダーに何百枚もの画像があるときに **バッチOCRをどうやって行うか** と疑問に思ったことはありませんか？ 開発者は、各ファイルごとにループを書かずに画像からテキストを抽出する方法を常に尋ねています。 良いニュースは、Aspose.OCR が数行の C# で **画像をテキストに変換** する、クリーンで並列処理対応の方法を提供してくれることです。
@@ -259,8 +255,3 @@ class Program
 次のステップに進む準備はできましたか？`OcrOutputFormat.PlainText` を `SearchablePdf` に置き換えて、検索可能な PDF の生成がいかに簡単かを試してみてください。また、`MaxDegreeOfParallelism` の異なる値を試して、マルチコアマシンで可能な限りミリ秒単位の性能向上を図ってみましょう。
 
 問題が発生した場合は、フォルダー パスを再確認し、画像が読み取れることを確認し、言語列挙型が画像内のテキストと一致しているかを検証してください。コーディングを楽しんで、OCR バッチが迅速かつ正確に動作しますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

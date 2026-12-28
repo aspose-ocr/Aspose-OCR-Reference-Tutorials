@@ -25,10 +25,6 @@ title: Удаление водяного знака оценки в Aspose OCR �
 url: /ru/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить водяной знак оценки – Полный учебник по лицензированию Java
 
 Когда‑нибудь задумывались, как **удалить водяной знак оценки** из вывода Aspose OCR без бесконечного всплывающего окна? Вы не одиноки. Во многих Java‑проектах первое, что появляется после пробного запуска, — это упорный водяной знак, и он быстро делает демонстрацию непрофессиональной.
@@ -205,8 +201,3 @@ try {
 Далее рассмотрите **как загрузить лицензию** для других продуктов Aspose (PDF, Words, Slides), используя тот же шаблон, или погрузитесь в расширенные настройки OCR, такие как языковые пакеты и пользовательские препроцессоры. Оба направления естественно продолжают освоенные вами концепции.
 
 Счастливого кодинга и наслаждайтесь результатами OCR без водяных знаков!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

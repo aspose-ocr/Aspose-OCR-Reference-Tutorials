@@ -24,10 +24,6 @@ title: Jak wykonać OCR na arabskich obrazach – wyodrębnić tekst w C#
 url: /pl/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR na arabskich obrazach – wyodrębnić tekst w C#  
 
 Zastanawiałeś się kiedyś **jak wykonać OCR** na arabskich obrazach, nie tracąc przy tym włosów? Nie jesteś jedyny — programiści nieustannie napotykają na problemy, gdy muszą odczytać tekst na obrazie zapisany w skryptach od prawej do lewej.  
@@ -222,8 +218,3 @@ Teraz wiesz **jak wykonać OCR** na arabskich obrazach, jak **wyodrębnić arabs
 Gotowy na kolejny wyzwanie? Spróbuj zmienić język na angielski, przetworzyć PDF lub zintegrować wynik z API tłumaczeniowym. Możesz także zbadać **wyodrębnianie tekstu jpg** równolegle przy użyciu `Parallel.ForEach` dla ogromnych zbiorów danych.
 
 Masz pytania dotyczące przypadków brzegowych, optymalizacji wydajności lub alternatywnych bibliotek? zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

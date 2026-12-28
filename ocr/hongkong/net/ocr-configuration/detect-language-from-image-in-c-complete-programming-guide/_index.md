@@ -63,10 +63,6 @@ title: 使用 C# 從圖像偵測語言 – 完整程式設計指南
 url: /zh-hant/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖片偵測語言（C#） – 完整程式指南
 
 有沒有想過 **從圖片偵測語言** 而不必把檔案上傳到外部服務？你並不孤單。許多開發者需要直接從照片中擷取多語言文字，然後根據引擎偵測出的語言進行後續處理。
@@ -305,8 +301,3 @@ A: 在乾淨且高解析度的圖片上，支援語言的偵測準確度超過 9
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

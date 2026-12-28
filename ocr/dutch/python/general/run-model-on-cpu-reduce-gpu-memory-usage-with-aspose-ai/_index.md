@@ -44,10 +44,6 @@ title: Model op CPU uitvoeren – GPU‑geheugengebruik verminderen met Aspose A
 url: /nl/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Model uitvoeren op CPU – GPU‑geheugengebruik verminderen met Aspose AI
 
 Heb je je ooit afgevraagd hoe je **model op CPU kunt uitvoeren** wanneer je server geen GPU beschikbaar heeft? Of misschien worstel je met out‑of‑memory‑fouten op een bescheiden GPU en moet je **GPU‑geheugengebruik verminderen** zonder te veel snelheid op te offeren. In deze gids lopen we precies dat door: een post‑processor koppelen, Aspose AI op de CPU initialiseren, en het aantal GPU‑lagen fijn afstellen om de geheugenvoetafdruk klein te houden.
@@ -207,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose OCR Tutorial – Optische tekenherkenning](/ocr/english/)
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

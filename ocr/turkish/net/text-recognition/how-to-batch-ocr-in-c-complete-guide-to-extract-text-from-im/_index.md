@@ -22,10 +22,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Görüntülerden Metin Çıkarma Tam
 url: /tr/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR Nasıl Yapılır – Görsellerden Metin Çıkarma Tam Kılavuzu
 
 Bir düzine taranmış makbuzu, her dosya için ayrı bir program yazmadan **toplu OCR** yapmayı hiç merak ettiniz mi? Siz tek başınıza değilsiniz. Birçok gerçek dünya projesinde, **görsellerden metin çıkarmak** ihtiyacı hızlı ve güvenilir bir şekilde günlük bir sıkıntıdır.  
@@ -190,8 +186,3 @@ Bu uzantıların tümü, az önce kurduğunuz aynı **c# OCR motoruna** dayanır
 Aspose'un `OcrEngine`i ile C#'ta **toplu OCR nasıl yapılır** konusunda yeni bilgi edindiniz. Motoru bir kez oluşturarak, görüntü dosyalarının bir listesini hazırlayarak ve `RecognizeBatch`i basit bir önizleme geri çağırmasıyla çağırarak, ölçekli bir şekilde **görsellerden metin çıkarabilirsiniz**. Daha yüksek doğruluk için motor ayarlarını düzenleyin, hata yönetimi ekleyin ve **toplu metin çıkarma** için üretime hazır bir işlem hattına sahip olun.
 
 Kodlamaktan keyif alın, ve OCR işlemleriniz hızlı ve hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

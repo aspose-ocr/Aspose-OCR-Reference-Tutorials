@@ -52,10 +52,6 @@ title: OCR orosz szöveg C#-ban – Teljes útmutató az Aspose OCR használatá
 url: /hu/net/text-recognition/ocr-russian-text-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR orosz szöveg C#‑ban – Teljes útmutató az Aspose OCR használatával
 
 Valaha szükséged volt arra, hogy orosz szöveget OCR‑elj C#‑ban, de nem tudtad, melyik könyvtárban bízhatsz? Nem vagy egyedül. A tiszta, olvasható karakterek kinyerése egy cirill képből úgy érezhető, mintha titkos üzeneteket fejtenél meg – különösen, ha nem állítottad be a megfelelő nyelvi modellt.
@@ -300,8 +296,3 @@ Van kérdésed vagy egy nehéz kép, ami nem működik? Írj egy megjegyzést al
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [szövegkép felismerése több nyelvhez az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Szöveg kinyerése képből az Aspose.OCR .NET használatával](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

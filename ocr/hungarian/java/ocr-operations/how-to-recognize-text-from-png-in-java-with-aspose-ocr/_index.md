@@ -35,10 +35,6 @@ title: Hogyan ismerjünk fel szöveget PNG-ből Java-ban az Aspose OCR segítsé
 url: /hu/java/ocr-operations/how-to-recognize-text-from-png-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel szöveget PNG‑ből Java‑ban az Aspose OCR‑rel
 
 Ha **szöveget szeretnél felismerni PNG** fájlokból egy Java‑alkalmazásban, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. A leírás végére képes leszel **szöveget kinyerni a képből**, egy beolvasott képet szöveggé konvertálni, és **képet betölteni OCR‑hez** az Aspose OCR könyvtár segítségével.
@@ -189,7 +185,6 @@ Ezek a kiterjesztések az ebben az útmutatóban bemutatott alapelveken épülne
 
 *Megtanultad, hogyan kell képet betölteni OCR‑hez, hogyan konvertálj beolvasott képet szöveggé, és hogyan olvass szöveget a képből Java kóddal az Aspose OCR‑rel. Alkalmazd ezt a mintát más képformátumokra, nyelvekre és telepítési scenáriókra, hogy erőteljes dokumentum‑automatizálási képességeket nyiss meg.*
 
-
 ## Mi legyen a következő tanulnivaló?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -197,8 +192,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Extract text from image java using Aspose OCR – guide](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

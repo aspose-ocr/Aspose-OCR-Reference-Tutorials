@@ -23,10 +23,6 @@ title: Nhận dạng văn bản tiếng Trung offline – Hướng dẫn OCR C# 
 url: /vi/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản tiếng Trung offline – Hướng dẫn OCR C# đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản tiếng Trung** từ một tệp PNG đã quét nhưng ứng dụng của bạn chạy trên máy không có internet? Bạn không phải là người duy nhất. Trong nhiều kịch bản doanh nghiệp—như máy chủ không kết nối mạng hoặc thiết bị hiện trường—phụ thuộc vào dịch vụ đám mây không phải là lựa chọn.  
@@ -203,8 +199,3 @@ Nếu bạn quan tâm tới việc trích xuất văn bản từ các định d�
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

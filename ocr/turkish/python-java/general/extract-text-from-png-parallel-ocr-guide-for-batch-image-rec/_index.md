@@ -26,10 +26,6 @@ title: PNG'den Metin Çıkarma – Toplu Görüntü Tanıma için Paralel OCR Re
 url: /tr/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Çıkarma – Toplu Görüntü Tanıma için Paralel OCR Rehberi
 
 PNG dosyalarından **metin çıkarmak** gerektiğinde, tek bir görüntünün işlenmesinin sonsuza kadar sürmesiyle takılıp kaldınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—fatura tarayıcıları, fiş dijitalleştiricileri veya arşivleme araçları gibi—hız önemlidir ve her PNG'yi tek tek işlemek yeterli olmaz.  
@@ -274,8 +270,3 @@ def main():
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

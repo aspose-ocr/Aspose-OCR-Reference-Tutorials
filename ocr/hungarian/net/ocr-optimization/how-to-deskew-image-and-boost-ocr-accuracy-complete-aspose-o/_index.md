@@ -73,10 +73,6 @@ title: Hogyan kiegyenesítsük a képet és növeljük az OCR pontosságát – 
 url: /hu/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését és növeljük az OCR pontosságát – Teljes Aspose OCR útmutató
 
 A kép dőlésének korrigálása gyakran az első akadály, amikor megbízható OCR eredményre van szükség. Ebben az útmutatóban végigvezetünk a kép OCR-hez való előfeldolgozásán az Aspose.OCR könyvtár segítségével, lefedve mindent a kép betöltésétől az OCR-hez, a szöveg felismerését a képről, egészen a OCR pontosságának javításáig egy okos szűrőcsővezeték segítségével.
@@ -300,8 +296,3 @@ Próbáld ki, kísérletezz további szűrőkkel, és nézd meg, ahogy az OCR er
 - [Kép előfeldolgozása OCR‑hez Aspose.OCR szűrőkkel .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Hogyan OCR‑eljünk képet – OCR végrehajtása képen OCR képfelismerésben](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

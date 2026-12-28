@@ -22,10 +22,6 @@ title: 이미지 기울기 보정 방법 – OCR 완전 가이드
 url: /ko/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – OCR 완전 가이드
 
 저렴한 스캐너에서 나온 이미지를 **how to deskew image**(이미지 기울기 보정) 해야 할지 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 구부러진 페이지는 비전문적으로 보이며, 무엇보다도 기울기가 **recognize text from image**(이미지에서 텍스트 인식)하려는 OCR 엔진의 정확도를 떨어뜨릴 수 있습니다.  
@@ -201,8 +197,3 @@ print(recognized_text)
 
 *Happy coding! If you run into trouble, drop a comment below—I'll be glad to help you fine‑tune the pipeline.*  
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남겨 주세요—파이프라인을 미세 조정하는 데 기꺼이 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

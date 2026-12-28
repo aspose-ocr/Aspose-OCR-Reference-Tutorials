@@ -72,10 +72,6 @@ title: C#'ta OCR için Görüntü Ön İşleme – Tam Programlama Rehberi
 url: /tr/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR için Görüntü Ön İşleme – Tam Programlama Rehberi
 
 Kaynak resim düşük kontrastlı veya gürültülü olduğunda **OCR için görüntü ön işleme** nasıl yapılır hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—taranmış faturalar, bulanık makbuzlar veya eski belgeler—ham görüntü güvenilir metin çıkarımı için yeterli değildir.
@@ -341,8 +337,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [.NET'te OCR Görüntü Tanıma İçin Eşik Değerini Ayarlama](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [.NET için Aspose.OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

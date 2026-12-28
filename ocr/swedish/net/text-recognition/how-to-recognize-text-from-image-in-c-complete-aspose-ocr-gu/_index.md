@@ -26,10 +26,6 @@ title: Hur man känner igen text från bild i C# – Komplett Aspose OCR-guide
 url: /sv/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man känner igen text från bild – Komplett Aspose OCR-guide
 
 Har du någonsin funderat på **hur man känner igen text från bild** när filen är enorm och din CPU känns som om den sitter i trafik? Du är inte ensam. I många verkliga projekt—tänk fakturaskanning eller batcharkivering av dokument—är flaskhalsen vanligtvis OCR-steget, inte resten av pipeline:n.
@@ -235,8 +231,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

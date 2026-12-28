@@ -22,10 +22,6 @@ title: จดจำข้อความลายมือใน Python – บ�
 url: /th/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความลายมือใน Python – บทแนะนำ OCR Engine
 
 เคยต้อง **จดจำข้อความลายมือ** แต่รู้สึกติดขัดที่ “จะเริ่มจากตรงไหนดี?” หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นการแปลงบันทึกการประชุมเป็นดิจิทัลหรือดึงข้อมูลจากแบบฟอร์มที่สแกน ผลลัพธ์ OCR ที่เชื่อถือได้บางครั้งก็เหมือนตามหาม้ายในตำนาน  
@@ -197,8 +193,3 @@ python handwriting_ocr.py
 - **UI integration:** ผสานกับ Flask หรือ FastAPI เพื่อให้บริการอัปโหลดผ่านเว็บ
 
 มีคำถามเกี่ยวกับรูปแบบไฟล์ภาพใดเป็นพิเศษหรืออยากปรับแต่งโมเดล? แสดงความคิดเห็นด้านล่างได้เลย, แล้วขอให้เขียนโค้ดสนุกนะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

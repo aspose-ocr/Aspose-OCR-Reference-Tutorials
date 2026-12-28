@@ -26,10 +26,6 @@ title: Jak dávkově provádět OCR soubory v C# – kompletní ukázkový kód
 url: /cs/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět dávkové OCR soubory v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli nad **jak provádět dávkové OCR** zásobník PDF a skenovaných obrázků, aniž byste museli psát samostatnou smyčku pro každý soubor? Nejste v tom sami. Většina vývojářů narazí na tento problém, když potřebují získat text z desítek stránek najednou. Dobrá zpráva? S Aspose OCR můžete předat kolekci souborů jedinému enginu a nechat ho udělat těžkou práci.  
@@ -217,8 +213,3 @@ Spusťte `dotnet run` ze složky projektu a sledujte, jak se konzole zaplní ext
 - **Alternative libraries**: Porovnejte Aspose OCR s Tesseract.NET, pokud hledáte open‑source řešení – oba mohou **extrahovat text ze skenovaného pdf**, ale liší se licencí a přesností „out‑of‑the‑box“.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

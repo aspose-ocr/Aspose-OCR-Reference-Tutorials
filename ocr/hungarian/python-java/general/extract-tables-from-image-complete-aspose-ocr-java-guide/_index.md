@@ -25,10 +25,6 @@ title: Képből táblázatok kinyerése – Teljes Aspose OCR Java útmutató
 url: /hu/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok kinyerése képből – Teljes Aspose OCR Java útmutató
 
 Valaha is szükséged volt **extract tables from image** fájlok kinyerésére, de mindig akadályba ütköztél? Lehet, hogy egy beolvasott nyugtát vagy egy lefotózott számlát tartasz, és a táblázatos adatok egy PNG-ben rejtőznek. Ebben az útmutatóban pontosan megmutatjuk, hogyan *load image for OCR*, hogyan alakítsuk a képet strukturált sorokká, és **convert image table text**-et olyan formába, amellyel Java-ban dolgozhatsz.  
@@ -244,8 +240,3 @@ Ezután próbáld meg az eredményt CSV fájlba láncolni, a sorokat relációs 
 Van kérdésed az alacsony felbontású nyugták kezelésével vagy a kötegelt feldolgozásra való skálázással kapcsolatban? Hagyj egy megjegyzést alább, és jó kódolást!  
 
 ![Képből kinyert táblázatok példája](https://example.com/assets/extract-tables-from-image.png "Képből kinyert táblázatok – minta kimenet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

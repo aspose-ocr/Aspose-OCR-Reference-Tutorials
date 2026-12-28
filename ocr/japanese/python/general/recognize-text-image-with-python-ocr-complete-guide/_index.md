@@ -27,10 +27,6 @@ title: Python OCRでテキスト画像を認識する – 完全ガイド
 url: /ja/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR でテキスト画像を認識する – 完全ガイド
 
 重いフレームワークを導入せずに、**テキスト画像**を Python スクリプトで認識したいと思ったことはありませんか？同じ悩みを持つ開発者は多いです。スクリーンショットやスキャンしたレシート、シンプルな PNG を読み込み、テキストを取得したいというニーズです。  
@@ -240,17 +236,10 @@ Python で **recognize text image** を行う、コンパクトかつ本番環�
 
 ![recognize text image example](placeholder.png)
 
-
 ## What Should You Learn Next?
-
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能習得や別実装アプローチの探求に役立ちます。
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

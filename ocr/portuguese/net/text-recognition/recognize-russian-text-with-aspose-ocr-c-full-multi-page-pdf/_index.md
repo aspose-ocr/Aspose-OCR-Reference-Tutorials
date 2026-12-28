@@ -24,10 +24,6 @@ title: reconheça texto russo com Aspose OCR C# – Guia completo de PDF multip�
 url: /pt/net/text-recognition/recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto russo com Aspose OCR C# – Tutorial Completo de PDF Multi‑Página
 
 Já precisou **reconhecer texto russo** em um PDF que mistura idiomas e se perguntou como fazer isso sem precisar de uma ferramenta separada para cada página? Você não está sozinho. Em muitos projetos reais você receberá um único PDF que contém inglês, russo e até chinês em páginas diferentes, e ainda assim deseja uma saída de texto única e limpa.
@@ -218,8 +214,3 @@ Resumindo:
 Sinta‑se à vontade para adaptar esse padrão a documentos maiores, adicionar tratamento de erros ou conectar os resultados a um índice de busca. A ideia central — seleção de idioma por página — permanece a mesma, e é o que torna o **reconhecimento de texto russo** confiável em PDFs de idiomas mistos.
 
 Tem um cenário diferente, como escanear imagens em vez de PDFs? O mesmo motor funciona; basta substituir `OcrImage.FromFile` por `OcrImage.FromStream` ou `FromBitmap`. Boa codificação, e que seu OCR seja sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man ein Bild mit Aspose OCR entzerrt – Vollständige C#‑Anleitung
 url: /de/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild mit Aspose OCR entneigt – Vollständige C#‑Anleitung
 
 Wie man ein Bild entneigt, ist ein häufiges Hindernis, wenn man versucht, Text aus einem schiefen Foto zu extrahieren. Wenn Sie jemals Schwierigkeiten hatten, **Bild für OCR vorzubereiten**, werden Sie ein sauberes, gerade Bild zu schätzen wissen, das zudem **Rauschen reduziert**, bevor Sie **Text aus Bild erkennen**.  
@@ -219,8 +215,3 @@ Unten steht eine Platzhalter‑Illustration, die das ursprüngliche schiefe Bild
 Wir haben **wie man ein Bild entneigt** mit Aspose OCR behandelt, **Bild für OCR vorbereiten** mit Rauschreduzierung erklärt und gezeigt, wie man **Text aus Bild erkennt** in C#. Durch das Verketten von `AdaptiveDeskewFilter`, `NoiseReductionFilter` und einem optionalen `ColorChannelFilter` erhalten Sie eine robuste Pipeline, die bei den meisten realen Fotos funktioniert.
 
 Was kommt als Nächstes? Versuchen Sie, den Rot‑Kanal‑Filter zu ersetzen durch
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

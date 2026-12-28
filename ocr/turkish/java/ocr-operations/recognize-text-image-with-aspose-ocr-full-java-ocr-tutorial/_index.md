@@ -23,10 +23,6 @@ title: java ocr örneği – Aspose OCR ile Metin Görüntüsünü Tanıma – T
 url: /tr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java ocr örneği – Metin Görüntüsü Tanıma – Tam Aspose OCR Java Öğreticisi
 
 Eğer **java ocr örneği** arıyorsanız ve **görüntüden metin çıkarma** işlemini hızlı ve güvenilir bir şekilde yapmak istiyorsanız, doğru yerdesiniz. Birçok gerçek‑dünya projesinde en büyük engel OCR motoru değil, doğru yapılandırmayı elde etmektir—özellikle GPU hızlandırması ve yüksek doğruluk istediğinizde. Bu öğretici, **OCR ön işleme nasıl yapılır** gösteren, Aspose OCR’ın akıcı builder’ını kullanan ve ileride **OCR ile aranabilir PDF** oluşturma ipuçları veren tam, çalıştırılabilir bir Java programı üzerinden sizi yönlendirecek.
@@ -204,8 +200,3 @@ C: `PreprocessFilter` enum’u `GaussianBlur`, `MedianFilter`, `ContrastStretch`
 **Son Güncelleme:** 2026-02-27  
 **Test Edilen Versiyon:** Aspose.OCR 23.10 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

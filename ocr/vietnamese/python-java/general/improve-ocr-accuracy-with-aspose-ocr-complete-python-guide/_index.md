@@ -62,10 +62,6 @@ title: Cải thiện độ chính xác OCR với Aspose OCR – Hướng dẫn P
 url: /vi/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện độ chính xác OCR với Aspose OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ cần **cải thiện độ chính xác OCR** nhưng kết quả vẫn giống như chữ rác chưa? Bạn không phải là người duy nhất. Dù bạn đang số hoá các hoá đơn cũ hay trích xuất dữ liệu từ các biên lai đa ngôn ngữ, một engine OCR không ổn định có thể biến một nhiệm vụ đơn giản thành cơn ác mộng.
@@ -287,8 +283,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Trích xuất Văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

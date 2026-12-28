@@ -20,10 +20,6 @@ title: 從圖像提取表格 – 步驟式 OCR 指南
 url: /zh-hant/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取表格 – 完整 OCR 教學
 
 曾經需要 **從圖像提取表格** 但不知從何入手嗎？你並不孤單。許多開發者在 PDF 或螢幕截圖中遇到必須轉換成可編輯列與欄的表格資料時會卡住。好消息是？只要幾行 Python 程式碼，加上穩定的 OCR 引擎，就能在數秒內把圖片變成可使用的試算表。
@@ -253,8 +249,3 @@ Row2Col1   Row2Col2   Row2Col3
 接下來可以嘗試把 PDF 頁面先轉成圖像再套用，或是測試不同語言與字型。你也可以直接把 DataFrame 輸入資料庫或報表工具——想像力是唯一的限制。
 
 如果你覺得本指南對你有幫助，歡迎分享、為提供 SDK 的倉庫加星，或在下方留言分享你的技巧。祝開發順利，願你的表格永遠能被完美解析！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

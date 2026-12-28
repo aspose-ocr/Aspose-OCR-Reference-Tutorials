@@ -23,10 +23,6 @@ title: How to Deskew Image in C# – Complete OCR Pre‑Processing Guide
 url: /net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image in C# – Complete OCR Pre‑Processing Guide
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? You’re not the only one. Scanned documents are often askew, noisy, or low‑contrast, and that messes with any text‑recognition attempt.  
@@ -257,8 +253,3 @@ We’ve covered **how to deskew image** using Aspose.OCR, demonstrated a full **
 Next steps? Try experimenting with different filter strengths, add a `BinarizationFilter` for pure black‑and‑white output, or feed the cleaned image into a downstream NLP pipeline. The same pattern works for receipts, passports, and historic documents alike.
 
 Got more questions about **how to use OCR** in other languages or frameworks? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

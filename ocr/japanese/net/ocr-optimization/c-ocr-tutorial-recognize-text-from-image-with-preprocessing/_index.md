@@ -21,10 +21,6 @@ title: C# OCRチュートリアル：前処理で画像からテキストを認�
 url: /ja/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr チュートリアル – 前処理付きで画像からテキストを認識する
 
 画像からテキストを認識する方法を、フィルタの調整に何週間も費やさずに C# アプリケーションで実現したいと思ったことはありませんか？ あなたは一人ではありません。この **c# ocr tutorial** では、テキストを読み取るだけでなく **OCR 用に画像を前処理** して精度を向上させる、完全に実行可能なサンプルを順を追って解説します。
@@ -221,8 +217,3 @@ PDF を OCR したい場合は、各ページを画像に変換（例: `Aspose.P
 ぜひ色々試してみてください。別のフィルタに差し替えたり、コントラストレベルを微調整したり、結果を大規模なデータ パイプラインに統合したりできます。この概念はどの OCR ライブラリにも当てはまり、前処理が半読まれた請求書と完璧にキャプチャされた文書の差を生むことが多いです。
 
 さらに質問がありますか？ 手書き文字の処理や数千ファイルのバッチ処理に興味がある場合は、コメントを残してください。一緒にそのシナリオを探求しましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

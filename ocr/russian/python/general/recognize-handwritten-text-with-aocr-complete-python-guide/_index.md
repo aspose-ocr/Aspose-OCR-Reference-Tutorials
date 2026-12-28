@@ -64,10 +64,6 @@ title: Распознавание рукописного текста с пом�
 url: /ru/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание рукописного текста с Aocr – Полное руководство по Python
 
 Когда‑нибудь задумывались, как **распознать рукописный текст** на фотографии, не теряя волосы? Вы не одиноки. Будь то оцифровка заметок с совещаний, обработка форм или просто игра с ИИ для удовольствия, получение чистого, пригодного для поиска текста из каракули может ощущаться как магия.  
@@ -272,8 +268,3 @@ Aocr работает с отдельными изображениями. Есл
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak používat OCR v Pythonu – průvodce krok za krokem
 url: /cs/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Pythonu – krok za krokem průvodce
 
 Pokud potřebujete **jak používat OCR** pro převod naskenovaných dokumentů nebo snímků obrazovky na editovatelný text, tento tutoriál ukazuje kompletní řešení v Pythonu. Naučíte se rozpoznávat text z obrázku, extrahovat text z obrázku, převést obrázek na text a vyčistit OCR text pomocí lehkého AI post‑processoru.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extrahovat text z obrázku s Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

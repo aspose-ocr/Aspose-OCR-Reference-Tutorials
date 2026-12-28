@@ -20,10 +20,6 @@ title: 如何在 C# 中进行 OCR – 将图像转换为 JSON 的指南
 url: /zh/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 将图像转换为 JSON 指南
 
 是否曾想过 **如何在 C# 中执行 OCR** 来处理收据、发票或任何扫描文档？你并不是唯一有此困惑的人。许多开发者在需要提取文本 *并* 保持布局时会遇到瓶颈，而不想花费数小时编写自定义解析器。
@@ -242,8 +238,3 @@ Console.WriteLine(plainText);
 接下来可以尝试将 JSON 写入数据库、在 UI 上可视化边界框，或批量处理多个 OCR 任务。你也可以探索 Aspose 的其他功能，如手写识别或条形码检测——这些都能自然地融入同一流水线。
 
 如果遇到问题，请回顾 “Load Image File C#” 部分的故障排查技巧，或查阅 Aspose 的详细文档以获取高级设置。祝编码愉快，玩转图像到结构化数据的转换！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

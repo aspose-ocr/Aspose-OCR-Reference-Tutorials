@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 在 C# 中识别印地语文本
 url: /zh/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 C# 中识别印地语文本
 
 是否曾需要从扫描的收据中**识别印地语文本**，但不确定哪个库能够处理非拉丁字符？你并不孤单。在许多项目中，最大的障碍不是 OCR 引擎本身——而是弄清楚如何*设置 OCR 语言*，以便下载并缓存正确的模型。  
@@ -213,8 +209,3 @@ class LanguageModuleExample
 从这里开始，你可以尝试批量处理、集成翻译 API，甚至构建一个小型桌面扫描器，自动从收据中提取印地语数据。  
 
 如果对处理低质量扫描件或组合多语言包有疑问，请留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

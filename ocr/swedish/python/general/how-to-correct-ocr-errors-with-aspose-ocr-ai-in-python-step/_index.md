@@ -23,10 +23,6 @@ title: Hur du rättar OCR‑fel med Aspose OCR AI i Python – Steg‑för‑ste
 url: /sv/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man korrigerar OCR-fel med Aspose OCR AI i Python
 
 Har du någonsin undrat **hur man korrigerar OCR**-utdata utan att spendera timmar på manuell redigering? Du är inte ensam. Enligt min erfarenhet stöter de flesta utvecklare på samma hinder: OCR-motorn spottar ut text fylld med stavfel, och den efterföljande logiken stannar upp.  
@@ -225,8 +221,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

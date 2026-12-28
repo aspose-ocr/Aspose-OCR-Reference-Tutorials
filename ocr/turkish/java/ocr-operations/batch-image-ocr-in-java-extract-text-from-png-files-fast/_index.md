@@ -23,10 +23,6 @@ title: Java'da Toplu Görüntü OCR – PNG Dosyalarından Metni Hızlıca Çık
 url: /tr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Toplu Görüntü OCR – PNG Dosyalarından Metni Hızlıca Çıkar
 
 Bir klasördeki PNG taramalarına **toplu görüntü OCR** çalıştırmanız ve hız konusunda endişelenmeniz hiç oldu mu? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—fatura dijitalleştirme, taranmış kitapların arşivlenmesi veya makbuzların işlenmesi—geliştiricilerin **PNG'den metin çıkarması** hızlı ve güvenilir bir şekilde gerekir.  
@@ -227,8 +223,3 @@ Bir sonraki adım için hazır mısınız? Dili Fransızcaya değiştirin, özel
 İyi kodlamalar, metin çıkarımınız hızlı ve kusursuz olsun! 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Paralel OCR çalışanlarının birden çok PNG dosyasını işlediği diyagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

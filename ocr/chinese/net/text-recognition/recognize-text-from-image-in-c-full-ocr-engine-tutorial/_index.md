@@ -27,10 +27,6 @@ title: 在 C# 中从图像识别文本 – 完整 OCR 引擎教程
 url: /zh/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中识别文本（C#） – 完整 OCR 引擎教程
 
 是否曾经需要 **recognize text from image**，却不确定该选哪个 C# 库？你并不孤单——开发者们经常为将扫描的收据、截图或手写笔记转换为可搜索文本而苦恼。好消息是？使用现代 **OCR engine C#**，只需几行代码即可完成，并且可以 **convert image to JSON** 或 **convert image to XML** 以供后续处理。
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Как извлечь текст из JPG‑изображения с п�
 url: /ru/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из JPG‑изображения с помощью Python OCR
 
 Если вам нужно **извлечь текст из JPG‑изображения** быстро, это руководство покажет вам полный рабочий процесс на Python, который сочетает базовый OCR с исправлением на основе ИИ. К концу урока у вас будет готовый к запуску скрипт, который выдаст чистый, индексируемый текст из любой JPG‑фотографии.
@@ -217,8 +213,3 @@ python extract_text_from_jpg.py YOUR_DIRECTORY/sample.jpg
 
 - [Преобразовать изображение в текст: извлечение текста из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Как запустить OCR для счетов — извлечение текста из изображения с помощью Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

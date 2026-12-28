@@ -66,10 +66,6 @@ url: /sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bild till text i Java: OCR på BufferedImage med Aspose.OCR
 
 ## Introduktion
@@ -209,18 +205,11 @@ A: Ladda din licensfil med `License license = new License(); license.setLicense(
 **Testat med:** Aspose.OCR for Java 24.11 (senaste vid skrivande)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Extrahera text från bilder – OCR-grunder med Aspose.OCR för Java](/ocr/java/ocr-basics/)
 - [Extrahera text från bild Java med Aspose.OCR Detektera områden‑läge](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

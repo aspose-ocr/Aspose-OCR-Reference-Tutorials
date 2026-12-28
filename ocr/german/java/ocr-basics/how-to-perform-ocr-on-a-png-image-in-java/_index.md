@@ -53,10 +53,6 @@ title: Wie man OCR auf einem PNG‑Bild in Java durchführt
 url: /de/java/ocr-basics/how-to-perform-ocr-on-a-png-image-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR auf einem PNG‑Bild in Java durchführt
 
 Wenn Sie **OCR ausführen** müssen, ist das **Durchführen von OCR** in Java für viele Automatisierungsaufgaben unverzichtbar. Ob Sie Belege digitalisieren, gescannte Dokumente indexieren oder ein durchsuchbares Foto‑Archiv erstellen – die Fähigkeit, **Text aus Bild**‑Dateien zu **extrahieren** spart unzählige manuelle Stunden.
@@ -299,17 +295,10 @@ String cleaned = recognizedText.replaceAll("[\\r\\n]+", " ").trim();
 | **Setzen Sie `tesseract.setPageSegMode(ITesseract.PSM_AUTO)`** nur, wenn das Layout unbekannt ist; wählen Sie sonst einen spezifischen Modus (z. B. `PSM_SINGLE_BLOCK`). |
 | **Cache die `ITesseract`‑Instanz** |
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

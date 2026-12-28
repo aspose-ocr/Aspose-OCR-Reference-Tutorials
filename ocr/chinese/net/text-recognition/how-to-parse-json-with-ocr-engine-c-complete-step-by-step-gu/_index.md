@@ -23,10 +23,6 @@ title: 如何使用 OCR 引擎 C# 解析 JSON – 完整的逐步指南
 url: /zh/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR 引擎 C# 解析 JSON – 完整分步指南
 
 有没有想过 **how to parse json** 直接来自 OCR 引擎的 JSON？你并不孤单。大多数开发者都会遇到同样的难题——获取原始 JSON 后，如何提取有用的信息，如置信度分数或实际文本。在本指南中，我们将一步步演示如何加载用于 OCR 的图像、运行 OCR 识别，最后 **how to parse json** 并以干净、可维护的方式进行解析。
@@ -272,8 +268,3 @@ Passport No: 123456789
 答：在获取 `result.Text` 后，调用 `File.WriteAllText(@"output.json", result.Text);`。随后可使用 `JObject.Parse(File.ReadAllText(...))` 重新加载。
 
 ## 接下来
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 画像の認識方法 – 画像認識パイプラインを自動化す�
 url: /ja/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像認識の方法 – 画像認識パイプラインを自動化する
 
 何千行ものコードを書かずに **画像を認識する方法** を知りたくありませんか？ 同じ壁にぶつかる開発者は多く、最初に数十枚や数百枚の画像を処理しようとするときに悩むものです。朗報です！ いくつかのシンプルな手順で、バッチ処理、実行、クリーンアップまで自動で行う本格的な画像認識パイプラインを構築できます。
@@ -236,8 +232,3 @@ free_resources()
 - CSV ライターをクラウドストレージバケットに接続し、分散ワーカー間で **画像認識を自動化** する。  
 
 自由に実験し、失敗し、そして修正してください。これが画像認識パイプラインを真にマスターする方法です。質問や改善案があれば、下のコメント欄にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

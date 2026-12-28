@@ -60,10 +60,6 @@ title: Εκτέλεση OCR σε εικόνα με το Aspose – Πλήρης 
 url: /el/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα με το Aspose – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε εικόνα** αρχεία, αλλά τα αποτελέσματα ήταν θολά, έλειπαν χαρακτήρες ή ήταν εντελώς λανθασμένα; Δεν είστε μόνοι—η σάρωση αποδείξεων, τιμολογίων ή χειρόγραφων σημειώσεων συχνά μετατρέπεται σε παιχνίδι εικασίας. Σε αυτόν τον οδηγό θα σας δείξουμε έναν πρακτικό τρόπο να **φορτώσετε εικόνα για OCR**, να την καθαρίσετε και τελικά να **εξάγετε κείμενο από απόδειξη** με εμφανή **βελτίωση της ακρίβειας του OCR**.
@@ -263,8 +259,3 @@ namespace ReceiptOcrDemo
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

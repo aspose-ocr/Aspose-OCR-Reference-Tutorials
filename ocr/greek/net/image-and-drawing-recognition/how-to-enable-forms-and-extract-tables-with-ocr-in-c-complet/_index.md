@@ -50,10 +50,6 @@ title: Πώς να ενεργοποιήσετε τα forms c# και να εξά
 url: /el/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε τη φόρμα c# και να εξάγετε πίνακες με OCR σε C#
 
 Αν χρειάζεστε **enable forms c#** κατά την επεξεργασία τιμολογίων, αποδείξεων ή οποιασδήποτε δομημένης σάρωσης, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε επίσης **how to extract tables c#** από την ίδια εικόνα και να εκτελέσετε OCR στην εικόνα με μία κλήση. Στο τέλος του tutorial θα έχετε ένα έτοιμο προς εκτέλεση πρόγραμμα κονσόλας C# που εντοπίζει πίνακες, εξάγει ζεύγη κλειδί‑τιμή και εκτυπώνει τα πάντα στην κονσόλα.
@@ -331,10 +327,3 @@ public class OcrDemo
 - [Πώς να εφαρμόσετε άδεια στο Aspose OCR βήμα προς βήμα οδηγός C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Πώς να ενεργοποιήσετε GPU για Aspose OCR βήμα προς βήμα οδηγός](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

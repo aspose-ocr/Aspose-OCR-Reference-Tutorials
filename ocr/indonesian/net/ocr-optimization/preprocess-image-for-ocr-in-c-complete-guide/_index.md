@@ -51,10 +51,6 @@ title: Pra-proses Gambar untuk OCR di C# – Panduan Lengkap
 url: /id/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR in C# – Panduan Lengkap
 
 Pernah bertanya-tanya mengapa hasil OCR Anda terlihat berantakan meskipun foto sumbernya cukup jelas? Faktanya, kebanyakan mesin OCR—termasuk Aspose OCR—mengharapkan gambar yang bersih dan ter‑align dengan baik. **Preprocess image for OCR** adalah langkah pertama untuk mengubah pemindaian yang goyah dan kontras rendah menjadi teks yang tajam dan dapat dibaca mesin.
@@ -167,8 +163,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menggunakan AspOCR: Filter OCR Pratinjau Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

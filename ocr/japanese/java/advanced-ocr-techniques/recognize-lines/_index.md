@@ -67,12 +67,6 @@ url: /ja/java/advanced-ocr-techniques/recognize-lines/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – 画像内の行を認識する
 
 ## はじめに
@@ -201,10 +195,3 @@ A: はい。Aspose のウェブサイトから無料トライアルを [here](ht
 - [Aspose.OCR の検出領域モードを使用した Java での画像からテキスト抽出](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR を使用した画像からのテキスト抽出 – 許可文字](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

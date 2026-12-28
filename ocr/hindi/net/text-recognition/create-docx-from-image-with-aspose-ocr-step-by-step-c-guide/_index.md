@@ -24,10 +24,6 @@ title: Aspose OCR के साथ इमेज से docx बनाएं – 
 url: /hi/net/text-recognition/create-docx-from-image-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से docx बनाएं – पूर्ण Aspose OCR C# ट्यूटोरियल
 
 क्या आपको जल्दी **create docx from image** करने की जरूरत है? Aspose OCR के साथ आप यह काम कुछ ही C# लाइनों में कर सकते हैं। चाहे आप स्कैन किए हुए कॉन्ट्रैक्ट्स को डिजिटल बना रहे हों या हाथ से लिखे नोट्स को एडिटेबल Word फ़ाइल में बदल रहे हों, यह गाइड आपको पूरी प्रक्रिया से ले जाता है—कोई रहस्य नहीं, सिर्फ स्पष्ट कोड।
@@ -219,8 +215,3 @@ DOCX file created.
 इस बुनियाद के साथ आप **extract text from image**, **convert image to word**, और अपने प्रोजेक्ट्स में “**how to use Aspose** for OCR image to docx” का आत्मविश्वास से उत्तर दे सकते हैं। विभिन्न इमेज फ़ॉर्मेट्स के साथ प्रयोग करें, सेव ऑप्शन्स को ट्यून करें, और अपनी ऑटोमेशन को तेज़ होते देखें।
 
 और आइडिया हैं? कमेंट छोड़ें, अपने प्रयोग शेयर करें, या अगले चैप्टर को एक्सप्लोर करें—शायद एक फुल‑फ़ीचर डॉक्यूमेंट कन्वर्ज़न API बनाना। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

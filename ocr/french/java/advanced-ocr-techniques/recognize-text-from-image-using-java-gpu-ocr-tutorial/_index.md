@@ -64,10 +64,6 @@ title: Reconnaître du texte à partir d'une image avec Java – Tutoriel OCR GP
 url: /fr/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'une image avec Java – tutoriel OCR GPU
 
 Vous êtes‑vous déjà demandé comment **reconnaître du texte à partir d'une image** dans une application Java sans bloquer le CPU à mort ? Vous n'êtes pas le seul. Lorsque vous lancez un TIFF de plusieurs mégaoctets sur une bibliothèque OCR classique, l'interface se fige, le serveur s'étouffe, et vous commencez à remettre en question chaque décision de conception que vous avez prise.  
@@ -266,14 +262,8 @@ Si le moteur OCR ne parvient pas à localiser le GPU, vous verrez un avertisseme
 
 ## Conclusion
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Extraire du texte d'images – Bases de l'OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
 - [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

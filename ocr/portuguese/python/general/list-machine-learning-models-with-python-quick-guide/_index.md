@@ -24,10 +24,6 @@ title: Listar modelos de aprendizado de máquina com Python – Guia rápido
 url: /pt/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # listar modelos de aprendizado de máquina – Um tutorial completo em Python
 
 Já se perguntou como **listar modelos de aprendizado de máquina** que já estão instalados na sua estação de trabalho? Talvez você esteja depurando um pipeline, ou simplesmente queira confirmar que a versão correta de um modelo está presente antes de iniciar o treinamento. A boa notícia é que você não precisa vasculhar pastas ou fazer adivinhações com truques de linha de comando—Python pode dizer exatamente o que está disponível, direto do seu script.
@@ -188,8 +184,3 @@ Se estiver curioso sobre integrações mais profundas, explore a documentação 
 ---
 
 *Feliz codificação! Se este guia ajudou você a listar seus modelos, sinta‑se à vontade para compartilhar suas próprias adaptações nos comentários. Quanto mais soubermos sobre como gerenciar inventários de modelos de IA, mais suaves serão nossos projetos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

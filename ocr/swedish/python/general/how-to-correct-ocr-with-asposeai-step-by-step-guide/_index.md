@@ -25,10 +25,6 @@ title: Hur du korrigerar OCR med AsposeAI – steg‑för‑steg guide
 url: /sv/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man korrigerar ocr – en komplett AsposeAI-handledning
 
 Har du någonsin undrat **hur man korrigerar ocr**‑resultat som ser ut som en rörig röra? Du är inte ensam. I många verkliga projekt är den råa text som en OCR‑motor spottar ut full av stavfel, brutna radbrytningar och rena nonsens. Den goda nyheten? Med Aspose.OCR:s AI‑postprocessor kan du rensa upp det automatiskt—utan manuella regex‑gymnastik.
@@ -270,8 +266,3 @@ Försök öka `context_size` till `4096`. Längre kontext låter modellen beakta
 
 ### 4. *Kan jag använda en annan HuggingFace‑modell?*
 Absolut. Byt bara ut `hugging_face_repo_id` mot ett annat repo som innehåller en GGUF‑fil kompatibel med `int8`‑kvantiseringen. Keep
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

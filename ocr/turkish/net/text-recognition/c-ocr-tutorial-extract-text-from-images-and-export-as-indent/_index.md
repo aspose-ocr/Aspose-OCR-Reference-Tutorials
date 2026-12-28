@@ -25,10 +25,6 @@ title: c# OCR öğretici – Görüntülerden Metin Çıkar ve Girintili JSON Ol
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Görüntülerden Metin Çıkar ve Girintili JSON Olarak Dışa Aktar
 
 Hiç **c# ocr tutorial**'a ihtiyaç duydunuz mu, ki metin fotoğrafından doğrudan güzel formatlanmış bir JSON dosyasına gitsin? Tek başınıza değilsiniz. Birçok projede – fatura tarama, fiş ayrıştırma ya da hatta basit meme‑metni çıkarma gibi – bir PNG dosyası elde eder ve özel bir tanıyıcı yazmadan kelimeleri nasıl çıkaracağınızı merak edersiniz.  
@@ -242,8 +238,3 @@ Kodlamaktan keyif alın ve OCR veri akışlarınız her zaman doğru olsun!
 ---  
 
 ![c# ocr tutorial diyagramı](image.png "OCR akışını gösteren diyagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

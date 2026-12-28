@@ -56,10 +56,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫ
 url: /vi/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong Python – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không biết bắt đầu từ đâu? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **tải hình ảnh để OCR**, **thực hiện OCR trong Python**, và **chuyển đổi biên lai sang JSON**—tất cả chỉ với một vài dòng mã.
@@ -257,8 +253,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

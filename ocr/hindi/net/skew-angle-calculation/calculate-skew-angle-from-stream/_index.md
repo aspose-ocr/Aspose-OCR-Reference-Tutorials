@@ -64,10 +64,6 @@ url: /hi/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में स्ट्रीम से स्क्यू एंगल कैसे गणना करें – इमेज रिकग्निशन ट्यूटोरियल
 
 ## परिचय
@@ -190,11 +186,3 @@ Aspose.OCR की अधिक क्षमताओं का पता लग�
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Use OCR – Calculate Skew Angle from URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

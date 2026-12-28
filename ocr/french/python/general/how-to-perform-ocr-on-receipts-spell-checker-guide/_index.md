@@ -48,10 +48,6 @@ title: Comment effectuer l'OCR sur les reçus – Guide du correcteur orthograph
 url: /fr/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer la reconnaissance OCR sur les reçus – Guide du correcteur orthographique
 
 Vous vous êtes déjà demandé **comment effectuer de l'OCR** sur un reçu sans perdre patience ? Vous n'êtes pas seul. Dans de nombreuses applications réelles—suivi de dépenses, outils de comptabilité, ou même un simple scanner de listes de courses—vous devez **extraire du texte à partir d'images de reçus** et vous assurer que ce texte soit lisible. La bonne nouvelle ? En quelques lignes de Python et Aspose AI, vous pouvez obtenir une chaîne propre, corrigée orthographiquement, en quelques secondes.
@@ -239,17 +235,10 @@ Si vous souhaitez **extraire du texte à partir de reçus** à grande échelle, 
 
 Bon codage, et que vos reçus soient toujours lisibles !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

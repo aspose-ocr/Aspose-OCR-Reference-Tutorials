@@ -17,10 +17,6 @@ title: ดึงข้อความจากภาพด้วย Python – �
 url: /th/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพด้วย Python – คู่มือ Async OCR
 
 เคยต้องการ **extract text from image Python** สคริปต์แต่รู้สึกติดขัดที่ส่วน OCR ไหม? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อมีเอกสารสแกนและต้องการแปลงเป็นข้อความที่ค้นหาได้โดยไม่ต้องบิดหัวของตัวเอง
@@ -183,8 +179,3 @@ if __name__ == "__main__":
 - ผสานกับเว็บเฟรมเวิร์กอย่าง FastAPI เพื่อสร้างบริการ OCR แบบ RESTful  
 
 ขอให้เขียนโค้ดอย่างสนุกและเพลิดเพลินกับการแปลงรูปสแกนให้เป็นข้อความที่ค้นหาและแก้ไขได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

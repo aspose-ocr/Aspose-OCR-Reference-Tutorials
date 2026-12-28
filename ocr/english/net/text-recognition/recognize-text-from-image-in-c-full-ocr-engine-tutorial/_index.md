@@ -26,10 +26,6 @@ title: Use Aspose OCR to Recognize Text from Image in C# – Full OCR Engine Tut
 url: /net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Aspose OCR to Recognize Text from Image in C# – Full OCR Engine Tutorial
 
 Ever needed to **recognize text from image** but weren't sure which C# library to pick? You're not the only one—developers constantly wrestle with turning scanned receipts, screenshots, or handwritten notes into searchable text. The good news? With a modern **OCR engine C#** you can do it in just a few lines, and then **convert image to JSON** or **convert image to XML** for downstream processing.
@@ -252,8 +248,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

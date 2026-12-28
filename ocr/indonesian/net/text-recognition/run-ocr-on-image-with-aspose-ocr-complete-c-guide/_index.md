@@ -23,10 +23,6 @@ title: Jalankan OCR pada Gambar dengan Aspose OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar dengan Aspose OCR – Panduan Lengkap C#
 
 Pernah perlu **menjalankan OCR pada file gambar** tetapi tidak yakin harus mulai dari mana? Dalam banyak aplikasi dunia nyata – misalnya pemindai faktur atau pelacak kwitansi – rintangan pertama adalah mendapatkan teks yang dapat diandalkan dari JPEG. Kabar baiknya? Dengan Aspose OCR Anda dapat **menjalankan OCR pada file gambar** hanya dengan beberapa baris kode C#, dan Anda juga akan belajar cara **mengekstrak teks dari jpg**, **memproses gambar untuk OCR**, serta **memuat gambar untuk OCR** tanpa harus mencari-cari di dokumentasi yang tersebar.
@@ -227,8 +223,3 @@ Silakan bereksperimen dengan kombinasi filter yang berbeda, paket bahasa, atau b
 ---
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose OCR untuk pengaturan lanjutan. Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

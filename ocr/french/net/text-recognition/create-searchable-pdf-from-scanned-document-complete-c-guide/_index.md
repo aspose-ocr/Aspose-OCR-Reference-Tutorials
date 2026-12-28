@@ -24,10 +24,6 @@ title: Créer un PDF consultable à partir d'un document numérisé – Guide co
 url: /fr/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'un document numérisé – Guide complet C#  
 
 Vous avez déjà eu besoin de **create searchable PDF** à partir d'une numérisation papier mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils sont confrontés pour la première fois à une pile de PDF uniquement image. La bonne nouvelle, c'est qu'avec quelques lignes de C# et Aspose OCR, vous pouvez **convert scanned PDF**, extraire le texte caché, et obtenir un fichier qui se comporte comme n'importe quel PDF natif.  
@@ -244,8 +240,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **create searchable PDF** 
 Et ensuite ? Essayez de traiter des lots dans un service en arrière‑plan, expérimentez le prétraitement d'image personnalisé, ou alimentez le texte extrait dans un moteur de recherche plein texte. Le ciel est la limite une fois que vous avez maîtrisé les bases de **how to OCR PDF**.
 
 Si vous avez trouvé ce guide utile, partagez‑le, laissez un commentaire avec votre cas d'utilisation, ou explorez nos autres tutoriels sur la manipulation de PDF et l'automatisation de documents. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

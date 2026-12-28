@@ -48,10 +48,6 @@ title: Jak používat OCR v Javě s Aspose – Kompletní průvodce
 url: /cs/python-java/general/how-to-use-ocr-in-java-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Javě s Aspose – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak používat OCR** v Java projektu, aniž byste si trhali vlasy kvůli konfiguraci? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují rychle **extrahovat text z obrázku**, zejména když jsou zdrojové skeny šikmé nebo psány v neznámém jazyce.
@@ -268,17 +264,10 @@ Máte otázky nebo chcete sdílet výsledky? Zanechte komentář níže nebo mě
 
 ![Jak používat OCR v Javě příklad](/images/ocr-java-example.png "Jak používat OCR v Javě – ukázkový screenshot Aspose")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak používat OCR – pokročilé techniky s Aspose.OCR pro Javu](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

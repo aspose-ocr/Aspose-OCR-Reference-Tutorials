@@ -54,10 +54,6 @@ title: How to Perform OCR in Python – Complete Aspose OCR & AI Guide
 url: /python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in Python – Complete Aspose OCR & AI Guide
 
 Ever wondered **how to perform OCR** in Python without wrestling with low‑level image tricks? You’re not alone. In this tutorial we’ll walk through loading an image for OCR, running plain text extraction, and then polishing the output with Aspose’s AI post‑processor. By the end you’ll have a ready‑to‑use script that turns noisy scans into clean, searchable text—no extra services required.
@@ -280,17 +276,10 @@ Absolutely. Just change `model_config.hugging_face_repo_id` to any GGUF‑compat
 - **Watch out for:** Extremely long documents (> 5000 characters). The model’s context window is limited to 1024 tokens in the example; split the text into paragraphs before sending it to the AI.
 - **Security note:** If you’re running this in a regulated environment, make sure the model download URL is whitelisted. The `allow_auto_download` flag can
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

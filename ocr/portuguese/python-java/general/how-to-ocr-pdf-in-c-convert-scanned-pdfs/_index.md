@@ -25,10 +25,6 @@ title: Como fazer OCR de PDF em C# – Converter PDFs escaneados
 url: /pt/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em PDF em C# – Converter PDFs escaneados
 
 Já precisou **how to OCR PDF** mas ficou preso em um arquivo escaneado que se recusava a cooperar? Você não está sozinho. Em muitos projetos do mundo real — pense em digitalização de faturas ou arquivamento de relatórios históricos — você acaba com uma pilha de imagens dentro de um PDF, e a única maneira de torná‑las pesquisáveis é executar OCR sobre elas.  
@@ -204,8 +200,3 @@ Próximos passos? Experimente encadear este fluxo de trabalho com um sistema de 
 Feliz codificação, e que seus PDFs estejam sempre pesquisáveis! 
 
 ![Exemplo de Como fazer OCR em PDF mostrando arquivos de entrada e saída](https://example.com/ocr-pdf-demo.png "como fazer ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

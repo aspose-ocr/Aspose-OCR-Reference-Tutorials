@@ -22,10 +22,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – OCR के लिए पूर्ण C# प्री‑प्रोसेसिंग गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू** करने के बारे में सोचा है, इससे पहले कि आप उन्हें OCR इंजन को दें? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया परिदृश्यों में—स्कैन किए गए अनुबंध, रसीदें, या पुरानी फ़ोटोकॉपी—टेक्स्ट थोड़ा कोण पर रहता है, तस्वीर धुंधली दिखती है, और कंट्रास्ट असमान होता है। अच्छी खबर? कुछ ही पंक्तियों के C# कोड से आप उस झुकाव को सीधा कर सकते हैं, इमेज नॉइज़ हटाकर कंट्रास्ट बढ़ा सकते हैं, जिससे आपका OCR एक ठोस आधार प्राप्त करता है।
@@ -220,8 +216,3 @@ class PreprocessDemo
 अगला कदम? `ContrastFilter` को `BinarizeFilter` से बदलकर देखें कि बाइनरी (काली‑सफ़ेद) रूपांतरण आपके परिणामों को कैसे प्रभावित करता है, या `ResizeFilter` के साथ उच्च‑रिज़ॉल्यूशन इमेज को इंजन में फीड करें। चाहे आप कौन सा फ़िल्टर चुनें, वही पैटर्न लागू होता है, इसलिए आपके भविष्य के सभी OCR प्रोजेक्ट्स के लिए आपके पास एक लचीला आधार है।
 
 PDF, मल्टी‑लैंग्वेज OCR, या इसे ASP.NET API में इंटीग्रेट करने के बारे में सवाल हैं? नीचे टिप्पणी करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

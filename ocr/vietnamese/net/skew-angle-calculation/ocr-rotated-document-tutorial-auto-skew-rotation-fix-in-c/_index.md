@@ -30,10 +30,6 @@ title: Hướng dẫn OCR tài liệu xoay – Tự động chỉnh nghiêng & s
 url: /vi/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Tài Liệu OCR Xoay – Hướng Dẫn Đầy Đủ cho Các Nhà Phát Triển C#
 
 Bạn đã bao giờ gặp phải một **ocr rotated document tutorial** khi một mẫu quét xuất hiện nghiêng hoặc lệch không? Bạn không phải là người duy nhất. Những hình ảnh lệch lạc đó có thể phá hỏng việc trích xuất văn bản sạch sẽ, nhưng tin tốt là Aspose OCR có thể tự động chỉnh thẳng chúng cho bạn.
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [chế độ tài liệu OCR – Chế độ Phát hiện Vùng trong Nhận dạng Ảnh OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hướng Dẫn Aspose OCR – Nhận dạng ký tự quang học](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

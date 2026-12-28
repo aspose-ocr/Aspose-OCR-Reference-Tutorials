@@ -20,10 +20,6 @@ title: 如何校正圖像傾斜 – 完整的 C# OCR 前處理指南
 url: /zh-hant/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正影像 – 完整 C# OCR 前處理指南
 
 有沒有想過 **如何校正影像**，卻發現掃描出來的檔案像是歪斜的明信片？你並不孤單。在許多實務專案中，來源圖片常常傾斜、雜訊多，或被斑駁的背景所困擾，這會讓 OCR 無法正常辨識。  
@@ -205,8 +201,3 @@ Thank you for your business!
 準備好迎接下一個挑戰了嗎？試著把一整個資料夾的掃描 PDF 丟進此管線，或調整不同的去雜訊參數，觀察信心分數的變化。玩得越多，你就越能掌握速度與準確度之間的取捨。
 
 有任何問題或仍有無法處理的影像嗎？在下方留言，我們一起排除故障。祝程式開發順利，OCR 結果永遠清晰可辨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

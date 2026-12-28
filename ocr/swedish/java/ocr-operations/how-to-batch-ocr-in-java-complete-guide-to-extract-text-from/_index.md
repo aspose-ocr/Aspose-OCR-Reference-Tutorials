@@ -46,10 +46,6 @@ title: Hur du extraherar text från bilder i Java med batch-OCR
 url: /sv/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar text från bilder i Java med batch OCR
 
 If you need to **extrahera text från bilder** quickly and without writing a loop for each file, batch OCR is the answer. In many real‑world projects you receive a folder full of scans—PNG receipts, JPG screenshots, or multi‑page TIFFs—and you must turn them into searchable text. Aspose OCR lets you do exactly that with a single method call that processes PNG, JPG, and TIFF files together, saving both development time and CPU cycles.
@@ -300,11 +296,3 @@ A: Enskilda bildfiler upp till 200 MB stöds; större filer bör delas upp inn
 - [Extrahera text från bilder – OCR‑grunder för Java](/ocr/java/ocr-basics/)
 - [Hur man batch‑OCR i Java – Komplett guide för att extrahera text från](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Förbehandla bild‑OCR i Java – Öka noggrannhet och extrahera text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

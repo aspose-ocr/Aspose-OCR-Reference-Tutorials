@@ -24,10 +24,6 @@ title: التعرف على النص من ملف PNG باستخدام Aspose OCR 
 url: /ar/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من PNG – دليل كامل لمعالجة الدفعات باستخدام C# مع تسريع GPU
 
 هل احتجت يومًا إلى **التعرف على النص من PNG** لكن وجدت العملية بطيئة جدًا؟ لست وحدك. يبدأ معظم المطورين بنداء OCR بسيط، ثم يحدقون في وحدة تحكم تتحرك ببطء كالسلحفاة عندما يحتوي مجلد على العشرات من لقطات الشاشة.  
@@ -205,8 +201,3 @@ class GpuBatchDemo
 هل لديك أسئلة حول معالجة ملفات PDF متعددة الصفحات، أو تريد مقارنة Aspose OCR مع Tesseract؟ اترك تعليقًا أو استكشف دروسنا الأخرى حول **batch OCR C#**، **نصائح أداء OCR**، و **معالجة الصور المدفوعة بـ GPU**. برمجة سعيدة!  
 
 ![مخرجات وحدة التحكم تُظهر عدد الأحرف المعترف بها لملفات PNG – التعرف على النص من PNG باستخدام تسريع GPU](image-placeholder.png "مثال مخرجات التعرف على النص من PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

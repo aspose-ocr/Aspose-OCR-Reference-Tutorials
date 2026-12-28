@@ -45,10 +45,6 @@ title: Aspose AI 포스트프로세서를 사용하여 OCR 정확도를 향상�
 url: /ko/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI 포스트프로세서를 사용하여 OCR 정확도 향상 방법
 
 OCR 정확도를 **향상**시켜야 한다면, 이 가이드는 Aspose AI 포스트프로세서를 사용하여 원시 OCR 결과를 깔끔한 일반 텍스트와 **구조화된 OCR 출력**으로 변환하는 방법을 보여줍니다. 완전하고 실행 가능한 Python 예제를 확인하고, 각 단계가 왜 중요한지 배우며, 엣지 케이스를 처리하기 위한 팁을 얻을 수 있습니다.
@@ -300,8 +296,3 @@ if __name__ == "__main__":
 - [Improve OCR Accuracy with Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [how to improve ocr with Aspose OCR & AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Boost OCR Accuracy with Aspose OCR – Complete Python Guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: كيفية استخراج النص من صورة باستخدام Aspose 
 url: /ar/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص من صورة باستخدام Aspose OCR في جافا
 
 إذا كنت بحاجة إلى **استخراج النص من صورة** التي تحتوي على مزيج من الأحرف الإنجليزية والأوكرانية والعربية، فإن Aspose OCR يجعل الأمر بسيطًا. في هذا الدرس ستشاهد مثالًا كاملًا جاهزًا للتنفيذ يوضح كيفية **تحميل الصورة للتعرف الضوئي على الأحرف**، وتمكين *التعرف الضوئي على الأحرف متعدد اللغات*، وأخيرًا **تشغيل التعرف الضوئي على الصورة** لاسترجاع نص نظيف وقابل للقراءة. تم شرح الخطوات بلغة بسيطة، بحيث تفهم *ما* يجب فعله و*لماذا* هو مهم.
@@ -285,11 +281,3 @@ public class MultiLangOcrDemo {
 - [تحميل صورة للتعرف الضوئي على الأحرف في جافا دليل خطوة بخطوة](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [الكشف التلقائي عن اللغة في جافا OCR دليل خطوة بخطوة](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [كيفية تمكين GPU للتعرف الضوئي على الأحرف في جافا استخراج النص من الصورة](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

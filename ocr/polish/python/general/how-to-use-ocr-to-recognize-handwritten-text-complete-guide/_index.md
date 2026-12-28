@@ -23,10 +23,6 @@ title: Jak używać OCR do rozpoznawania tekstu odręcznego – kompletny przewo
 url: /pl/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR do rozpoznawania tekstu odręcznego – Kompletny przewodnik
 
 Jak używać OCR do notatek odręcznych jest pytaniem, które zadaje wielu programistów, gdy muszą zdigitalizować szkice, protokoły spotkań lub szybkie pomysły. W tym przewodniku przeprowadzimy Cię przez dokładne kroki rozpoznawania tekstu odręcznego, wyodrębniania tekstu odręcznego i przekształcania obrazu odręcznego w czyste, przeszukiwalne ciągi znaków.
@@ -217,8 +213,3 @@ Wszystkie te pomysły wciąż obracają się wokół podstawowych pojęć **rozp
 Pokażemy Ci **jak używać OCR**, aby rozpoznawać tekst odręczny, wyodrębniać go i wypolerować wynik do użytego ciągu znaków. Pełny skrypt jest gotowy do uruchomienia, przepływ pracy wyjaśniony krok po kroku, a Ty masz już listę kontrolną typowych przypadków brzegowych. Zrób zdjęcie swojej kolejnej notatki ze spotkania, podłącz je do skryptu i pozwól maszynie pisać za Ciebie.  
 
 Miłego kodowania i niech Twoje notatki zawsze będą czytelne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

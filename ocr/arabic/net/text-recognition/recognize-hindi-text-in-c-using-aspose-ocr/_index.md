@@ -23,10 +23,6 @@ title: التعرف على النص الهندي في C# باستخدام Aspose
 url: /ar/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص الهندي في C# باستخدام Aspose OCR
 
 هل احتجت يومًا إلى **التعرف على النص الهندي** من إيصال ممسوح ضوئيًا، لكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل مع النص غير اللاتيني؟ أنت لست وحدك. في العديد من المشاريع العقبة الأكبر ليست محرك OCR نفسه—إنها معرفة كيفية *ضبط لغة OCR* بحيث يتم تنزيل النموذج المناسب وتخزينه مؤقتًا.  
@@ -215,8 +211,3 @@ class LanguageModuleExample
 من هنا يمكنك تجربة المعالجة الدفعة، دمج واجهات برمجة تطبيقات الترجمة، أو حتى بناء ماسح ضوئي سطح مكتب صغير يجلب بيانات هندية تلقائيًا من الإيصالات.  
 
 هل لديك أسئلة حول معالجة المسحات منخفضة الجودة أو دمج حزم لغات متعددة؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

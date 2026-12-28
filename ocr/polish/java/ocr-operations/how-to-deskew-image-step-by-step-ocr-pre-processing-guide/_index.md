@@ -25,10 +25,6 @@ title: Jak wyprostować obraz — Przewodnik krok po kroku po przetwarzaniu wst�
 url: /pl/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz — Kompletny tutorial przetwarzania wstępnego OCR
 
 Zastanawiałeś się kiedyś, **jak prostować obraz** przed przekazaniem go do silnika OCR? Być może zeskanowałeś partię paragonów i strony wyglądają, jakby były nieco przechylone, albo skan jest pokryty losowymi kropkami. To powszechny problem — przechylone, zaszumione obrazy utrudniają rozpoznawanie tekstu.  
@@ -170,8 +166,3 @@ W tym tutorialu omówiliśmy **jak prostować obraz** pliki, zademonstrowaliśmy
 - **Zaawansowane filtry** — takie jak `setContrastStretch` lub `setBinarization` dla skanów o niskim kontraście.  
 
 Masz więcej pytań? zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

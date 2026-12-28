@@ -20,10 +20,6 @@ title: 将扫描文档转换为可搜索的 PDF – 完整 C# 指南
 url: /zh/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可搜索的 PDF（来自扫描文档）——完整 C# 指南
 
 是否曾需要 **创建可搜索的 PDF**，但不知从何入手？你并不孤单；许多开发者在第一次面对仅包含图像的 PDF 时都会卡住。好消息是，只需几行 C# 代码和 Aspose OCR，就能 **convert scanned PDF**，提取隐藏的文本，得到一个行为如同原生 PDF 的文件。
@@ -240,8 +236,3 @@ Console.WriteLine("✅ Plain text saved to extracted_text.txt");
 接下来可以尝试在后台服务中批量处理、实验自定义图像预处理，或将提取的文本导入全文检索引擎。只要掌握了 **how to OCR PDF** 的基础，想象空间无限。
 
 如果本指南对你有帮助，请分享、留言你的使用场景，或浏览我们其他关于 PDF 操作和文档自动化的教程。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

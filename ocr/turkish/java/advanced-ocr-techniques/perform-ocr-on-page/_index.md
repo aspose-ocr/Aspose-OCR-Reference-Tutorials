@@ -38,12 +38,6 @@ url: /tr/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Belirli Sayfa Java – Java Optik Karakter Tanıma Eğitimi
 
 Java'da bir görüntüden **metin çıkarmak** istiyorsanız, özellikle yalnızca tek bir sayfa ile ilgileniyorsanız, bu eğitim Aspose.OCR ile bunu tam olarak nasıl yapacağınızı gösterir. Ortamı kurma, doğru paketleri içe aktarma ve **ocr specific page java**'yı anında gerçekleştiren Java kodunu yazma sürecinden geçeceğiz. Sonunda, tek bir sayfayı hedeflemenin **OCR performansını artırabilir** olduğunu anlayacak ve kesin metin çıkarımı gerektiren herhangi bir proje için yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
@@ -155,10 +149,3 @@ Artık **how to perform OCR specific page java using Aspose.OCR** konusunu ustac
 - [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR'da OCR Metin Tanıması için Sayfa Dikdörtgenlerini Tanıma](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java Örneği – Görüntülerde Satırları Tanıma](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

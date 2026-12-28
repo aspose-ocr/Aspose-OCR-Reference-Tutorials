@@ -23,10 +23,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng gặp khó khăn với câu hỏi “làm sao tôi thực sự đưa các pixel vào mã?” chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét biên lai, xác thực ID, hoặc chỉ đơn giản là số hoá ghi chú viết tay—việc có được kết quả OCR đáng tin cậy là một tính năng quyết địnhThực ra, Aspose OCR cho phép bạn **load image for OCR** và **set OCR language** mà không cần kết nối internet. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ C# có thể chạy đầy đủ, cho thấy cách thực hiện chính xác, cùng một vài mẹo mà bạn sẽ muốn biết từ trước.
@@ -217,8 +213,3 @@ Chúng ta vừa **trích xuất văn bản từ hình ảnh** bằng Aspose OC
 Sẵn sàng cho bước tiếp theo? Hãy thử thay gói Tamil bằng ngôn ngữ khác, hoặc thử nghiệm xử lý hàng loạt nhiều tệp đồng thời. Bạn cũng có thể khám phá **các tiện ích tiền xử lý ảnh** của Aspose để tăng độ chính xác hơn nữa cho các bản quét khó.
 
 Nếu gặp khó khăn, hãy để lại bình luận bên dưới—chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

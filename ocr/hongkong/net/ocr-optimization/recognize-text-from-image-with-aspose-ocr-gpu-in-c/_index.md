@@ -18,10 +18,6 @@ title: 使用 Aspose OCR GPU 於 C# 進行圖像文字辨識
 url: /zh-hant/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR GPU 識別圖像文字 – 完整指南
 
 有沒有曾經需要**從圖像中識別文字**，但檔案卻是巨大的高解析度 TIFF？你並不孤單。在許多實際專案中，掃描檔案或處理發票會產生巨大的 .tif 檔案，普通的 OCR 函式庫往往無法處理。  
@@ -202,8 +198,3 @@ foreach (var pageResult in pages)
 對 GPU 選擇、語言包或每日處理上百頁的擴充有任何疑問嗎？歡迎在下方留言，祝開發順利！  
 
 ![示意 OCR 流程圖：高解析度 TIFF 輸入 GPU 引擎，產生識別文字輸出 – 從圖像中識別文字](https://example.com/ocr-pipeline.png "使用 Aspose OCR GPU 引擎從圖像中識別文字")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

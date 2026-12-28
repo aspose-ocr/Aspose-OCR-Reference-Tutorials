@@ -20,10 +20,6 @@ title: 如何批次 OCR：快速平行文字提取
 url: /zh-hant/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何批量 OCR：快速平行文字擷取
 
 有沒有想過 **如何批量 OCR**，當你手頭上有數十頁掃描文件、螢幕截圖和 PDF 時？你並不是唯一有此困擾的人——大多數開發者都會碰到同樣的瓶頸：逐一處理每個檔案會變成痛苦的瓶頸。  
@@ -239,8 +235,3 @@ if __name__ == "__main__":
 * 若 OCR 函式庫提供非同步 API，可將內建執行緒池換成 `asyncio`。  
 
 持續實驗——換成 Tesseract、Azure Cognitive Services 或 Google Vision，你會發現相同的模式同樣適用。祝 OCR 順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

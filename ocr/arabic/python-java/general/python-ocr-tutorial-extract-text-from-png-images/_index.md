@@ -51,10 +51,6 @@ title: 'دورة OCR بايثون: استخراج النص من صور PNG'
 url: /ar/python-java/general/python-ocr-tutorial-extract-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Python OCR – استخراج النص من صور PNG
 
 هل تساءلت يومًا كيف يمكن لـ **python ocr tutorial** تحويل لقطة شاشة لإيصال إلى نص قابل للتحرير؟ لست وحدك. في العديد من المشاريع الواقعية نحتاج إلى *read text image* بسرعة، والقيام بذلك بنفسك أفضل من النسخ واللصق من واجهة المستخدم في كل مرة.  
@@ -276,8 +272,3 @@ python ocr_extract.py ./sample.png
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

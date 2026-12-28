@@ -62,10 +62,6 @@ url: /ja/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のストリームから傾斜角度を計算する方法 – 画像認識チュートリアル
 
 ## はじめに
@@ -188,10 +184,3 @@ A: Aspose.OCR コミュニティの [forum](https://forum.aspose.com/c/ocr/16) �
 - [OCR 画像前処理のための傾斜角度計算](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [OCR の使用方法 – URI から傾斜角度を計算](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

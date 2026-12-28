@@ -23,10 +23,6 @@ title: كيفية استخدام OCR للتعرف على النص المكتوب
 url: /ar/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR للتعرف على النص المكتوب بخط اليد – دليل كامل
 
 كيفية استخدام OCR للملاحظات المكتوبة بخط اليد هو سؤال يطرحه العديد من المطورين عندما يحتاجون إلى رقمنة الرسومات، محاضر الاجتماعات، أو الأفكار السريعة المكتوبة. في هذا الدليل سنستعرض الخطوات الدقيقة للتعرف على النص المكتوب بخط اليد، استخراج النص المكتوب بخط اليد، وتحويل صورة مكتوبة بخط اليد إلى سلاسل نظيفة قابلة للبحث.  
@@ -217,8 +213,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 أظهرنا لك **كيفية استخدام OCR** للتعرف على النص المكتوب بخط اليد، استخراجّه، وتنقيته إلى سلسلة قابلة للاستخدام. السكريبت الكامل جاهز للتنفيذ، تم شرح سير العمل خطوة بخطوة، ولديك الآن قائمة تحقق للحالات الخاصة. احصل على صورة لملاحظة اجتماعك القادمة، ضعها في السكريبت، ودع الآلة تقوم بالكتابة بدلاً منك.  
 
 برمجة سعيدة، ولتظل ملاحظاتك دائمًا قابلة للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

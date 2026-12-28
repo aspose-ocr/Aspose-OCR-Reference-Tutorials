@@ -56,10 +56,6 @@ title: Převod PDF na text pomocí Python OCR – kompletní průvodce
 url: /cs/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF na Text pomocí Python OCR – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **převést PDF na text** bez zbytečného úsilí? Možná máte hromadu naskenovaných smluv, faktur nebo výzkumných prací a potřebujete čistou textovou verzi pro indexování nebo analýzu. Dobrou zprávou je, že několik řádků Pythonu může udělat těžkou práci za vás.
@@ -267,17 +263,10 @@ if __name__ == "__main__":
 
 Ovládnutím těchto vzorů budete schopni
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

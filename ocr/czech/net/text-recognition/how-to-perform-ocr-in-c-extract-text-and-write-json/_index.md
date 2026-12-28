@@ -23,11 +23,6 @@ title: Jak provést OCR v C# – Extrahovat text a zapisovat JSON
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v C# – Kompletní průvodce
 
 Jak provést OCR v C# je běžná překážka, když potřebujete **extrahovat text z obrázku** soubory. V tomto průvodci si projdeme rozpoznávání textu z PNG, export podrobného výsledku do řetězce JSON a nakonec **zapsat JSON soubor C#** styl. Už jste někdy zírali na naskenovaný formulář a přemýšleli, jak převést ty křivky na prohledávatelný text? Nejste v tom sami; mnoho vývojářů narazí na tento problém brzy.
@@ -218,8 +213,3 @@ Prošli jsme **jak provést OCR** v C# od začátku do konce, ukázali vám, jak
 Dále můžete zkoumat dávkové OCR pipeline, integrovat JSON výstup s Azure Cognitive Search nebo experimentovat s vlastními jazykovými modely. Možnosti jsou neomezené, jakmile zvládnete základy OCR v C#.
 
 Pokud jste narazili na nějaké potíže nebo máte nápady na další rozšíření, zanechte komentář níže. Šťastné programování a užívejte si převod těch pixelovaných skenů na čistá, prohledávatelná data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

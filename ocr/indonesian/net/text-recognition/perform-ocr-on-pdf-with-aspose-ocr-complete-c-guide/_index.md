@@ -67,10 +67,6 @@ title: Lakukan OCR pada PDF dengan Aspose.OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada PDF dengan Aspose.OCR – Panduan Lengkap C#
 
 Pernah bertanya‑tanya **bagaimana cara melakukan OCR pada PDF** tanpa harus berurusan dengan puluhan alat baris perintah? Anda tidak sendirian. Baik Anda sedang mendigitalkan faktur, mengarsipkan laporan lama, atau hanya membutuhkan versi yang dapat dicari dari kontrak yang dipindai, mengubah PDF statis menjadi sesuatu yang dapat Anda cari memang mengubah permainan.
@@ -297,8 +293,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

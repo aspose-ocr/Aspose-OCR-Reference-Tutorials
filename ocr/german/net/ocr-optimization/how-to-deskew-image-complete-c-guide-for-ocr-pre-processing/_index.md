@@ -23,10 +23,6 @@ title: Wie man ein Bild entzerrt – vollständiger C#‑Leitfaden zur OCR‑Vor
 url: /de/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entkippelt – Vollständiger C# Leitfaden für OCR‑Vorverarbeitung
 
 Haben Sie sich jemals gefragt, **wie man Bilddateien entkippelt**, die aus einem Scanner in einem seltsamen Winkel herausgekommen sind? Sie sind nicht allein; viele Entwickler stoßen auf dieses Problem, wenn sie ein Foto in eine OCR‑Engine einspeisen. Die gute Nachricht ist, dass Sie mit ein paar Zeilen C# und Aspose OCR das Bild geradelegen, Rauschen entfernen und den Kontrast in einer kompakten Pipeline verbessern können – ganz ohne Photoshop.
@@ -215,8 +211,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, die Pipeline zu erweite
 Haben Sie Fragen oder ein kniffliges Bild, das sich immer noch nicht verarbeiten lässt? Hinterlassen Sie unten einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden!
 
 ![Beispiel für das Entkippeln eines Bildes](/images/deskew-example.png "Illustration, wie man ein Bild mit Aspose OCR entkippelt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

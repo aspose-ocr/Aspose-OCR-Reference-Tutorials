@@ -54,10 +54,6 @@ title: 在 Python 中建立 AsposeAI 實例 – 快速指南
 url: /zh-hant/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立 AsposeAI 實例 – 快速指南
 
 有沒有想過如何在 Python 中 **create AsposeAI instance** 而不被文件淹沒？你並不是唯一有此疑問的人。無論你是在為聊天機械人做原型設計，或是為應用程式加入視覺功能，讓 Aspose AI 函式庫順利運作都是你必須跨過的第一道關卡。
@@ -263,8 +259,3 @@ With Logging health: True
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose.OCR for Java 進行 PDF 文件的 OCR](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách sử dụng Aspose – Chuyển đổi hình ảnh sang ePub trong 
 url: /vi/net/text-recognition/how-to-use-aspose-convert-image-to-epub-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose – Chuyển Đổi Hình Ảnh Sang ePub trong C#
 
 Bạn có bao giờ tự hỏi **cách sử dụng Aspose** để biến một trang đã quét thành một tệp ePub gọn gàng không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần *trích xuất văn bản từ PNG* và sau đó đóng gói văn bản đó thành định dạng sách điện tử có thể đọc được. Trong hướng dẫn này, chúng tôi sẽ trình bày chi tiết các bước **chuyển đổi hình ảnh sang epub** bằng Aspose.OCR, bao gồm mọi thứ từ việc tải PNG đến ghi tệp ePub cuối cùng. Khi kết thúc, bạn sẽ có thể **tạo epub từ hình ảnh** và thậm chí **chuyển đổi sách quét epub** mà không gặp khó khăn.
@@ -210,8 +206,3 @@ Chúng tôi vừa trình bày **cách sử dụng Aspose** để **chuyển đ�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm tính năng phát hiện ngôn ngữ OCR, hoặc tích hợp quy trình này vào một API web để người dùng có thể tải lên hình ảnh và nhận tệp ePub ngay lập tức. Chúc lập trình vui vẻ, và tận hưởng việc biến những bản quét cũ kỹ thành những cuốn sách kỹ thuật số hiện đại! 
 
 ![how to use aspose OCR to create an ePub file](/images/aspose-ocr-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

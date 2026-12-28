@@ -19,10 +19,6 @@ title: 'ตัวอย่าง Aspose OCR Java: ดึงข้อความ
 url: /th/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Aspose OCR Java: ดึงข้อความจากพื้นที่
 
 กำลังมองหาตัวอย่าง **Aspose OCR Java** ที่ให้คุณดึงเฉพาะส่วนที่ต้องการจากภาพหรือไม่? ในคู่มือนี้เราจะอธิบาย **การโหลดภาพสำหรับ OCR** และ **การดึงข้อความจากพื้นที่** ซึ่งเหมาะสำหรับหมายเลขใบแจ้งหนี้, ฟิลด์ฟอร์ม, หรือข้อมูลใด ๆ ที่ซ่อนอยู่ในภาพขนาดใหญ่
@@ -167,8 +163,3 @@ java -cp ".:aspose-ocr-23.10.jar" RegionOcrExample
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากเจออุปสรรคใด ๆ, แสดงความคิดเห็นด้านล่างหรือเยี่ยมชมฟอรั่มของ Aspose ที่ชุมชนแชร์เทคนิคจริงสำหรับเลย์เอาต์ที่ซับซ้อน*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Processamento em lote de OCR em Python – Guia completo de programação
 url: /pt/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento em lote de OCR em Python – Guia completo de programação
 
 Já precisou de **processamento em lote de OCR** mas não sabia como executá‑lo de forma eficiente em dezenas de páginas escaneadas? Você não está sozinho — desenvolvedores frequentemente esbarram em um obstáculo quando tentam extrair texto de um lote de imagens sem sobrecarregar a CPU.  
@@ -254,8 +250,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Extrair texto de imagem com Aspose OCR – Guia passo a passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Como fazer OCR em lote de imagens com lista no Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrair texto de imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

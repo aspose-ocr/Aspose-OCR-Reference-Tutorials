@@ -20,10 +20,6 @@ title: 如何在 C# 中批量 OCR – 从扫描件提取文本
 url: /zh/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR – 从扫描件提取文本
 
 是否曾经想过 **如何批量 OCR**，当你手头有一个装满扫描 PDF 或 JPEG 的文件夹时？你并不是唯一一个面对大量图像并想：“一定有更快的方式把文本提取出来”。在本教程中，我们将一步步演示一个实用方案，它不仅可以 **从扫描件提取文本**，还能通过 GPU 加速和并行处理提升速度。
@@ -238,8 +234,3 @@ Batch completed.
 - **将控制台应用封装为 Windows Service**，实现对投递文件夹的持续监控。
 
 欢迎自行实验、调节并行度或更换语言模型。如遇到任何问题，欢迎在下方留言——祝你 OCR 顺利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

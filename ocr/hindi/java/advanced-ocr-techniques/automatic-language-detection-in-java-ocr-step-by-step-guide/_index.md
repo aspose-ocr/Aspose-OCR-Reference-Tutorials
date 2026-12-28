@@ -64,10 +64,6 @@ title: स्वचालित पहचान के लिए java ocr maven 
 url: /hi/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्वचालित पहचान के लिए java ocr maven dependency जोड़ें
 
 स्वचालित भाषा पहचान तब खेल बदलने वाला होता है जब आपको ऐसी छवियों से टेक्स्ट निकालना हो जिनमें एक से अधिक लिपियाँ हों—जैसे रसीदें जो अंग्रेज़ी और रूसी को मिलाती हैं, या सोशल‑मीडिया मीम्स जो लैटिन और सिरिलिक अक्षरों को मिश्रित करती हैं। जावा में, Aspose OCR for Java स्वचालित रूप से छवि में मौजूद भाषा(यों) को पहचान सकता है, इसलिए आपको स्वयं भाषा सेटिंग को हार्ड‑कोड करने की आवश्यकता नहीं है। यह ट्यूटोरियल एक **java ocr example** दिखाता है जो बताता है कि **java ocr maven dependency** कैसे जोड़ें, **automatic language detection** सक्षम करें, मिश्रित‑भाषा PNG को प्रोसेस करें, और निकाले गए टेक्स्ट को कंसोल में प्रिंट करें। अंत तक आप केवल कुछ लाइनों के कोड से **convert png to text** कर पाएँगे।
@@ -274,11 +270,3 @@ A: एक ही व्यावसायिक लाइसेंस सभी 
 - [Aspose Ocr Java ट्यूटोरियल के साथ भाषा छवि का पता लगाएँ](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [जावा में छवि से टेक्स्ट निकालें पूर्ण Ocr उदाहरण](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [जावा में बैच इमेज Ocr PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 在 C# 中從圖像辨識文字 – 一步一步 Aspose OCR 教學
 url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-step-by-step-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從圖像辨識文字 – 步驟式 Aspose OCR 教學
 
 如果您需要在 .NET 應用程式中 **從圖像辨識文字**，本教學提供完整、可直接執行的解決方案。您將看到如何從 PNG 檔案擷取文字、將圖像轉換為文字，以及處理西里爾字元——全部使用 Aspose.OCR C# 程式庫。
@@ -245,8 +241,3 @@ public async Task<IActionResult> Ocr(IFormFile image)
 - [使用 Aspose.OCR 以語言選擇擷取 C# 圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [從圖像擷取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [如何使用 Aspose.OCR for .NET 擷取圖像文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

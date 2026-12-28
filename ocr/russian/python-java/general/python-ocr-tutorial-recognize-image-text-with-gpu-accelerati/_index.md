@@ -50,10 +50,6 @@ title: Учебник по OCR в Python – распознавание тек�
 url: /ru/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Распознавание текста на изображении с ускорением GPU
 
 Когда‑нибудь задумывались, как **распознавать текст на изображении** в скрипте Python, не тратя часы на настройку? Вы не одиноки. В этом **python ocr tutorial** мы покажем чистый, сквозной способ извлечения испанского текста из изображения высокого разрешения и добавим ускорение GPU, чтобы процесс работал молниеносно.
@@ -277,8 +273,6 @@ print(final_text)
 
 **Ожидаемый вывод (пример):**
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
@@ -286,8 +280,3 @@ print(final_text)
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

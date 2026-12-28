@@ -23,10 +23,6 @@ title: Aspose를 사용하여 아랍어 텍스트 OCR하는 방법 – C# OCR �
 url: /ko/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 OCR 아랍어 텍스트 처리 방법 – C# OCR 예제
 
 Aspose를 사용하여 OCR 아랍어 텍스트를 처리하는 방법은 표지판, 영수증 또는 오른쪽에서 왼쪽으로 쓰여진 그래픽에서 읽을 수 있는 문자를 추출해야 할 때 흔히 묻는 질문입니다. 흐릿한 가게 사진을 보고 글자가 의미 없는 문자처럼 보이는 이유가 궁금했던 적이 있다면 혼자가 아닙니다. 이 튜토리얼에서는 이미지 파일에서 텍스트를 추출하고 Aspose OCR 라이브러리를 사용하여 아랍어 텍스트를 안정적으로 인식하는 **c# ocr example**을 단계별로 살펴보겠습니다.
@@ -219,8 +215,3 @@ Aspose OCR은 PDF에서 추출한 비트맵에서도 작동합니다. 페이지�
 A: 네, Aspose.OCR은 .NET Framework 4.5 이상을 지원합니다; 적절한 DLL을 참조하면 됩니다.
 
 **Q: 이미지가 그레이스케일이면 어떻게 하나요**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

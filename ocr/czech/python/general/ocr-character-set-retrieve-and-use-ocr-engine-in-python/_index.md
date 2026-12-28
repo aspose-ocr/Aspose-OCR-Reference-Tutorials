@@ -29,10 +29,6 @@ title: Sada znaků OCR – Získání a použití OCR motoru v Pythonu
 url: /cs/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR znaková sada – Získání a použití OCR enginu v Pythonu
 
 Chcete vědět, jakou **ocr character set** vaše knihovna podporuje? V tomto tutoriálu vám ukážeme, jak **use OCR engine** k dotazu na podporované znaky pro různé skripty a proč je to důležité pro reálné projekty.
@@ -227,7 +223,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -235,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose OCR tutoriál – Optické rozpoznávání znaků](/ocr/english/)
 - [OCR post processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

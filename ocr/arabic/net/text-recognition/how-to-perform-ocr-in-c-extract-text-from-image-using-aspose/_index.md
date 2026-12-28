@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR في C# – استخراج النص من الص
 url: /ar/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في C# – استخراج النص من الصورة باستخدام Aspose OCR
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** في C# دون أن تشعر بالإحباط؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج النص من النماذج الممسوحة ضوئيًا أو الإيصالات أو الملاحظات المكتوبة يدويًا. الخبر السار؟ مع Aspose OCR يمكنك **استخراج النص من الصورة** في بضع أسطر من الشيفرة فقط.
@@ -197,8 +193,3 @@ namespace AsposeOcrDemo
 برمجة سعيدة، ولتكن نتائج OCR دقيقة دائمًا! 
 
 ![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

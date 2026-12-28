@@ -46,10 +46,6 @@ title: Python में हस्तलिखित पाठ को पहच�
 url: /hi/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में हस्तलिखित पाठ को पहचानें – पूर्ण OCR गाइड
 
 क्या आपको कभी अपनी मीटिंग के नोट्स की फोटो से **हस्तलिखित पाठ को पहचानने** की जरूरत पड़ी लेकिन नहीं पता था कि कौनसी लाइब्रेरी इस्तेमाल करें? आप अकेले नहीं हैं। नोट्स को डिजिटल बनाने की दुनिया में, एक त्वरित स्केच को खोज योग्य टेक्स्ट में बदलना जादू जैसा लगता है—जब तक आप कोड को चलाते नहीं देखते।
@@ -242,8 +238,3 @@ Handwritten text:
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

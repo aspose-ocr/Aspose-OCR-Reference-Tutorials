@@ -30,10 +30,6 @@ title: 스캔 이미지에서 검색 가능한 PDF 만들기 – 전체 파이�
 url: /ko/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스캔 이미지에서 검색 가능한 PDF 만들기 – 전체 Python OCR 가이드
 
 고가의 소프트웨어를 구매하지 않고 **검색 가능한 PDF**를 스캔 사진에서 만들고 싶었던 적 있나요? 혼자가 아닙니다. 많은 사무실에서 PDF가 평평한 이미지 형태로 들어와 검색이 어렵고, 복사‑붙여넣기가 불가능하며, 컴플라이언스 감사에 악몽이 됩니다. 좋은 소식은? 몇 줄의 Python 코드만으로 정적인 PNG를 완전한 검색 가능한 PDF로 바꿀 수 있으며, 그 과정은 생각보다 간단합니다.
@@ -275,8 +271,3 @@ python create_searchable_pdf.py
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

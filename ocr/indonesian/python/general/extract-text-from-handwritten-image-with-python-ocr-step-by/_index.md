@@ -30,10 +30,6 @@ title: Ekstrak Teks dari Gambar Tulisan Tangan dengan Python OCR – Panduan Lan
 url: /id/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar Tulisan Tangan dengan Python OCR – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara mengenali teks tulisan tangan** dalam foto yang Anda ambil dengan ponsel? Anda tidak sendirian. Dalam banyak proyek—baik itu mendigitalkan catatan kuliah atau mengambil data dari formulir yang ditandatangani—Anda perlu **mengekstrak teks dari gambar tulisan tangan** dengan cepat dan tanpa masalah.  
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Cara Menggunakan OCR - Mengenali Gambar tanpa Deteksi Area Teks](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

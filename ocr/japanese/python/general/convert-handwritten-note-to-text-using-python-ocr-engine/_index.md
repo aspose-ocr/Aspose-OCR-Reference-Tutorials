@@ -59,10 +59,6 @@ title: Python OCRエンジンを使って手書きメモをテキストに変換
 url: /ja/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR エンジンで手書きメモをテキストに変換する
 
 手書きメモを **テキストに変換** したいのに、何時間もタイピングするのは面倒だと思ったことはありませんか？ 学生、研究者、オフィスワーカーなど、多くの人が同じ疑問を抱えています。 良いニュースは、数行の Python コードと信頼できる OCR エンジンさえあれば、重い作業を自動化できるということです。
@@ -257,8 +253,3 @@ Happy coding, and may your notes become instantly searchable!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

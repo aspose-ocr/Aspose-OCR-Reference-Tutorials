@@ -23,10 +23,6 @@ title: 検索可能なPDFを作成 – 画像をEPUBに変換してテキスト�
 url: /ja/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Searchable PDF を作成 – 画像を EPUB に変換しテキストを追加
 
 スキャンした領収書や任意の画像から **検索可能な PDF** を作成したいですか？このチュートリアルでは、Aspose OCR を使用して検索可能な PDF を作成し、さらに **画像を EPUB に変換** して **検索可能なテキスト層** を追加する方法を、単一の C# プロジェクトで実演します。
@@ -177,8 +173,3 @@ Adobe Acrobat で PDF を開き、**ファイル → プロパティ → 説明*
 ## よくある質問とエッジケース
 
 **Q: 非英語言語でも動作しますか？**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

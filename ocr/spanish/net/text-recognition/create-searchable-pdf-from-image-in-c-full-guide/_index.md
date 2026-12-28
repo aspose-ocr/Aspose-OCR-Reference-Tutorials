@@ -25,10 +25,6 @@ title: Crear PDF buscable a partir de una imagen en C# – Guía completa
 url: /es/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable a partir de una imagen en C# – Guía completa
 
 ¿Alguna vez necesitaste **crear PDF buscables** a partir de un puñado de imágenes escaneadas? No estás solo—equipos legales, contadores y desarrolladores se encuentran con este obstáculo cuando intentan convertir contratos en papel en algo que puedas buscar con Ctrl‑F.  
@@ -247,8 +243,3 @@ Hemos cubierto todo lo que necesitas para **crear PDF buscables** a partir de im
 Pruébalo con tus propios contratos, facturas o cualquier documento escaneado. Una vez que domines este flujo, te resultará fácil **convertir documentos escaneados** por lotes, **extraer texto de un escaneo**, y **realizar OCR en una imagen** para cualquier tarea de procesamiento de datos posterior.
 
 Si encuentras algún problema o tienes ideas para mayor automatización, deja un comentario abajo. ¡Feliz codificación y disfruta convirtiendo esas pilas de papel en activos digitales buscables!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

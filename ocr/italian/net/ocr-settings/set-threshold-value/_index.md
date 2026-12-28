@@ -69,12 +69,6 @@ url: /it/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il valore di soglia nel riconoscimento OCR delle immagini
 
 Benvenuti nel mondo entusiasmante di Aspose.OCR per .NET! In questo tutorial imparerai **come impostare la soglia** nel riconoscimento OCR delle immagini, approfondendo le capacità di Aspose.OCR—uno strumento potente che rende il riconoscimento ottico dei caratteri un gioco da ragazzi nelle applicazioni .NET. Che tu sia uno sviluppatore esperto o alle prime armi, ti guideremo passo passo così potrai migliorare l'accuratezza OCR e riconoscere i risultati OCR delle immagini con fiducia.
@@ -234,10 +228,3 @@ Congratulazioni per aver completato questo tutorial completo su Aspose.OCR per .
 - [Impostazioni riconoscimento OCR delle immagini - Specifica caratteri ignorati](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Riconosci testo in immagine con Aspose OCR per più lingue](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

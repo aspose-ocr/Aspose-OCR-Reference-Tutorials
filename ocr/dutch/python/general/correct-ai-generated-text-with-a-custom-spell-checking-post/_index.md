@@ -48,10 +48,6 @@ title: Corrigeer AI‑gegenereerde tekst met een aangepaste spellingscontrole‑
 url: /nl/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI‑gegenereerde tekst corrigeren met een aangepaste spell‑checking post‑processor
 
 Als je **AI‑gegenereerde tekst wilt corrigeren**, laat deze gids je een beknopte manier zien om dit te doen in Python. Door **spellingscontrole toe te passen** als een post‑processor, kun je automatisch typfouten of grammaticale vergissingen die het taalmodel kan produceren opruimen.
@@ -226,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeelding naar Tekst Converteren: Tekst uit Afbeelding Extraheren met Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Tekst uit Afbeelding Extraheren met Aspose OCR – Stapsgewijze Gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe OCR Afbeeldingstekst met Taal te Gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

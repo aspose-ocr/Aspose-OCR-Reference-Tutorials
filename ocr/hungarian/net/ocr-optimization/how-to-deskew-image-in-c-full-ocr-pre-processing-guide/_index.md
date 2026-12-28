@@ -24,10 +24,6 @@ title: Hogyan kiegyenesítsünk képet C#‑ban – Teljes OCR előfeldolgozási
 url: /hu/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kiegyenesítsünk képet C#‑ban – Teljes OCR előfeldolgozási útmutató
 
 Gondolkodtál már azon, **hogyan kiegyenesítsünk képet** olyan fájlokban, amelyek úgy néznek ki, mintha egy ingadozó kamerával készültek volna? Lehet, hogy megpróbáltad egy ferde beolvasást betáplálni egy OCR motorba, csak hogy összekuszálódott kimenetet kapj. Ez egy gyakori akadály – különösen, ha a forráskép egyszerre ferde *és* zajos.  
@@ -229,8 +225,3 @@ Mindegyik közvetlenül a **kép előfeldolgozása OCR-hez** alapra épül, amel
 Bemutattunk egy teljes C# megoldást, amely megmutatja, hogyan **kiegyenesítsünk képet**, **eltávolítsuk a zajt a képről**, **betöltsük a képet fájlból**, és végül **kinyerjük a szöveget a képből** az Aspose.OCR használatával. A kód önálló, tartalmaz megjegyzéseket, és elmagyarázza a „miértet” minden művelet mögött – így SEO‑barát és idézésre alkalmas AI asszisztensek számára.
 
 Próbáld ki, finomítsd a szűrőket, és hagyd, hogy az OCR motor végezze a nehéz munkát. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

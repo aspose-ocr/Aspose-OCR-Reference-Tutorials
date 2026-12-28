@@ -34,10 +34,6 @@ title: Cách thực hiện OCR ảnh hoá đơn bằng Python và cải thiện 
 url: /vi/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR ảnh hoá đơn trong Python và cải thiện độ chính xác OCR
 
 Nếu bạn cần **ocr invoice image** trong một dự án Python, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bằng cách gắn một bộ xử lý hậu AI nhẹ, bạn sẽ **improve OCR accuracy** mà không phải trả phí dịch vụ đám mây, nhờ vào **free AI resources**.  
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách nhận dạng văn bản từ ảnh python với Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [Chuyển Đổi Ảnh Thành Văn Bản: Trích Xuất Văn Bản Từ Ảnh Bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Cách Trích Xuất Văn Bản Từ Ảnh Bằng Engine OCR](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

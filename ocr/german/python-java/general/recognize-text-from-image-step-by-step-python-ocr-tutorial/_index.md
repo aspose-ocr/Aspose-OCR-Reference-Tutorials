@@ -25,10 +25,6 @@ title: Text aus Bild erkennen – Schritt‑für‑Schritt Python OCR‑Tutorial
 url: /de/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild erkennen – Vollständiger Python OCR Leitfaden
 
 Haben Sie schon einmal **Text aus Bild** erkennen müssen, wussten aber nicht, wo Sie anfangen sollen? Vielleicht haben Sie ein gescanntes Formular, einen Kassenbon oder einen Screenshot und möchten nur die Wörter in einem bestimmten Feld extrahieren. Die gute Nachricht: Mit wenigen Zeilen Python können Sie das Bild für OCR laden, sich auf einen einzelnen Bereich konzentrieren und den genauen Text herausziehen – ohne manuelles Kopieren.
@@ -200,8 +196,3 @@ Als Nächstes könnten Sie erkunden:
 - Auf einen cloud‑basierten OCR‑Dienst (Google Vision, Azure Computer Vision) umsteigen, wenn Sie höhere Zuverlässigkeit im großen Maßstab benötigen.
 
 Probieren Sie es aus, passen Sie die Rechteckkoordinaten an Ihre eigenen Formulare an und lassen Sie die Automatisierung für Sie arbeiten. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

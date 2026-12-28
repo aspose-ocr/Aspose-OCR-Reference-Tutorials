@@ -22,10 +22,6 @@ title: Java'da OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Tanıma
 url: /tr/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Tanıma
 
 Hiç **how to use OCR**'ı bir makbuz fotoğrafından metin çıkarmak için kullandınız mı? Belki birkaç çevrimiçi araç denediniz, ancak karışık karakterler ya da işleyemediğiniz bir formatla karşılaştınız. İyi haber şu ki, birkaç Java satırıyla **recognize text from image** dosyalarından **extract text from PNG** makbuzlarından metin çıkarabilir ve hatta **convert receipt to JSON** yaparak sonraki işlemler için kullanabilirsiniz.  
@@ -239,8 +235,3 @@ Evet—`ocrInput.add(imagePath, new Rectangle(x, y, width, height))` kullanarak 
 Sonraki adımda daha gelişmiş senaryoları keşfedebilirsiniz: JSON'u gerçek‑zamanlı işleme için Apache Kafka'ya beslemek, satır‑item toplamlarını çekmek için regex desenleri uygulamak ya da ölçeklenebilirlik için bir bulut OCR hizmetiyle bütünleştirmek. Ne seçerseniz seçin, yeni öğrendiğiniz temeller aynı kalacak.
 
 Sorularınız mı var, yoksa deneme sırasında bir sorun mu yaşadınız? Aşağıya yorum bırakın, birlikte çözümleyelim. Mutlu kodlamalar, ve o dağınık makbuz görüntülerini temiz, aranabilir verilere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

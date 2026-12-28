@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar Menggunakan Aspose 
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar Menggunakan Aspose OCR
 
 Pernah bertanya-tanya **cara melakukan OCR** di C# tanpa membuat frustasi? Anda tidak sendirian. Banyak pengembang menemui kesulitan ketika harus mengambil teks dari formulir yang dipindai, kwitansi, atau catatan tulisan tangan. Kabar baiknya? Dengan Aspose OCR Anda dapat **mengekstrak teks dari gambar** dalam hanya beberapa baris kode.
@@ -198,8 +194,3 @@ Apa selanjutnya? Cobalah mengganti model Inggris dengan bahasa lain, bereksperim
 Selamat coding, semoga hasil OCR Anda selalu akurat! 
 
 ![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

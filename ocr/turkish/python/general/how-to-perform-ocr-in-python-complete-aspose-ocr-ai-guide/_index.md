@@ -55,10 +55,6 @@ title: Python'da OCR Nasıl Yapılır – Tam Aspose OCR ve AI Rehberi
 url: /tr/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Yapılır – Tam Aspose OCR & AI Kılavuzu
 
 Python'da **OCR nasıl yapılır** diye hiç merak ettiniz mi, düşük seviyeli görüntü hileleriyle uğraşmadan? Yalnız değilsiniz. Bu öğreticide OCR için bir görüntüyü yüklemeyi, düz metin çıkarımını çalıştırmayı ve ardından çıktıyı Aspose'un AI post‑işlemcisiyle parlatmayı adım adım göstereceğiz. Sonunda, gürültülü taramaları temiz, aranabilir metne dönüştüren, ek hizmetlere ihtiyaç duymayan hazır bir betiğe sahip olacaksınız.
@@ -286,8 +282,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

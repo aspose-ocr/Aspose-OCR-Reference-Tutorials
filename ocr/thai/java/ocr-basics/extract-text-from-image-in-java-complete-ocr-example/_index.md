@@ -22,10 +22,6 @@ title: สกัดข้อความจากภาพใน Java – ตั
 url: /th/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน Java – ตัวอย่าง OCR ครบวงจร
 
 เคยสงสัยไหมว่า **การดึงข้อความจากไฟล์รูปภาพ** ทำอย่างไรโดยไม่ต้องเสียศีรษะ? บางครั้งคุณอาจมีใบแจ้งหนี้สแกนหลายใบและต้องการตัวเลขอย่างรวดเร็ว จากประสบการณ์ของผม วิธีที่ง่ายที่สุดคือให้ไลบรารี OCR เฉพาะทำงานหนักให้เรา บทแนะนำนี้จะแสดง *วิธีดึงข้อความ* จากรูปใบแจ้งหนี้ทั่วไปโดยใช้ Aspose OCR for Java และยังมี **java ocr example** ที่แสดงการแสดงผลข้อความ OCR ที่คุณสามารถส่งต่อไปยังระบบต่อท้ายได้
@@ -239,8 +235,3 @@ engine.setLanguage(OcrLanguage.Spanish); // or OcrLanguage.English, etc.
 ขั้นตอนต่อไป? ลองขยาย ROI ให้ครอบคลุมตารางรายการ, ทดลองตั้งค่าภาษาอื่น, หรือส่งข้อความที่ดึงมาให้ไลบรารีสร้าง PDF ที่ค้นหาได้ ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อผสาน OCR กับเครื่องมือ Java สมัยใหม่
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **how to extract text** จากประเภทเอกสารอื่น ๆ หรืออยากปรับ ROI สำหรับเลย์เอาต์แปลก ๆ? แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

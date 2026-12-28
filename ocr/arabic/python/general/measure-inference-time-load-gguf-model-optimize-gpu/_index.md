@@ -23,10 +23,6 @@ title: قياس زمن الاستدلال – تحميل نموذج GGUF وتح�
 url: /ar/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قياس زمن الاستدلال – تحميل نموذج GGUF وتحسين GPU
 
 هل احتجت يومًا إلى **قياس زمن الاستدلال** لنموذج لغة كبير لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يقومون أول مرة بسحب ملف GGUF من Hugging Face ويحاولون تشغيله على إعداد مختلط CPU/GPU.
@@ -219,8 +215,3 @@ python measure_inference.py
 - ربط النموذج بخط أنابيب OCR حقيقي بدلاً من النص الوهمي المستخدم هنا.
 
 برمجة سعيدة، ولتظل أرقام latency منخفضة دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

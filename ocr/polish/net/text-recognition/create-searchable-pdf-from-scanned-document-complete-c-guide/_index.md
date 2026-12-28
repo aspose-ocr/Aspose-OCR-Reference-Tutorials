@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF ze zeskanowanego dokumentu – Kompletny przew
 url: /pl/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF z zeskanowanego dokumentu – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z zeskanowanego papieru, ale nie wiedziałeś od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem, gdy po raz pierwszy staje przed stertą PDF‑ów zawierających jedynie obrazy. Dobra wiadomość jest taka, że kilkoma liniami C# i Aspose OCR możesz **przekształcić zeskanowany PDF**, wyodrębnić ukryty tekst i otrzymać plik zachowujący się jak każdy natywny PDF.  
@@ -245,8 +241,3 @@ Omówiliśmy wszystko, co potrzebne, aby **tworzyć przeszukiwalne PDF** w C#: k
 Co dalej? Spróbuj przetwarzać partie w usłudze w tle, eksperymentuj z własnym wstępnym przetwarzaniem obrazu lub podawaj wyodrębniony tekst do silnika pełnotekstowego wyszukiwania. Niebo jest granicą, gdy opanujesz podstawy **jak OCR PDF**.
 
 Jeśli ten przewodnik okazał się pomocny, udostępnij go, zostaw komentarz z opisem swojego przypadku użycia lub zapoznaj się z innymi tutorialami o manipulacji PDF i automatyzacji dokumentów. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

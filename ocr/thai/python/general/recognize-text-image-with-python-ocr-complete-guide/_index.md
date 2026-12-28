@@ -29,10 +29,6 @@ title: จดจำข้อความในภาพด้วย Python OCR �
 url: /th/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากรูปภาพด้วย Python OCR – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **การจดจำข้อความจากรูปภาพ** ในสคริปต์ Python สามารถทำได้โดยไม่ต้องดึงเฟรมเวิร์กขนาดใหญ่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการวิธีที่รวดเร็วในการ *load image OCR* เช่น ภาพหน้าจอ ใบเสร็จสแกน หรือ PNG ธรรมดาและดึงข้อความกลับมา  
@@ -234,7 +230,6 @@ Date: 2026‑06‑01
 
 ![recognize text image example](placeholder.png)
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ.
@@ -242,8 +237,3 @@ Date: 2026‑06‑01
 - [แยกข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีทำการแยกข้อความจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

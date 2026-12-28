@@ -22,10 +22,6 @@ title: 정보 표시 방법 – 로컬 모델 목록, 이름, 크기, 마지막 
 url: /ko/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 정보 표시 방법 – 로컬 모델 목록, 이름, 크기, 마지막 사용 시점
 
 AsposeAI 설치에서 로그나 UI를 뒤져보지 않고 **정보를 표시하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 데이터 사이언스 파이프라인에서 가장 먼저 필요한 것은 현재 머신에 어떤 모델이 있는지, 이름은 무엇인지, 크기는 얼마나 되는지, 마지막으로 언제 사용했는지 빠르게 확인하는 것입니다.
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 모델 인벤토리를 명확히 파악하면 시간 절약, 저장소 과다 사용 방지, AI 서비스의 원활한 운영에 큰 도움이 됩니다. 스크립트를 실행해 보고 포맷을 원하는 대로 조정해 여러분의 도구 상자에 꼭 넣어두세요.
 
 행복한 코딩 되시고, 모델이 언제나 최신 상태이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

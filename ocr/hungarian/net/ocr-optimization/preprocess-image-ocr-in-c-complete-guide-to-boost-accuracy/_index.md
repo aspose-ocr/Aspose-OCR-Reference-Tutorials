@@ -24,10 +24,6 @@ title: Képes OCR előfeldolgozása C#-ban – Teljes útmutató a pontosság n�
 url: /hu/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek OCR előfeldolgozása C#-ban – Teljes útmutató a pontosság növeléséhez
 
 Valaha is elgondolkodtál, hogyan **preprocess image OCR**-t végezz, hogy a szövegkinyerés tökéletes legyen? Nem vagy egyedül. Egy zajos, ferde fénykép egy tökéletes OCR motorból találgatós játékot varázsolhat, ami frusztráló, ha gyorsan megbízható adatokra van szükséged. Ebben az útmutatóban egy gyakorlati megoldáson vezetünk végig, amely nem csak *loads image C#*-t hajt végre, hanem **improve OCR accuracy**-t is biztosít, okos szűrők alkalmazásával, mielőtt **run OCR on image** fájlokat futtatnád.
@@ -181,8 +177,3 @@ Próbáld ki a saját zajos szkennjeiddel – állítsd be a szűrőparaméterek
 Kellemes kódolást, és legyen az OCR mindig kristálytiszta!
 
 ![preprocess image OCR példa](/images/ocr-preprocess-example.png "Az OCR előfeldolgozási lépéseinek illusztrációja")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

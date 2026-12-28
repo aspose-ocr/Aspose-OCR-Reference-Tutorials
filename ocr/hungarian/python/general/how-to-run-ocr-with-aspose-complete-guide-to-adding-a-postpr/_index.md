@@ -22,10 +22,6 @@ title: Hogyan futtassuk az OCR-t az Aspose-szal – Teljes útmutató a postproc
 url: /hu/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t az Aspose-szal – Teljes útmutató a postprocesszor hozzáadásához
 
 Gondolkodtál már azon, **hogyan futtassunk OCR-t** egy fényképen anélkül, hogy tucatnyi könyvtárral küzdenél? Nem vagy egyedül. Ebben az útmutatóban egy Python megoldáson keresztül vezetünk végig, amely nem csak OCR-t hajt végre, hanem megmutatja, **hogyan adjunk hozzá postprocesszort** a pontosság növeléséhez az Aspose AI modelljével.  
@@ -249,8 +245,3 @@ Innen tovább felfedezheted:
 Próbáld ki, finomítsd a paramétereket, és hagyd, hogy az AI végezze a nehéz munkát az OCR projektjeidben. Boldog kódolást!  
 
 ![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

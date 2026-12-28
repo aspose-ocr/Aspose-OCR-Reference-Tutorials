@@ -66,10 +66,6 @@ url: /zh-hant/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 從串流執行圖像轉文字轉換
 
 在本教學中，您將學習如何使用 **Aspose.OCR for .NET** 將原始圖像串流轉換為可搜尋、可編輯的文字。無論您是構建文件處理管道、自動化資料輸入，或僅是試驗 OCR，以下步驟都會指引您從 PNG 串流轉換為乾淨的字串，只需幾行 C# 程式碼。
@@ -186,14 +182,8 @@ A: 若要將 Aspose OCR 加入正式環境，請前往 [Aspose OCR 購買頁面]
 **測試版本：** Aspose.OCR 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [將影像轉文字 – 從 URL 執行 OCR](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

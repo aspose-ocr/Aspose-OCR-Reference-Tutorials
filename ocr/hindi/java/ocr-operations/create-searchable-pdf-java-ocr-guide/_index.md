@@ -24,10 +24,6 @@ title: सर्चेबल PDF बनाएं – जावा OCR गाइ�
 url: /hi/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सर्चेबल PDF बनाएं – जावा OCR गाइड
 
 क्या आपको कभी **create searchable PDF** फ़ाइलें स्कैन की हुई पुस्तकों के ढेर से बनानी पड़ी हैं लेकिन पहली बाधा पर अटक गए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स वही समस्या का सामना करते हैं जब उनके PDF स्थिर छवियों की तरह दिखते हैं और खोज उपकरणों द्वारा इंडेक्स नहीं किए जा सकते। अच्छी खबर? कुछ ही जावा लाइनों और एक OCR इंजन के साथ जो आपके GPU का उपयोग कर सकता है, आप उन केवल‑छवि PDF को एक झटके में पूरी तरह सर्चेबल दस्तावेज़ों में बदल सकते हैं।
@@ -246,8 +242,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 ---
 
 ![सर्चेबल PDF आरेख](https://example.com/images/create-searchable-pdf.png "सर्चेबल PDF उदाहरण"){: alt="सर्चेबल PDF वर्कफ़्लो आरेख"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

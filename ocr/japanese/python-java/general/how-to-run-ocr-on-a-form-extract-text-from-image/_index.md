@@ -20,10 +20,6 @@ title: フォームでOCRを実行する方法 – 画像からテキストを�
 url: /ja/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォームで OCR を実行する方法 – 画像からテキストを抽出
 
 スキャンしたドキュメントで **how to run ocr** を、時間をかけてマニアックなライブラリをいじることなく実行できたらと思ったことはありませんか？ あなたは一人ではありません。請求書のデジタル化、契約書のアーカイブ、手書きフォームからのデータ抽出など、多くのプロジェクトで **extract text from image** ファイルを扱えることは日々の課題です。
@@ -149,8 +145,3 @@ Aspose OCR には `TableRecognizer` クラスがありますが、こちらは
 次のステップは？ JPEG をマルチページ TIFF に置き換えてみる、信頼度閾値を調整してみる、あるいは出力をデータベースに保存して自動データ入力に統合してみる。処理すべき文書が増えるほど、可能性は広がります。
 
 OCR、画像前処理、ライセンスに関してさらに質問があれば、下のコメント欄にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

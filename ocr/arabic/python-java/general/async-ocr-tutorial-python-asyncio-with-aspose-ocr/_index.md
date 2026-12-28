@@ -44,10 +44,6 @@ title: دليل OCR غير المتزامن – Python asyncio مع Aspose OCR
 url: /ar/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR غير المتزامن – Python asyncio مع Aspose OCR
 
 هل تساءلت يوماً كيف تشغّل التعرف الضوئي على الحروف دون حجب تطبيقك؟ في **دليل OCR غير المتزامن** ستشاهد ذلك بالضبط — استخراج نص غير حابِس للـ thread باستخدام `asyncio` في بايثون ومكتبة Aspose OCR.  
@@ -234,8 +230,3 @@ async def safe_async_ocr(image_path):
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [دليل Aspose OCR – التعرف الضوئي على الحروف](/ocr/english/)
 - [كيفية تنفيذ OCR لنص الصورة مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

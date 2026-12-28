@@ -24,10 +24,6 @@ title: रसीद छवि को टेक्स्ट में बदल�
 url: /hi/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रसीद छवि से टेक्स्ट – Cyrillic OCR with Aspose
 
 क्या आपको कभी **receipt image to text** को बदलने की ज़रूरत पड़ी है लेकिन सभी अक्षर Cyrillic में हैं? आप अकेले नहीं हैं जो इस पर सिर खुजला रहे हैं। कई रिटेल या अकाउंटिंग ऐप्स में, रसीदें रूसी, बुल्गारियाई, या सर्बियाई लिपियों में आती हैं, और फिर भी आप एक साफ़, खोज योग्य स्ट्रिंग चाहते हैं।  
@@ -217,8 +213,3 @@ class CyrillicDemo
 अब आपके पास Aspose OCR का उपयोग करके **receipt image to text** को बदलने का एक ठोस, एंड‑टू‑एंड समाधान है—विशेष रूप से Cyrillic स्क्रिप्ट्स के लिए। हमने बताया कि कैसे **create OCR engine**, **load image for OCR**, **extract Cyrillic text**, और **recognize Cyrillic characters** को कुछ ही C# लाइनों में किया जाता है।  
 
 अगले कदम? रसीदों के फ़ोल्डर को प्रोसेस करने की कोशिश करें, `ImagePreprocessor` के साथ प्रयोग करके सटीकता बढ़ाएँ, या OCR आउटपुट को डेटाबेस के साथ मिलाकर ऑटोमैटिक बहीखाता बनाएं। यदि आपको अन्य वर्णमालाओं को संभालना है, तो `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

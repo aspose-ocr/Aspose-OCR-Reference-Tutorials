@@ -20,10 +20,6 @@ title: Wyodrębnianie tekstu ze skanu w C# – Kompletny przewodnik Aspose OCR
 url: /pl/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu ze skanu – Kompletny przewodnik Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst ze skanu** z plików, ale otrzymywałeś zniekształcony wynik? Nie jesteś jedyny. W wielu rzeczywistych projektach — pomyśl o digitalizacji faktur czy archiwizacji starych dokumentów — uzyskanie czystego tekstu ze zeskanowanego obrazu to pierwsza przeszkoda. Dobra wiadomość? Kilka linijek C# i Aspose OCR pozwoli zamienić zaszumiony JPEG w czytelne znaki, a odrobina wstępnego przetwarzania robi różnicę między „meh” a „wow”.
@@ -192,8 +188,3 @@ Dzięki tym elementom możesz teraz wbudować OCR w procesory faktur, archiwizat
 - Połącz wynik OCR z przetwarzaniem języka naturalnego, aby automatycznie wyodrębniać kluczowe pola.
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy lub odkryjesz sprytną sztuczkę. Miłego kodowania i niech Twoje skany zawsze będą krystalicznie czyste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

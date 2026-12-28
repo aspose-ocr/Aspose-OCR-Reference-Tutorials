@@ -23,10 +23,6 @@ title: Afbeelding converteren naar DOCX in C# – Complete Aspose OCR-gids
 url: /nl/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar DOCX converteren in C# – Complete Aspose OCR-gids
 
 Moet u **afbeelding naar DOCX** converteren maar weet u niet waar te beginnen? Het converteren van een gescand formulier naar een bewerkbaar Word‑document is makkelijker dan u denkt. In deze tutorial lopen we het volledige proces door — een JPG laden, tekst uit het formulier extraheren, de lay‑out behouden, en uiteindelijk alles opslaan als een DOCX‑bestand. Aan het einde kunt u **tekst uit formulier**‑afbeeldingen extraheren, **jpg naar Word converteren**, en zelfs randgevallen zoals multi‑page scans afhandelen.
@@ -244,8 +240,3 @@ namespace ImageToDocxDemo
             // -----------------------------------------------------------
             string outputPath = @"YOUR_DIRECTORY\form.docx"; // <-- change this
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何對 OCR 進行後處理 — 使用 Python 提取帶座標的文字
 url: /zh-hant/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何後處理 OCR – 在 Python 中提取帶座標的文字
 
 有沒有曾經需要 **如何後處理 OCR** 結果，因為原始輸出雜訊太多或對齊不正確？你並不是唯一遇到這種情況的人。在許多實際專案中——發票掃描、收據數位化，甚至增強 AR 體驗——OCR 引擎會給你原始文字，但你仍需清理它們並追蹤每個字在頁面上的位置。這時結合結構化輸出模式與 AI 驅動的後處理器就能大顯身手。
@@ -247,8 +243,3 @@ python ocr_postprocess_demo.py
 現在你已掌握一套完整、可靠的 **如何後處理 OCR** 與 **提取帶座標的文字** 的流程。透過啟用結構化輸出、將結果送入 AI 校正層，並保留原始邊界框，你可以將雜訊多的 OCR 掃描轉換為乾淨且具空間感的文字，供 PDF 產生、資料輸入自動化或擴增實境標註等下游任務使用。
 
 準備好進一步了嗎？試著將存根 AI 換成 OpenAI `gpt‑4o‑mini` 呼叫，或將此流程整合至 FastAPI 中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan konfiguráljuk a GPU-t OCR-hez – szöveg felismerése képről
 url: /hu/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konfiguráljuk a GPU-t OCR-hez – Szöveg felismerése képből
 
 Gondoltad már valaha, **hogyan konfiguráljuk a GPU-t**, hogy az OCR villámgyorsan fusson? Nem vagy egyedül. Sok Java fejlesztő akad el, amikor megpróbálja maximalizálni a teljesítményt a kép‑szöveg csővezetékekben, különösen, ha a terhelés hirtelen megnő.  
@@ -193,8 +189,3 @@ A kötegelt példa bemutatja, hogyan **run OCR** hatékonyan anélkül, hogy min
 Mi a következő lépés? Kísérletezz különböző `deviceId` értékekkel egy több‑GPU‑s munkaállomáson, vagy kombináld az OCR kimenetet egy nyelvi modell utófeldolgozóval a hibajavításhoz. Érdemes lehet megvizsgálni az `OcrEngine.setLanguage` metódust is, hogy javítsd a pontosságot nem latin írásrendszerek esetén.
 
 Boldog kódolást, és legyen a GPU‑d hűvös, míg az OCR‑d gyors!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

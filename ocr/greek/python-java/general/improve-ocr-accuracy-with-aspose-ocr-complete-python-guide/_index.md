@@ -62,10 +62,6 @@ title: Βελτιώστε την ακρίβεια OCR με το Aspose OCR – �
 url: /el/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την Ακρίβεια OCR με Aspose OCR – Πλήρης Οδηγός Python
 
 Έχετε ποτέ χρειαστεί να **βελτιώσετε την ακρίβεια OCR** αλλά τα αποτελέσματα έμοιαζαν με ακαταλαβίστικα; Δεν είστε ο μόνος. Είτε ψηφιοποιείτε παλιούς τιμολόγια είτε εξάγετε δεδομένα από πολύγλωσσες αποδείξεις, ένας ασταθής μηχανισμός OCR μπορεί να μετατρέψει μια απλή εργασία σε εφιάλτη.
@@ -287,8 +283,3 @@ jython improve_ocr_accuracy.py
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wyodrębnianie tabel z obrazu – Przewodnik OCR krok po kroku
 url: /pl/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tabel z obrazu – Kompletny samouczek OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tabele z obrazu**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka problem, gdy PDF lub zrzut ekranu zawiera dane tabelaryczne, które muszą stać się edytowalnymi wierszami i kolumnami. Dobra wiadomość? Kilka linijek kodu w Pythonie, połączonych z solidnym silnikiem OCR, może zamienić ten obraz w użyteczny arkusz kalkulacyjny w kilka sekund.
@@ -257,8 +253,3 @@ Masz teraz kompletną, end‑to‑end rozwiązanie do **extract tables from imag
 Co dalej? Spróbuj podać silnikowi OCR stronę PDF przetworzoną na obraz, lub eksperymentuj z różnymi językami i czcionkami. Możesz także przesłać DataFrames bezpośrednio do bazy danych lub narzędzia raportowego — jedynym ograniczeniem jest Twoja wyobraźnia.
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim, dodaj gwiazdkę do repozytorium, które hostuje SDK, lub zostaw komentarz z własnymi trikami. Szczęśliwego kodowania i niech Twoje tabele zawsze będą perfekcyjnie parsowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

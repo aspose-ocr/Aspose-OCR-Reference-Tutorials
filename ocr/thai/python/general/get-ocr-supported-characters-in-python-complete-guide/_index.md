@@ -59,10 +59,6 @@ title: รับอักขระที่รองรับโดย OCR ใ�
 url: /th/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับตัวอักษรที่รองรับ OCR ใน Python – คู่มือครบถ้วน
 
 เคยสงสัยหรือไม่ว่า **จะรับตัวอักษรที่รองรับ OCR** สำหรับภาษาที่ต้องการอย่างไรเมื่อคุณกำลังทดลองกับเครื่องมือ OCR? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังสร้างสแกนเนอร์ใบเสร็จหรือเครื่องแยกเอกสารหลายภาษา การรู้ว่าตัวอักษรใดบ้างที่เครื่องของคุณสามารถจดจำได้เป็นสิ่งที่ช่วยชีวิต ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด—การติดตั้งไลบรารี, การตั้งค่าภาษา, และสุดท้ายการแสดงรายการตัวอักษรเหล่านั้น—เพื่อให้คุณสามารถดีบักและปรับแต่ง pipeline OCR ของคุณได้ในไม่กี่นาที
@@ -284,8 +280,3 @@ code_points = [hex(ord(ch)) for ch in supported_chars]
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

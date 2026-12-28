@@ -23,10 +23,6 @@ title: Wie man OCR auf Rechnungen anwendet – Text aus Bild mit Python extrahie
 url: /de/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR auf Rechnungen ausführt – Text aus Bild mit Python extrahieren
 
 Haben Sie sich jemals gefragt, **wie man OCR** auf einer gescannten Rechnung ausführt und sauberen, durchsuchbaren Text erhält? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn die rohe OCR‑Ausgabe voller Rechtschreibfehler, fehlerhafter Zeilenumbrüche und fehlender Interpunktion ist. In diesem Tutorial führen wir Sie durch eine Full‑Stack‑Lösung, die nicht nur **Text aus Bild extrahiert**, sondern auch **die OCR‑Genauigkeit** durch Nachbearbeitung mit einem Aspose‑AI‑Modell **verbessert**.
@@ -301,8 +297,3 @@ Wir haben behandelt, **wie man OCR** auf Rechnungen ausführt, vom Laden des Bil
 Probieren Sie es mit verschiedenen Rechnungs‑Layouts aus – vielleicht ein handschriftlicher Beleg oder ein gescannter Vertrag. Die gleiche Pipeline passt sich mit minimalen Anpassungen an und beweist, dass eine gut strukturierte OCR + KI‑Kombination ein vielseitiges Werkzeug für jedes Dokument‑Automatisierungsprojekt ist.
 
 Wenn Ihnen diese Anleitung geholfen hat, teilen Sie sie mit Kolleg*innen oder geben Sie dem Repository, das die Aspose‑Pakete hostet, einen Stern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

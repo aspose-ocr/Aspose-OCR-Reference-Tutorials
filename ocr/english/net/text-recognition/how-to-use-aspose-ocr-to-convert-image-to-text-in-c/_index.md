@@ -25,10 +25,6 @@ title: How to Use Aspose OCR to Convert Image to Text in C#
 url: /net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose OCR to Convert Image to Text in C#
 
 Ever wondered **how to use Aspose** to pull text out of a picture without writing a custom neural network? You're not the only one. Many developers hit a wall when they need to *convert image to text* on the fly—especially when the source language uses Cyrillic characters. The good news? Aspose OCR makes that problem almost trivial.
@@ -238,8 +234,3 @@ Ready for the next challenge? Try chaining this OCR output to a search index or 
 Happy coding, and may your images always be crystal clear! 
 
 ![How to use Aspose OCR example](/images/aspose-ocr-demo.png "how to use aspose OCR screenshot showing console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

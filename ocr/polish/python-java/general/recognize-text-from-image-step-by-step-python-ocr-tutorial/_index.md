@@ -23,10 +23,6 @@ title: Rozpoznawanie tekstu z obrazu – krok po kroku tutorial OCR w Pythonie
 url: /pl/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu – Kompletny przewodnik po OCR w Pythonie
 
 Kiedykolwiek potrzebowałeś **rozpoznać tekst z obrazu**, ale nie wiedziałeś, od czego zacząć? Może masz zeskanowany formularz, paragon lub zrzut ekranu i po prostu chcesz uzyskać słowa znajdujące się w określonym polu. Dobra wiadomość jest taka, że kilkoma liniami Pythona możesz wczytać obraz do OCR, skupić się na jednej regionie i wyciągnąć dokładny tekst, którego potrzebujesz — bez ręcznego kopiowania.
@@ -198,8 +194,3 @@ Następnie możesz zbadać:
 - Przejście na usługę OCR w chmurze (Google Vision, Azure Computer Vision), gdy potrzebna jest wyższa niezawodność w skali.
 
 Wypróbuj, dopasuj współrzędne prostokąta do własnych formularzy i obserwuj, jak automatyzacja przejmuje kontrolę. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

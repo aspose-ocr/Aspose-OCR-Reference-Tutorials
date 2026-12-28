@@ -39,10 +39,6 @@ title: Создайте пользовательский пост‑процес
 url: /ru/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте пользовательский пост‑процессор OCR в Python с Aspose AI
 
 Если вам нужно **создать пользовательскую логику пост‑процессора OCR** в Python, это руководство покажет, как сделать это с помощью Aspose OCR AI. Вы увидите, как включить автоматическую загрузку модели, определить функцию пост‑процессора, зарегистрировать её и запустить улучшенный рабочий процесс OCR.
@@ -208,8 +204,3 @@ print(enhanced)   # Output: SMAPLE TXT
 - [Как вести журнал AI с Aspose OCR – пример пользовательского логгера](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Преобразовать изображение в текст: извлечение текста из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Пост‑обработка OCR – получение вариантов символов](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

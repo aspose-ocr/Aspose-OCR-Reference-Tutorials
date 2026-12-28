@@ -23,10 +23,6 @@ title: تحويل الصورة إلى DOCX في C# – دليل Aspose OCR ال�
 url: /ar/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى DOCX في C# – دليل Aspose OCR الكامل
 
 هل تحتاج إلى **تحويل الصورة إلى DOCX** لكن لا تعرف من أين تبدأ؟ تحويل نموذج ممسوح ضوئياً إلى مستند Word قابل للتحرير أسهل مما تتخيل. في هذا الدليل سنستعرض العملية بالكامل — تحميل ملف JPG، استخراج النص من النموذج، الحفاظ على التخطيط، وأخيراً حفظ كل شيء كملف DOCX. في النهاية ستتمكن من **استخراج النص من نماذج** الصور، **تحويل jpg إلى word**، وحتى التعامل مع الحالات الخاصة مثل المسحات متعددة الصفحات.
@@ -244,8 +240,3 @@ namespace ImageToDocxDemo
             // -----------------------------------------------------------
             string outputPath = @"YOUR_DIRECTORY\form.docx"; // <-- change this
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

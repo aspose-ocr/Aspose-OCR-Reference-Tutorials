@@ -62,10 +62,6 @@ title: Získání souřadnic ohraničujícího rámečku z OCR v Pythonu – Kom
 url: /cs/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání souřadnic ohraničujícího rámečku z OCR v Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **získat souřadnice ohraničujícího rámečku** pro každé slovo ve skenované faktuře, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha automatizačních projektech musíte najít text na obrázku, abyste jej mohli zvýraznit, zakrýt nebo předat do následné analytiky. Dobrá zpráva? Několika řádky Pythonu a Aspose.OCR můžete získat jak text, **tak** i jeho přesnou polohu v jednom kroku.
@@ -279,8 +275,6 @@ Nyní uvidíte červené obrysy kolem každého rozpoznaného slova—ideální 
 
 Níže je kompletní, spustitelný příklad, který kombinuje všechny kroky. Uložte jej jako `extract_bboxes.py` a spusťte `python extract_bboxes.py`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -288,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak použít Aspose OCR pro JSON výsledek při rozpoznávání obrázku](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

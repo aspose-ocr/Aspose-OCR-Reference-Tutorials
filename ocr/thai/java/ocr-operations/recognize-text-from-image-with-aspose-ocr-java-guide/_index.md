@@ -29,10 +29,6 @@ title: จดจำข้อความจากภาพด้วย Aspose OC
 url: /th/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพด้วย Aspose OCR – คู่มือ Java
 
 เคยต้อง **จดจำข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการกับ PDF ภาษาเยอรมัน, PNG, และแม้กระทั่งส่งออกเป็นสเปรดชีตได้หรือไม่? คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะเดินผ่านตัวอย่าง Java ฉบับเต็มที่ไม่เพียงแค่ดึงอักขระออกมา แต่ยัง **แปลงรูปภาพเป็น docx**, **ดึงข้อความจาก png**, และแม้กระทั่ง **แปลงรูปภาพสแกนเป็นสเปรดชีต**—ทั้งหมดด้วยไม่กี่บรรทัดโค้ด
@@ -181,8 +177,3 @@ Aspose ทำให้การส่งออกผลลัพธ์ OCR ไ�
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

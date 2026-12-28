@@ -30,10 +30,6 @@ title: Java에서 리소스 경로를 가져오고 다운로드 폴더를 설정
 url: /ko/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 리소스 경로를 가져오고 다운로드 폴더를 설정하는 방법
 
 프로젝트에서 파일을 다운로드할 때 **get resources path java**가 필요하다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. 다운로드 폴더를 설정하고 다운로드된 파일의 위치를 저장하는 방법을 배우게 되며, 남는 흔적 없이 깔끔하게 관리할 수 있습니다.
@@ -179,8 +175,3 @@ public class Downloader {
 - [Java에서 Aspose OCR 라이선스를 설정하고 확인하는 방법](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose OCR을 사용해 Java에서 이미지에서 텍스트를 읽는 완전 가이드](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Java에서 OCR을 활성화하는 단계별 가이드](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: مثال Aspose OCR بلغة Java – استخراج النص من الص
 url: /ar/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال Aspose OCR Java – استخراج النص من صورة باستخدام GPU
 
 هل تساءلت يومًا كيف **استخراج النص من صورة Java** دون إبطاء المعالج إلى حد التوقف؟ لست وحدك. في العديد من السيناريوهات الواقعية—مثل مسح الفواتير، التحقق من الهوية، أو أرشفة المستندات الضخمة—العنق الزجاجي هو محرك OCR نفسه.  
@@ -224,8 +220,3 @@ Total          $5.85
 - [كيفية ضبط الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: OCR Nasıl Çalıştırılır – Python'da Görüntüden Metin Çıkarma
 url: /tr/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Nasıl Çalıştırılır – Görüntüden Metin Çıkarma Python'da
 
 Hiç **OCR nasıl çalıştırılır** diye merak ettiniz mi, taranmış bir faturada ya da ekran görüntüsünde temiz, aranabilir metin elde etmek için? Yalnız değilsiniz. Birçok projede darboğaz sadece görüntüyü OCR için yüklemek ve ardından motoru alan‑özgü kelimeleri anlamaya ikna etmektir.  
@@ -252,8 +248,3 @@ Daha ileri konularla ilgileniyorsanız, OpenCV ön işleme ile **OCR için gör�
 `invoice_terms.txt` dosyasını tıbbi terimler listesiyle değiştirin, Yunanca karakterler ekleyin veya motoru düşük çözünürlüklü bir fotoğrafla besleyerek doğruluğun ne kadar uzayabileceğini görün. Ne kadar çok denerseniz, ön işleme, özel sözlükler ve motor ayarları arasındaki dengeyi o kadar iyi anlarsınız.
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

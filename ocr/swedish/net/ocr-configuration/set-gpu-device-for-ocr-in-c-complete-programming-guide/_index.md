@@ -25,10 +25,6 @@ title: Ställ in GPU-enhet för OCR i C# – Komplett programmeringsguide
 url: /sv/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in GPU-enhet för OCR i C# – Komplett programmeringsguide
 
 Behöver du **set GPU device** för snabbare OCR‑behandling? I den här guiden går vi igenom exakt hur du ställer in GPU‑enhet med Aspose OCR, och sedan extraherar text från en bild av ett kvitto med bara några rader kod.  
@@ -236,8 +232,3 @@ Redo för nästa steg? Prova att experimentera med:
 Känn dig fri att lämna en kommentar om du stöter på problem, och lycka till med kodandet!
 
 ![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Cara mengekstrak teks dari gambar di Java dengan batch OCR
 url: /id/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari gambar di Java dengan batch OCR
 
 Jika Anda perlu **mengekstrak teks dari gambar** dengan cepat dan tanpa menulis loop untuk setiap file, batch OCR adalah jawabannya. Dalam banyak proyek dunia nyata Anda menerima folder penuh pemindaian—struk PNG, screenshot JPG, atau TIFF multi‑halaman—dan Anda harus mengubahnya menjadi teks yang dapat dicari. Aspose OCR memungkinkan Anda melakukan hal itu dengan satu pemanggilan metode yang memproses file PNG, JPG, dan TIFF secara bersamaan, menghemat waktu pengembangan serta siklus CPU.
@@ -300,11 +296,3 @@ J: File gambar individu hingga 200 MB didukung; file yang lebih besar sebaikny
 - [Extract Text from Images – OCR Basics for Java](/ocr/java/ocr-basics/)
 - [How To Batch Ocr In Java Complete Guide To Extract Text From](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีสกัดข้อความจาก PDF ด้วย O
 url: /th/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจาก PDF ด้วย OCR – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีดึงข้อความจาก PDF** ที่เป็นแค่ภาพสแกนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการเนื้อหาที่ค้นหาได้แต่มีแค่ PDF ที่เป็นภาพเท่านั้น ข่าวดีคือ? เพียงไม่กี่บรรทัดของโค้ดและไลบรารี OCR ที่ดี สามารถเปลี่ยน PDF ที่เป็นรูปภาพให้เป็นข้อความธรรมดาได้อย่างรวดเร็ว  
@@ -218,8 +214,3 @@ python extract_pdf_ocr.py
 ![ตัวอย่างการแยกข้อความจาก PDF](images/ocr_flowchart.png){alt="แผนผังการทำงานของการแยกข้อความจาก PDF"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

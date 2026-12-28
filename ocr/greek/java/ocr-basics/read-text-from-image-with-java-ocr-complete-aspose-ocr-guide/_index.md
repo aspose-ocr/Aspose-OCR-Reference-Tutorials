@@ -52,10 +52,6 @@ title: Ανάγνωση κειμένου από εικόνα με Java OCR – �
 url: /el/java/ocr-basics/read-text-from-image-with-java-ocr-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση Κειμένου από Εικόνα με Java OCR – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **διαβάσετε κείμενο από εικόνα** σε μια εφαρμογή Java χωρίς να ασχοληθείτε με χαμηλού επιπέδου επεξεργασία εικόνας; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές συναντούν δυσκολίες όταν πρέπει να εξάγουν τυπωμένα ή χειρόγραφα λόγια από φωτογραφίες, ειδικά όταν το κείμενο καλύπτει πολλές γλώσσες.  
@@ -269,8 +265,3 @@ Amharic:
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

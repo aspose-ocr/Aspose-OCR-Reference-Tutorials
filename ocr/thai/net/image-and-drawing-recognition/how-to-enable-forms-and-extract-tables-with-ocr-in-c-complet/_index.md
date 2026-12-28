@@ -48,10 +48,6 @@ title: วิธีเปิดใช้งาน forms c# และสกัด
 url: /th/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งานฟอร์ม c# และสกัดตารางด้วย OCR ใน C#
 
 ## คำตอบอย่างรวดเร็ว
@@ -327,11 +323,3 @@ public class OcrDemo
 - [วิธีการใส่ไลเซนส์ใน Aspose Ocr ขั้นตอนโดยละเอียด C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [วิธีเปิดใช้งาน GPU สำหรับ Aspose Ocr ขั้นตอนโดยละเอียด](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [สกัดข้อความจากภาพ C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

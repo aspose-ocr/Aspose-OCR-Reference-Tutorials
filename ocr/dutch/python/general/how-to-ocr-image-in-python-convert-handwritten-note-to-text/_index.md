@@ -25,10 +25,6 @@ title: Hoe een afbeelding OCR'en in Python – Handgeschreven notitie omzetten n
 url: /nl/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR‑afbeelding in Python – Handgeschreven notitie omzetten naar tekst
 
 Heb je je ooit afgevraagd **hoe je een afbeelding kunt OCR‑en** die rommelige handschrift bevat? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een gescande notitie moeten omzetten naar bewerkbare tekst, vooral wanneer de notitie gekrabbeld is in plaats van getypt. Het goede nieuws? Met een paar regels Python kun je tekst uit afbeeldingsbestanden halen, notitie omzetten naar tekst, en zelfs de engine fijn afstemmen voor handgeschreven tekens.
@@ -285,8 +281,3 @@ A: Probeer de afbeelding voor te bewerken: verhoog het contrast, pas een mediane
 ## Conclusie
 
 We hebben de kernvraag beantwoord van **hoe je afbeelding OCR‑t** in Python, laten zien hoe je **tekst uit afbeelding kunt extraheren**, en een praktische manier getoond om **notitie naar tekst te converteren** met een beknopt **python OCR voorbeeld**. Door de engine te schakelen naar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 Aspose OCR로 OCR 실행하기 – 완전 가이드
 url: /ko/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR을 사용하여 OCR 실행하기 – 완전 가이드
 
 C#를 사용하여 영수증 이미지에서 **OCR을 실행하는 방법**을 궁금해한다면, 바로 여기가 정답입니다. 이 튜토리얼에서는 **이미지에서 텍스트 추출**과 **이미지를 JSON으로 변환** 또는 **이미지를 XML로 변환**을 Aspose OCR으로 단계별로 살펴보겠습니다—모두 하나의 독립 실행형 프로그램에서.
@@ -252,8 +248,3 @@ class StructuredOutputDemo
 - Aspose OCR을 머신러닝 모델과 결합해 비용 유형을 자동 분류
 
 자유롭게 실험해 보세요—`receipt.png`를 청구서, 명함, 손글씨 메모 등으로 교체해도 동일한 패턴이 적용됩니다. 같은 방식은 다양한 시나리오에 걸쳐 작동합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

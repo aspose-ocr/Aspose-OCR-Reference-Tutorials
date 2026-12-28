@@ -58,10 +58,6 @@ title: recognize text from images with Aspose OCR – Java Parallel Batch Guide
 url: /java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from images – Aspose OCR Java Parallel Batch Tutorial
 
 Ever wondered how to **recognize text from images** in a way that doesn’t lock up your UI? Maybe you’ve got a folder full of scans, screenshots, or even a mix of PNG and JPEG files, and you need the text ASAP. The good news? With Aspose OCR for Java you can spin up a multi‑threaded batch that **extracts text from png** (and other formats) while you sip your coffee.
@@ -316,14 +312,8 @@ Got a tricky scenario—like OCR on PDFs or on images stored in the cloud? Those
 
 Happy coding, and may your text extraction be swift and spot‑on!
 
-
 ## What Should You Learn Next?
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

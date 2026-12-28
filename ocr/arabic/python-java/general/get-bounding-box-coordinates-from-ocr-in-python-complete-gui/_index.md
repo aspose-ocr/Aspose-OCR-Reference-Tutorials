@@ -60,10 +60,6 @@ title: احصل على إحداثيات الصندوق المحيط من OCR ف�
 url: /ar/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على إحداثيات الصندوق المحيط من OCR في بايثون – دليل كامل
 
 هل احتجت يوماً إلى **الحصول على إحداثيات الصندوق المحيط** لكل كلمة في فاتورة ممسوحة ضوئياً، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من مشاريع الأتمتة، تحتاج إلى تحديد موقع النص على صورة لتسليط الضوء عليه، أو إخفائه، أو إرساله إلى تحليلات لاحقة. الخبر السار؟ ببضع أسطر من بايثون و Aspose.OCR يمكنك استخراج النص **وكذلك** موقعه الدقيق في خطوة واحدة.
@@ -314,17 +310,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR في C# – التعرف على النص من �
 url: /ar/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في C# – التعرف على النص من الصورة
 
 هل تساءلت يومًا **كيفية تنفيذ OCR** على صورة حصلت عليها من ماسح ضوئي أو هاتف؟ في العديد من المشاريع ستحتاج إلى **التعرف على النص من الصورة** — سواء كان إيصالًا، ملاحظة مكتوبة يدويًا، أو صفحة PDF تم تحويلها إلى JPEG. الخبر السار هو أنه باستخدام Aspose.OCR يمكنك **استخراج النص من jpg** وال**تحويل الصورة إلى نص** ببضع أسطر من C#.
@@ -227,8 +223,3 @@ foreach (var file in Directory.GetFiles(@"images", "*.jpg"))
 ما الخطوة التالية؟ جرّب استبدال JPEG بـ PNG، جرب `OcrLanguage.Multilingual`، أو مرّر النص المستخرج إلى خط أنابيب معالجة اللغة الطبيعية. السماء هي الحد عندما يمكنك تحويل الصور إلى سلاسل قابلة للبحث والتحرير.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

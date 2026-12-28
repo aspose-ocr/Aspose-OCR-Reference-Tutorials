@@ -20,10 +20,6 @@ title: 如何纠正图像倾斜 – 包含 OCR 的完整指南
 url: /zh/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何去倾斜图像 – 完整的 OCR 指南
 
 是否曾经想过**如何去倾斜图像**从廉价扫描仪得到的图像？你并不孤单。歪斜的页面看起来不专业，更重要的是，倾斜会导致任何尝试**从图像中识别文本**的 OCR 引擎出错。  
@@ -198,8 +194,3 @@ print(recognized_text)
 ---
 
 *编码愉快！如果遇到问题，请在下方留言——我很乐意帮助您微调流水线。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

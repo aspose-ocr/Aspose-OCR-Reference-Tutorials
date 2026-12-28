@@ -20,11 +20,6 @@ title: 在 C# 中从图像提取文本 – 离线 OCR 示例
 url: /zh/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从图像提取文本 – 离线 OCR 示例
 
 是否曾需要 **从图像中提取文本**，却被依赖网络的 API 卡住？你并不孤单。许多开发者在 OCR 服务尝试在运行时下载语言包时会遇到障碍，尤其是在受限环境中。
@@ -219,8 +214,3 @@ dotnet run
 欢迎随意修改代码，添加更多语言，或将输出接入数据库。一旦掌握了加载图像进行 OCR 和识别护照风格照片中文本的基础，可能性就无限了。
 
 有问题或想分享自己的改动吗？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

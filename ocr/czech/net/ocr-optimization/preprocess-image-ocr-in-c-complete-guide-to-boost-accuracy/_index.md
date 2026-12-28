@@ -23,10 +23,6 @@ title: Předzpracování OCR obrázku v C# – Kompletní průvodce ke zvýšen�
 url: /cs/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování OCR obrázku v C# – Kompletní průvodce ke zvýšení přesnosti
 
 Už jste se někdy zamýšleli, jak **předzpracovat OCR obrázku**, aby byl výstup textu naprosto přesný? Nejste v tom sami. Špinavá, nakřivená fotografie může dokonalý OCR engine proměnit v hádanku, což je frustrující, když potřebujete spolehlivá data rychle. V tomto tutoriálu projdeme praktické řešení, které nejen **načte obrázek C#**, ale také **zlepší přesnost OCR** aplikací chytrých filtrů před **spuštěním OCR na obrázku**.
@@ -184,8 +180,3 @@ Vyzkoušejte jej na vlastních špinavých skenech – upravte parametry filtr
 Šťastné programování a ať je vaše OCR vždy krystalicky čisté!
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python OCR öğreticisi – Aspose ile Görüntüden Metin Çıkarma
 url: /tr/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR öğretici – Aspose ile Görüntüden Metin Çıkarma
 
 Hiç bulanık bir makbuzdan veya taranmış bir formdan metni saatlerce özel regexler yazarak çıkarmayı düşündünüz mü? Yalnız değilsiniz. Bu **python ocr tutorial**'da OCR için bir görüntüyü yüklemeyi, Python'da OCR gerçekleştirmeyi ve son olarak Aspose OCR kütüphanesini kullanarak makbuz dosyalarından metni tanımayı adım adım göstereceğiz.  
@@ -222,8 +218,3 @@ Sırada ne var? Düşük kontrastlı taramaları iyileştirmek için Aspose Imag
 Çok sayfalı PDF'ler veya Latin dışı betikler ile ilgili sorularınız mı var? Yorum bırakın—yardımcı olmaktan memnuniyet duyarız!  
 
 **Belge otomasyonunuzu bir üst seviyeye taşımaya hazır mısınız?** Kodu alın, farklı görüntülerle deney yapın ve OCR motorunun ağır işi halletmesine izin verin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

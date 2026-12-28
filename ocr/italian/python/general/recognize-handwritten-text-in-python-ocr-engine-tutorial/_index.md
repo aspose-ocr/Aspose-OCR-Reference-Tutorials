@@ -24,10 +24,6 @@ title: Riconoscere il testo scritto a mano in Python – Tutorial sul motore OCR
 url: /it/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere il testo scritto a mano in Python – OCR Engine Tutorial
 
 Ti è mai capitato di dover **recognize handwritten text** ma di sentirti bloccato al “da dove comincio?”? Non sei l’unico. Che tu stia digitalizzando gli scarabocchi di una riunione o estraendo dati da un modulo scansionato, ottenere un risultato OCR affidabile può sembrare come inseguire un unicorno.  
@@ -199,8 +195,3 @@ In un unico script autonomo puoi passare da una foto sfocata di uno scarabocchio
 - **Integrazione UI:** Combinalo con Flask o FastAPI per offrire un servizio di upload basato sul web.
 
 Hai domande su un formato immagine specifico o hai bisogno di aiuto per ottimizzare il modello? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /tr/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Yapılandırması
 
 ## Giriş
@@ -136,8 +132,6 @@ Aspose lisansını ayarlamak için .NET'te gömülü kaynağı nasıl okuyacağ�
 ### [Aspose ile C#'ta OCR Dil Modeli İndirme – Tam Kılavuz](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Aspose kullanarak C# projelerinizde OCR dil modeli nasıl indirilir ve uygulanır öğrenin.
 
-
-
 ### [Aspose OCR için GPU'yu Etkinleştirme – Adım Adım Kılavuz](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Aspose OCR'de GPU desteğini etkinleştirerek performansı artırın. Adım adım kurulum ve yapılandırma talimatları.
 ### [C#'ta Görüntü Metni Tanıma – Aspose ile Arapça OCR](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
@@ -175,10 +169,3 @@ Sonuç olarak, bu OCR yapılandırma eğitimleri Aspose.OCR for .NET'in bütüns
 ## OCR Yapılandırma Eğitimleri
 ### [C#'ta OCR Dil Desteğini Nasıl Kontrol Edilir – Tam Kılavuz](./how-to-check-ocr-language-support-in-c-complete-guide/)
 Aspose.OCR for .NET'te C# kullanarak OCR dil desteğini nasıl kontrol edeceğinizi adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

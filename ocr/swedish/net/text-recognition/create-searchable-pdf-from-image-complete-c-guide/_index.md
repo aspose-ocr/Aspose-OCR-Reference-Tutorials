@@ -25,10 +25,6 @@ title: Skapa sökbar PDF från bild – Komplett C#-guide
 url: /sv/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från bild – Komplett C#-guide
 
 Har du någonsin behövt **skapa sökbar PDF** från en skannad PNG men inte vetat var du ska börja? Du är inte ensam. I många projekt—tänk fakturadigitalisering eller arkivering av gamla manualer—är det en spelväxlare att kunna omvandla en bild till en PDF som du faktiskt kan söka i.
@@ -239,8 +235,3 @@ Du har just lärt dig hur du **skapar sökbar PDF** från en PNG‑bild med Aspo
 Härifrån kan du experimentera med batch‑konverteringar, olika språk eller hårdare komprimering—vad som helst som passar ditt arbetsflöde. Om du stöter på problem är Aspose‑forumet och API‑dokumentationen bra resurser, men kärnstegen ovan täcker 90 % av vanliga användningsfall.
 
 Lycka till med kodningen, och må dina PDF‑filer alltid vara sökbara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

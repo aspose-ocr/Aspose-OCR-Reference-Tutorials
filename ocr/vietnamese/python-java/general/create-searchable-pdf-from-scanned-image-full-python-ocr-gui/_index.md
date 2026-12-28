@@ -30,10 +30,6 @@ title: Tạo PDF có thể tìm kiếm từ hình ảnh đã quét – Hướng 
 url: /vi/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ hình ảnh đã quét – Hướng dẫn Python OCR đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo PDF có thể tìm kiếm** từ một bức ảnh đã quét mà không phải trả tiền cho phần mềm đắt tiền chưa? Bạn không phải là người duy nhất. Ở nhiều văn phòng, PDF xuất hiện dưới dạng hình ảnh phẳng—khó tìm kiếm, không thể sao chép‑dán, và gây rắc rối cho các cuộc kiểm toán tuân thủ. Tin tốt? Chỉ với vài dòng Python, bạn có thể biến PNG tĩnh thành một PDF hoàn toàn có thể tìm kiếm, và quy trình này dễ dàng hơn bạn nghĩ.
@@ -275,8 +271,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

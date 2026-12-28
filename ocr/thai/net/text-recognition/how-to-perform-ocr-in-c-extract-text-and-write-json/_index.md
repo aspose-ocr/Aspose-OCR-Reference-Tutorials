@@ -22,10 +22,6 @@ title: วิธีทำ OCR ด้วย C# – แยกข้อความ
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – คู่มือฉบับสมบูรณ์
 
 การทำ OCR ใน C# เป็นอุปสรรคทั่วไปเมื่อคุณต้องการ **extract text from image** ไฟล์ ในคู่มือนี้เราจะอธิบายการจดจำข้อความจาก PNG, การส่งออกผลลัพธ์โดยละเอียดเป็นสตริง JSON, และสุดท้าย **write JSON file C#** แบบ. เคยมองแบบฟอร์มที่สแกนแล้วสงสัยว่าจะเปลี่ยนเส้นขีดเหล่านั้นให้เป็นข้อความที่ค้นหาได้อย่างไรไหม? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจอปัญหานี้ตั้งแต่ต้น.
@@ -216,8 +212,3 @@ A: ได้. Aspose.OCR ยังมี `XmlExporter`. เปลี่ยน `J
 ต่อไปคุณอาจสำรวจ pipeline OCR แบบ batch, ผสานผลลัพธ์ JSON กับ Azure Cognitive Search, หรือทดลองโมเดลภาษาที่กำหนดเอง. ไม่มีขีดจำกัดเมื่อคุณเชี่ยวชาญพื้นฐานของ OCR ใน C#.
 
 หากคุณเจอปัญหาใดหรือมีไอเดียสำหรับการขยายเพิ่มเติม, ฝากคอมเมนต์ด้านล่าง. โค้ดให้สนุก, และสนุกกับการเปลี่ยนสแกนพิกเซลเป็นข้อมูลที่สะอาดและค้นหาได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

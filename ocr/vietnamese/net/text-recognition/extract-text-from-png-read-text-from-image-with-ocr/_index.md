@@ -22,10 +22,6 @@ title: Trích xuất văn bản từ PNG – Đọc văn bản từ hình ảnh 
 url: /vi/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PNG – Đọc Văn bản từ Hình ảnh bằng OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ PNG** nhưng không chắc thư viện nào sẽ cho kết quả đáng tin cậy? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi, “Làm sao để đọc văn bản từ các tệp hình ảnh như biên lai mà không phải tự viết mạng nơ-ron tùy chỉnh?” Tin tốt là Aspose OCR sẽ thực hiện phần việc nặng cho bạn, và bạn thậm chí có thể bật GPU để tăng tốc.
@@ -250,8 +246,3 @@ Chúng ta đã tìm hiểu cách **trích xuất văn bản từ các tệp PNG*
 Hãy thoải mái thử nghiệm—OCR là công cụ linh hoạt hơn bạn nghĩ khi biết cách điều chỉnh các tham số. Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu API Aspose OCR để tìm hiểu sâu hơn.
 
 Chúc lập trình vui vẻ, và tận hưởng việc biến những biên lai PNG cứng đầu thành văn bản có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

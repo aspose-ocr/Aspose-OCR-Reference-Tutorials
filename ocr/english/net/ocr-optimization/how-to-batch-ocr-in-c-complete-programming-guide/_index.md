@@ -23,10 +23,6 @@ title: How to batch OCR in C# – Complete Programming Guide
 url: /net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to batch OCR in C# – Complete Programming Guide
 
 Ever wondered **how to batch OCR** a mountain of scanned invoices without writing a separate script for every file? You're not the only one. In many real‑world projects the pain point is not the OCR accuracy itself but the sheer volume of images—often TIFFs—that need to be turned into searchable text.  
@@ -293,8 +289,3 @@ From here you might explore:
 - Adding **error handling** for corrupted TIFFs or permission issues.
 
 Give it a spin,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

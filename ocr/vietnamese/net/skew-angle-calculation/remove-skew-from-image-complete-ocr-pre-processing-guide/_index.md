@@ -22,10 +22,6 @@ title: Xóa độ nghiêng khỏi hình ảnh – Hướng dẫn tiền xử lý
 url: /vi/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Độ nghiêng của Hình ảnh – Hướng dẫn Tiền xử lý OCR đầy đủ
 
 Bạn đã bao giờ cần **remove skew from image** trước khi đưa nó vào một engine OCR chưa? Bạn không phải là người duy nhất—các tài liệu được quét, ảnh biên lai, hoặc ảnh chụp màn hình thường bị nghiêng, và góc nhỏ đó có thể phá hỏng việc nhận dạng văn bản.  
@@ -239,8 +235,3 @@ Chúng tôi đã trình bày cách **remove skew from image**, **reduce noise in
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm `BinarizeFilter` để ép đầu ra đen‑trắng, hoặc thử nghiệm các mức `ContrastBoostFilter` khác nhau để xem chúng ảnh hưởng như thế nào đến độ chính xác nhận dạng. Bạn càng thử nghiệm pipeline, bạn sẽ càng hiểu rõ mỗi bộ lọc đóng góp như thế nào cho kết quả OCR sạch sẽ.
 
 Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn thẳng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

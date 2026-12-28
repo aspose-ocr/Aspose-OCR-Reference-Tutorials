@@ -31,10 +31,6 @@ title: Criar PDF pesquisável a partir de imagem com OCR em C# – Guia completo
 url: /pt/net/text-recognition/create-searchable-pdf-from-image-with-ocr-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de imagem com OCR em C# – Guia Completo
 
 Já precisou **criar arquivos PDF pesquisáveis** a partir de notas fiscais escaneadas, recibos ou anotações manuscritas? Você não está sozinho — desenvolvedores enfrentam esse obstáculo ao construir pipelines de gerenciamento de documentos. A boa notícia? Com Aspose.OCR você pode **converter imagem em PDF**, incorporar a foto original e ainda controlar o DPI de saída, tudo em poucas linhas de C#.
@@ -194,8 +190,3 @@ Tem dúvidas sobre casos extremos, licenciamento ou otimização de desempenho? 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

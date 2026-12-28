@@ -31,10 +31,6 @@ title: كيفية تحويل PDF إلى نص باستخدام OCR في بايث�
 url: /ar/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام بايثون – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيف تقوم بالتعرف الضوئي على النص في ملفات PDF** دون دفع تكاليف أدوات SaaS باهظة؟ لست وحدك. سواء كنت تقوم برقمنة الكتب القديمة، أو استخراج البيانات من الفواتير، أو تحتاج فقط إلى نص قابل للبحث من تقرير ممسوح ضوئيًا، فإن إتقان التعرف الضوئي على النص في PDF باستخدام بايثون يمكن أن يوفر لك ساعات من النسخ اليدوي.
@@ -212,8 +208,3 @@ Next, you might want to explore:
 - [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية التعرف الضوئي على PDF في .NET مع Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

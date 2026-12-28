@@ -47,10 +47,6 @@ tags:
 title: Aspose OCR 教程 – 准确提取图像中的文本
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 教程 – 准确提取图像中的文本
 
 如果您希望快速且准确地从图像或扫描文档中提取文本，**Aspose OCR 教程**就是您的路线图。在本指南中，您将看到 Aspose.OCR 如何帮助 .NET 和 Java 开发者将图片转换为可搜索、可编辑的文本——无论您是在构建文档管理系统、数据录入自动化工具，还是移动扫描应用。您将了解该库的优势，探索最有用的资源，并获得实用技巧，立即实现最佳效果。
@@ -115,29 +111,27 @@ Aspose.OCR 支持 **30+ 种语言**，包括阿拉伯语和印地语等复杂脚
 - 从 Aspose 网站下载的 Aspose.OCR 试用版或授权包。  
 
 ## Aspose.OCR for .NET 教程
-{{% alert color="primary" %}}
-释放 Aspose.OCR for .NET 在 OCR 图像识别方面的全部潜能。从精确的倾斜角度计算到文本识别与优化，我们的完整教程提供一步步指导。轻松提升项目的准确性和效率，确保前沿 OCR 功能的无缝集成。深入 Aspose.OCR for .NET 的世界，彻底革新您的文本提取之旅。
-{{% /alert %}}
+> [!NOTE]
+> 释放 Aspose.OCR for .NET 在 OCR 图像识别方面的全部潜能。从精确的倾斜角度计算到文本识别与优化，我们的完整教程提供一步步指导。轻松提升项目的准确性和效率，确保前沿 OCR 功能的无缝集成。深入 Aspose.OCR for .NET 的世界，彻底革新您的文本提取之旅。
 
 这些是一些有用的资源链接：
 
-- [倾斜角度计算]({{< relref "net/skew-angle-calculation" >}})
-- [图像和绘图识别]({{< relref "net/image-and-drawing-recognition" >}})
-- [文本识别]({{< relref "net/text-recognition" >}})
-- [OCR 配置]({{< relref "net/ocr-configuration" >}})
-- [OCR 优化]({{< relref "net/ocr-optimization" >}})
-- [OCR 设置]({{< relref "net/ocr-settings" >}})
+- [倾斜角度计算](net/skew-angle-calculation/)
+- [图像和绘图识别](net/image-and-drawing-recognition/)
+- [文本识别](net/text-recognition/)
+- [OCR 配置](net/ocr-configuration/)
+- [OCR 优化](net/ocr-optimization/)
+- [OCR 设置](net/ocr-settings/)
 
 ## Aspose.OCR for Java 教程
-{{% alert color="primary" %}}
-在 Java 应用中释放 Aspose.OCR 的文本提取能力！我们的 Java 教程页面是您轻松掌握 OCR 功能的入口。深入涵盖文本识别、配置和优化的完整指南。通过解锁 Aspose.OCR 的精准与高效，提升您的 Java 项目，实现无缝集成和准确结果。立即浏览教程，为您的 Java 应用赋能最先进的 OCR 技术。
-{{% /alert %}}
+> [!NOTE]
+> 在 Java 应用中释放 Aspose.OCR 的文本提取能力！我们的 Java 教程页面是您轻松掌握 OCR 功能的入口。深入涵盖文本识别、配置和优化的完整指南。通过解锁 Aspose.OCR 的精准与高效，提升您的 Java 项目，实现无缝集成和准确结果。立即浏览教程，为您的 Java 应用赋能最先进的 OCR 技术。
 
 这些是一些有用的资源链接：
 
-- [OCR 基础]({{< relref "java/ocr-basics" >}})
-- [OCR 操作]({{< relref "java/ocr-operations" >}})
-- [高级 OCR 技术]({{< relref "java/advanced-ocr-techniques" >}})
+- [OCR 基础](java/ocr-basics/)
+- [OCR 操作](java/ocr-operations/)
+- [高级 OCR 技术](java/advanced-ocr-techniques/)
 
 ## 常见问题及解决方案
 | 问题 | 常见原因 | 快速解决方案 |
@@ -175,10 +169,3 @@ Aspose.OCR 支持 **30+ 种语言**，包括阿拉伯语和印地语等复杂脚
 **最后更新：** 2026-12-23  
 **测试环境：** Aspose.OCR 最新发布（截至 2026）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

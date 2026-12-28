@@ -25,10 +25,6 @@ title: Durchsuchbare PDF mit Batch‑OCR erstellen – C#‑Leitfaden
 url: /de/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle durchsuchbare PDFs mit Batch‑OCR – C#‑Leitfaden
 
 Haben Sie jemals **durchsuchbare PDF**‑Dateien aus einem Berg gescannter Bilder erstellen müssen, waren aber beim ersten Schritt festgefahren? Sie sind nicht allein – die meisten Entwickler stoßen auf dieselbe Hürde, wenn sie mit unordentlichen Scans, schiefen Seiten oder einfach einer Massenkonvertierung zu tun haben.
@@ -224,8 +220,3 @@ Sie haben jetzt eine **vollständige, produktionsreife** Lösung, um **durchsuch
 Nächste Schritte? Versuchen Sie, ein benutzerdefiniertes Benennungsschema hinzuzufügen, ein Logging‑Framework zu integrieren, um OCR‑Vertrauenswerte zu erfassen, oder experimentieren Sie mit anderen `ImageFilters` wie `Sharpen()` für schwachen Text. Die Aspose OCR‑API ist flexibel genug, um mit Ihren Anforderungen zu wachsen.
 
 Viel Spaß beim Coden, und mögen Ihre PDFs stets durchsuchbar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

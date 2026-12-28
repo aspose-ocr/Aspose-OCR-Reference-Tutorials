@@ -30,10 +30,6 @@ title: C#'ta OCR için Görüntüyü Ön İşleme – Tam Aspose OCR Rehberi
 url: /tr/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR için Görüntü Ön İşleme – Tam Aspose OCR Rehberi
 
 Motorun her karakteri kusursuz okuyabilmesi için **preprocess image for OCR**'u nasıl yapacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—tar scanned receipts, blurry ID photos, or rotated invoices—ham fotoğraf yeterli olmaz. İyi haber? Aspose OCR kütüphanesi ile bir kaç satırda bir resmi temizleyebilir, eğimini düzeltebilir ve gürültüsünü azaltabilirsiniz, ardından OCR motoruna mükemmel sonuçlar için verebilirsiniz.
@@ -216,8 +212,3 @@ Bu nüansları anlamak, **when to preprocess image for OCR** kararını ve ek ad
 ## Sonuç
 
 C# kullanarak Aspose ile **preprocess image for OCR** nasıl yapılacağını yeni öğrendik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

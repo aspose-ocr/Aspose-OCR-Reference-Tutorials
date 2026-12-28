@@ -22,10 +22,6 @@ title: 고해상도 이미지에서 OCR 실행 방법 – 완전한 Java 가이�
 url: /ko/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고해상도 이미지에서 OCR 실행 방법 – 완전한 Java 가이드
 
 대용량 스캔 문서에서 **OCR을 실행하는 방법**을 궁금해 본 적 있나요? 앱이 멈추지 않게 말이죠. 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 수 메가바이트 크기의 TIFF 파일을 빠르게 처리해야 하는 경우가 많으며, 일반적인 단일 스레드 방식으로는 부족합니다.  
@@ -211,8 +207,3 @@ public class ParallelOcrDemo {
 - **세부 튜닝**: 엔진의 신뢰도 임계값을 조정해 저품질 인식을 필터링하기
 
 **TIFF에서 텍스트 인식**에 관한 질문이 있거나 직접 발견한 성능 팁을 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, OCR이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

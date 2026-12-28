@@ -52,10 +52,6 @@ title: Aspose OCR-licentie toepassen in Java – OCR-watermerk verwijderen
 url: /nl/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR-licentie toepassen in Java – OCR-watermerk verwijderen
 
 Heb je je ooit afgevraagd hoe je **Aspose OCR-licentie** kunt **toepassen** in een Java‑project zonder het vervelende evaluatiewatermerk? Je bent niet de enige. Zodra je de gratis proefversie probeert, wordt elke gescande afbeelding gemarkeerd met die grijze “Aspose Evaluation” overlay, en dat kan zelfs het netste document onprofessioneel laten lijken.  
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe licentie instellen en Aspose.OCR-licentie verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
 - [tekstafbeelding herkennen met Aspose OCR – volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Scheefhoek berekenen met Aspose OCR Java – volledige gids](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

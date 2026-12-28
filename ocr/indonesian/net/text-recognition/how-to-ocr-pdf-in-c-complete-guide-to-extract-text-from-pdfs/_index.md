@@ -24,10 +24,6 @@ title: Cara OCR PDF di C# – Panduan Lengkap untuk Mengekstrak Teks dari PDF
 url: /id/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF di C# – Panduan Lengkap untuk Mengekstrak Teks dari PDF
 
 Pernah bertanya‑tanya **bagaimana cara OCR PDF di C#** ketika Anda memiliki kontrak yang dipindai dan tidak dapat disalin‑tempel? Anda bukan satu‑satunya; banyak pengembang mengalami kebuntuan yang sama saat mencoba mengubah PDF berbasis gambar menjadi teks yang dapat dicari. Dalam panduan ini kami akan membahas seluruh proses—tanpa referensi yang samar, hanya kode konkret yang dapat Anda masukkan ke dalam proyek .NET hari ini. Baik Anda ingin **extract text from pdf**, **convert pdf to text**, atau sekadar **recognize pdf pages**, kami siap membantu.
@@ -211,8 +207,3 @@ Semua ide ini kembali ke kata kunci inti kami—**extract text from pdf**, **con
 ### TL;DR
 
 Anda kini memiliki contoh lengkap **bagaimana cara OCR PDF di C#** menggunakan Aspose OCR. Kode mengenali setiap halaman, mengekstrak teks, dan menuliskannya ke file `.txt` yang rapi—sempurna untuk pengarsipan, pengindeksan, atau memasukkannya ke mesin pencari. Jangan ragu untuk menyesuaikan pengaturan bahasa, menangani kata sandi, atau menskalakan pendekatan untuk pemrosesan massal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tải ảnh từ byte – Hướng dẫn OCR Python toàn diện
 url: /vi/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Hình Ảnh Từ Byte – Hướng Dẫn Toàn Diện Python OCR
 
 Bạn đã bao giờ cần **load image from bytes** trong Python nhưng không chắc làm sao để lấy văn bản từ nó? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn nhận được hình ảnh dưới dạng luồng byte thô—như phản hồi API, hàng đợi tin nhắn, hoặc blob trong cơ sở dữ liệu—và bước tiếp theo thường là **extract text from image**.  
@@ -211,8 +207,3 @@ Bạn có thể tự do chỉnh sửa code, thêm logging, hoặc tích hợp v�
 --- 
 
 *Chúc lập trình vui vẻ, và mong các byte của bạn luôn biến thành văn bản có thể đọc được!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

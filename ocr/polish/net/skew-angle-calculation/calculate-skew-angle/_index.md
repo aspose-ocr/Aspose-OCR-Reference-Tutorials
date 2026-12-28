@@ -57,10 +57,6 @@ url: /pl/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz – Obliczanie kąta pochylenia dla OCR
 
 Witamy w świecie Aspose.OCR dla .NET, potężnej biblioteki, która pozwala dodać **ocr image preprocessing** bezpośrednio do Twoich projektów C#. W tym samouczku pokażemy **how to deskew image** poprzez obliczenie jego kąta pochylenia, kluczowego kroku, który dramatycznie **improve(s) OCR accuracy**. Po zakończeniu zrozumiesz cały przepływ pracy, od wczytania obrazu po pobranie wartości obrotu i zastosowanie jej w dokumencie.
@@ -191,7 +187,6 @@ Gratulacje! Teraz wiesz, **how to deskew image** poprzez obliczenie kąta pochyl
 **Testowano z:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -202,8 +197,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# Samouczek rozpoznawania obrazu – Obliczanie kąta pochylenia ze strumienia](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Jak używać OCR – Obliczanie kąta pochylenia z URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Przetwarzanie wstępne obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

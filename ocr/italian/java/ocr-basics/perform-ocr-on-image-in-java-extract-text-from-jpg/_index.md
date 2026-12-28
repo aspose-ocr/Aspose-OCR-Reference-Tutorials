@@ -56,10 +56,6 @@ title: Esegui OCR su immagine in Java – Estrai testo da JPG
 url: /it/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine in Java – Estrai Testo da JPG
 
 Hai bisogno di **eseguire OCR su un'immagine** usando Java? Sei nel posto giusto. Nei prossimi minuti vedrai come **caricare l'immagine per l'OCR**, configurare un motore moderno e infine **estrarre il testo dall'immagine** con poche righe di codice. Nessuna libreria misteriosa, nessuna configurazione pesante—solo codice pulito e eseguibile.
@@ -228,8 +224,6 @@ Se stai elaborando migliaia di file, abilitare `setUseGpu(true)` può far rispar
 
 Ecco l'intero programma che puoi copiare‑incollare in `OcrDemo.java`. Compila ed esegue così com'è, assumendo che l'SDK OCR sia nel tuo classpath.
 
-
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -237,8 +231,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Riconoscere testo immagine con Aspose OCR – Tutorial OCR Java Completo](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Estrarre Testo da Immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Come Eseguire OCR su Testo di Immagine con Lingua Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

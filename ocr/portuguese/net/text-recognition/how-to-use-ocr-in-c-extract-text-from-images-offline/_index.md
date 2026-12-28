@@ -22,10 +22,6 @@ title: Como usar OCR em C# – Extrair texto de imagens offline
 url: /pt/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar OCR em C# – Extrair Texto de Imagens Offline
 
 Já se perguntou **como usar OCR** em um projeto .NET sem enviar dados para a nuvem? Você não está sozinho. Muitos desenvolvedores precisam *extrair texto de arquivos de imagem* em uma estação de trabalho segura e temem que o tráfego de rede exponha informações sensíveis.  
@@ -238,8 +234,3 @@ Bom código, e sinta‑se à vontade para experimentar — OCR é surpreendentem
 --- 
 
 ![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

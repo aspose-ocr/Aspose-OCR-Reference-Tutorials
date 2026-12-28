@@ -24,10 +24,6 @@ title: Αναγνώριση κειμένου από εικόνα με το Aspos
 url: /el/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα με Aspose OCR – Java Tutorial
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήξερατε ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—π.χ. σάρωση τιμολογίων, ψηφιοποίηση χειρόγραφων σημειώσεων ή εξαγωγή λεζάντων από στιγμιότυπα—η ακριβής απόδοση του OCR είναι κρίσιμη.
@@ -193,8 +189,3 @@ public class SpellCorrectDemo {
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να τροφοδοτήσετε ένα PDF πολλαπλών σελίδων, πειραματιστείτε με προσαρμοσμένο λεξικό για ειδική ορολογία, ή συνδέστε την έξοδο με ένα API μετάφρασης. Οι δυνατότητες είναι ατελείωτες, και το βασικό μοτίβο—license → engine → language → spell‑corrector → input → recognize → output—παραμένει το ίδιο.
 
 Καλή προγραμματιστική δουλειά, και οι OCR αποτελέσματά σας να είναι πάντα ακριβή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

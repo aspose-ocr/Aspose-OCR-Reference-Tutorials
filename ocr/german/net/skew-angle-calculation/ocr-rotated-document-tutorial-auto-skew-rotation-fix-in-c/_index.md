@@ -34,10 +34,6 @@ title: OCR-Dokument mit Rotation – Automatische Schräglagenkorrektur und Rota
 url: /de/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Rotated Document Tutorial – Vollständige Anleitung für C#‑Entwickler  
 
 Ever stumbled upon an **ocr rotated document tutorial** when a scanned form came in sideways or slanted? You’re not alone. Those wonky images can ruin a clean text extraction, but the good news is that Aspose OCR can straighten things out for you automatically.  
@@ -265,8 +261,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [ocr-Dokumentmodus – Erkennungsbereiche-Modus in OCR-Bilderkennung](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

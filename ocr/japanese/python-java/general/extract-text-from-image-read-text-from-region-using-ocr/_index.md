@@ -29,10 +29,6 @@ title: 画像からテキストを抽出 – OCRで領域のテキストを読�
 url: /ja/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – OCRで領域からテキストを読み取る
 
 画像から **テキストを抽出** したいことはありますか、しかし重要なのは特定の部分だけ—たとえば請求書の合計金額のような場合です。あなただけではありません。実際のプロジェクトでは、画像全体を解析するのではなく **領域からテキストを読み取る** 必要があることが多いです。幸い、数行の Python で OCR 用に画像を読み込み、関心領域（ROI）を定義し、必要な文字だけを抽出できます。
@@ -232,8 +228,3 @@ for name, rect in fields.items():
 - [Aspose OCR を使用した画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

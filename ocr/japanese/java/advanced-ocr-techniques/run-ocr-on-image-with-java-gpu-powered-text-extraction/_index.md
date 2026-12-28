@@ -22,10 +22,6 @@ title: Javaで画像のOCRを実行 – GPUによるテキスト抽出
 url: /ja/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像のOCRを実行 – GPUによる高速テキスト抽出
 
 Javaで **画像のOCRを実行** したいと思ったことはありますか？しかし、どこから始めればよいか分からないことも多いでしょう。スキャンしたレシートや PNG のスクリーンショットからテキストを抽出しようとしたとき、多くの開発者が同じ壁にぶつかります。  
@@ -203,8 +199,3 @@ Java で画像ファイルに対して **run OCR on image**（画像の OCR を�
 楽しいコーディングを、そしてレシートが常に読みやすいことを願っています！  
 
 ![画像で OCR を実行する例](/images/run-ocr-on-image.png "画像で OCR を実行 – Java の例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

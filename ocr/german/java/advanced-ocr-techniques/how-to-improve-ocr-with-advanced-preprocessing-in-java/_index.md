@@ -23,10 +23,6 @@ title: Wie man OCR mit fortgeschrittener Vorverarbeitung in Java verbessert
 url: /de/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR mit fortgeschrittener Vorverarbeitung in Java verbessert
 
 Haben Sie sich jemals gefragt, **wie man OCR**‑Ergebnisse verbessert, wenn Ihre Scans ein Chaos aussehen? Vielleicht ist das Dokument gedreht, mit körnigen Artefakten übersät oder einfach zu kontrastarm, um es zu lesen. Die gute Nachricht ist, dass eine Handvoll Vorverarbeitungsschritte ein wackeliges Bild in sauberen, maschinenlesbaren Text verwandeln können – ganz ohne Magie.
@@ -204,8 +200,3 @@ Haben Sie weitere Fragen zu OCR‑Tricks oder benötigen Hilfe bei der Integrati
 ![Wie man OCR-Vorverarbeitung verbessert](/images/ocr-preprocess-example.png "wie man ocr verbessert")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: C# में टेक्स्ट इमेज को पहचाने
 url: /hi/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टेक्स्ट इमेज को पहचानें – पूर्ण OCR ट्यूटोरियल
 
 क्या आप कभी सोचते थे कि C# का उपयोग करके स्कैन की गई फोटो से सीधे **recognize text image** कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप पुराने रसीदों को डिजिटल बना रहे हों, बिजनेस कार्ड से डेटा निकाल रहे हों, या सिर्फ कम‑रिज़ॉल्यूशन स्कैन को संपादन योग्य टेक्स्ट में बदल रहे हों, इमेज से टेक्स्ट निकालने की क्षमता हर डेवलपर के टूलबॉक्स में एक उपयोगी ट्रिक है।
@@ -232,8 +228,3 @@ A: डिफ़ॉल्ट रूप से नहीं। पहले प्
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 Python 处理手写笔记 – 手写 OCR 指南
 url: /zh/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 处理手写笔记 – 手写 OCR 指南
 
 如果你需要在 Python 中 **处理手写笔记**，本指南将一步步教你如何操作。无论笔记是扫描收据上的、课堂白板的照片，还是待办清单的快速自拍，你都能学习到 **如何提取文本**，轻松完成。
@@ -199,8 +195,3 @@ Aspose OCR 会自动检测格式，因此只需在 `image_path` 中更改文件�
 接下来，你可以尝试不同的图像预处理技术，提高置信度阈值，或将方案扩展到批量处理数百张笔记。没有限制，而你刚学到的代码就是你的起飞平台。
 
 *祝编码愉快，愿你的手写笔记最终转化为可搜索的文本！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

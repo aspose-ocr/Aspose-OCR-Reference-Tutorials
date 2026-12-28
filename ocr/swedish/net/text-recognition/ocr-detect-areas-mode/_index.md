@@ -76,10 +76,6 @@ url: /sv/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # förbättra OCR‑noggrannhet – upptäck områden‑läge i OCR‑bildigenkänning
 
 ## Introduktion
@@ -218,8 +214,6 @@ Genom att bemästra **ocr document mode** och alternativen för Detect Areas Mod
 **Testat med:** Aspose.OCR 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -256,8 +250,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/net/text-recognition/recognize-table/)
 - [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

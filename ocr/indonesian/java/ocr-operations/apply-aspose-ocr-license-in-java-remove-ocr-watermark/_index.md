@@ -52,10 +52,6 @@ title: Terapkan Lisensi Aspose OCR di Java – Hapus Watermark OCR
 url: /id/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Lisensi Aspose OCR di Java – Hapus Watermark OCR
 
 Pernah bertanya-tanya bagaimana **menerapkan lisensi Aspose OCR** dalam proyek Java tanpa harus melihat watermark evaluasi yang mengganggu? Anda tidak sendirian. Begitu Anda mencoba versi percobaan gratis, setiap gambar yang dipindai akan ditandai dengan overlay abu‑abu “Aspose Evaluation”, dan hal itu dapat membuat dokumen paling bersih pun terlihat tidak profesional.  
@@ -253,14 +249,8 @@ Sekarang Anda dapat mengintegrasikan Aspose OCR ke proyek Java apa pun, yakin ba
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

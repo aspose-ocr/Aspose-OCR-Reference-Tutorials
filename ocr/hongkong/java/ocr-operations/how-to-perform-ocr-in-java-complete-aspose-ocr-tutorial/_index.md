@@ -20,10 +20,6 @@ title: 如何在 Java 中執行 OCR – 完整的 Aspose OCR 教程
 url: /zh-hant/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中執行 OCR – 完整的 Aspose OCR 教程
 
 有沒有想過在不與低階影像處理糾纏的情況下，對 PNG 檔案 **how to perform OCR**？你並非唯一有此需求的人。在許多專案——發票掃描、收據數位化，或只是從螢幕截圖中提取文字——開發人員都需要一種可靠的方法來 **recognize text from image** 檔案。好消息是？使用 Aspose OCR for Java，你只需幾行程式碼就能 **convert image to text**。
@@ -219,8 +215,3 @@ A: Aspose OCR 在乾淨的印刷文件上持續超過 95 % 的正確率，且�
 歡迎自行嘗試不同語言、DPI 設定與批次處理——這些微調往往決定原型與正式產品之間的差距。若你喜歡本指南，請參考我們關於 **image preprocessing for OCR** 以及 **integrating OCR results with Elasticsearch** 的教學，打造可搜尋的文件存檔系統。
 
 祝程式開發順利，願你的 OCR 結果永遠清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Jak používat Aspose: Rozpoznat ručně psaný text z obrázků'
 url: /cs/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose: Rozpoznávat ručně psaný text z obrázků
 
 Už jste někdy potřebovali **číst ručně psané poznámky**, které jsou uvnitř fotografie, ale nevěděli jste, kde začít? Nejste v tom sami — vývojáři neustále bojují s převodem rozmazaného náčrtu ze schůzky na prohledávatelný text. Dobrá zpráva? **Jak používat Aspose** pro tuto úlohu je poměrně jednoduché, zejména s knihovnou Aspose OCR pro Python.
@@ -180,8 +176,3 @@ Jste připraveni na další výzvu? Zkuste předat výstup OCR do prohledávatel
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

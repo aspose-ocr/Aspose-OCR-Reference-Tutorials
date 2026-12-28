@@ -24,10 +24,6 @@ title: 'Tutorial OCR Langsung: Deteksi Teks dalam Video dengan C#'
 url: /id/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Live: Deteksi Teks dalam Video dengan C#
 
 Pernah membutuhkan **tutorial OCR live** yang benar‑benar berfungsi pada aliran video? Mungkin Anda sedang membangun aplikasi kamera pintar atau overlay terjemahan waktu‑nyata dan terjebak pada “bagaimana cara mengambil teks dari setiap frame?” Kabar baiknya, Anda tidak perlu menciptakan kembali roda. Dalam panduan ini kami akan membahas contoh lengkap yang dapat dijalankan yang **mengatur bahasa OCR**, mengambil frame dari kamera, dan **mendeteksi teks video** secara langsung.
@@ -268,8 +264,3 @@ Setiap ekstensi ini masih bergantung pada konsep inti yang kami bahas: menginisi
 - Program lengkap di atas siap dijalankan dan menjadi dasar yang kuat untuk proyek deteksi teks waktu‑nyata apa pun.
 
 Cobalah, sesuaikan pipeline pra‑pemrosesan, dan saksikan aplikasi Anda mulai membaca dunia satu frame pada satu waktu. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

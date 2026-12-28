@@ -63,10 +63,6 @@ title: Převod ručně psané poznámky na text pomocí OCR enginu v Pythonu
 url: /cs/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod ručně psané poznámky na text pomocí Python OCR Engine
 
 Už jste se někdy zamýšleli, jak **převést ručně psanou poznámku na text** bez trávení hodin psaním? Nejste jediní – studenti, výzkumníci i kancelářští pracovníci se ptají právě na tuto otázku. Dobrá zpráva? Několik řádků Python kódu v kombinaci se spolehlivým OCR enginem může udělat těžkou práci za vás.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku s Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

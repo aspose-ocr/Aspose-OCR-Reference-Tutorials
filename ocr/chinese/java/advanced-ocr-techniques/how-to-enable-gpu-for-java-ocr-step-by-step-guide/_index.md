@@ -49,10 +49,6 @@ title: 如何为 Java OCR 启用 GPU – 分步指南
 url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何为 Java OCR 启用 GPU – 步骤指南
 
 如果您正在寻找在使用 Java 从图像中提取文本时 **如何启用 GPU**，那么您来对地方了。GPU 加速可以将 OCR 处理时间从数秒缩短到毫秒级，尤其是在高分辨率扫描时。在本指南中，我们将演示如何安装 Aspose OCR、配置 GPU 设备，并运行一个完整的文本提取程序，该程序在支持 GPU 和仅 CPU 的机器上都能可靠运行。
@@ -264,10 +260,3 @@ implementation 'com.aspose:aspose-ocr:23.9'
 - [Aspose Ocr Java 示例：使用 GPU 提取图像文本](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [使用 GPU 加速的 Java OCR 图像文本识别](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [GPU 加速 OCR 教程：Java 快速图像转文本指南](/ocr/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

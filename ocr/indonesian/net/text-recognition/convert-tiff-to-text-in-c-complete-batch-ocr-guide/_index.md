@@ -47,10 +47,6 @@ title: Mengonversi TIFF ke Teks dalam C# – Panduan OCR Batch Lengkap
 url: /id/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi TIFF ke Teks dalam C# – Panduan OCR Batch Lengkap
 
 Pernah perlu **convert TIFF to text** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kesulitan dengan batch OCR saat menangani dokumen yang dipindai. Dalam tutorial ini kami akan membahas solusi praktis yang **extracts text from TIFF** menggunakan Aspose.OCR, dan kami akan melakukannya secara paralel sehingga folder besar selesai dalam hitungan detik.
@@ -196,8 +192,3 @@ Cobalah, sesuaikan paralelisme, dan mulailah memasukkan file teks yang baru dibu
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

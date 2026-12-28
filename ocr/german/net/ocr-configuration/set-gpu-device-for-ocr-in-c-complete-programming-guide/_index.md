@@ -25,10 +25,6 @@ title: GPU-Gerät für OCR in C# festlegen – Vollständiger Programmierleitfad
 url: /de/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑Gerät für OCR in C# festlegen – Vollständiger Programmierleitfaden
 
 Möchten Sie **GPU‑Gerät** für schnellere OCR‑Verarbeitung festlegen? In diesem Leitfaden zeigen wir Ihnen Schritt für Schritt, wie Sie das GPU‑Gerät mit Aspose OCR einstellen und dann Text aus dem Bild einer Quittung in nur wenigen Code‑Zeilen extrahieren.
@@ -236,8 +232,3 @@ Bereit für den nächsten Schritt? Experimentieren Sie mit:
 Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, und happy coding!
 
 ![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "GPU‑Gerät festlegen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

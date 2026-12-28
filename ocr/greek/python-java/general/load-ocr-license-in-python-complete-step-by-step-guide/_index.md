@@ -29,10 +29,6 @@ title: Φόρτωση Άδειας OCR σε Python – Πλήρης Οδηγός
 url: /el/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Άδειας OCR σε Python – Ολοκληρωμένος Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **φορτώσετε άδεια OCR** χωρίς να επανεκκινήσετε την εφαρμογή σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το αρχείο άδειας αλλάζει κατά τη διάρκεια εκτέλεσης και καταλήγουν να κυνηγούν μηνύματα σφάλματος που θα μπορούσαν να αποφευχθούν. Σε αυτό το tutorial θα περάσουμε από τον ακριβή κώδικα που χρειάζεστε για να φορτώσετε μια άδεια OCR, να **εφαρμόσετε ενημερωμένη άδεια** άμεσα, και τέλος να **ορίσετε το αρχείο άδειας** σωστά ώστε η μηχανή OCR να παραμένει λειτουργική.
@@ -208,8 +204,3 @@ load_license_from_path(user_selected_path)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

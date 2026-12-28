@@ -45,10 +45,6 @@ title: Aspose OCR을 사용한 이미지 java 텍스트 추출 – 가이드
 url: /ko/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지에서 텍스트 추출 (Java) – 가이드
 
 전체 사진을 파싱하고 CPU 사이클을 낭비하며 잡음이 많은 결과를 얻은 적이 있나요? **이미지에서 텍스트 추출**을 해야 했지만… 당신만 그런 것이 아닙니다. 많은 실제 애플리케이션—예를 들어 청구서 스캐너, 여권 리더기, 데이터 입력 양식—에서는 전체 캔버스가 아니라 몇 개의 필드만 신경 쓰면 됩니다.  
@@ -297,9 +293,3 @@ A: 예. Aspose OCR은 무료 체험을 제공하지만, 배포를 위해서는 �
 - [Aspose.OCR 감지 영역 모드로 Java 이미지에서 텍스트 추출](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java에서 이미지 OCR 전처리로 정확도 향상 및 텍스트 추출](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose OCR Java 튜토리얼로 이미지 언어 감지](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

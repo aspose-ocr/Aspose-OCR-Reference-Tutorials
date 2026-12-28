@@ -33,10 +33,6 @@ title: Hogyan nyerjünk ki szöveget JPG képből Python OCR-rel
 url: /hu/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni JPG képből Python OCR használatával
 
 Ha gyorsan **szöveget szeretne kinyerni JPG képből**, ez az útmutató egy teljes Python munkafolyamatot mutat be, amely az alap OCR-t AI‑vezérelt korrekcióval kombinálja. A tutorial végére egy azonnal futtatható szkriptet kap, amely tiszta, kereshető szöveget biztosít bármely JPG fényképről.
@@ -216,8 +212,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Kép szöveggé konvertálása: Szöveg kinyerése képből Aspose OCR (Python) használatával](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hogyan futtassunk OCR-t számlákon – Szöveg kinyerése képből Python segítségével](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

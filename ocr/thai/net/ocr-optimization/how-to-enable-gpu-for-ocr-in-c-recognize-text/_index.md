@@ -23,10 +23,6 @@ title: วิธีเปิดใช้งาน GPU สำหรับ OCR ใ
 url: /th/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU สำหรับ OCR ใน C# – การจดจำข้อความ
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** สำหรับ OCR เมื่อคุณต้องการจดจำข้อความจากไฟล์รูปภาพหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหาการจดจำที่ช้าเนื่องจากใช้ CPU โดยเฉพาะบนใบเสร็จขนาดใหญ่หรือสแกนความละเอียดสูง ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถสลับสวิตช์ บอกให้เอนจินทำงานบน GPU และแม้แต่จำกัดการใช้หน่วยความจำได้
@@ -262,8 +258,3 @@ A: The underlying OCR model is identical; only the execution engine changes. Acc
 ลองใช้งาน ปรับขีดจำกัดหน่วยความจำให้เหมาะกับฮาร์ดแวร์ของคุณ แล้วดูความเร็วที่เพิ่มขึ้น เมื่อพร้อมแล้ว ให้ลุยเข้าสู่การทำ preprocessing หรือการประมวลผลแบบแบตช์ เพื่อเปลี่ยนเดโมภาพเดียวให้กลายเป็นโซลูชันระดับองค์กร
 
 ขอให้คุณเขียนโค้ดอย่างสนุกสนาน และขอให้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

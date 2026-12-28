@@ -62,10 +62,6 @@ title: Haal Bounding Box‑coördinaten op uit OCR in Python – Complete gids
 url: /nl/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bounding Box‑coördinaten ophalen met OCR in Python – Complete gids
 
 Heb je ooit **bounding box‑coördinaten** moeten krijgen voor elk woord in een gescande factuur, maar wist je niet waar je moest beginnen? Je bent niet de enige. In veel automatiseringsprojecten moet je tekst op een afbeelding lokaliseren om te markeren, te redigeren of in downstream‑analyses te gebruiken. Het goede nieuws? Met een paar regels Python en Aspose.OCR kun je zowel de tekst **als** de exacte positie in één keer ophalen.
@@ -316,17 +312,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

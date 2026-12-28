@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 Aspose OCR——从图像识别韩文文本
 url: /zh/net/text-recognition/how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose OCR – 从图像中识别韩文文本
 
 有没有想过 **如何使用 Aspose** 从照片中提取韩文字母？也许你有街道标志的截图、扫描的收据，或是需要转换为可搜索文本的表情包。好消息是 Aspose OCR 能让这件事轻而易举，而且你无需与底层图像处理技巧搏斗。
@@ -201,8 +197,3 @@ foreach (var file in Directory.GetFiles(@"C:\KoreanImages", "*.jpg"))
 现在，你可以将此代码片段嵌入更大的工作流——批量处理、文档归档，甚至实时翻译应用。想进一步提升？尝试使用 Aspose 的 `Image.Preprocess()` 方法，实验不同语言，或将输出与 Azure Cognitive Services 结合进行翻译。
 
 对 **recognize Korean text** 或其他 Aspose 功能还有疑问吗？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

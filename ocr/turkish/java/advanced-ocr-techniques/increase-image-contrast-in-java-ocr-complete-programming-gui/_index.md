@@ -70,8 +70,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -82,10 +82,6 @@ tags:
 title: Java OCR'de Görüntü Kontrastını Artırma – Tam Programlama Rehberi
 url: /tr/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCR'da Görüntü Kontrastını Artırma – Tam Programlama Rehberi
 
@@ -337,8 +333,3 @@ C: Kontrastı aşırı artırmak, özellikle yoğun yazı tiplerinde, yakın kar
 
 **S: Gürültü giderme ile keskinleştirme arasındaki fark nedir?**  
 C: Gürültü giderme rastgele piksel sıçramalarını yumuşatırken, keskinleştirme kenarları güçlendirir. Bu işlemleri bu sırayla (gürültü giderme → keskinleştirme) çalıştırmak...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

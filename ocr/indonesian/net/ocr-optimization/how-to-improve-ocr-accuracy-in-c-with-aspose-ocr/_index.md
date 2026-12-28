@@ -24,10 +24,6 @@ title: Cara Meningkatkan Akurasi OCR di C# dengan Aspose OCR
 url: /id/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan Akurasi OCR di C# dengan Aspose OCR
 
 Pernah bertanya-tanya **how to improve OCR** ketika hasil scan Anda terlihat berantakan? Anda bukan satu-satunya—para pengembang terus-menerus berjuang melawan halaman miring, latar belakang berisik, dan teks dengan kontras rendah. Kabar baiknya? Dengan beberapa penyesuaian strategis, Anda dapat secara dramatis meningkatkan tingkat keberhasilan ekstraksi teks Anda.
@@ -203,8 +199,3 @@ Kami telah membahas **how to improve OCR** langkah demi langkah: mengatur bahasa
 Siap untuk tantangan berikutnya? Cobalah mengirim output OCR ke pemeriksa ejaan, atau proses batch PDF melalui pipeline yang sama menggunakan `Parallel.ForEach` untuk kecepatan. Anda juga dapat menjelajahi OCR Cloud API dari Aspose jika perlu memproses gambar dalam skala besar.
 
 Ada pertanyaan tentang tipe file tertentu atau ingin melihat bagaimana ini bekerja dengan TIFF multi‑halaman? Tinggalkan komentar di bawah—senang membantu Anda terus meningkatkan akurasi OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

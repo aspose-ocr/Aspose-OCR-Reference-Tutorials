@@ -23,10 +23,6 @@ title: Ekstrak Teks dari Gambar di Java – Tutorial OCR Java
 url: /id/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di Java – Panduan OCR Lengkap
 
 Pernah membutuhkan untuk **extract text from image** tetapi tidak yakin harus mulai dari mana di Java? Anda bukan satu-satunya—para pengembang terus-menerus menemui kendala itu saat mengubah tanda yang dipindai, kwitansi, atau catatan tulisan tangan menjadi string yang dapat dicari.  
@@ -230,8 +226,3 @@ Setiap topik ini dibangun di atas konsep inti yang dibahas dalam **java ocr tuto
 Kami telah menelusuri contoh Java lengkap yang **extracts text from image**, menunjukkan secara tepat cara **load image for OCR**, mengonfigurasi pengaturan bahasa, dan **use OCR in Java** untuk mendapatkan string yang dapat dibaca. Potongan kode ini mandiri, menangani error dengan elegan, dan dapat dimasukkan ke proyek Java apa pun dengan sedikit usaha.  
 
 Cobalah, ubah kode bahasa, dan segera Anda akan mengubah dokumen yang dipindai menjadi data yang dapat dicari tanpa kesulitan. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

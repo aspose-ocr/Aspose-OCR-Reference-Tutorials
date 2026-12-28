@@ -36,10 +36,6 @@ title: Jalankan OCR pada Gambar dengan Aspose AI – Tutorial Python Lengkap
 url: /id/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar dengan Aspose AI – Tutorial Python Lengkap
 
 Pernah bertanya-tanya bagaimana cara **run OCR on image** file tanpa berurusan dengan API tingkat‑rendah? Anda tidak sendirian. Dalam banyak proyek—pemrosesan faktur, pemindaian struk, atau mendigitalkan dokumen lama—mendapatkan teks bersih yang dapat dicari dari sebuah gambar adalah langkah pertama, dan seringkali yang paling sulit.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

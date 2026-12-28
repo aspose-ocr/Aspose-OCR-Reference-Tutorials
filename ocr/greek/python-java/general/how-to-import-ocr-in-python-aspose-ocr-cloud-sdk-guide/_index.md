@@ -45,10 +45,6 @@ title: Πώς να εισάγετε το OCR στην Python – Οδηγός SD
 url: /el/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε OCR σε Python – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε OCR** σε ένα έργο Python χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η πρώτη γραμμή κώδικα είναι `import …` και ο διερμηνέας εμφανίζει ένα ακατανόητο σφάλμα. Τα καλά νέα; Με το **Aspose OCR Cloud SDK** η διαδικασία είναι σχεδόν άνετη, και μπορείτε ακόμη να επαληθεύσετε την εγκατεστημένη έκδοση με μία μόνο γραμμή.
@@ -179,8 +175,3 @@ Aspose OCR Cloud SDK version: 23.5.0
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να εξάγετε κείμενο από εικόνα μέσω URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

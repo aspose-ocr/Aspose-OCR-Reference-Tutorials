@@ -63,10 +63,6 @@ title: Μετατροπή χειρόγραφης σημείωσης σε κεί�
 url: /el/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Χειρόγραφης Σημείωσης σε Κείμενο Χρησιμοποιώντας Python OCR Engine
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε τη χειρόγραφη σημείωση σε κείμενο** χωρίς να ξοδεύετε ώρες πληκτρολόγησης; Δεν είστε οι μόνοι—μαθητές, ερευνητές και εργαζόμενοι σε γραφεία θέτουν το ίδιο ερώτημα. Τα καλά νέα; Μερικές γραμμές κώδικα Python, σε συνδυασμό με μια αξιόπιστη μηχανή OCR, μπορούν να κάνουν το σκληρό έργο για εσάς.
@@ -261,8 +257,3 @@ for file, txt in batch_results.items():
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

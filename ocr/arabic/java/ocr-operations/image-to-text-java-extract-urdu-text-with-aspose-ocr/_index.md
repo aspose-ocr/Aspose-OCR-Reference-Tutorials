@@ -22,10 +22,6 @@ title: 'تحويل الصورة إلى نص جافا: استخراج النص ا
 url: /ar/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java: استخراج النص الأردي باستخدام Aspose OCR
 
 إذا كنت بحاجة إلى تحويل **image to text java** للمستندات الأردية، فأنت في المكان الصحيح. هل تساءلت يوماً *كيف تستخرج النص* من صورة لملاحظة مكتوبة بخط اليد أو صفحة جريدة ممسوحة ضوئياً؟ سيوضح لك هذا الدليل **java ocr example** الذي يلتقط الأحرف الأردية مباشرةً من صورة باستخدام Aspose OCR.
@@ -173,8 +169,3 @@ java -cp ".:aspose-ocr-23.10.jar" UrduDemo
 أصبح لديك الآن سير عمل **image to text java** قوي لاستخراج الأحرف الأردية من صورة باستخدام Aspose OCR. غطى الدليل كل خطوة—من الترخيص واختيار اللغة إلى تحميل الصورة وطباعة النتيجة—حتى يمكنك لصق الكود في أي مشروع Java ومشاهدة النتيجة تعمل.
 
 بعد ذلك، جرّب تجربة ملفات PDF أكبر، أو نصوصًا مختلفة، أو حتى دمج خطوة OCR في نقطة نهاية REST باستخدام Spring Boot. المبادئ نفسها—**how to extract text**, **load image o**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

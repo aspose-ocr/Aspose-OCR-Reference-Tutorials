@@ -46,10 +46,6 @@ title: Resimleri Metne Dönüştürme Python – Tam Adım Adım Rehber
 url: /tr/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüleri Metne Dönüştürme Python – Tam Adım‑Adım Kılavuz
 
 Kütüphaneler arasında saatler harcamadan **convert images to text python** nasıl yapılır diye hiç merak ettiniz mi? Tek başınıza değilsiniz. İster eski makbuzları dijitalleştiriyor, taranmış faturalardan veri çekiyor, ister PDF'lerin aranabilir bir arşivini oluşturuyor olun, resimleri düz metin dosyalarına dönüştürmek birçok geliştirici için günlük bir iş.
@@ -254,8 +250,3 @@ Sorularınız mı var, yoksa belirli bir dosya türüyle ilgili bir sorun mu far
 - [Görüntüden Metin Çıkarma Aspose OCR ile – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Szöveg kinyerése PNG-ből – Párhuzamos OCR útmutató kötegelt kép
 url: /hu/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése PNG‑ből – Párhuzamos OCR útmutató kötegelt képfelismeréshez
 
 Valaha szükséged volt **szöveg kinyerésére PNG** fájlokból, de elakadtál azon a ponton, amikor egyetlen kép feldolgozása örökké tart? Nem vagy egyedül. Sok valós projektben – gondolj csak a számlaskannerekre, nyugtadigitalizálókra vagy archiváló eszközökre – a sebesség számít, és a PNG‑k egyesével történő feldolgozása egyszerűen nem elegendő.
@@ -274,8 +270,3 @@ def main():
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

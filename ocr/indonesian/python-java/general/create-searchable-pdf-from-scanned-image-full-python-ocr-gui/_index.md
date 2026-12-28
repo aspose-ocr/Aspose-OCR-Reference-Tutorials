@@ -33,10 +33,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar Pindai – Panduan Lengkap OCR den
 url: /id/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar Pindai – Panduan Lengkap OCR Python
 
 Pernah bertanya-tanya bagaimana cara **membuat PDF yang dapat dicari** dari gambar pindai tanpa harus membayar perangkat lunak mahal? Anda tidak sendirian. Di banyak kantor, PDF datang sebagai gambar datar—sulit untuk dicari, tidak dapat disalin‑tempel, dan menjadi mimpi buruk untuk audit kepatuhan. Kabar baik? Dengan beberapa baris Python Anda dapat mengubah PNG statis itu menjadi PDF yang sepenuhnya dapat dicari, dan prosesnya lebih mudah daripada yang Anda kira.
@@ -278,8 +274,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

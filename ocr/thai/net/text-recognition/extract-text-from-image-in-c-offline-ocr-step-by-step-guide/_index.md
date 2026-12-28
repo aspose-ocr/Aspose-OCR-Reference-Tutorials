@@ -23,10 +23,6 @@ title: สกัดข้อความจากภาพใน C# – คู�
 url: /th/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพใน C# – คู่มือ Offline OCR ทีละขั้นตอน
 
 เคยต้องการ **extract text from image** แต่แอปของคุณไม่สามารถพึ่งพาการเชื่อมต่ออินเทอร์เน็ตได้หรือไม่? บางทีคุณอาจกำลังสร้างสแกนเนอร์ที่ปลอดภัยซึ่งทำงานบนอุปกรณ์แบบ sandboxed หรือคุณแค่ต้องการหลีกเลี่ยงความล่าช้าในเครือข่าย ไม่ว่ากรณีใด ข่าวดีคือ Aspose.OCR ให้คุณ **recognize text from png** ได้อย่างเต็มที่โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต  
@@ -187,8 +183,3 @@ image = image.ConvertToGrayscale();
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยน language pack ภาษาอังกฤษเป็นภาษาอื่น ทดลองการประมวลผลภาพล่วงหน้า (thresholding, deskew) หรือส่งผลลัพธ์ OCR ไปยัง pipeline ประมวลผลภาษาธรรมชาติสำหรับการวิเคราะห์ความรู้สึก ความเป็นไปได้ไม่มีขีดจำกัดเมื่อคุณผสาน Offline OCR กับเครื่องมือ .NET สมัยใหม่  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้การสแกนของคุณใสชัดเจนเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

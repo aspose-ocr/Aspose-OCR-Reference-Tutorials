@@ -76,10 +76,6 @@ title: Cara mengunduh bahasa OCR dan mengekstrak teks dari gambar
 url: /id/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengunduh bahasa OCR dan mengekstrak teks dari gambar
 
 Jika Anda perlu **mengunduh bahasa OCR** sumber daya dan mengekstrak teks dari sebuah gambar, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.OCR. Baik sumbernya berupa PNG yang berisi karakter Cyrillic atau format lain yang didukung, Anda akan mendapatkan solusi lengkap yang dapat dijalankan.
@@ -269,14 +265,8 @@ Selamat coding, dan nikmati kekuatan pengunduhan bahasa OCR secara dinamis!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Cara Mengunduh Sumber Daya OCR dan Mengenali Teks dari Gambar di C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [Cara Mengunduh Model Aspose.OCR dan Mengekstrak Teks dari PNG di C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

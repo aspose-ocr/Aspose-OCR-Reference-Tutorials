@@ -24,10 +24,6 @@ title: Hogyan OCR-eljünk arab nyelven – C# útmutató az arab szöveg kinyer�
 url: /hu/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk arab szöveget – Teljes C# útmutató
 
 Gondoltad már, **hogyan OCR-eljünk arab** szöveget közvetlenül egy beolvasott szerződésből vagy képernyőképből? Nem vagy egyedül – a fejlesztők állandóan kérdezik: „Valóban ki tudom nyerni az arab karaktereket egy PNG‑ből anélkül, hogy elveszíteném az irányultságot?” A rövid válasz igen, és ez az útmutató végigvezet a teljes folyamaton, a kép betöltésétől a végeredmény kiírásáig.
@@ -200,8 +196,3 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a **extr
 Ha elakadsz vagy van egy okos optimalizációd, oszd meg a megjegyzésben. Boldog kódolást!  
 
 ![hogyan OCR-eljünk arab példát](arabic-ocr-example.png){alt="hogyan OCR-eljünk arab példát"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

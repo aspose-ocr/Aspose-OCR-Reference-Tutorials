@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari di C# – Gambar ke PDF OCR
 url: /id/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari di C# – Gambar ke PDF OCR
 
 Pernah perlu **membuat PDF yang dapat dicari** dari dokumen yang dipindai tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya. Dalam banyak alur kerja kantor, PDF yang dapat dicari adalah perbedaan antara file yang buntu dan arsip yang dapat dicari.  
@@ -241,8 +237,3 @@ Jika Anda siap melangkah lebih jauh, coba:
 
 * **Convert TIFF to PDF** untuk arsip non‑searchable (cukup lewati langkah OCR).  
 * Bereksperimen dengan **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

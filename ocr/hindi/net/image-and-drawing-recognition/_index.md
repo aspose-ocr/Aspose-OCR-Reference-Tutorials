@@ -9,10 +9,6 @@ url: /hi/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR .NET का उपयोग करके इमेज से टेक्स्ट निकालें
 
 ## परिचय
@@ -105,10 +101,3 @@ A: नहीं, एक ही Aspose.OCR लाइसेंस सभी सम
 **अंतिम अपडेट:** 2025-12-17  
 **टेस्टेड विथ:** Aspose.OCR 24.11 for .NET  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: छवियों से हिंदी पाठ निकालें
 url: /hi/java/ocr-operations/extract-hindi-text-from-images-java-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से हिंदी टेक्स्ट निकालें – जावा OCR उदाहरण
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ से **extract Hindi text** निकालने की ज़रूरत पड़ी, लेकिन शुरू कहाँ से करें, यह नहीं पता चला? आप अकेले नहीं हैं—कई डेवलपर्स को बहुभाषी इमेज़ों के साथ काम करते समय यही समस्या आती है। इस ट्यूटोरियल में हम एक पूर्ण **java ocr example** के माध्यम से दिखाएंगे कि कैसे **convert image to text** किया जाता है और, सबसे महत्वपूर्ण, Aspose OCR का उपयोग करके **extract Hindi text** को विश्वसनीय रूप से निकाला जा सकता है।
@@ -187,8 +183,3 @@ public class HindiOcrDemo {
 बिना झिझक प्रयोग करें—सैंपल इमेज बदलें, विभिन्न भाषा कोड आज़माएँ, या आउटपुट को किसी अनुवाद सेवा से जोड़ें। Aspose OCR को Java के इकोसिस्टम के साथ मिलाकर संभावनाएँ असीम हैं। यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें या गहरी कॉन्फ़िगरेशन विकल्पों के लिए Aspose Java OCR दस्तावेज़ देखें।
 
 कोडिंग का आनंद लें, और उन हिंदी स्क्रीनशॉट्स को खोज योग्य, संपादन योग्य टेक्स्ट में बदलने का मज़ा लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

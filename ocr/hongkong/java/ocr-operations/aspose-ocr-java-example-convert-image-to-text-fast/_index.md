@@ -19,10 +19,6 @@ title: Aspose OCR Java 示例 – 快速將圖像轉換為文字
 url: /zh-hant/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example – 快速將圖像轉換為文字
 
 有沒有曾經需要一個實際可直接使用的 **aspose ocr java example**？你並不是唯一的——開發者經常詢問 *如何從螢幕截圖、掃描發票或手寫筆記中提取文字*，而不至於抓狂。  
@@ -207,8 +203,3 @@ public class UkrainianExample {
 有任何問題或遇到難以辨識的圖像嗎？在下方留言——祝開發愉快！  
 
 ![aspose ocr java example 輸出](https://example.com/placeholder.png "顯示烏克蘭文字的主控台輸出截圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

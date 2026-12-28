@@ -23,10 +23,6 @@ title: C# में OCR का उपयोग कैसे करें – र
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग कैसे करें – रसीदों से तेज़ी से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **how to use OCR** को सीधे ग्रॉसरी रसीद की फोटो से डेटा निकालने के लिए उपयोग किया जाए? आप अकेले नहीं हैं। कई छोटे‑व्यवसाय एप्लिकेशनों में बाधा यह है कि धुंधली PNG को संरचित टेक्स्ट में बदलें जिसे आप वास्तव में उपयोग कर सकें।
@@ -224,8 +220,3 @@ A: एक `Parallel.ForEach` लूप चलाएँ और एक ही `Ocr
 
 **Q: क्या यह एंगल वाले मोबाइल फ़ोटो के साथ काम करता है?**  
 A: इंजन बेसिक डेस्क्यूइंग शामिल करता है, लेकिन बहुत ज़्यादा स्क्यू वाली इमेज के लिए आप पहले OpenCV जैसी इमेज‑प्रोसेसिंग लाइब्रेरी से इमेज को स्ट्रेटेन कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

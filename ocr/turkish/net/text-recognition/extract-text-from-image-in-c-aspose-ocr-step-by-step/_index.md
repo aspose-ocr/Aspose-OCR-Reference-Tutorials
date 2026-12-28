@@ -24,10 +24,6 @@ title: C#'ta görüntüden metin çıkarma – Aspose OCR adım adım
 url: /tr/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta görüntüden metin çıkarma – Tam Aspose OCR Rehberi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz ama hangi kütüphanenin güvenilir sonuçlar vereceğinden emin değildiniz? Belki bir grup DJVU taramanız var ve üçüncü‑taraf araçlarla uğraşmadan sadece düz metni istiyorsunuz. Bu öğreticide, Aspose OCR for .NET kullanarak bu sorunu birkaç dakikada çözeceğiz.
@@ -240,8 +236,3 @@ Bu, DJVU dahil herhangi bir desteklenen görüntüyü C# ile aranabilir metne d�
 Farklı görüntü formatlarıyla denemeler yapmaktan, ön işleme ayarlarını ince ayarlamaktan veya bu kodu diğer Aspose kütüphaneleriyle zincirlemeden çekinmeyin. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!  
 
 ![extract text from image example](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

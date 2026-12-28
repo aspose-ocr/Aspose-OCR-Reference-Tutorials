@@ -46,10 +46,6 @@ title: تحديد دليل النموذج في AsposeAI – دليل كامل
 url: /ar/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين دليل النموذج في AsposeAI – دليل كامل
 
 هل تساءلت يومًا كيف **تعيين دليل النموذج** لـ AsposeAI دون البحث عن الملفات يدويًا؟ لست الوحيد. عندما تمكّن التحميلات التلقائية، يمكن للمكتبة سحب أحدث النماذج فورًا، لكن لا يزال عليك توفير مكان منظم لها. في هذا الدرس سنستعرض كيفية تكوين AsposeAI بحيث **يقوم بتنزيل النماذج تلقائيًا** و **يخزنها مؤقتًا** حيث تريد.
@@ -253,8 +249,3 @@ except Exception as e:
 - [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
 - [تعيين عدد الخيوط لتحسين دقة OCR في .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [كيفية تعيين قيمة العتبة في التعرف على صور OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

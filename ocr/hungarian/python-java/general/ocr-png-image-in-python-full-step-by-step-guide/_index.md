@@ -54,10 +54,6 @@ title: OCR PNG kép Pythonban – Teljes lépésről lépésre útmutató
 url: /hu/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR PNG Kép Pythonban – Teljes Lépésről‑Lépésre Útmutató
 
 Gondolkodtál már azon, hogyan **OCR PNG képet** tudsz közvetlenül egy Python szkriptből? Talán egy mappád tele van szkennelt ókori kéziratokkal, és **szöveget szeretnél kinyerni a képből** anélkül, hogy mindent kézzel gépelnél be. A jó hír, hogy nem kell PhD‑nek lenned a számítógépes látás területén – csak néhány sor kód és a megfelelő könyvtár, és már percek alatt olvasni tudsz ókori görögül.
@@ -329,8 +325,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

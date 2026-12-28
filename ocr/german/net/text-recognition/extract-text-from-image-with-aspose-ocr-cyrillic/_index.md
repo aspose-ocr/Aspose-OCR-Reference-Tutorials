@@ -53,10 +53,6 @@ title: Text aus Bild mit Aspose OCR extrahieren – Kyrillisch
 url: /de/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild mit Aspose OCR extrahieren – Kyrillisch
 
 Haben Sie sich jemals gefragt, wie man **extract text from image** durchführt, wenn das Bild kyrillische Zeichen enthält? Sie sind nicht allein. In vielen Projekten – sei es beim Scannen von Pässen, der Digitalisierung alter Archive oder dem Aufbau eines mehrsprachigen Chatbots – stoßen Sie irgendwann darauf, kyrillischen Text aus einem Bild zu extrahieren, ohne manuell kopieren‑und‑einfügen zu müssen.  
@@ -254,8 +250,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extrahieren von Bildtext in C# mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Erkennen von Text in Bildern mit Aspose OCR für mehrere Sprachen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Text aus Bild extrahieren – OCR-Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

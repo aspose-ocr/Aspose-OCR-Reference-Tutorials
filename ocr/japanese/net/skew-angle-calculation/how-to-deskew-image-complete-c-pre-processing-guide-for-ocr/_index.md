@@ -20,10 +20,6 @@ title: 画像の傾き補正方法 – OCRのための完全なC#前処理ガイ
 url: /ja/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正方法 – OCR のための完全な C# 前処理ガイド
 
 OCR エンジンに渡す前に **画像の傾き補正方法** を考えたことはありますか？ あなただけではありません。実際のシナリオ—スキャンした契約書、領収書、古いコピー—では、テキストがわずかに傾いていたり、画像がざらざらしたり、コントラストが不均一だったりします。良いニュースは、数行の C# コードで傾きを直し、画像ノイズを除去し、コントラストを向上させ、OCR の土台をしっかり作れるということです。
@@ -218,8 +214,3 @@ class PreprocessDemo
 次のステップに進みませんか？ `ContrastFilter` を `BinarizeFilter` に置き換えて二値化が結果に与える影響を確認したり、`ResizeFilter` で高解像度画像をエンジンに供給したりしてみてください。どのフィルタを選んでも同じパターンが適用できるので、今後の OCR プロジェクト全般に柔軟に活用できる基盤が手に入ります。
 
 PDF の取り扱い、マルチランゲージ OCR、ASP.NET API への統合などについて質問があれば、下のコメント欄にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Kör OCR på bild – Komplett guide till strukturerad textutvinning
 url: /sv/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on image – Complete Guide to Structured Text Extraction
 
 Har du någonsin behövt **run OCR on image**‑filer men varit osäker på hur du behåller de exakta positionerna för varje ord? Du är inte ensam. I många projekt—kvittoskanning, formulärdigitalisering eller UI‑testning—behöver du inte bara råtexten utan även de avgränsningsrutor som visar var varje rad finns på bilden.  
@@ -247,8 +243,3 @@ Du har nu en solid, självständig lösning för att **run OCR on image** och **
 Vad blir nästa steg? Prova att byta ut `aocr`‑motorn mot ett annat bibliotek (Tesseract, EasyOCR) och se hur deras strukturerade utskrifter skiljer sig. Experimentera med olika efterbearbetningsstrategier, såsom stavningskontroll eller anpassade regex‑filter, för att öka noggrannheten för ditt område. Och om du bygger en större pipeline, överväg att lagra `(text, bounds)`‑par i en databas för senare analys.
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

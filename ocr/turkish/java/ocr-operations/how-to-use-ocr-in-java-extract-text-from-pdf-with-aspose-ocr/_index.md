@@ -22,10 +22,6 @@ title: Java'da OCR Nasıl Kullanılır – Aspose.OCR ile PDF'den Metin Çıkarm
 url: /tr/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR Nasıl Kullanılır – Aspose.OCR ile PDF’ten Metin Çıkarma
 
 Tarayıcıdan gelen bir PDF’i aranabilir metne **nasıl dönüştürebileceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, PDF bir dizi görüntü olarak geldiğinde bir duvara çarpar ve geleneksel metin çıkarıcıları hiçbir şey döndürmez. İyi haber? Birkaç satır Java ve Aspose.OCR ile **PDF’ten metin çıkarabilir**, **PDF’i görüntülere dönüştürebilir** ve **tar scanned PDF’yi tanıyabilirsiniz** tek bir, zahmetsiz iş akışı içinde.
@@ -225,8 +221,3 @@ Bu konular, keşfettiğimiz temel kavramların üzerine inşa edilmiştir; deney
 ---
 
 *İyi kodlamalar! Lisans hataları ya da beklenmedik null sonuçları gibi sorunlarla karşılaşırsanız, aşağıya yorum bırakın. Her zaman bir hata ayıklama oturumuna hazırım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

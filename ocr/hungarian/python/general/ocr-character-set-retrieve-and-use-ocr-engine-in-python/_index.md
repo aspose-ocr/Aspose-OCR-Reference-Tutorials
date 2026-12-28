@@ -31,10 +31,6 @@ title: OCR karakterkészlet – OCR motor lekérése és használata Pythonban
 url: /hu/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR karakterkészlet – OCR motor lekérdezése és használata Pythonban
 
 Szeretnéd tudni, hogy a **ocr karakterkészlet** milyen karaktereket támogat a könyvtárad? Ebben az útmutatóban megmutatjuk, hogyan **használhatod az OCR motort** a támogatott karakterek lekérdezésére különböző írásrendszerekhez, és miért fontos ez a valós projektekben.
@@ -216,8 +212,6 @@ Ez a minta megakadályozza, hogy szemét adatok kerüljenek a downstream csővez
 
 Az alábbi egyetlen szkript mindent egyben tartalmaz, amit egyszerűen másolj és futtass:
 
-
-
 ## Mi legyen a következő tanulnivalód?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -225,8 +219,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

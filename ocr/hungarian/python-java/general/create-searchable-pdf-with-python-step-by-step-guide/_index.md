@@ -51,10 +51,6 @@ title: Kereshető PDF létrehozása Python‑ban – Lépésről‑lépésre út
 url: /hu/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Python‑nal – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan lehet **create searchable PDF**-t létrehozni egy beolvasott oldalból anélkül, hogy tucatnyi eszközt kellene cserélgetned? Nem vagy egyedül. Sok irodai munkafolyamatban egy beolvasott TIFF vagy JPEG kerül a megosztott meghajtóra, és a következő személynek kézzel kell másolnia‑beillesztenie a szöveget – fájdalmas, hibára hajlamos és időpazarló.  
@@ -234,8 +230,3 @@ Van még kérdésed a **how to run OCR**-rel kapcsolatban más nyelvekben vagy k
 - [Hogyan OCR‑elj PDF-et .NET‑ben az Aspose.OCR segítségével](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Képek konvertálása PDF‑be C# – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hogyan OCR‑elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jalankan OCR pada Gambar dengan Aspose OCR – Kenali Teks Cina
 url: /id/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar – Panduan Lengkap C# untuk Teks Cina
 
 Pernahkah Anda perlu **run OCR on image** file tetapi tidak yakin pustaka mana yang dapat menangani Bahasa Cina Sederhana tanpa masalah? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba **recognize Chinese text** dan akhirnya frustrasi dengan masalah encoding.  
@@ -212,8 +208,3 @@ Sekarang Anda dapat dengan percaya diri **recognize Chinese text** dalam PNG ata
 Ada pertanyaan tentang menyesuaikan pengaturan OCR atau menangani skrip lain? Tinggalkan komentar, dan selamat coding! 
 
 ![Contoh Jalankan OCR pada Gambar](image.png "Contoh Jalankan OCR pada Gambar")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

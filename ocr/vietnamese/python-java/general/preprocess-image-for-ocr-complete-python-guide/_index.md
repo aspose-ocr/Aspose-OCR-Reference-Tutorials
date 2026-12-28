@@ -53,10 +53,6 @@ title: Tiền xử lý hình ảnh cho OCR – Hướng dẫn Python toàn diệ
 url: /vi/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý ảnh cho OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tiền xử lý ảnh cho OCR** sao cho văn bản trở nên trong suốt? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi engine OCR trả về các ký tự lộn xộn, đặc biệt với các bản quét Cyrillic bị nghiêng hoặc nhiễu. Tin tốt là gì? Một pipeline tiền xử lý ảnh được thiết kế tốt có thể tăng đáng kể tỷ lệ nhận dạng.
@@ -282,8 +278,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tính góc nghiêng cho tiền xử lý ảnh OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

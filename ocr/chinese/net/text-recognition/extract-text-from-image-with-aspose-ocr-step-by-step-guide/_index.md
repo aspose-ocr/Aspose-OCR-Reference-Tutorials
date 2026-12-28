@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 从图像中提取文本 – 步骤指南
 url: /zh/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从图像提取文本 – 步骤指南
 
 是否曾经需要 **从图像中提取文本**，却不确定该使用哪个库？在我最近的项目中，我需要一种可靠的方法从嘈杂的 JPEG 中提取手写笔记，Aspose OCR 证明是一个稳健的选择。在本教程中，你将看到如何 **创建 OCR 引擎**、**加载图像进行 OCR**、**应用中值滤波**，以及最终 **运行 OCR 识别** 以获得干净的文本输出。
@@ -191,8 +187,3 @@ The quick brown fox jumps over the lazy dog.
 - 与 `Tesseract` 结合使用，在 Aspose 对某些字体表现不佳时采用混合方案。
 
 欢迎实验、调节滤波参数，并在评论区分享你的成果。祝编码愉快，愿你的图像永远可读！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

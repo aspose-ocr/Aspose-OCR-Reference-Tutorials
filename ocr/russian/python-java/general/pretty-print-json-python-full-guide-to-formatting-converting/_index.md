@@ -28,10 +28,6 @@ title: Красивый вывод JSON в Python – Полное руко�
 url: /ru/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Красивый вывод JSON в Python – Полное руководство по форматированию и преобразованию
 
 Когда‑нибудь вам нужно было **pretty print JSON Python** и вы задавались вопросом, почему вывод всегда выглядит как одна нечитаемая строка? Вы не одиноки. Во многих проектах необработанная строка JSON представляет собой запутанный беспорядок, из‑за чего отладка ощущается как поиск иголки в стоге сена.  
@@ -303,8 +299,3 @@ python pretty_json_demo.py
 - [Как использовать Aspose OCR для получения JSON‑результата при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Как использовать Aspose OCR для получения JSON‑результатов в распознавании изображений](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Как использовать Aspose OCR для JSON‑результатов при распознавании изображений](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

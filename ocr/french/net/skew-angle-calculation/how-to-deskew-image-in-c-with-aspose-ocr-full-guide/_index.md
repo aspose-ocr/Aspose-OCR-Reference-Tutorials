@@ -24,10 +24,6 @@ title: Comment redresser une image en C# avec Aspose OCR – Guide complet
 url: /fr/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image en C# – Tutoriel complet Aspose OCR
 
 Vous vous êtes déjà demandé **comment redresser une image** provenant d’un scanner légèrement désaligné ? Vous n’êtes pas seul. Dans de nombreux projets réels, l’image source est inclinée de quelques degrés, parsemée de bruit sel‑et‑poivre, et doit encore être lue comme du texte brut.  
@@ -228,8 +224,3 @@ Nous venons de couvrir **comment redresser une image** avec Aspose OCR, montr�
 - Intégration de la détection de langue pour les documents multilingues.
 
 Essayez ces idées, et n’hésitez pas à ajuster les paramètres des filtres pour correspondre à vos numérisations spécifiques. Bon codage, et que vos images soient toujours parfaitement droites !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

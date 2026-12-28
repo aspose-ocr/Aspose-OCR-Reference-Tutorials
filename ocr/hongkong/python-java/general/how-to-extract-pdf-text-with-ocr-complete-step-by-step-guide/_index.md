@@ -21,10 +21,6 @@ title: 如何使用 OCR 提取 PDF 文字 – 完整逐步指南
 url: /zh-hant/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR 提取 PDF 文字 – 完整逐步指南
 
 有沒有想過 **如何提取 PDF**（實際上只是掃描圖像的）檔案？你並不孤單——許多開發者在需要可搜尋內容卻只有僅圖像的 PDF 時都會碰到這個問題。好消息是？只要幾行程式碼加上一個可靠的 OCR 函式庫，就能把這些圖片 PDF 迅速轉換成純文字。  
@@ -217,8 +213,3 @@ python extract_pdf_ocr.py
 ![how to extract pdf example](images/ocr_flowchart.png){alt="如何提取 PDF 工作流程圖"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

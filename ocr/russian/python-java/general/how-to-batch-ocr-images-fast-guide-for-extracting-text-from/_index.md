@@ -20,10 +20,6 @@ title: Как пакетно выполнять OCR изображений – �
 url: /ru/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пакетно выполнять OCR изображений – Быстрое руководство по извлечению текста из JPEG файлов
 
 Когда‑нибудь задавались вопросом **how to batch OCR images** без написания отдельного скрипта для каждого файла? Вы не одиноки. Во многих проектах — сканирование счетов, оцифровка архивов или модерация контента — нам нужно извлекать текст из десятков или сотен JPEG‑файлов за один раз. Хорошая новость: это можно сделать всего несколькими строками Python, получив переиспользуемый движок, который можно вставить в любой конвейер.
@@ -196,8 +192,3 @@ for path, res in zip(jpeg_paths, results):
 Готовы к следующему шагу? Попробуйте заменить библиотеку `ocr` на Tesseract, поэкспериментировать с различными предобработками изображений (пороговая обработка, изменение размера) или передать извлечённый текст в модель natural‑language‑processing для автоматической категоризации. Возможности безграничны, а у вас уже есть надёжный фундамент для дальнейшего развития.
 
 Happy coding, and may your OCR batches always be error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cách thực hiện OCR trong C# – trích xuất văn bản từ hình 
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trong C# – trích xuất văn bản từ hình ảnh
 
 Nếu bạn cần **cách thực hiện OCR** trong một ứng dụng .NET, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sử dụng Aspose.OCR, bạn có thể **trích xuất văn bản từ tệp hình ảnh**, **chuyển đổi hình ảnh thành văn bản**, và **nhận dạng văn bản từ JPEG** chỉ với vài dòng mã.
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách sử dụng OCR trong C# – Trích xuất văn bản từ tệp hình ảnh](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Chuyển đổi hình ảnh thành văn bản trong C# với Aspose OCR – Hướng dẫn chi tiết](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Cách thực hiện OCR trong C# – Trích xuất văn bản và ghi JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

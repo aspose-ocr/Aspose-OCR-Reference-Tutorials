@@ -24,10 +24,6 @@ title: كيفية تنفيذ OCR بشكل غير متزامن في C# – دلي
 url: /ar/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR غير المتزامن في C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيفية تنفيذ OCR غير المتزامن في C#** دون حجز خيط واجهة المستخدم؟ لست الوحيد. عندما تحتاج إلى استخراج النص من المستندات الممسوحة ضوئيًا مع الحفاظ على استجابة التطبيق، يكون OCR غير المتزامن هو السر. في هذا الدرس سنستعرض الخطوات الدقيقة لأداء OCR غير المتزامن باستخدام Aspose OCR، نشرح لماذا كل جزء مهم، ونقدم لك مثالًا جاهزًا للتنفيذ يمكنك إدراجه في أي مشروع .NET.
@@ -183,8 +179,3 @@ Total elapsed time: 842 ms
 هل لديك أسئلة حول **Aspose OCR async** أو تحتاج مساعدة في تعديل الكود لحالتك الخاصة؟ اترك تعليقًا أدناه، وبرمجة سعيدة! 
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

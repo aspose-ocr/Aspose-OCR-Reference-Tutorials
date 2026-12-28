@@ -54,10 +54,6 @@ title: Aspose OCR을 사용하여 Java에서 이미지의 텍스트를 인식하
 url: /ko/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose OCR을 사용하여 이미지에서 텍스트 인식하는 방법
 
 Java 애플리케이션에서 **이미지에서 텍스트 인식**이 필요하다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 보여줍니다. JPG 파일에서 텍스트를 추출하고, GPU 가속을 활성화하며, 맞춤법 교정을 적용하여 일반적인 질문인 *OCR 정확도를 향상시키는 방법*에 답하는 방법을 확인할 수 있습니다.
@@ -231,8 +227,3 @@ public class SimpleOcr {
 - [Aspose OCR을 사용한 Java 이미지 전처리 OCR – 정확도 향상 및 텍스트 추출](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Java에서 OCR 사용 방법 – 이미지에서 텍스트 빠르게 인식](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Aspose OCR로 이미지에서 텍스트 인식 – 전체 Java 가이드](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

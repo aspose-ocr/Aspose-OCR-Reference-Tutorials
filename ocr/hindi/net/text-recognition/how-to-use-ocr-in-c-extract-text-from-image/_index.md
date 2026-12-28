@@ -23,10 +23,6 @@ title: C# में OCR का उपयोग कैसे करें – छ
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे उपयोग करें – इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **OCR कैसे उपयोग करें** जब आपके पास कोरियन टेक्स्ट से भरी स्क्रीनशॉट हो और आपको सादा स्ट्रिंग चाहिए? आप अकेले नहीं हैं जो इस पर सिर खुजाते हैं। इस ट्यूटोरियल में हम एक पूर्ण, तैयार‑चलाने योग्य उदाहरण के माध्यम से चलेंगे जो **इमेज से टेक्स्ट निकालता है**, **इमेज को टेक्स्ट में बदलता है**, और यहाँ तक कि आपको **कोरियन अक्षर पढ़ना** भी दिखाएगा Aspose.OCR के साथ।
@@ -203,8 +199,3 @@ System.IO.File.WriteAllText("output.txt", recognizedText);
 अगली चुनौती के लिए तैयार हैं? अलग भाषा आज़माएँ, PDFs को पेज‑दर‑पेज प्रोसेस करें, या OCR कॉल को वेब API में इंटीग्रेट करें ताकि यूज़र इमेज अपलोड कर सकें और तुरंत टेक्स्ट परिणाम प्राप्त कर सकें। संभावनाएँ अनंत हैं, और अब आपके पास एक ठोस आधार है जिस पर आप निर्माण कर सकते हैं।
 
 हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 如何使用 Aspose OCR 與 Hugging Face 校正 OCR 結果 – 逐步指�
 url: /zh-hant/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 與 Hugging Face 校正 OCR 結果 – 步驟教學
 
 有沒有想過 **如何校正** 那些在第一次辨識後仍像塗鴉一樣的 OCR 輸出？你並不是唯一有此困擾的人。手寫筆記、低對比度掃描或廉價手機照片常讓 OCR 引擎只能猜測，原始結果往往充斥錯字。本文將示範一套完整解決方案：**對影像執行 OCR**、使用 Aspose OCR 取得原始文字，接著利用 **Hugging Face 模型** 進行拼寫與文法校正——實際回答「**如何校正 OCR**」這個問題。
@@ -252,8 +248,3 @@ ocr_engine.dispose()
 現在，你可以自信地清理手寫筆記、收據或任何低品質掃描檔，而不必手動逐行編輯。想更進一步？可改用更大的 LLaMA 模型，或將腳本整合至 Flask API，讓你的 Web 應用即時校正 OCR。
 
 對於 **載入影像以供 OCR**、提示微調或擴展解決方案有任何疑問，歡迎在下方留言。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

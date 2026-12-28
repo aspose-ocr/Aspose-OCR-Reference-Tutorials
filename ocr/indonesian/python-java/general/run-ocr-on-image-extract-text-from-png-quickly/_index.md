@@ -24,10 +24,6 @@ title: Jalankan OCR pada Gambar – Ekstrak Teks dari PNG dengan Cepat
 url: /id/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar – Ekstrak Teks dari PNG dengan Cepat
 
 Pernah membutuhkan untuk **run OCR on image** file tetapi tidak yakin harus mulai dari mana? Mungkin Anda memiliki artikel yang dipindai disimpan sebagai `article.png` dan Anda hanya menginginkan teks polos, atau Anda memerlukan PDF yang dapat dicari untuk pengarsipan. Bagaimanapun, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan menjelaskan cara mengekstrak teks dari PNG, mengenali gambar teks, dan bahkan mengonversi PNG tersebut menjadi PDF yang dapat dicari—semua dengan beberapa baris kode.
@@ -207,8 +203,3 @@ Gabungkan ini dengan langkah OCR jika Anda membutuhkan versi yang dapat dicari, 
 Anda sekarang tahu **how to run OCR on image** file, **extract text from PNG**, **recognize text image** untuk tugas downstream, **generate a searchable PDF**, dan **convert PNG to PDF** ketika Anda membutuhkan arsip sederhana. Skrip yang disediakan adalah solusi lengkap, salin‑dan‑tempel yang langsung dapat digunakan, dan bagian opsional memungkinkan Anda menyesuaikan output sesuai alur kerja Anda.
 
 ### Apa selanjutnya?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

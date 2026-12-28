@@ -61,10 +61,6 @@ title: Obtén los caracteres compatibles con OCR en Python – Guía completa
 url: /es/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtén los caracteres compatibles con OCR en Python – Guía completa
 
 ¿Alguna vez te has preguntado cómo **obtener los caracteres compatibles con OCR** para un idioma específico mientras juegas con un motor OCR? No estás solo. Ya sea que estés construyendo un escáner de recibos o un analizador de documentos multilingüe, saber exactamente qué glifos puede reconocer tu motor es una salvación. En este tutorial recorreremos todo el proceso: instalar la biblioteca, configurar el idioma y, finalmente, listar esos caracteres, para que puedas depurar y afinar tu canalización OCR en minutos.
@@ -286,8 +282,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Especificar caracteres permitidos OCR – Usando Aspose.OCR para .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Post‑procesamiento OCR – Obtener opciones de caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

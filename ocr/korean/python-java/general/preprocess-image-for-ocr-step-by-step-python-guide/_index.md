@@ -66,10 +66,6 @@ title: OCR을 위한 이미지 전처리 – 단계별 파이썬 가이드
 url: /ko/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 전처리 – 전체 Python 튜토리얼
 
 이미 **OCR용 이미지 전처리**가 필요하다면, 잡음이 많은 스캔본, 기울어진 페이지, 혹은 대비가 낮은 사진 때문에 고생해 본 적이 있을 겁니다. 이미지에서 텍스트를 추출하려고 했지만 엉망진창이 나왔던 적은 없나요? 바로 여기서 탄탄한 전처리 체인이 몇 개의 읽을 수 있는 단어와 완전한 전사 악몽 사이의 차이를 만들 수 있습니다.
@@ -246,8 +242,3 @@ A: Absolutely. The `ImagePreprocessor` is extensible—just call `add_filter` ag
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [AspOCR 사용 방법: .NET용 이미지 OCR 전처리 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

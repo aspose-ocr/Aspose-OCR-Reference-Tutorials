@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR untuk Mengenali Teks Tangan – Panduan Lengkap
 url: /id/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR untuk Mengenali Teks Tertulis Tangan – Panduan Lengkap
 
 Cara menggunakan OCR untuk catatan tulisan tangan adalah pertanyaan yang banyak dikemukakan pengembang ketika mereka perlu mendigitalkan sketsa, notulen rapat, atau ide cepat. Dalam panduan ini kami akan menjelaskan langkah‑langkah tepat untuk mengenali teks tulisan tangan, mengekstrak teks tulisan tangan, dan mengubah gambar tulisan tangan menjadi string yang bersih dan dapat dicari.  
@@ -218,8 +214,3 @@ Semua ide ini tetap berpusat pada konsep inti **mengenali teks tulisan tangan**,
 Kami menunjukkan **cara menggunakan OCR** untuk mengenali teks tulisan tangan, mengekstraknya, dan memoles hasil menjadi string yang dapat digunakan. Skrip lengkap siap dijalankan, alur kerja dijelaskan langkah demi langkah, dan Anda kini memiliki daftar periksa untuk kasus edge umum. Ambil foto catatan rapat berikutnya, masukkan ke skrip, dan biarkan mesin yang mengetik untuk Anda.  
 
 Selamat coding, semoga catatan Anda selalu terbaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

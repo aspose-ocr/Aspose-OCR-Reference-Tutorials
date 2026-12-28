@@ -58,10 +58,6 @@ title: 建立 C# 主控台記錄器 – 完整指南：啟用自動下載與校�
 url: /zh-hant/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 Console Logger – 完整指南：啟用自動下載與校正 OCR 文字
 
 有沒有想過要在 .NET console 應用程式中 **create console logger**，同時讓 Aspose AI 引擎自動下載模型？如果你正為不穩定的 OCR 輸出頭疼，你並不孤單。本教學將示範如何連接簡易 logger、開啟 **enable auto download** 以取得 AI 模型，最後使用 Aspose 的拼寫檢查後處理器 **correct OCR text**。完成後，你將擁有一個即時可執行的範例，三項功能一次搞定，沒有任何神祕步驟。
@@ -343,7 +339,6 @@ This is a test
 
 1. **Batch processing**
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，提供完整範例與逐步說明，協助你進一步掌握 API 功能並探索其他實作方式。
@@ -351,8 +346,3 @@ This is a test
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Nhận dạng văn bản từ PNG với Aspose OCR – Demo Hàng loạt 
 url: /vi/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ png – Hướng dẫn đầy đủ C# tăng tốc bằng GPU
 
 Bạn đã bao giờ cần **recognize text from png** các hình ảnh nhưng lại thấy quá trình thực hiện chậm chạp? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển bắt đầu bằng một lời gọi OCR đơn giản, rồi nhìn vào console di chuyển chậm như rùa khi một thư mục chứa hàng chục ảnh chụp màn hình.  
@@ -206,8 +202,3 @@ Bước tiếp theo? Hãy thử thay thế lời gọi `Recognize` bằng `ocrEn
 Có câu hỏi về việc xử lý PDF đa trang, hoặc muốn so sánh Aspose OCR với Tesseract? Hãy để lại bình luận hoặc khám phá các hướng dẫn khác của chúng tôi về **batch OCR C#**, **mẹo hiệu năng OCR**, và **xử lý ảnh bằng GPU**. Chúc lập trình vui vẻ!  
 
 ![Kết quả console hiển thị số ký tự đã nhận dạng cho các tệp PNG – nhận dạng văn bản từ png bằng tăng tốc GPU](image-placeholder.png "ví dụ đầu ra nhận dạng văn bản từ png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

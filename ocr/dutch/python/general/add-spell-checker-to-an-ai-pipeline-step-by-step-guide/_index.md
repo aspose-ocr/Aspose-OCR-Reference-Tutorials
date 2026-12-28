@@ -53,10 +53,6 @@ title: Spellingscontrole toevoegen aan een AI‑pijplijn – stapsgewijze handle
 url: /nl/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spellchecker toevoegen aan een AI‑pipeline – stap‑voor‑stap gids
 
 Als je een **spell checker** wilt **toevoegen** aan een AI‑pipeline, laat deze tutorial precies zien hoe je dat doet. Je ziet hoe je een post‑processor instelt, post‑processing toevoegt en spell‑checking toepast met een minimale hoeveelheid code.
@@ -210,8 +206,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

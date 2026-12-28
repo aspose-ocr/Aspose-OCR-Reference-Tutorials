@@ -51,10 +51,6 @@ title: How to Perform OCR with Aspose.OCR – Complete C# Guide
 url: /net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR with Aspose.OCR – Complete C# Guide
 
 Ever wondered **how to perform OCR** on a scanned invoice without writing a ton of boilerplate code? You're not alone. Many developers hit a wall when they need to extract text from images, especially when the downstream format must be JSON for easy consumption.
@@ -237,17 +233,10 @@ Feel free to tweak the example, add error logging, or wrap it in a reusable serv
 
 Happy coding, and may your text extraction be forever accurate!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

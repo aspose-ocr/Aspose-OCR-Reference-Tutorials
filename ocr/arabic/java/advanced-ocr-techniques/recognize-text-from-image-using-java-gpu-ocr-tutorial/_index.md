@@ -62,10 +62,6 @@ title: التعرف على النص من الصورة باستخدام جافا 
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام Java – دليل GPU OCR
 
 هل تساءلت يومًا كيف **تتعرف على النص من الصورة** في تطبيق Java دون إبطاء المعالج إلى حد التوقف؟ أنت لست الوحيد. عندما تقوم بتمرير ملف TIFF متعدد الميجابايت إلى مكتبة OCR تقليدية، يتجمد واجهة المستخدم، ويتعطل الخادم، وتبدأ في التشكيك في كل قرار تصميم اتخذته.  
@@ -269,8 +265,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 - [استخراج النص من الصور – أساسيات OCR مع Aspose.OCR لـ Java](/ocr/english/java/ocr-basics/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

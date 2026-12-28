@@ -24,10 +24,6 @@ title: Buat PDF yang dapat dicari dari gambar dengan Java OCR
 url: /id/java/ocr-operations/create-searchable-pdf-from-image-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang dapat dicari dari gambar dengan Java OCR
 
 Pernah membutuhkan untuk **create searchable PDF** dari faktur yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hambatan ini ketika mereka menginginkan PDF yang sebenarnya dapat Anda cari. Kabar baik? Dengan Aspose OCR for Java Anda dapat **convert image to PDF**, menjalankan OCR secara langsung, dan menghasilkan file yang dapat dicari dengan rapi hanya dalam beberapa baris kode.
@@ -189,8 +185,3 @@ Semua ekstensi ini tetap bergantung pada konsep inti yang telah kami bahas: meng
 Kami telah menelusuri contoh lengkap yang dapat dijalankan yang menunjukkan cara **create searchable PDF** dari gambar menggunakan Aspose OCR for Java. Langkah‑langkahnya meliputi menginisialisasi mesin, secara opsional mengatur bahasa (menjawab “how to set language”), memuat gambar, melakukan OCR, menyimpan PDF yang dapat dicari, dan secara opsional mengekstrak teks polos. Kami juga membahas penanganan beberapa halaman, kesalahan umum, dan ide untuk otomatisasi lebih lanjut.
 
 Cobalah dengan kwitansi, kontrak, atau catatan tulisan tangan Anda sendiri—ubah gambar statis menjadi dokumen yang sepenuhnya dapat dicari dalam hitungan detik. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

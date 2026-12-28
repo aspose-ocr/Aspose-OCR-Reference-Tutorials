@@ -23,10 +23,6 @@ title: ทำ OCR บนรูปภาพด้วย Java – ดึงข้�
 url: /th/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รัน OCR บนรูปภาพด้วย Java – บทแนะนำเต็มรูปแบบ
 
 เคยสงสัยไหมว่าเราจะ **run OCR on image** ไฟล์โดยตรงจากโค้ด Java ได้อย่างไร? บางทีคุณอาจมีชุดใบเสร็จไทย, เอกสารสแกน, หรือภาพหน้าจอและต้องการข้อความโดยไม่ต้องพิมพ์ด้วยตนเอง นี่เป็นปัญหาที่พบบ่อยโดยเฉพาะเมื่อแหล่งเป็น PNG และภาษาที่ใช้ไม่ใช่ Latin  
@@ -213,8 +209,3 @@ license.setLicense("Aspose.OCR.lic");
 ลองใช้กับรูปภาพของคุณเอง—ปรับการตั้งค่า preprocessing, ทดลองกับรูปแบบไฟล์ต่าง ๆ, และดูว่าการแก้ปัญหานี้มีความทนทานแค่ไหนในกระบวนการทำงานจริงของคุณ.
 
 ขอให้สนุกกับการเขียนโค้ด, และขอให้ pipeline OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

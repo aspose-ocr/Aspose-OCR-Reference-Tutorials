@@ -46,10 +46,6 @@ title: Afbeelding voor OCR voorbewerken – Complete Aspose C#‑gids
 url: /nl/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – Complete Aspose C# Guide
 
 Ever wondered how to **preprocess image for OCR** so the text comes out clean every time? You’re not the only one—developers constantly battle noisy scans, low‑contrast JPEGs, and unpredictable lighting. The good news? With a few smart tweaks you can **improve OCR accuracy** dramatically, and Aspose makes it painless.
@@ -224,8 +220,3 @@ Voel je vrij om te experimenteren met de filterwaarden, verschillende afbeelding
 - [Voorverwerken van afbeelding OCR met Aspose.OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Tekst extraheren uit afbeelding – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [Afbeeldingstekst extraheren C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

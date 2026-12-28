@@ -24,10 +24,6 @@ title: Aspose OCR के साथ C# में छवि से टेक्स
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR के साथ इमेज से टेक्स्ट पहचानें
 
 क्या आपको **इमेज से टेक्स्ट पहचानने** की ज़रूरत रही है लेकिन C# में शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को OCR से पहली बार मिलते ही यही दिक्कत होती है। इस ट्यूटोरियल में हम सीधे एक कार्यशील समाधान में डुबकी लगाएंगे जो आपको **png से टेक्स्ट निकालने**, **इमेज को टेक्स्ट में बदलने**, और यहां तक कि **लाइसेंसिंग के लिए embedded resource c# पढ़ने** की सुविधा देता है, बिना किसी झंझट के।
@@ -200,8 +196,3 @@ foreach (var path in images)
 हमने एक पूर्ण, प्रोडक्शन‑रेडी उदाहरण के माध्यम से दिखाया कि कैसे **C# में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पहचानें**। एम्बेडेड रिसोर्स से लाइसेंस पढ़ने से लेकर PNG लोड करने, OCR चलाने और परिणाम प्रिंट करने तक, हर कदम कवर किया गया है।  
 
 अब आप **png से टेक्स्ट निकाल सकते हैं**, **इमेज को टेक्स्ट में बदल सकते हैं**, और लाइसेंसिंग के लिए **embedded resource c# पढ़ सकते हैं**—सिर्फ कुछ दर्जन लाइनों के कोड में। विभिन्न भाषाओं, बड़े इमेज बैच, या अपने डॉक्यूमेंट‑प्रोसेसिंग पाइपलाइन में आउटपुट को इंटीग्रेट करने के साथ प्रयोग करने में संकोच न करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

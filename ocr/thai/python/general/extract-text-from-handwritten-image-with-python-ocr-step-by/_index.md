@@ -26,10 +26,6 @@ title: สกัดข้อความจากภาพลายมือด�
 url: /th/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากภาพลายมือด้วย Python OCR – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัยไหมว่า **วิธีการจดจำข้อความลายมือ** ในรูปที่คุณถ่ายด้วยโทรศัพท์ของคุณ? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นการแปลงบันทึกการบรรยายเป็นดิจิทัลหรือดึงข้อมูลจากแบบฟอร์มที่ลงลายเซ็น—คุณต้อง **ดึงข้อความจากภาพลายมือ** อย่างรวดเร็วและไม่มีปัญหา  
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 - [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีการจดจำสี่เหลี่ยมหน้าสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [วิธีใช้ OCR - จดจำภาพโดยไม่มีการตรวจจับพื้นที่ข้อความ](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

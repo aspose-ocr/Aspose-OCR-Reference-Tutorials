@@ -46,10 +46,6 @@ url: /th/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำการพรีโปรเซสภาพ OCR ด้วยฟิลเตอร์ Aspose.OCR สำหรับ .NET
 
 ## บทนำ
@@ -187,10 +183,3 @@ A5: แน่นอน! ทำตามขั้นตอนที่อธิ�
 - [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/net/ocr-optimization/)
 - [คำนวณมุมเอียงสำหรับการพรีโปรเซสภาพ OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [วิธีตั้งค่าจำนวนเธรดเพื่อปรับปรุงความแม่นยำของ OCR ใน .NET](/ocr/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

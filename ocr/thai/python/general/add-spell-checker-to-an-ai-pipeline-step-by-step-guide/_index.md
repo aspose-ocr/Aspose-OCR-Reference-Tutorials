@@ -52,10 +52,6 @@ title: เพิ่มตัวตรวจสอบการสะกดใน�
 url: /th/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตัวตรวจสอบการสะกดใน AI pipeline – คู่มือขั้นตอนโดยขั้นตอน
 
 หากคุณต้องการ **add spell checker** ไปยัง AI pipeline บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไร คุณจะได้เห็นวิธีตั้ง post processor, เพิ่ม post processing, และใช้การตรวจสอบการสะกดด้วยโค้ดเพียงเล็กน้อย
@@ -207,8 +203,3 @@ if __name__ == "__main__":
 - [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – รับตัวเลือกอักขระ](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [วิธีใช้ AspOCR: ตัวกรอง OCR ก่อนประมวลผลภาพสำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

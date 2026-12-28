@@ -21,10 +21,6 @@ title: Python में OCR संसाधनों को मुक्त क�
 url: /hi/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR संसाधनों को मुक्त कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि इमेज प्रोसेसिंग समाप्त होने के बाद **how to free ocr** संसाधनों को कैसे मुक्त किया जाए? आप अकेले नहीं हैं; कई डेवलपर्स को यह समस्या आती है जब OCR इंजन जॉब समाप्त होने के बाद भी मेमोरी या फ़ाइल हैंडल्स को खुला रखता है। इस ट्यूटोरियल में हम इस प्रश्न का तुरंत उत्तर देंगे, और साथ ही **how to list ai** मॉडल्स को डिस्क पर दिखाएंगे, साथ ही **how to get ocr** मॉडल पाथ्स और **list ocr models** के लिए एक त्वरित टिप देंगे।
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 कोई प्रश्न या आपका खुद का कोई चतुर टिप है? टिप्पणी छोड़ें, अपना अनुभव साझा करें, और चलिए OCR समुदाय को सक्रिय रखें। कोडिंग का आनंद लें! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat PDF yang Dapat Dicari di C# – Gabungkan Gambar Secara Vertikal
 url: /id/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari di C# – Menggabungkan Gambar Secara Vertikal
 
 Pernah perlu **membuat PDF yang dapat dicari** dari beberapa file PNG yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek otomatisasi dokumen, titik sakit terbesar adalah mengubah tumpukan file gambar menjadi satu PDF yang rapi, dapat dicari, yang dapat diindeks dan dibagikan.  
@@ -221,8 +217,3 @@ Kami telah membahas semua yang Anda perlukan untuk **membuat PDF yang dapat dica
 Cobalah, eksperimen dengan filter yang berbeda, dan saksikan pipeline otomatisasi dokumen Anda menjadi jauh lebih mulus. Jika Anda menemukan kendala, tinggalkan komentar—selamat coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

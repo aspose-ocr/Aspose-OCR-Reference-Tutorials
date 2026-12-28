@@ -23,10 +23,6 @@ title: C# में OCR कैसे करें और खोज योग्�
 url: /hi/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें और सर्चेबल PDF बनाएं
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ पर **perform OCR** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि परिणाम को सर्चेबल PDF में कैसे बदला जाए? आप अकेले नहीं हैं—कई डेवलपर्स को लेगेसी TIFF आर्काइव या केवल‑इमेज PDFs से निपटते समय यही समस्या आती है। अच्छी खबर? कुछ ही पंक्तियों के C# कोड और Aspose.OCR लाइब्रेरी के साथ, आप एक TIFF या किसी भी इमेज को कुछ सेकंड में पूरी तरह सर्चेबल PDF में बदल सकते हैं।
@@ -193,8 +189,3 @@ Console.WriteLine("First page text snippet: " + extracted.Substring(0, 100));
 इसके बाद आप भाषा सेटिंग्स, बड़े बैच प्रोसेसिंग के साथ प्रयोग कर सकते हैं, या आउटपुट को अन्य PDF मैनिपुलेशन कार्यों के साथ संयोजित कर सकते हैं। वही पैटर्न **tiff to searchable pdf**, **searchable pdf from image**, और स्कैन किए गए PDFs पर भी काम करता है।
 
 अगली चुनौती के लिए तैयार हैं? OCR को वेब API में एम्बेड करने की कोशिश करें ताकि उपयोगकर्ता स्कैन अपलोड कर सकें और तुरंत सर्चेबल PDFs प्राप्त कर सकें, या `OcrEngine` की उन्नत सेटिंग्स का उपयोग करके हस्तलिखित नोट्स पर OCR का अन्वेषण करें। संभावनाएँ असीमित हैं—कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

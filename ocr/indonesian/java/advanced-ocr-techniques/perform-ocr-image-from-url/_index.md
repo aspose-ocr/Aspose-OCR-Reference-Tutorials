@@ -40,12 +40,6 @@ url: /id/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks dari URL menggunakan Aspose.OCR untuk Java
 
 Dalam tutorial **Aspose OCR Java** yang praktis ini, Anda akan menemukan cara **mengekstrak teks dari gambar yang dihosting di URL** hanya dengan beberapa baris kode. Pada akhir panduan, Anda akan memiliki cuplikan Java yang siap dijalankan yang mengunduh gambar langsung dari alamat web, menjalankan mesin akurasi tinggi Aspose.OCR, dan mengembalikan baik teks biasa maupun metadata JSON yang terperinci. Alur kerja ini ideal untuk perayap web, pipeline dokumen otomatis, atau sistem apa pun yang perlu mengubah gambar daring menjadi teks yang dapat dicari.
@@ -186,10 +180,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

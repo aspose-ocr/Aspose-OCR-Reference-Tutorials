@@ -48,10 +48,6 @@ title: Создание экземпляра AsposeAI в Python — Полное
 url: /ru/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание экземпляра AsposeAI в Python – Полное руководство
 
 Когда‑то вам нужно **создать экземпляр AsposeAI** в проекте на Python, но вы не уверены, какие аргументы передавать конструктору? Вы не одиноки. Будь то быстрый прототип или полноценный AI‑сервис в продакшене, правильное создание экземпляра — первый шаг к надёжным результатам.
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

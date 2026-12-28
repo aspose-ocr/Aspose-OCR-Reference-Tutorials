@@ -29,10 +29,6 @@ title: Aspose OCR Java 範例 – 完整指南：載入圖像、拼字校正與 
 url: /zh-hant/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 示例 – 完整指南：載入影像、拼寫校正與處理 OCR
 
 Ever needed an **Aspose OCR Java example** that actually works out‑of‑the‑box? You’re not alone—developers often stare at a blurry screenshot and wonder why the extracted text is a mess. The good news is that Aspose’s OCR engine already ships with built‑in spell‑correction, and you can even plug in your own word list. In this tutorial we’ll walk through loading an image OCR, enabling the correction feature, optionally setting a custom dictionary, and finally processing image OCR to get clean, readable text.  
@@ -182,8 +178,3 @@ The OCR engine has successfully recognized and corrected the content.
 - [如何在 Java 中設定授權並驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java 示例 – 影像中辨識行](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Jak wykrywać języki na obrazach w Javie – Kompletny przewodnik Aspose
 url: /pl/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykrywać języki na obrazach w Javie – Kompletny przewodnik Aspose OCR
 
 Zastanawiałeś się kiedyś **jak wykrywać języki** na obrazie bez ręcznego podawania każdego z nich? Nie jesteś sam. W wielu rzeczywistych aplikacjach — myśl o skanerach paragonów, czytnikach wielojęzycznych znaków lub analizie obrazów w mediach społecznościowych — możliwość automatycznego wykrycia języka(ów) i wyodrębnienia tekstu jest przełomowa.  
@@ -311,8 +307,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

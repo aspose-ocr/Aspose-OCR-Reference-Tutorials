@@ -20,10 +20,6 @@ title: 如何在 C# 中批次執行 OCR – 從掃描檔提取文字
 url: /zh-hant/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批次 OCR – 從掃描檔提取文字
 
 有沒有想過 **如何批次 OCR**，當你面前是一個塞滿掃描 PDF 或 JPEG 的資料夾？你並不是唯一一個盯著一堆影像，心想「一定有更快的方式把文字抽出來」的人。在本教學中，我們將一步步示範一個實用的解決方案，不僅能 **從掃描檔提取文字**，還能透過 GPU 加速與平行處理提升效能。
@@ -238,8 +234,3 @@ Batch completed.
 - **將主控台程式包裝成 Windows Service**，持續監控指定的投遞資料夾。
 
 盡情實驗、調整平行度或更換語言模型吧。如果遇到任何問題，歡迎在下方留言——祝你 OCR 順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

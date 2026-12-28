@@ -40,10 +40,6 @@ title: OCR感兴趣区域 – 在Python中从矩形提取文本
 url: /zh/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 感兴趣区域 – 在 Python 中从矩形提取文本
 
 有没有想过如何 **ocr region of interest** 扫描发票的特定部分，而不必将整页输入引擎？你并不是第一个盯着模糊收据并思考“如何提取位于右下角的金额？”的人。好消息是，你可以告诉 OCR 库确切的查找位置，从而显著提升速度和准确性。
@@ -229,8 +225,3 @@ Amount: 1,245.67
 - [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [使用 Aspose.OCR 检测区域模式在 Java 中提取图像文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

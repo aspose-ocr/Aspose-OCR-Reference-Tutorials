@@ -59,10 +59,6 @@ title: احصل على الأحرف المدعومة في OCR باستخدام �
 url: /ar/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على الأحرف المدعومة من OCR في بايثون – دليل كامل
 
 هل تساءلت يوماً كيف **get OCR supported characters** للغة معينة عندما تلعب بمحرك OCR؟ لست وحدك. سواءً كنت تبني ماسح فواتير أو محلل مستندات متعدد اللغات، معرفة الأحرف التي يستطيع محركك التعرف عليها بدقة تُعد منقذاً للوقت. في هذا الدرس سنستعرض العملية بالكامل — تثبيت المكتبة، ضبط اللغة، وأخيراً سرد تلك الأحرف — لتتمكن من تصحيح وضبط خط أنابيب OCR الخاص بك في دقائق.
@@ -284,8 +280,3 @@ Happy coding, and may your character sets always be complete!
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

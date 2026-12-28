@@ -22,10 +22,6 @@ title: Python에서 OCR 수행 방법 – 텍스트를 빠르게 추출하기
 url: /ko/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 OCR 수행하기 – 텍스트 빠르게 추출하기
 
 스캔한 영수증이나 흐릿한 PDF에서 **OCR을 어떻게 수행하는지** 궁금하셨나요? 혼자가 아닙니다. 많은 프로젝트에서 **이미지에서 텍스트 추출**이 필요하게 되며, “모두 손으로 입력한다”는 방식은 절대 확장성이 없습니다.  
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 다음 단계는? 파일을 배치로 처리하도록 루프에 넣어 보거나, 다른 언어를 실험하거나, 추출 결과를 PDF 생성 라이브러리에 연결해 검색 가능한 PDF를 만들 수 있습니다. 가능성은 무한하며, 방금 본 코드는 견고한 출발점이 될 것입니다.
 
 특정 파일 포맷에 대한 질문이 있거나 신뢰도 임계값 조정이 필요하면 아래 댓글로 알려 주세요—OCR 파이프라인을 미세 조정하는 데 기꺼이 도와드리겠습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

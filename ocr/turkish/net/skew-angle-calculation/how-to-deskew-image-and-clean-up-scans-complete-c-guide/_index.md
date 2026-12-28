@@ -23,10 +23,6 @@ title: Görüntünün Eğriliğini Düzeltme ve Taramaları Temizleme – Tam C#
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Eğrilikten Düzeltme – Tam C# OCR Öğreticisi
 
 Hiç **görüntüyü eğrilikten düzeltme** dosyalarının, sallanan bir tarayıcıdan çekilmiş gibi göründüğünü merak ettiniz mi? Yalnız değilsiniz. Çoğu geliştirici, kaynak TIFF biraz yamuk olduğunda bu soruna takılır ve OCR sonuçları bir karmaşa hâline gelir. İyi haber? Birkaç C# satırıyla resmi düzeltebilir, grenli arka planı bastırabilir ve dosyadan temiz, aranabilir metni doğrudan çıkarabilirsiniz.
@@ -219,8 +215,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 Bir sonraki adım için ne yapacaksınız? Belgeleriniz baş aşağıysa `AutoDeskewFilter` yerine `AutoRotateFilter` deneyin ya da soluk baskılar için `ContrastEnhancementFilter` ile oynayın. Aynı desen—motor → filtreler → yükleme → tanıma—tüm Aspose OCR senaryoları için geçerlidir; bu iskeleti PDF, PNG veya kamera fotoğrafları için de yeniden kullanabilirsiniz.
 
 Kodlamaktan keyif alın, OCR’unuz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

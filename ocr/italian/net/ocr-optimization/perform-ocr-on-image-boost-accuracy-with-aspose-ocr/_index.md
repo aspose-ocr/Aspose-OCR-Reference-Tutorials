@@ -23,10 +23,6 @@ title: Esegui OCR sull'immagine – Aumenta l'accuratezza con Aspose OCR
 url: /it/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine – Aumenta l'Accuratezza con Aspose OCR
 
 Hai mai dovuto **eseguire OCR su file immagine** ma hai ottenuto output incomprensibili? Non sei solo. In molti progetti reali, una scansione rumorosa e inclinata può confondere anche i migliori motori OCR, lasciandoti con testo che sembra digitato da un gatto che cammina sulla tastiera.
@@ -238,8 +234,3 @@ Abbiamo appena dimostrato come **eseguire OCR su file immagine** usando Aspose O
 Sentiti libero di sperimentare con le intensità dei filtri, provare formati immagine diversi o integrare questo codice in un servizio più ampio di elaborazione documenti. Il cielo è il limite una volta che la pipeline OCR è solida.
 
 Hai domande o un caso d'uso interessante? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

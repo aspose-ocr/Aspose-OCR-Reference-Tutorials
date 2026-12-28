@@ -31,10 +31,6 @@ title: OCR auf Bild mit Python durchführen – Komplettanleitung
 url: /de/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Python – Complete Guide
 
 Ever needed to **perform OCR on image** files but weren’t sure where to start in Python? You’re not the only one. Whether you’re digitizing receipts, pulling data from a noisy survey form, or simply turning a scanned PDF into searchable text, the ability to extract text from a scanned form is a daily pain‑point for many developers.
@@ -215,17 +211,10 @@ Give the script a spin, tweak the thresholds, and watch your documents become se
 
 ![Perform OCR on image example](example.png "Perform OCR on image")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

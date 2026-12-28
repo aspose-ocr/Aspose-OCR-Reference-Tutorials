@@ -27,10 +27,6 @@ title: 画像の傾き補正方法 – OCR前処理の完全ガイド
 url: /ja/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正方法 – OCR 前処理の完全ガイド
 
 Ever wondered **how to deskew image** files that look like they were taken from a crooked scanner?  You’re not the only one.  In many real‑world projects the first thing you have to do before you can **extract text from image** is straighten that wobble.  
@@ -216,8 +212,3 @@ show_comparison(raw_image, preprocessed)
 - [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR を使用した C# の画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

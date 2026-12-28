@@ -22,10 +22,6 @@ title: 'บทเรียน OCR ด้วย Python: ดึงข้อคว�
 url: /th/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำ Python OCR: ดึงข้อความตารางจากรูปภาพ
 
 เคยต้องการ **python ocr tutorial** ที่จริงจังแสดงวิธีดึงตารางออกจากแบบฟอร์มที่สแกนหรือไม่? คุณไม่ได้เป็นคนเดียว ส่วนใหญ่ของบทแนะนำจะหยุดที่การดึงข้อความทั่วไป ทำให้คุณต้องเดาว่าจะแยกกริดข้อมูลที่ต้องการอย่างไร  
@@ -228,8 +224,3 @@ Aspose OCR สามารถคืนค่า `region_result.words` ซึ่�
 แต่ละส่วนขยายเหล่านี้สร้างบนแนวคิดหลักที่ครอบคลุมใน **python ocr tutorial** นี้ ทำให้คุณพร้อมที่จะขยายขนาดได้
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่าง—ฉันยินดีช่วยคุณปรับการดึงข้อมูล*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

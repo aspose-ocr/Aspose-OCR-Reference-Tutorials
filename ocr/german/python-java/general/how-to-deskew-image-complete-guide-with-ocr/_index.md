@@ -24,10 +24,6 @@ title: Wie man ein Bild entzerrt – Vollständiger Leitfaden mit OCR
 url: /de/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entneigt – Vollständiger Leitfaden mit OCR
 
 Haben Sie sich jemals gefragt, **wie man ein Bild entneigt**, das von einem günstigen Scanner stammt? Sie sind nicht allein. Eine schiefe Seite wirkt unprofessionell und, was noch wichtiger ist, die Neigung kann jede OCR‑Engine, die versucht, **Text aus Bild zu erkennen**, durcheinanderbringen.  
@@ -202,8 +198,3 @@ Fühlen Sie sich frei, mit verschiedenen Schwellenwerten, Entrausch‑Radien zu 
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – ich helfe Ihnen gern, die Pipeline zu optimieren.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

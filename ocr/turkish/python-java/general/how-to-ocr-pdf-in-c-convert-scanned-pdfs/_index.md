@@ -25,10 +25,6 @@ title: C#'ta PDF'ye OCR Nasıl Uygulanır – Taralı PDF'leri Dönüştür
 url: /tr/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF OCR Nasıl Yapılır – Taralı PDF'leri Dönüştürme
 
 Hiç **how to OCR PDF** yapmanız gerektiğinde, işbirliği etmeyi reddeden bir taralı dosyayla mı takıldınız? Tek başınız değilsiniz. Gerçek dünyadaki birçok projede—örneğin fatura dijitalleştirme veya tarihi raporları arşivleme—bir PDF içinde bir sürü görüntü bulursunuz ve bunları aranabilir hâle getirmenin tek yolu OCR çalıştırmaktır.  
@@ -204,8 +200,3 @@ Sonraki adımlar? Bu iş akışını bir belge yönetim sistemiyle zincirlemeyi 
 Kodlamaktan keyif alın ve PDF'leriniz her zaman aranabilir olsun! 
 
 ![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية إنشاء محرك OCR في C# – دليل الإعداد د
 url: /ar/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء محرك OCR في C# – دليل الإعداد غير المتصل
 
 هل تساءلت يومًا **كيفية إنشاء OCR** لا يتصل بالإنترنت أبداً؟ ربما تبني تطبيق سطح مكتب آمن، أو ببساطة لا تحب المكالمات الشبكية غير المستقرة. في كلتا الحالتين، ستحتاج إلى محرك OCR يعيش بالكامل على جهاز العميل.  
@@ -229,8 +225,3 @@ namespace OfflineOcrDemo
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال نموذج اللغة الإنجليزية بلغة أخرى، أو جرب خطوات تمهيدية مختلفة للصور (تحويل إلى تدرج الرمادي، تصحيح الميل) لتحسين الدقة. النمط نفسه ينطبق—فقط وجه المحرك إلى مجلد موارد مختلف.
 
 إذا واجهت أي صعوبات، راجع جدول الحالات الحدية أعلاه أو اترك تعليقًا؛ برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

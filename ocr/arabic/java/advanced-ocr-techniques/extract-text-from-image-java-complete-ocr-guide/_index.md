@@ -45,10 +45,6 @@ title: استخراج النص من صورة Java – دليل OCR كامل
 url: /ar/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة Java – دليل OCR كامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك—العديد من المطورين يواجهون ذلك عندما يحاولون قراءة المالايالام أو الهندية أو أي نص غير لاتيني من صورة. الخبر السار؟ مع Aspose OCR يمكنك القيام بذلك في بضع أسطر، وسيوضح لك هذا الدليل بالضبط كيف.
@@ -249,10 +245,3 @@ System.out.println(ocrResult.getText());
 - [مثال Aspose Ocr Java استخراج النص من الصورة باستخدام GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [اكتشاف لغة الصورة باستخدام Aspose Ocr Java دليل](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [استخراج النص من نموذج باستخدام Aspose Ocr Java دليل كامل](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

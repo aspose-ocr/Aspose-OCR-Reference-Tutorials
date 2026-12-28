@@ -24,10 +24,6 @@ title: Aspose OCR उदाहरण – C# में इमेज टेक्�
 url: /hi/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Convert Image Text to JSON in C#
 
 क्या आपको कभी **aspose ocr example** की जरूरत पड़ी है जो न सिर्फ़ इमेज पढ़ता है बल्कि डाउनस्ट्रीम प्रोसेसिंग के लिए साफ़‑सुथरा JSON भी निकालता है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस ऑटोमेशन, रसीद स्कैनिंग, या साधारण दस्तावेज़ आर्काइविंग—में डेवलपर्स एक ही समस्या का सामना करते हैं: “OCR परिणाम को ऐसे फ़ॉर्मेट में कैसे लाऊँ जो मेरे API को पसंद आए?”  
@@ -229,8 +225,3 @@ string plainJson = JsonSerializer.Serialize(
 अगर आप अगला कदम देख रहे हैं, तो इस ट्यूटोरियल को **C# OCR tutorial** के साथ जोड़ें जो JSON को Azure Cognitive Search में अपलोड करता है, या इनवॉइस से टेबल एक्सट्रैक्ट करने की कोशिश करें। JSON हाथ में होने पर संभावनाएँ अनंत हैं।
 
 कोई ट्विस्ट शेयर करना चाहते हैं? कमेंट करें, रेपो फ़ोर्क करें, या GitHub पर मुझे पिंग करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

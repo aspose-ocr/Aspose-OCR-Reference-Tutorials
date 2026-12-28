@@ -23,10 +23,6 @@ title: αναγνώριση κειμένου από εικόνα σε C# – Π�
 url: /el/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου από εικόνα – Πλήρες Tutorial C# OCR
 
 Έχετε χρειαστεί ποτέ να αναγνωρίσετε κείμενο από εικόνα αλλά δεν ήξερατε ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—διαχειριστές εξόδων, σαρωτές αποδείξεων ή αρχειοθέτες εγγράφων—η αξιόπιστη εξαγωγή κειμένου είναι το πρώτο εμπόδιο.
@@ -291,8 +287,3 @@ namespace ReceiptOcrDemo
 Έχετε περισσότερες ερωτήσεις για OCR, Aspose ή διαχείριση JSON; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική δουλειά!
 
 ![Παράδειγμα εικόνας απόδειξης για αναγνώριση κειμένου από εικόνα](receipt.jpg "Παράδειγμα εικόνας απόδειξης")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

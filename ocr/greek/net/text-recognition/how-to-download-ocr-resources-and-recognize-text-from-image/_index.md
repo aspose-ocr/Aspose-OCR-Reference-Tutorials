@@ -26,10 +26,6 @@ title: Πώς να κατεβάσετε πόρους OCR και να αναγν�
 url: /el/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κατεβάσετε πόρους OCR και να αναγνωρίσετε κείμενο από εικόνα σε C#
 
 ## Τι θα χρειαστείτε
@@ -191,8 +187,3 @@ class OfflineOcrDemo
 Στο επόμενο βήμα, μπορείτε να εξερευνήσετε **εξαγωγή κειμένου Χίντι από εικόνα** σε PDF, ή να ενσωματώσετε το αποτέλεσμα OCR με ένα API μετάφρασης. Σε κάθε περίπτωση, οι πόροι εκτός σύνδεσης που μόλις κατεβάσατε θα κρατήσουν την εφαρμογή σας γρήγορη και αξιόπιστη, ακόμη και όταν το διαδίκτυο δεν είναι διαθέσιμο.
 
 Έχετε ερωτήσεις ή αντιμετωπίσατε πρόβλημα; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

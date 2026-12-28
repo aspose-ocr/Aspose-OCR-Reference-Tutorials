@@ -43,10 +43,6 @@ title: 提升 Java OCR 準確度 – 完整指南
 url: /zh-hant/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 OCR 準確度（Java） – 完整指南
 
 有沒有想過在處理舊書掃描或模糊收據時，如何**提升 OCR 準確度**？你並不孤單。在許多實務專案中，OCR 引擎的原始輸出往往是一團亂碼，通常是因為在**執行 OCR 影像**前，圖像的前置處理不夠完善。
@@ -255,8 +251,3 @@ A: 先將每一頁轉成影像（例如使用 Apache PDFBox），然後在迴圈
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

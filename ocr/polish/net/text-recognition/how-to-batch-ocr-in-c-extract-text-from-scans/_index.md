@@ -24,10 +24,6 @@ title: Jak wykonać wsadowe OCR w C# – wyodrębnić tekst ze skanów
 url: /pl/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać wsadowe OCR w C# – Wyodrębnić tekst ze skanów
 
 Zastanawiałeś się kiedyś **jak wykonać wsadowe OCR**, gdy masz folder pełen zeskanowanych PDF‑ów lub JPEG‑ów? Nie jesteś jedyną osobą, która patrzy na góry obrazów i myśli: „Musi istnieć szybszy sposób na wyciągnięcie tekstu”. W tym samouczku przeprowadzimy praktyczne rozwiązanie, które nie tylko pozwala **wyodrębnić tekst ze skanów**, ale także przyspiesza działanie dzięki przyspieszeniu GPU i równoległości.
@@ -240,8 +236,3 @@ Co dalej? Wypróbuj te pomysły:
 - **Opakuj aplikację konsolową w usługę Windows** w celu ciągłego monitorowania folderu docelowego.
 
 Śmiało eksperymentuj, dostosowuj poziom równoległości lub zmieniaj model językowy. Jeśli napotkasz problemy, zostaw komentarz poniżej — powodzenia w OCR‑owaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: التعرف على النص الهندي في C# – دليل Aspose OCR
 url: /ar/net/text-recognition/recognize-hindi-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص الهندي في C# – دليل Aspose OCR الكامل
 
 هل احتجت يوماً إلى **التعرف على النص الهندي** من إيصال ممسوح ضوئياً لكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل معه؟ لست وحدك. في هذا الدرس سنظهر لك كيفية استخراج النص من ملفات الصور، تنزيل حزم اللغات المطلوبة، وحتى **قراءة النص الأردي** بعينة شفرة واحدة مرتبة.
@@ -193,8 +189,3 @@ Detected language: Hindi
 غطّينا كل ما تحتاجه لـ **التعرف على النص الهندي** باستخدام Aspose OCR، من تثبيت الحزمة و **تنزيل حزم اللغات** إلى تحميل صورة و **استخراج النص العادي**. المثال الكامل يعمل فورًا، والشروحات توضح *لماذا* كل خطوة مهمة، لا فقط *كيف* تُكتب.
 
 جرّبه مع مستنداتك، عدّل قائمة اللغات، وشاهد المحرك يخرج أحرف Unicode مباشرة من بيانات البكسل. إذا واجهت أي صعوبات، راجع جدول “الأخطاء الشائعة” أو اترك تعليقًا أدناه – برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hogyan hajtsunk végre kötegelt OCR-t C#-ban – Teljes útmutató a tö
 url: /hu/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR‑t – Teljes körű C# bemutató
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR‑t** egy egész mappában lévő képen anélkül, hogy minden fájlhoz külön rutint írnál? Nem vagy egyedül. Sok valós projektben – gondolj csak a számlafeldolgozásra, a beolvasott könyvek archiválására vagy a nyugták tömeges digitalizálására – a fejlesztőknek gyors, megbízható módra van szükségük, hogy szöveget nyerjenek ki tucatnyi vagy akár több ezer képből.
@@ -310,8 +306,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Összegzés
 
 Most már rendelkezel egy **teljes, éles környezetben is használható megoldással a kötegelt OCR‑ra** C#‑ban. A bemutató lefedte az Aspose.OCR telepítését, a motor inicializálását, egy egész mappa feldolgozását, valamint egy CSV‑összefoglaló exportálását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

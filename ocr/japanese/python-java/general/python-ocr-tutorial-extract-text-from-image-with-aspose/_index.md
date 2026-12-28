@@ -20,10 +20,6 @@ title: Python OCRチュートリアル – Asposeで画像からテキストを�
 url: /ja/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR チュートリアル – Aspose を使用した画像からテキストを抽出
 
 ぼんやりしたレシートやスキャンしたフォームから、カスタム正規表現を書いて何時間も費やすことなくテキストを抽出する方法を考えたことはありませんか？ あなたは一人ではありません。この **python ocr tutorial** では、OCR 用の画像を読み込む方法、Python で OCR を実行する方法、そして最終的に Aspose OCR ライブラリを使用してレシートファイルからテキストを認識する手順を解説します。  
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 マルチページ PDF やラテン文字以外のスクリプトの取り扱いについて質問がありますか？コメントを残してください—喜んでお手伝いします！
 
 **Ready to level up your document automation?** コードを取得し、さまざまな画像で実験して、OCR エンジンに重い作業を任せましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Gunakan Semua Inti CPU di Java – Atur Ukuran Thread Pool Secara Efisien
 url: /id/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Semua Inti CPU di Java – Panduan Lengkap Konfigurasi Thread Pool
 
 Pernah bertanya-tanya bagaimana cara **menggunakan semua inti CPU** dalam aplikasi Java tanpa membuat solusi yang berlebihan? Anda tidak sendirian. Ketika Anda memulai pekerja latar belakang atau pipeline pemrosesan data, jumlah thread default sering meninggalkan banyak tenaga mentah yang tidak terpakai.  
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

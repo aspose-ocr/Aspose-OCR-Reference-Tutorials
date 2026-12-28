@@ -33,10 +33,6 @@ title: ดาวน์โหลดทรัพยากรทั้งหมด�
 url: /th/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดาวน์โหลดทรัพยากรทั้งหมดใน C# – คู่มือการโหลดล่วงหน้า assets
 
 หากคุณต้อง **ดาวน์โหลดทรัพยากรทั้งหมด** ก่อนที่แอปพลิเคชันของคุณจะเริ่มทำงาน คู่มือนี้จะแสดงวิธีแก้ปัญหาแบบครบถ้วน การโหลดล่วงหน้า assets จะช่วยลดความล่าช้าในครั้งแรกและรับประกันว่าโมเดลที่จำเป็น เช่น OCR engine จะพร้อมใช้งานเมื่อผู้ใช้ทำการร้องขอ
@@ -229,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

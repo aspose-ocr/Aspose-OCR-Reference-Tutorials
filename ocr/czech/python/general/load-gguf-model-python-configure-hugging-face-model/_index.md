@@ -56,10 +56,6 @@ title: Načíst model GGUF v Pythonu – Konfigurovat model Hugging Face
 url: /cs/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst GGUF model v Pythonu – Konfigurace modelu Hugging Face
 
 Už jste se někdy ptali, jak **load GGUF model python** bez boje s nejasnými CLI nástroji? Nejste v tom sami. V mnoha projektech je největší překážkou získat kvantizovaný GGUF soubor, který běží efektivně na lokálním počítači, zejména když potřebujete větší kontextové okno pro dlouhé výzvy.  
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak extrahovat text z obrázku ze streamu pomocí Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

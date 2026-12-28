@@ -17,10 +17,6 @@ title: 從圖像提取文字 Python – 非同步 OCR 指南
 url: /zh-hant/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字（Python） – 非同步 OCR 指南
 
 是否曾在 **extract text from image Python** 腳本中卡住 OCR 部分？你並不孤單。許多開發者在面對掃描文件、想將其轉換為可搜尋文字時，常會感到無從下手。
@@ -185,8 +181,3 @@ if __name__ == "__main__":
 - 結合 FastAPI 等 Web 框架，打造 RESTful OCR 服務。
 
 祝開發順利，享受將掃描圖像轉換為可搜尋、可編輯文字的樂趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

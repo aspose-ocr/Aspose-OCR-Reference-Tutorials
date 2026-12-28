@@ -30,10 +30,6 @@ title: OCR-tekenset – Ophalen en gebruiken van OCR‑engine in Python
 url: /nl/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑tekenreeks – Ophalen en gebruiken van OCR‑engine in Python
 
 Wil je de **ocr character set** weten die je bibliotheek ondersteunt? In deze tutorial laten we je zien hoe je de **use OCR engine** kunt gebruiken om ondersteunde tekens voor verschillende scripts op te vragen, en waarom dat belangrijk is voor projecten in de echte wereld.
@@ -215,8 +211,6 @@ Dit patroon voorkomt dat vuildata in downstream‑pijplijnen terechtkomt, een ve
 
 Alles samengevoegd, hier is een enkel script dat je kunt kopiëren‑plakken en uitvoeren:
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -224,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose OCR Tutorial – Optische tekenherkenning](/ocr/english/)
 - [OCR‑nabewerking – Haal tekenkeuzes op](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Hoe drempelwaarde in te stellen bij OCR‑beeldherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

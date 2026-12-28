@@ -31,10 +31,6 @@ title: Tải ảnh cho OCR trong Python – Hướng dẫn toàn diện
 url: /vi/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Ảnh cho OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tải ảnh cho OCR** trong Python nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên xử lý trích xuất văn bản từ hình ảnh. Trong tutorial này, chúng ta sẽ đi qua một ví dụ đầy đủ, có thể chạy được, cho thấy **cách sử dụng thư viện OCR**, từ việc cài đặt gói đến việc lấy ra mọi ký tự và thậm chí đo hiệu năng.
@@ -263,14 +259,8 @@ Có câu hỏi về loại ảnh cụ thể, hoặc muốn biết cách xử lý
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Cách trích xuất văn bản từ tệp tiff bằng GPU trong OCR Java
 url: /vi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ tệp tiff bằng GPU trong OCR Java
 
 Nếu bạn cần **trích xuất văn bản từ tệp tiff** nhanh chóng, bật tăng tốc GPU trong Aspose OCR for Java là cách nhanh nhất. Trong 100 từ đầu tiên chúng tôi sẽ giải thích tại sao GPU quan trọng, sau đó hướng dẫn bạn tải một TIFF, bật GPU, tùy chọn chọn thiết bị cụ thể, chạy OCR và cuối cùng đọc văn bản đã trích xuất. Khi kết thúc, bạn sẽ có thể chuyển đổi TIFF sang văn bản chỉ trong vài dòng mã.
@@ -229,11 +225,3 @@ Nếu bạn gặp bất kỳ vấn đề nào, hãy để lại bình luận bê
 - [Cách bật GPU cho OCR Java Bước từng Bước](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [Nhận dạng Văn bản từ Hình ảnh với Aspose OCR Hướng dẫn Java đầy đủ](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Tiền xử lý Hình ảnh OCR trong Java để Tăng Độ chính xác và Trích xuất Văn bản](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

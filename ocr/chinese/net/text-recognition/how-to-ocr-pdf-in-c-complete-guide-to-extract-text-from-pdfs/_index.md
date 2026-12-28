@@ -22,10 +22,6 @@ title: 如何在 C# 中对 PDF 进行 OCR – 提取 PDF 文本的完整指南
 url: /zh/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR PDF – 完整的 PDF 文本提取指南
 
 有没有想过 **如何在 C# 中 OCR PDF**，当你面对一份无法复制粘贴的扫描合同时？你并不是唯一遇到这种情况的人；许多开发者在尝试将基于图像的 PDF 转换为可搜索文本时都会卡在这一步。在本指南中，我们将完整演示整个过程——没有模糊的引用，只有可以直接放入 .NET 项目中的具体代码。无论你想 **extract text from pdf**、**convert pdf to text**，还是仅仅 **recognize pdf pages**，我们都为你准备好了方案。
@@ -209,8 +205,3 @@ A: 根据我的经验，在清晰的扫描件上，指定正确语言后 Aspose 
 ### TL;DR
 
 现在你已经拥有一个完整、可直接运行的 **how to OCR PDF in C#** 示例，使用 Aspose OCR 对每页进行识别、提取文本并写入整洁的 `.txt` 文件——非常适合归档、建立索引或喂入搜索引擎。随意调整语言设置、处理密码或扩展为批量操作即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

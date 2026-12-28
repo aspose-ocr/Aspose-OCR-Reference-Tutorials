@@ -71,10 +71,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR & AI
 url: /vi/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh bằng Aspose OCR & AI
 
 Bạn đã bao giờ cần nhận dạng văn bản từ hình ảnh nhưng không chắc thư viện nào sẽ cho bạn cả tốc độ và độ chính xác? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, đầu‑tới‑đầu cho thấy **cách tải hình ảnh cho OCR**, **thực hiện OCR trên hình ảnh**, và sau đó tinh chỉnh kết quả bằng bộ xử lý hậu‑xử lý AI của Aspose. Khi kết thúc, bạn sẽ có một script sẵn sàng chạy để chuyển đổi PNG thành văn bản sạch, có thể tìm kiếm.
@@ -276,8 +272,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

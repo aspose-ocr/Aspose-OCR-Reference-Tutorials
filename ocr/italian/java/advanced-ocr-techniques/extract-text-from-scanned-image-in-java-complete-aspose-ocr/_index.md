@@ -62,10 +62,6 @@ title: Estrai il testo da un'immagine scannerizzata in Java – Guida completa A
 url: /it/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da immagine scansionata – Guida completa Aspose OCR
 
 Hai mai avuto bisogno di **estrarre testo da un'immagine scansionata** ma ti sei sentito bloccato sul “come?”? Non sei l'unico. Che tu stia digitalizzando vecchi archivi, estraendo dati da fatture, o creando una libreria PDF ricercabile, ottenere testo affidabile da una scansione TIFF può essere un punto dolente.  
@@ -266,8 +262,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come riconoscere tiff con Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Estrai testo da immagini – Nozioni di base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Estrai testo da immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

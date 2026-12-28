@@ -60,10 +60,6 @@ title: Aocrで手書き文字を認識する – 完全Pythonガイド
 url: /ja/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 手書き文字をAocrで認識する – 完全なPythonガイド
 
 写真の中の**手書き文字を認識**する方法で、髪の毛を抜くほど悩んだことはありませんか？ あなただけではありません。会議のメモをデジタル化したり、フォームを処理したり、単にAIで遊んだりする場合でも、落書きからクリーンで検索可能なテキストを取得できると、まるで魔法のように感じられます。  
@@ -268,8 +264,3 @@ Aocr を使って**手書き文字を認識**する方法を、パッケージ�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

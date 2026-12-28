@@ -24,10 +24,6 @@ title: إنشاء ملف PDF قابل للبحث من الصور الممسوح�
 url: /ar/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من صور ممسوحة ضوئياً باستخدام Aspose OCR
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من فاتورة ورقية فقط ولكنك لم تعرف من أين تبدأ؟ باستخدام Aspose OCR يمكنك **إنشاء PDF قابل للبحث** ببضع أسطر من C#—بدون خدمات خارجية، بدون نسخ‑لصق يدوي.  
@@ -203,8 +199,3 @@ Console.WriteLine("OCR completed. Extracted text length: " + extracted.Length);
 ## الخلاصة
 
 أنت الآن تعرف كيف **create searchable PDF**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

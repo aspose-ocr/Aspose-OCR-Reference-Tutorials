@@ -24,10 +24,6 @@ title: Como Desinclinar Imagem – Guia Completo com OCR
 url: /pt/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Deskew Image – Guia Completo com OCR
 
 Já se perguntou **how to deskew image** que saiu de um scanner barato? Você não está sozinho. Uma página torta parece pouco profissional e, mais importante, a inclinação pode atrapalhar qualquer motor OCR que tenta **recognize text from image**.  
@@ -202,8 +198,3 @@ Sinta‑se à vontade para experimentar diferentes limiares, raios de denoise, o
 ---
 
 *Feliz codificação! Se encontrar problemas, deixe um comentário abaixo—ficarei feliz em ajudar a ajustar o pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

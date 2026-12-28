@@ -75,10 +75,6 @@ title: Utwórz przeszukiwalny PDF – przewodnik Java do konwertowania zeskanowa
 url: /pl/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF – przewodnik Java do konwertowania zeskanowanych PDF‑ów
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z sterty zeskanowanych dokumentów? To powszechny problem — twoje PDF‑y wyglądają dobrze, ale nie możesz użyć *Ctrl + F*, aby coś znaleźć. Dobre wieści? Kilka linii Java i Aspose OCR pozwala zamienić te PDF‑y zawierające tylko obrazy w w pełni przeszukiwalne pliki, **konwertować zeskanowany PDF** na tekst i nawet zmniejszyć wynik poprzez **kompresję obrazów PDF**.  
@@ -286,11 +282,3 @@ Obniżenie DPI zmniejszy rozmiar pliku mniej więcej o połowę, ale przetestuj 
 - [Wyodrębnij i rozpoznaj tekst PDF przy użyciu Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [Kompresuj obrazy PDF w Javie pełny przewodnik Batch OCR do PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Utwórz silnik OCR w Javie rozpoznaj tekst z dużych obrazów](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

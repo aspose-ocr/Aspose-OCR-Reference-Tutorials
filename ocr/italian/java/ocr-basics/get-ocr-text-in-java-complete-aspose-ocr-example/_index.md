@@ -62,10 +62,6 @@ title: Come utilizzare OCR in Java – esempio completo di Aspose OCR
 url: /it/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare OCR in Java – esempio completo di Aspose OCR
 
 Se hai bisogno di **ottenere testo OCR** da un documento scansionato e ti chiedi **come utilizzare OCR** in un progetto Java, sei nel posto giusto. Che tu stia automatizzando l'elaborazione delle fatture, estraendo dati da ricevute multilingue o convertendo moduli scritti a mano in testo ricercabile, il primo passo è trasformare un'immagine in caratteri modificabili. Questo tutorial illustra un **esempio java OCR** costruito con Aspose OCR per Java, mostrando come **caricare immagine OCR**, configurare le impostazioni della lingua e **estrarre testo da immagine scansionata** con poche righe di codice.
@@ -269,11 +265,3 @@ Abbiamo mostrato **come utilizzare OCR** in Java con Aspose OCR, coprendo la con
 - [Convert Image To Text Java Complete Aspose Ocr Example](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [Load Image For Ocr With Aspose Ocr Java Complete Guide](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

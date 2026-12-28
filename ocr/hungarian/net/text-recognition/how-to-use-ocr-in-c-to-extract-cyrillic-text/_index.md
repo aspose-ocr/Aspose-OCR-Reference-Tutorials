@@ -37,10 +37,6 @@ title: Hogyan használjuk az OCR-t C#-ban a cirill szöveg kinyeréséhez
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#-ban cirill szöveg kinyeréséhez
 
 Ha **hogyan használjunk OCR-t** C#-ban cirill szöveg kinyeréséhez beolvasott dokumentumokból, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Emellett megtanulja, hogyan **előfeldolgozzuk a képet OCR-hez**, és hogyan **alakítsuk a képet PDF‑be** vagy **alakítsuk a képet HTML‑be**, miután a szöveget felismerték.
@@ -177,8 +173,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan használjuk az AspOCR-t: Kép előfeldolgozási OCR szűrők .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hogyan nyerjünk ki OCR szöveget C#‑ban – Teljes lépésről‑lépésre útmutató](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

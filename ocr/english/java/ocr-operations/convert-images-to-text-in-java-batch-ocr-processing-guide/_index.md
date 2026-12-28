@@ -58,10 +58,6 @@ title: How to extract text from png in Java – batch OCR guide
 url: /java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract text from png in Java – batch OCR guide
 
 If you’ve ever needed to **extract text from png** files but weren’t sure how to scale the operation beyond a handful of pictures, you’re in the right place. Many developers start with a single‑image OCR call and quickly hit performance walls when the folder grows to dozens or hundreds of files. With Aspose OCR for Java you can spin up a robust batch OCR pipeline that walks a directory, filters only the image types you care about, runs recognition in parallel, and returns the results in the same order as the source files. By the end of this guide you’ll have a ready‑to‑drop Java snippet that handles **batch OCR processing** reliably and efficiently.
@@ -282,11 +278,6 @@ A: Yes. When constructing `ParallelRecognizer`, pass the desired maximum thread 
 **Tested with:** Aspose OCR for Java 24.10  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -443,11 +434,3 @@ public class BatchParallelExample {
 - [Convert Images To Text In Java Batch Ocr Processing Guide](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Read Text From Image In Java Complete Aspose Ocr Guide](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Kép szövegének kinyerése az Aspose OCR segítségével – C# gyorsin
 url: /hu/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből az Aspose OCR-rel – C# gyorsindító
 
 Valaha is szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek a jpg fájlok szövegének olvasásával, különösen, ha a tartalom nem latin írásrendszerben van. A jó hír? Az Aspose OCR-rel néhány C# sorban futtathatsz OCR-t képfájlokon, és a könyvtár gondoskodik a nyelvi csomagok igény szerinti letöltéséről.
@@ -250,8 +246,3 @@ Készen állsz a következő lépésre? Próbáld ki:
 * Az OCR folyamat integrálása egy ASP.NET Core API‑ba, hogy más szolgáltatások kérésre szövegkivonást kérhessenek.
 
 Boldog kódolást, és legyenek a képeid mindig elég élesek a tökéletes OCR‑hez!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

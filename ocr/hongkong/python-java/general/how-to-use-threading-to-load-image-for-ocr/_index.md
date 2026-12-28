@@ -21,10 +21,6 @@ title: 如何使用執行緒載入圖像以進行光學字符辨識
 url: /zh-hant/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用執行緒載入影像以進行 OCR
 
 有沒有想過 **如何使用執行緒** 來載入影像以進行 OCR，而不會凍結你的應用程式？這種情況無論你是在開發桌面掃描器、網路服務，或是處理大量圖片的簡單腳本，都會出現。好消息是？只要幾行 Python 程式碼加上正確的執行緒模式，就能在 OCR 引擎運作時保持 UI 的流暢。
@@ -202,8 +198,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

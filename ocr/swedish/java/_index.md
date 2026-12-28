@@ -52,10 +52,6 @@ url: /sv/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java-handledning – Omfattande guider & exempel
 
 ## Introduktion
@@ -151,10 +147,3 @@ A: Förbehandla bilden (binarisering, brusreducering), beräkna och korrigera sn
 - [Känn igen text i bild med Aspose Ocr fullständig Java OCR‑handledning](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

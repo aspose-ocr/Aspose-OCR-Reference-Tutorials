@@ -32,10 +32,6 @@ title: Εξαγωγή κειμένου από εικόνες με Python – Ο�
 url: /el/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνες σε Python – Οδηγός Πλήρους Batch OCR
 
 Κάποτε χρειάστηκε να **εξάγετε κείμενο από εικόνες** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος—οι προγραμματιστές αντιμετωπίζουν συνεχώς την πρόκληση του να μετατρέπουν σαρωμένα PDF, φωτογραφημένα αποδείξεις ή στιγμιότυπα οθόνης σε αναζητήσιμο κείμενο. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που δείχνει πώς να **μετατρέψετε σαρωμένες εικόνες σε κείμενο**, να αναγνωρίζετε κείμενο από φωτογραφίες, και ακόμη να **καταγράψετε αρχεία εικόνας python‑style**. Στο τέλος θα έχετε ένα επαναχρησιμοποιήσιμο script που επεξεργάζεται ολόκληρο φάκελο με μια κλήση.
@@ -284,8 +280,3 @@ Price: $4.50
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

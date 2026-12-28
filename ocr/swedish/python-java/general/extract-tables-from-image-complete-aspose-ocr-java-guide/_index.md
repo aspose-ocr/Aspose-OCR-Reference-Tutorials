@@ -24,10 +24,6 @@ title: Extrahera tabeller från bild – komplett Aspose OCR Java‑guide
 url: /sv/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera tabeller från bild – Complete Aspose OCR Java Guide
 
 Har du någonsin behövt **extract tables from image**‑filer men stött på hinder? Kanske har du ett skannat kvitto eller en fotograferad faktura och den tabulära datan är gömd i en PNG. I den här handledningen får du se exakt hur du *load image for OCR*, omvandlar bilden till strukturerade rader och **convert image table text** till något du kan arbeta med i Java.  
@@ -245,8 +241,3 @@ Har du frågor om hantering av lågupplösta kvitton eller hur du skalar detta t
 ![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

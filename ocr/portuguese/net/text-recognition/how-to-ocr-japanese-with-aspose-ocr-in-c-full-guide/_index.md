@@ -24,10 +24,6 @@ title: Como fazer OCR de japonês com Aspose OCR em C# – Guia Completo
 url: /pt/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como fazer OCR de japonês com Aspose OCR em C# – Tutorial Completo
 
 Já se perguntou **como fazer OCR de japonês** quando um sinal, recibo ou captura de tela chega à sua mesa? Você não está sozinho; muitos desenvolvedores encontram esse obstáculo ao criar aplicativos multilíngues. Neste guia, mostraremos exatamente **como fazer OCR de japonês**, extrair texto japonês de uma imagem e transformar essa imagem em strings pesquisáveis — tudo com algumas linhas de C#.
@@ -164,8 +160,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 Agora você tem uma resposta completa e pronta para produção sobre **como fazer OCR de japonês** usando Aspose OCR em C#. Seguindo as cinco etapas — criar o motor, habilitar o japonês, carregar a imagem, executar o OCR e exibir o texto — você pode **extrair texto japonês**, **converter imagem em texto** e **ler caracteres japoneses** com apenas algumas linhas de código. Sinta‑se à vontade para experimentar o processamento em lote, truques de pré‑processamento ou suporte multilíngue para adaptar a solução ao seu projeto específico.
 
 Feliz codificação, e que seu próximo aplicativo reconheça perfeitamente cada sinal em japonês que você lhe apresentar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

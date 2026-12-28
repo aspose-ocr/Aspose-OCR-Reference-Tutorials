@@ -22,10 +22,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Adım Adım Rehber
 url: /tr/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüden Metin Çıkarma – Tam Programlama Rehberi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Yalnız değilsiniz—geliştiriciler sürekli “JPG dosyasını buluta veri göndermeden metne nasıl dönüştürürüm?” sorusunu soruyor. İyi haber, Aspose OCR, .NET uygulamanız içinde tamamen çevrim dışı çalışan bir çözüm sunuyor.
@@ -226,8 +222,3 @@ class Program
         try
         {
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

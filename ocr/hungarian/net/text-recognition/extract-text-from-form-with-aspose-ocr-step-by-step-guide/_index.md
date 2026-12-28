@@ -25,10 +25,6 @@ title: Szöveg kinyerése űrlapról az Aspose OCR segítségével – Lépésr�
 url: /hu/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése űrlapról az Aspose OCR segítségével – Lépésről‑lépésre útmutató
 
 Volt már szükséged **szöveg kinyerésére űrlapról**, de az egész oldal zajos káosz volt? Nem vagy egyedül – a fejlesztők állandóan PDF‑ekkel, beolvasott számlákkal vagy kézzel írt kérdőívekkel küzdenek, ahol csak egyetlen mező számít. A jó hír? Az Aspose OCR‑nek megmondhatod, hogy csak a számodra fontos részt nézze, a többit figyelmen kívül hagyva.  
@@ -248,8 +244,3 @@ Ha háttérszolgáltatásként szeretnéd futtatni, csomagold a logikát egy `as
 ## Összegzés
 
 Most már egy stabil, termelésre kész módszered van az **űrlapról szöveg kinyerésére** Aspose OCR használatával. Egy konkrét téglalapra összpontosítva
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

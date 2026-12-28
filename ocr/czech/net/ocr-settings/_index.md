@@ -15,10 +15,6 @@ url: /cs/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Extrahování textu z obrázků – nastavení OCR s Aspose.OCR  
 
 ## Úvod  
@@ -143,9 +139,3 @@ A: Knihovna pohodlně zvládá obrázky až do **500 MB**; u větších soubor
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/net/ocr-optimization/)
 - [Nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

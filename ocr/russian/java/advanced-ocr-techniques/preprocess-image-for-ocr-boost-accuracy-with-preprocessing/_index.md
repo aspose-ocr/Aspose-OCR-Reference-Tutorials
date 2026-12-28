@@ -38,10 +38,6 @@ title: Предобработка изображения для OCR – пов�
 url: /ru/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображения для OCR – Повышение точности с помощью предобработки
 
 Вы когда‑нибудь задумывались, почему результаты OCR выглядят как беспорядочный набор символов, хотя исходное изображение кажется нормальным? В большинстве случаев виновник скрыт внутри изображения — наклон, шум, низкий контраст — вещи, которые сбивают с толку даже самый умный распознаватель. **Preprocess image for OCR** и вы увидите резкое улучшение качества.  
@@ -230,15 +226,8 @@ public class PreprocessDemo {
 
 Сохраните как `PreprocessDemo.java`, добавьте JAR Aspose OCR в classpath (или объявите его в Maven) и запустите:
 
-
-
 ## Что изучать дальше?
 
 - [Как выполнить OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Извлечение текста из изображения Java с режимом обнаружения областей Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Как вычислить угол наклона в Java с помощью Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

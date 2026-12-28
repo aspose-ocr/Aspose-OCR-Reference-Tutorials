@@ -24,10 +24,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – دليل شامل لا
 url: /ar/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا – دليل C# شامل
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعي** لمجلد كامل من الصور دون كتابة روتين منفصل لكل ملف؟ لست وحدك. في العديد من المشاريع الواقعية—مثل معالجة الفواتير، أرشفة الكتب الممسوحة ضوئيًا، أو تحويل الإيصالات إلى نصوص على نطاق واسع—يحتاج المطورون إلى طريقة سريعة وموثوقة لاستخراج النص من العشرات أو حتى آلاف الصور.
@@ -308,8 +304,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## الخلاصة
 
 أصبح لديك الآن **حل كامل وجاهز للإنتاج حول كيفية تنفيذ OCR دفعيًا** باستخدام C#. غطى الدليل كل شيء من تثبيت Aspose.OCR، تهيئة المحرك، معالجة مجلد كامل، وتصدير ملخص CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

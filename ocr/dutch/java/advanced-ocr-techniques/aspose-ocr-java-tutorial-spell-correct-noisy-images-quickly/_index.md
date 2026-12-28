@@ -30,10 +30,6 @@ title: aspose ocr java‑tutorial – Corrigeer ruisende afbeeldingen snel
 url: /nl/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Spelling‑Correctie van Ruisende Afbeeldingen Snel
 
 Heb je je ooit afgevraagd hoe je een wazige, vlekkerige scan kunt omzetten in scherpe, leesbare tekst met Java? Je bent niet de enige. In deze **aspose ocr java tutorial** lopen we stap voor stap door het laden van je licentie, het inschakelen van spellingcorrectie en het ophalen van schone strings uit een ruisende afbeelding.  
@@ -198,17 +194,10 @@ Probeer de code, experimenteer met verschillende afbeeldingen, en laat de spelli
 
 ![Screenshot van OCR‑output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
 
-
 ## Wat Moet Je Hierna Leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

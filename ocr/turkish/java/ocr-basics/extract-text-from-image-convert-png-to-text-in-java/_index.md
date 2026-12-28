@@ -50,10 +50,6 @@ title: Görüntüden metin çıkarma – Java'da PNG'yi metne dönüştürme
 url: /tr/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resimden metin çıkarma – Java’da PNG’yi metne dönüştürme
 
 Ever needed to **extract text from image** but weren't sure which library would let you do it without jumping through hoops? You're not the only one—developers constantly ask, “How can I convert a PNG to text in Java?” The good news is that Aspose OCR makes the whole process feel like a walk in the park. In this guide we'll walk through a complete **java ocr tutorial**, show you how to **load image for OCR**, and end up with clean, searchable text.
@@ -272,11 +268,3 @@ Happy coding, and may your next project be full of clean, searchable text!
 - [Java’da Görüntüden Metin Çıkarma – OCR İçin Görüntü Yükleme](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Aspose OCR Java Örneği – Görüntüyü Hızlıca Metne Dönüştür](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Java’da Toplu Görüntü OCR – PNG Dosyalarından Metin Çıkarma Hızlı](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

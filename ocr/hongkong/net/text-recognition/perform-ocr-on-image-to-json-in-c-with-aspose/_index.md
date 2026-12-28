@@ -21,10 +21,6 @@ title: 在 C# 中使用 Aspose 將圖像 OCR 轉換為 JSON
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-to-json-in-c-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose 執行影像 OCR 並轉成 JSON
 
 是否曾需要 **對影像執行 OCR**，卻不確定如何將結果轉成結構化格式？你並不孤單——開發者常問：「如何把掃描的圖片變成可用的資料？」好消息是 Aspose.OCR 讓這件事變得非常簡單，甚至可以 **write JSON file C#**‑style，並包含信心分數。
@@ -239,8 +235,3 @@ string json = JsonConvert.SerializeObject(customObj, Formatting.Indented);
 
 **Q: 能直接把 JSON 串流傳送到 Web API 嗎？**  
 A: 可以。將 `File.WriteAllText` 換成 `HttpClient` 的 POST，將 `jsonResult
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

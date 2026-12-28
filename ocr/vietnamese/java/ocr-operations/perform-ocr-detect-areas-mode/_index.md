@@ -57,12 +57,6 @@ url: /vi/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi hình ảnh java sang văn bản bằng Aspose.OCR Detect Areas Mode
 
 ## Giới thiệu
@@ -214,10 +208,3 @@ A: Có, bạn có thể tìm hỗ trợ và tham gia cộng đồng tại [Aspos
 - [Nhận dạng Văn bản từ Hình ảnh với Hướng dẫn Aspose Ocr Java đầy đủ](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ bằng Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Chuyển đổi Hình ảnh sang Văn bản – Nhận dạng Văn bản từ Hình ảnh và Lấy các Hình chữ nhật Vùng Văn bản](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

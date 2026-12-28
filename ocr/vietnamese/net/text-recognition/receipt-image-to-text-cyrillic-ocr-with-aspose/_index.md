@@ -24,10 +24,6 @@ title: Chuyển hình ảnh biên lai thành văn bản – OCR Cyrillic với A
 url: /vi/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hình ảnh biên lai sang văn bản – OCR Cyrillic với Aspose
 
 Bạn đã bao giờ cần chuyển **hình ảnh biên lai sang văn bản** nhưng các ký tự đều là Cyrillic chưa? Bạn không phải là người duy nhất bối rối về vấn đề này. Trong nhiều ứng dụng bán lẻ hoặc kế toán, biên lai xuất hiện bằng tiếng Nga, Bulgaria hoặc Serbia, và bạn vẫn muốn có một chuỗi sạch, có thể tìm kiếm được.  
@@ -217,8 +213,3 @@ Chạy chương trình (`dotnet run` từ thư mục dự án) và bạn sẽ nh
 Bạn hiện đã có một giải pháp toàn diện, đầu‑từ‑đầu cho việc chuyển đổi **hình ảnh biên lai sang văn bản** — đặc biệt cho các ký tự Cyrillic — bằng Aspose OCR. Chúng tôi đã trình bày cách **tạo OCR engine**, **tải hình ảnh cho OCR**, **trích xuất văn bản Cyrillic**, và **nhận dạng ký tự Cyrillic** chỉ trong vài dòng C#.  
 
 Bước tiếp theo? Hãy thử xử lý một thư mục các biên lai, thử nghiệm với `ImagePreprocessor` để tăng độ chính xác, hoặc kết hợp đầu ra OCR với cơ sở dữ liệu để tự động ghi sổ. Nếu bạn cần xử lý các bảng chữ cái khác, hãy thay thế `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

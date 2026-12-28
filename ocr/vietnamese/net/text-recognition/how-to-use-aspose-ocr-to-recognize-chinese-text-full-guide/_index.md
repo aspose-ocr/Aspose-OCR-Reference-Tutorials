@@ -26,10 +26,6 @@ title: Cách sử dụng Aspose OCR để nhận dạng văn bản tiếng Trung
 url: /vi/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose OCR Để Nhận Diện Văn Bản Tiếng Trung – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Aspose** cho các tác vụ OCR mà không phải vật lộn với dịch vụ đám mây chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách đáng tin cậy để **nhận diện văn bản tiếng Trung**, trích xuất dữ liệu từ các trang đã quét, và thậm chí chuyển đổi ngôn ngữ một cách nhanh chóng. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, từ đầu đến cuối, cho thấy **cách sử dụng Aspose** để trích xuất văn bản từ hình ảnh, **tải gói ngôn ngữ Hindi**, và **chuyển đổi trang thành văn bản**—tất cả đều hoạt động offline.
@@ -203,8 +199,3 @@ Chúng ta đã tìm hiểu **cách sử dụng Aspose** để **nhận diện v�
 Bây giờ bạn đã có một nền tảng vững chắc, có thể mở rộng để xử lý hàng loạt thư mục, tích hợp với API ASP.NET, hoặc kết hợp với dịch vụ dịch thuật cho các quy trình đa ngôn ngữ. Không giới hạn—hãy thử nghiệm với các ngôn ngữ khác, tinh chỉnh các tùy chọn tiền xử lý, và xem độ chính xác OCR của bạn tăng lên.
 
 Có câu hỏi thêm hoặc muốn chia sẻ một trường hợp sử dụng thú vị? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

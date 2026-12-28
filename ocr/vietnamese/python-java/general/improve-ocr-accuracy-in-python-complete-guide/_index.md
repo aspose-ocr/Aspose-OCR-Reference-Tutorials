@@ -61,10 +61,6 @@ title: Cải thiện độ chính xác OCR trong Python – Hướng dẫn toàn
 url: /vi/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải Thiện Độ Chính Xác OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm sao **cải thiện độ chính xác OCR** khi văn bản bạn quét chứa các ký hiệu lạ, mã sản phẩm, hay tên thương hiệu chưa? Bạn không đơn độc. Trong nhiều dự án, engine mặc định chỉ đưa ra những ký tự vô nghĩa, và đó là một nguyên nhân gây giảm năng suất nghiêm trọng.
@@ -303,17 +299,10 @@ Có câu hỏi hay trường hợp đặc biệt nào? Để lại bình luận 
 
 ![improve OCR accuracy
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng hướng dẫn từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

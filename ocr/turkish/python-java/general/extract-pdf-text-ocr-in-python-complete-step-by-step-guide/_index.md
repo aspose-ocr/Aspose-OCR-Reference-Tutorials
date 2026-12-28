@@ -30,10 +30,6 @@ title: Python'da PDF Metin OCR Çıkarma – Tam Adım Adım Kılavuz
 url: /tr/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract PDF Text OCR in Python – Complete Step‑by‑Step Guide
 
 Ever needed to **extract pdf text OCR** but weren’t sure which library could handle multi‑page PDFs without a headache? You’re not alone. In many real‑world projects—think legal contracts, scanned invoices, or archived reports—getting clean, searchable text from a PDF is a must‑have skill.
@@ -216,8 +212,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

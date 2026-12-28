@@ -23,10 +23,6 @@ title: 如何在 C# 中从图像创建 ePub – 步骤指南
 url: /zh/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中从图像创建 ePub – 完整指南
 
 是否曾好奇 **如何从一组扫描页创建 ePub**？也许你手头有几张经典小说的 PNG，想把它们转换成一个整洁的 ePub，随时在任何设备上阅读。好消息是，使用 Aspose OCR，你可以 **load image for OCR**，提取文本，然后 **convert image to ePub**，只需几行 C# 代码。
@@ -225,8 +221,3 @@ Aspose.OCR 的 ePub 导出器允许通过 `EpubExportOptions` 的 `Css` 属性�
 准备好迎接下一个挑战了吗？尝试将 PDF 转换为 ePub，或实验 OCR 置信度阈值，以提升噪声扫描的识别准确率。将强大的 OCR 与灵活的 ePub 生成相结合，可能性无限。
 
 祝编码愉快，尽情阅读你新生成的 ePub 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

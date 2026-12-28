@@ -24,10 +24,6 @@ title: Πώς να διορθώσετε τα σφάλματα OCR με το Aspo
 url: /el/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε Σφάλματα OCR με το Aspose OCR AI σε Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε το OCR** χωρίς να ξοδεύετε ώρες στην επεξεργασία; Δεν είστε μόνοι. Από την εμπειρία μου, οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο εμπόδιο: η μηχανή OCR παράγει κείμενο γεμάτο τυπογραφικά λάθη, και η λογική που ακολουθεί σταματά.  
@@ -250,8 +246,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

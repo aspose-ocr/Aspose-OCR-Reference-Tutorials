@@ -24,10 +24,6 @@ title: كيفية إجراء OCR للغة العربية في C# – دليل ب
 url: /ar/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الأحرف العربية في C# – دليل برمجة كامل
 
 هل تساءلت يومًا **كيفية التعرف الضوئي على الأحرف العربية** من مستند ممسوح ضوئيًا دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك—المطورون يواجهون دائمًا صعوبات عندما تتشوه الأحرف العربية أو تختفي تمامًا. الخبر السار؟ مع Aspose OCR يمكنك تحويل صورة عربية إلى نص نظيف وقابل للبحث في بضع أسطر فقط.
@@ -210,8 +206,3 @@ class ArabicDemo
 - دمج سير العمل في واجهة API ASP.NET Core بحيث يمكن للعملاء رفع الصور واستلام النص المشفر بصيغة JSON.
 
 جرّب هذه الأفكار، وستصبح سريعًا الشخص المرجعي لتقنية OCR العربية في فريقك. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

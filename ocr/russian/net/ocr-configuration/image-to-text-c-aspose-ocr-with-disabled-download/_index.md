@@ -50,10 +50,6 @@ title: изображение в текст c# – Aspose OCR с отключё
 url: /ru/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – Полное руководство по Aspose OCR
 
 Когда пытались превратить отсканированное изображение в редактируемый текст с помощью **image to text c#**, но библиотека пыталась скачать языковые пакеты «на лету», вы сталкивались с проблемой? Вы не одиноки. Во многих производственных средах требуется работать офлайн — без неожиданных сетевых вызовов и скрытой задержки. Поэтому в этом руководстве показано, как **загрузить OCR для изображений**, отключить функцию **disable automatic download** и, наконец, **извлечь кириллический текст** с помощью Aspose OCR.  
@@ -233,8 +229,3 @@ Aspose предоставляет инструмент **Language Pack Downloade
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

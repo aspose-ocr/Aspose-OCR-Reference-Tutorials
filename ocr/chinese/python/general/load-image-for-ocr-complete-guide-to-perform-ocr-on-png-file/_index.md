@@ -41,10 +41,6 @@ title: 加载图像进行 OCR – 完整指南：在 PNG 文件上执行 OCR
 url: /zh/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载图像进行 OCR – 完整指南：在 PNG 文件上执行 OCR
 
 是否曾经需要**加载图像进行 OCR**却不确定如何进行合适的调试？你并不孤单。在许多项目中，第一道难题就是将 PNG 导入引擎，同时还能看到内部的运行情况。
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何对图像进行 OCR – 在 OCR 图像识别中执行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [从图像中提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

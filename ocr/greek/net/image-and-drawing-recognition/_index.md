@@ -9,10 +9,6 @@ url: /el/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπαση Κειμένου από Εικόνα με τη χρήση Aspose.OCR .NET
 
 ## Introduction
@@ -102,10 +98,3 @@ weight: 22
 **Τελευταία Ενημέρωση:** 2025-12-17  
 **Δοκιμή Με:** Aspose.OCR 24.11 for .NET  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

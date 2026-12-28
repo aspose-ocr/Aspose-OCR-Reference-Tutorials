@@ -53,10 +53,6 @@ title: Convertir imágenes a texto con Aspose OCR – Guía de procesamiento por
 url: /es/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir imágenes a texto con Aspose OCR – Guía completa
 
 ¿Alguna vez te has preguntado cómo **convertir imágenes a texto** sin abrir manualmente cada archivo? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan **procesar imágenes con OCR** a gran escala, especialmente cuando el requisito de salida es solo la primera línea de cada documento.  
@@ -205,8 +201,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

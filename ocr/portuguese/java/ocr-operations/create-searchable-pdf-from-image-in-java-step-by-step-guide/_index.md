@@ -24,10 +24,6 @@ title: Criar PDF pesquisável a partir de imagem em Java – Guia passo a passo
 url: /pt/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie PDF pesquisável a partir de imagem em Java – Guia passo a passo
 
 Já precisou **criar PDF pesquisável** a partir de uma foto escaneada, mas não sabia qual API escolher? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao tentar transformar um bitmap em um PDF que realmente possa ser pesquisado. A boa notícia? Com o Aspose OCR você pode fazer isso em poucas linhas, e o resultado fica exatamente como a imagem original, ainda sendo pesquisável como texto.
@@ -244,8 +240,3 @@ Se este guia foi útil, dê uma estrela no GitHub ou deixe um comentário abaixo
 ![Captura de tela do exemplo de PDF pesquisável](placeholder-image.png "exemplo de pdf pesquisável")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

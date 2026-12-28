@@ -25,10 +25,6 @@ title: c# OCR tutoriál – Extrahovat text z obrázků a exportovat jako odsaze
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extrahování textu z obrázků a export jako odsazený JSON
 
 Už jste někdy potřebovali **c# ocr tutorial**, který jde od obrázku s textem přímo k hezky naformátovanému souboru JSON? Nejste v tom sami. V mnoha projektech – například skenování faktur, parsování účtenek nebo i jednoduché získávání textu z memů – skončíte s PNG souborem a přemýšlíte, jak z něj vytáhnout slova, aniž byste museli psát vlastní rozpoznávač.  
@@ -242,8 +238,3 @@ Další kroky? Vyzkoušejte výměnu Aspose.OCR za jiný engine (např. Tesserac
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

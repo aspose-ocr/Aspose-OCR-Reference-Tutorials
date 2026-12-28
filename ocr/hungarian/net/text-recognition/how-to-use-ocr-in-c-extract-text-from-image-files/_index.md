@@ -24,10 +24,6 @@ title: Hogyan használjunk OCR-t C#-ban – Szöveg kinyerése képfájlokból
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t C#‑ban – Szöveg kinyerése képfájlokból
 
 Gondolkodtál már azon, **hogyan használjuk az OCR‑t**, hogy szöveget nyerjünk ki egy beolvasott nyugtából vagy egy lefotózott dokumentumból? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Olvashatok szöveget egy JPG‑ből anélkül, hogy felhőszolgáltatásba küldeném?”  
@@ -205,8 +201,3 @@ Készen állsz a következő lépésre? Próbáld ki egy PDF oldal képbe konver
 Ha kérdésed van a teljesítménnyel, nyelvi támogatással vagy hibakezeléssel kapcsolatban, nyugodtan írj egy kommentet alább. Boldog kódolást, és élvezd a képek egyszerű szöveggé alakítását!  
 
 ![hogyan használjuk az OCR diagramot](ocr-process.png "Diagram a OCR munkafolyamatáról a kép betöltésétől a szöveg kinyeréséig")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

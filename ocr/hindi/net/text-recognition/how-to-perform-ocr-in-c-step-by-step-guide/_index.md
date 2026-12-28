@@ -24,10 +24,6 @@ title: C# में OCR कैसे करें – चरण-दर-चरण
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपने कभी सोचा है **कैसे OCR किया जाए** उस तस्वीर पर जो आपने अभी-अभी अपने फ़ोन से ली है? शायद आपको नेविगेशन ऐप के लिए JPEG से सड़क संकेत का टेक्स्ट निकालना है, या आपके पास स्कैन किए हुए कॉन्ट्रैक्ट्स की एक बैच है और आप उन्हें सर्चेबल टेक्स्ट में बदलना चाहते हैं। संक्षेप में, आप *इमेज से टेक्स्ट निकालना* चाहते हैं बिना क्लाउड को कुछ भेजे।
@@ -248,8 +244,3 @@ using (Engine ocrEngine = new Engine { ResourceFolder = @"C:\OCRResources" })
 भाषा सेटिंग्स को ट्यून करें, फ़ोल्डर बैच‑प्रोसेस करें, या आउटपुट को वेब API में जोड़ें। OCR एक बिल्डिंग ब्लॉक है; असली शक्ति तब आती है जब आप इसे बड़े वर्कफ़्लो में बुनते हैं।
 
 हैप्पी कोडिंग, और आपकी इमेजेस हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

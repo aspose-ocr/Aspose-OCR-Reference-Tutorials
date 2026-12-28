@@ -24,10 +24,6 @@ title: rozpoznawanie odręcznego tekstu w C# przy użyciu Aspose OCR
 url: /pl/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu odręcznego w C# przy użyciu Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **rozpoznać tekst odręczny** ze zdjęcia listy zakupów, ale wynik wyglądał jak bełkot? Nie jesteś sam — notatki odręczne są notorycznie niechlujne, a większość ogólnych narzędzi OCR potyka się o pętle kursywy.  
@@ -209,8 +205,3 @@ Jeśli jesteś ciekawy, jak obsługiwać inne formaty obrazów, sprawdź dokumen
 **Podsumowanie:** Dzięki kilku linijkom C# możesz niezawodnie **rozpoznawać tekst odręczny** z JPEG‑a lub zeskanowanego dokumentu, zamieniając niechlujne bazgroły w czyste, przeszukiwalne ciągi. Spróbuj, dostosuj flagi wstępnego przetwarzania i zobacz, jak Twoje notatki stają się natychmiast przeszukiwalne.  
 
 Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

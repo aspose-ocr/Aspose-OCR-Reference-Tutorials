@@ -28,10 +28,6 @@ title: Hindi szöveg felismerése képekből – Konvertálás ePub formátumba 
 url: /hu/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hindi szöveg felismerése – Képről ePub-ba C#-ban
 
 Valaha szükséged volt **hindi szöveg felismerésére** egy beolvasott oldalon, de nem akartál órákat manuálisan gépelni? Nem vagy egyedül. Sok lokalizációs projektben a fejlesztők pontosan ezzel a helyzettel szembesülnek: egy bitmap, amely Devanagari karakterekkel teli, és kereshető szöveggé vagy hordozható e‑könyvvé kell átalakítani.  
@@ -228,8 +224,3 @@ Most már tudod, hogyan **felismerj hindi szöveget** egy képről, **kivonj sz�
 Mi a következő lépés? Próbáld meg ugyanazzal a folyammal egy többoldalas PDF‑et feldolgozni, kísérletezz különböző exportformátumokkal (PDF, DOCX), vagy integráld az OCR lépést egy web‑API‑ba, hogy a felhasználók „on‑the‑fly” tölthessenek fel képeket. A lehetőségek végtelenek, és az alapminta – betöltés → felismerés → exportálás – változatlan marad.
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment réaliser une OCR par lots en C# – Extraire rapidement du texte
 url: /fr/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire du OCR par lots en C# – Extraire du texte d'images rapidement
 
 Vous vous êtes déjà demandé **comment faire du OCR par lots** lorsque vous avez des centaines d'images dans un dossier ? Vous n'êtes pas seul—les développeurs demandent constamment comment extraire du texte d'images sans écrire une boucle pour chaque fichier. La bonne nouvelle, c’est qu’Aspose.OCR vous offre une méthode propre, prête au parallélisme, pour **convertir des images en texte** en quelques lignes de C#.
@@ -264,8 +260,3 @@ Nous venons de couvrir **comment faire du OCR par lots** en C# avec Aspose.OCR, 
 Prêt pour l’étape suivante ? Essayez de remplacer `OcrOutputFormat.PlainText` par `SearchablePdf` et voyez à quel point il est facile de générer des PDF recherchables. Ou expérimentez avec différentes valeurs de `MaxDegreeOfParallelism` pour extraire chaque milliseconde sur une machine multi‑cœur.
 
 Si vous rencontrez des problèmes, revérifiez les chemins des dossiers, assurez‑vous que les images sont lisibles, et vérifiez que l’énumération de langue correspond au texte de vos images. Bon codage, et que vos lots de OCR soient rapides et précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

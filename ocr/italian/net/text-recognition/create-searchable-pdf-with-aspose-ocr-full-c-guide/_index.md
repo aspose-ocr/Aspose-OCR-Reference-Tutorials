@@ -46,10 +46,6 @@ title: Crea PDF Ricercabile con Aspose OCR – Guida Completa C#
 url: /it/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile con Aspose OCR – Guida Completa C#
 
 Hai mai avuto bisogno di **creare PDF ricercabili** da un documento scansionato ma ti sei imbattuto in una filigrana? In questo tutorial ti mostreremo come **creare PDF ricercabili** con Aspose OCR in C# e **rimuovere la filigrana di valutazione** in un unico flusso di lavoro ordinato.  
@@ -211,8 +207,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come fare OCR di PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Converti Immagini in PDF C# – Salva Risultato OCR Multipagina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Riconoscimento OCR di Documenti PDF in Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

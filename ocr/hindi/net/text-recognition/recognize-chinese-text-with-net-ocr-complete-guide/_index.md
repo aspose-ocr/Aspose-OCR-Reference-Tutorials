@@ -29,10 +29,6 @@ title: .NET OCR के साथ चीनी टेक्स्ट को प�
 url: /hi/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET OCR के साथ चीनी टेक्स्ट पहचानें – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ से **चीनी टेक्स्ट पहचानना** पड़ा, लेकिन नेटवर्क लेटेंसी नहीं चाही? आप अकेले नहीं हैं। चाहे आप एक बहुभाषी रसीद स्कैनर बना रहे हों या विरासत‑संरक्षण टूल, स्थानीय रूप से **इमेज से टेक्स्ट निकालना** एक बड़ा बदलाव है।
@@ -232,8 +228,3 @@ Arabic OCR Output:
 - [Aspose OCR के साथ कई भाषाओं में टेक्स्ट इमेज पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET के साथ इमेज से टेक्स्ट निकालें – OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR के साथ इमेज और ड्राइंग रिकग्निशन – लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

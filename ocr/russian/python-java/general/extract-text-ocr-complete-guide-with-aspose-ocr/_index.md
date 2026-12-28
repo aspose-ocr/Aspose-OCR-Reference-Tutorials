@@ -24,10 +24,6 @@ title: Извлечение текста OCR – Полное руководс�
 url: /ru/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # извлечение текста OCR – Полное руководство с Aspose OCR
 
 Когда‑нибудь вам нужно было **extract text ocr** из нечеткого скана, но вы не понимали, почему результаты выглядели как набор бессмыслицы? Вы не одиноки — многие разработчики сталкиваются с этим, когда изображение наклонено, зашумлено или просто имеет низкий контраст. Хорошая новость в том, что несколько настроек конфигурации могут превратить неаккуратную картинку в чистый, пригодный для поиска текст. В этом руководстве мы пройдем полный пример от начала до конца, показывающий, как **improve ocr accuracy**, **load image ocr**, **preprocess image ocr**, и, наконец, выполнить OCR‑сканирование с Aspose OCR for Python.
@@ -170,8 +166,3 @@ processed_image.save("processed_debug.png")
 - **Исследуйте пакетную обработку** для сотен сканов — оберните шаги в функцию и передайте ей папку с изображениями.
 
 Не стесняйтесь менять код, добавлять собственный логгинг или подключать его к более крупному конвейеру управления документами. Если столкнётесь с проблемами, оставьте комментарий ниже — приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Perform OCR on PDF with Python – Complete Guide
 url: /python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on PDF with Python – Complete Guide
 
 Ever needed to **perform OCR on PDF** files but weren’t sure where to start? Maybe you’ve got a mountain of scanned contracts, or a single hefty handbook that refuses to cooperate with your usual text‑extractor. In short, you want to **load PDF for OCR**, pull the text out, and get a quick preview—all without blowing out your machine’s memory.
@@ -295,17 +291,10 @@ Remember: parallelism may increase CPU usage, so monitor your system’s tempera
 **Q: Can I use this script with other OCR libraries like Tesseract?**  
 A: Absolutely. Replace the `aocr` calls with `pytesseract.image_to
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

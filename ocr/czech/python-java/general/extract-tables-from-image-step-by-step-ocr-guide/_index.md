@@ -22,10 +22,6 @@ title: Extrahování tabulek z obrázku – krok za krokem průvodce OCR
 url: /cs/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování tabulek z obrázku – kompletní OCR tutoriál
 
 Už jste někdy potřebovali **extrahovat tabulky z obrázku**, ale nevedeli ste, kde začať? Nie ste sami. Mnoho vývojárov narazí na problém, keď PDF alebo snímka obsahuje tabuľkové údaje, ktoré musia byť premenené na editovateľné riadky a stĺpce. Dobrá správa? Niekoľko riadkov Python kódu v kombinácii so spoľahlivým OCR motorom dokáže premeniť ten obrázok na použiteľný tabuľkový zošit za pár sekúnd.
@@ -255,8 +251,3 @@ Teraz máte kompletné riešenie od začiatku do konca pre **extrahovanie tabuli
 Čo ďalej? Skúste OCR engine použiť na PDF stránku prevedenú na obrázok, alebo experimentujte s rôznymi jazykmi a fontami. Môžete tiež priamo posielať DataFrames do databázy alebo reportovacieho nástroja – vaša predstavivosť je jediným limitom.
 
 Ak sa vám tento návod hodil, pokojne ho zdieľajte, dajte hviezdičku repozitáru, ktorý SDK hostuje, alebo napíšte komentár s vlastnými trikmi. Šťastné kódovanie a nech sú vaše tabuľky vždy dokonale parsované!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta OCR için Aspose Kullanımı – Adım Adım Rehber
 url: /tr/net/text-recognition/how-to-use-aspose-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aspose ile OCR Nasıl Kullanılır – Adım Adım Kılavuz
 
 C# projesinde OCR görevleri için **Aspose nasıl kullanılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak Kiril alfabesindeki bir tabelanın resmini düz, aranabilir metne nasıl dönüştürebileceklerini soruyorlar. İyi haber, Aspose.OCR bunu çocuk oyuncağı haline getiriyor, hatta dil paketleriyle hiç çalışmamış olsanız bile.
@@ -193,8 +189,3 @@ Bunların her biri aynı temel kavramlar üzerine kuruludur: **ocr için resmi y
 C#'ta OCR için **how to use aspose** hakkında bilmeniz gereken her şeyi ele aldık: paketi kurma, motoru başlatma, bir resmi yükleme, Rusça dil paketini seçme, tanıma çalıştırma ve sonunda çıkarılan dizeyi yazdırma. Bu **c# ocr example**, diğer dillere, daha büyük veri setlerine ya da gerçek zamanlı kamera akışlarına uyarlayabileceğiniz sağlam bir temeldir.
 
 Biraz çalıştırın, görüntü kaynağını değiştirin ve Aspose'un resimleri aranabilir metne dönüştürdüğünü izleyin. Herhangi bir sorunla karşılaşırsanız, yukarıdaki sorun giderme tablosuna tekrar bakın ya da bir yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

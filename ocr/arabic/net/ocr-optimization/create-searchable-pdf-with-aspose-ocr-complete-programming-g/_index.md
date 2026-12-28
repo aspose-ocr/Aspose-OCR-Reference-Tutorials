@@ -30,10 +30,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام Aspose OCR –
 url: /ar/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث باستخدام Aspose OCR – دليل برمجة كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئياً لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يبدؤون أول مشروع OCR. الخبر السار هو أن Aspose OCR يجعل سير العمل بالكامل—تحميل الصورة، تحسين الصورة للحصول على نتائج أفضل، وأخيرًا حفظ PDF قابل للبحث—سهلًا للغاية.
@@ -202,8 +198,3 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

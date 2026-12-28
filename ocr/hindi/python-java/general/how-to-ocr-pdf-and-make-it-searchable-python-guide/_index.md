@@ -24,10 +24,6 @@ title: PDF को OCR कैसे करें और इसे खोज य�
 url: /hi/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे PDF को OCR करें और इसे सर्चेबल बनाएं – Python गाइड
 
 क्या आपने कभी **PDF को OCR करने** के बारे में सोचा है बिना महंगे कमर्शियल सॉफ़्टवेयर के? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें स्कैन किया हुआ कॉन्ट्रैक्ट, इनवॉइस, या कोई भी इमेज‑बेस्ड PDF को सर्चेबल डॉक्यूमेंट में बदलना होता है। अच्छी खबर? कुछ ही लाइनों के Python कोड और Aspose OCR के साथ आप स्कैन किया हुआ PDF, टेक्स्ट एक्सट्रैक्ट PDF, और अंत में PDF को मिनटों में सर्चेबल बना सकते हैं।
@@ -220,8 +216,3 @@ for src in glob.glob("scans/*.pdf"):
 --- 
 
 ![how to ocr pdf example](image-placeholder.png){alt="ocr pdf का उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

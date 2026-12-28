@@ -22,10 +22,6 @@ title: สร้าง PDF ที่ค้นหาได้ใน C# – แป
 url: /th/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้ใน C# – แปลง TIFF เป็น PDF
 
 เคยต้องการ **create searchable PDF** จากเอกสารที่สแกนแต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติงานสำนักงาน ความต้องการคือการแปลงไฟล์ TIFF หลายหน้าเป็น PDF ที่คุณสามารถค้นหา คัดลอก และทำดัชนีได้  
@@ -198,8 +194,3 @@ class SearchablePdfDemo
 ลองทดลองได้เลย—เปลี่ยนรูปแบบอินพุต, ทดลองภาษา OCR ต่าง ๆ, หรือส่ง PDF ไปยังระบบจัดการเอกสาร ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณรู้วิธี **convert tiff to pdf** และ **write pdf to file** อย่างโปรแกรมเมอร์  
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

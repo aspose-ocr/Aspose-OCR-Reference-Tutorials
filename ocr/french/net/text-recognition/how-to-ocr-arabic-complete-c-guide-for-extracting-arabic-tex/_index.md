@@ -24,10 +24,6 @@ title: Comment faire de l'OCR arabe – Guide complet C# pour extraire le texte 
 url: /fr/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment faire de l'OCR arabe – Guide complet C# pour extraire du texte arabe
 
 Vous vous êtes déjà demandé **how to OCR Arabic** texte à partir d'une photo de panneau de rue sans passer des heures à ajuster les paramètres ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque la direction de la langue passe de droite à gauche et que le jeu de caractères n'est pas latin. Bonne nouvelle ? Avec Aspose.OCR vous pouvez **load image for OCR**, **convert image arabic text**, et **recognize arabic characters** en quelques lignes de C#.
@@ -213,8 +209,3 @@ Essayez avec vos propres images, ajustez le DPI et expérimentez le traitement p
 *Texte alternatif de l'image : exemple de sortie console d'OCR arabe*
 
 N'hésitez pas à laisser un commentaire si vous rencontrez des problèmes ou découvrez une astuce de pré‑traitement ingénieuse. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

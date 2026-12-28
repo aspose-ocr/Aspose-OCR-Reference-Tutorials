@@ -53,10 +53,6 @@ title: 在 Python 中从图像提取文本 – 完整 OCR 指南
 url: /zh/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 从图像中提取文本 – 完整 OCR 指南
 
 是否曾需要**从图像中提取文本**但不知从何入手？在本教程中，我们将向您演示如何**加载图像进行 OCR**、**在 Python 中执行 OCR**以及**将收据转换为 JSON**——只需几行代码即可实现。
@@ -252,8 +248,3 @@ python receipt_ocr.py
 - [使用 Aspose OCR 提取图像文本 – 步骤式指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
 - [如何使用 Aspose.OCR for .NET 从图像中提取表格](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

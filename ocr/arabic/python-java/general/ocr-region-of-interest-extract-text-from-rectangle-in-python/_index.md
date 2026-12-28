@@ -42,10 +42,6 @@ title: منطقة الاهتمام في OCR – استخراج النص من م�
 url: /ar/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – استخراج النص من مستطيل في بايثون
 
 هل تساءلت يومًا كيف تقوم بـ **ocr region of interest** لجزء محدد من فاتورة ممسوحة ضوئيًا دون إطعام الصفحة بأكملها إلى المحرك؟ لست أول من يحدق في إيصال غير واضح ويفكر، “كيف أستخرج المبلغ الذي يقع في أسفل اليمين؟” الخبر السار هو أنك تستطيع إخبار مكتبة OCR بالضبط أين تبحث، مما يزيد السرعة والدقة بشكل كبير.
@@ -226,14 +222,8 @@ Amount: 1,245.67
 
 ![مثال على منطقة الاهتمام في OCR](https://example.com/ocr_roi_example.png "مثال على منطقة الاهتمام في OCR")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

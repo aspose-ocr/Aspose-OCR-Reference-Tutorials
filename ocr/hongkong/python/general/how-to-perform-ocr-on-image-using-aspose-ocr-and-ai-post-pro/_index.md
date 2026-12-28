@@ -33,10 +33,6 @@ title: 如何在 Python 中使用 Aspose OCR 及 AI 後處理器對圖像進行�
 url: /zh-hant/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose OCR 與 AI 後處理器執行影像 OCR
 
 如果您需要 **在影像上執行 OCR**，本教學提供完整、可直接執行的解決方案。您將學會如何 **載入影像以供 OCR**、執行 Aspose OCR 引擎，並 **從收據文件辨識文字**，同時可選擇使用 AI 後處理提升結果品質。
@@ -224,8 +220,3 @@ python ocr_receipt.py
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

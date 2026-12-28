@@ -50,10 +50,6 @@ title: जावा में GPU‑त्वरित OCR के साथ छ�
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-in-java-with-gpu-accelerated-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑त्वरित OCR के साथ Java में छवि से टेक्स्ट पहचानें
 
 क्या आपने कभी सोचा है कि **recognize text from image** फ़ाइलों को हजारों लाइनों का कोड लिखे बिना कैसे पहचाना जाए? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, *“कैसे efficiently एक picture में टेक्स्ट को recognize किया जाए?”* अच्छी खबर यह है कि Aspose OCR आपको एक तैयार‑निर्मित इंजन देता है जो आपके GPU का उपयोग भी कर सकता है, जिससे धीमी CPU प्रक्रिया को तेज़ ऑपरेशन में बदल देता है।  
@@ -254,8 +250,3 @@ for (OcrRegion region : result.getRegions()) {
 - [Aspose OCR के साथ इमेज से टेक्स्ट पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

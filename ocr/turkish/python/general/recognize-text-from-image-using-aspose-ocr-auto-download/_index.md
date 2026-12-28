@@ -34,10 +34,6 @@ title: Aspose OCR kullanarak görüntüden metin tanıma – otomatik indirme
 url: /tr/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüden Metin Tanıma – Tam Kılavuz
 
 Hiç **görüntüden metin tanıma** yapmak zorunda kaldınız mı, ama OCR sonuçları karmakarışık bir hal alıyordu? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede ham çıktı noktalama işaretlerini kaçırıyor, sayıları karıştırıyor ya da düşük kaliteli taramalarda tamamen başarısız oluyor.  
@@ -100,8 +96,6 @@ Dosya yolu yanlışsa, net bir `FileNotFoundError` alırsınız. Bu yüzden öze
 
 İşte sihrin gerçekleştiği yer. Birkaç özelliği değiştirerek Aspose’un ilk çalıştırmada Hugging Face’den en yeni Qwen2.5‑3B‑Instruct modelini indirmesini sağlarsınız. Sonraki çalıştırmalarda önbellekteki kopya kullanılacağı için ilk indirmeden sonra ağ gecikmesi olmaz.
 
-
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları ele alıyor. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri sunar; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -109,8 +103,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

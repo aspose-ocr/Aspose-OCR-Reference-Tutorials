@@ -23,10 +23,6 @@ title: دليل OCR بلغة C# – استخراج النص الأردي من ص
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – استخراج نصّ أردو من صور PNG
 
 هل احتجت إلى **c# ocr tutorial** يَستخرج فعلاً نصّ أردو من ملف PNG؟ لست وحدك. في العديد من المشاريع—معالجة الفواتير، أرشفة المستندات، أو حتى أداة ترجمة سريعة—ستصادف النقطة التي يجب فيها التعرف على بيانات نصّ الصورة، وتكون اللغة مهمة.  
@@ -227,8 +223,3 @@ class Program
 بعد ذلك، فكر في تجربة **recognize text image** على ملفات PDF متعددة الصفحات (حوّل كل صفحة إلى PNG أولاً) أو دمج واجهة برمجة تطبيقات ترجمة لتحويل الأردو المستخرج إلى الإنجليزية تلقائيًا. السماء هي الحد عندما تتقن هذا سير العمل الأساسي.
 
 برمجة سعيدة، ولتكن نتائج OCR واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

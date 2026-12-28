@@ -63,10 +63,6 @@ title: Szöveg felismerése képről Java használatával – GPU OCR útmutató
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szövegének felismerése Java-val – GPU OCR útmutató
 
 Valaha is elgondolkodtál, hogyan **szöveg felismerése képről** egy Java alkalmazásban anélkül, hogy a CPU-t leállítaná? Nem vagy egyedül. Ha egy több megabájtos TIFF-et dobunk egy klasszikus OCR könyvtárra, a felhasználói felület lefagy, a szerver elakad, és elkezdesz kérdéseket feltenni minden eddigi tervezési döntésedről.  
@@ -267,14 +263,8 @@ V: Az Aspose OCR >95 % pontosságot jelent tiszta, 300 DPI-s beolvasásokná
 
 ## Összegzés
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
 - [Képek szövegének kinyerése Java-val Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR-ozzunk képszöveget nyelvvel az Aspose.OCR segítségével](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

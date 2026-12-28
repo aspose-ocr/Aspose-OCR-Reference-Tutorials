@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Yapılır – Aspose ile Kiril Metni Tanıma
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Aspose ile Kiril Metin Tanıma
 
 Hiç **OCR nasıl yapılır** diye merak ettiniz mi Kiril harfleri içeren bir resimde? Yalnız değilsiniz. Birçok geliştirici, özellikle dil Latin temelli olmadığında, görüntü dosyalarından metin çıkarmak zorunda kaldıklarında bir engelle karşılaşıyor. İyi haber? Aspose OCR ile sadece birkaç C# satırıyla **process image with OCR** yapabilir ve temiz, aranabilir bir metin elde edebilirsiniz.
@@ -216,8 +212,3 @@ Aspose OCR kullanarak Kiril karakterleri içeren görüntülerde **how to perf
 Sonraki adımlar? Dil modelini İngilizceyle birlikte **recognize cyrillic text** yapacak şekilde değiştirin, farklı görüntü formatlarıyla deney yapın ya da çıktıyı bir çeviri API'sine yönlendirin. **convert image to text** güvenilir bir şekilde yapabildiğinizde sınır yoktur.
 
 Kenar durumlarıyla ilgili sorularınız mı var—örneğin düşük çözünürlüklü taramalar veya gürültülü arka planlar? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

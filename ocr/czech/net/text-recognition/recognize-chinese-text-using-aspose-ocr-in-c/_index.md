@@ -23,10 +23,6 @@ title: Rozpoznat čínský text pomocí Aspose OCR v C#
 url: /cs/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání čínského textu pomocí Aspose OCR v C#
 
 Už jste někdy potřebovali **rozpoznat čínský text** z fotografie, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé potkají čínské cedule, účtenky nebo naskenované dokumenty. Dobrá zpráva? S Aspose OCR můžete **rozpoznat čínský text** zcela offline a celý proces se vejde do několika řádků C#.
@@ -234,8 +230,3 @@ Dále můžete chtít **extract text from image** PDF, experimentovat s detekcí
 Šťastné programování, a pokud narazíte na problém, nezapomeňte dvakrát zkontrolovat, že je čínský jazykový balíček skutečně nainstalován. To je nejčastější překážka, když poprvé zkoušíte **rozpoznat čínský text** offline.  
 
 ![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

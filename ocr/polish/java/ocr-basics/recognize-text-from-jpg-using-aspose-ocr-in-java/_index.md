@@ -51,10 +51,6 @@ title: rozpoznawanie tekstu z jpg przy użyciu Aspose OCR w Javie
 url: /pl/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z jpg przy użyciu Aspose OCR w Javie – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **rozpoznać tekst z jpg**, ale nie wiedziałeś, która biblioteka uczyni to bezproblemowo? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz stare faktury, wyciągasz dane ze skanowanych formularzy, czy po prostu ciekawi Cię zamiana zdjęć w przeszukiwalne ciągi znaków, ten tutorial pokazuje dokładnie, jak **załadować obraz do OCR**, **wyodrębnić tekst z obrazu** i **przekształcić obraz w tekst** przy użyciu Aspose OCR w Javie.
@@ -246,8 +242,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (identyczny jak wcześniejszy fragment, z opcjonalnymi modyfikacjami)
 
-
-
 ## Co warto nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -255,8 +249,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [rozpoznawanie obrazu tekstowego z Aspose OCR – Pełny tutorial OCR w Javie](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

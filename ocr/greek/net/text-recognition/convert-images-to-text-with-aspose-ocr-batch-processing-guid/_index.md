@@ -54,10 +54,6 @@ title: Μετατροπή εικόνων σε κείμενο με το Aspose OC
 url: /el/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εικόνων σε Κείμενο με Aspose OCR – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε εικόνες σε κείμενο** χωρίς να ανοίγετε χειροκίνητα κάθε αρχείο; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να **επεξεργαστούν εικόνες με OCR** σε μεγάλη κλίμακα, ειδικά όταν η απαίτηση εξόδου είναι μόνο η πρώτη γραμμή κάθε εγγράφου.  
@@ -206,8 +202,3 @@ Meeting Minutes – 2024
 - [Πώς να Batch OCR Εικόνες με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

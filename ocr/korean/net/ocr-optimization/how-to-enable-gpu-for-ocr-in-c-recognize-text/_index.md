@@ -23,10 +23,6 @@ title: C#에서 OCR을 위한 GPU 활성화 방법 – 텍스트 인식
 url: /ko/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR을 위한 GPU 활성화 방법 – 텍스트 인식
 
 이미지 파일에서 텍스트를 인식해야 할 때 OCR을 위한 **GPU 활성화 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—특히 대형 영수증이나 고해상도 스캔에서 개발자들은 느린 CPU 기반 인식의 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 스위치를 전환하고 엔진에게 GPU에서 실행하도록 지시하며 메모리 사용량까지 제한할 수 있다는 것입니다.
@@ -262,8 +258,3 @@ A: 기본 OCR 모델은 동일하며 실행 엔진만 GPU로 바뀝니다. 정�
 한 번 실행해 보고, 하드웨어에 맞게 메모리 제한을 조정해 속도 향상을 확인해 보세요. 준비가 되면 전처리나 배치 처리를 진행해 단일 이미지 데모를 엔터프라이즈 급 솔루션으로 확장하세요.
 
 코딩 즐겁게, 그리고
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

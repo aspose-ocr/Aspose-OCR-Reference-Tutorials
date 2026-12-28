@@ -56,10 +56,6 @@ title: Как использовать OcrEngineConfig – конфигурац�
 url: /ru/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать OcrEngineConfig – конфигурация OCR‑движка в C#
 
 Как использовать OcrEngineConfig – часто задаваемый вопрос для разработчиков, которым нужен тонкий контроль над их OCR‑конвейерами. Будь то обработка отсканированных счетов, оцифровка исторических арабских манускриптов или создание многоязычного сканера, освоение конфигурации OCR‑движка может сэкономить вам время и избавить от головных болей.
@@ -221,14 +217,8 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

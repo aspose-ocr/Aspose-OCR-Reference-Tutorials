@@ -47,10 +47,6 @@ title: Aspose के साथ जावा में OCR का उपयोग
 url: /hi/python-java/general/how-to-use-ocr-in-java-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose के साथ OCR का उपयोग कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to use OCR** को जावा प्रोजेक्ट में बिना कॉन्फ़िगरेशन की झंझट के इस्तेमाल करने के बारे में? आप अकेले नहीं हैं। कई डेवलपर्स को जल्दी से **extract text image** डेटा निकालने की जरूरत पड़ने पर रुकावट आती है, खासकर जब स्रोत स्कैन तिरछे हों या अज्ञात भाषा में लिखे हों।
@@ -245,7 +241,6 @@ Hello World
 
 ![How to use OCR in Java example](/images/ocr-java-example.png "How to use OCR in Java – Aspose demo screenshot")
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -253,8 +248,3 @@ Hello World
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [OCR का उपयोग कैसे करें - जावा के लिए Aspose.OCR के साथ उन्नत तकनीकें](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

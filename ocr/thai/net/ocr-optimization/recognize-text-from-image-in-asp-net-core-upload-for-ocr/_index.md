@@ -46,10 +46,6 @@ title: แยกข้อความจากภาพใน ASP.NET Core – �
 url: /th/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากรูปภาพใน ASP.NET Core – บทเรียนเต็ม
 
 เคยต้องการ **recognize text from image** ภายในเว็บ API แล้วไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น เครื่องสแกนใบแจ้งหนี้, ตัวติดตามใบเสร็จ, หรือแม้แต่ฟีเจอร์ “read‑me” ง่าย ๆ—การได้ผลลัพธ์ OCR ที่เชื่อถือได้เป็นทักษะที่จำเป็น
@@ -214,8 +210,3 @@ curl -X POST https://localhost:5001/api/ocr/recognize \
 - [วิธีทำ Image Text Extraction จาก Stream ด้วย Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [สกัดข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [สกัดข้อความจากรูปภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

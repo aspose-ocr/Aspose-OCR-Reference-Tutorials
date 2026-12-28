@@ -24,10 +24,6 @@ title: Mengenali teks gambar dalam C# – OCR Arab dengan Aspose
 url: /id/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks gambar di C# – OCR Arab dengan Aspose
 
 Pernah perlu **mengenali teks gambar** dari sebuah kwitansi yang ditulis dalam bahasa Arab tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama saat menangani skrip kanan‑ke‑kiri. Dalam tutorial ini kami akan membahas contoh lengkap OCR C# yang siap dijalankan, yang mengekstrak teks Arab, secara otomatis mengunduh model bahasa yang diperlukan, dan mencetak hasilnya ke konsol.
@@ -217,8 +213,3 @@ Dari sini Anda dapat menjelajahi:
 - Memperluas solusi ke bahasa kanan‑ke‑kiri lainnya seperti Ibrani atau Persia.
 
 Cobalah, sesuaikan opsi pra‑pemrosesan, dan biarkan OCR melakukan pekerjaan berat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

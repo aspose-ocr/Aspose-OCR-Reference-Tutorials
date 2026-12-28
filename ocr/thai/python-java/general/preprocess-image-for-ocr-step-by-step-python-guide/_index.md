@@ -66,10 +66,6 @@ title: การเตรียมภาพสำหรับ OCR – คู่�
 url: /th/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เตรียมภาพสำหรับ OCR – บทเรียน Python เต็มรูปแบบ
 
 หากคุณต้อง **เตรียมภาพสำหรับ OCR** คุณอาจเคยเจอการสแกนที่มีเสียงรบกวน หน้าเอกสารเอียง หรือภาพที่คอนทราสต์ต่ำที่ไม่ยอมทำงานได้เลย คุณเคยพยายามดึงข้อความจากภาพแล้วได้ผลลัพธ์เป็นข้อความยุ่งเหยิงหรือไม่? นั่นคือจุดที่สายการเตรียมภาพที่ดีสามารถทำให้แตกต่างระหว่างคำอ่านได้ไม่กี่คำกับการถอดข้อความที่เป็นอุทกภัยเต็มรูปแบบได้อย่างชัดเจน
@@ -252,8 +248,3 @@ A: Absolutely. The `ImagePreprocessor` is extensible—just call `add_filter` ag
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

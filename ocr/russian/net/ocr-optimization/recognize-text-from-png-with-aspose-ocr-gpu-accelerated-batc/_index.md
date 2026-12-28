@@ -26,10 +26,6 @@ title: Распознавание текста из PNG с Aspose OCR – па
 url: /ru/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста из png – Полный C# GPU‑ускоренный пакетный учебник
 
 Когда‑нибудь вам нужно было **распознавать текст из png** изображений, но процесс оказался мучительно медленным? Вы не одиноки. Большинство разработчиков начинают с простого вызова OCR, а затем смотрят на консоль, которая ползёт, как улитка, когда папка содержит десятки скриншотов.  
@@ -207,8 +203,3 @@ class GpuBatchDemo
 Есть вопросы по обработке многостраничных PDF или хотите сравнить Aspose OCR с Tesseract? Оставьте комментарий или изучите наши другие учебники по **batch OCR C#**, **OCR performance tips** и **GPU‑driven image processing**. Happy coding!  
 
 ![Вывод консоли, показывающий количество распознанных символов для PNG‑файлов – распознавание текста из png с использованием GPU‑ускорения](image-placeholder.png "пример вывода распознавания текста из png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

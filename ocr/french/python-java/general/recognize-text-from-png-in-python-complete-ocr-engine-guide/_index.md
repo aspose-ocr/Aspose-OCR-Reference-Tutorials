@@ -52,10 +52,6 @@ title: Reconnaître le texte à partir d’un PNG en Python – Guide complet du
 url: /fr/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaître le texte à partir de PNG en Python – Guide complet du moteur OCR
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir de PNG** mais vous ne saviez pas quelle bibliothèque Python choisir ? Vous n'êtes pas le seul. Que vous numérisiez des manuels scannés, extrayiez des numéros de série à partir d'étiquettes de produits, ou récupériez des données d'une image de document technique, un pipeline OCR fiable peut vous faire gagner des heures de copier‑coller manuel.
@@ -219,8 +215,6 @@ C’est pratique lorsque votre **extract text from technical document image** co
 
 Ci-dessous le script complet, prêt à être exécuté, qui rassemble tous les éléments. Enregistrez-le sous `ocr_technical_doc.py` et remplacez `YOUR_DIRECTORY/technical_doc.png` par le chemin vers votre PNG.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -228,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte d'une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Comment extraire du texte d'image depuis un flux avec Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convertir une image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

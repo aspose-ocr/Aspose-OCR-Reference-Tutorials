@@ -71,12 +71,6 @@ url: /hi/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET के साथ छवियों से बैच में टेक्स्ट निकालें
 
 ## परिचय
@@ -216,10 +210,3 @@ A: समुदाय और विशेषज्ञों से त्वर�
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/net/text-recognition/get-recognition-result/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ OCR सेटिंग्स](/ocr/net/ocr-settings/)
 - [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेस](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

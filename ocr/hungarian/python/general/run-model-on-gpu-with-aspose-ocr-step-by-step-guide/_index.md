@@ -25,10 +25,6 @@ title: Modell futtatása GPU-n az Aspose OCR-rel – Lépésről lépésre útmu
 url: /hu/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Futtassa a modellt GPU-n az Aspose OCR-rel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **run model on GPU** anélkül, hogy alacsony szintű CUDA kóddal küzdenél? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor nagy nyelvi modellt kell felgyorsítania, de mégis egy magas szintű könyvtár egyszerűségét szeretné. A jó hír? Az Aspose OCR egy könnyen használható AI motorral érkezik, amely közvetlenül a Hugging Face‑ről tud letölteni egy modellt, kvantálja, és az első tucat réteget a GPU-ra helyezi – mindezt néhány Python sorban.
@@ -159,8 +155,3 @@ Ha érdekel a haladó GPU hangolás, nézd meg a hivatalos Aspose OCR teljesítm
 ---
 
 *Boldog kódolást! Ha ez a tutorial segített, hogy egy modellt GPU-n futtass, jelezd a kommentekben vagy oszd meg a saját módosításaidat. Minél többet kísérletezünk együtt, annál gyorsabban tanul a közösség.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

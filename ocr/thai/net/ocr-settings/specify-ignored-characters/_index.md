@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุอักขระที่ถูกละเว้นในการจดจำรูปภาพ OCR
 
 ## การแนะนำ
@@ -106,9 +102,3 @@ A4: Aspose.OCR รองรับภาษาที่หลากหลาย �
 ### คำถามที่ 5: ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.OCR ได้หรือไม่
 
  A5: ได้ หากคุณต้องการใบอนุญาตชั่วคราว คุณสามารถขอรับได้[ที่นี่](https://purchase.aspose.com/temporary-license/) สำหรับการใช้งานระยะสั้น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: OCR erőforrások előtöltése az Aspose.OCR-ban – Teljes beállítás
 url: /hu/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR erőforrások előtöltése az Aspose.OCR‑ban – Teljes beállítási útmutató
 
 Gondolkodtál már azon, hogyan **előtöltsd az OCR erőforrásokat**, hogy az alkalmazásod azonnal fel tudja ismerni a szöveget, még offline is? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor az első OCR hívás megpróbálja letölteni a nyelvi csomagokat menet közben, ami felesleges késleltetést okoz. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **állítsd be az OCR motorját** az Aspose.OCR‑rel, és megmutatjuk, hogyan **tölts le OCR adatokat** további nyelvekhez, ha szükséges.
@@ -264,8 +260,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan nyerjünk ki szöveget egy URL‑ről képen keresztül az Aspose.OCR for Java‑val](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Hogyan végezzünk képszöveg‑kivonást stream‑ből az Aspose OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

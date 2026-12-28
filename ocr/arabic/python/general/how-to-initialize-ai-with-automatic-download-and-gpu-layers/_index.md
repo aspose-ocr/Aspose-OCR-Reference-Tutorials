@@ -51,10 +51,6 @@ title: كيفية تهيئة الذكاء الاصطناعي مع التحميل
 url: /ar/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تهيئة الذكاء الاصطناعي مع التحميل التلقائي وطبقات الـ GPU
 
 تهيئة الذكاء الاصطناعي هي الخطوة الأولى عندما تريد تشغيل نماذج اللغة الكبيرة على عتادك الخاص. يضمن تمكين التحميل التلقائي جلب ملفات النموذج المطلوبة دون خطوات يدوية، مما يسرّع دورات التطوير. يوضح هذا الدليل كيفية تكوين AsposeAI، تعيين مسار النموذج، تمكين التحميل التلقائي، وتحديد طبقات الـ GPU للحصول على استدلال أسرع.
@@ -252,7 +248,6 @@ Model is ready for inference.
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -260,8 +255,3 @@ Model is ready for inference.
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

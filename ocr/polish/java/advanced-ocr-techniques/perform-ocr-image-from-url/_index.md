@@ -40,12 +40,6 @@ url: /pl/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z adresu URL przy użyciu Aspose.OCR dla Javy
 
 W tym praktycznym **Aspose OCR Java tutorial**, dowiesz się, jak **wyodrębnić tekst z obrazów hostowanych pod adresem URL** przy użyciu kilku linii kodu. Po zakończeniu przewodnika będziesz mieć gotowy do uruchomienia fragment Java, który pobiera obraz bezpośrednio z adresu internetowego, uruchamia wysokiej dokładności silnik Aspose.OCR i zwraca zarówno zwykły tekst, jak i szczegółowe metadane JSON. Ten przepływ pracy jest idealny dla robotów sieciowych, zautomatyzowanych potoków dokumentów lub każdego systemu, który musi przekształcić obrazy online w tekst przeszukiwalny.
@@ -192,10 +186,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

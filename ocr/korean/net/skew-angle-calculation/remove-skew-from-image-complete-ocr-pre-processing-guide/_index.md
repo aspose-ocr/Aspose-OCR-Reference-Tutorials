@@ -22,10 +22,6 @@ title: 이미지의 기울기 제거 – 완전한 OCR 전처리 가이드
 url: /ko/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 제거 – 완전한 OCR 전처리 가이드
 
 OCR 엔진에 전달하기 전에 **remove skew from image**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—스캔한 문서, 영수증 사진, 스크린샷 등이 종종 기울어져 도착하며, 그 작은 각도가 텍스트 인식을 방해할 수 있습니다.  
@@ -239,8 +235,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 다음 단계가 준비되셨나요? `BinarizeFilter`를 추가해 흑백 출력을 강제하거나, 다양한 `ContrastBoostFilter` 레벨을 실험해 인식 정확도에 어떤 영향을 주는지 확인해 보세요. 파이프라인을 많이 활용할수록 각 필터가 깨끗한 OCR 결과에 어떻게 기여하는지 더 잘 이해하게 됩니다.
 
 코딩 즐겁게 하시고, 이미지가 언제나 곧게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Java'da Görüntüde OCR Yapmak – Tam Adım Adım Kılavuz
 url: /tr/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Görüntü Üzerinde OCR Yapma – Tam Adım‑Adım Kılavuz
 
 Hiç **perform OCR on image** dosyalarıyla çalışmanız gerekti ama hangi Java kütüphanesini seçeceğinizden emin değildiniz mi? Yalnız değilsiniz. İster bir fiş tarayıcısı, bir belge arşivleyici geliştirin, ister sadece resimleri aranabilir metne dönüştürmekle ilgili meraklı olun, Java ile **perform OCR on image** öğrenmek kullanışlı bir beceridir.
@@ -312,7 +308,6 @@ Denemeler yapmaktan, parametreleri ayarlamaktan ve bulgularınızı paylaşmakta
 
 ![OCR iş akışını gösteren diyagram – perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image örneği")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbirine yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -320,8 +315,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbir
 - [Aspose OCR ile Görüntü Metni Tanıma – Tam Java OCR Kılavuzu](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java’da Aspose.OCR BufferedImage Kullanarak Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

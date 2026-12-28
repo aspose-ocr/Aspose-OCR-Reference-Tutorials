@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖像提取文字 – 逐步指南
 url: /zh-hant/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從圖像提取文字 – 步驟指南
 
 需要 **extract text from image** 快速完成嗎？你並不孤單——開發人員不斷與雜訊掃描、收據與發票搏鬥。在本教學中，我們將逐步說明完整解決方案，不僅展示如何 *extract text from image*，還示範如何 **define region of interest**、**load image for OCR**，以及從發票中提取所需的精確行。
@@ -193,8 +189,3 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 祝程式開發順利，願你抽取的文字永遠乾淨！  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="使用 Aspose OCR 從圖像提取文字的工作流程圖"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

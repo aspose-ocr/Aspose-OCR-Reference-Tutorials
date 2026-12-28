@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Karakter yang Diabaikan dalam Pengenalan Gambar OCR
 
 ## Perkenalan
@@ -106,9 +102,3 @@ A4: Aspose.OCR mendukung berbagai bahasa, menjadikannya pilihan serbaguna untuk 
 ### Q5: Dapatkah saya membeli lisensi sementara untuk Aspose.OCR?
 
  A5: Ya, jika Anda memerlukan izin sementara, Anda bisa mendapatkannya[Di Sini](https://purchase.aspose.com/temporary-license/) untuk penggunaan jangka pendek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

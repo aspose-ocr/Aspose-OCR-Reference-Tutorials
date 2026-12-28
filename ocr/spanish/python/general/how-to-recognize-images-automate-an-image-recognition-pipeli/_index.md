@@ -26,10 +26,6 @@ title: Cómo reconocer imágenes – Automatizar una canalización de reconocimi
 url: /es/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reconocer imágenes – Automatiza una canalización de reconocimiento de imágenes
 
 ¿Alguna vez te has preguntado **cómo reconocer imágenes** sin escribir miles de líneas de código? No estás solo: muchos desarrolladores se topan con el mismo obstáculo cuando, por primera vez, necesitan procesar decenas o cientos de fotos. ¿La buena noticia? Con unos pocos pasos ordenados puedes crear una canalización de reconocimiento de imágenes completa que agrupe, ejecute y limpie todo por sí sola.
@@ -242,8 +238,3 @@ Ahora dispones de un ejemplo sólido, de extremo a extremo, de **cómo reconocer
 - Conecta el escritor de CSV a un bucket de almacenamiento en la nube para **automatizar el reconocimiento de imágenes** entre trabajadores distribuidos.  
 
 Siéntete libre de experimentar, romper cosas y luego arreglarlas—así es como realmente dominas las canalizaciones de reconocimiento de imágenes. Si encuentras algún obstáculo o tienes ideas de mejora, deja un comentario abajo. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

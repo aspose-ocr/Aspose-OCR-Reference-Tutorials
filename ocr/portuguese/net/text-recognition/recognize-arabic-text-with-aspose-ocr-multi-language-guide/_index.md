@@ -26,10 +26,6 @@ title: reconhecer texto árabe com Aspose OCR – Guia multilíngue
 url: /pt/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto árabe com Aspose OCR – Tutorial Completo Multilíngue
 
 Já precisou **reconhecer texto árabe** a partir de uma foto, mas não sabia qual biblioteca poderia lidar com isso sem uma configuração enorme? Você não está sozinho. Em muitas aplicações reais—pense em scanners de recibos, tradutores de placas ou chatbots multilíngues—obter caracteres árabes limpos de uma imagem é o primeiro, e muitas vezes o mais difícil, passo.
@@ -232,8 +228,3 @@ Feliz codificação, e que seus pipelines de OCR sejam sempre precisos!
 
 *Ilustração de imagem (opcional)*  
 ![recognize arabic text example](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

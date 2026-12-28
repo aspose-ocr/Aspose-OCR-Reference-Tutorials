@@ -9,10 +9,6 @@ url: /hi/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें
 
 ## परिचय
@@ -155,10 +151,3 @@ A5: व्यापक सिस्टम आवश्यकताओं के 
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

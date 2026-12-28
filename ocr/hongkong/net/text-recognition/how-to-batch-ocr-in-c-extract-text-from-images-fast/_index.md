@@ -20,10 +20,6 @@ title: 如何在 C# 中批次 OCR – 快速從圖像提取文字
 url: /zh-hant/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批次 OCR – 快速從圖像提取文字
 
 Ever wondered **how to batch OCR** when you have hundreds of pictures sitting in a folder?  You’re not alone—developers constantly ask how to extract text from images without writing a loop for each file.  The good news is that Aspose.OCR gives you a clean, parallel‑ready way to **convert images to text** in just a few lines of C#.
@@ -255,8 +251,3 @@ We’ve just covered **how to batch OCR** in C# using Aspose.OCR, showing you ho
 Ready for the next step? Try swapping `OcrOutputFormat.PlainText` for `SearchablePdf` and see how easy it is to generate searchable PDFs.  Or experiment with different `MaxDegreeOfParallelism` values to squeeze out every last millisecond on a multi‑core machine.
 
 If you run into hiccups, double‑check the folder paths, ensure the images are readable, and verify the language enum matches the text in your pictures.  Happy coding, and may your OCR batches be swift and accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

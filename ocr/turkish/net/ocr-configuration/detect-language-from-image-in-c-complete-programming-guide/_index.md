@@ -66,10 +66,6 @@ title: C#'ta Görüntüden Dil Tespiti – Tam Programlama Rehberi
 url: /tr/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Dil Algılama C# – Tam Programlama Rehberi
 
 Hiç **görüntüden dil algılamayı** dış bir servise dosyayı göndermeden nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir fotoğraftan çok dilli metni doğrudan çekmek ve motorun bulduğu dile göre işlem yapmak istiyor.  
@@ -308,8 +304,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakın kon
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

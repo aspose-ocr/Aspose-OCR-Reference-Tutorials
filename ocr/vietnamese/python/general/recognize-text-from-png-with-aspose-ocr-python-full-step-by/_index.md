@@ -56,10 +56,6 @@ title: Nhận dạng văn bản từ PNG bằng Aspose OCR Python – Hướng d
 url: /vi/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ png với Aspose OCR Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ png** nhưng không chắc thư viện nào sẽ cho kết quả sạch sẽ mà không phải qua hàng trăm vòng cấu hình? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá, bước đầu tiên là *chuyển đổi hình ảnh thành văn bản* để logic phía sau có thể làm việc với các từ thực tế thay vì các pixel.  
@@ -283,8 +279,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

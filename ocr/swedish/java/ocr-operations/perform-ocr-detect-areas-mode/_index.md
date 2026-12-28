@@ -58,12 +58,6 @@ url: /sv/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java bild till text med Aspose.OCR Detect Areas Mode
 
 ## Introduktion
@@ -215,10 +209,3 @@ A: Ja, du kan hitta support och engagera dig med communityn på [Aspose.OCR foru
 - [Känn igen text i bild med Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Konvertera bild till text – Känn igen text från bild och hämta rektanglar för textområden](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

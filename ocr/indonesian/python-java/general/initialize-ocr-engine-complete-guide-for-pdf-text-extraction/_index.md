@@ -46,10 +46,6 @@ title: Inisialisasi Mesin OCR – Panduan Lengkap untuk Ekstraksi Teks PDF
 url: /id/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inisialisasi Mesin OCR – Panduan Lengkap untuk Ekstraksi Teks PDF
 
 Pernah perlu **menginisialisasi mesin OCR** untuk sekumpulan faktur berbahasa Vietnam tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek dunia nyata, hambatan pertama adalah membuat perpustakaan OCR berkomunikasi dengan PDF Anda, terutama ketika Anda harus menyesuaikan bahasa, pra‑pemrosesan, atau kamus khusus.  
@@ -282,17 +278,10 @@ Silakan pipe hasil ini ke `jq` atau parser JSON apa pun untuk memverifikasi stru
 
 Anda baru saja mempelajari **
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

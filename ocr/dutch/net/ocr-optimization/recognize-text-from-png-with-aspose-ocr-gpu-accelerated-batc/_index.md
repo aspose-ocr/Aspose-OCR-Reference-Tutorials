@@ -24,10 +24,6 @@ title: herken tekst van png met Aspose OCR – GPU-versnelde batchdemo
 url: /nl/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # herken tekst van png – Volledige C# GPU‑Versnelde Batch Tutorial
 
 Heb je ooit **tekst van png** afbeeldingen moeten **herkennen**, maar vond je het proces pijnlijk traag? Je bent niet de enige. De meeste ontwikkelaars beginnen met een eenvoudige OCR‑aanroep, en vervolgens staren ze naar een console die kruipt als een slak wanneer een map tientallen screenshots bevat.  
@@ -205,8 +201,3 @@ Volgende stappen? Probeer de `Recognize`‑aanroep te vervangen door `ocrEngine.
 Heb je vragen over het verwerken van multi‑page PDF’s, of wil je Aspose OCR vergelijken met Tesseract? Laat een reactie achter of verken onze andere tutorials over **batch OCR C#**, **OCR performance tips**, en **GPU‑gedreven beeldverwerking**. Veel programmeerplezier!  
 
 ![Console-uitvoer die herkende tekenaantallen voor PNG‑bestanden toont – tekst van png herkennen met GPU‑versnelling](image-placeholder.png "voorbeeld van console‑output voor herkenning van tekst van png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

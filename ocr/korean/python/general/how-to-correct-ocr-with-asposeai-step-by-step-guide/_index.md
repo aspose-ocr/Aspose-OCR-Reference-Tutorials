@@ -23,10 +23,6 @@ title: AsposeAI로 OCR을 교정하는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 교정 방법 – 완전한 AsposeAI 튜토리얼
 
 OCR 엔진이 내놓은 원시 텍스트가 뒤죽박죽이라면 **OCR을 어떻게 교정할까** 라고 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 OCR 엔진이 출력하는 텍스트가 철자 오류, 깨진 줄바꿈, 심지어는 완전한 의미 없는 문자열까지 뒤섞여 있는 경우가 흔합니다. 좋은 소식은? Aspose.OCR의 AI 후처리기를 사용하면 이러한 문제를 자동으로 정리할 수 있습니다—복잡한 정규식 작업이 전혀 필요 없습니다.
@@ -268,8 +264,3 @@ GPU에 맞게 `gpu_layers` 값을 낮추세요(예: `5`). 나머지 레이어는
 
 ### 4. *다른 HuggingFace 모델을 사용해도 될까?*  
 물론 가능합니다. `hugging_face_repo_id` 를 GGUF 파일과 `int8` 양자화에 호환되는 다른 레포로 교체하면 됩니다.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

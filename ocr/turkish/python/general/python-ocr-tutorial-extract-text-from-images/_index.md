@@ -24,10 +24,6 @@ title: Python OCR Eğitimi – Görsellerden Metin Çıkarma
 url: /tr/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Extract Text from Images
 
 Hiç karışık bir fiş fotoğrafını temiz, aranabilir bir metne dönüştürmeyi düşündünüz mü? Tek başınıza değilsiniz. Benim deneyimime göre en büyük engel OCR motoru değil, görüntüyü doğru formata getirip düz metni sorunsuz bir şekilde çıkarmak.  
@@ -226,8 +222,3 @@ Artık **python ocr tutorial**'ı kavradığınıza göre aşağıdakileri keşf
 Denemekten çekinmeyin: farklı görüntü formatları deneyin, kontrastı ayarlayın veya dilleri değiştirin. OCR dünyası geniş ve yeni edindiğiniz beceriler, herhangi bir belge‑otomasyon projesi için sağlam bir temel oluşturur.
 
 İyi kodlamalar, ve metniniz her zaman okunabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

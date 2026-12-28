@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – demonstracja k
 url: /pl/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – demonstracja krok po kroku
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy zajmują się skanowaniem paragonów lub weryfikacją dokumentów tożsamości. Dobra wiadomość? Dzięki Aspose OCR możesz wczytać obraz, określić dokładny obszar, w którym znajduje się tekst, i wyciągnąć znaki w kilku linijkach.
@@ -205,8 +201,3 @@ Od tego punktu możesz rozważyć:
 * **Post‑processing** – zastosuj wyrażenia regularne lub dopasowanie rozmyte, aby usunąć niedoskonałości OCR.
 
 Wypróbuj te pomysły, dostosuj prostokąt do własnych dokumentów i w krótkim czasie będziesz mieć solidny potok wyodrębniania tekstu. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

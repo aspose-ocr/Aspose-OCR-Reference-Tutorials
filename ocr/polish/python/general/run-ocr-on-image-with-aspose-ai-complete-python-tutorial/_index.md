@@ -36,10 +36,6 @@ title: Uruchom OCR na obrazie z Aspose AI – Kompletny samouczek Pythona
 url: /pl/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchamianie OCR na obrazie przy użyciu Aspose AI – Kompletny samouczek w Pythonie
 
 Zastanawiałeś się kiedyś, jak **uruchomić OCR na obrazie** bez walki z niskopoziomowymi API? Nie jesteś sam. W wielu projektach — przetwarzanie faktur, skanowanie paragonów czy digitalizacja starych dokumentów — uzyskanie czystego, przeszukiwalnego tekstu z obrazu jest pierwszym, a często najtrudniejszym, krokiem.
@@ -249,8 +245,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

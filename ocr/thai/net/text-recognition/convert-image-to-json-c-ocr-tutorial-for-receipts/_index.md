@@ -23,10 +23,6 @@ title: แปลงรูปภาพเป็น JSON – บทเรียน
 url: /th/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็น JSON – การสอน OCR ด้วย C# สำหรับใบเสร็จ
 
 เคยต้อง **แปลงรูปภาพเป็น JSON** แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? ในบทความนี้เราจะพาคุณผ่านการสอน OCR ด้วย C# อย่างครบวงจร ตั้งแต่การถ่ายรูปใบเสร็จ, การจดจำข้อความ, จนถึงการสร้าง JSON ที่เรียบร้อย  
@@ -207,8 +203,3 @@ Custom JSON output:
 ลองใช้รูปแบบไฟล์ต่าง ๆ (PNG, TIFF) หรือทดสอบกระบวนการ **ประมวลผลใบเสร็จด้วย OCR** กับภาพที่ถ่ายจากมือถือก็ได้. เมื่อคุณมีวิธีที่เชื่อถือได้ในการ **แปลงรูปภาพเป็น JSON**, ทุกอย่างเป็นไปได้
 
 มีคำถามหรือเจออุปสรรค? แสดงความคิดเห็นด้านล่างได้เลย, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

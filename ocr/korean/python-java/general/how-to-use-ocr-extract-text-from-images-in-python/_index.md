@@ -22,10 +22,6 @@ title: 'OCR 사용 방법: 파이썬으로 이미지에서 텍스트 추출'
 url: /ko/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 사용 방법: Python에서 이미지에서 텍스트 추출하기
 
 지저분한 스크린샷이나 스캔한 영수증을 보면서 **OCR을 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 특히 모바일 앱이나 웹 업로드에서 오는 PNG와 같은 이미지에서 읽을 수 있는 텍스트를 추출해야 합니다. 이 튜토리얼에서는 **이미지에서 텍스트 추출** 방법, **PNG에서 텍스트 인식** 방법, 그리고 **OCR을 위한 이미지 로드** 방법을 몇 줄의 Python 코드만으로 보여주는 완전하고 실행 가능한 예제를 단계별로 안내합니다.
@@ -266,8 +262,3 @@ if __name__ == "__main__":
 - 정확도 향상을 위해 후처리(예: 정규식 정리, 맞춤법 검사) 추가하기.
 
 OCR 품질은 이미지 선명도, 적절한 언어 팩, 그리고 때때로 약간의 전처리에 좌우된다는 점을 기억하고, 다양한 실험을 해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Extrahera text från bild med Aspose OCR – Komplett C#‑guide
 url: /sv/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild med Aspose OCR – Komplett C#-guide
 
 Har du någonsin behövt **extrahera text från bild** men resultaten var fulla av fel? Du är inte ensam—de flesta utvecklare stöter på den muren när källbilden är sned, brusig eller har låg kontrast. Den goda nyheten är att en kort förbehandlingsrutin kan förvandla ett skakigt foto till en ren källa för OCR, och Aspose OCR gör hela processen enkel som en barnlek.
@@ -210,8 +206,3 @@ Vi har just demonstrerat hur du **extraherar text från bild** med Aspose OCR,
 Härifrån kan du utforska mer avancerade filter, hantera flersidiga dokument eller integrera OCR‑resultaten i ett sökindex. Oavsett vad du väljer, förblir kärnmönstret—initiera, förbehandla, känna igen och konsumera—detsamma.
 
 Redo att ta steget upp? Prova att lägga till ett `BinarizationFilter` för svart‑vita skanningar, eller koppla utskriften till en databas för sökbara PDF‑filer. Lycka till med kodandet, och må varje bild du matar in i Aspose ge skarp, läsbar text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

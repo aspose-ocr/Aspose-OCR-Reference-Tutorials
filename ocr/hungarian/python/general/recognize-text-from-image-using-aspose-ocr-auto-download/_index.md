@@ -35,10 +35,6 @@ title: Szöveg felismerése képről az Aspose OCR használatával – automatik
 url: /hu/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről az Aspose OCR-rel – egy teljes útmutató
 
 Valaha is szükséged volt **szöveg felismerésére képről**, de az OCR eredmények egy kusza kusza szöveggé változtak? Nem vagy egyedül. Sok valós projektben a nyers kimenet hiányolja a központozást, összekeveri a számokat, vagy egyszerűen csak elbukik alacsony minőségű szkenneléseknél.  
@@ -101,8 +97,6 @@ Ha a fájl útvonala hibás, egy egyértelmű `FileNotFoundError` üzenetet kaps
 
 Itt történik a varázslat. Néhány tulajdonság beállításával azt mondod az Aspose‑nak, hogy az első futtatáskor töltse le a legújabb Qwen2.5‑3B‑Instruct modellt a Hugging Face‑ről. A későbbi futtatások a cache‑elt példányt használják, így az első letöltés után nincs hálózati késleltetés.
 
-
-
 ## Mihez érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess saját projektjeidben.
@@ -110,8 +104,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

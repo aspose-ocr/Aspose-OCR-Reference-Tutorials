@@ -46,10 +46,6 @@ url: /ja/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET を使用した画像からテキストを抽出する方法
 
 ## はじめに
@@ -187,11 +183,3 @@ A5: はい、[temporary license request page](https://purchase.aspose.com/tempor
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/net/ocr-optimization/)
 - [画像からテキスト抽出 – Aspose.OCR の OCR 設定](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

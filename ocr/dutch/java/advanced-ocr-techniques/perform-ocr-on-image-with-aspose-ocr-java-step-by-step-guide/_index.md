@@ -85,10 +85,6 @@ title: Hoe OCR op afbeeldingen uit te voeren met Aspose OCR in Java
 url: /nl/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voer OCR uit op afbeelding – volledige Java‑handleiding
 
 Als je op zoek bent naar een betrouwbare manier om **how to perform OCR** op afbeeldingsbestanden met Java uit te voeren, ben je op de juiste plek. Met Aspose OCR voor Java kun je tekst uit afbeeldingsbestanden extraheren in slechts een paar regels code, de nauwkeurigheid verhogen met een aangepast woordenboek, en spell‑correction inschakelen om ruisachtige scans op te schonen. Deze handleiding leidt je door elke stap — van het laden van de afbeelding voor OCR tot het afdrukken van de gecorrigeerde tekst — zodat je vandaag nog beeld‑naar‑tekst conversie in je applicaties kunt integreren.
@@ -309,11 +305,3 @@ public class SpellCorrectDemo {
 - [OCR uitvoeren op afbeelding met Aspose OCR Java stap‑voor‑stap gids](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [Afbeelding pre‑processen OCR in Java verbetert nauwkeurigheid en extraheert tekst](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Hoe GPU in te schakelen voor OCR in Java om tekst van afbeelding te herkennen](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

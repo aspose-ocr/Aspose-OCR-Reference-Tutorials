@@ -72,10 +72,6 @@ title: Seznam kešovaných AI modelů v Pythonu – Kompletní průvodce
 url: /cs/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seznam uložených AI modelů v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **seznam uložených AI modelů** zobrazit na svém pracovním stole, aniž byste museli prohrabávat nejasné složky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují ověřit, které modely jsou již uloženy lokálně, zejména při omezené šířce pásma nebo offline nasazeních. V tomto tutoriálu uvidíte rychlý, bez‑zbytečného způsob, jak dotázat AI SDK, vypsat obsah mezipaměti a přesně zjistit, kde se tyto soubory nacházejí.
@@ -305,8 +301,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dávkovat OCR obrázky pomocí List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

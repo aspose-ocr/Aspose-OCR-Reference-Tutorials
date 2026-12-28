@@ -67,10 +67,6 @@ title: Nhận dạng văn bản từ PNG bằng Aspose OCR – Hướng dẫn C#
 url: /vi/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ png bằng Aspose OCR – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ png** trong một ứng dụng .NET chưa? Với Aspose OCR, bạn có thể nhanh chóng **trích xuất văn bản từ các trang đã quét** và **thực hiện OCR trên hình ảnh** mà không phải vật lộn với xử lý ảnh mức thấp. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ C# sẵn sàng chạy, giải thích lý do mỗi dòng quan trọng, và chỉ cho bạn cách điều chỉnh cho các dự án thực tế.
@@ -287,8 +283,3 @@ Chúng tôi đã bao quát toàn bộ vòng đời của **nhận dạng văn b�
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh – Nhận dạng Dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

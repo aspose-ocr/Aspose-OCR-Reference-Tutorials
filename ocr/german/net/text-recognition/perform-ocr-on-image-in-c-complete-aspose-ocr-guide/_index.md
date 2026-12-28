@@ -25,10 +25,6 @@ title: OCR auf Bild in C# durchführen – Vollständiger Aspose OCR‑Leitfaden
 url: /de/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image in C# – Complete Aspose OCR Guide
 
 Haben Sie jemals **perform OCR on image** Dateien verarbeiten müssen, waren sich aber nicht sicher, welche Bibliothek Sie für ein C#‑Projekt wählen sollen? Sie sind nicht allein. In vielen realen Anwendungen – denken Sie an Belegscanner, mehrsprachige Beschilderungsleser oder die Digitalisierung von Archiven – ist die Möglichkeit, **extract text from image** schnell zu extrahieren, ein echter Wendepunkt.  
@@ -195,8 +191,3 @@ Wir haben gerade gezeigt, wie man **perform OCR on image** mit Aspose OCR in C# 
 Ab hier möchten Sie vielleicht die Stapelverarbeitung erkunden, die OCR‑Ausgabe in eine Übersetzungs‑API integrieren oder die Ergebnisse in einer durchsuchbaren Datenbank speichern. Was auch immer Ihr nächster Schritt ist, das Grundmuster bleibt gleich: Engine initialisieren, Sprache konfigurieren, ein Bild übergeben und den Text auslesen.
 
 Haben Sie weitere Fragen zu OCR, mehrsprachiger Unterstützung oder Leistungsoptimierung? Hinterlassen Sie unten einen Kommentar und viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

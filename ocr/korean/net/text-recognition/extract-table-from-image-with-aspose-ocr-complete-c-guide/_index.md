@@ -22,10 +22,6 @@ title: Aspose OCR을 사용하여 이미지에서 표 추출 – 완전한 C# �
 url: /ko/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 표 추출 – 완전한 C# 가이드
 
 이미지에서 **표를 추출**해야 할 때가 있었지만, 수작업 파싱을 많이 하지 않고도 할 수 있는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 청구서 처리나 영수증 스캔 프로젝트에서 실제 어려움은 잡음이 많은 비트맵을 하위 시스템이 사용할 수 있는 구조화된 표로 변환하는 것입니다.  
@@ -273,8 +269,3 @@ Each of those topics naturally brings in the other secondary keywords like **con
 ### 결론
 
 We’ve just shown you how to **extract table from image** using Aspose OCR, turn that table into clean JSON, and even deserialize it into C# objects. The same pattern
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

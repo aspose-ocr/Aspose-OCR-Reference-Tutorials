@@ -63,10 +63,6 @@ title: C#에서 GPU OCR 활성화 – 빠른 텍스트 추출을 위한 완전 �
 url: /ko/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 GPU OCR 활성화 – 빠른 텍스트 추출을 위한 완전 가이드
 
 CPU 전용 OCR만으로는 감당할 수 없는 인보이스 스캐너나 대규모 아카이브 디지털화 같은 실제 애플리케이션을 생각해 본 적 있나요? 혼자가 아닙니다. 다행히 Aspose.OCR은 깔끔하고 관리되는 방식으로 GPU 가속을 켤 수 있게 해 주며, **recognize text from image C#** 스타일을 몇 줄만으로 구현할 수 있습니다.
@@ -306,7 +302,6 @@ A: 여러 `OcrEngine` 인스턴스를 생성해 각각 다른 `GpuDeviceId`(GPU�
 
 ---
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -314,8 +309,3 @@ A: 여러 `OcrEngine` 인스턴스를 생성해 각각 다른 `GpuDeviceId`(GPU�
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

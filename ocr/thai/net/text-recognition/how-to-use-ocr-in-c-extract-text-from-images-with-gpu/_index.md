@@ -24,10 +24,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – ดึงข้อความจากรูปภาพด้วย GPU
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อดึงข้อความออกจากเอกสารสแกนโดยไม่ต้องเหนื่อยไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “ฉันจะดึงข้อความจากไฟล์รูปภาพได้อย่างมีประสิทธิภาพอย่างไร?” ข่าวดีคือด้วย Aspose.OCR คุณทำได้เช่นนั้น และคุณยังสามารถ **เปิดใช้งานการประมวลผลด้วย GPU** เพื่อเพิ่มความเร็วที่เห็นได้ชัดบนฮาร์ดแวร์ที่รองรับ
@@ -183,8 +179,3 @@ ocrEngine.DetectOrientation = true;
 - ผสาน OCR กับ **API การแปลภาษา** เพื่อแปลเอกสารสแกนภาษาต่างประเทศโดยอัตโนมัติ  
 
 มีคำถามเพิ่มเติมหรือไม่? ทิ้งคอมเมนต์ไว้ได้เลย, ขอให้เขียนโค้ดสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Reconnaître le texte d’une image avec Aspose OCR – Guide complet C#
 url: /fr/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'une image – Tutoriel complet C# Aspose OCR
 
 Vous avez déjà eu besoin de reconnaître du texte à partir d'une image mais ne saviez pas quelle bibliothèque ferait réellement le gros du travail ? Vous n'êtes pas seul. Dans de nombreuses applications réelles — pensez aux scanners de factures, aux lecteurs de reçus ou aux outils de traduction multilingue de panneaux — la capacité d'extraire des caractères d'un JPEG ou d'un PNG est absolument indispensable.  
@@ -220,8 +216,3 @@ Vous disposez maintenant d'une recette complète, de bout en bout, pour **reconn
 > **Prochaines étapes** – Essayez de remplacer `OcrLanguage.Hindi` par `OcrLanguage.Multilingual` pour gérer les documents à scripts mixtes, ou intégrez la méthode dans une API ASP.NET Core afin que les utilisateurs puissent télécharger des images à la volée. Vous pouvez également explorer les métadonnées de `OcrResult` pour créer des PDF recherchables ou alimenter le texte dans un service de traduction.
 
 Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez les forums Aspose OCR. Bon codage, et que vos images soient toujours d'une clarté cristalline !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

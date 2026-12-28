@@ -21,10 +21,6 @@ title: 在 C# 中从图像提取文本 – 完整的 Aspose OCR 指南
 url: /zh/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像提取文本 – 完整的 Aspose OCR 指南
 
 是否曾需要 **从图像提取文本**，却不知从何入手？你并不孤单；许多开发者在处理扫描的 PDF、多页 TIFF 或基于照片的收据时都会遇到这个难题。好消息是，使用 Aspose OCR，你只需几行 C# 代码就能 **将扫描文档的文本转换**。
@@ -243,8 +239,3 @@ dotnet run
 欢迎尝试：更换语言、改为 JSON 输出，或将此逻辑集成到实时处理上传的 Web API 中。核心模式保持不变——加载、识别、累积、持久化。
 
 对 OCR、Aspose 授权或大批量文档处理还有疑问？欢迎在下方留言，或查阅 Aspose 官方文档获取更深入的内容。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

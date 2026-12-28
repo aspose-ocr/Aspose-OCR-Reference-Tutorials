@@ -24,10 +24,6 @@ title: Reconnaître le texte manuscrit en Python – Tutoriel du moteur OCR
 url: /fr/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître le texte manuscrit en Python – Tutoriel du moteur OCR
 
 Vous avez déjà eu besoin de **reconnaître le texte manuscrit** mais vous êtes resté bloqué au stade « par où commencer ? » ? Vous n'êtes pas le seul. Que vous numérisiez des griffonnages de réunion ou extrayiez des données d'un formulaire scanné, obtenir un résultat OCR fiable peut donner l'impression de poursuivre une licorne.  
@@ -197,8 +193,3 @@ Dans un script unique et autonome, vous pouvez passer d’une photo floue d’un
 - **UI integration** : Combinez avec Flask ou FastAPI pour offrir un service de téléchargement web.
 
 Des questions sur un format d’image particulier ou besoin d’aide pour ajuster le modèle ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 列出使用 Python 的機器學習模型 – 快速指南
 url: /zh-hant/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列出機器學習模型 – 完整 Python 教學
 
 有沒有想過要 **列出已在工作站上安裝的機器學習模型**？也許你在除錯管線，或只是想在開始訓練前確認模型版本正確。好消息是，你不需要在資料夾中搜尋或使用命令列技巧——Python 可以直接告訴你有哪些模型可用，直接在腳本裡執行。
@@ -185,8 +181,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *祝編程愉快！如果本指南幫助你列出模型，歡迎在留言區分享你的客製化技巧。了解更多 AI 模型清單管理方法，能讓專案更順暢。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

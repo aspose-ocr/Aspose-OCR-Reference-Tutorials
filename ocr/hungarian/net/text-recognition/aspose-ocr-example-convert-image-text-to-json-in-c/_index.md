@@ -24,10 +24,6 @@ title: aspose ocr példa – Kép szövegének konvertálása JSON-re C#-ban
 url: /hu/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr példa – Kép szövegének JSON formátumba konvertálása C#-ban
 
 Valaha is szükséged volt egy **aspose ocr example**-re, amely nem csak beolvas egy képet, hanem rendezett JSON-t is kiad a további feldolgozáshoz? Nem vagy egyedül. Sok projektben—számlázási automatizálás, nyugták beolvasása vagy akár egyszerű dokumentumarchiválás—fejlesztők ugyanabba a problémába ütköznek: „Hogyan kapom meg az OCR eredményt egy olyan formátumban, amelyet az API-m szeret?”
@@ -229,8 +225,3 @@ A példa egyetlen képre fókuszál, de könnyen bejárhatod az egyes oldalak k�
 Ha a következő lépést keresed, próbáld meg összekapcsolni ezt a tutorialt egy **C# OCR tutorial**-lal, amely a JSON‑t feltölti az Azure Cognitive Search‑be, vagy kísérletezz a számlák táblázatainak kinyerésével. Az ég a határ, amint a JSON a kezedben van.
 
 Van egy saját trükköd, amit meg szeretnél osztani? Hagyj kommentet, forkold a repót, vagy pingelj a GitHub‑on. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /cs/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat obdélníky pro odstavce v OCR rozpoznávání obrazu
 
 ## Úvod
@@ -129,10 +125,3 @@ V tomto tutoriálu jsme ukázali **jak extrahovat obdélníky** pro odstavce pom
 **Poslední aktualizace:** 2025-12-17  
 **Testováno s:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

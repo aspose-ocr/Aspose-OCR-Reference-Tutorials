@@ -52,10 +52,6 @@ title: التعرف على النص من الصورة في جافا – دليل
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في Java – دليل OCR كامل
 
 إذا كنت بحاجة إلى **التعرف على النص من صورة** في تطبيق Java، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. بنهاية الدليل ستتمكن من استخراج النص من ملفات الصور، تحسين دقة OCR، وتشغيل OCR على ملفات PNG مع دعم المعالجة المتعددة النوى وGPU.
@@ -217,8 +213,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 بدمج كل ما سبق، إليك فئة مستقلة يمكنك نسخها ولصقها في بيئة التطوير IDE، إضافة تبعية Maven المناسبة، وتشغيلها فورًا:
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -226,8 +220,3 @@ try (Stream<Path> files = Files.list(dir)) {
 - [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [صورة إلى نص Java: تحويل الصورة إلى نص باستخدام Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

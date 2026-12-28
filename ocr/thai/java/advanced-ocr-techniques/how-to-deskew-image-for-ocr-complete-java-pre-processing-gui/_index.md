@@ -59,10 +59,6 @@ title: วิธี deskew ภาพสำหรับ OCR – คู่มื�
 url: /th/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพสำหรับ OCR – คู่มือการเตรียมการล่วงหน้าด้วย Java อย่างครบถ้วน
 
 เคยสงสัย **how to deskew image** ไฟล์ก่อนนำเข้าสู่เครื่อง OCR หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น ใบแจ้งหนี้ที่สแกน, ฟอร์มเขียนมือ, หรือคลังหนังสือพิมพ์เก่า—การสแกนที่เอียงสามารถทำให้ความแม่นยำของการจดจำลดลง ข่าวดีคือ เพียงไม่กี่บรรทัดของ Java และไลบรารี Aspose OCR คุณก็สามารถทำให้ภาพตรง, ทำความสะอาด, และทำให้เป็นภาพขาว‑ดำ เพื่อให้เครื่อง OCR อ่านได้อย่างมืออาชีพ
@@ -248,10 +244,3 @@ Total                $6.50
 - [การเตรียมภาพสำหรับ OCR ใน Java เพื่อเพิ่มความแม่นยำและดึงข้อความ](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [ลดสัญญาณรบกวนของภาพใน OCR ด้วย Aspose – คู่มือ Java ฉบับเต็ม](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [คำนวณมุมเอียงด้วย Aspose OCR Java – คู่มือเต็ม](/ocr/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

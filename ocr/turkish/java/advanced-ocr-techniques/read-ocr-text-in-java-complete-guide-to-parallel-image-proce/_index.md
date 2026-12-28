@@ -54,10 +54,6 @@ title: Java'da OCR Metnini Okuma – Paralel Görüntü İşleme İçin Tam Kıl
 url: /tr/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR Metni Okuma – Paralel Görüntü İşleme İçin Tam Kılavuz
 
 Hiç bir klasördeki fotoğraflardan **OCR metni okuma** ihtiyacı hissettiniz ama işlemin sonsuza kadar süreceğini düşündünüz mü? Java'nın aynı anda onlarca resmi işleyip yiyebileceğini merak eden ilk kişi siz değilsiniz. İyi haber? Aspose OCR ile **görüntülerden metin çıkarabilir**, **görüntüleri metne dönüştürebilir** ve hatta sadece birkaç satır kodla **paralel OCR işleme** başlatabilirsiniz.  
@@ -313,8 +309,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ biểu mẫu bằng Aspose OCR – Hướng
 url: /vi/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ biểu mẫu bằng Aspose OCR – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **trích xuất văn bản từ biểu mẫu** nhưng toàn bộ trang lại đầy ồn ào? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đấu tranh với PDF, hoá đơn đã quét, hoặc các bảng khảo sát viết tay trong đó chỉ một trường dữ liệu quan trọng. Tin tốt? Bạn có thể chỉ định cho Aspose OCR chỉ nhìn vào phần bạn quan tâm, bỏ qua phần còn lại.  
@@ -247,8 +243,3 @@ Nếu bạn dự định chạy này như một dịch vụ nền, bọc logic t
 ## Kết luận
 
 Bạn giờ đã có một cách tiếp cận vững chắc, sẵn sàng sản xuất để **trích xuất văn bản từ biểu mẫu** bằng Aspose OCR. Bằng cách tập trung vào một hình chữ nhật cụ thể
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

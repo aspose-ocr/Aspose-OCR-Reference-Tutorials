@@ -24,10 +24,6 @@ title: c# tutorial OCR – Convierte imágenes en PDFs buscables
 url: /es/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# ocr – Convierte imágenes en PDFs buscables
 
 ¿Alguna vez te has preguntado cómo **reconocer texto en imágenes** en un proyecto C# sin buscar servicios de terceros? No estás solo. En muchas aplicaciones del mundo real—piensa en escáneres de facturas, rastreadores de recibos o archivos de documentos multilingües—los desarrolladores necesitan un motor OCR confiable, local, que también proporcione puntuaciones de confianza.  
@@ -224,8 +220,3 @@ Todo eso es posible con solo unas cuantas líneas, una prueba gratuita de Aspose
 ---
 
 ![imagen de ejemplo del tutorial c# ocr](https://example.com/placeholder-image.jpg "imagen de ejemplo del tutorial c# ocr")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

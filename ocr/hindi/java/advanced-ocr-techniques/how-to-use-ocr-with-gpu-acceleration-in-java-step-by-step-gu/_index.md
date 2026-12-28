@@ -52,10 +52,6 @@ title: Java में OCR और GPU के साथ टेक्स्ट इ�
 url: /hi/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR और GPU के साथ जावा में टेक्स्ट इमेज को कैसे पहचानें
 
 क्या आप कभी सोचते रहे हैं **OCR का उपयोग कैसे करें** ताकि आप तस्वीर से टेक्स्ट निकाल सकें बिना लाखों लाइनों का कोड लिखे? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस स्कैनिंग, रसीद प्रोसेसिंग, या सिर्फ पुराने दस्तावेज़ों को डिजिटल बनाना—में डेवलपर्स को **टेक्स्ट इमेज** फ़ाइलों को पहचानने का भरोसेमंद तरीका चाहिए, विशेषकर PNG फ़ाइलों का, जो अक्सर साफ़ और उच्च‑रिज़ॉल्यूशन ग्राफ़िक्स रखती हैं।  
@@ -249,11 +245,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [जावा में इमेज OCR को प्री‑प्रोसेस करके सटीकता बढ़ाएँ और टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Εικόνα σ�
 url: /el/net/text-recognition/create-searchable-pdf-from-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Εικόνα σε C# – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αναζητήσιμο PDF** από μια σαρωμένη σύμβαση αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι· πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν ασχολούνται για πρώτη φορά με ροές εργασίας που βασίζονται σε OCR. Τα καλά νέα είναι ότι με λίγες γραμμές C# και Aspose OCR μπορείτε να μετατρέψετε οποιοδήποτε bitmap (TIFF, JPEG, PNG…) σε αναζητήσιμο PDF σε δευτερόλεπτα.  
@@ -241,8 +237,3 @@ A: Ναι. Ο δημιουργός PDF ενσωματώνει αυτόματα �
 
 * Δοκιμάστε να μετατρέψετε ολόκληρο φάκελο σαρώσεων σε ένα ενιαίο συγχωνευμένο αναζητήσιμο PDF.  
 * Πειραματιστείτε με τις δυνατότητες κρυπτογράφησης του Aspose PDF για
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

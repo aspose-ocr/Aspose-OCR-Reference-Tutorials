@@ -52,10 +52,6 @@ title: كيفية استخراج نص PDF باستخدام OCR في بايثون
 url: /ar/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج نص PDF باستخدام OCR في بايثون – دليل كامل
 
 هل تساءلت يومًا **كيف تستخرج محتوى PDF** عندما يكون الملف مجرد صورة ممسوحة ضوئيًا؟ لست وحدك. في العديد من المشاريع الواقعية—مثل العقود، الفواتير، أو الأرشيفات التاريخية—الـ PDF الذي تستلمه لا يحتوي على نص قابل للتحديد. الخبر السار؟ بضع أسطر من بايثون يمكنها تحويل تلك الصفحات التي لا تحتوي على نص إلى نص قابل للبحث والتحرير.
@@ -228,7 +224,6 @@ print(full_text)
 
 ![How to extract PDF using OCR in Python](image.png "How to extract PDF using OCR in Python")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -236,8 +231,3 @@ print(full_text)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

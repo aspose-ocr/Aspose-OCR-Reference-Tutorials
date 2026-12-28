@@ -23,10 +23,6 @@ title: c# OCR tutorial – wyodrębnianie arabskiego tekstu z obrazów
 url: /pl/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Wyodrębnianie arabskiego tekstu z obrazów
 
 Kiedykolwiek potrzebowałeś **c# ocr tutorial**, który naprawdę działa na dokumentach arabskich? Nie jesteś sam. W wielu projektach napotykamy na problem przy próbie **wyodrębnienia arabskiego tekstu** z zeskanowanego obrazu, a typowe fragmenty „image to text c#” albo nie obsługują języka, albo wymagają mnóstwa konfiguracji.
@@ -212,8 +208,3 @@ Masz teraz solidne podstawy do zadań **rozpoznawania tekstu na obrazie** — ni
 Masz pytania lub trudny obraz, który nie chce współpracować? Dodaj komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania i miłego przekształcania obrazów w przeszukiwalny tekst!  
 
 ![c# ocr tutorial wyodrębniający arabski tekst z obrazu](https://example.com/placeholder-image.jpg "c# ocr tutorial – wyodrębnianie arabskiego tekstu z obrazu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách sửa lỗi OCR – Trích xuất văn bản từ hình ảnh bằn
 url: /vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sửa Lỗi OCR – Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước
 
 Nếu bạn từng cần **trích xuất văn bản từ hình ảnh** trong một dự án Python và gặp rắc rối với kết quả OCR lộn xộn, bạn đang ở đúng chỗ. Trong nhiều kịch bản tự động hoá—xử lý hoá đơn, quét biên lai, hoặc số hoá tài liệu lịch sử—thách thức đầu tiên là biến một bức ảnh thành văn bản sạch, có thể tìm kiếm được. Hướng dẫn này cho thấy **cách sửa lỗi OCR** bằng công cụ kiểm tra chính tả AI của Aspose, đồng thời đề cập đến các bước cần thiết để **tải ảnh cho OCR** và nhận kết quả đáng tin cậy.
@@ -200,11 +196,6 @@ A: Có. Dùng `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"]
 ---
 
 ![Ví dụ trích xuất văn bản từ hình ảnh](extract_text_image.png "Trích xuất văn bản từ hình ảnh với Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

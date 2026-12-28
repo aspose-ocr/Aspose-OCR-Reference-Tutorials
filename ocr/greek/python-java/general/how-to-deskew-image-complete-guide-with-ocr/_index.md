@@ -25,10 +25,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση μιας Εικόνας – Πλήρης Οδηγός με OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** που προήλθε από ένα φθηνό σαρωτή; Δεν είστε μόνοι. Μια στραβή σελίδα φαίνεται ακατάστατη, και πιο σημαντικό, η κλίση μπορεί να διαταράξει οποιονδήποτε μηχανισμό OCR που προσπαθεί να **αναγνωρίσει κείμενο από εικόνα**.  
@@ -203,8 +199,3 @@ print(recognized_text)
 ---
 
 *Καλό κώδικα! Αν αντιμετωπίσετε πρόβλημα, αφήστε ένα σχόλιο παρακάτω—θα χαρώ να σας βοηθήσω να βελτιώσετε τη διαδικασία.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

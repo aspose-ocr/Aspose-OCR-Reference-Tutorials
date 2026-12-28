@@ -70,10 +70,6 @@ title: Hur man konverterar bild till sträng med Aspose OCR i Java
 url: /sv/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar bild till sträng med Aspose OCR i Java
 
 Om du snabbt och pålitligt behöver **konvertera bild till sträng**, är Aspose OCR för Java en av de mest exakta, färdiga lösningarna. Oavsett om du har ett skannat kvitto, en PNG‑skärmdump av en etikett eller en flersidig PDF som du vill omvandla till sökbar text, går den här handledningen igenom varje steg – från att lägga till biblioteket i ditt projekt, ladda bilden, känna igen tecknen och slutligen använda den resulterande strängen i din applikation.
@@ -282,10 +278,3 @@ A: Nej. Aspose OCR är ett rent Java‑bibliotek; alla inhemska komponenter är 
 - [Aspose Ocr Java Konvertera bild till HTML Fullständig steg‑för‑steg‑guide](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Batch Image Ocr i Java Extrahera text från PNG‑filer snabbt](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Detektera språk i bild med Aspose Ocr Java‑handledning](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

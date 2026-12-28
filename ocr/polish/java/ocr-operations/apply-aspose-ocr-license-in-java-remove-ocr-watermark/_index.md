@@ -52,10 +52,6 @@ title: Zastosuj licencję Aspose OCR w Javie – usuń znak wodny OCR
 url: /pl/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosowanie licencji Aspose OCR w Javie – Usunięcie znaku wodnego OCR
 
 Zastanawiałeś się kiedyś, jak **apply Aspose OCR license** w projekcie Java bez napotkania przerażającego znaku wodnego oceny? Nie jesteś jedyny. W momencie, gdy wypróbujesz darmową wersję próbną, każdy zeskanowany obraz jest oznaczony szarym nakładką „Aspose Evaluation”, co może sprawić, że nawet najczystszy dokument wygląda nieprofesjonalnie.  
@@ -260,8 +256,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Rozpoznawanie obrazu tekstowego za pomocą Aspose OCR – pełny samouczek Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Obliczanie kąta pochylenia za pomocą Aspose OCR Java – pełny przewodnik](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

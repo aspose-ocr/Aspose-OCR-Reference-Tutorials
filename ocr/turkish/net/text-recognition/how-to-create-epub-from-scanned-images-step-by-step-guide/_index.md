@@ -25,10 +25,6 @@ title: Taranmış Görüntülerden ePub Oluşturma – Adım Adım Kılavuz
 url: /tr/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarama Görüntülerinden ePub Oluşturma – Tam C# Öğreticisi
 
 Bir kitap sayfasının fotoğrafından **ePub nasıl oluşturulur** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici eski kağıt kitapları dijital ePub dosyalarına dönüştürmek zorunda, ancak süreç çoğu zaman resmi olmayan bir bulmacayı birleştirmek gibi hissettirir.  
@@ -298,8 +294,3 @@ Yukarıdaki eksiksiz kod örneğiyle, okunabilir herhangi bir taramayı anında 
 
 *İş akışını gösteren görsel (alt metin: “tarama görüntüsünden epub oluşturma Aspose OCR ve ePub kütüphaneleri kullanarak”)*  
 ![tarama görüntüsünden epub oluşturma Aspose OCR ve ePub kütüphaneleri kullanarak](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /hu/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a szálak számát az OCR pontosságának javítása érdekében
 
 ## Bevezetés
@@ -133,10 +129,3 @@ A **Threads Count** beállítása egyszerű, de hatékony módja a **OCR pontoss
 **Legutóbb frissítve:** 2026-04-29  
 **Tesztelve:** Aspose.OCR 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

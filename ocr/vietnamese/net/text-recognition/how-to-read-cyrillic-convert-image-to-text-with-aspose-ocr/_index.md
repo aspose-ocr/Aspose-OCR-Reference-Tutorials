@@ -23,10 +23,6 @@ title: 'Cách đọc chữ Cyrillic: Chuyển ảnh thành văn bản với Aspo
 url: /vi/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Cyrillic: Chuyển Hình Ảnh Thành Văn Bản với Aspose OCR
 
 Bạn có bao giờ tự hỏi **cách đọc Cyrillic** trực tiếp từ ảnh chụp màn hình hoặc tài liệu đã quét không? Bạn không phải là người duy nhất—các nhà phát triển luôn cần trích xuất văn bản tiếng Nga từ hình ảnh cho việc nhập dữ liệu, bản địa hoá, hoặc đào tạo chatbot. Tin tốt? Chỉ với vài dòng C# và Aspose OCR, bạn có thể **chuyển hình ảnh thành văn bản** ngay lập tức.
@@ -178,8 +174,3 @@ Bạn vừa chuyển một PNG tĩnh thành các ký tự Cyrillic có thể ch�
 Bạn có thể thay đổi mã ngôn ngữ thành `"uk"` cho tiếng Ukraina hoặc `"bg"` cho tiếng Bulgaria—Aspose OCR hỗ trợ toàn bộ họ Cyrillic.
 
 Có câu hỏi về các trường hợp đặc biệt hoặc tối ưu hiệu năng? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

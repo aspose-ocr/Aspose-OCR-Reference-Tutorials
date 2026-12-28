@@ -23,10 +23,6 @@ title: Kép ferdeségének eltávolítása – Teljes OCR előfeldolgozási útm
 url: /hu/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép ferdeségének eltávolítása – Teljes OCR előfeldolgozási útmutató
 
 Valaha is szükséged volt **kép ferdeségének eltávolítása** előtt, hogy egy OCR motorba tápláld? Nem vagy egyedül — beolvasott dokumentumok, nyugták fényképei vagy képernyőképek gyakran ferde érkeznek, és ez a kis szög tönkreteheti a szövegfelismerést.  
@@ -240,8 +236,3 @@ Bemutattuk, hogyan **remove skew from image**, **reduce noise in image**, és **
 Készen állsz a következő lépésre? Próbáld ki a `BinarizeFilter` hozzáadását a fekete‑fehér kimenet kényszerítéséhez, vagy kísérletezz különböző `ContrastBoostFilter` szintekkel, hogy lásd, hogyan befolyásolják a felismerési pontosságot. Minél többet játszol a csővezetékkel, annál jobban megérted, hogyan járul hozzá minden szűrő egy tiszta OCR eredményhez.
 
 Boldog kódolást, és legyenek a képeid mindig egyenesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

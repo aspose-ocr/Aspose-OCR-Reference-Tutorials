@@ -24,10 +24,6 @@ title: Cara Mencatat AI dengan Aspose OCR – Contoh Logger Kustom
 url: /id/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mencatat AI dengan Aspose OCR – Contoh Logger Kustom
 
 Pernah bertanya-tanya **bagaimana cara mencatat AI** saat Anda bermain dengan Aspose OCR? Mungkin Anda sudah mencoba logger konsol bawaan dan berpikir, “Itu sudah cukup, tapi bisakah saya membuatnya lebih cantik atau mengirim log ke file?” Anda tidak sendirian. Dalam tutorial ini kami akan membahas contoh **logger kustom** secara lengkap, menunjukkan kode tepat yang Anda perlukan, dan menjelaskan *mengapa* setiap bagian penting.
@@ -232,8 +228,3 @@ Selamat coding, semoga log Anda selalu sejelas hasil OCR Anda!
 ---
 
 ![tangkapan layar cara mencatat ai](image.png "contoh cara mencatat ai")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

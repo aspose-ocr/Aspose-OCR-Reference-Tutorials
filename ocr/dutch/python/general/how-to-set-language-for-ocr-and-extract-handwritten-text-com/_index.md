@@ -25,10 +25,6 @@ title: Hoe de taal voor OCR instellen en handgeschreven tekst extraheren – Com
 url: /nl/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de taal in te stellen voor OCR en handgeschreven tekst te extraheren – Complete gids
 
 Heb je je ooit afgevraagd **hoe je de taal** op je OCR‑engine instelt zodat deze daadwerkelijk de tekens begrijpt die je nodig hebt? Misschien heb je een foto van een boodschappenlijst, een notitie van een vergadering, of een schetsachtig diagram en krijg je de tekst niet eruit. Het goede nieuws? Je hebt geen PhD in computer vision nodig—slechts een paar regels Python en de juiste vlaggen.
@@ -221,8 +217,3 @@ We hebben behandeld **hoe je de taal** op een OCR‑engine instelt, de handgesch
 Probeer nu verschillende taalpakketten, verwerk een map met afbeeldingen in batch, of integreer deze logica in een webservice die JSON‑resultaten teruggeeft. De basis blijft hetzelfde, en de flexibiliteit van de `ocr`‑bibliotheek betekent dat je je kunt aanpassen aan bijna elk gebruiksscenario.
 
 Heb je vragen over randgevallen, prestaties, of het uitbreiden van het script naar andere talen? Laat een reactie achter of ping me op GitHub – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

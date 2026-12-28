@@ -59,10 +59,6 @@ title: Získání podporovaných znaků OCR v Pythonu – Kompletní průvodce
 url: /cs/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání podporovaných znaků OCR v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **získat podporované znaky OCR** pro konkrétní jazyk, když si pohráváte s OCR enginem? Nejste sami. Ať už stavíte skener účtenek nebo vícejazyčný parser dokumentů, vědět přesně, které glyfy váš engine dokáže rozpoznat, je záchrana. V tomto tutoriálu projdeme celý proces – instalaci knihovny, nastavení jazyka a nakonec výpis těchto znaků – takže během několika minut můžete ladit a dolaďovat svůj OCR pipeline.
@@ -284,8 +280,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

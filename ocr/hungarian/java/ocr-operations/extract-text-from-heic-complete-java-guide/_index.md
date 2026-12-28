@@ -19,10 +19,6 @@ title: Szöveg kinyerése HEIC-ből – Teljes Java útmutató
 url: /hu/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HEIC‑ből szöveg kinyerése – Teljes Java útmutató
 
 Gondoltad már, hogyan **HEIC‑ből szöveget nyerhetsz ki** anélkül, hogy először JPEG‑re vagy PNG‑re konvertálnád? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy mobilalkalmazás egy `.heic` fotót ad nekik, és a beágyazott szöveget kell indexelni vagy elemezni. A jó hír? Az Aspose OCR for Java‑val **HEIC‑ből szöveget nyerhetsz ki** közvetlenül – nincs szükség extra konverziós lépésre.  
@@ -246,8 +242,3 @@ Most már:
 A következő lépésként érdemes lehet **az OCR eredményt beágyazni egy kereshető indexbe** (pl. Elasticsearch) vagy **képelőfeldolgozást hozzáadni** a pontosság növelése érdekében alacsony kontrasztú HEIC fotókon. A lehetőségek végtelenek – kísérletezz, mérj, és iterálj.
 
 Van kérdésed, vagy elakadtál egy makacs HEIC fájlnál? Írj egy megjegyzést alul, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

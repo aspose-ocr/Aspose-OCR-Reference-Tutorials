@@ -47,10 +47,6 @@ title: OCR을 사용하여 이미지에서 텍스트 추출 – 완전한 Java �
 url: /ko/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR을 사용해 텍스트 추출 – 완전한 Java 가이드
 
 머리카락을 뽑을 정도로 힘들게 **이미지에서 OCR을 사용해 텍스트를 추출**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 오래된 문서를 디지털화하거나, 검색 가능한 아카이브를 구축하거나, 스크린샷을 편집 가능한 텍스트로 바꾸고 싶을 때, “이미지에서 OCR을 사용해 텍스트를 추출” 워크플로를 마스터하면 수많은 시간을 절약할 수 있습니다.
@@ -268,8 +264,3 @@ A: 이미지를 전처리하십시오: DPI를 300 이상으로 높이고, 대비
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

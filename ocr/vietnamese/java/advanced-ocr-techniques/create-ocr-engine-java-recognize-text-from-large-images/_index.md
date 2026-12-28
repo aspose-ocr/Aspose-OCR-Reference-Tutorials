@@ -52,10 +52,6 @@ title: Trích xuất văn bản từ TIFF bằng Aspose OCR trong Java
 url: /vi/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ TIFF bằng Aspose OCR trong Java  
 
 Nếu bạn cần **extract text from TIFF** các tệp có kích thước hàng chục hoặc hàng trăm megabyte, hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng cho sản xuất. Bạn sẽ học cách tạo một công cụ OCR trong Java, truyền tải một TIFF khổng lồ qua `InputStream`, và nhận được văn bản Unicode chính xác mà không làm cạn kiệt bộ nhớ heap của JVM.
@@ -319,8 +315,3 @@ A: Công cụ có thể xử lý các hình ảnh lên tới vài gigabyte, ch�
 - [Nhận dạng Văn bản từ Hình ảnh với Hướng dẫn Aspose Ocr Java](/ocr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/)
 - [Trích xuất Văn bản từ Hình ảnh với Hướng dẫn Nhanh Aspose Ocr Java](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Nhận dạng Văn bản Hình ảnh sử dụng Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

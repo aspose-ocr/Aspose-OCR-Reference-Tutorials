@@ -51,12 +51,6 @@ url: /zh/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别 OCR 图像识别中的表格
 
 ## 介绍
@@ -203,10 +197,3 @@ A: 在获取 `result.RecognitionText` 后，您可以解析行列并使用标准
 - [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/net/text-recognition/get-recognition-result/)
 - [如何通过在 OCR 中准备矩形从图像中提取文本](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [如何 OCR 图像 – 在 OCR 图像识别中对图像执行 OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

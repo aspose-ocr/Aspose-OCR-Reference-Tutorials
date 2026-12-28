@@ -66,8 +66,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -80,10 +80,6 @@ title: Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn trí
   bản
 url: /vi/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn trích xuất văn bản đầy đủ
 
@@ -299,8 +295,3 @@ consectetur adipiscing elit.
 
 **H: Script có hỗ trợ xử lý hàng loạt không?**  
 Đ: Có. Đơn giản gói `perform_ocr` trong một vòng lặp qua danh sách các đường dẫn tệp,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

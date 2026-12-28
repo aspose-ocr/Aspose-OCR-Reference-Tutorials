@@ -62,10 +62,6 @@ title: สร้าง Logger คอนโซลใน C# – คู่มือ
 url: /th/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Console Logger ใน C# – คู่มือเต็มสำหรับเปิดใช้งาน Auto‑Download & การแก้ไขข้อความ OCR
 
 เคยสงสัยไหมว่า **จะสร้าง console logger** ในแอป .NET console อย่างไร พร้อมกับให้ Aspose AI engine ดาวน์โหลดโมเดลโดยอัตโนมัติ? หากคุณกำลังเจอกับผลลัพธ์ OCR ที่ไม่คงที่ คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะเชื่อมต่อ logger อย่างง่าย เปิด **enable auto download** สำหรับโมเดล AI และสุดท้าย **correct OCR text** ด้วย post‑processor ตรวจสอบการสะกดของ Aspose. เมื่อเสร็จคุณจะได้ตัวอย่างที่พร้อมรันซึ่งทำทั้งสามอย่างโดยไม่มีขั้นตอนลับใด ๆ
@@ -354,8 +350,3 @@ This is a test
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

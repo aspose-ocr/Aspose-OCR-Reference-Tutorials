@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR
 url: /vi/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn Auto‑Rotate OCR & Deskew
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng tệp lại được chụp ở góc kỳ lạ? Đó là một vấn đề phổ biến—đặc biệt khi bạn làm việc với hoá đơn đã quét, biên lai chụp ảnh, hoặc các PDF lệch. Tin tốt là bạn không cần tự viết thuật toán xoay. Bằng cách sử dụng tính năng *auto rotate OCR* tích hợp sẵn của Aspose OCR, bạn có thể để engine tự chỉnh thẳng ảnh và sau đó **trích xuất văn bản từ hình ảnh** trong một bước liền mạch.
@@ -211,8 +207,3 @@ Chúng ta vừa minh họa cách **trích xuất văn bản từ hình ảnh** t
 Hãy thử nghiệm với các batch lớn hơn, ngôn ngữ khác nhau, hoặc thậm chí tích hợp kết quả vào PDF có thể tìm kiếm. Khi engine OCR chịu trách nhiệm phần nặng, bạn có thể tập trung vào những gì thực sự quan trọng.
 
 **Sẵn sàng nâng cấp quy trình tài liệu của mình?** Lấy mã nguồn, chỉ định tới các ảnh của bạn, và xem các góc quay biến mất. Nếu gặp khó khăn, hãy để lại bình luận bên dưới—chúc lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

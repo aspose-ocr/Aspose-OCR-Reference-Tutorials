@@ -22,10 +22,6 @@ title: How to Batch OCR in C# – Fast Way to Extract Text PNG Files
 url: /net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Batch OCR in C# – Fast Way to Extract Text PNG Files
 
 Ever wondered **how to batch OCR** a whole folder of screenshots without writing a loop for each file? You're not the only one. In many projects—think invoice digitization or archival of scanned receipts—you end up with dozens, sometimes hundreds, of PNG files that need their text extracted. The good news? With Aspose.OCR you can **extract text PNG** images in parallel, and the whole process can be wrapped up in just a few lines of C#.
@@ -242,8 +238,3 @@ You now have a solid, production‑ready recipe for **how to batch OCR** a direc
 Ready for the next step? Try swapping the callback to push results into a database, or add image pre‑processing (e.g., deskew) before OCR. The pattern scales nicely, so you can adapt it to any batch‑processing scenario you encounter.
 
 Happy coding, and may your OCR pipelines be fast and error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

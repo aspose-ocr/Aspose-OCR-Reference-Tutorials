@@ -23,10 +23,6 @@ title: Pra‑pemrosesan OCR Gambar di C# – Panduan Lengkap dengan Filter
 url: /id/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra‑proses OCR Gambar di C# – Panduan Lengkap dengan Filter
 
 Pernah kesulitan **preprocess image OCR** karena pemindaian Anda miring, berbutir, atau sulit dibaca? Anda tidak sendirian. Dalam banyak proyek dunia nyata, foto kwitansi yang goyah atau formulir yang dipindai berisik dapat membuat mesin OCR menghasilkan teks tak terbaca alih‑alih data yang berguna.  
@@ -192,8 +188,3 @@ Dalam panduan ini kami **preprocess image OCR** dengan menambahkan serangkaian f
 Ingat, kunci OCR yang bagus bukan hanya engine yang kuat—tetapi input yang bersih. Dengan mengurangi noise gambar dan menyelaraskan teks secara tepat, Anda memberi recognizer peluang terbaik untuk berhasil.  
 
 Silakan bereksperimen dengan nilai filter, coba format gambar lain, atau gabungkan pendekatan ini dengan pustaka Aspose lainnya. Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi Aspose untuk penjelasan lebih mendalam tentang setiap kelas filter. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

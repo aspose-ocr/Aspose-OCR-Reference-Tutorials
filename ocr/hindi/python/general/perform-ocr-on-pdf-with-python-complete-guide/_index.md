@@ -52,10 +52,6 @@ title: Python के साथ PDF पर OCR करें – पूर्ण �
 url: /hi/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF पर OCR करें – पूर्ण गाइड
 
 क्या आपको **PDF पर OCR करने** की ज़रूरत पड़ी है लेकिन शुरू कहाँ से करें, समझ नहीं आया? शायद आपके पास स्कैन किए हुए अनुबंधों का ढेर है, या एक बड़ा हैंडबुक है जो आपके सामान्य टेक्स्ट‑एक्सट्रैक्टर से नहीं निकल रहा। संक्षेप में, आप **PDF को OCR के लिए लोड** करना चाहते हैं, टेक्स्ट निकालना चाहते हैं, और तेज़ प्रीव्यू देखना चाहते हैं—बिना अपनी मशीन की मेमोरी को ख़त्म किए।
@@ -306,8 +302,3 @@ Recitals: Whereas, the parties desire to ...
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

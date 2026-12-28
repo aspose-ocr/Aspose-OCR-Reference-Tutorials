@@ -10,10 +10,6 @@ url: /el/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα – Αναγνώριση Γραμμής με Aspose.OCR
 
 ## Εισαγωγή
@@ -156,10 +152,3 @@ Console.WriteLine("RecognizeLine executed successfully");
 **Τελευταία Ενημέρωση:** 2026-02-22  
 **Δοκιμή Με:** Aspose.OCR 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: รู้จำข้อความจีนแบบออฟไลน�
 url: /th/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจีนแบบออฟไลน์ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **จดจำข้อความจีน** จากเอกสารสแกน แต่แอปของคุณทำงานบนเครื่องที่ไม่มีอินเทอร์เน็ตหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลาย ๆ สถานการณ์ขององค์กรหรืออุปกรณ์ขอบ (edge‑device) เครือข่ายอาจถูกไฟร์วอลล์บล็อกหรือไม่มีให้ใช้งานเลย ดังนั้นคุณจึงต้องทำให้เครื่องมือ OCR ทำงานแบบออฟไลน์โดยสมบูรณ์  
@@ -206,8 +202,3 @@ Aspose.OCR สามารถจัดการ PDF ได้โดยตรง 
 ---  
 
 ![ภาพหน้าจอคอนโซลแสดงข้อความจีนที่จดจำได้](/images/recognize-chinese-text-console.png "ผลลัพธ์คอนโซลจดจำข้อความจีน")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

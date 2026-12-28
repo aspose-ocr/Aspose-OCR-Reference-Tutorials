@@ -72,10 +72,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام Aspose OCR & AI
 
 هل احتجت يوماً إلى التعرف على النص من صورة لكنك لم تكن متأكدًا أي مكتبة ستوفر لك السرعة والدقة معًا؟ لست وحدك. في هذا الدليل سنستعرض مثالًا كاملاً من البداية إلى النهاية يوضح **كيفية تحميل الصورة للـ OCR**، **إجراء الـ OCR على الصورة**، ثم تحسين النتيجة باستخدام معالج Aspose AI. في النهاية ستحصل على سكريبت جاهز للتنفيذ يحول ملف PNG إلى نص نظيف وقابل للبحث.
@@ -277,8 +273,3 @@ Thank you for your business!
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [تحويل الصورة إلى نص – إجراء OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [استخراج نص الصورة بلغة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

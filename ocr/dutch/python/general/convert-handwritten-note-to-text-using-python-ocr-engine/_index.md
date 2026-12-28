@@ -63,10 +63,6 @@ title: Handgeschreven notitie naar tekst converteren met Python OCR-engine
 url: /nl/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handgeschreven notitie omzetten naar tekst met Python OCR-engine
 
 Heb je je ooit afgevraagd hoe je **handgeschreven notitie naar tekst kunt omzetten** zonder uren te hoeven typen? Je bent niet de enige—studenten, onderzoekers en kantoormedewerkers stellen diezelfde vraag. Het goede nieuws? Een paar regels Python‑code, gecombineerd met een degelijke OCR‑engine, kan het zware werk voor je doen.
@@ -261,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

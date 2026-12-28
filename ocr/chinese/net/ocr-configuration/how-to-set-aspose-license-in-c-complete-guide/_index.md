@@ -60,10 +60,6 @@ title: 如何在 C# 中设置 Aspose 许可证 – 步骤指南
 url: /zh/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中设置 Aspose 许可证 – 步骤‑by‑step 指南
 
 如果您需要 **在 C# 中设置 Aspose 许可证**，而不在可执行文件旁留下松散的 `.lic` 文件，您来对地方了。将许可证嵌入到程序集可以保持部署整洁，防止许可证意外丢失，并确保 OCR 引擎每次都以完整授权模式运行。在本教程中，您将学习如何嵌入许可证文件、检索清单资源流，以及将许可证应用于 `OcrEngine` ——全部使用纯 C# 实现。
@@ -299,9 +295,3 @@ License active: True
 - [阅读 .NET 中嵌入资源的完整指南以设置 Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [如何在 Aspose OCR 中逐步应用许可证 C 指南](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [如何在 C 中使用 Aspose OCR 引擎批量 OCR](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

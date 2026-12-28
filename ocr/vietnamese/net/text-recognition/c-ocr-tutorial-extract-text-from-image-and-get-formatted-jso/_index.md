@@ -23,10 +23,6 @@ title: Hướng dẫn OCR bằng C# – Trích xuất văn bản từ hình ản
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Trích xuất Văn bản từ Hình ảnh và Định dạng Đầu ra JSON
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản từ hình ảnh** trong một dự án C# mà không phải vật lộn với xử lý pixel mức thấp? Đó là vấn đề mà *c# ocr tutorial* này giải quyết. Chỉ trong vài phút, bạn sẽ thấy cách **tải hình ảnh cho ocr**, chạy Aspose OCR, và **định dạng đầu ra json** để có thể đưa dữ liệu thẳng vào API hoặc cơ sở dữ liệu của mình.
@@ -215,8 +211,3 @@ Nếu gặp khó khăn, hãy kiểm tra lại đường dẫn hình ảnh và ch
 --- 
 
 *Image illustrating the OCR flow (alt text: "c# ocr tutorial diagram showing load image, recognize text, serialize to JSON")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

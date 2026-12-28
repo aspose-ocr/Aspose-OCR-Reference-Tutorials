@@ -9,10 +9,6 @@ url: /cs/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analýza rozvržení OCR – Získání obdélníků řádků z obrázků
 
 ## Úvod
@@ -150,10 +146,3 @@ Gratulujeme! Úspěšně jste **získali OCR obdélníky řádků** pro obrázek
 **Poslední aktualizace:** 2026-02-22  
 **Testováno s:** Aspose.OCR 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

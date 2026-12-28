@@ -56,10 +56,6 @@ title: Πώς να ορίσετε την άδεια Aspose σε C# – πλήρ�
 url: /el/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την άδεια Aspose σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε να **ορίσετε την άδεια Aspose C#** για τη βιβλιοθήκη OCR και να αποφύγετε τους προεπιλεγμένους περιορισμούς δοκιμαστικής έκδοσης, βρίσκεστε στο σωστό μέρος. Αυτό το tutorial σας καθοδηγεί βήμα προς βήμα—από την ανάγνωση του αρχείου `.lic` ως ακατέργαστα bytes μέχρι την τοποθέτηση αυτών των bytes σε ένα `MemoryStream` και τελικά την κλήση του `License.SetLicense`. Στο τέλος θα έχετε ένα επαναχρησιμοποιήσιμο απόσπασμα κώδικα που λειτουργεί σε εφαρμογές κονσόλας, web services, Azure Functions ή οποιοδήποτε έργο .NET 6+.
@@ -188,8 +184,6 @@ public static byte[] ReadEmbeddedLicense(string resourceName)
 **Δοκιμή με:** Aspose.OCR 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-
-
 ## Συχνές ερωτήσεις
 
 **Ε: Μπορώ να ορίσω την άδεια σε μια web εφαρμογή ASP.NET Core;**  
@@ -272,11 +266,3 @@ class LicenseDemo
 - [How To Check Ocr Language Support In C Complete Guide](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [How To Enable Gpu For Aspose Ocr Step By Step Guide](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extract Text From Image With Aspose Ocr Complete C Guide](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

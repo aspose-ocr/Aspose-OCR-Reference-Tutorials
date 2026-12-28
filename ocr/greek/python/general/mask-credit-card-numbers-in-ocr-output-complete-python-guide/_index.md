@@ -26,10 +26,6 @@ title: Απόκρυψη αριθμών πιστωτικών καρτών στη�
 url: /el/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη Αριθμών Πιστωτικών Καρτών – Πλήρης Οδηγός Python
 
 Έχετε ποτέ χρειαστεί να **αποκρύψετε αριθμούς πιστωτικών καρτών** σε κείμενο που προέρχεται απευθείας από μια μηχανή OCR; Δεν είστε μόνοι. Σε ρυθμιζόμενους κλάδους, η αποκάλυψη ενός πλήρους PAN (Primary Account Number) μπορεί να σας βάλει σε πρόβλημα με τους ελεγκτές συμμόρφωσης PCI. Τα καλά νέα; Με λίγες γραμμές Python και το hook post‑processing του AsposeAI, μπορείτε αυτόματα να κρύψετε τα μεσαία οκτώ ψηφία και να παραμείνετε ασφαλείς.
@@ -263,8 +259,3 @@ Date: 2026-04-26
 Έχετε ερωτήσεις σχετικά με edge cases, απόδοση ή πώς να προσαρμόσετε τον κώδικα για διαφορετική βιβλιοθήκη OCR; Αφήστε ένα σχόλιο παρακάτω και ας συνεχίσουμε τη συζήτηση. Καλό coding και παραμείνετε ασφαλείς!  
 
 ![Διάγραμμα που απεικονίζει πώς λειτουργεί η απόκρυψη αριθμών πιστωτικών καρτών σε μια διαδικασία OCR](https://example.com/images/ocr-mask-flow.png "Διάγραμμα της ροής απόκρυψης στην επεξεργασία μετά το OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

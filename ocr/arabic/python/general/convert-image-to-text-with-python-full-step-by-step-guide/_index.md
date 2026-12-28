@@ -24,10 +24,6 @@ title: تحويل الصورة إلى نص باستخدام بايثون – د�
 url: /ar/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص – دليل بايثون كامل
 
 هل احتجت يوماً إلى **تحويل الصورة إلى نص** لكنك حصلت على نتائج فوضوية؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يكون ناتج OCR مليئاً بالأخطاء الإملائية، الرموز العشوائية، أو فواصل الأسطر الخاطئة. الخبر السار؟ ببضع أسطر من بايثون وAspose OCR يمكنك استخراج نص واضح من أي صورة **و** تنظيفه تلقائياً.
@@ -267,8 +263,3 @@ spell_checker.free_resources()
 * تخزين النتائج في قاعدة بيانات متجهات للبحث الدلالي.
 
 جرّبه، عدّل معلمات النموذج، ودع خط أنابيب OCR‑to‑text يصبح أداة أساسية في صندوق أدوات استيعاب البيانات الخاص بك. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

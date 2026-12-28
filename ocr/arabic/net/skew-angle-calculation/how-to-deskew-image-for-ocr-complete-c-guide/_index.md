@@ -22,10 +22,6 @@ title: كيفية تصحيح ميل الصورة للتعرف الضوئي عل�
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة للتعرف الضوئي على الأحرف – دليل C# كامل
 
 هل تساءلت يومًا **how to deskew image** للملفات قبل تمريرها إلى محرك OCR؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما تكون الصورة الممسوحة مائلة قليلًا، أو مليئة بالضوضاء، أو صعبة القراءة. الخبر السار؟ باستخدام Aspose OCR يمكنك تصحيح الإمالة، وتنظيف الصورة، ثم استخراج النص ببضع أسطر من C#.
@@ -228,8 +224,3 @@ Hello World
 برمجة سعيدة، ولتكن صورك دائمًا مستقيمة تمامًا!
 
 ![توضيح لمستند مصحح بعد تصحيح الإمالة](deskewed_example.png "كيفية تصحيح إمالة الصورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Buat PDF yang dapat dicari dari Gambar – Panduan OCR Aspose C#
 url: /id/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang dapat dicari dari Gambar – Panduan C# Aspose OCR
 
 Pernahkah Anda perlu **create searchable PDF** dari gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Mungkin Anda memiliki struk PNG, JPEG dari kontrak, atau bitmap apa pun yang ingin Anda ubah menjadi PDF yang sebenarnya dapat Anda cari. Itu adalah titik sakit yang umum, terutama ketika Anda berurusan dengan pemindaian lama yang menganggur di sebuah folder.
@@ -231,8 +227,3 @@ Anda kini memiliki resep lengkap dan siap produksi untuk **create searchable PDF
 Apa selanjutnya? Cobalah menambahkan watermark, mengenkripsi PDF, atau memasukkan teks yang diekstrak ke indeks pencarian seperti Elasticsearch. Kemungkinannya tak terbatas, dan pola yang sama—load → recognize → save—akan melayani Anda dengan baik untuk alur kerja berbasis OCR apa pun.
 
 Jika Anda mengalami kendala atau memiliki kasus penggunaan menarik untuk dibagikan, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah pemindaian keras kepala menjadi emas yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Extrahování textu z obrázku v Javě – Kompletní OCR Guide
 url: /cs/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v Javě – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když poprvé zkusí číst malajálamštinu, hindštinu nebo jakýkoli ne‑latinský skript z obrázku. Dobrá zpráva? S Aspose OCR to můžete udělat během několika řádků a tento tutoriál vám přesně ukáže, jak.
@@ -213,11 +209,6 @@ Vyzkoušejte jej s různými jazyky, zkuste dávkové zpracování nebo jej prop
 **Testováno s:** Aspose.OCR 23.10 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -254,11 +245,3 @@ System.out.println(ocrResult.getText());
 - [Aspose Ocr Java Příklad Extrahování Textu z Obrázku s GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Detekce jazyka obrázku s Aspose Ocr Java Tutoriál](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extrahování Textu z Formuláře s Aspose Ocr Java Kompletní Průvodce](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

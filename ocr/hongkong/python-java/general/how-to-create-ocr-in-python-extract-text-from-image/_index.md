@@ -20,10 +20,6 @@ title: 如何在 Python 中建立 OCR – 從影像提取文字
 url: /zh-hant/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中建立 OCR – 步驟指南
 
 有沒有想過 **如何建立 OCR**，讓它能讀取你的掃描 PDF、螢幕截圖或手寫筆記？你並不孤單。在許多實務專案中，我們需要 *從影像檔案中擷取文字*，但現成的引擎常常在領域特定詞彙上卡關。
@@ -233,8 +229,3 @@ python run_ocr.py
 若在執行過程中遇到任何問題，歡迎在下方留言，我很樂意協助。也別忘了分享你的成功案例，社群最需要真實的應用經驗。  
 
 **想自動化你的文件處理嗎？** 立即取得程式碼、依需求調整，今天就把像素轉換成可搜尋的文字吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 使用 Aspose AI 对图像进行 OCR – 完整 Python 教程
 url: /zh/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose AI 对图像进行 OCR – 完整 Python 教程
 
 是否曾想过在不与底层 API 纠缠的情况下 **run OCR on image** 文件？你并不孤单。在许多项目中——发票处理、收据扫描或旧文档数字化——从图片中获取干净、可搜索的文本是第一步，也是往往最困难的一步。
@@ -247,8 +243,3 @@ ai.free_resources()
 - [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [提取图像文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

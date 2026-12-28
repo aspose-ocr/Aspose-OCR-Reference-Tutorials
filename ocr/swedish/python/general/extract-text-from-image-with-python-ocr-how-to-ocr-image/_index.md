@@ -56,10 +56,6 @@ title: Extrahera text från bild med Python OCR – Hur man OCR:ar en bild
 url: /sv/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild med Python OCR – Så här OCR:ar du en bild
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek som kan hantera udda tecken som “Ł”, “Ž” eller “ß”? Du är inte ensam. I många verkliga projekt—tänk skannade kvitton, flerspråkig skyltning eller historiska dokument—kan förmågan att **känna igen specialtecken** vara skillnaden mellan en användbar dataset och en återvändsgränd.
@@ -293,8 +289,3 @@ Prova det, justera språkinställningarna, och se hur dina data blir omedelbart 
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

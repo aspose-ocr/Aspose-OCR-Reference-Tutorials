@@ -62,10 +62,6 @@ title: Aocr के साथ हस्तलिखित पाठ को पह
 url: /hi/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aocr के साथ हस्तलेखित टेक्स्ट को पहचानें – पूर्ण Python गाइड
 
 क्या आपने कभी सोचा है कि **हस्तलेखित टेक्स्ट** को फोटो में बिना सिरदर्द के कैसे पहचाना जाए? आप अकेले नहीं हैं। चाहे आप मीटिंग नोट्स को डिजिटल बना रहे हों, फॉर्म प्रोसेस कर रहे हों, या बस मज़े के लिए AI के साथ खेल रहे हों, एक लिखावट से साफ़, सर्चेबल टेक्स्ट निकालना जादू जैसा लगता है।  
@@ -270,8 +266,3 @@ A: Aocr का `recognize()` प्लेन टेक्स्ट रिटर�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

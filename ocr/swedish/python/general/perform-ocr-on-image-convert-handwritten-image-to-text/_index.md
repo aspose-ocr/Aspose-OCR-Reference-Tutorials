@@ -24,10 +24,6 @@ title: Utför OCR på bild – Konvertera handskriven bild till text
 url: /sv/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild – Full‑Stack Handstilig Textutdragning
 
 Har du någonsin behövt **perform OCR on image** filer men varit osäker på om motorn kan läsa rörig handstil? Du är inte ensam. I många verkliga appar—tänk utgift‑kvittoskannrar eller anteckningsverktyg—kommer du att stöta på foton av klotter som måste omvandlas till ren text.  
@@ -223,8 +219,3 @@ Vi har just gått igenom ett konkret exempel på hur man **perform OCR on image*
 Härifrån kan du **extract text from jpg** filer i bulk, mata utdata till en anteckningsapp, eller kombinera med talsyntes för tillgänglighet. Himlen är gränsen, och koden ovan ger dig en solid grund för experiment.  
 
 Har du en variant du vill dela—kanske ett annat filformat eller ett knasigt förbehandlingsknep? Lämna en kommentar, så fortsätter vi samtalet. Lycka till med kodandet, och njut av att förvandla dessa klotter till digitalt guld!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

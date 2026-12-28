@@ -56,10 +56,6 @@ title: Cara Mengaktifkan GPU di Java OCR – Panduan Lengkap Langkah demi Langka
 url: /id/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan GPU di Java OCR – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **bagaimana cara mengaktifkan GPU** untuk optical character recognition di Java? Anda tidak sendirian—para pengembang terus bertanya, “Bisakah saya membuat OCR lebih cepat tanpa menulis ulang semuanya?” Jawaban singkatnya ya, dan jawaban panjangnya ada di sini. Dalam tutorial ini kami akan membahas **contoh java ocr** yang **mengekstrak teks dari file JPEG**, **mengonversi gambar menjadi teks**, dan memanfaatkan **GPU accelerated OCR** untuk hasil yang super cepat.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Ekstrak Teks dari Gambar – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

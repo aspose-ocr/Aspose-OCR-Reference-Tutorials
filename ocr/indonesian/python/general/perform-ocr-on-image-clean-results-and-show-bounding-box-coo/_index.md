@@ -24,10 +24,6 @@ title: Lakukan OCR pada Gambar – Bersihkan Hasil dan Tampilkan Koordinat Kotak
 url: /id/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar – Bersihkan Hasil dan Tampilkan Koordinat Bounding Box
 
 Pernahkah Anda perlu **melakukan OCR pada gambar** tetapi terus mendapatkan teks yang berantakan dan tidak yakin di mana setiap kata berada pada gambar? Anda tidak sendirian. Dalam banyak proyek—digitalisasi faktur, pemindaian struk, atau ekstraksi teks sederhana—mendapatkan output OCR mentah hanyalah rintangan pertama. Kabar baiknya? Anda dapat membersihkan output tersebut dan langsung melihat koordinat bounding box setiap wilayah tanpa menulis banyak kode boilerplate.
@@ -179,8 +175,3 @@ Anda baru saja mempelajari **cara melakukan OCR pada gambar**, membersihkan outp
 Jika Anda menemukan keanehan, ingat bahwa kemenangan terbesar datang dari langkah post‑processing yang solid; string yang bersih jauh lebih mudah dikerjakan daripada dump karakter mentah.
 
 Selamat coding, dan semoga pipeline OCR Anda selalu rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak usunąć pliki w Pythonie – poradnik czyszczenia pamięci podręczn
 url: /pl/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak usuwać pliki w Pythonie – tutorial czyszczenia pamięci podręcznej modelu
 
 Zastanawiałeś się kiedyś **jak usuwać pliki**, które nie są już potrzebne, zwłaszcza gdy zagracają katalog pamięci podręcznej modelu? Nie jesteś sam; wielu programistów napotyka ten problem, eksperymentując z dużymi modelami językowymi i kończąc z górą plików *.gguf*.  
@@ -203,8 +199,3 @@ Przeszliśmy przez **how to delete files** w Pythonie, koncentrując się na czy
 Co dalej? Spróbuj dostosować skrypt do innych rozszerzeń (np. `.bin` lub `.ckpt`) lub zintegrować go z większą procedurą czyszczenia, która uruchamia się po każdym pobraniu modelu. Możesz także zbadać `pathlib` dla bardziej obiektowego podejścia, albo zaplanować uruchamianie skryptu za pomocą `cron`/`Task Scheduler`, aby automatycznie utrzymywać porządek w środowisku.
 
 Masz pytania dotyczące przypadków brzegowych lub chcesz zobaczyć, jak to działa na Windowsie vs. Linuxie? zostaw komentarz poniżej i powodzenia w sprzątaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

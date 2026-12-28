@@ -26,10 +26,6 @@ title: Prétraiter l'image pour l'OCR – Améliorer la précision de l'extracti
 url: /fr/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraiter l'image pour l'OCR – Un guide complet Java
 
 Vous avez déjà essayé de **prétraiter l'image pour l'OCR** et vous êtes toujours retrouvé avec une sortie illisible ? Vous n'êtes pas seul. Dans de nombreux projets réels, un scan brut ou une photo prise avec un smartphone contient des inclinaisons, du bruit ou un faible contraste qui perturbent même le moteur de reconnaissance le plus performant. La bonne nouvelle ? Un court pipeline de prétraitement—dé‑inclinaison, débruitage, binarisation—peut améliorer considérablement **la précision de l'OCR grâce au prétraitement**.
@@ -218,8 +214,3 @@ En maîtrisant le flux de travail de **prétraitement d'image pour l'OCR**, vous
 ---
 
 *Prêt à améliorer votre pipeline OCR ? Prenez le code, ajustez les filtres, et observez la précision grimper. Si vous rencontrez un problème, laissez un commentaire ci‑dessous—bon codage !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

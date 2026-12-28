@@ -57,10 +57,6 @@ title: Comment faire de l’OCR d’une table en Java – Guide complet étape p
 url: /fr/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment OCR une table en Java – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment OCR une table** à partir d'un document numérisé sans charger toute la page en mémoire ? Vous n'êtes pas le seul. Dans de nombreux projets réels — pensez au traitement de factures ou à la migration de données à partir de PDF anciens — seule la zone tabulaire compte, le reste n'est qu'un bruit.  
@@ -238,7 +234,6 @@ Bon codage, et n’hésitez pas à poser vos questions ou à partager vos succè
 
 ![exemple de comment OCR une table](ocr-table-diagram.png "exemple de comment OCR une table")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -246,8 +241,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR avec Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extraire du texte d’une image Java avec le mode Détection de zones d’Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Reconnaître une image texte avec Aspose OCR – Tutoriel complet OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

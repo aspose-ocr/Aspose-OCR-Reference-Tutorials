@@ -44,10 +44,6 @@ title: Wie man die Sprache in OCR ändert – Arabische Sprache Schritt für Sch
 url: /de/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Sprache in OCR ändert – Vollständiger Programmierleitfaden
 
 Wie man die Sprache in OCR‑Engines ändert, ist ein häufiges Hindernis, wenn man mit mehrsprachigen Dokumenten arbeitet. In diesem Tutorial führen wir Sie Schritt für Schritt durch die genauen Vorgänge, um die OCR‑Sprache auf Arabisch zu setzen, inklusive eines ausführbaren Code‑Beispiels und Erklärungen zu jeder Zeile. Wenn Sie sich jemals gefragt haben *„wie man OCR* auf ein anderes Schriftsystem einstellt, ohne die Pipeline zu brechen*, sind Sie hier genau richtig*.
@@ -274,14 +270,8 @@ Nächste Schritte? Unterstützen Sie weitere Sprachen, experimentieren Sie mit m
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

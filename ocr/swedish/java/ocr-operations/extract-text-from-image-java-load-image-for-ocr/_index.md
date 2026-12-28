@@ -23,10 +23,6 @@ title: extrahera text från bild java – ladda bild för OCR
 url: /sv/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahera text från bild java – Komplett guide
 
 Har du någonsin behövt **extract text from image java** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. Många utvecklare stöter på problem när de försöker **load image for OCR** och sedan får den råa texten i ett format som är svårt att använda.  
@@ -223,8 +219,3 @@ Prova det, justera inställningarna för att passa dina specifika dokument, och 
 ![extract text from image java](placeholder-image.png "extract text from image java")
 
 *Figure: Visual representation of the OCR pipeline – from image file to JSON output.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

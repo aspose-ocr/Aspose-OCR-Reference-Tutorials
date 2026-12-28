@@ -24,10 +24,6 @@ title: Convertir une image en texte avec Aspose OCR – Guide C# étape par éta
 url: /fr/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une image en texte avec Aspose OCR – Guide étape par étape C#
 
 Vous avez déjà eu besoin de **convertir une image en texte** sans savoir par où commencer ? Vous n'êtes pas seul — de nombreux développeurs se heurtent à un mur lorsque l'image contient des caractères non latins comme le cyrillique. Dans ce tutoriel, nous parcourrons une solution complète, prête à l’emploi, qui montre comment enregistrer un module de langue, charger une image pour l’OCR, puis extraire le texte de l’image avec Aspose OCR pour .NET.
@@ -242,8 +238,3 @@ Prêt pour l’étape suivante ? Essayez la conversion de PDF multipages, int�
 ![exemple de conversion d'image en texte](image-placeholder.png "exemple de conversion d'image en texte")
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous et nous résoudrons cela ensemble.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

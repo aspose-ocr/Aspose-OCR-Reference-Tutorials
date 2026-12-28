@@ -87,10 +87,6 @@ title: 'Contoh Aspose OCR Java: mengekstrak teks dari PDF dengan cepat'
 url: /id/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Aspose OCR Java: mengekstrak teks dari PDF dengan cepat
 
 Dalam tutorial ini Anda akan menemukan **cara menggunakan contoh Aspose OCR Java** untuk mengubah PDF yang dipindai menjadi teks yang dapat dicari dan dapat dibaca mesin. Baik Anda memiliki satu file multi‑halaman atau sekumpulan PDF yang dilindungi password, langkah‑langkah di bawah ini menunjukkan cara mengonfigurasi mesin OCR, mengaktifkan pemrosesan paralel, dan mengambil output gabungan hanya dalam beberapa baris kode Java.
@@ -319,11 +315,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [Cara Menggunakan OCR di Java dengan Pemrosesan Paralel Menggunakan Aspose](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [Buat PDF Dapat Dicari dengan Panduan Aspose OCR Java](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [Cara Menggunakan OCR di Java untuk Mengekstrak Teks Dari PDF Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

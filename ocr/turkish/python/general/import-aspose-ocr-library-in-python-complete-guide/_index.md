@@ -51,10 +51,6 @@ title: Python'da Aspose OCR Kütüphanesini İçe Aktarma – Tam Rehber
 url: /tr/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Aspose OCR Kütüphanesini İçe Aktarma – Tam Kılavuz
 
 Aspose OCR kütüphanesini bir Python projesine **import etmenin** nasıl zorlayıcı olabileceğini hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle lisanslama devreye girdiğinde, güçlü OCR yeteneklerini uygulamalarına ilk kez eklemeye çalışırken aynı sorunla karşılaşıyor.  
@@ -222,17 +218,10 @@ Sonraki adımlar? Gerçek taranmış belgelerle çalışın, dil paketleriyle de
 
 İyi kodlamalar, OCR sonuçlarınız kristal gibi olsun!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: แยกข้อความจากภาพด้วย Aspose OCR J
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose OCR Java – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจากภาพ** แต่ผลลัพธ์ออกมาดูเหมือนข้อความรหัสลับหรือเปล่าหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นการแปลงฟอร์มที่เขียนด้วยมือหรือการดึงข้อมูลจากใบเสร็จ—การได้ข้อความที่สะอาดเป็นขั้นตอนแรกของการทำอัตโนมัติใด ๆ  
@@ -246,8 +242,3 @@ my-ocr-project/
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

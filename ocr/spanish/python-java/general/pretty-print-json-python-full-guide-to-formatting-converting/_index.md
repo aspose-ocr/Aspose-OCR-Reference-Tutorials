@@ -28,10 +28,6 @@ title: Impresión legible de JSON en Python – Guía completa de formateo y con
 url: /es/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impresión Bonita de JSON en Python – Guía Completa de Formateo y Conversión
 
 ¿Alguna vez necesitaste **pretty print JSON Python** y te preguntaste por qué la salida siempre parece una sola línea ilegible? No estás solo. En muchos proyectos la cadena JSON cruda es un enredo, lo que hace que depurar sea como buscar una aguja en un pajar.  
@@ -303,8 +299,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para resultados JSON en reconocimiento de imágenes](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

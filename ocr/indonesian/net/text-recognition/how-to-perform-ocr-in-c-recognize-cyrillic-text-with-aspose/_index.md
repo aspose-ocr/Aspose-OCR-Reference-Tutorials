@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di C# – Mengenali Teks Sirilik dengan Aspose
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose
 
 Pernah bertanya-tanya **bagaimana melakukan OCR** pada gambar yang berisi huruf Cyrillic? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus mengekstrak teks dari file gambar, terutama ketika bahasanya bukan berbasis Latin. Kabar baik? Dengan Aspose OCR Anda dapat **process image with OCR** dalam beberapa baris kode C#, dan Anda akan mendapatkan teks bersih yang dapat dicari kembali.
@@ -217,8 +213,3 @@ Kami telah membahas semua yang Anda butuhkan untuk **how to perform OCR** pada g
 Langkah selanjutnya? Coba ganti model bahasa ke **recognize cyrillic text** bersama bahasa Inggris, bereksperimen dengan format gambar berbeda, atau alirkan output ke API terjemahan. Langit adalah batasnya ketika Anda dapat **convert image to text** secara andal.
 
 Ada pertanyaan tentang kasus tepi—seperti pemindaian beresolusi rendah atau latar belakang berisik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /it/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai Immagini di Testo – Nozioni di Base OCR
 
 ## Introduzione
@@ -168,10 +164,3 @@ Scopri come compilare un progetto Java con Maven e avviarlo dalla riga di comand
 **Ultimo aggiornamento:** 2025-12-08  
 **Testato con:** Aspose.OCR per Java 24.11  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

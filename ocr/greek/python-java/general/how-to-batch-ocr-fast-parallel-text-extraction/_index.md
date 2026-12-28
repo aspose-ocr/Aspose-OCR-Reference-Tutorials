@@ -23,10 +23,6 @@ title: 'Πώς να κάνετε ομαδική OCR: γρήγορη παράλλ
 url: /el/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε batch ocr: γρήγορη παράλληλη εξαγωγή κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch ocr** όταν έχετε δεκάδες σαρωμένες σελίδες, στιγμιότυπα οθόνης και PDF που κρέμονται; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές συναντούν το ίδιο πρόβλημα: η επεξεργασία κάθε αρχείου ένα‑ένα γίνεται ένας επίπονος περιορισμός.  
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 * Να αντικαταστήσετε το ενσωματωμένο thread pool με `asyncio` αν η βιβλιοθήκη OCR προσφέρει async APIs.  
 
 Συνεχίστε να πειραματίζεστε—αντικαταστήστε το Tesseract, Azure Cognitive Services, ή Google Vision, και θα δείτε ότι το ίδιο μοτίβο ισχύει. Καλή OCR‑εξαγωγή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

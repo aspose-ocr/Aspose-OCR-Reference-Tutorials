@@ -56,10 +56,6 @@ title: Trích xuất văn bản từ DjVu bằng C# – Hướng dẫn đầy đ
 url: /vi/net/text-recognition/extract-text-from-djvu-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ DjVu bằng C# – Hướng dẫn Đầy đủ
 
 Cần **trích xuất văn bản từ tệp DjVu** trong một ứng dụng .NET? Hướng dẫn này chỉ cho bạn cách trích xuất văn bản từ DjVu bằng Aspose OCR và cũng đề cập cách **chuyển đổi DjVu sang văn bản** một cách hiệu quả. Dù bạn đang số hoá các hướng dẫn cũ hay lấy các chuỗi có thể tìm kiếm từ các cuốn sách đã quét, đoạn mã dưới đây sẽ thực hiện công việc trong vài giây.
@@ -205,17 +201,10 @@ Hãy thoải mái thử nghiệm: thay đổi giá trị DPI, chuyển gói ngô
 
 *Chúc lập trình vui! Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng bạn khắc phục.*
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: c# OCR-tutorial – Tekst uit afbeeldingen extraheren en exporteren als i
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Tekst uit afbeeldingen extraheren en exporteren als ingesprongen JSON
 
 Heb je ooit een **c# ocr tutorial** nodig gehad die van een foto van tekst direct naar een netjes opgemaakte JSON‑bestand gaat? Je bent niet de enige. In veel projecten – denk aan factuurscanning, bon‑parsing, of zelfs eenvoudige meme‑tekstextractie – eindig je met een PNG‑bestand en vraag je je af hoe je de woorden eruit haalt zonder een eigen recognizer te schrijven.  
@@ -243,8 +239,3 @@ Happy coding, en moge je OCR‑pipelines altijd accuraat zijn!
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram dat OCR‑stroom illustreert")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

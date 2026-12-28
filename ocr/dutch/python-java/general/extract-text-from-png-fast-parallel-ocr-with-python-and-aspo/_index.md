@@ -26,10 +26,6 @@ title: Tekst extraheren uit PNG – Snelle parallelle OCR met Python en Aspose
 url: /nl/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit PNG – Snelle parallelle OCR met Python
 
 Heb je ooit **tekst uit PNG**-bestanden moeten **extraheren**, maar vond je single‑threaded OCR pijnlijk traag? Je bent niet de enige. Of je nu een stapel gescande bonnen digitaliseert of college‑slides omzet naar doorzoekbare PDF's, de knelpunt is meestal de OCR‑stap zelf.  
@@ -244,8 +240,3 @@ Als je klaar bent om dit verder uit te breiden, probeer dan:
 Onthoud, de sleutel tot high‑performance OCR is niet alleen een snellere engine—het gaat ook om het voeden van die engine met werk op een manier die de concurrency maximaliseert. Met het hier getoonde patroon kun je tientallen, zelfs honderden PNG‑scans verwerken met minimale code‑aanpassingen.
 
 Veel plezier met coderen, en moge je PDF’s altijd doorzoekbaar zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

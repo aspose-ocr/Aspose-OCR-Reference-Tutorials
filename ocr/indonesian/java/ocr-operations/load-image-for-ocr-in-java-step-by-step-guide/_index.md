@@ -23,10 +23,6 @@ title: Muat Gambar untuk OCR di Java – Panduan Langkah demi Langkah
 url: /id/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Gambar untuk OCR di Java – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **load image for OCR** tetapi tidak yakin panggilan mana yang harus dilakukan? Anda tidak sendirian—kebanyakan pengembang mengalami kebuntuan ketika gambar pertama muncul dan mesin OCR tampak kebingungan. Kabar baiknya, solusinya cukup sederhana setelah Anda mengetahui langkah-langkah yang tepat.
@@ -202,8 +198,3 @@ Anda kini memiliki contoh lengkap yang dapat dijalankan yang menunjukkan cara **
 Selanjutnya, coba bereksperimen dengan format gambar yang berbeda (TIFF, BMP) atau menambahkan langkah pra‑pemrosesan dengan OpenCV untuk meningkatkan akurasi pada pemindaian berisik. Dan jika Anda penasaran tentang menangani banyak halaman, perpanjang loop di `RoiOcrExample` untuk mengiterasi indeks halaman.
 
 Selamat coding, semoga hasil OCR Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

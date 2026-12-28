@@ -62,10 +62,6 @@ title: Создание PDF с возможностью поиска в Java �
 url: /ru/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF в Java – Полное руководство по Aspose OCR
 
 Когда‑то задумывались, как **создать поисковый PDF** прямо из Java без необходимости использовать десятки утилит командной строки? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить отсканированные PDF‑файлы в документы, доступные для поиска по тексту, особенно если исходные PDF состоят из нескольких страниц.
@@ -272,8 +268,3 @@ public class FullFeatureDemo {
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

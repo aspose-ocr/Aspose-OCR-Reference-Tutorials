@@ -23,10 +23,6 @@ title: Extrahera text från bild i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin funderat på hur man **extraherar text från bild C#** utan att kämpa med låg‑nivå pixel‑behandling? Du är inte ensam. I många projekt—fakturaskanning, kvitto‑digitalisering eller bara att omvandla skärmdumpar till sökbar text—är förmågan att dra ut ord ur en bild ett måste.
@@ -188,8 +184,3 @@ Var och en av dessa utökningar bygger på de grundläggande koncepten som täck
 ---
 
 *Lycka till med kodandet! Om du stöter på problem, lämna en kommentar nedan eller kolla in Aspose.OCR‑dokumentationen för avancerade konfigurationsalternativ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: c# OCR 教學 – 在數分鐘內從 JPG 辨識文字
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-recognize-text-from-jpg-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 教學 – 在數分鐘內從 JPG 識別文字
 
 是否曾經需要一個 **c# ocr tutorial**，真的能讓你從零開始讀取 JPEG 檔案中的文字？你並不孤單。無論你是在打造護照掃描器、收據記錄器，或只是對從圖片中提取文字感到好奇，本指南將會完整示範如何使用 Aspose.OCR **recognize text from jpg**。  
@@ -226,8 +222,3 @@ namespace OcrDemo
 - 將 OCR 步驟整合至 Web API，實現即時影像處理。
 
 歡迎嘗試不同的影像品質、加入前處理（除噪、二值化），或將輸出結合資料庫以建立可搜尋的檔案庫。祝開發順利，願你的 OCR 結果永遠清晰如晶！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

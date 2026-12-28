@@ -79,10 +79,6 @@ title: Jak wyodrębnić tekst z obrazu przy użyciu przyspieszonego GPU Aspose O
 url: /pl/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-fast-extraction-of-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst przy użyciu przyspieszonego GPU Aspose OCR
 
 Zastanawiałeś się kiedyś, **jak włączyć GPU** dla OCR i uzyskać natychmiastowe wyniki ze zdjęcia? Nie jesteś sam. W wielu projektach komputerowego widzenia wąskim gardłem jest krok OCR, szczególnie gdy pracujesz z wysokiej rozdzielczości plikami PNG. Dobrą wiadomością jest to, że Aspose OCR pozwala włączyć przyspieszenie GPU jedną linijką kodu, co może dramatycznie skrócić czas przetwarzania. W tym przewodniku nauczysz się **wyodrębniać tekst z plików obrazów**, **rozpoznawać tekst z zasobów PNG**, **czytać tekst ze zdjęć** i ostatecznie **konwertować obraz na tekst** przy użyciu biblioteki Aspose OCR.
@@ -272,10 +268,3 @@ Co dalej? Rozważ rozszerzenie rozwiązania o:
 - [Jak włączyć GPU dla OCR w Javie – wyodrębnić tekst z obrazu](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Rozpoznaj tekst obrazu przy użyciu Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Wsadowe OCR obrazów w Javie – szybkie wyodrębnianie tekstu z plików PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

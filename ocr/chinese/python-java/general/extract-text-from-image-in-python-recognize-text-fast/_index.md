@@ -28,10 +28,6 @@ title: 使用 Python 从图像中提取文本 – 快速识别文本
 url: /zh/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中从图像提取文本 – 快速识别文字
 
 是否曾经需要 **从图像中提取文本**，却不知道该选哪个库？如果你曾经问自己 *如何在不使用外部工具的情况下识别图像中的文字*，那么你来对地方了。在本教程中，我们将启动一个小型 OCR 引擎，指向一张图片，并提取其中的文字——仅此而已。
@@ -199,8 +195,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [使用 Aspose OCR 提取图像文字 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [将图像转换为文字 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [提取图像文字 – 使用 Aspose OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

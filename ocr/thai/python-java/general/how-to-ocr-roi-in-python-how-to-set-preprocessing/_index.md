@@ -20,10 +20,6 @@ title: วิธีทำ OCR บน ROI ใน Python – วิธีตั้
 url: /th/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ROI ด้วย Python – วิธีตั้งค่าการเตรียมข้อมูลล่วงหน้า
 
 เคยสงสัย **วิธีทำ OCR ROI** ในภาพใบแจ้งหนี้ที่มีเสียงรบกวนโดยไม่ต้องโหลดทั้งหน้าเข้าหน่วยความจำหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ เราแค่ต้องการฟิลด์บางส่วนเท่านั้น—ชื่อผู้ลูกค้า, ที่อยู่, ยอดรวม—ดังนั้นการสแกนทั้งเอกสารจึงเป็นการทำงานเกินความจำเป็น  
@@ -208,8 +204,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 พร้อมก้าวต่อไปหรือยัง? ลองปรับพิกัด ROI สำหรับประเภทเอกสารอื่น หรือทดลองเปิดฟลักการเตรียมข้อมูลเพิ่มเติม เช่น `sharpen` หรือ `noise_reduction` ความยืดหยุ่นของ Aspose OCR ทำให้คุณสามารถปรับแต่งไพป์ไลน์ให้เข้ากับคุณภาพภาพใด ๆ  
 
 หากเจออุปสรรค ตรวจสอบคอนโซลสำหรับ region ที่ว่างและกลับไปปรับการตั้งค่าการเตรียมข้อมูล ลุยโค้ดให้สนุกและขอให้ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

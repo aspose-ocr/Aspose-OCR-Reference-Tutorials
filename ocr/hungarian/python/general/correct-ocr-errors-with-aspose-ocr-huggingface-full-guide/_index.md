@@ -24,10 +24,6 @@ title: OCR hibák javítása Aspose OCR és HuggingFace segítségével – Telj
 url: /hu/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyes OCR hibák – Teljes Aspose OCR & HuggingFace útmutató
 
 Szükséged volt már **OCR hibák javítására**, de a nyers kimenet után elakadtál? Nem vagy egyedül. Sok fejlesztő talál összevissza karakterekkel, amikor szkennelt dokumentumokból nyer ki szöveget, különösen ha a forrás kézírást vagy alacsony kontrasztú betűket tartalmaz.  
@@ -191,8 +187,3 @@ A következő lépésekhez gondolj:
 - A megtisztított szöveg integrálása downstream NLP feladatokba (összefoglalás, entitás‑kivonás).
 
 Boldog kódolást, és legyen hibátlan az OCR eredményed!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#으로 검색 가능한 PDF 만들기 – 이미지에서 PDF OCR
 url: /ko/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 검색 가능한 PDF 만들기 – 이미지에서 PDF OCR
 
 스캔한 문서에서 **검색 가능한 PDF**를 만들어야 할 때, 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 사무 작업 흐름에서 검색 가능한 PDF는 막다른 파일과 검색 가능한 아카이브를 구분하는 차이점입니다.  
@@ -239,8 +235,3 @@ pdfDoc.Save(outputPdfPath);
 
 * **Convert TIFF to PDF** – 검색이 필요 없는 아카이브용으로 (OCR 단계만 건너뛰면 됩니다).  
 * **image to searchable pdf** 실험해 보기
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

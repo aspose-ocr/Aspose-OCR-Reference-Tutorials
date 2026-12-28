@@ -47,10 +47,6 @@ title: Python OCR로 이미지에서 텍스트 인식하기 – 완전 가이드
 url: /ko/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬 OCR로 이미지에서 텍스트 인식 – 완전 가이드
 
 이미지에서 **텍스트를 인식**해야 했지만 결과가 의미 없는 문자열처럼 보였던 적이 있나요? 당신만 그런 것이 아닙니다. 소규모 비즈니스 상황—예를 들어 영수증 스캔, 청구서 디지털화, 신분증 데이터 추출—에서 깨끗하고 신뢰할 수 있는 출력은 원활한 작업 흐름과 골칫거리 사이의 차이를 만듭니다.
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

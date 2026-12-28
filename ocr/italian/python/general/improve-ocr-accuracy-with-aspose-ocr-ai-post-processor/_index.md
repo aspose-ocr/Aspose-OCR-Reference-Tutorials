@@ -61,10 +61,6 @@ title: Migliora l'accuratezza OCR con Aspose OCR e il post‑processore AI
 url: /it/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Migliora la Precisione OCR con Aspose OCR & AI Post‑Processor
 
 Vuoi **migliorare la precisione OCR** senza spendere una fortuna in servizi cloud costosi? In questo tutorial ti guideremo passo passo su come **caricare un'immagine per OCR**, eseguire Aspose OCR e **estrarre tabelle OCR** sfruttando un post‑processore di correzione ortografica AI per pulire i risultati.  
@@ -297,8 +293,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

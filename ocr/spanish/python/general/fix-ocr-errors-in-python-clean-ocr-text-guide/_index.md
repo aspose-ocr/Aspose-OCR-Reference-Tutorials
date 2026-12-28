@@ -24,10 +24,6 @@ title: Corregir errores de OCR en Python – Guía para limpiar texto OCR
 url: /es/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Corregir errores de OCR en Python – Guía para limpiar texto OCR
 
 ¿Alguna vez te has quedado mirando una factura escaneada y pensado, *“¿Cómo corrijo los errores de OCR antes de introducirlos en mi base de datos?”*? No estás solo. En el mundo de la automatización de documentos, un solo carácter mal leído puede romper toda una canalización, por lo que aprender **cómo limpiar OCR** es esencial.  
@@ -214,8 +210,3 @@ Hemos recorrido un ejemplo completo y ejecutable que muestra **cómo limpiar OCR
 ---
 
 *¡Feliz codificación, y que tus pipelines de OCR permanezcan sin errores!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

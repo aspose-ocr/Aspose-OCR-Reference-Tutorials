@@ -23,10 +23,6 @@ title: كيفية تحسين تقنية التعرف الضوئي على الأ�
 url: /ar/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين OCR مع المعالجة المسبقة المتقدمة في Java
 
 هل تساءلت يومًا **كيفية تحسين OCR** عندما تبدو مسحاتك الفوتوغرافية فوضى؟ ربما يكون المستند مائلًا، أو مليئًا بآثار حبيبية، أو منخفض التباين بحيث يصعب قراءته. الخبر السار هو أن عددًا قليلًا من خطوات المعالجة المسبقة يمكنه تحويل صورة غير مستقرة إلى نص نظيف يمكن للآلة قراءته — دون أي سحر.
@@ -202,8 +198,3 @@ public class PreprocessDemo {
 ![كيفية تحسين معالجة OCR](/images/ocr-preprocess-example.png "كيفية تحسين OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

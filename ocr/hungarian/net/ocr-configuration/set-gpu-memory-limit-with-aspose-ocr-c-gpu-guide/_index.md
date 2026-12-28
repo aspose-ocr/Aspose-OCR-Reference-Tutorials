@@ -26,10 +26,6 @@ title: GPU memória korlát beállítása az Aspose OCR-rel – C# GPU útmutat�
 url: /hu/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU memória korlát beállítása az Aspose OCR-rel – Teljes C# útmutató
 
 Valaha is szükséged volt **GPU memória korlát beállítására** egy OCR feladathoz, és nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül a problémával, amikor a GPU memória elfogy, miközben nagy felbontású nyugtákat vagy számlákat dolgoz fel. A jó hír, hogy az Aspose OCR GPU támogatása lehetővé teszi a memóriahasználat korlátozását néhány kódsorral, így alkalmazásod stabil maradhat, és még mindig élvezheted a hardveres gyorsítás sebességnyereségét.
@@ -216,8 +212,3 @@ Mi a következő? Kísérletezz nagyobb képekkel, különböző nyelvekkel, vag
 Boldog kódolást, és legyen a GPU-d hűvös! 
 
 ![GPU memória korlát beállítása példa](placeholder-image.png "GPU memória korlát beállítása példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

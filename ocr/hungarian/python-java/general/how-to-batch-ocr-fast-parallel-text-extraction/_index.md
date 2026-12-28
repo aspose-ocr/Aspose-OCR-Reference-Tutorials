@@ -24,10 +24,6 @@ title: 'Hogyan végezzünk kötegelt OCR-t: gyors párhuzamos szövegkivonás'
 url: /hu/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kötegelt OCR: gyors párhuzamos szövegkinyerés
 
 Gondolkodtál már **hogyan kötegelt OCR**-t végezni, amikor tucatnyi beolvasott oldal, képernyőfelvétel és PDF hever a gépen? Nem vagy egyedül – a legtöbb fejlesztő ugyanazzal a problémával szembesül: az egyes fájlok egyesével történő feldolgozása fájdalmas szűk keresztmetszetté válik.  
@@ -243,8 +239,3 @@ Innen tovább:
 * Cseréld le a beépített thread pool‑t `asyncio`-ra, ha az OCR könyvtárad async API‑kat kínál.  
 
 Folytasd a kísérletezést – cseréld le Tesseract‑ra, Azure Cognitive Services‑re vagy Google Vision‑ra, és ugyanazt a mintát fogod látni. Boldog OCR‑zést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: دليل OCR للمستندات المدوّرة – تصحيح الان�
 url: /ar/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR للمستندات المدوّرة – دليل كامل لمطوري C#
 
 هل صادفت يومًا **ocr rotated document tutorial** عندما يأتي نموذج ممسوح ضوئيًا مائلًا أو مائلًا؟ لست وحدك. تلك الصور المشوهة يمكن أن تفسد استخراج النص النظيف، لكن الخبر السار هو أن Aspose OCR يمكنه تصحيح الأمور تلقائيًا.
@@ -268,8 +264,3 @@ dotnet run
 - [وضع مستند OCR – وضع اكتشاف المناطق في التعرف على صور OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [دروس Aspose OCR – التعرف الضوئي على الأحرف](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

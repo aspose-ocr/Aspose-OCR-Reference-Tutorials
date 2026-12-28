@@ -21,10 +21,6 @@ title: 如何使用 Aspose – 在 C# 中從 PDF 擷取文字 – 完整指南
 url: /zh-hant/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose – 在 C# 中從 PDF 提取文字 – 完整指南
 
 曾經需要 **how to use Aspose** 從 PDF 中提取文字，但不知從何開始嗎？依我的經驗，最大的障礙不是套件本身，而是找出正確的呼叫順序，以取得每一頁乾淨、可搜尋的文字。本教學將完整示範如何使用 Aspose 的 OCR 引擎 **extract text from PDF**，再以幾行 C# **convert PDF to txt**。
@@ -217,8 +213,3 @@ class PdfMultiPage
 對於處理加密 PDF 或與 Aspose.PDF 結合處理混合內容檔案有任何疑問嗎？歡迎留言，祝編程愉快！
 
 ![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

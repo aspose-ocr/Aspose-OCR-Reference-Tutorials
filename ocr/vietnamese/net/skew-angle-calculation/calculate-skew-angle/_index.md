@@ -57,10 +57,6 @@ url: /vi/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh nghiêng ảnh – Tính góc nghiêng cho OCR
 
 Chào mừng đến với thế giới của Aspose.OCR cho .NET, một thư viện mạnh mẽ cho phép bạn thêm **ocr image preprocessing** trực tiếp vào các dự án C# của mình. Trong hướng dẫn này, chúng tôi sẽ chỉ **cách chỉnh nghiêng ảnh** bằng cách tính góc nghiêng của nó, một bước quan trọng giúp **cải thiện độ chính xác OCR** một cách đáng kể. Khi kết thúc, bạn sẽ hiểu toàn bộ quy trình, từ việc tải ảnh đến việc lấy giá trị góc quay và áp dụng nó vào tài liệu của bạn.
@@ -190,7 +186,6 @@ Chúc mừng! Bạn đã biết **cách chỉnh nghiêng ảnh** bằng cách t�
 **Kiểm thử với:** Aspose.OCR 24.11 cho .NET  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -201,8 +196,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [Hướng dẫn Nhận dạng Ảnh C# – Tính góc nghiêng từ Stream](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Cách sử dụng OCR – Tính góc nghiêng từ URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Tiền xử lý ảnh OCR với bộ lọc Aspose.OCR cho .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,10 +35,6 @@ title: Python में Aspose OCR और AI पोस्ट‑प्रोस�
 url: /hi/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR और AI पोस्ट‑प्रोसेसर का उपयोग करके Python में छवि पर OCR कैसे करें
 
 यदि आपको Python में **छवि पर OCR करना** है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप सीखेंगे कि कैसे **OCR के लिए छवि लोड करें**, Aspose OCR इंजन चलाएँ, और **रसीद से टेक्स्ट पहचानें** दस्तावेज़ों को वैकल्पिक AI‑आधारित पोस्ट‑प्रोसेसिंग के साथ।
@@ -224,8 +220,3 @@ python ocr_receipt.py
 - [छवि को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [C# में OCR कैसे करें – Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: Hur man upptäcker språk i bilder med Java – Komplett Aspose OCR-guide
 url: /sv/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man upptäcker språk i bilder med Java – Komplett Aspose OCR‑guide
 
 Har du någonsin funderat **hur man upptäcker språk** i en bild utan att manuellt ange varje språk? Du är inte ensam. I många verkliga applikationer—tänk kvittoskannrar, flerspråkiga skyltläsare eller analys av bilder på sociala medier—är förmågan att automatiskt identifiera språk(en) och extrahera texten en riktig spelväxlare.  
@@ -303,17 +299,10 @@ Kör koden, byt ut mot dina egna flerspråkiga bilder, och experimentera med spr
 
 Lycka till med kodandet, och må dina applikationer alltid läsa världen korrekt!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra fler API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
 - [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahera text från bilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
 - [Hur man använder OCR – Avancerade tekniker med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

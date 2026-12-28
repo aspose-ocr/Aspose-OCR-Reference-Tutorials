@@ -20,10 +20,6 @@ title: 如何在 C# 中執行 OCR – 從圖像辨識文字
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中執行 OCR – 從圖像辨識文字
 
 有沒有想過 **how to perform OCR**（如何執行 OCR）在從掃描器或手機取得的圖片上？在許多專案中，你需要 **recognize text from image**（從圖像辨識文字）檔案——無論是收據、手寫筆記，或是轉成 JPEG 的 PDF 頁面。好消息是，使用 Aspose.OCR 只需幾行 C# 程式碼，就能 **extract text from jpg**（從 jpg 檔案提取文字）並 **convert image to text**（將圖像轉換為文字）。
@@ -223,8 +219,3 @@ foreach (var file in Directory.GetFiles(@"images", "*.jpg"))
 接下來可以怎麼做？嘗試將 JPEG 換成 PNG、實驗 `OcrLanguage.Multilingual`，或將擷取的文字導入自然語言處理管線。只要能將圖片轉成可搜尋、可編輯的字串，可能性無限。
 
 有任何問題或遇到困難嗎？在下方留言，我們祝你寫程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

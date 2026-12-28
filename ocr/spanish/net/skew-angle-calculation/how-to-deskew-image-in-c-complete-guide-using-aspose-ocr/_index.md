@@ -24,10 +24,6 @@ title: Cómo enderezar una imagen en C# – Guía completa usando Aspose OCR
 url: /es/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo corregir la inclinación de una imagen en C# – Guía completa usando Aspose OCR
 
 ¿Alguna vez te has preguntado **cómo corregir la inclinación de una imagen** que salió de un escáner inclinada en un ángulo extraño? No estás solo—muchos desarrolladores se topan con ese problema cuando intentan extraer texto de recibos, facturas o notas manuscritas. La buena noticia es que con Aspose OCR puedes corregir la rotación de la imagen y obtener texto limpio y buscable con solo unas pocas líneas.
@@ -214,8 +210,3 @@ Próximos pasos que podrías explorar:
 - Experimentar con diferentes configuraciones OCR como `ocrEngine.Settings.Language` o `ocrEngine.Settings.RecognitionMode` para mejorar la precisión en documentos que no están en inglés.
 
 Pruébalo, ajusta la configuración y deja que el motor haga el trabajo pesado. Como siempre, si encuentras algún problema o tienes una optimización ingeniosa para compartir, deja un comentario abajo. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

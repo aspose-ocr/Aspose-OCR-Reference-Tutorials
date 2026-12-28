@@ -23,10 +23,6 @@ title: detektera språk från bild med Aspose OCR – C#‑handledning
 url: /sv/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detect language from image – Komplett C#-guide
 
 Har du någonsin behövt **detect language from image** och undrat varför dina OCR‑resultat ser förvrängda ut? Du är inte ensam; blandade språk‑skärmbilder är ett vanligt huvudvärk för utvecklare som arbetar med dokumentautomatisering. I den här handledningen går vi igenom en praktisk lösning som inte bara **detects language from image** utan också **extracts text from image** med Aspose OCR, samtidigt som koden hålls tydlig och återanvändbar.
@@ -155,8 +151,3 @@ Vi har just gått igenom ett komplett, körbart exempel som visar hur man **dete
 Prova det med dina egna skärmbilder, experimentera med olika bildkvaliteter, och låt motorn göra det tunga arbetet. Om du stöter på några problem bör tipsen ovan hålla dig på rätt spår utan för många hinder.
 
 Lycka till med kodningen, och må dina OCR‑resultat alltid vara spot‑on!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

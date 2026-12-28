@@ -23,10 +23,6 @@ title: OCR-fouten corrigeren met Aspose OCR & HuggingFace – volledige gids
 url: /nl/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-fouten corrigeren – Complete Aspose OCR & HuggingFace Tutorial
 
 Heb je ooit **OCR-fouten moeten corrigeren** maar voelde je je vastgelopen na de ruwe output? Je bent niet de enige. Veel ontwikkelaars komen vervormde tekens tegen bij het extraheren van tekst uit gescande documenten, vooral wanneer de bron handschrift of laag‑contrast lettertypen bevat.  
@@ -186,8 +182,3 @@ Volgende stappen om te overwegen:
 - Het combineren van de gecorrigeerde tekst met downstream NLP‑taken (samenvatting, entiteitsextractie).
 
 Veel plezier met coderen, en moge je OCR‑resultaten foutloos zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

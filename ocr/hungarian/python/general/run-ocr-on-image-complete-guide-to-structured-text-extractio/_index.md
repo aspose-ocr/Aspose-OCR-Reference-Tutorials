@@ -24,10 +24,6 @@ title: Képen OCR futtatása – Teljes útmutató a strukturált szövegkivoná
 url: /hu/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Futtass OCR-t képen – Teljes útmutató a strukturált szövegkivonáshoz
 
 Valaha is szükséged volt **OCR futtatására képen** fájlokon, de nem tudtad, hogyan tartsd meg a szavak pontos pozícióját? Nem vagy egyedül. Sok projektben – például nyugta beolvasás, űrlap digitalizálás vagy UI tesztelés – nem csak a nyers szövegre van szükség, hanem a körülhatároló dobozokra is, amelyek megmutatják, hol helyezkedik el az egyes sorok a képen.  
@@ -248,8 +244,3 @@ Most már egy szilárd, önálló megoldásod van a **OCR futtatására képen**
 Mi a következő? Próbáld ki a `aocr` motort egy másik könyvtárral (Tesseract, EasyOCR), és nézd meg, hogyan különböznek a strukturált kimeneteik. Kísérletezz különböző utófeldolgozási stratégiákkal, például helyesírás‑ellenőrzéssel vagy egyedi regex‑szűrőkkel, hogy növeld a pontosságot a saját területedhez. Ha nagyobb csővezetéket építesz, fontold meg a `(text, bounds)` párok adatbázisba való tárolását későbbi elemzésekhez.
 
 Boldog kódolást, és legyenek a OCR projektjeid mindig pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

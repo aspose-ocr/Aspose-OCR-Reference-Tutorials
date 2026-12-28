@@ -54,10 +54,6 @@ title: Konfigurace modelu Aspose OCR – Kompletní průvodce v Pythonu
 url: /cs/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nakonfigurujte model Aspose OCR – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamysleli, jak **konfigurovat model Aspose OCR**, aby fungoval hned po vybalení? Možná jste se dívali do dokumentace, škrábali si hlavu a přemýšleli: „Existuje jednodušší způsob, jak dostat model na svůj počítač bez ručního stahování?“ Nejste v tom sami. V tomto tutoriálu projdeme kompletní nastavení a dokonce ukážeme **jak povolit automatické stahování modelu**, abyste už nikdy nemuseli hledat soubory.
@@ -227,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

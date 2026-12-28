@@ -22,10 +22,6 @@ title: Hur man upptäcker språk med OCR för blandad text
 url: /sv/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man upptäcker språk med OCR för blandad text
 
 Hur man upptäcker språk i bilder med Aspose OCR är en vanlig utmaning när man hanterar flerspråkiga dokument. Har du någonsin undrat **hur man extraherar text från bild** som innehåller både engelska och franska på samma sida? I den här handledningen går vi igenom ett komplett, körbart exempel som visar exakt hur du använder OCR för att identifiera språket, hämta ut texten och hantera blandade språk‑scenarier utan problem.
@@ -138,8 +134,3 @@ Du vet nu **hur man upptäcker språk** i en bild med blandat språk med Aspose 
 - Fördjupa dig i mer komplexa **blandade språk‑OCR**‑fall, som dokument som växlar mellan tre eller fler språk.
 
 Känn dig fri att justera koden, testa den på dina egna bilder och låt motorn göra det tunga lyftet. Om du stöter på problem, lämna en kommentar nedan – lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

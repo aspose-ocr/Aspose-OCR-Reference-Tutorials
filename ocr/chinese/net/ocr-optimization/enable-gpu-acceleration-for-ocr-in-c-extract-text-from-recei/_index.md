@@ -20,10 +20,6 @@ title: 在 C# 中启用 GPU 加速进行 OCR – 从收据中提取文本
 url: /zh/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中启用 GPU 加速进行 OCR – 从收据中提取文本
 
 是否曾想过在对收据图像进行 OCR 时**启用 GPU 加速**？你并不是唯一的遇到此问题的人。许多开发者在 CPU 受限的 OCR 流程变得缓慢时会卡住，尤其是面对高分辨率扫描时。
@@ -222,8 +218,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 尝试使用自己的收据进行实验，调整语言设置，感受性能提升。如果遇到任何问题，欢迎留言——祝编码愉快！
 
 ![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

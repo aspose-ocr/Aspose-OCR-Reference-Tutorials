@@ -24,10 +24,6 @@ title: Cómo usar OCR en C# – Extraer texto de imágenes con GPU
 url: /es/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar OCR en C# – Extraer texto de imágenes con GPU
 
 ¿Alguna vez te has preguntado **cómo usar OCR** para extraer texto de un documento escaneado sin complicaciones? No eres el único: los desarrolladores preguntan constantemente, “¿Cómo puedo extraer texto de archivos de imagen de manera eficiente?” La buena noticia es que con Aspose.OCR puedes hacer exactamente eso, e incluso **activar el procesamiento con GPU** para obtener un notable aumento de velocidad en hardware compatible.
@@ -183,8 +179,3 @@ Acabamos de cubrir **cómo usar OCR** en una aplicación de consola C#, demostra
 - Combina OCR con **APIs de traducción** para traducir automáticamente documentos escaneados en idiomas extranjeros.  
 
 ¿Tienes más preguntas? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

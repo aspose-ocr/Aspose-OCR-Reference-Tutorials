@@ -24,10 +24,6 @@ title: Hoe OCR in C# te gebruiken – Haal snel tekst uit een afbeelding
 url: /nl/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in C# – Tekst snel uit afbeelding extraheren
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** wanneer je woorden uit een afbeelding moet halen? Misschien heb je een gescande bon, een screenshot van een bord, of een Hindi krantenpagina en kun je de tekst niet kopiëren‑plakken. Dat is een klassiek *extract text from image* scenario, en het goede nieuws is dat je geen cloudservice of een PhD in computer vision nodig hebt.
@@ -228,8 +224,3 @@ Probeer het met een ander taalpakket, gebruik een foto met hogere resolutie, of 
 ---
 
 ![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Java에서 Aspose OCR GPU를 사용하여 이미지에서 텍스트 추�
 url: /ko/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose OCR GPU를 사용하여 이미지에서 텍스트 추출하는 방법
 
 If you’ve ever tried to **extract text from image** in a Java application and found the CPU choking on high‑resolution scans, you’re not alone. Many developers hit performance bottlenecks when processing large documents. Aspose OCR for Java removes that roadblock by letting you run OCR on the GPU, dramatically reducing processing time. In this tutorial you’ll see a complete, ready‑to‑run example that shows how to set the license, enable GPU acceleration, and **set gpu device id** when multiple graphics cards are present.
@@ -282,11 +278,3 @@ A: 예—`setIncludeLayout(true)` 옵션을 활성화하면 `OcrResult`가 레�
 - [GPU 가속을 사용한 Java OCR 이미지 텍스트 인식](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Java에서 OCR을 위한 GPU 활성화 방법 - 이미지에서 텍스트 추출](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Aspose OCR Java 빠른 가이드로 이미지에서 텍스트 추출](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

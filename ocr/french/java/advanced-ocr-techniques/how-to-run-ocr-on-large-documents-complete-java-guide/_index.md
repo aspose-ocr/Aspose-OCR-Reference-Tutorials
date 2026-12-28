@@ -27,10 +27,6 @@ title: Comment exécuter l'OCR sur de gros documents avec Aspose OCR Java
 url: /fr/java/advanced-ocr-techniques/how-to-run-ocr-on-large-documents-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Comment exécuter la reconnaissance optique de caractères (OCR) sur de grands documents avec Aspose OCR Java  
 
 Exécuter l'OCR sur des numérisations multi‑pages signifiait autrefois des tâches longues qui consommaient toute la mémoire et le CPU. Aujourd'hui, vous pouvez **how to run OCR** sur un fichier TIFF massif en quelques secondes en tirant parti du moteur multi‑cœur intégré d'Aspose OCR pour Java. Ce guide vous accompagne à chaque étape, explique pourquoi chaque paramètre est important et montre comment extraire du texte des fichiers TIFF efficacement tout en gardant votre application réactive.  
@@ -241,10 +237,3 @@ Expérimentez avec différents formats d’image, ajustez le nombre de threads e
 - [Extraire du texte d'une image avec le guide rapide Aspose OCR Java](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)  
 - [OCR d'images en lot en Java – extraire rapidement du texte de fichiers PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)  
 - [Comment activer le GPU pour la reconnaissance de texte Java OCR à partir d'une image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

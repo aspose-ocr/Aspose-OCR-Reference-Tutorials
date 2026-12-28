@@ -14,10 +14,6 @@ url: /ja/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # 画像からテキストを抽出 – Aspose.OCR の OCR 設定  
 
 ## はじめに  
@@ -141,9 +137,3 @@ A: ライブラリは **500 MB** までの画像を問題なく処理できま
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/net/ocr-optimization/)
 - [.NET で OCR 精度向上のためにスレッド数を設定](/ocr/net/ocr-settings/set-threads-count/)
 - [複数言語で Aspose OCR を使用したテキスト画像認識](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

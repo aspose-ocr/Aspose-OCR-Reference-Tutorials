@@ -24,10 +24,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Tam Programlama Rehberi
 url: /tr/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta toplu OCR nasıl yapılır – Tam Programlama Kılavuzu
 
 Hiç **toplu OCR nasıl yapılır** diye bir dağ gibi taranmış faturayı, her dosya için ayrı bir betik yazmadan işleyebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde sorun OCR doğruluğu değil, genellikle TIFF olan görüntülerin devasa miktarıdır; bu görüntülerin aranabilir metne dönüştürülmesi gerekir.  
@@ -294,8 +290,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 - Bozuk TIFF’ler veya izin sorunları için **hata yönetimi** eklemek.
 
 Deneyin,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

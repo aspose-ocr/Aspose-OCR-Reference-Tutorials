@@ -34,10 +34,6 @@ title: 'Koreai nyelvű OCR az Aspose-szal: Kép konvertálása PDF-be és szöve
 url: /hu/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koreai nyelvű OCR az Aspose-szal: Kép PDF-be konvertálása és szöveg kinyerése C#-ban
 
 Gondolkodtál már azon, hogyan futtathatnád a **Koreai nyelvű OCR**-t egy képen anélkül, hogy bármit is a felhőbe küldenél? Nem vagy egyedül. Legyen szó utcajelzések digitalizálásáról, nyugták feldolgozásáról vagy többnyelvű keresőindex építéséről, a koreai karakterek helyi felismerése időt, pénzt és adatvédelmi fejfájást takaríthat meg.
@@ -272,14 +268,8 @@ Most már láttad, hogyan hajtható végre a **Koreai nyelvű OCR** vég‑től�
 
 Mi a következő lépés
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

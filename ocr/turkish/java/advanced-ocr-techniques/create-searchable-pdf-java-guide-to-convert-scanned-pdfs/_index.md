@@ -75,10 +75,6 @@ title: Aranabilir PDF Oluştur – Java rehberi ile tarama PDF'lerini dönüşt�
 url: /tr/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aranabilir PDF Oluştur – Tarama PDF'lerini Dönüştürmek için Java Rehberi
 
 Hiç bir yığın taranmış belgeden **aranabilir PDF** oluşturmanız gerekti mi? Bu yaygın bir baş ağrısı—PDF'leriniz iyi görünüyor ama *Ctrl + F* ile bir şey bulamıyorsunuz. İyi haber? Birkaç Java satırı ve Aspose OCR ile bu yalnızca görüntü PDF'lerini tamamen aranabilir dosyalara dönüştürebilir, **taranmış PDF'yi** metne çevirebilir ve hatta sonucu **PDF görüntülerini sıkıştırarak** küçültebilirsiniz.  
@@ -260,10 +256,3 @@ C: Test için ücretsiz bir değerlendirme lisansı yeterlidir; üretim dağıt�
 - [Aspose.OCR Java API Kullanarak PDF Metni Çıkarma ve Tanıma](/ocr/java/ocr-operations/)
 - [Java ile Tam Batch OCR'den PDF'ye PDF Görüntülerini Sıkıştırma Rehberi](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [OCR Motoru Oluşturma Java Büyük Görüntülerden Metin Tanıma](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

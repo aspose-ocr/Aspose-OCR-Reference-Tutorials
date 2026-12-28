@@ -22,10 +22,6 @@ title: สกัดตารางจากภาพ – คู่มือ Aspo
 url: /th/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงตารางจากภาพ – คู่มือ Aspose OCR Java ฉบับสมบูรณ์
 
 เคยต้องการ **extract tables from image** ไฟล์แต่เจออุปสรรคบ้างไหม? บางทีคุณอาจมีใบเสร็จสแกนหรือใบแจ้งหนี้ที่ถ่ายภาพและข้อมูลตารางซ่อนอยู่ในไฟล์ PNG ในบทแนะนำนี้คุณจะได้เห็นวิธี *load image for OCR* อย่างแม่นยำ, แปลงภาพเป็นแถวที่จัดโครงสร้าง, และ **convert image table text** ให้เป็นสิ่งที่คุณสามารถใช้งานใน Java ได้  
@@ -229,8 +225,3 @@ public class TableExtractor {
 ![ตัวอย่างการดึงตารางจากภาพ](https://example.com/assets/extract-tables-from-image.png "ดึงตารางจากภาพ – ตัวอย่างผลลัพธ์")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

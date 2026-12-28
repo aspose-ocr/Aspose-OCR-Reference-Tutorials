@@ -51,10 +51,6 @@ url: /java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PDF to Text with Aspose.OCR for Java
 
 ## Introduction
@@ -203,14 +199,6 @@ A: Yes, download a trial from the [Aspose.OCR trial download page](https://relea
 
 ## Related Tutorials
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java]({{< relref "/ocr/java/ocr-basics/" >}})
-- [How to Set Aspose OCR License and Verify It in Java]({{< relref "/ocr/java/ocr-basics/set-license/" >}})
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode]({{< relref "/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](../../../ocr/java/ocr-basics/)
+- [How to Set Aspose OCR License and Verify It in Java](../../../ocr/java/ocr-basics/set-license/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](../../../ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)

@@ -25,10 +25,6 @@ title: распознавание текста с изображения – п�
 url: /ru/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения – Полный обзор Python OCR
 
 Когда‑нибудь вам нужно было **распознать текст с изображения**, но вы не знали, с чего начать? Возможно, у вас есть отсканированная форма, чек или скриншот, и вам нужны только слова внутри определённого поля. Хорошая новость в том, что с помощью нескольких строк кода на Python вы можете загрузить изображение для OCR, сосредоточиться на одной области и извлечь точный нужный текст — без ручного копирования.
@@ -200,8 +196,3 @@ if __name__ == "__main__":
 - Переход на облачный OCR‑сервис (Google Vision, Azure Computer Vision), если требуется более высокая надёжность в масштабе.
 
 Попробуйте, подкорректируйте координаты прямоугольника под свои формы и наблюдайте, как автоматизация берёт всё в свои руки. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

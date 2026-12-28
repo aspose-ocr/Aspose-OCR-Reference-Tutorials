@@ -23,10 +23,6 @@ title: Hogyan futtassunk OCR-t képeken – Lépésről lépésre útmutató
 url: /hu/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassuk az OCR‑t – Teljes útmutató a pontos szövegkinyeréshez
 
 Gondolkodtál már azon, **hogyan futtassuk az OCR‑t** egy olyan képernyőképen, amely tele van elírásokkal? Nem vagy egyedül. Sok projektben a fejlesztőknek tiszta, kereshető szöveget kell kinyerniük beolvasott dokumentumokból, nyugtákból vagy akár mémekből, és a nyers kimenet gyakran rendezetlen. A jó hír? Néhány Python sorral beolvashatsz egy képet, futtathatod az OCR‑motort, majd egy AI‑val támogatott utófeldolgozóval javíthatod az eredményeket.  
@@ -201,8 +197,3 @@ Készen állsz a következő kihívásra? Próbáld meg integrálni a **extract 
 Boldog kódolást! 🚀
 
 ![hogyan futtassuk az OCR‑t példakép](https://example.com/ocr-demo.png "hogyan futtassuk az OCR‑t példakép")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

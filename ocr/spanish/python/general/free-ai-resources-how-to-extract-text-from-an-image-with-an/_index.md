@@ -58,10 +58,6 @@ title: 'Recursos de IA gratuitos: cómo extraer texto de una imagen con un motor
 url: /es/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recursos de IA gratuitos: Extraer texto de una imagen usando un motor OCR en Python
 
 ¿Alguna vez te has preguntado cómo **extraer texto de imagen** sin pagar por costosas plataformas SaaS? No estás solo. En muchos proyectos—recibos, tarjetas de identificación, notas manuscritas—necesitas una forma fiable de leer texto de imágenes, y quieres mantener la canalización ligera.  
@@ -305,8 +301,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

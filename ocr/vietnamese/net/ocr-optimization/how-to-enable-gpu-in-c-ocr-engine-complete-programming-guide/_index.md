@@ -31,10 +31,6 @@ title: Cách kích hoạt GPU trong công cụ OCR C# – Hướng dẫn lập t
 url: /vi/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật GPU trong Engine OCR C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách bật GPU** khi chạy một khối công việc OCR trong C# chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp phải vấn đề xử lý chậm chỉ dùng CPU, đặc biệt với các bản quét độ phân giải cao.  
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách OCR Hình ảnh – Thực hiện OCR trên Hình ảnh trong Nhận dạng Hình ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Cách sử dụng Aspose để nhận dạng hình ảnh từ luồng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Cách đặt giá trị ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

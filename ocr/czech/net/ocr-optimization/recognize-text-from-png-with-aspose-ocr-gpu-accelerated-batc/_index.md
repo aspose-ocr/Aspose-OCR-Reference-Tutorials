@@ -24,10 +24,6 @@ title: Rozpoznat text z PNG pomocí Aspose OCR – GPU‑akcelerovaná dávková
 url: /cs/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z png – Kompletní C# GPU‑akcelerovaný dávkový tutoriál
 
 Už jste někdy potřebovali **rozpoznat text z png** obrázků, ale proces byl bolestivě pomalý? Nejste v tom sami. Většina vývojářů začíná jednoduchým voláním OCR a pak zírá na konzoli, která se táhne jako šnek, když složka obsahuje desítky snímků obrazovky.  
@@ -205,8 +201,3 @@ Další kroky? Zkuste nahradit volání `Recognize` za `ocrEngine.RecognizeAsync
 Máte otázky ohledně zpracování více‑stránkových PDF, nebo chcete porovnat Aspose OCR s Tesseract? Zanechte komentář nebo prozkoumejte naše další tutoriály o **batch OCR C#**, **tipy na výkon OCR** a **GPU‑řízeném zpracování obrázků**. Šťastné kódování!  
 
 ![Výstup konzole zobrazující rozpoznané počty znaků pro PNG soubory – rozpoznat text z png pomocí GPU akcelerace](image-placeholder.png "příklad výstupu rozpoznání textu z png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

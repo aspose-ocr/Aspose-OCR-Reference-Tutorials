@@ -24,10 +24,6 @@ title: Kör OCR på bild med GPU i C# – Komplett programmeringsguide
 url: /sv/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör OCR på bild med GPU i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **köra OCR på bild**-filer men upptäckt att CPU‑versionen är smärtsamt långsam? Du är inte ensam. I många verkliga applikationer—tänk fakturaskannrar eller storskaliga dokumentarkiv—är flaskhalsen OCR‑motorn själv.  
@@ -276,8 +272,3 @@ class GpuExample
 ## Slutsats
 
 Du har nu en **komplett, end‑to‑end‑lösning** för att **köra OCR på bild**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

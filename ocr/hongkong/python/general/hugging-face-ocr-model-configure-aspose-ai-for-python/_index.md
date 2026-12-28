@@ -31,10 +31,6 @@ title: Hugging Face OCR 模型：為 Python 配置 Aspose AI
 url: /zh-hant/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hugging Face OCR model：在 Python 中設定 Aspose AI
 
 如果你需要在 Python 專案中使用 Hugging Face OCR 模型，本教學會示範如何設定 OCR、加入拼寫檢查後處理器，並且乾淨地釋放資源。你將會看到一個完整、可執行的範例，將 Aspose AI 輔助工具與 OCR 引擎整合在一起。
@@ -226,8 +222,3 @@ ai_helper.free_resources()
 - [如何使用 Aspose OCR 與 Hugging Face 校正 OCR 結果 – 步驟說明](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [如何使用 Aspose OCR 與 Hugging Face 校正 OCR 結果 – 步驟指南](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [如何使用 Aspose OCR 與 Hugging Face 校正 OCR 結果 – 步驟說明](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

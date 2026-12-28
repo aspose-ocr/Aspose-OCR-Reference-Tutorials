@@ -49,10 +49,6 @@ title: วิธีเปิดใช้งาน GPU สำหรับ Java OC
 url: /th/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU สำหรับ Java OCR – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณกำลังมองหา **วิธีเปิดใช้งาน GPU** เมื่อดึงข้อความจากภาพด้วย Java คุณมาถูกที่แล้ว การเร่งความเร็วด้วย GPU สามารถลดเวลาการประมวลผล OCR จากหลายวินาทีเหลือส่วนเศษของวินาที โดยเฉพาะกับการสแกนความละเอียดสูง ในคู่มือนี้เราจะอธิบายขั้นตอนการติดตั้ง Aspose OCR การกำหนดค่าอุปกรณ์ GPU และการรันโปรแกรมดึงข้อความที่ทำงานได้อย่างเสถียรทั้งบนเครื่องที่เปิดใช้งาน GPU และเครื่องที่ใช้ CPU เท่านั้น
@@ -252,11 +248,3 @@ implementation 'com.aspose:aspose-ocr:23.9'
 - [ตัวอย่าง Aspose OCR Java ดึงข้อความจากภาพด้วย GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [จดจำข้อความจากภาพด้วย Java OCR พร้อมการเร่งความเร็วด้วย GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [บทแนะนำ OCR เร่งความเร็วด้วย GPU สำหรับ Java: คู่มือแปลงภาพเป็นข้อความอย่างรวดเร็ว](/ocr/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

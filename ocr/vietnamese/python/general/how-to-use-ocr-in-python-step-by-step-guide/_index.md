@@ -50,10 +50,6 @@ title: Cách sử dụng OCR trong Python – hướng dẫn từng bước
 url: /vi/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong Python – hướng dẫn từng bước
 
 Nếu bạn cần **how to use OCR** để chuyển đổi tài liệu đã quét hoặc ảnh chụp màn hình thành văn bản có thể chỉnh sửa, hướng dẫn này cung cấp giải pháp hoàn chỉnh bằng Python. Bạn sẽ học cách nhận dạng văn bản từ hình ảnh, trích xuất văn bản từ hình ảnh, chuyển hình ảnh thành văn bản và làm sạch văn bản OCR bằng một bộ xử lý hậu xử lý AI nhẹ.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển Hình Ảnh thành Văn Bản: Trích xuất Văn bản từ Hình ảnh bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

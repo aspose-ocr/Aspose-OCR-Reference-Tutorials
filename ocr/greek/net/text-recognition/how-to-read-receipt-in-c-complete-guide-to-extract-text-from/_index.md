@@ -25,10 +25,6 @@ title: Πώς να διαβάσετε απόδειξη σε C# – Πλήρης 
 url: /el/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαβάσετε Απόδειξη σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαβάσετε απόδειξη** εικόνες προγραμματιστικά; Ίσως να δημιουργείτε μια εφαρμογή παρακολούθησης εξόδων και χρειάζεται να εξάγετε τα στοιχεία γραμμής από μια φωτογραφία απόδειξης παντοπωλείου. Από την εμπειρία μου, το μεγαλύτερο πρόβλημα είναι η μετατροπή εκείνου του θολού JPEG σε δομημένα δεδομένα που μπορείτε πραγματικά να χρησιμοποιήσετε. Τα καλά νέα; Με μερικές γραμμές C# και Aspose OCR μπορείτε να **extract text from image**, στη συνέχεια **convert image to JSON** με τρόπο που φαίνεται σχεδόν μαγικός.
@@ -270,8 +266,3 @@ namespace ReceiptReaderDemo
 - **Swap Aspose OCR** με άλλη μηχανή (Tesseract, Microsoft Azure OCR) αν η αδειοδότηση είναι πρόβλημα—απλώς διατηρήστε το ίδιο μοτίβο “load image file C#”.
 
 Νιώστε ελεύθεροι να πειραματιστείτε, να σπάσετε πράγματα, και μετά να επιστρέψετε εδώ για μια ανανέωση. Αν αντιμετωπίσετε πρόβλημα, η κοινότητα (και τα φόρουμ Aspose) είναι εξαιρετικά μέρη για ερωτήσεις. Καλή προγραμματιστική, και απολαύστε τη μετατροπή των χαρτινών αποδείξεων σε καθαρά, αναζητήσιμα δεδομένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

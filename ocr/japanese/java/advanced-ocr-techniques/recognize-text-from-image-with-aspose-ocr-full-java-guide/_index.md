@@ -52,10 +52,6 @@ title: Javaで画像テキストを抽出するために Aspose OCR Maven 依存
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像テキストを抽出するためのAspose OCR Maven依存関係の追加
 
 Javaで**画像テキストを抽出**したい場合、Aspose OCR Maven依存関係を追加するのが最も手軽で確実な方法です。請求書処理パイプライン、検索可能なアーカイブ、手書きフォームを読み取るモバイルバックエンドなど、どのようなシナリオでも、ライブラリは組み込みのスペルチェック、言語選択、カスタム辞書サポートを備えた即使用可能なOCRエンジンを提供します。このチュートリアルでは、Maven依存関係の追加方法、エンジンの設定方法、そして任意のサポート画像形式からクリーンで補正されたテキストを取得する手順を示します。
@@ -222,11 +218,6 @@ A: はい—Aspose OCR の本番デプロイには有効なライセンスが必
 **テスト環境:** Aspose OCR 24.10 for Java  
 **作者:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -314,11 +305,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [画像からテキストを抽出 – Java向けOCR基礎](/ocr/java/ocr-basics/)
 - [image to text java: Aspose.OCRで画像をテキストに変換](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Javaで画像にOCRを実行 – 完全版Aspose OCRガイド](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

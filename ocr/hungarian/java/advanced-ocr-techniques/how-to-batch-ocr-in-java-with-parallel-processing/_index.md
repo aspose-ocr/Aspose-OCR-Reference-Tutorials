@@ -25,10 +25,6 @@ title: Hogyan végezzünk kötegelt OCR-t Java-ban párhuzamos feldolgozással
 url: /hu/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t Java-ban – Teljes útmutató
 
 Gondoltad már valaha, **hogyan végezzünk kötegelt OCR-t**, amikor tucatnyi PNG képernyőképet nézel? Nem vagy egyedül. A legtöbb fejlesztő falra ütközik, amint az egyképes bemutató működik, és a valódi munkaterhelés – több száz fájl – elkezd elfojtani a CPU-t.  
@@ -218,8 +214,3 @@ Kísérletezz tovább – cseréld JPEG‑ekre, állítsd a DPI‑t, vagy akár 
 Boldog kódolást, és legyen az OCR csővezetéked olyan gyors, mint a kávéfőződ! 🚀
 
 ![Diagram a párhuzamos OCR munkafolyamatról – hogyan végezzünk kötegelt OCR-t több CPU magon]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

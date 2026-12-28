@@ -23,10 +23,6 @@ title: ปรับปรุงความแม่นยำของ OCR ใ�
 url: /th/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ใน C# ด้วย Aspose – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัยไหมว่า **จะปรับปรุงความแม่นยำของ OCR** อย่างไรเมื่อคุณดึงข้อความจากเอกสารสแกน? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายโครงการจริง ๆ ตัวเอนจิน OCR มักสับสนกับสัญญาณรบกวน หน้าเอกสารเอียง หรืออักษรที่ไม่ใช่ละติน ทำให้ผลลัพธ์ดูเหมือนอักขระไร้สาระมากกว่าข้อมูลที่ใช้ได้  
@@ -169,8 +165,3 @@ Console.WriteLine(ocrResult);
 ลองรันโค้ดกับภาพของคุณเอง ทดลองฟิลเตอร์การเตรียมข้อมูลต่าง ๆ แล้วคุณจะเห็นว่าการปรับแต่งเล็ก ๆ สามารถทำให้ความแม่นยำเพิ่มขึ้นอย่างมีนัยสำคัญ ต้องจัดการกับ PDF, TIFF หรือเอกสารหลายหน้า? หลักการเดียวกัน—เพียงส่งสตรีมที่เหมาะสมให้กับ `Recognize`  
 
 ขอให้สนุกกับการเขียนโค้ดและขอให้ผลลัพธ์ OCR ของคุณใสสะอาดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

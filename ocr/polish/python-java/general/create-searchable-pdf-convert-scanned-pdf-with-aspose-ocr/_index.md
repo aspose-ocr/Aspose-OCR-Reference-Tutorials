@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF – konwertuj zeskanowany PDF przy użyciu Asp
 url: /pl/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF – przewodnik krok po kroku  
 
 Czy kiedykolwiek potrzebowałeś **create searchable PDF** z stosu zeskanowanych stron, ale nie byłeś pewien, od czego zacząć? Nie jesteś sam — większość programistów napotyka tę barierę, gdy pierwsze skanowanie trafia na ich serwer.  
@@ -237,8 +233,3 @@ Masz teraz kompletną, kompleksową rozwiązanie do **create searchable PDF** pr
 Następnie możesz chcieć zbadać scenariusze **convert image pdf**, w których źródłem jest seria JPEG‑ów spakowanych w PDF, lub zagłębić się w OCR specyficzny dla języka, aby poprawić dokładność w dokumentach wielojęzycznych. W każdym przypadku wzorzec pozostaje ten sam: ustaw opcje, uruchom `recognize()`, i zapisz.  
 
 Śmiało eksperymentuj — zmieniaj zakres stron, dostosowuj DPI lub podłącz własny słownik. Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź oficjalną dokumentację Aspose pod kątem najnowszych niuansów API. Szczęśliwego OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: 在 PDF 上執行 OCR – 提升準確度的完整指南
 url: /zh-hant/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # run OCR on PDF – 提升準確度的完整指南
 
 有沒有想過如何在不花大錢購買商業 SDK 的情況下 **run OCR on PDF** 檔案？你並非唯一有此疑問的人。無論是數位化發票、從掃描報告中提取資料，或只是對 AI 增強的文字擷取感到好奇，能夠高效 **run OCR on PDF** 是現代開發者必備的技能。
@@ -255,8 +251,3 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

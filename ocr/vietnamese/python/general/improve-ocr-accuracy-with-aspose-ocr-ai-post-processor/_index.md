@@ -61,10 +61,6 @@ title: Nâng cao độ chính xác OCR với Aspose OCR & Trình xử lý hậu 
 url: /vi/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện Độ chính xác OCR với Aspose OCR & Bộ Xử lý Hậu‑xử lý AI
 
 Bạn muốn **cải thiện độ chính xác OCR** mà không phải chi tiêu cho các dịch vụ đám mây đắt đỏ? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **tải ảnh cho OCR**, chạy Aspose OCR, và **trích xuất bảng OCR** đồng thời tận dụng bộ xử lý hậu‑kiểm tra chính tả AI để làm sạch kết quả.  
@@ -297,8 +293,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cải thiện Độ chính xác OCR với Kiểm tra Chính tả trong Hình ảnh](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Cải thiện Độ chính xác OCR – Chế độ Phát hiện Vùng trong OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

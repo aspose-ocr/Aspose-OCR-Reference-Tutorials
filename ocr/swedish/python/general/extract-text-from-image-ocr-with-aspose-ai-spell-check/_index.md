@@ -25,10 +25,6 @@ title: extrahera text från bild – OCR med Aspose AI stavningskontroll
 url: /sv/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahera text från bild – Komplett OCR & Spell‑Check Guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek som ger både hastighet och noggrannhet? Du är inte ensam. I många verkliga projekt—tänk fakturabehandling, kvitto‑digitalisering eller skanning av kontrakt—är det första hindret att få ren, sökbar text från en bild.
@@ -223,8 +219,3 @@ A: Ungefär 1,5 GB för den kvantiserade `q4_k_m`‑versionen. Den cachas efte
 I den här handledningen demonstrerade vi hur man **extract text from image** med Aspose OCR, konfigurerar en liten AI‑modell, tillämpar en spell‑check‑post‑processor och säkert **release GPU resources**. Arbetsflödet täcker allt från att ladda bilden till att städa upp efter dig, vilket ger dig en pålitlig pipeline för **recognize text from invoice**‑scenarier.
 
 Nästa steg? Prova att byta ut spell‑checken mot en anpassad entity‑extraction‑modell
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

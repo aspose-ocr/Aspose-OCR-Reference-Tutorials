@@ -51,10 +51,6 @@ title: 'บทเรียน OCR ด้วย Python: ดึงข้อคว�
 url: /th/python-java/general/python-ocr-tutorial-extract-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – ดึงข้อความจากภาพ PNG
 
 เคยสงสัยไหมว่า **python ocr tutorial** สามารถเปลี่ยนภาพสกรีนช็อตของใบเสร็จให้เป็นข้อความที่แก้ไขได้อย่างไร? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ เราต้อง *read text image* ไฟล์อย่างรวดเร็ว และทำเองดีกว่าการคัดลอก‑วางจาก GUI ทุกครั้ง  
@@ -276,8 +272,3 @@ The following tutorials cover closely related topics that build on the technique
 - [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: การจดจำข้อความจีนด้วย .NET OCR 
 url: /th/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจีนด้วย .NET OCR – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **recognize chinese text** จากเอกสารสแกนแต่ไม่ต้องการความหน่วงของเครือข่ายหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องสแกนใบเสร็จหลายภาษา หรือเครื่องมือรักษามรดกทางวัฒนธรรม การที่สามารถ **extract text from image** ได้แบบออฟไลน์เป็นสิ่งที่เปลี่ยนเกมอย่างแท้จริง
@@ -232,8 +228,3 @@ Arabic OCR Output:
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

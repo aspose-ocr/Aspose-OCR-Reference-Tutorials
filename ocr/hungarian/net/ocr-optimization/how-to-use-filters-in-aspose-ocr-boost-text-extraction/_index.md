@@ -24,10 +24,6 @@ title: Hogyan használjunk szűrőket az Aspose OCR-ben – Növelje a szövegki
 url: /hu/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk szűrőket az Aspose OCR‑ben – Növelje a szövegkinyerés pontosságát
 
 Valaha is elgondolkodtál **hogyan használjunk szűrőket**, hogy tisztább eredményeket kapj a képről szöveg olvasásakor? Nem vagy egyedül – sok fejlesztő akad el, amikor zajos nyugták vagy ferde beolvasások rontják az OCR kimenetet. A jó hír, hogy az Aspose OCR néhány előfeldolgozó szűrőt kínál, amelyek drámaian **javíthatják az OCR pontosságát** anélkül, hogy saját képfeldolgozó kódot írnál.
@@ -219,8 +215,3 @@ Mindegyik téma ugyanarra az alapra épül: **szűrők használata** és **OCR e
 ---
 
 *Boldog kódolást! Ha elakadtál, vagy van egy okos szűrőkombinációd, oszd meg a kommentben. Folytassuk a beszélgetést.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

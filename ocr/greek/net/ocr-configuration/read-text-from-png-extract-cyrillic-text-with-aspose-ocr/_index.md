@@ -23,10 +23,6 @@ title: διάβασε κείμενο από png – εξήγαγε κυριλλ�
 url: /el/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ανάγνωση κειμένου από png – εξαγωγή κυριλλικού κειμένου με Aspose OCR
 
 Χρειάζεστε **ανάγνωση κειμένου από png** αρχεία και εξαγωγή κυριλλικών χαρακτήρων; Σε αυτόν τον οδηγό θα σας δείξουμε πώς να διαβάσετε κείμενο από png χρησιμοποιώντας Aspose OCR, να εξάγετε κυριλλικό κείμενο και **να μετατρέψετε την εικόνα σε κείμενο** με λίγες μόνο γραμμές C#.  
@@ -196,8 +192,3 @@ class Program
 Δοκιμάστε το με διαφορετικές εικόνες, πειραματιστείτε με τις επιλογές `Settings` και δείτε τις εφαρμογές σας να γίνονται αναζητήσιμες, πολυγλωσσικές και πολύ πιο έξυπνες.  
 
 Καλό προγραμματισμό, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε προβλήματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

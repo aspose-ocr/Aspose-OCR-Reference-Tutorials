@@ -46,10 +46,6 @@ title: Set Model Directory in AsposeAI – Complete Guide
 url: /python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Model Directory in AsposeAI – Complete Guide
 
 Ever wondered how to **set model directory** for AsposeAI without chasing down files manually? You're not the only one. When you enable automatic downloads, the library can pull the latest models on‑the‑fly, but you still need a tidy place for them to live. In this tutorial we’ll walk through configuring AsposeAI so it **downloads models automatically** and **caches them** where you want.
@@ -248,17 +244,10 @@ Next, you might explore:
 
 Feel free to experiment, break things, and then apply the cleanup tips above. If you hit any snags, the community forums and AsposeAI’s GitHub issues are great places to ask. Happy modeling!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

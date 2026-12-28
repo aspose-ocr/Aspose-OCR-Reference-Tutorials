@@ -24,10 +24,6 @@ title: Как выпрямить изображение и очистить ск
 url: /ru/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения – Полный учебник по OCR на C# 
 
 Задумывались ли вы когда‑нибудь **как исправить наклон изображения** файлов, которые выглядят так, будто их сняли с шаткого сканера? Вы не одиноки. Большинство разработчиков сталкиваются с этой проблемой, когда исходный TIFF слегка перекошен, и результаты OCR получаются в беспорядке. Хорошая новость? Пара строк кода на C# позволяет выпрямить изображение, избавиться от зернистого фона и извлечь чистый, индексируемый текст прямо из файла.
@@ -224,8 +220,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 Готовы к следующему шагу? Попробуйте заменить `AutoDeskewFilter` на `AutoRotateFilter`, если ваши документы перевёрнуты, или поэкспериментировать с `ContrastEnhancementFilter` для выцветших отпечатков. Та же схема — движок → фильтры → загрузка → распознавание — применима ко всем сценариям Aspose OCR, так что вы можете переиспользовать этот каркас для PDF, PNG или даже фотографий с камеры.
 
 Удачной разработки, и пусть ваш OCR всегда будет точным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

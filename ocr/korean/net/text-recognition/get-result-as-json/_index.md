@@ -9,10 +9,6 @@ url: /ko/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 이미지 인식에서 JSON 결과 얻기
 
 ## 소개
@@ -124,10 +120,3 @@ A: 예, 라이선스는 [here](https://purchase.aspose.com/buy)에서 구매할 
 **마지막 업데이트:** 2026-01-02  
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

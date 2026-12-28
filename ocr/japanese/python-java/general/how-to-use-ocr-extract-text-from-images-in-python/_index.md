@@ -20,10 +20,6 @@ title: OCRの使い方：Pythonで画像からテキストを抽出する
 url: /ja/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の使い方: Python で画像からテキストを抽出する
 
 スクリーンショットが乱雑だったり、スキャンしたレシートがあったりして **OCR の使い方** が気になったことはありませんか？ あなたは一人ではありません。開発者はモバイルアプリやウェブアップロードから来る PNG などの画像から可読テキストを取り出す必要があります。このチュートリアルでは、**画像からテキストを抽出** し、**PNG からテキストを認識** し、さらに **OCR 用に画像をロード** する方法を、数行の Python だけで実行できる完全なサンプルを順を追って解説します。
@@ -266,8 +262,3 @@ if __name__ == "__main__":
 - 正規表現によるクレンジングやスペルチェックなどの後処理を追加して精度を向上させる。
 
 OCR の品質は画像の鮮明さ、適切な言語パック、時には前処理に依存します。ぜひ実験してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 이미지의 텍스트 인식 – 전체 Aspose OCR 가이드
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 텍스트 인식 – 완전한 Aspose OCR 튜토리얼
 
 이미지에서 **텍스트를 인식**해야 했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 스캔한 영수증 묶음, PNG 스크린샷, 혹은 손글씨 메모를 검색 가능한 데이터로 변환하고 싶을 때가 있겠죠. 좋은 소식은 Aspose.OCR을 사용하면 몇 줄의 C# 코드만으로 이를 수행할 수 있으며, 다른 시스템에 전달할 수 있는 깔끔한 JSON 파일도 얻을 수 있다는 것입니다.
@@ -176,8 +172,3 @@ foreach (var file in pngFiles)
 에지 케이스나 성능 튜닝에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요—행복한 코딩 되세요! 
 
 ![recognize text from image demo](/images/ocr-demo.png "Diagram showing how Aspose OCR recognizes text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

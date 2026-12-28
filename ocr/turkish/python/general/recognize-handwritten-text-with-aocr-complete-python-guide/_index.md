@@ -64,10 +64,6 @@ title: Aocr ile el yazısı metni tanıma – Tam Python Rehberi
 url: /tr/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # el yazısı metni tanıma Aocr ile – Tam Python Rehberi
 
 Hiç bir fotoğraftaki **el yazısı metni** nasıl tanıyacağınızı merak ettiniz mi, saçlarınızı çekmeden? Tek başınıza değilsiniz. Toplantı notlarını dijitalleştiriyor, formları işliyor ya da sadece eğlence amaçlı AI ile oynuyorsanız, bir karalamadan temiz, aranabilir metin elde etmek adeta bir sihir gibi hissettirebilir.  
@@ -272,8 +268,3 @@ Daha fazla sorunuz mu var ya da sonuçlarınızı paylaşmak mı istiyorsunuz? A
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

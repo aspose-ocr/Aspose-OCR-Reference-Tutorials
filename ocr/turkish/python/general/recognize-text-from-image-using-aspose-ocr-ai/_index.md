@@ -71,10 +71,6 @@ title: Aspose OCR ve AI kullanarak görüntüden metin tanıma
 url: /tr/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR & AI kullanarak görüntüden metin tanıma
 
 Görüntüden metin tanımanız gerektiğinde, hem hız hem de doğruluk sağlayacak kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Bu rehberde **OCR için görüntüyü nasıl yükleyeceğinizi**, **görüntü üzerinde OCR nasıl yapılacağını** ve ardından Aspose’un AI sonrası işleyicisiyle çıktıyı nasıl parlatacağınızı gösteren eksiksiz, uçtan uca bir örnek üzerinden ilerleyeceğiz. Sonunda, PNG dosyasını temiz, aranabilir metne dönüştüren çalıştırmaya hazır bir betiğiniz olacak.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

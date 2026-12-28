@@ -46,10 +46,6 @@ title: JavaでGPUを有効にし、画像からテキストを抽出する方法
 url: /ja/java/advanced-ocr-techniques/how-to-enable-gpu-and-extract-text-from-images-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでGPUを有効にし、画像からテキストを抽出する方法
 
 If you need to **GPUを有効にする方法** for optical character recognition, this guide shows you the exact steps. By turning on GPU acceleration you can **画像からテキストを認識する** files up to several times faster than CPU‑only processing. The example uses Aspose OCR for Java, but the concepts apply to any GPU‑compatible OCR library.
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

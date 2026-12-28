@@ -50,10 +50,6 @@ title: OCR végrehajtása PDF-en az Aspose OCR segítségével Java-ban – Telj
 url: /hu/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása PDF-en Aspose OCR-rel Java-ban – Teljes útmutató
 
 Valaha is szükséged volt **OCR végrehajtására PDF** fájlokon, de nem tudtad, melyik könyvtár teszi ezt fejfájás nélkül? Nem vagy egyedül – a beolvasott PDF-ek mindenhol ott vannak, a nyugtáktól a jogi szerződésekig, és a szöveg kinyerése olyan, mintha egy széf kinyitásához próbálnál hozzáférni.
@@ -238,8 +234,3 @@ Boldog kódolást, és legyenek a PDF‑eid mindig kereshetők!
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR Java-val](/ocr/english/java/ocr-operations/)
 - [OCR PDF dokumentumok felismerése Aspose.OCR Java-ban](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Hogyan nyerjünk ki szöveget képből URL‑ről Aspose.OCR Java-val](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

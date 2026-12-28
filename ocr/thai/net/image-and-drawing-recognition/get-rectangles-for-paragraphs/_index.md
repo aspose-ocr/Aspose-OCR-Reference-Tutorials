@@ -9,10 +9,6 @@ url: /th/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการสกัดสี่เหลี่ยมสำหรับย่อหน้าในการจดจำภาพ OCR
 
 ## บทนำ
@@ -129,10 +125,3 @@ A: ไปที่ [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) เพ�
 **Last Updated:** 2025-12-17  
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Görüntüden Tablo Çıkar – Görüntüyü Python'da TSV'ye Dönüşt�
 url: /tr/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Tablo Çıkarma – Görüntüyü Python’da TSV’ye Dönüştürme
 
 Hiç saçınızı yolmak zorunda kalmadan bir görüntüden tabloyu nasıl çıkaracağınızı merak ettiniz mi? Bu öğreticide `aocr` kütüphanesini kullanarak bir resimden **tablo verilerini nasıl çıkaracağınızı** adım adım gösterecek ve ardından bu verileri düzenli bir TSV dosyasına dönüştüreceğiz. Hiç bir sihir yok, sadece birkaç satır Python ve biraz AI destekli sonrası işleme.
@@ -263,7 +259,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
         writer = csv.writer(tsv_file, delimiter="\
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
@@ -271,8 +266,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for .NET ile Görüntüden Tablo Nasıl Çıkarılır](/ocr/english/net/text-recognition/recognize-table/)
 - [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

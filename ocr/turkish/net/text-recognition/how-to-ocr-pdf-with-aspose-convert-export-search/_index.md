@@ -24,10 +24,6 @@ title: 'Aspose ile PDF''yi OCR''lamak: Dönüştür, Dışa Aktar ve Ara'
 url: /tr/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile PDF'yi OCR'lamak: Dönüştürme, Dışa Aktarma ve Arama
 
 Birçok kişi **how to OCR PDF** dosyalarını üçüncü‑taraf hizmetlere çok para harcamadan nasıl yapabileceğinizi merak eder mi? Yalnız değilsiniz. Birçok projede—fatura otomasyonu, eski belgelerin arşivlenmesi ya da sadece taranmış bir sözleşmeyi aranabilir hâle getirmek gibi—PDF'ler içinde gizli görüntülerden metin çekmenin güvenilir bir yoluna ihtiyacınız var.  
@@ -268,8 +264,3 @@ C: `ocrEngine.ErrorMessage`'ı kontrol edin. Yaygın nedenler PDF içindeki dest
 - OCR'ı AI özetleme API'leriyle birleştirerek uzun sözleşmelerin hızlı özetlerini oluşturun.
 
 Deneyin, seçenekleri tam senaryonuza göre ayarlayın ve otomasyonun ağır işleri halletmesine izin verin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

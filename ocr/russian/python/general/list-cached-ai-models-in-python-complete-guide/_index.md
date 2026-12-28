@@ -73,10 +73,6 @@ title: Список кэшированных моделей ИИ в Python – 
 url: /ru/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Список кэшированных AI‑моделей в Python – Полное руководство
 
 Когда‑нибудь задумывались, как **перечислить кэшированные AI‑модели** на рабочей станции, не копаясь в скрытых папках? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно проверить, какие модели уже сохранены локально, особенно при ограниченной пропускной способности или офлайн‑развёртываниях. В этом руководстве вы увидите быстрый, без лишних деталей способ запросить AI SDK, вывести содержимое кеша и точно узнать, где находятся эти файлы.
@@ -312,8 +308,3 @@ Enter a model name to purge (or press Enter to skip):
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

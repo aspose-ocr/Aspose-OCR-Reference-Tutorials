@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar di Java – Contoh OCR Lengkap
 url: /id/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di Java – Contoh OCR Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengekstrak teks dari gambar** tanpa membuat kepala Anda berantakan? Mungkin Anda memiliki tumpukan faktur yang dipindai dan membutuhkan angka-angka dengan cepat. Menurut pengalaman saya, cara termudah adalah membiarkan perpustakaan OCR khusus melakukan pekerjaan berat. Tutorial ini menunjukkan *cara mengekstrak teks* dari gambar faktur tipikal menggunakan Aspose OCR untuk Java, dan bahkan memperlihatkan **java ocr example** yang menghasilkan teks OCR yang dapat Anda alirkan ke sistem hilir Anda.
@@ -221,8 +217,3 @@ Kami baru saja membahas cara **mengekstrak teks dari gambar** di Java menggunaka
 Langkah selanjutnya? Coba perluas ROI untuk mencakup tabel item baris, bereksperimen dengan pengaturan bahasa yang berbeda, atau alirkan string yang diekstrak ke perpustakaan pembuatan PDF untuk dokumen yang dapat dicari. Tidak ada batasan ketika Anda menggabungkan OCR dengan alat Java modern.
 
 Ada pertanyaan lebih lanjut tentang **cara mengekstrak teks** dari tipe dokumen lain, atau butuh bantuan menyesuaikan ROI untuk tata letak yang tidak biasa? Tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

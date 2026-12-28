@@ -24,10 +24,6 @@ title: 从 PNG 中提取文本 – 批量图像识别的并行 OCR 指南
 url: /zh/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PNG 中提取文本 – 批量图像识别的并行 OCR 指南
 
 是否曾需要**从 PNG 中提取文本**但在单张图片处理时间过长时卡住了？你并不孤单。在许多真实项目中——比如发票扫描仪、收据数字化或档案工具——速度至关重要，逐个处理 PNG 根本不可行。  
@@ -272,8 +268,3 @@ def main():
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

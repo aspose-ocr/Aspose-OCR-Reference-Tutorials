@@ -22,10 +22,6 @@ title: كيفية عرض المعلومات – قائمة النماذج الم
 url: /ar/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عرض المعلومات – قائمة النماذج المحلية، الاسم، الحجم، آخر استخدام
 
 هل تساءلت يومًا **كيف تعرض المعلومات** من تثبيت AsposeAI الخاص بك دون الحاجة للغوص في السجلات أو الواجهة؟ لست وحدك. في العديد من خطوط أنابيب علم البيانات، أول شيء تحتاجه هو نظرة سريعة على النماذج الموجودة على جهازك، ما هي أسماؤها، حجمها، ومتى تم استخدامها آخر مرة.
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 تذكر، الرؤية الواضحة لمخزون نماذجك توفر الوقت، تقلل من تراكم التخزين، وتُبقي خدمات الذكاء الاصطناعي تعمل بسلاسة. جرّب السكريبت، عدّل التنسيق حسب رغبتك، واجعله جزءًا أساسيًا من أدواتك.
 
 برمجة سعيدة، ولتظل نماذجك دائمًا محدثة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

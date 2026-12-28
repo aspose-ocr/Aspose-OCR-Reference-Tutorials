@@ -13,10 +13,6 @@ url: /id/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Jumlah Thread untuk Meningkatkan Akurasi OCR
 
 ## Pendahuluan
@@ -128,10 +124,3 @@ Mengatur **Threads Count** adalah cara yang sederhana namun kuat untuk **meningk
 **Terakhir Diperbarui:** 2026-04-29  
 **Diuji Dengan:** Aspose.OCR 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

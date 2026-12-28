@@ -24,10 +24,6 @@ title: Durchsuchbare PDF erstellen – Vollständiger C#‑Leitfaden für Bild�
 url: /de/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF erstellen – Vollständiger C# Leitfaden
 
 Müssen Sie **searchable PDF** aus einem gescannten Bild erstellen? Sie sind nicht der Einzige, der auf ein riesiges PNG gestarrt hat und sich gefragt hat, wie man es in ein leichtgewichtiges, text‑durchsuchbares Dokument verwandelt. Die gute Nachricht ist, dass Sie das mit Aspose.OCR in ein paar Zeilen erledigen können, und Sie lernen außerdem, wie man **compress PDF images**, **embed fonts PDF** und **recognize text image** ohne ins Schwitzen zu geraten.
@@ -210,8 +206,3 @@ Wir haben alles behandelt, was Sie benötigen, um mit Aspose.OCR **searchable PD
 Bereit für den nächsten Schritt? Versuchen Sie, ein Wasserzeichen hinzuzufügen, mehrere durchsuchbare PDFs zusammenzuführen oder diese Routine in eine Web‑API zu integrieren, sodass Benutzer Scans hochladen und sofort durchsuchbare PDFs erhalten können. Die Möglichkeiten sind endlos, und mit den Grundlagen können Sie den Workflow leicht erweitern.
 
 Viel Spaß beim Programmieren, und mögen Ihre PDFs klein, durchsuchbar und perfekt dargestellt bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: πώς να κάνετε OCR αραβικά – Πλήρης οδηγός
 url: /el/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR στα αραβικά – Πλήρης Οδηγός C# για Εξαγωγή Αραβικού Κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR αραβικού** κειμένου από μια φωτογραφία πινακίδας χωρίς να χάνετε ώρες ρυθμίζοντας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η κατεύθυνση της γλώσσας αλλάζει από αριστερά προς δεξιά και το σύνολο χαρακτήρων δεν είναι λατινικό. Τα καλά νέα; Με το Aspose.OCR μπορείτε **να φορτώσετε εικόνα για OCR**, **να μετατρέψετε εικόνα σε αραβικό κείμενο**, και **να αναγνωρίσετε αραβικούς χαρακτήρες** με λίγες μόνο γραμμές C#.
@@ -215,8 +211,3 @@ namespace ArabicOcrSample
 *Image alt text: παράδειγμα εξόδου OCR αραβικού στην κονσόλα*
 
 Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε δυσκολίες ή ανακαλύψετε κάποιο έξυπνο κόλπο προεπεξεργασίας. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

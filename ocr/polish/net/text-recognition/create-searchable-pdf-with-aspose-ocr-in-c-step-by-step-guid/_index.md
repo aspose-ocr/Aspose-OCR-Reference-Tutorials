@@ -56,10 +56,6 @@ title: Utwórz przeszukiwalny PDF przy użyciu Aspose OCR w C# – Przewodnik kr
 url: /pl/net/text-recognition/create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF przy użyciu Aspose OCR w C# – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **utworzyć przeszukiwalny PDF** z zeskanowanych obrazów, nie kupując drogiego oprogramowania? Nie jesteś sam. W wielu procesach biurowych przeszukiwalny PDF to różnica między martwym skanem a dokumentem, który naprawdę można czytać, kopiować lub indeksować.
@@ -266,8 +262,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

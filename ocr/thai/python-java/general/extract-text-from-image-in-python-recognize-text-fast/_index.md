@@ -29,10 +29,6 @@ title: สกัดข้อความจากรูปภาพด้วย 
 url: /th/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน Python – จดจำข้อความอย่างรวดเร็ว
 
 เคยต้องการ **ดึงข้อความจากรูปภาพ** แต่ไม่รู้ว่าจะเลือกไลบรารีใด? หากคุณเคยถามตัวเองว่า *วิธีจดจำข้อความจากรูปภาพ* โดยไม่ต้องใช้เครื่องมือภายนอก คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะสร้างเครื่อง OCR ขนาดเล็ก ชี้ไปที่รูปภาพและดึงข้อความออก—ไม่มีอะไรเพิ่มไม่มีอะไรลด
@@ -200,8 +196,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

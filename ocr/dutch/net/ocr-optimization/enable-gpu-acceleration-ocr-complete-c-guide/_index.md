@@ -51,10 +51,6 @@ title: GPU-versnelling inschakelen voor OCR – Complete C#-gids
 url: /nl/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑versnelling inschakelen voor OCR – Complete C# Gids
 
 Heb je je ooit afgevraagd hoe je **GPU‑versnelling voor OCR** kunt inschakelen in een C#‑project zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze hoge‑doorvoersnelheid tekstextractie uit grote scans nodig hebben, vooral TIF‑bestanden. Het goede nieuws? Met Aspose.OCR kun je **GPU‑versnelling voor OCR** inschakelen, **OCR‑taal instellen** en **tekst herkennen uit TIF**‑afbeeldingen in slechts een handvol regels.
@@ -245,7 +241,6 @@ Elk van deze onderwerpen sluit aan op de secundaire zoekwoorden, zodat je de con
 
 Je hebt zojuist een beknopte, productie‑klare manier geleerd om **GPU‑versnelling voor OCR** in C# in te schakelen, **OCR‑taal in te stellen** en **tekst te herkennen uit TIF**‑afbeeldingen. Het voorbeeld laat zien hoe je de engine configureert, prestaties meet en typische randgevallen afhandelt – allemaal in minder dan 60 regels code. Voel je vrij om de taal aan te passen, andere beeldformaten te gebruiken of op te schalen met parallelle verwerking. Veel programmeerplezier, en zorg dat je GPU koel blijft!
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -253,8 +248,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Cara Mengaktifkan GPU di Mesin Inferensi Java – Panduan Lengkap
 url: /id/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan GPU di Mesin Inferensi Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan GPU** untuk mesin inferensi Java Anda tetapi terjebak pada tahap konfigurasi? Anda bukan satu-satunya. Dalam banyak proyek machine‑learning, bottlenecknya adalah CPU, dan mengalihkan ke GPU dapat mengurangi beberapa detik—atau bahkan menit—dari setiap prediksi.  
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan OCR - Teknik Lanjutan dengan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Cara mengekstrak teks dari gambar melalui URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

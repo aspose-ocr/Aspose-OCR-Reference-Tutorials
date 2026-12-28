@@ -31,10 +31,6 @@ title: 이미지에서 텍스트 추출 – OCR을 사용해 영역의 텍스트
 url: /ko/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – OCR을 사용한 영역별 텍스트 읽기
 
 이미지에서 **extract text from image**가 필요했지만, 특정 부분만 중요한 경우가 있나요—예를 들어 청구서의 총액처럼요. 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 전체 사진을 파싱하기보다 **read text from region**를 해야 할 때가 많습니다. 다행히 파이썬 몇 줄만으로 OCR용 이미지를 로드하고, 관심 영역(ROI)을 정의하여 필요한 문자만 정확히 추출할 수 있습니다.
@@ -255,8 +251,3 @@ for name, rect in fields.items():
 - [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [OCR에서 사각형을 준비하여 이미지 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

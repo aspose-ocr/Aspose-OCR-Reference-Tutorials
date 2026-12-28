@@ -23,10 +23,6 @@ title: OCR로 이미지에서 검색 가능한 PDF 만들기 – C# 가이드
 url: /ko/net/text-recognition/create-searchable-pdf-from-image-with-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR을 사용하여 검색 가능한 PDF 만들기 – C# 가이드
 
 스캔한 사진에서 **검색 가능한 PDF**를 만들어야 했던 적이 있나요? Aspose OCR을 사용하면 몇 줄의 코드만으로 무거운 라이브러리 없이도 가능합니다. 이 튜토리얼에서는 **이미지를 PDF로 변환**, 그 위에 **OCR 텍스트 레이어**를 추가한 뒤, 마지막으로 **PDF 바이트를 파일에 기록**하여 사용자가 실제로 검색할 수 있는 표준 준수 PDF/A‑2b 문서를 만들게 됩니다.
@@ -182,8 +178,3 @@ using (var file = new FileStream("output.pdf", FileMode.Create))
 *스캔한 아카이브를 검색 가능한 PDF로 변환할 준비가 되셨나요? 코드를 가져가 이미지에 지정하고 Aspose가 무거운 작업을 수행하도록 하세요. 즐거운 코딩 되세요!*
 
 ![검색 가능한 PDF 생성 예시](/images/create-searchable-pdf.png "이미지에서 생성된 검색 가능한 PDF 일러스트레이션")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

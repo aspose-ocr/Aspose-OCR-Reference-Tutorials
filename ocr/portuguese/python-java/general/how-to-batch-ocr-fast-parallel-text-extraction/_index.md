@@ -23,10 +23,6 @@ title: 'como fazer OCR em lote: extração rápida de texto em paralelo'
 url: /pt/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como fazer batch ocr: extração de texto paralela rápida
 
 Já se perguntou **como fazer batch ocr** quando você tem dezenas de páginas escaneadas, capturas de tela e PDFs espalhados por aí? Você não está sozinho — a maioria dos desenvolvedores bate na mesma parede: processar cada arquivo um‑por‑um se torna um gargalo doloroso.  
@@ -242,8 +238,3 @@ A partir daqui você pode:
 * Substituir o pool de threads interno por `asyncio` se sua biblioteca OCR oferecer APIs assíncronas.  
 
 Continue experimentando — troque por Tesseract, Azure Cognitive Services ou Google Vision, e verá que o mesmo padrão se aplica. Boa extração de OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tutorial OCR c# – Mengubah Gambar menjadi PDF yang Dapat Dicari
 url: /id/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Ubah Gambar menjadi PDF yang Dapat Dicari
 
 Pernah bertanya-tanya bagaimana cara **recognize text image** file dalam proyek C# tanpa mencari layanan pihak ketiga? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—seperti pemindai faktur, pelacak kwitansi, atau arsip dokumen multibahasa—pengembang membutuhkan mesin OCR yang andal, di‑lokasi, yang juga menghasilkan skor kepercayaan.  
@@ -223,8 +219,3 @@ Tutorial **c# ocr tutorial** ini menunjukkan cara:
 Semua itu dapat dicapai dengan hanya beberapa baris kode, versi percobaan Aspose.OCR gratis, dan kode di atas. Cobalah, sesuaikan daftar bahasa, dan Anda akan memiliki pipeline OCR siap produksi dalam hitungan menit.
 
 ![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

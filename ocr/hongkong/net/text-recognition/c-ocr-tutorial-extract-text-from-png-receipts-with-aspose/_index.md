@@ -46,10 +46,6 @@ title: C# OCR 教學：使用 Aspose 從 PNG 收據提取文字
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 使用 Aspose 從 PNG 收據提取文字
 
 有沒有曾經需要一個 **c# OCR 教學**，真的能解決問題而不需要無止盡的 Google？你來對地方了。在本指南中，我們將 **load image file c#**、**recognize png text**，以及 **read receipt OCR** 結果，同時向你展示如何使用 Aspose OCR 進行 **perform OCR image** 處理。
@@ -211,8 +207,3 @@ Console.WriteLine(jsonResult);
 - [使用 Aspose.OCR 進行語言選擇的 C# 影像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [從影像提取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [如何使用 OCR - 在未偵測文字區域的情況下辨識影像](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

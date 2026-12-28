@@ -32,10 +32,6 @@ title: OCR kép Excelbe – Teljes útmutató a beolvasott táblázatok Excelbe 
 url: /hu/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – Complete Guide to Convert Scanned Tables to Excel
 
 Valaha is elgondolkodtál, hogyan **OCR image to Excel** anélkül, hogy órákat töltenél az adatok kézi beírásával? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a helyzetbe, amikor egy ügyfél egy beolvasott táblázatot ad át, és egy rendezett táblázatot vár. A jó hír? Néhány C# sor és az Aspose.OCR segítségével néhány másodperc alatt átalakíthatod a képet egy tiszta Excel munkafüzetté.
@@ -232,8 +228,3 @@ A következő oktatóanyagok szorosan kapcsolódnak ehhez a bemutatóhoz, és to
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

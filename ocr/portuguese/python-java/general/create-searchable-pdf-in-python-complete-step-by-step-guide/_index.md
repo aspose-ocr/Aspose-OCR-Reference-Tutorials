@@ -46,10 +46,6 @@ title: Criar PDF pesquisável em Python – Guia completo passo a passo
 url: /pt/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em Python – Guia completo passo a passo
 
 Já precisou **criar PDF pesquisável** a partir de um recibo escaneado, mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram o mesmo obstáculo quando tentam transformar uma foto de texto em um PDF que realmente pode ser pesquisado.  
@@ -287,8 +283,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as t
 - [Extrair Texto de Imagem com Aspose OCR – Guia passo a passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Converter Imagens em PDF C# – Salvar Resultado OCR de Múltiplas Páginas](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Como fazer OCR em Imagem – Realizar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

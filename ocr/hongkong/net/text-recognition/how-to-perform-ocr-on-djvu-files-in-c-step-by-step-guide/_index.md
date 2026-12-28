@@ -22,10 +22,6 @@ title: 如何在 C# 中對 DjVu 檔案執行 OCR – 逐步指南
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-on-djvu-files-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中對 DjVu 檔案執行 OCR – 完整指南
 
 有沒有想過在不抓狂的情況下 **執行 OCR** 於 DjVu 文件？你並非唯一有此困擾的人。許多開發者在需要 **從影像中辨識文字**（這些影像位於 DjVu 容器內）時會卡關。好消息是？只要幾行 C# 程式碼加上 Aspose OCR 函式庫，就能輕鬆擷取隱藏的文字。
@@ -256,8 +252,3 @@ class DjvuToTextConverter
 ## 結論
 
 我們已從頭到尾說明了 **如何對 DjVu 檔案執行 OCR**，並探討了 **從影像中辨識文字** 的方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

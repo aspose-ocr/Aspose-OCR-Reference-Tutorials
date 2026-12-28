@@ -7,10 +7,6 @@ weight: 22
 url: /zh/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 先进的 OCR 技术
 
 ## 介绍
@@ -74,12 +70,6 @@ Aspose.OCR for Java 是光学字符识别 (OCR) 方面的游戏规则改变者�
 使用 Aspose OCR 对手写笔记进行 OCR，并通过错误修复提升识别准确率。轻松集成到 Java 项目。
 ### [创建可搜索 PDF – Java 指南：将扫描的 PDF 转换为可搜索](./create-searchable-pdf-java-guide-to-convert-scanned-pdfs/)
 使用 Aspose.OCR for Java 将扫描的 PDF 转换为可搜索的 PDF，实现高精度文本提取和快速搜索功能。
-
-
-
-
-
-
 
 ### [使用 Aspose OCR GPU 识别文本图像 – Java](./recognize-text-image-using-aspose-ocr-gpu-java/)
 利用 Aspose OCR GPU 加速在 Java 中的文本图像识别，实现高效、精准的 OCR 处理。
@@ -289,10 +279,3 @@ Aspose.OCR for Java 是光学字符识别 (OCR) 方面的游戏规则改变者�
 
 ### [在 Java 中使用 Aspose OCR 识别图像文本](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 使用 Aspose OCR 在 Java 中识别图像文本的完整指南，帮助您快速实现高精度 OCR。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

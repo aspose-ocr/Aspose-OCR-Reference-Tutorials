@@ -7,10 +7,6 @@ weight: 22
 url: /cs/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé techniky OCR
 
 ## Úvod
@@ -139,12 +135,6 @@ Naučte se, jak v Javě aktivovat GPU akceleraci pro OCR a dosáhnout vyšší r
 Naučte se, jak v Javě provádět OCR ručně psaných poznámek a využít kontrolu pravopisu pro přesnější výstup.
 ### [Jak rozpoznat text z obrázku v Javě pomocí Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Rozpoznávejte text z obrázků v Javě s Aspose OCR pro vysokou přesnost a jednoduchou integraci.
-
-
-
-
-
-
 
 ### [Jak povolit GPU pro OCR a extrahovat text z TIFF](./how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/)
 Povolením GPU zrychlíte OCR a extrahujete text z TIFF souborů s vysokou přesností.
@@ -278,10 +268,3 @@ Zvyšte kontrast obrázků pro lepší OCR v Javě a dosáhněte vyšší přesn
 Komprimujte obrázky PDF a provádějte hromadné OCR do PDF pomocí Aspose.OCR pro Java. Rychlé a přesné řešení.
 ### [Jak povolit GPU a extrahovat text z obrázků v Javě](./how-to-enable-gpu-and-extract-text-from-images-in-java/)
 Zrychlete OCR aktivací GPU a extrahujte text z obrázků ve svých Java aplikacích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Como corrigir erros de OCR com um pós-processador personalizado em Pytho
 url: /pt/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como corrigir erros de OCR com um pós‑processador personalizado em Python
 
 Se você precisa **como corrigir erros de OCR**, a abordagem mais confiável é adicionar um pós‑processador personalizado que corrige os erros comuns produzidos pelo motor de OCR. Este tutorial orienta você a registrar um pós‑processador, limpar texto OCR simples, lidar com saída OCR estruturada e, finalmente, liberar os recursos do modelo. Ao final, você terá um pipeline reutilizável que transforma resultados de OCR ruidosos em texto limpo e pesquisável.
@@ -280,7 +276,6 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -288,8 +283,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que expandem as
 - [Criar um pós‑processador OCR personalizado em Python com Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Limpar texto OCR com um pós‑processador OCR personalizado – Guia completo em Python](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Como melhorar a precisão do OCR com o pós‑processador Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

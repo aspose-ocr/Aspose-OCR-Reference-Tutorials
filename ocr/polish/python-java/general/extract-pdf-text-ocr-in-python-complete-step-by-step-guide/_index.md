@@ -32,10 +32,6 @@ title: Wyodrębnianie tekstu PDF przy użyciu OCR w Pythonie – Kompletny przew
 url: /pl/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu PDF OCR w Pythonie – Kompletny przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **extract pdf text OCR**, ale nie byłeś pewien, która biblioteka poradzi sobie z wielostronicowymi PDF‑ami bez problemów? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o umowach prawnych, zeskanowanych fakturach czy archiwalnych raportach — uzyskanie czystego, przeszukiwalnego tekstu z PDF‑a to niezbędna umiejętność.
@@ -218,8 +214,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-basics/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

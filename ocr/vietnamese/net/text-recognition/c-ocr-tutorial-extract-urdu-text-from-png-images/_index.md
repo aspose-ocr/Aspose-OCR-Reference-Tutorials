@@ -23,10 +23,6 @@ title: Hướng dẫn OCR C# – Trích xuất văn bản Urdu từ ảnh PNG
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Trích xuất văn bản Urdu từ ảnh PNG
 
 Bạn đã bao giờ cần một **c# ocr tutorial** thực sự trích xuất văn bản Urdu từ một tệp PNG chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—xử lý hoá đơn, lưu trữ tài liệu, hoặc thậm chí một công cụ dịch nhanh—bạn sẽ gặp phải trường hợp phải nhận dạng dữ liệu văn bản trong ảnh, và ngôn ngữ lại quan trọng.
@@ -227,8 +223,3 @@ Bạn vừa hoàn thành một **c# ocr tutorial** minh họa cách **extract ur
 Tiếp theo, hãy thử nghiệm **recognize text image** trên các PDF đa trang (chuyển mỗi trang sang PNG trước) hoặc tích hợp API dịch để tự động chuyển Urdu sang tiếng Anh. Khi bạn đã nắm vững quy trình cốt lõi, khả năng mở rộng là vô hạn.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

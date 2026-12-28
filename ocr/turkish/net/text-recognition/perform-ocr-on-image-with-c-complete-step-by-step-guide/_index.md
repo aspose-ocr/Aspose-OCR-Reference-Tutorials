@@ -52,10 +52,6 @@ title: C# ile Görüntüde OCR Yapın – Tam Adım Adım Rehber
 url: /tr/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüde OCR Yapma – Tam Adım‑Adım Kılavuz
 
 Ağır GUI'lerle uğraşmadan **görüntüde OCR gerçekleştirmek** dosyalarını nasıl işleyebileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Makbuzları dijitalleştiriyor, taranmış formlardan veri çekiyor ya da sadece bir PNG'yi aranabilir metne dönüştürmeniz gerektiğinde, birkaç satır C# işi halledebilir.
@@ -235,8 +231,3 @@ Sizinle C# ile **görüntüde OCR gerçekleştirme** dosyalarını nasıl yapaca
 - [Aspose.OCR kullanarak dil seçimiyle görüntü metni çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: How to Use OCR in C# – Extract Text from Image Quickly
 url: /net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR in C# – Extract Text from Image Quickly
 
 Ever wondered **how to use OCR** when you need to pull words out of a picture? Maybe you have a scanned receipt, a screenshot of a sign, or a Hindi newspaper page and you just can’t copy‑paste the text. That’s a classic *extract text from image* scenario, and the good news is you don’t need a cloud service or a PhD in computer vision.
@@ -228,8 +224,3 @@ Give it a spin with a different language pack, try a higher‑resolution photo, 
 ---
 
 ![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

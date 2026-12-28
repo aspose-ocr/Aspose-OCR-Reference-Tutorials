@@ -24,10 +24,6 @@ title: OCR předzpracovací pipeline – Jak rozpoznat text z obrázku v C#
 url: /cs/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – Kompletní průvodce C#
 
 Už jste někdy měli potíže **rozpoznat text z obrázku** souborů, které jsou šikmé, šumivé nebo prostě těžko čitelné? Nejste v tom sami. V mnoha reálných projektech je potřeba surovou fotografii získanou ze skeneru nebo fotoaparátu telefonu trochu ošetřit, než ji OCR engine dokáže zpracovat.  
@@ -219,8 +215,3 @@ Jste připraveni na další krok? Zkuste zpracovat dávku souborů pomocí pipel
 ---
 
 ![Diagram ocr preprocessing pipeline zobrazující kroky: načíst obrázek → inteligentní narovnání → redukce šumu → OCR → výstup textu](ocr-preprocessing-pipeline.png "diagram ocr preprocessing pipeline")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

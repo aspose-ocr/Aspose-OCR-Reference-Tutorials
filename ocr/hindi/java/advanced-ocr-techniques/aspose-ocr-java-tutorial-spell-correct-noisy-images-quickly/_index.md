@@ -30,10 +30,6 @@ title: aspose ocr java tutorial – शोरयुक्त छवियों 
 url: /hi/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – शोरयुक्त छवियों को जल्दी वर्तनी‑सुधार के साथ साफ़ करें
 
 क्या आपने कभी सोचा है कि धुंधली, धब्बों से भरी स्कैन को जावा का उपयोग करके स्पष्ट, पठनीय टेक्स्ट में कैसे बदलें? आप अकेले नहीं हैं। इस **aspose ocr java tutorial** में हम लाइसेंस लोड करने, वर्तनी सुधार को चालू करने, और शोरयुक्त चित्र से साफ़ स्ट्रिंग्स निकालने के सटीक चरणों को दिखाएंगे।  
@@ -205,8 +201,3 @@ public class SpellCorrectDemo {
 - [जावा में Aspose.OCR लाइसेंस सेट करने और सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
 - [टेक्स्ट इमेज निकालें – जावा के लिए Aspose.OCR के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

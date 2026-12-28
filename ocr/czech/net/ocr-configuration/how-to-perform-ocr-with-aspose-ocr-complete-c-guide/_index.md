@@ -51,10 +51,6 @@ title: Jak provést OCR pomocí Aspose.OCR – Kompletní průvodce C#
 url: /cs/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR pomocí Aspose.OCR – Kompletní průvodce pro C#
 
 Už jste se někdy zamýšleli **jak provést OCR** na naskenované faktuře, aniž byste museli psát spoustu boilerplate kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují extrahovat text z obrázků, zejména když je požadovaný výstupní formát JSON pro snadnou konzumaci.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

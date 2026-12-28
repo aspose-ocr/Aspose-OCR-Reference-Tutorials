@@ -46,10 +46,6 @@ title: โหลดล่วงหน้าทรัพยากร OCR ใน A
 url: /th/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดล่วงหน้าทรัพยากร OCR ใน Aspose.OCR – คู่มือการตั้งค่าเต็ม
 
 เคยสงสัยไหมว่าการ **โหลดล่วงหน้าทรัพยากร OCR** ทำให้แอปพลิเคชันของคุณสามารถจดจำข้อความได้ทันที แม้จะออฟไลน์? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อการเรียก OCR ครั้งแรกพยายามดึงแพ็คภาษาแบบเรียลไทม์ ทำให้เกิดความล่าช้าที่ไม่จำเป็น ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อ **ตั้งค่า OCR engine** ด้วย Aspose.OCR และยังแสดงวิธี **ดาวน์โหลดข้อมูล OCR** สำหรับภาษาที่เพิ่มเติมเมื่อจำเป็น
@@ -277,8 +273,3 @@ A: ใช่, เอนจิน implements `IDisposable` ในแอปจร�
 - [วิธีทำ OCR ข้อความจากภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [วิธีดึงข้อความจากภาพจาก URL โดยใช้ Aspose.OCR สำหรับ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [วิธีทำการสกัดข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

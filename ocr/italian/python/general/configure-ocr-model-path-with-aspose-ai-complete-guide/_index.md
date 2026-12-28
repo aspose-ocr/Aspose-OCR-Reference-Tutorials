@@ -35,10 +35,6 @@ title: Configura il percorso del modello OCR con Aspose AI – Guida completa
 url: /it/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configura il percorso del modello OCR con Aspose AI – Guida completa
 
 Hai mai dovuto **configurare il percorso del modello OCR** ma non sapevi da dove cominciare? Non sei il solo. In molti progetti la posizione del modello è una fonte nascosta di bug, specialmente quando vuoi il download automatico e un post‑processing personalizzato. Questo tutorial ti mostra, passo dopo passo, come impostare la directory del modello, abilitare il download su richiesta e collegare un post‑processor in stile correttore ortografico usando l'helper **Aspose AI OCR**.
@@ -204,8 +200,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come eseguire OCR su testo di immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Estrai testo da immagini usando Aspose.OCR – Caratteri consentiti](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Come estrarre testo da un'immagine da URL usando Aspose.OCR per Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

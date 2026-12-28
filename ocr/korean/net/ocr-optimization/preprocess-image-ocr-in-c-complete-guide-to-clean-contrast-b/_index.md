@@ -22,10 +22,6 @@ title: C#에서 이미지 OCR 전처리 – 깨끗하고 대비 강화된 텍스
 url: /ko/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 OCR 전처리 – 깨끗하고 대비 강화된 텍스트 추출 (C#)
 
 원본 사진이 기울어졌거나, 노이즈가 많거나, 읽기 어려워서 **preprocess image OCR**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 스캔, 오래된 문서 디지털화, 혹은 머신러닝 파이프라인에 데이터를 공급하는 등 실제 프로젝트에서는 원본 이미지가 완벽하게 다듬어져 나오기란 드뭅니다.  
@@ -224,8 +220,3 @@ class Program
 
 *전처리 파이프라인을 보여주는 이미지*  
 ![이미지 OCR 전처리 워크플로우](https://example.com/ocr-workflow.png "이미지 OCR 전처리 워크플로우")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

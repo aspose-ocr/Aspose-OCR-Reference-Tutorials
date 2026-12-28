@@ -23,10 +23,6 @@ title: วิธีแยกวิเคราะห์ JSON ด้วย OCR En
 url: /th/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแยกวิเคราะห์ JSON ด้วย OCR Engine C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีแยกวิเคราะห์ json** ที่ได้มาจาก OCR engine หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้—นักพัฒนาส่วนใหญ่มักเจออุปสรรคเดียวกัน คือได้ JSON ดิบแล้วต้องหาวิธีดึงข้อมูลที่ต้องการ เช่น คะแนนความเชื่อมั่นหรือข้อความจริง ในคู่มือนี้เราจะเดินผ่านการโหลดภาพสำหรับ OCR, การทำ OCR recognition, และสุดท้าย **วิธีแยกวิเคราะห์ json** อย่างเป็นระเบียบและดูแลได้ง่าย
@@ -272,8 +268,3 @@ Passport No: 123456789
 ตอบ: หลังจากได้ `result.Text` แล้วเรียก `File.WriteAllText(@"output.json", result.Text);` จากนั้นสามารถโหลดกลับด้วย `JObject.Parse(File.ReadAllText(...))`
 
 ## ถัดไป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

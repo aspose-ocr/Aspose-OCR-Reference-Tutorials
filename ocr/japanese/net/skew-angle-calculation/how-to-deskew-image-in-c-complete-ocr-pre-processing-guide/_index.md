@@ -20,10 +20,6 @@ title: C#で画像の傾き補正を行う方法 – 完全なOCR前処理ガイ
 url: /ja/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像の傾きを補正する方法 – 完全な OCR 前処理ガイド
 
 スキャンした文書を OCR エンジンに渡す前に **how to deskew image** したいと思ったことはありませんか？ あなただけではありません。スキャンされた文書はしばしば傾いていたり、ノイズが多かったり、コントラストが低かったりし、テキスト認識の精度を大きく下げてしまいます。  
@@ -254,8 +250,3 @@ Aspose.OCR を使った **how to deskew image** の方法を解説し、完全�
 次のステップは、フィルタ強度を調整したり、純粋な白黒出力のために `BinarizationFilter` を追加したり、クリーン画像を下流の NLP パイプラインに渡すことです。同じパターンは領収書、パスポート、歴史的文書などでも有効です。  
 
 **how to use OCR** に関して他の言語やフレームワークでの質問があればコメントを残してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

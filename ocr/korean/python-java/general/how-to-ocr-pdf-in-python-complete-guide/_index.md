@@ -48,10 +48,6 @@ title: Python으로 PDF OCR하는 방법 – 완전 가이드
 url: /ko/python-java/general/how-to-ocr-pdf-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 PDF OCR 하는 방법 – 완전 가이드
 
 한 번도 고민해 본 적 있나요 **PDF를 OCR 하는 방법**을 쉽게? 당신만 그런 것이 아닙니다; 수많은 개발자들이 스캔한 페이지를 검색 가능한 텍스트로 변환하려 할 때 같은 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 Python 코드만으로 PDF를 OCR에 로드하고, PDF 페이지에 OCR을 실행하며, 깨끗하고 편집 가능한 문자열을 몇 초 안에 추출할 수 있습니다.
@@ -206,8 +202,3 @@ for pdf_path in pdf_folder.glob("*.pdf"):
 - [.NET에서 Aspose.OCR을 사용한 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Java용 Aspose.OCR으로 PDF 텍스트 인식 – OCR 작업](/ocr/english/java/ocr-operations/)
 - [이미지를 PDF C# 로 변환 – 다중 페이지 OCR 결과 저장](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose OCR για να μ
 url: /el/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose OCR για μετατροπή εικόνας σε κείμενο σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** για να εξάγετε κείμενο από μια εικόνα χωρίς να γράψετε ένα προσαρμοσμένο νευρωνικό δίκτυο; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζεται να *μετατρέψετε εικόνα σε κείμενο* άμεσα—ιδιαίτερα όταν η γλώσσα προέλευσης χρησιμοποιεί κυριλλικούς χαρακτήρες. Τα καλά νέα; Το Aspose OCR κάνει αυτό το πρόβλημα σχεδόν τριβιακό.
@@ -239,8 +235,3 @@ namespace AsposeOcrDemo
 Καλό κώδικα, και οι εικόνες σας να είναι πάντα kristalline!
 
 ![Παράδειγμα χρήσης Aspose OCR](/images/aspose-ocr-demo.png "στιγμιότυπο οθόνης χρήσης Aspose OCR που δείχνει την έξοδο της κονσόλας")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

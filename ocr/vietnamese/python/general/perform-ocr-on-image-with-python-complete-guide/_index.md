@@ -22,10 +22,6 @@ title: Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn đ�
 url: /vi/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **thực hiện OCR trên hình ảnh** nhưng lại gặp khó khăn ở bước tải mô hình hoặc dọn dẹp bộ nhớ GPU? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi lần đầu kết hợp nhận dạng ký tự quang học với các mô hình ngôn ngữ lớn.  
@@ -201,8 +197,3 @@ Chúng ta vừa cho bạn thấy cách **perform OCR on image** các file trong 
 Bước tiếp theo? Thử thay thế mô hình Qwen 2.5 bằng một biến thể LLaMA lớn hơn, thử nghiệm các bộ xử lý hậu kỳ khác nhau, hoặc tích hợp đầu ra đã làm sạch vào một chỉ mục Elasticsearch có thể tìm kiếm. Khả năng là vô hạn, và bạn đã có nền tảng vững chắc để xây dựng.
 
 Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn sạch sẽ và thân thiện với bộ nhớ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

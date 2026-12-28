@@ -53,10 +53,6 @@ title: OCR uitvoeren op afbeelding – Complete C#‑gids
 url: /nl/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR op afbeelding uitvoeren – Complete C#‑gids
 
 Heb je ooit **OCR op afbeelding** bestanden moeten uitvoeren maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst proberen tekst uit afbeeldingsgegevens te lezen. Het goede nieuws is dat je met een paar regels C# tekst kunt extraheren uit kassabon‑scans, PDF‑bestanden of elke foto die je erop loslaat. In deze gids lopen we een volledig, kant‑klaar voorbeeld door dat ook laat zien hoe je **afbeelding voor OCR laadt**, gebruikmaakt van GPU‑versnelling en het geheugen veilig beperkt.
@@ -203,8 +199,3 @@ Probeer het met een paar verschillende kassabon‑layouts, pas de configuratie a
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

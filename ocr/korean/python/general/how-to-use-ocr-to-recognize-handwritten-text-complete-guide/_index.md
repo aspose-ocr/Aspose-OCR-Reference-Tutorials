@@ -22,10 +22,6 @@ title: OCR를 사용해 손글씨 텍스트 인식하는 방법 – 완전 가�
 url: /ko/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손글씨 텍스트 인식을 위한 OCR 사용 방법 – 완전 가이드
 
 손글씨 노트를 위한 OCR 사용 방법은 스케치, 회의록, 혹은 빠르게 적은 아이디어를 디지털화해야 할 때 많은 개발자들이 묻는 질문입니다. 이 가이드에서는 손글씨 텍스트를 인식하고, 추출하며, 손글씨 이미지를 깔끔하고 검색 가능한 문자열로 변환하는 정확한 단계들을 안내합니다.  
@@ -216,8 +212,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 우리는 **OCR 사용 방법**을 보여주어 손글씨 텍스트를 인식하고 추출하며, 결과를 사용 가능한 문자열로 다듬었습니다. 전체 스크립트는 바로 실행할 수 있고, 워크플로우는 단계별로 설명되었으며, 일반적인 엣지 케이스를 위한 체크리스트도 제공합니다. 다음 회의 노트 사진을 찍어 스크립트에 넣으면 기계가 대신 타이핑해 줍니다.  
 
 코딩 즐겁게 하시고, 노트가 언제나 읽기 쉬우길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

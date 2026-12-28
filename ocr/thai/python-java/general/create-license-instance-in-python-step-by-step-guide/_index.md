@@ -45,10 +45,6 @@ title: สร้างอินสแตนซ์ใบอนุญาตใน 
 url: /th/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างอินสแตนซ์ใบอนุญาตใน Python – คู่มือการตั้งค่าเต็ม
 
 ต้องการ **create license instance** สำหรับ Aspose OCR ใน Python หรือไม่? คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะสาธิตวิธี **configure license path** เพื่อให้ SDK รู้ว่าจะหาไฟล์ `.lic` ของคุณได้จากที่ไหน
@@ -233,8 +229,3 @@ Hello, Aspose OCR!
 - [บทแนะนำ Aspose OCR – การจดจำอักขระด้วยแสง](/ocr/english/)
 - [วิธีตั้งค่า License และตรวจสอบ Aspose.OCR License ใน Java](/ocr/english/java/ocr-basics/set-license/)
 - [วิธี OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

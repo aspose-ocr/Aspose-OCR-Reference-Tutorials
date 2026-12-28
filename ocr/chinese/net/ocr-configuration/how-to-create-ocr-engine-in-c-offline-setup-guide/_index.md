@@ -20,10 +20,6 @@ title: 如何在 C# 中创建 OCR 引擎 – 离线设置指南
 url: /zh/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 OCR 引擎 – 离线设置指南
 
 是否曾想过 **如何创建 OCR**，而且永不连接互联网？也许你在构建安全的桌面应用，或者你只是讨厌不可靠的网络请求。无论哪种情况，你都希望拥有一个完全运行在客户端机器上的 OCR 引擎。  
@@ -227,8 +223,3 @@ namespace OfflineOcrDemo
 准备好迎接下一个挑战了吗？尝试将英文模型替换为其他语言，或实验不同的图像预处理步骤（灰度转换、去倾斜）以提升准确率。同样的模式适用——只需将引擎指向不同的资源文件夹。  
 
 如果遇到任何问题，请重新查看上面的边缘情况表或留下评论；祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

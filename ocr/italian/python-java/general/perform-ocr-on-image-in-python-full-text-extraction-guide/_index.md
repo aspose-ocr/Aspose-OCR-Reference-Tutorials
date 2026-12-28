@@ -66,8 +66,8 @@ schemas:
       - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
       - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: Does the script support batch processing?
   type: FAQPage
@@ -79,10 +79,6 @@ tags:
 title: Esegui OCR su un'immagine in Python – Guida completa all'estrazione del testo
 url: /it/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Esegui OCR su Immagine in Python – Guida Completa all'Estrazione del Testo
 
@@ -284,8 +280,3 @@ A: Considera di aggiungere un filtro di nitidezza prima di `engine.recognize`. M
 
 **Q: Lo script supporta l'elaborazione batch?**  
 A: Sì. Avvolgi `perform_ocr` in un ciclo su una lista di percorsi file,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

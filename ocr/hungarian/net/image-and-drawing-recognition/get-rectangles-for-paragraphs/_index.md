@@ -10,10 +10,6 @@ url: /hu/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki téglalapokat a bekezdésekhez OCR képfelismerésben
 
 ## Bevezetés
@@ -128,10 +124,3 @@ Ebben a bemutatóban **hogyan vonjunk ki téglalapokat** a bekezdésekhez az Asp
 **Legutóbb frissítve:** 2025-12-17  
 **Tesztelve:** Aspose.OCR 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

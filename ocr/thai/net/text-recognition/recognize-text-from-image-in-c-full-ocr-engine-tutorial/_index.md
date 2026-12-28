@@ -29,10 +29,6 @@ title: แยกข้อความจากภาพด้วย C# – บ�
 url: /th/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพใน C# – บทเรียนเต็มของ OCR Engine
 
 เคยต้อง **จดจำข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าจะเลือกไลบรารี C# ตัวไหนใช่ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องต่อสู้กับการแปลงใบเสร็จสแกน, ภาพหน้าจอ, หรือโน้ตมือเขียนให้เป็นข้อความที่ค้นหาได้ ข่าวดีคือ? ด้วย **OCR engine C#** สมัยใหม่ คุณทำได้เพียงไม่กี่บรรทัด แล้ว **แปลงรูปภาพเป็น JSON** หรือ **แปลงรูปภาพเป็น XML** เพื่อการประมวลผลต่อไป
@@ -255,8 +251,3 @@ Total: $1,234.56
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

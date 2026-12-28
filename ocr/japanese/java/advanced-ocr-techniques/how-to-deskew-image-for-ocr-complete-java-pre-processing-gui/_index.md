@@ -59,10 +59,6 @@ title: OCR 用画像の傾き補正方法 – 完全な Java 前処理ガイド
 url: /ja/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 用画像のデスクューイング – 完全な Java 前処理ガイド
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? You’re not alone. In many real‑world projects—think scanned invoices, handwritten forms, or old newspaper archives—a crooked scan can cripple recognition accuracy. The good news? With just a few lines of Java and the Aspose OCR library, you can straighten, clean, and binarize your pictures so the OCR engine reads them like a pro.
@@ -237,11 +233,6 @@ If you ran into any snags or have ideas for further improvements, drop a comment
 **Tested with:** Aspose.OCR 23.12 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -255,11 +246,3 @@ If you ran into any snags or have ideas for further improvements, drop a comment
 - [Java で画像 OCR を前処理して精度向上とテキスト抽出](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose 完全 Java ガイドで OCR の画像ノイズを削減](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Aspose OCR Java でスキュー角度を計算 – 完全ガイド](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

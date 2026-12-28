@@ -25,10 +25,6 @@ title: C#'ta Görüntüden EPUB Nasıl Oluşturulur – Tam Rehber
 url: /tr/net/text-recognition/how-to-generate-epub-from-an-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüden EPUB Nasıl Oluşturulur – Tam Kılavuz
 
 Hiç **EPUB nasıl oluşturulur** sorusunu bir resim dosyasından doğrudan sormuş muydunuz? Belki taranmış sayfalar, ekran görüntüleri veya el yazısı notlarınız var ve bunları manuel transkripsiyon zahmetsiz bir şekilde taşınabilir bir e‑kitaba dönüştürmek istiyorsunuz. İyi haber şu ki, Aspose.OCR ile **görseli EPUB'a dönüştürebilirsiniz** tek bir metod çağrısıyla—ara PDF'ler, ekstra kütüphaneler yok, sadece temiz kod.
@@ -275,8 +271,3 @@ C: Evet. İlk EPUB'u oluşturduktan sonra sıkıştırılmış dosyayı açın (
 ## Sonuç
 
 Artık Aspose.OCR kullanarak C# ile tek bir görüntüden **EPUB nasıl oluşturulur** biliyorsunuz. Öğreticide, SDK kurulumundan görüntüyü yüklemeye ve `RecognizeToEpub` metodunu çağırmaya kadar her şey ele alındı.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

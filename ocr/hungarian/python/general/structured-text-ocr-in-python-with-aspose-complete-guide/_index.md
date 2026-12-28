@@ -46,10 +46,6 @@ title: Strukturált szöveg OCR Pythonban az Aspose-szal – Teljes útmutató
 url: /hu/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturált szöveg OCR Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan lehet **structured text OCR** egy kézírásos jegyzetet anélkül, hogy órákat töltenél a beállítások finomhangolásával? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja **load image OCR**-t végrehajtani és az eredeti elrendezést megőrizni. A jó hír? Az Aspose OCR for Python megkönnyíti a feladatot, és még AI‑alapú helyesírás-ellenőrzést is hozzáadhatsz egy tiszta **OCR post processing** lépésként.
@@ -258,8 +254,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Szöveg kinyerése képből az Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

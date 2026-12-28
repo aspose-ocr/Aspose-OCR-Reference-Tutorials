@@ -31,10 +31,6 @@ title: Raddrizzamento automatico dell'immagine in Java – Guida completa a Aspo
 url: /it/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Deskew Image in Java – Guida Completa Aspose OCR
 
 Ti sei mai chiesto come **auto deskew image** i file prima di eseguire l'OCR? Forse hai scattato una ricevuta su un tavolo inclinato, o un modulo scansionato è arrivato con una leggera inclinazione, e l'estrazione del testo risulta incomprensibile. È un problema comune, soprattutto quando hai bisogno di risultati affidabili di **extract text OCR** per l'elaborazione successiva.
@@ -216,17 +212,10 @@ If you hit any snags, drop a comment below or check Aspose’s official Java doc
 
 ![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

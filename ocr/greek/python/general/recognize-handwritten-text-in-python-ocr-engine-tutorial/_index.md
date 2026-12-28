@@ -24,10 +24,6 @@ title: Αναγνώριση χειρόγραφου κειμένου σε Python 
 url: /el/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση χειρόγραφου κειμένου σε Python – Οδηγός Μηχανής OCR
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε χειρόγραφο κείμενο** αλλά νιώσατε κολλημένοι στο “πού ξεκινάω;”; Δεν είστε μόνοι. Είτε ψηφιοποιείτε σημειώσεις από συναντήσεις είτε εξάγετε δεδομένα από σαρωμένη φόρμα, η λήψη αξιόπιστου αποτελέσματος OCR μπορεί να μοιάζει με κυνήγι μονόκερου.  
@@ -199,8 +195,3 @@ python handwriting_ocr.py
 - **UI integration:** Συνδυάστε με Flask ή FastAPI για να προσφέρετε μια υπηρεσία ανεβάσματος μέσω web.
 
 Έχετε ερωτήσεις σχετικά με συγκεκριμένη μορφή εικόνας ή χρειάζεστε βοήθεια στη ρύθμιση του μοντέλου; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

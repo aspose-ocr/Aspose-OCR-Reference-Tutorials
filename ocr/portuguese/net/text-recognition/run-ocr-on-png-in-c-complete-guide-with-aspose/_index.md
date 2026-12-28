@@ -23,10 +23,6 @@ title: Execute OCR em PNG no C# – Guia Completo com Aspose
 url: /pt/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Executar OCR em PNG em C# – Guia Completo com Aspose
 
 Já precisou **executar OCR em PNG** mas não sabia por onde começar? Você não está sozinho—desenvolvedores perguntam constantemente *como extrair texto* de capturas de tela de alta resolução, recibos ou diagramas escaneados. Neste tutorial, percorreremos uma solução prática, de ponta a ponta, que permite **executar OCR em PNG** usando a biblioteca Aspose.OCR, tudo em C# puro.
@@ -242,8 +238,3 @@ Agora você tem um fluxo de trabalho sólido para **executar OCR em PNG** que fu
 O que vem a seguir? Experimente trocar `LanguageModel.English` por outro idioma, experimente `PreprocessOptions` para digitalizações ruidosas ou integre o resultado em um índice de busca full‑text. As possibilidades são infinitas, e o código que você acabou de escrever é uma base reutilizável para todas essas aventuras.
 
 Se encontrar algum problema, deixe um comentário abaixo ou consulte a documentação da Aspose para opções de configuração mais avançadas. Feliz codificação e aproveite para transformar esses PNGs teimosos em texto editável!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

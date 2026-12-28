@@ -48,10 +48,6 @@ title: Aspose ile C#'ta Görüntü Üzerinde OCR Yapma – Tam Programlama Rehbe
 url: /tr/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Görüntü Üzerinde OCR Yapma – Tam Programlama Rehberi
 
 Hiç **perform OCR on image** dosyalarıyla OCR yapmanız gerekti ama ham pikselleri kullanılabilir metne nasıl dönüştüreceğinizi bilmiyor muydunuz? Yalnız değilsiniz. Makbuzları tarıyor, pasaportlardan veri çıkarıyor ya da eski belgeleri dijitalleştiriyor olun, **perform OCR on image** verilerini programlı olarak işleyebilme yeteneği her .NET geliştiricisi için bir oyun değiştiricidir.
@@ -252,8 +248,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Görüntü Tanıma’da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Görüntüyü Metne Dönüştür – URL’den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /ar/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء تصحيح انحراف OCR واختيار اللغة باستخدام Aspose.OCR
 
 ## مقدمة
@@ -287,10 +283,3 @@ System.out.println("OCROperationWithLanguageSelection: execution complete");
 - [كيفية حساب زاوية الانحراف في Java باستخدام Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [كيفية إجراء OCR لنص الصورة مع اختيار اللغة باستخدام Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR للـ Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

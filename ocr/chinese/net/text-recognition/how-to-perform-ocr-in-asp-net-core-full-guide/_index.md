@@ -28,10 +28,6 @@ title: 如何在 ASP.NET Core 中进行 OCR – 完整指南
 url: /zh/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 ASP.NET Core 中执行 OCR – 完整指南
 
 有没有想过在现代 Web API 中 **如何执行 OCR** 而不让自己抓狂？你并不是唯一的。开发者经常需要让用户上传一张图片——可能是收据、护照扫描件或手写笔记——并以 JSON 的形式返回原始文本。  
@@ -235,8 +231,3 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 - [如何 OCR 图像 – 在 OCR 图像识别中执行图像 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [如何使用 Aspose 在 OCR 图像识别中从流中识别图像](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

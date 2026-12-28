@@ -35,10 +35,6 @@ title: Cấu hình Đường dẫn Mô hình OCR với Aspose AI – Hướng d�
 url: /vi/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Đường dẫn Mô hình OCR với Aspose AI – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **cấu hình đường dẫn mô hình OCR** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều dự án, vị trí mô hình là nguồn gây lỗi ẩn, đặc biệt khi bạn muốn tải xuống tự động và xử lý hậu kỳ tùy chỉnh. Hướng dẫn này sẽ chỉ cho bạn, từng bước, cách đặt thư mục mô hình, bật tải xuống theo yêu cầu, và tích hợp một bộ xử lý hậu kỳ kiểu kiểm tra chính tả bằng **Aspose AI OCR** helper.
@@ -204,8 +200,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh Sử dụng Aspose.OCR – Ký tự cho phép](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

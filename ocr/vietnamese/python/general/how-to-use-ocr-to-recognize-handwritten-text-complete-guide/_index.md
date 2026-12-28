@@ -24,10 +24,6 @@ title: Cách Sử Dụng OCR Để Nhận Dạng Văn Bản Viết Bằng Tay �
 url: /vi/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR Để Nhận Diện Văn Bản Viết Tay – Hướng Dẫn Toàn Diện
 
 Cách sử dụng OCR cho các ghi chú viết tay là câu hỏi mà nhiều nhà phát triển đặt ra khi họ cần số hoá các bản phác thảo, biên bản họp, hoặc những ý tưởng nhanh. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết các bước để nhận diện văn bản viết tay, trích xuất văn bản viết tay và chuyển đổi hình ảnh viết tay thành các chuỗi sạch, có thể tìm kiếm.  
@@ -218,8 +214,3 @@ Tất cả những ý tưởng này vẫn xoay quanh các khái niệm cốt lõ
 Chúng tôi đã chỉ cho bạn **cách sử dụng OCR** để nhận diện văn bản viết tay, trích xuất nó và tinh chỉnh kết quả thành một chuỗi có thể sử dụng. Script đầy đủ đã sẵn sàng chạy, quy trình được giải thích từng bước, và bạn đã có danh sách kiểm tra cho các trường hợp đặc biệt. Hãy chụp một bức ảnh ghi chú cuộc họp tiếp theo, đưa vào script, và để máy móc thực hiện việc gõ cho bạn.  
 
 Chúc lập trình vui vẻ, và mong các ghi chú của bạn luôn dễ đọc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

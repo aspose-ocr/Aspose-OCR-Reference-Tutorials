@@ -72,10 +72,6 @@ title: Pobierz absolutną ścieżkę w Javie – kompletny przewodnik
 url: /pl/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj absolutną ścieżkę java – kompletny przewodnik
 
 Jeśli potrzebujesz **get absolute path java** dla folderu przechowującego zasoby OCR, ten przewodnik pokaże Ci dokładny kod do skonfigurowania i odczytania lokalizacji. Po przeczytaniu pierwszych dwóch zdań zobaczysz, jak Resources API rozwiązuje ścieżkę do absolutnej lokalizacji w systemie plików.
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić licencję Aspose OCR i zweryfikować ją w Java](/ocr/english/java/ocr-basics/set-license/)
 - [Jak przeprowadzić OCR dokumentów PDF przy użyciu Aspose.OCR dla Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

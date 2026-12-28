@@ -21,10 +21,6 @@ title: 如何在 C# 中對 PNG 圖像執行 OCR – 逐步指南
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-on-png-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中對 PNG 圖像執行 OCR – 完整教學
 
 是否曾需要在螢幕截圖或掃描文件上 **perform OCR**，但不確定在 C# 中從何開始？你並非唯一。開發者不斷問：「如何在不將 PNG 檔案傳送至外部服務的情況下 **read text from PNG**？」好消息是，使用 Aspose.OCR，你可以 **extract Russian text**、**read text from png**，並在幾行程式碼內取得乾淨的字串。
@@ -228,8 +224,3 @@ Result saved to ocr_output.txt
 準備好接受下一個挑戰了嗎？試著將 OCR 輸出餵入語言偵測函式庫，或結合 Azure Cognitive Services 進行翻譯。只要將可靠的 OCR 引擎與 C# 強大的生態系統結合，無所不能。
 
 如果你覺得這篇 **c# ocr tutorial** 有幫助，請給予星標、分享給團隊成員，或留下你的技巧評論。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

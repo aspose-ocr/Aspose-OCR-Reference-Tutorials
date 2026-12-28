@@ -62,10 +62,6 @@ title: tekst herkennen uit afbeelding met Java – GPU OCR‑tutorial
 url: /nl/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen van afbeelding met Java – GPU OCR tutorial
 
 Heb je je ooit afgevraagd hoe je **tekst van een afbeelding** kunt herkennen in een Java‑applicatie zonder de CPU tot stilstand te laten komen? Je bent niet de enige. Wanneer je een multi‑megabyte TIFF naar een klassieke OCR‑bibliotheek gooit, bevriest de UI, hapert de server, en begin je elke ontwerpbeslissing die je ooit hebt gemaakt in twijfel te trekken.  
@@ -266,14 +262,8 @@ A: Aspose OCR meldt >95 % nauwkeurigheid op schone, 300 DPI scans. Voor ruis
 
 ## Samenvatting
 
-
 ## Wat moet je hierna leren?
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

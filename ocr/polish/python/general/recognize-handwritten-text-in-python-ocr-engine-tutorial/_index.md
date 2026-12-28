@@ -24,10 +24,6 @@ title: Rozpoznawanie odręcznego tekstu w Pythonie – samouczek silnika OCR
 url: /pl/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie odręcznego tekstu w Pythonie – samouczek silnika OCR
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać odręczny tekst**, ale utknąłeś na pytaniu „od czego zacząć?”? Nie jesteś jedyny. Niezależnie od tego, czy digitalizujesz notatki ze spotkań, czy wyciągasz dane ze zeskanowanego formularza, uzyskanie wiarygodnego wyniku OCR może przypominać gonienie jednorożca.  
@@ -199,8 +195,3 @@ W jednym, samodzielnym skrypcie możesz przejść od rozmytego zdjęcia szkicu z
 - **UI integration:** Połącz z Flask lub FastAPI, aby udostępnić usługę przesyłania plików przez internet.  
 
 Masz pytania dotyczące konkretnego formatu obrazu lub potrzebujesz pomocy w dostrojeniu modelu? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

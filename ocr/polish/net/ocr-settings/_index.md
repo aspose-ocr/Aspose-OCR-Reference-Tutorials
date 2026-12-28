@@ -15,10 +15,6 @@ url: /pl/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Wyodrębnianie tekstu z obrazów – ustawienia OCR z Aspose.OCR  
 
 ## Wprowadzenie  
@@ -150,9 +146,3 @@ A: Biblioteka bez problemu obsługuje obrazy do **500 MB**; w przypadku więks
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/net/ocr-optimization/)
 - [Ustaw liczbę wątków, aby poprawić dokładność OCR w .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Rozpoznawanie obrazu tekstowego przy użyciu Aspose OCR dla wielu języków](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تصحيح إمالة الصورة – دليل C# الكام�
 url: /ar/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة – دليل C# الكامل لمعالجة ما قبل OCR
 
 هل تساءلت يومًا **how to deskew image** عن ملفات الصور التي خرجت من الماسح الضوئي بزاوية غريبة؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عندما يحاولون إمداد صورة إلى محرك OCR. الخبر السار هو أنه ببضع أسطر من C# و Aspose OCR يمكنك تصحيح الإمالة، إزالة الضوضاء، وتعزيز التباين في خط أنابيب واحد مرتب—بدون الحاجة إلى Photoshop.
@@ -215,8 +211,3 @@ Hello World!
 هل لديك أسئلة أو صورة صعبة لا تتعاون؟ اترك تعليقًا أدناه، وسنحل المشكلة معًا. برمجة سعيدة!
 
 ![مثال على كيفية تصحيح إمالة الصورة](/images/deskew-example.png "توضيح كيفية تصحيح إمالة الصورة باستخدام Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: szöveg felismerése képről C#-ban – Aspose OCR licenc beágyazása
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről C#‑ban – Aspose OCR licenc beágyazása
 
 Valaha is szükséged volt **szöveg felismerésére képről** egy C# alkalmazásban? A szöveg felismerése képről az Aspose OCR használatával gyerekjáték, amint helyesen beágyazod a licencet. Ebben az útmutatóban megmutatjuk, hogyan **szöveget nyerhetsz ki OCR‑rel**, és válaszolunk a felmerülő kérdésre, **hogyan ágyazzuk be a licencet** anélkül, hogy a fájlrendszert érintenénk.
@@ -228,8 +224,3 @@ Most már tudod, hogyan **szöveget felismerj képről** C#‑ban az Aspose OCR 
 Mi a következő? Próbáld meg a motort egy fájlkészlettel táplálni, kísérletezz nyelvi csomagokkal, vagy irányítsd az OCR kimenetet egy keresőindexbe. Ugyanaz a minta – beágyazott licenc → motor inicializálása → kép betöltése → felismerés – működik PDF‑ekkel, többoldalas TIFF‑ekkel és még élő kameraáramokkal is.
 
 Van kérdésed a szélhelyzetekkel kapcsolatban, vagy segítségre van szükséged egy nehéz kép hibakeresésében? Hagyj megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

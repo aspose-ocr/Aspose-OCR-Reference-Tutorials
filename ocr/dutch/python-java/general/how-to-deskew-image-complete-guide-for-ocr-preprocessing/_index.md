@@ -30,10 +30,6 @@ title: Hoe een afbeelding rechtzetten – Complete gids voor OCR-preprocessing
 url: /nl/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Complete gids voor OCR-preprocessing
 
 Heb je je ooit afgevraagd **how to deskew image** bestanden die eruitzien alsof ze van een scheve scanner zijn genomen? Je bent niet de enige. In veel real‑world projecten is het eerste wat je moet doen voordat je **extract text from image** kunt uitvoeren, het rechtzetten van die scheefstand.  
@@ -221,8 +217,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe AspOCR te gebruiken: Afbeelding OCR-filters pre-processen voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe een afbeelding OCR’en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

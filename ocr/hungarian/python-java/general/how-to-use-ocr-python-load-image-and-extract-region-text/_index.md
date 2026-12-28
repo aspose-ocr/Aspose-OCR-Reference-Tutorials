@@ -46,10 +46,6 @@ title: 'Hogyan használjuk az OCR-t Pythonban: Kép betöltése és a régió sz
 url: /hu/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t Pythonban: Kép betöltése és a régió szövegének kinyerése
 
 **How to use OCR in Python** egyszerűbb, mint gondolnád. Volt már, hogy egy beolvasott számlát néztél, és azon tűnődtél, hogyan lehet csak a számlaszámot kinyerni anélkül, hogy az egész oldalt feldolgoznád? Nem vagy egyedül – sok fejlesztő találkozik ezzel a problémával, amikor először kísérletezik az optikai karakterfelismeréssel. Ebben az útmutatóban végigvezetünk a kép betöltésén OCR-hez, egy téglalap definiálásán, a szöveg felismerésén abban a régióban, és végül a régió szövegének kinyerésén. A végére egy kész‑futtatható szkriptet kapsz, amely izolálja a szükséges szövegrészt.
@@ -226,8 +222,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Hogyan használjuk az AspOCR-t: Kép előfeldolgozása OCR szűrőkkel .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

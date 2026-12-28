@@ -33,10 +33,6 @@ title: OCR obrázek do Excelu – Kompletní průvodce převodem naskenovaných 
 url: /cs/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – Kompletní průvodce převodem naskenovaných tabulek do Excelu
 
 Už jste se někdy zamýšleli, jak **OCR image to Excel** provést, aniž byste strávili hodiny ručním zadáváním dat? Nejste jediní — mnoho vývojářů narazí na stejný problém, když jim klient předá naskenovanou tabulku a očekává upravený spreadsheet. Dobrá zpráva? Několik řádků C# a Aspose.OCR vám umožní převést tu fotografii na čistý Excelový sešit během několika sekund.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

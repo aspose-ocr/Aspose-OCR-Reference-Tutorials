@@ -55,10 +55,6 @@ title: Jak provést OCR v Pythonu – Kompletní průvodce Aspose OCR a AI
 url: /cs/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR v Pythonu – Kompletní průvodce Aspose OCR & AI
 
 Už jste se někdy ptali, **jak provádět OCR** v Pythonu, aniž byste se museli zabývat nízkoúrovňovými triky s obrázky? Nejste v tom sami. V tomto tutoriálu vás provedeme načtením obrázku pro OCR, spuštěním extrakce prostého textu a následným vylepšením výstupu pomocí AI post‑processoru od Aspose. Na konci budete mít připravený skript, který převádí šumivé skeny na čistý, prohledávatelný text – bez potřeby dalších služeb.
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

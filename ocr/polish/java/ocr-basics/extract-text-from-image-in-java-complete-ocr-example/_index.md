@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu w Javie – kompletny przykład OCR
 url: /pl/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Javie – kompletny przykład OCR
 
 Zastanawiałeś się kiedyś, jak **extract text from image** plików bez tracenia włosów? Może masz stos zeskanowanych faktur i potrzebujesz szybko liczb. Z mojego doświadczenia najłatwiej jest pozwolić dedykowanej bibliotece OCR wykonać ciężką pracę. Ten tutorial pokazuje *how to extract text* z typowego obrazu faktury przy użyciu Aspose OCR for Java i nawet demonstruje **java ocr example**, które zwraca tekst OCR, który możesz przekazać do swojego systemu downstream.
@@ -219,8 +215,3 @@ Właśnie omówiliśmy, jak **extract text from image** pliki w Javie przy użyc
 Kolejne kroki? Spróbuj rozszerzyć ROI, aby obejmował tabele pozycji, eksperymentuj z różnymi ustawieniami językowymi lub przekazuj wyodrębnione ciągi do biblioteki generującej PDF‑y z możliwością wyszukiwania. Nie ma ograniczeń, gdy łączysz OCR z nowoczesnymi narzędziami Java.
 
 Masz więcej pytań o **how to extract text** z innych typów dokumentów lub potrzebujesz pomocy w dopasowaniu ROI do nietypowych układów? Dodaj komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

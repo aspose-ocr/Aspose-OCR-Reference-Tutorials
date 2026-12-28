@@ -23,10 +23,6 @@ title: Java’da Görüntüden Metin Tanıma – Tam OCR Öğreticisi
 url: /tr/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Tanıma Java’da – Tam OCR Öğreticisi
 
 Görüntüden **metin tanıma** ihtiyacı hiç duydunuz mu ama hangi Java kütüphanesinin bu işi yapacağından emin değildiniz? Yalnız değilsiniz. Birçok geliştirici, taranmış faturalar veya makbuzlardan veri çekmeye çalışırken aynı duvara çarpıyor.  
@@ -230,8 +226,3 @@ Artık Aspose'un yazım‑düzeltme yeteneklerini kullanarak **görüntüden met
 What’s next? Try expanding the solution:
 
 - Parse the recognized text into structured fields (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

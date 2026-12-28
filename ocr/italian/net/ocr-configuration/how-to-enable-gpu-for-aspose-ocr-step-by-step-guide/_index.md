@@ -61,10 +61,6 @@ title: Come abilitare la GPU per Aspose OCR – tutorial completo
 url: /it/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare la GPU per Aspose OCR – tutorial completo
 
 Ti sei mai chiesto **come abilitare la GPU** quando usi Aspose OCR? Non sei l'unico—gli sviluppatori che gestiscono enormi volumi di documenti spesso incontrano limiti di prestazioni perché il motore OCR è bloccato sulla CPU. La buona notizia? Attivare l'accelerazione GPU è abbastanza semplice e può ridurre di qualche secondo il tempo per ogni pagina. In questa guida vedremo **come abilitare la GPU**, eseguire **l'elaborazione OCR batch**, estrarre il testo riconosciuto e persino scegliere il dispositivo GPU corretto. Alla fine saprai **come usare Aspose** per un'estrazione di testo OCR fulminea.
@@ -319,8 +315,3 @@ R: Il motore trasmette i dati dell'immagine in streaming, quindi puoi elaborare 
 - [Come usare Ocr in C per estrarre testo dalle immagini con accelerazione GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Estrarre testo da immagine con Aspose Ocr GPU Guida C](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Rimuovere lo sfondo OCR con Aspose OCR Guida completa GPU](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

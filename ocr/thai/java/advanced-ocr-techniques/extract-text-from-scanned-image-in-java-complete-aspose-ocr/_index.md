@@ -61,10 +61,6 @@ title: ดึงข้อความจากภาพสแกนใน Java �
 url: /th/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากภาพสแกน – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้อง **สกัดข้อความจากภาพสแกน** แต่รู้สึกติดขัดที่ “ทำอย่างไร?” หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นการดิจิไทซ์เอกสารเก่า, ดึงข้อมูลจากใบแจ้งหนี้, หรือสร้างห้องสมุด PDF ที่ค้นหาได้, การได้ข้อความที่เชื่อถือได้จากการสแกน TIFF อาจเป็นจุดบอดที่ทำให้เจ็บหัว  
@@ -261,8 +257,3 @@ A: ตรวจสอบว่าภาพไม่ได้เป็นสี�
 - [วิธีจดจำ tiff ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [สกัดข้อความจากภาพ Java ด้วยโหมดตรวจจับพื้นที่ของ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

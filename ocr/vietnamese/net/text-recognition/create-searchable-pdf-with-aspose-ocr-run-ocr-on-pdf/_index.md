@@ -52,10 +52,6 @@ title: Tạo PDF có thể tìm kiếm với Aspose OCR – Chạy OCR trên PDF
 url: /vi/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm với Aspose OCR – Chạy OCR trên PDF
 
 Bạn đã bao giờ cần **tạo các tệp PDF có thể tìm kiếm** từ một đống tài liệu đã quét chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình làm việc văn phòng, điều duy nhất ngăn cản bạn có một kho lưu trữ hoàn toàn có thể tìm kiếm là một vài dòng mã chạy OCR trên các trang PDF.  
@@ -292,8 +288,3 @@ Hãy thoải mái tùy chỉnh mẫu, tích hợp nó vào quy trình quản lý
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

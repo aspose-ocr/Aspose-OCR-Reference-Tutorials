@@ -51,10 +51,6 @@ url: /id/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Pasca OCR – Dapatkan Pilihan Karakter
 
 ## Pendahuluan
@@ -209,15 +205,8 @@ Dalam **tutorial Aspose OCR** ini, kami telah mengeksplorasi cara **mendapatkan 
 **Diuji Dengan:** Aspose.OCR 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/)
 - [Tentukan Karakter yang Diizinkan OCR – Menggunakan Aspose.OCR untuk .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

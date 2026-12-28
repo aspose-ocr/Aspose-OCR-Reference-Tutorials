@@ -23,10 +23,6 @@ title: Stáhněte OCR jazykový model v C# s Aspose – kompletní průvodce
 url: /cs/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stáhněte model jazyka OCR – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **stáhnout soubory modelu jazyka OCR** za běhu, ale nebyli jste si jisti, jak proces automatizovat? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží podpořit arabštinu, hindštinu, ruštinu nebo jakýkoli jiný skript, aniž by ručně hledali balíčky zdrojů.  
@@ -237,8 +233,3 @@ Dále můžete zkoumat:
 - **Integraci s Azure Blob Storage** pro sdílení cache modelů mezi více servery.  
 
 Neváhejte experimentovat, přidat vlastní ošetření chyb nebo dokonce vytvořit wrapper knihovnu, která abstrahuje logiku stahování‑a‑cachování pro celý tým. Šťastné kódování a užijte si plynulý OCR zážitek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

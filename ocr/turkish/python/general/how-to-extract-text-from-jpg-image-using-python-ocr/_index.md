@@ -34,10 +34,6 @@ title: Python OCR kullanarak JPG görüntüsünden metin nasıl çıkarılır
 url: /tr/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG Görüntüsünden Python OCR ile Metin Çıkarma
 
 Eğer **JPG görüntüsünden metin çıkarmak** istiyorsanız, bu kılavuz temel OCR ile AI‑destekli düzeltmeyi birleştiren eksiksiz bir Python iş akışını gösterir. Eğitim sonunda, herhangi bir JPG fotoğrafından temiz, aranabilir metin elde eden çalıştırmaya hazır bir betiğe sahip olacaksınız.
@@ -213,16 +209,9 @@ Bundan sonra şunları yapabilirsiniz:
 
 İyi kodlamalar, ve fotoğrafları aranabilir metne dönüştürmenin tadını çıkarın!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

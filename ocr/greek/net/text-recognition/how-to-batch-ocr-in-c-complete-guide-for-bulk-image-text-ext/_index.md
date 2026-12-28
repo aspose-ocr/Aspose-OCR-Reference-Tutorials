@@ -25,10 +25,6 @@ title: Πώς να κάνετε ομαδική OCR σε C# – Πλήρης οδ
 url: /el/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε Batch OCR – Ένας Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** σε ολόκληρο φάκελο εικόνων χωρίς να γράψετε ξεχωριστή ρουτίνα για κάθε αρχείο; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα—σκεφτείτε την επεξεργασία τιμολογίων, την αρχειοθέτηση σαρωμένων βιβλίων ή τη μαζική ψηφιοποίηση αποδείξεων—οι προγραμματιστές χρειάζονται έναν γρήγορο, αξιόπιστο τρόπο για να εξάγουν κείμενο από δεκάδες ή ακόμη και χιλιάδες εικόνες.
@@ -309,8 +305,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Συμπέρασμα
 
 Τώρα έχετε μια **πλήρη, έτοιμη για παραγωγή λύση για batch OCR** χρησιμοποιώντας C#. Ο οδηγός κάλυψε τα πάντα, από την εγκατάσταση του Aspose.OCR, την αρχικοποίηση της μηχανής, την επεξεργασία ολόκληρου φακέλου, μέχρι την εξαγωγή μιας σύνοψης CSV
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

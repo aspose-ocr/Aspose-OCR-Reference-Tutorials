@@ -21,10 +21,6 @@ title: تحويل الصورة إلى جدول – دليل بايثون الك�
 url: /ar/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى جدول – دليل بايثون الكامل
 
 هل احتجت يوماً إلى **تحويل الصورة إلى جدول** لكنك شعرت بالعجز أمام لقطة شاشة غير واضحة؟ لست وحدك. في العديد من المشاريع القائمة على البيانات، أسرع طريقة للحصول على الأرقام في إطار بيانات هي التقاط صورة لجدول مطبوع وترك سكريبت يقوم بالمعالجة. الخبر السار؟ باستخدام محرك OCR حديث مع معالج AI صغير بعد المعالجة، يمكنك استخراج جدول نظيف ومنظم من أي صورة تقريباً.
@@ -184,8 +180,3 @@ print(df.head())
 هل أنت مستعد للتحدي التالي؟ جرّب تغذية الأنابيب بإطارات فيديو مباشرة، أو جرب معالجات ما بعد المعالجة القائمة على نماذج اللغة التي يمكنها استنتاج أسماء الأعمدة المفقودة. السماء هي الحد، والآن لديك أساس قوي للبناء عليه.
 
 برمجة سعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

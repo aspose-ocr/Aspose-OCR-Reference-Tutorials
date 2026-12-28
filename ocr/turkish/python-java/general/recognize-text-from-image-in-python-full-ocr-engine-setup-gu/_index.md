@@ -50,10 +50,6 @@ title: Python'da Görüntüden Metin Tanıma – Tam OCR Motoru Kurulum Rehberi
 url: /tr/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da görüntüden metin tanıma – Tam Kurulum Öğreticisi
 
 Sadece birkaç satır Python ile **recognize text from image** nasıl yapılır hiç merak ettiniz mi? Yalnız değilsiniz. İster bir fiş tarayıcı, bir belge dijitalleştirici ya da basit bir hobi projesi oluşturuyor olun, **extract text from image** yapabilmek hızlıca karşılığını veren bir beceridir.  
@@ -267,8 +263,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

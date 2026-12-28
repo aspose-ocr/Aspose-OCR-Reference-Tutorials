@@ -54,10 +54,6 @@ title: Πώς να ενεργοποιήσετε το GPU για OCR σε Java �
 url: /el/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το GPU για OCR σε Java – εξαγωγή κειμένου από εικόνα
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το GPU** όταν εκτελείτε OCR σε μια φωτογραφία υψηλής ανάλυσης; Δεν είστε μόνοι. Πολλοί προγραμματιστές Java αντιμετωπίζουν πρόβλημα όταν η γραμμή OCR τους προχωρά αργά σε περιβάλλον μόνο CPU, ειδικά όταν το μέγεθος της εικόνας αυξάνεται πέρα από μερικά megapixels. Τα καλά νέα; Η ενεργοποίηση της επιτάχυνσης GPU με το Aspose OCR είναι παιγνίδι, και σας επιτρέπει να **εξάγετε κείμενο από εικόνα** αρχεία σε κλάσμα του χρόνου.
@@ -288,10 +284,3 @@ A: Μετά τη δημιουργία της μηχανής, καλέστε `ocr
 - [Πώς να διαμορφώσετε το GPU για OCR Αναγνώριση Κειμένου από Εικόνα](/ocr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/)
 - [Αναγνώριση Κειμένου Εικόνας με Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Εξαγωγή Κειμένου από Εικόνα με Οδηγό Aspose OCR Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

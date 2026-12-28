@@ -28,10 +28,6 @@ title: Pythonで画像からテキストを抽出 – テキストを高速に�
 url: /ja/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出する Python – 高速テキスト認識
 
 画像からテキストを**抽出**したいと思ったことはありますか？どのライブラリを選べば良いか分からない場合、外部ツールを使わずに*画像からテキストを認識する方法*を探していることでしょう。このチュートリアルでは、軽量な OCR エンジンを起動し、画像に向けてテキストを抽出します—それ以上でもそれ以下でもありません。
@@ -199,8 +195,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像からテキストへ変換 – URL から画像に OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [画像からテキスト抽出 – .NET 用 Aspose OCR による OCR 最適化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

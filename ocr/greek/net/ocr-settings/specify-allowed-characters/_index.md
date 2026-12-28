@@ -65,10 +65,6 @@ url: /el/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε το OCR – Ορισμός επιτρεπόμενων χαρακτήρων με το Aspose.OCR για .NET
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να βελτιώσετε τα αποτελέσματα του OCR** καθορίζοντας **επιτρεπόμενους χαρακτήρες** όταν χρησιμοποιείτε το Aspose.OCR για .NET. Ο περιορισμός της μηχανής OCR σε μια γνωστή λευκή λίστα—π.χ. μόνο ψηφία—αυξάνει την ακρίβεια, μειώνει το χρόνο επεξεργασίας και εξαλείφει ανεπιθύμητα σύμβολα. Είτε εξάγετε σειριακούς αριθμούς, IDs τιμολογίων ή μετρήσεις μετρητών, τα παρακάτω βήματα θα σας επιτρέψουν να εφαρμόσετε αυτήν την τεχνική σε λίγα λεπτά.
@@ -208,11 +204,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

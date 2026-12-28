@@ -24,10 +24,6 @@ title: Mengonversi Gambar ke Teks dengan Aspose OCR Java – Panduan Langkah dem
 url: /id/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks dengan Aspose OCR Java – Tutorial Lengkap
 
 Pernahkah Anda perlu **mengonversi gambar ke teks** tetapi hasilnya terlihat seperti kekacauan? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama ketika output OCR berisi typo, karakter yang hilang, atau sekadar tidak masuk akal.  
@@ -246,8 +242,3 @@ Ingin menggali lebih dalam? Cobalah bereksperimen dengan:
 Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari! 
 
 ![convert image to text example](image-placeholder.png "convert image to text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

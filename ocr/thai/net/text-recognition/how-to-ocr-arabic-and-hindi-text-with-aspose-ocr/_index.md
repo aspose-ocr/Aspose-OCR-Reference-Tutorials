@@ -22,10 +22,6 @@ title: วิธีทำ OCR ข้อความภาษาอาหรั�
 url: /th/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ข้อความภาษาอาหรับและฮินดีด้วย Aspose OCR
 
 เคยสงสัยไหมว่า **how to ocr arabic** ตัวอักษรที่ไหลจากขวาไปซ้าย, พร้อมกับดึง glyph ของฮินดีจากใบเสร็จ? คุณไม่ได้อยู่คนเดียว. นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อพวกเขาต้อง **recognize arabic text** และ **recognize hindi text** ในขั้นตอนเดียวกัน.  
@@ -191,8 +187,3 @@ class MultiLangDemo
 * **Hybrid language detection** – ส่ง bitmap ดิบไปยังโมเดลตรวจจับภาษา ก่อนเลือก enum.  
 
 ลองทำดู, ปรับขั้นตอนการเตรียมล่วงหน้า, แล้วคุณจะเห็นความแม่นยำของ OCR เพิ่มขึ้นอย่างรวดเร็ว. หากคุณเจอปัญหาใดๆ, ส่ง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

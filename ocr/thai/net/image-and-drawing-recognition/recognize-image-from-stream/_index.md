@@ -68,10 +68,6 @@ url: /th/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำการแปลงภาพเป็นข้อความจากสตรีมด้วย Aspose OCR
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีแปลงสตรีมภาพดิบให้เป็นข้อความที่ค้นหาได้และแก้ไขได้โดยใช้ **Aspose.OCR for .NET** ไม่ว่าคุณจะกำลังสร้าง pipeline การประมวลผลเอกสาร, ทำการอัตโนมัติการป้อนข้อมูล, หรือแค่ทดลองใช้ OCR ขั้นตอนต่อไปนี้จะพาคุณจากสตรีม PNG ไปสู่สตริงที่สะอาดในไม่กี่บรรทัดของโค้ด C#
@@ -187,14 +183,8 @@ Console.WriteLine("RecognizeImageFromStream executed successfully");
 **ทดสอบด้วย:** Aspose.OCR 24.12 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [วิธีทำ OCR ภาพ – ทำ OCR บนภาพใน OCR Image Recognition](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

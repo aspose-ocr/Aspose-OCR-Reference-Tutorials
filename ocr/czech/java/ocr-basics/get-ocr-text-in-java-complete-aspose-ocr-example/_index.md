@@ -62,10 +62,6 @@ title: Jak používat OCR v Javě – kompletní příklad Aspose OCR
 url: /cs/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Javě – kompletní příklad Aspose OCR
 
 Pokud potřebujete **get OCR text** ze skenovaného dokumentu a zajímá vás **how to use OCR** v Java projektu, jste na správném místě. Ať už automatizujete zpracování faktur, extrahujete data z vícejazyčných účtenek, nebo převádíte ručně psané formuláře na prohledávatelný text, prvním krokem je převést obrázek na editovatelné znaky. Tento tutoriál provádí **java OCR example** postavený s Aspose OCR pro Java, ukazuje vám, jak **load image OCR**, nakonfigurovat nastavení jazyka a **extract text scanned image** data pomocí jen několika řádků kódu.
@@ -268,11 +264,3 @@ Ukázali jsme **how to use OCR** v Javě s Aspose OCR, pokrývající nastavení
 - [Převod obrázku na text v Javě – kompletní příklad Aspose OCR](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [Načtení obrázku pro OCR s Aspose OCR Java – kompletní průvodce](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

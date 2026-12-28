@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – PNG画像からテキストを素早く
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-png-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – PNG 画像からテキストを素早く抽出
 
 PNG スクリーンショット数枚からテキストを抽出する **OCR の使い方** が気になったことはありませんか？スキャンした領収書や請求書、UI モックアップなどがあり、そのテキストを検索可能な形式にしたいときに便利です。良いニュースは、Aspose.OCR を使えば、非同期 C# コード数行で画像をテキストに変換できることです。
@@ -231,8 +227,3 @@ Aspose を使って C# で **OCR を使用し、PNG 画像からテキストを�
 - **Azure Cognitive Services と統合** – 追加機能が必要なクラウドベース OCR。  
 
 問題があればコメントで教えてください。また、この基本フローを拡張した事例もぜひ共有してください。ハッピーコーディング！   ![抽出されたテキストを示す OCR 結果のスクリーンショット](/images/ocr-result.png){.align-center alt="OCR の使用例出力"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

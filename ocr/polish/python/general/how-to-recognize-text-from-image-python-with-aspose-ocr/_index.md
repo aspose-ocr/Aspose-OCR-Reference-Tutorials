@@ -38,10 +38,6 @@ title: Jak rozpoznawać tekst z obrazu w Pythonie przy użyciu Aspose OCR
 url: /pl/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznawać tekst z obrazu w Pythonie przy użyciu Aspose OCR
 
 Jeśli potrzebujesz **rozpoznawać tekst z obrazu w Pythonie**, ten tutorial pokazuje kompletną, gotową do uruchomienia rozwiązanie. Korzystanie z Aspose OCR wraz z opcjonalnym post‑procesorem AI zapewnia wyniki wyższej jakości bez opuszczania ekosystemu Pythona. Zobaczysz, jak skonfigurować automatyczne pobieranie modelu, ustawić własny folder pamięci podręcznej oraz zastosować prosty post‑procesor kapitalizacji.
@@ -264,8 +260,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Konwertuj obraz na tekst: wyodrębnij tekst z obrazu przy użyciu Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Jak uruchomić OCR na fakturach – wyodrębnić tekst z obrazu w Pythonie](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Konwertuj obraz na tekst: wyodrębnij tekst z obrazu przy użyciu Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

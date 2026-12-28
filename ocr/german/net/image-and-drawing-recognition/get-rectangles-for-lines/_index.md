@@ -9,10 +9,6 @@ url: /de/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layout‑Analyse OCR – Zeilenrechtecke aus Bildern erhalten
 
 ## Einführung
@@ -150,10 +146,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **OCR‑Zeilenrechtecke** für ei
 **Zuletzt aktualisiert:** 2026-02-22  
 **Getestet mit:** Aspose.OCR 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

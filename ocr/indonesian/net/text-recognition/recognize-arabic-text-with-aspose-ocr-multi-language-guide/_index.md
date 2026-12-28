@@ -26,10 +26,6 @@ title: Mengenali Teks Arab dengan Aspose OCR – Panduan Multi‑Bahasa
 url: /id/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks arab dengan Aspose OCR – Tutorial Multi‑Bahasa Lengkap
 
 Pernahkah Anda perlu **recognize arabic text** dari foto tetapi tidak yakin perpustakaan mana yang dapat menangani tanpa pengaturan yang besar? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—seperti pemindai struk, penerjemah tanda, atau chatbot multibahasa—mendapatkan karakter Arab yang bersih dari gambar adalah langkah pertama, dan seringkali yang paling sulit.
@@ -210,8 +206,3 @@ Selamat coding, semoga pipeline OCR Anda selalu akurat!
 
 *Image illustration (optional)*  
 ![contoh mengenali teks arab](https://example.com/arabic-ocr.png "Tangkapan layar yang menunjukkan OCR Arab beraksi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

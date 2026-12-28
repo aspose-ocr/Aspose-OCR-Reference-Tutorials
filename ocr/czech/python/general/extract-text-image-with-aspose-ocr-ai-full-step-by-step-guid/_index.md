@@ -62,10 +62,6 @@ title: Extrahování textu z obrázku pomocí Aspose OCR a AI – Kompletní pr�
 url: /cs/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR & AI – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli, jak **extrahovat text z obrázku** bez utrácení obrovských částek za cloudové služby? Nejste v tom sami. Mnoho vývojářů narazí na problém, když surový výstup OCR vypadá jako chaotický zmatek, zejména u špinavých skenů.  
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

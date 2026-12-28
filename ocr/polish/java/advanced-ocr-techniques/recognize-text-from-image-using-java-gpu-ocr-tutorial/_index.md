@@ -64,10 +64,6 @@ title: Rozpoznawanie tekstu z obrazu przy użyciu Javy – samouczek GPU OCR
 url: /pl/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu przy użyciu Java – samouczek GPU OCR
 
 Zastanawiałeś się kiedyś, jak **rozpoznać tekst z obrazu** w aplikacji Java bez blokowania procesora? Nie jesteś jedyny. Gdy podasz klasycznej bibliotece OCR wielomegabajtowy plik TIFF, interfejs się zawiesza, serwer się dusi, a Ty zaczynasz kwestionować wszystkie podjęte decyzje projektowe.  
@@ -266,14 +262,8 @@ A: Aspose OCR zgłasza ponad 95 % dokładności przy czystych skanach 300 DP
 
 ## Podsumowanie
 
-
 ## Co powinieneś nauczyć się dalej?
 
 - [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
 - [Wyodrębnianie tekstu z obrazu Java z trybem wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

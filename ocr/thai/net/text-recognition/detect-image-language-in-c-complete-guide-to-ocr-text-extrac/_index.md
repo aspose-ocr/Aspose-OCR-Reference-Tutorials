@@ -22,10 +22,6 @@ title: ตรวจจับภาษาภาพใน C# – คู่มื�
 url: /th/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับภาษาของรูปภาพใน C# – คู่มือฉบับสมบูรณ์สำหรับ OCR & การสกัดข้อความ
 
 เคยต้องการตรวจจับภาษาของรูปภาพก่อนที่จะดึงข้อความออกมาบ้างไหม? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันจริง—เช่น เครื่องสแกนใบเสร็จหรือเครื่องอ่านป้ายหลายภาษา—คุณต้องรู้ก่อนว่า *อะไร* คือภาษาที่ภาพนั้นมีอยู่ แล้วจึงสามารถสกัดอักขระได้อย่างปลอดภัย  
@@ -239,8 +235,3 @@ All done! You've successfully detected image language and extracted text.
 ต่อไปลองเปลี่ยน `Language.Ukrainian` เป็นภาษาที่รองรับอื่น ๆ หรือส่งผลลัพธ์ OCR ไปยัง API แปลภาษา อยากประมวลผล PDF หรือเอกสารสแกน? ใช้รูปแบบเดียวกัน—แค่ส่ง bitmap ที่ดึงมาจากหน้า PDF  
 
 ทดลองเล่น, แบ่งปันผลลัพธ์, หรือถามคำถามในคอมเมนต์ได้เลย ขอให้โค้ดของคุณสนุกและ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

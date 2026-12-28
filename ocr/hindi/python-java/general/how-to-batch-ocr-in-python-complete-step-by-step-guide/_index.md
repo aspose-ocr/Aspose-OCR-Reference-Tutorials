@@ -43,10 +43,6 @@ title: Python में बैच OCR कैसे करें – पूर्
 url: /hi/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बैच OCR कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **how to batch OCR** स्कैन की हुई पृष्ठों के ढेर को बिना ऐसे लूप लिखे जो आपके UI को ब्लॉक करे? आप अकेले नहीं हैं। दर्जनों PNG फ़ाइलों को एक‑एक करके प्रोसेस करना पेंट सूखते देखे जैसा लग सकता है, ख़ासकर जब प्रत्येक इमेज को डिकोड करने में एक‑दो सेकंड लगते हैं।  
@@ -277,8 +273,3 @@ if __name__ == "__main__":
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET में लिस्ट के साथ बैच OCR इमेज कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

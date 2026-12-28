@@ -23,10 +23,6 @@ title: C#에서 PDF를 OCR하는 방법 – 스캔된 PDF 변환
 url: /ko/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF OCR하기 – 스캔된 PDF 변환
 
 스캔된 파일 때문에 **PDF를 OCR하는 방법**을 찾고 계셨나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 디지털화나 역사적 보고서 보관—에서는 PDF 안에 이미지가 가득한 경우가 많으며, 이를 검색 가능하게 만들려면 OCR을 적용해야 합니다.  
@@ -202,8 +198,3 @@ namespace OcrPdfDemo
 행복한 코딩 되시고, 여러분의 PDF가 언제나 검색 가능하길 바랍니다! 
 
 ![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีทำ OCR ใน Java – ตรวจจับภาษา�
 url: /th/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน Java – ตรวจจับภาษาอัตโนมัติและสกัดข้อความ
 
 เคยต้องการรู้ **how to perform OCR** บนภาพที่ผสมผสานภาษาอังกฤษ, สเปน, และอาจมีอักขระญี่ปุ่นบ้างไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคนี้เมื่อต้องอ่านข้อความจากเอกสารสแกน, ใบเสร็จ, หรือป้ายหลายภาษา.  
@@ -254,8 +250,3 @@ Remember, the key to smooth **auto detect language OCR** is to let the engine de
 Got a scenario that isn’t covered here? Drop a comment, and let’s troubleshoot together. Happy coding!  
 
 ![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

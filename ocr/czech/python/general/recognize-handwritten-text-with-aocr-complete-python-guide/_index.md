@@ -63,10 +63,6 @@ title: Rozpoznání ručně psaného textu pomocí Aocr – Kompletní průvodce
 url: /cs/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání rukopisu pomocí Aocr – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli, jak **rozpoznat rukopis** na fotografii, aniž byste si trhali vlasy? Nejste v tom sami. Ať už digitalizujete poznámky ze schůzek, zpracováváte formuláře nebo si jen tak hrajete s AI pro zábavu, získat čistý, prohledávatelný text z čmárání může působit jako kouzlo.  
@@ -271,8 +267,3 @@ Máte další otázky nebo chcete sdílet své výsledky? Zanechte komentář n�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

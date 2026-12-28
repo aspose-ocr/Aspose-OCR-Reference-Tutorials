@@ -30,10 +30,6 @@ title: Kép automatikus kiegyenesítése Java-ban – Teljes Aspose OCR útmutat
 url: /hu/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Deskew Image Java-ban – Teljes Aspose OCR útmutató
 
 Valaha is elgondolkodtál, hogyan **auto deskew image** fájlokat kellene kiegyenesíteni, mielőtt OCR-t futtatnál? Lehet, hogy egy nyugtát fényképeztél egy ferde asztalon, vagy egy beolvasott űrlap enyhe dőléssel érkezett, és a szövegkinyerés összekuszálódik. Ez egy gyakori fájdalompont, különösen akkor, amikor megbízható **extract text OCR** eredményre van szükség a további feldolgozáshoz.
@@ -222,8 +218,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách bật GPU cho OCR trong C# – Nhận dạng văn bản
 url: /vi/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật GPU cho OCR trong C# – Nhận dạng Văn bản
 
 Bạn đã bao giờ tự hỏi **cách bật GPU** cho OCR khi cần nhận dạng văn bản từ các tệp hình ảnh chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp phải vấn đề nhận dạng chậm khi dựa vào CPU, đặc biệt với các biên lai lớn hoặc ảnh có độ phân giải cao. Tin tốt? Chỉ với vài dòng C# bạn có thể bật tính năng này, chỉ cho engine chạy trên GPU và thậm chí giới hạn lượng bộ nhớ nó sử dụng.
@@ -264,8 +260,3 @@ Bạn vừa thành thạo **cách bật GPU** cho OCR trong C# và học cách *
 Hãy thử nghiệm, điều chỉnh giới hạn bộ nhớ cho phần cứng của bạn, và xem tốc độ tăng lên. Khi đã sẵn sàng, hãy khám phá tiền xử lý hoặc xử lý batch để biến bản demo một ảnh thành giải pháp cấp doanh nghiệp.  
 
 Chúc bạn lập trình vui vẻ, và mong
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 使用 Python 對 PDF 進行 OCR – 完整指南
 url: /zh-hant/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中對 PDF 進行 OCR – 完整指南
 
 曾經需要對 **perform OCR on PDF** 檔案執行 OCR，但不知從何入手嗎？也許你有一大堆掃描的合約，或是一份龐大的手冊，無法配合你平常的文字提取工具。簡而言之，你想要 **load PDF for OCR**，提取文字，並快速預覽——且不會耗盡機器記憶體。
@@ -300,8 +296,3 @@ A: 當然可以。只要將 `aocr` 的呼叫改為 `pytesseract.image_to` 即可
 - [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何使用 Aspose OCR 從串流執行影像文字提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [如何使用 Aspose.OCR for Java 從 URL 提取影像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

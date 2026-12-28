@@ -19,10 +19,6 @@ title: 批量 PDF OCR（GPU）— 快速文字提取指南
 url: /zh-hant/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 GPU 進行批次 PDF OCR – 快速文字擷取指南
 
 需要 **使用 GPU 進行批次 PDF OCR** 以加速大量文件處理嗎？本指南將示範如何使用 Aspose.OCR 的 **GPU 加速 OCR** 引擎 **從 PDF 檔案擷取文字**。無論是處理成千上萬張發票，或是掃描法律檔案，設定 OCR 語言並啟用 GPU 都能為你的工作負載節省數分鐘，甚至數小時。
@@ -252,8 +248,3 @@ dotnet run
 現在就把它套用到自己的資料集吧——調整語言清單、嘗試不同 GPU 裝置，或將邏輯封裝成背景服務。結合高效能 OCR 與現代 .NET 工具，未來的可能性無限。
 
 有任何問題，或遇到本文未涵蓋的例外情況？歡迎在 Aspose 論壇留言或開啟 Issue。祝開發順利，願你的 OCR 作業快速且零錯誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

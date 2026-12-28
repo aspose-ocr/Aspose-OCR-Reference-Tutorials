@@ -54,10 +54,6 @@ title: วิธีแยกข้อความจากภาพใน Java �
 url: /th/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจดจำข้อความจากภาพใน Java ด้วย Aspose OCR
 
 หากคุณต้องการ **จดจำข้อความจากภาพ** ในแอปพลิเคชัน Java, บทแนะนำนี้จะแสดงวิธีแก้ไขที่พร้อมใช้งาน คุณจะได้เห็นวิธีดึงข้อความจากไฟล์ jpg, เปิดการเร่งความเร็วด้วย GPU, และใช้การแก้ไขการสะกดเพื่อให้ตอบคำถามทั่วไป *วิธีการปรับปรุงความแม่นยำของ OCR*.
@@ -231,8 +227,3 @@ public class SimpleOcr {
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

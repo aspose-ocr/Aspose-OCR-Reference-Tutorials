@@ -46,10 +46,6 @@ title: Biên dịch dự án Java Maven và chạy từ dòng lệnh
 url: /vi/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biên dịch dự án java bằng Maven và chạy từ dòng lệnh
 
 Nếu bạn cần **compile java project maven** và khởi chạy lớp kết quả trực tiếp từ terminal, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Khi kết thúc tutorial, bạn sẽ có thể làm sạch các artifact cũ, biên dịch mã nguồn, và **execute java class command line** bằng một chuỗi lệnh Maven duy nhất.
@@ -204,8 +200,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Cách sử dụng OCR trong Java – Hướng dẫn chi tiết từng bước](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Chạy OCR trên hình ảnh với Java – Hướng dẫn Aspose OCR đầy đủ](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Cách thực hiện OCR với Aspose OCR trong Java – Hướng dẫn chi tiết từng bước](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

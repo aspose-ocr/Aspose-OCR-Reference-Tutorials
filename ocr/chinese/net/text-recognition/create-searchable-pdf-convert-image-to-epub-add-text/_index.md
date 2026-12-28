@@ -23,10 +23,6 @@ title: 创建可搜索的 PDF – 将图像转换为 EPUB 并添加文本
 url: /zh/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可搜索的 PDF – 将图像转换为 EPUB 并添加文本
 
 想要 **从扫描的收据或任意图像创建可搜索的 PDF** 吗？在本教程中，我们将展示如何使用 Aspose OCR 创建可搜索的 PDF，同时 **将图像转换为 EPUB** 并 **添加可搜索的文本层**——全部在一个 C# 项目中完成。
@@ -177,8 +173,3 @@ namespace OcrToPdfAndEpub
 ## 常见问题与边缘情况
 
 **问：这能处理非英文语言吗？**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

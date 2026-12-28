@@ -24,10 +24,6 @@ title: Java ile Görüntüde OCR Çalıştır – PNG'den Tay Metnini Çıkar
 url: /tr/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Görüntü Üzerinde OCR Çalıştırma – Tam Özellikli Öğretici
 
 Java kodundan doğrudan **run OCR on image** dosyalarını çalıştırmayı hiç merak ettiniz mi? Belki Tayland fişleri, taranmış belgeler ya da ekran görüntülerinden oluşan bir koleksiyonunuz var ve metni elle yazmak istemiyorsunuz. Bu, özellikle kaynak bir PNG dosyası ve dil Latin dışı olduğunda sık karşılaşılan bir sorundur.  
@@ -214,8 +210,3 @@ Bundan sonra şunları yapabilirsiniz:
 Kendi görüntülerinizle deneyin—ön işleme ayarlarını ayarlayın, farklı dosya formatlarıyla oynayın ve çözümün gerçek dünyadaki iş akışınızda ne kadar dayanıklı olduğunu görün.
 
 İyi kodlamalar, OCR boru hatlarınız daima doğru sonuçlar versin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

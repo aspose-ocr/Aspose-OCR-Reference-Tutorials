@@ -51,10 +51,6 @@ title: जावा में दस्तावेज़ पर OCR चला�
 url: /hi/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में दस्तावेज़ पर OCR चलाएँ – पूर्ण गाइड
 
 क्या आपको कभी **दस्तावेज़ फ़ाइलों पर OCR चलाने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। चाहे आप पुराने अभिलेखों को डिजिटाइज़ कर रहे हों या स्कैन किए गए फ़ॉर्म से डेटा निकाल रहे हों, छवियों से विश्वसनीय टेक्स्ट प्राप्त करना एक सामान्य समस्या है।
@@ -233,8 +229,3 @@ public class OcrDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)  
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)  
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

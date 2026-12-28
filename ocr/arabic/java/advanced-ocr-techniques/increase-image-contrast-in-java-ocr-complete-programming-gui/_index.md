@@ -69,8 +69,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -81,10 +81,6 @@ tags:
 title: زيادة تباين الصورة في Java OCR – دليل برمجة شامل
 url: /ar/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # زيادة تباين الصورة في Java OCR – دليل برمجة كامل
 
@@ -335,8 +331,3 @@ preprocessorPipeline = new ImagePreprocessor.Builder()
 
 **س: ما الفرق بين إزالة الضوضاء (denoising) والشحذ (sharpening)؟**  
 ج: إزالة الضوضاء تُنعّم البكسلات العشوائية، بينما الشحذ يُبرز الحواف. يُنصح بتنفيذهما بهذا الترتيب (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

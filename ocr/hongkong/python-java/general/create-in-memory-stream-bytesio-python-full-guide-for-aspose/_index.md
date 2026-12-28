@@ -50,10 +50,6 @@ title: 在 Python 中建立記憶體串流 BytesIO – Aspose OCR 授權完整�
 url: /zh-hant/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在記憶體中建立 BytesIO 串流（Python） – Aspose OCR 授權完整指南
 
 Ever needed to **create in‑memory stream BytesIO Python** so you can feed a license directly into a library without touching the file system? You’re not the only one. When working with the Aspose OCR Python SDK, many developers stumble over the “license file not found” error because they try to load a license from disk instead of an in‑memory source.
@@ -228,8 +224,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以 C# 擷取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,11 +19,6 @@ title: วิธีใช้ OCR กับ Aspose – คู่มือฉบ�
 url: /th/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน OCR ด้วย Aspose – คู่มือฉบับเต็มสำหรับการเพิ่ม Postprocessor
 
 เคยสงสัย **วิธีการรัน OCR** บนรูปภาพโดยไม่ต้องต่อสู้กับห้องสมุดหลายสิบชุดหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทเรียนนี้เราจะพาไปผ่านโซลูชัน Python ที่ไม่เพียงทำ OCR แต่ยังแสดง **วิธีการเพิ่ม postprocessor** เพื่อเพิ่มความแม่นยำด้วยโมเดล AI ของ Aspose  
@@ -249,8 +244,3 @@ ocr_engine.dispose()
 ลองใช้งาน ปรับพารามิเตอร์ต่าง ๆ แล้วให้ AI ทำงานหนักให้กับโครงการ OCR ของคุณ ขอให้สนุกกับการเขียนโค้ด!  
 
 ![แผนภาพแสดงการทำงานของ OCR engine ที่รับภาพ จากนั้นส่งผลลัพธ์ดิบไปยัง AI post‑processor และสุดท้ายให้ข้อความที่แก้ไขแล้ว – วิธีการรัน OCR ด้วย Aspose และทำ post‑process](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

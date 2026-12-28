@@ -46,10 +46,6 @@ title: Nastavení adresáře modelu v AsposeAI – Kompletní průvodce
 url: /cs/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení adresáře modelu v AsposeAI – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **nastavit adresář modelu** pro AsposeAI, aniž byste museli ručně hledat soubory? Nejste v tom sami. Když povolíte automatické stahování, knihovna může během běhu stáhnout nejnovější modely, ale stále potřebujete přehledné místo, kde budou uloženy. V tomto tutoriálu si projdeme konfiguraci AsposeAI tak, aby **automaticky stahovala modely** a **ukládala je do mezipaměti** na vámi zvolené místo.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

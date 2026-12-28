@@ -27,10 +27,6 @@ title: Comment exécuter l’OCR sur des images TIFF multipages avec Aspose OCR 
 url: /fr/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exécuter l'OCR sur des images TIFF multi‑pages avec Aspose OCR
 
 Vous vous êtes déjà demandé **comment exécuter l'OCR** sur un TIFF numérisé contenant plusieurs pages ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils doivent extraire du texte interrogeable à partir d'anciens documents. La bonne nouvelle ? Avec Aspose OCR, vous pouvez reconnaître du texte à partir de fichiers image en quelques lignes de code C#, et vous obtiendrez du texte brut concaténé prêt à être indexé ou traité davantage.
@@ -243,8 +239,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **com
 Prêt pour l’étape suivante ? Essayez de combiner cette approche avec un service de surveillance de dossiers pour **effectuer automatiquement l'OCR sur des fichiers image** dès qu’ils arrivent dans un dossier de dépôt, ou intégrez la sortie dans un index de recherche pour une recherche plein texte instantanée. Les possibilités sont infinies, et le code que vous venez de voir constitue une base solide.
 
 Si vous avez rencontré le moindre problème, laissez un commentaire ci‑dessous ou contactez‑moi sur GitHub. Bon codage, et profitez de la transformation de ces TIFF récalcitrants en texte interrogeable !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Afbeeldingsbestand laden & ontvangstbewijstekst extraheren met GPU‑OCR 
 url: /nl/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingsbestand laden & Tekst van bon extraheren met GPU OCR in C#
 
 Heb je ooit **load image file** moeten gebruiken en de exacte tekst van een bon willen halen, maar liep je vast bij de OCR‑stap? Je bent niet de enige. In veel real‑world apps—uitgaven trackers, voorraad systemen, of zelfs eenvoudige receipt‑scanning bots—kan het snel kunnen lezen van een bonafbeelding een game‑changer zijn.  
@@ -217,8 +213,3 @@ gpuEngine.Language = OcrLanguage.French;
 Nu je de basis onder de knie hebt, overweeg om te verkennen:
 
 * **Fine‑tuning OCR accuracy** – experimenteer met `gpuEngine.RecognitionOptions` zoals `EnableDeskew` of `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

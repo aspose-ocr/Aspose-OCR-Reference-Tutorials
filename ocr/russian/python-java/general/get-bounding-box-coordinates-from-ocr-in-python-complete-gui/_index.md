@@ -64,10 +64,6 @@ title: Получение координат ограничивающего пр
 url: /ru/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение координат ограничивающего прямоугольника из OCR в Python – Полное руководство
 
 Когда‑нибудь вам нужно было **получить координаты ограничивающего прямоугольника** для каждого слова в отсканированном счете, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах автоматизации необходимо определить расположение текста на изображении, чтобы выделить, замазать или передать его в последующий анализ. Хорошая новость? С несколькими строками кода на Python и Aspose.OCR вы можете получить как текст, **так и** его точное положение за один проход.
@@ -281,8 +277,6 @@ img.show()
 
 Ниже приведён полный, готовый к запуску пример, объединяющий все шаги. Сохраните его как `extract_bboxes.py` и выполните `python extract_bboxes.py`.
 
-
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -290,8 +284,3 @@ img.show()
 - [Извлечение текста из изображения с Aspose OCR — пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

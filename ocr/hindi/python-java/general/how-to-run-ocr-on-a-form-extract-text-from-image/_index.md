@@ -22,10 +22,6 @@ title: फ़ॉर्म पर OCR कैसे चलाएँ – छवि 
 url: /hi/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे चलाएँ OCR को फ़ॉर्म पर – इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी **OCR चलाने** के बारे में सोचा है बिना घंटों तक अजीब लाइब्रेरीज़ के साथ झंझट किए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—चाहे वह इनवॉइस को डिजिटल बनाना हो, कॉन्ट्रैक्ट्स को आर्काइव करना हो, या हैंडराइटन फ़ॉर्म से डेटा निकालना हो—**इमेज से टेक्स्ट निकालना** एक रोज़मर्रा की समस्या है।
@@ -151,8 +147,3 @@ Aspose OCR एक `TableRecognizer` क्लास प्रदान कर�
 अगला कदम? JPEG को मल्टी‑पेज TIFF से बदलें, विभिन्न कॉन्फिडेंस थ्रेशोल्ड के साथ प्रयोग करें, या आउटपुट को डेटाबेस में इंटीग्रेट करके ऑटोमैटिक डेटा एंट्री बनाएं। संभावनाएँ उतनी ही विस्तृत हैं जितनी दस्तावेज़ जिन्हें आप प्रोसेस करना चाहते हैं।
 
 OCR, इमेज प्री‑प्रोसेसिंग, या लाइसेंसिंग के बारे में और सवाल हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

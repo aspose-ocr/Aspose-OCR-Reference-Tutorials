@@ -23,10 +23,6 @@ title: Jak przeprowadzić OCR w plikach PDF – Przewodnik krok po kroku z trybe
 url: /pl/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR na PDF – Kompletny tutorial
 
 Zastanawiałeś się kiedyś **jak uruchomić OCR** na wielojęzycznym PDF zawierającym niechlujny odręczny tekst? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o digitalizacji faktur lub archiwizacji historycznych listów — proste wyodrębnianie tekstu po prostu nie wystarcza. Ten przewodnik pokazuje dokładnie, jak uruchomić OCR na PDF, załadować OCR PDF, przełączyć się w tryb odręcznego OCR i następnie dopracować wyniki przy użyciu **modelu OCR Hugging Face** w celu korekty pisowni i gramatyki.
@@ -193,8 +189,3 @@ Wypróbuj go na własnych dokumentach, eksperymentuj z różnymi modelami lub zi
 - Zanurz się głębiej w techniki kwantyzacji Hugging Face, aby jeszcze bardziej zmniejszyć rozmiar modelu.  
 
 Szczęśliwego hakowania OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

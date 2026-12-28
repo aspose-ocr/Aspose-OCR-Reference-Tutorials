@@ -23,10 +23,6 @@ title: C#'de Görüntü Üzerinde OCR Çalıştırma – Tam Aspose OCR Öğreti
 url: /tr/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntü Üzerinde OCR Çalıştırma – Tam Aspose OCR Öğreticisi
 
 Hiç **run OCR on image** dosyalarını çalıştırmanız gerekti ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler taranmış belgeler, makbuzlar veya çok dilli işaretlerle uğraşırken sürekli bu engelle karşılaşıyor. İyi haber? Aspose OCR ile **run OCR on image** dosyalarını sadece birkaç satırda çalıştırabilir ve temiz, aranabilir metin elde edebilirsiniz.
@@ -197,8 +193,3 @@ C#'ta Aspose OCR kullanarak **run OCR on image** dosyalarını nasıl çalışt�
 Denemekten çekinmeyin—Hindi dilini İngilizce ile değiştirin, ön işleme ayarlarını düzenleyin veya kodu bir mikro hizmete sarın. Herhangi bir sorunla karşılaşırsanız, Aspose forumları ve resmi belgeler daha derinlemesine bilgi edinmek için mükemmel yerlerdir.
 
 İyi kodlamalar ve görüntüleriniz her zaman kristal netliğinde olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

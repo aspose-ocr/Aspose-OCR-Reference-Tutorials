@@ -75,10 +75,6 @@ title: Cómo detectar idiomas en imágenes con Java – Guía completa de Aspose
 url: /es/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo detectar idiomas en imágenes con Java – Guía completa de Aspose OCR
 
 ¿Alguna vez te has preguntado **cómo detectar idiomas** dentro de una imagen sin especificar manualmente cada uno? No estás solo. En muchas aplicaciones del mundo real —piensa en escáneres de recibos, lectores de señalización multilingüe o análisis de imágenes en redes sociales— poder identificar automáticamente el/los idioma(s) y extraer el texto es un factor decisivo.  
@@ -311,8 +307,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo hacer OCR de texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extraer texto de imágenes – conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Cómo usar OCR - técnicas avanzadas con Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

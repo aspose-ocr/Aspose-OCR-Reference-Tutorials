@@ -22,10 +22,6 @@ title: Create Searchable PDF from TIF – Convert Image to PDF, Add PDF Metadata
 url: /net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from TIF – Full C# Walkthrough
 
 Ever needed to **create searchable PDF** from a scanned invoice but weren't sure how to keep the text searchable and the file metadata tidy? You're not alone. In many automation projects the PDF must be both machine‑readable and properly tagged with information like title, author, and confidence thresholds.  
@@ -193,8 +189,3 @@ All of these extensions build on the core pattern we just covered: **create sear
 ---
 
 *Happy coding! If you run into any snags, drop a comment below or check the Aspose.OCR documentation for the latest API updates.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

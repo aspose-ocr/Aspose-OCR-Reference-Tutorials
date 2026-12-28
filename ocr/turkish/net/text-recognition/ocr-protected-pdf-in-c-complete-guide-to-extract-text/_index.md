@@ -50,10 +50,6 @@ title: C#'ta korumalı PDF OCR – Metin Çıkarma İçin Tam Kılavuz
 url: /tr/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR korumalı pdf C#'ta – Metin Çıkarma İçin Tam Kılavuz
 
 Her zaman **OCR protected pdf** dosyalarına ihtiyaç duydunuz ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir PDF şifreyle korunduğunda ve içindeki metne hâlâ ihtiyaç duyduklarında bir duvara çarpıyor.  
@@ -284,8 +280,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Görüntüleri PDF'e Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR kullanarak .NET'te PDF OCR Nasıl Yapılır (Çince)](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

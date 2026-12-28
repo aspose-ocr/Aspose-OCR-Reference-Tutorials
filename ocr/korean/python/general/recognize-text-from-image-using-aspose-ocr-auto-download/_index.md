@@ -34,10 +34,6 @@ title: Aspose OCR을 사용하여 이미지에서 텍스트 인식 – 자동 �
 url: /ko/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트를 인식하기 with Aspose OCR – 완전 가이드
 
 이미지에서 **텍스트를 인식**해야 했지만 OCR 결과가 뒤죽박죽이라면요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 원시 출력에 구두점이 누락되거나 숫자가 뒤섞이거나, 저품질 스캔에서는 완전히 실패하기도 합니다.  
@@ -100,8 +96,6 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 
 여기가 마법이 시작되는 부분입니다. 몇 가지 속성을 토글하면 Aspose가 처음 실행될 때 Hugging Face에서 최신 Qwen2.5‑3B‑Instruct 모델을 가져오도록 지시합니다. 이후 실행에서는 캐시된 복사본을 재사용하므로 초기 다운로드 이후 네트워크 비용이 발생하지 않습니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -109,8 +103,3 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 - [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Java용 Aspose.OCR을 사용해 URL에서 이미지 텍스트 추출하는 방법](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Képek szöveggé konvertálása az Aspose OCR-rel – Tömeges feldolgoz
 url: /hu/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szöveggé konvertálása Aspose OCR-rel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **konvertálhatod a képeket szöveggé** anélkül, hogy manuálisan megnyitnád minden fájlt? Nem vagy egyedül. Sok fejlesztő akad el, amikor **OCR-rel kell képeket feldolgozni** nagy mennyiségben, különösen, ha a kimenet csak a dokumentum első sorát igényli.
@@ -206,8 +202,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan batch‑elj OCR képeket listával az Aspose.OCR for .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

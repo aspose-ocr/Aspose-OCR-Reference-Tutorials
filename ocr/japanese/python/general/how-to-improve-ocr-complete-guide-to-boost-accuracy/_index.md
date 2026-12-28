@@ -46,10 +46,6 @@ title: OCRを改善する方法 – 正確性を高める完全ガイド
 url: /ja/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の精度向上方法 – 完全ガイド
 
 出力が文字化けしたように見えるとき、**OCR の精度を向上させる方法**を考えたことはありませんか？ あなただけではありません。画像から取得した生テキストに誤字脱字や文字欠損、奇妙な改行が多いと、ほとんどの開発者が壁にぶつかります。朗報です。軽量なポストプロセッサを使えば、OCR エンジンを入れ替えることなく、ノイズだらけのダンプをクリーンで検索可能なテキストに変換できます。
@@ -310,8 +306,3 @@ if __name__ == "__main__":
 - [Aspose OCR で画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [OCR の領域検出モードで精度向上](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Wstępne przetwarzanie obrazu OCR w C# – Kompletny przewodnik z filtram
 url: /pl/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie wstępne obrazu OCR w C# – Kompletny przewodnik z filtrami
 
 Czy kiedykolwiek miałeś problem z **preprocess image OCR**, ponieważ Twoje skany są krzywe, ziarniste lub po prostu trudne do odczytania? Nie jesteś sam. W wielu rzeczywistych projektach rozmazane zdjęcie paragonu lub zaszumiony zeskanowany formularz może spowodować, że silnik OCR zwróci bełkot zamiast użytecznych danych.  
@@ -192,8 +188,3 @@ In this guide we **preprocess image OCR** by adding a series of built‑in filte
 Remember, the key to great OCR isn’t just a powerful engine—it's a clean input. By reducing image noise and correctly aligning the text, you give the recognizer the best possible chance to succeed.  
 
 Feel free to experiment with filter values, try different image formats, or combine this approach with other Aspose libraries. If you hit a snag, drop a comment below or check Aspose’s official documentation for deeper dives into each filter class. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

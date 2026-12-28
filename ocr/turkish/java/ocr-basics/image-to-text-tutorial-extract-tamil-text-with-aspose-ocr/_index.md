@@ -52,10 +52,6 @@ title: Tamil metnini çıkar – Aspose OCR ile görüntüden metne öğretici
 url: /tr/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tamil Metnini Çıkar – Görüntüden Metne Eğitim Aspose OCR ile
 
 Bu eğitimde, Aspose OCR for Java kullanarak bir resimden **Tamil metnini** çıkaracaksınız. Kılavuzun sonunda, herhangi bir net Tamil işareti görüntüsünü düzenlenebilir Unicode karakterlerine dönüştüren çalıştırılabilir bir programınız olacak, dış bulut hizmetlerini çağırmadan.
@@ -259,10 +255,3 @@ Bu **görüntüden metne eğitim**de artık Aspose OCR for Java kullanarak bir g
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Get Ocr Text In Java Complete Aspose Ocr Example](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

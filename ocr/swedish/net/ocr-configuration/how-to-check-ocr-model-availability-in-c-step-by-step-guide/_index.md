@@ -23,10 +23,6 @@ title: Så kontrollerar du OCR-modellens tillgänglighet i C# – Steg‑för‑
 url: /sv/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så kontrollerar du OCR-modellens tillgänglighet i C# – Komplett guide
 
 Har du någonsin undrat **hur man kontrollerar OCR**-modellens tillgänglighet innan du kör en skanning? Kanske bygger du en flerspråkig app och vill inte att användaren ska vänta på en stor nedladdning i körning. Den goda nyheten är att Aspose.OCR gör det enkelt att inspektera den lokala cachen och, om det behövs, automatiskt starta en nedladdning.  
@@ -204,8 +200,3 @@ Känn dig fri att experimentera med andra språk – byt bara `Language.Hindi` m
 ---
 
 *Glad kodning! Om något känns oklart, lämna en kommentar nedan så löser vi det tillsammans.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

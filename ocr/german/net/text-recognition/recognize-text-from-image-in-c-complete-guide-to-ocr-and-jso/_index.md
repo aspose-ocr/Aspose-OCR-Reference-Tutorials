@@ -21,10 +21,6 @@ title: Text aus Bild in C# erkennen – Vollständiger Leitfaden zu OCR und JSON
 url: /de/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texterkennung aus Bild – Vollständiges C# OCR‑Tutorial
 
 Haben Sie jemals Text aus einem Bild erkennen müssen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollten? Sie sind nicht allein. In vielen realen Anwendungen – Ausgaben‑Tracker, Beleg‑Scanner oder Dokumenten‑Archivierer – ist das zuverlässige Extrahieren von Text die erste Hürde.  
@@ -287,8 +283,3 @@ Nächste Schritte? Versuchen Sie, das JSON in ein Front‑End zu speisen, das di
 Haben Sie weitere Fragen zu OCR, Aspose oder JSON‑Verarbeitung? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden! 
 
 ![Belegbildbeispiel für recognize text from image](receipt.jpg "Belegbildbeispiel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

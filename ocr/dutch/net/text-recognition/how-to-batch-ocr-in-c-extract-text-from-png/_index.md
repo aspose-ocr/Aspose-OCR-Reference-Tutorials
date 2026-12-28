@@ -23,10 +23,6 @@ title: Hoe batch-OCR in C# uitvoeren – Tekst uit PNG extraheren
 url: /nl/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch-OCR uit te voeren in C# – Tekst extraheren uit PNG
 
 Heb je je ooit afgevraagd **hoe je batch-OCR** kunt uitvoeren op een stapel screenshots zonder voor elk bestand een apart programma te schrijven? Je bent niet de enige. In veel projecten eindigen we met tientallen PNG's waarvan de tekst moet worden gehaald, en het één‑voor‑één doen is een gedoe.  
@@ -222,8 +218,3 @@ Je hebt nu een volledige **hoe batch-OCR**‑oplossing in C# die **tekst uit PNG
 Voel je vrij om het parallelisme aan te passen, je eigen afbeeldingsbronnen te gebruiken, of de resultaten in een zoekindex te pluggen. De mogelijkheden zijn eindeloos als je **hoe batch-OCR** in C# onder de knie hebt.
 
 Veel programmeerplezier, en moge je OCR‑runs snel en foutloos zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

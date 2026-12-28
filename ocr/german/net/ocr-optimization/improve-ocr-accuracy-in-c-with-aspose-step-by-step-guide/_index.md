@@ -25,10 +25,6 @@ title: Verbessern Sie die OCR‑Genauigkeit in C# mit Aspose – Schritt‑für�
 url: /de/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbessern Sie die OCR-Genauigkeit in C# mit Aspose – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie Sie die **OCR-Genauigkeit verbessern** können, wenn Sie Text aus gescannten Dokumenten extrahieren? Sie sind nicht allein. In vielen realen Projekten wird die OCR‑Engine durch Rauschen, schiefe Seiten oder nicht‑lateinische Alphabete verwirrt, und das Ergebnis sieht eher nach Kauderwelsch als nach nützlichen Daten aus.
@@ -171,8 +167,3 @@ Wir haben gerade ein vollständiges End‑zu‑Ende‑Beispiel durchgegangen, da
 Probieren Sie den Code mit Ihren eigenen Bildern aus, experimentieren Sie mit den Vorverarbeitungsfiltern, und Sie werden schnell sehen, wie kleine Anpassungen einen großen Unterschied in der Genauigkeit bewirken können. Müssen Sie PDFs, TIFFs oder mehrseitige Dokumente verarbeiten? Die gleichen Prinzipien gelten – geben Sie einfach den entsprechenden Stream an `Recognize` weiter.
 
 Viel Spaß beim Programmieren, und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

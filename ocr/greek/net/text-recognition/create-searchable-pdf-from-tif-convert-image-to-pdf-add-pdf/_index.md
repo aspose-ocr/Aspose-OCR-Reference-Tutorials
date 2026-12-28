@@ -25,10 +25,6 @@ title: Δημιουργία αναζητήσιμου PDF από TIF – Μετα
 url: /el/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από TIF – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από ένα σαρωμένο τιμολόγιο αλλά δεν ήξερες πώς να διατηρήσεις το κείμενο αναζητήσιμο και τα μεταδεδομένα του αρχείου τακτοποιημένα; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης το PDF πρέπει να είναι τόσο μηχανικά αναγνώσιμο όσο και σωστά ετικετοποιημένο με πληροφορίες όπως τίτλος, συγγραφέας και όρια εμπιστοσύνης.  
@@ -196,8 +192,3 @@ class Program
 ---
 
 *Καλό κώδικα! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose.OCR για τις πιο πρόσφατες ενημερώσεις του API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

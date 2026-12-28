@@ -57,10 +57,6 @@ title: Cara menampilkan model AI lokal dan mengelola cache model
 url: /id/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menampilkan daftar model AI lokal dan mengelola cache model
 
 Jika Anda perlu **menampilkan daftar model AI lokal**, panduan ini menunjukkan cara yang andal untuk memeriksa cache, menemukan folder tempat model disimpan, dan memastikan bahwa mesin AI siap dijalankan. Baik Anda sedang men-debug lingkungan pengembangan maupun membangun alat yang melaporkan ketersediaan model, langkah‑langkah di bawah ini mencakup semua yang Anda perlukan.
@@ -281,8 +277,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menampilkan Info – Daftar Model Lokal, Nama, Ukuran, Terakhir Digunakan](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – cara melihat folder cache dan menampilkan direktori cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [cara menghapus file di Python – tutorial membersihkan cache model](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

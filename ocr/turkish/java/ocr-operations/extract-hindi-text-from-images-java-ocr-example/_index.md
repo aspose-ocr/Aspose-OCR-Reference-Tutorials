@@ -23,10 +23,6 @@ title: Görsellerden Hint Metnini Çıkar – Java OCR Örneği
 url: /tr/java/ocr-operations/extract-hindi-text-from-images-java-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görsellerden Hint Metni Çıkarma – Java OCR Örneği
 
 Tarama belgesinden **extract Hindi text** ihtiyacınız oldu mu ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz—çok sayıda geliştirici çok dilli görsellerle çalışırken bu engelle karşılaşıyor. Bu öğreticide, Aspose OCR kullanarak **convert image to text** ve daha da önemlisi **extract Hindi text** nasıl yapılır gösteren kapsamlı bir **java ocr example** üzerinden ilerleyeceğiz.
@@ -189,8 +185,3 @@ Bunların tümü aynı deseni izler: yükle, yapılandır, tanı, ve çıktıyı
 Denemekten çekinmeyin—örnek resmi değiştirin, farklı dil kodlarını deneyin veya çıktıyı bir çeviri servisine bağlayın. Aspose OCR'ı Java ekosistemiyle birleştirdiğinizde sınır yoktur. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya daha derin yapılandırma seçenekleri için Aspose Java OCR belgelerine göz atın.
 
 Kodlamaktan keyif alın ve bu Hint ekran görüntülerini aranabilir, düzenlenebilir metne dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

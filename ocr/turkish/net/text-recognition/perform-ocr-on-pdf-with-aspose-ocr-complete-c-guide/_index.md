@@ -68,10 +68,6 @@ title: Aspose.OCR ile PDF'de OCR Yapın – Tam C# Rehberi
 url: /tr/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR ile PDF Üzerinde OCR Yapma – Tam C# Kılavuzu
 
 Hiç **PDF üzerinde OCR nasıl yapılır** diye merak ettiniz mi, komut satırı araçlarıyla uğraşmadan? Yalnız değilsiniz. İster faturaları dijitalleştiriyor, eski raporları arşivliyor, ister taranmış bir sözleşmenin aranabilir bir versiyonuna ihtiyacınız olsun, sabit bir PDF'i gerçekten arayabileceğiniz bir şeye dönüştürmek oyunu değiştiriyor.
@@ -292,14 +288,8 @@ Aspose.OCR kullanarak **PDF üzerinde OCR yapma**, taranmış PDF'leri tam anlam
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler sunar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif yaklaşımları keşfedebilirsiniz.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

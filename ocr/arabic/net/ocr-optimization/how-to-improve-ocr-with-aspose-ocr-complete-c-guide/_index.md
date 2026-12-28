@@ -23,10 +23,6 @@ title: كيفية تحسين OCR باستخدام Aspose OCR – دليل C# ا�
 url: /ar/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين OCR باستخدام Aspose OCR – دليل C# كامل
 
 هل تساءلت يومًا **كيف تحسن OCR** عندما يستمر المحرك في قراءة المصطلحات الطبية أو رموز المنتجات بشكل خاطئ؟ لست الوحيد. في العديد من المشاريع الواقعية، النموذج الجاهز لا يتعرف على الكلمات المتخصصة في المجال، مما يؤدي إلى انخفاض محبط في **تحسين دقة OCR**.  
@@ -250,8 +246,3 @@ class CustomDictionaryExample
 أصبح لديك الآن إجابة ملموسة على **كيف تحسن OCR** باستخدام ميزة القاموس المخصص في Aspose OCR. من خلال تزويد المحرك بالمفردات التي يفتقدها، أنت **تحسن دقة OCR** دون استبدال المحرك أو دفع مقابل خدمات السحابة.  
 
 جرّبه على مجموعات البيانات الخاصة بك—استبدل المصطلحات الطبية بمصطلحات قانونية، أو رموز منتجات، أو أي معجم متخصص تحتاجه. النمط نفسه ينطبق، وسترى فوريًا
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment redresser une image – Guide OCR accéléré par GPU
 url: /fr/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Guide OCR accéléré par GPU
 
 Vous vous êtes déjà demandé **comment redresser une image** lorsque vos reçus arrivent avec un angle étrange ? Vous n'êtes pas seul ; une photo inclinée peut transformer un reçu parfaitement lisible en un désordre incompréhensible. La bonne nouvelle, c’est qu’avec quelques lignes de Python, vous pouvez auto‑redresser, augmenter le contraste et extraire du texte brut propre—sans Photoshop manuel.
@@ -202,8 +198,3 @@ Nous avons parcouru **comment redresser une image** à l’aide d’un moteur OC
 Essayez avec quelques-uns de vos propres reçus, ajustez le niveau de contraste, et laissez l’OCR faire le gros du travail. Si vous rencontrez des particularités, revenez au tableau des cas limites ci‑dessus — la plupart des problèmes se résolvent avec un petit ajustement.
 
 Bon codage, et que vos images soient toujours droites et lumineuses !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

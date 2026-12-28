@@ -22,10 +22,6 @@ title: ตรวจจับภาษาจากภาพด้วย Aspose OC
 url: /th/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับภาษาจากภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **ตรวจจับภาษาจากภาพ** แล้วสงสัยว่าผลลัพธ์ OCR ของคุณดูเป็นอักขระผสมกันหรือเปล่า? คุณไม่ได้อยู่คนเดียว; ภาพหน้าจอที่มีหลายภาษาเป็นปัญหาที่พบบ่อยสำหรับนักพัฒนาที่ทำงานกับการอัตโนมัติเอกสาร ในบทแนะนำนี้เราจะพาคุณทำตามขั้นตอนจริงที่ไม่เพียงแต่ **ตรวจจับภาษาจากภาพ** แต่ยัง **ดึงข้อความจากภาพ** ด้วย Aspose OCR พร้อมกับโค้ดที่อ่านง่ายและนำกลับมาใช้ใหม่ได้
@@ -154,8 +150,3 @@ Aspose OCR จะละเลยอักขระที่ไม่สาม�
 ลองใช้กับสกรีนช็อตของคุณ, ทดลองกับคุณภาพภาพต่าง ๆ, แล้วให้เอนจินทำงานหนักแทนคุณ หากเจออุปสรรคใด ๆ เคล็ดลับข้างบนจะช่วยให้คุณก้าวต่อไปได้โดยไม่ติดขัดมากนัก
 
 ขอให้เขียนโค้ดสนุกและผลลัพธ์ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

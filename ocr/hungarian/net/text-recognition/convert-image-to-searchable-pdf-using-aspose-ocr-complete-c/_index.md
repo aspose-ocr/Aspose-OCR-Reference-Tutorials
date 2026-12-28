@@ -49,10 +49,6 @@ title: Kép konvertálása kereshető PDF-be az Aspose OCR használatával – T
 url: /hu/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép konvertálása kereshető PDF‑vé Aspose OCR használatával – Teljes C# útmutató
 
 Valaha szükséged volt **kép konvertálása kereshető PDF‑vé**, de nem tudtad, melyik könyvtár képes egyszerre kezelni az OCR‑t és a PDF/A‑2b szabványt? Nem vagy egyedül. Sok vállalati munkafolyamatban—gondolj szerződés-archiválásra vagy számla digitalizálásra—az a képesség, hogy egy beolvasott képet szöveg‑kereshető PDF‑vé alakítsunk, miközben megfelelünk a szabványoknak, igazi áttörés.
@@ -266,8 +262,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR‑elj PDF‑et .NET‑ben az Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Képek konvertálása PDF‑be C#‑ban – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hogyan készíts OCR‑t PDF‑hez .NET‑ben az Aspose.OCR‑rel](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

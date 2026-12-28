@@ -53,10 +53,6 @@ title: Αναγνώριση εικόνας κειμένου σε Java με επ�
 url: /el/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acceleration-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου σε εικόνα σε Java με επιτάχυνση GPU – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναγνωρίσετε κείμενο σε εικόνα** αρκετά γρήγορα για επεξεργασία σε πραγματικό χρόνο; Ίσως να έχετε δοκιμάσει μια απλή βιβλιοθήκη OCR για CPU και να νιώσατε την καθυστέρηση, ειδικά σε σαρώσεις υψηλής ανάλυσης. Τα καλά νέα; Με το Aspose.OCR for Java μπορείτε να ενεργοποιήσετε την υποστήριξη GPU με μία μόνο γραμμή κώδικα και να δείτε την ταχύτητα να αυξάνεται δραματικά.
@@ -262,8 +258,3 @@ public class GpuOcrDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

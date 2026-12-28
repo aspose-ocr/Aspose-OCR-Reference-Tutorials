@@ -28,10 +28,6 @@ title: Hur man batchar OCR i Python – Komplett guide för att extrahera text f
 url: /sv/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man batch‑OCR:ar i Python – Komplett guide för att extrahera text från bilder
 
 Om du undrar **hur man batch‑OCR:ar i Python**, är du på rätt plats. Denna handledning visar ett snabbt sätt att **extrahera text från bilder** och **konvertera skannade sidor till text** med en enda OCR‑motorinstans. Inga fler kopierings‑och‑klistra‑operationer fil för fil – låt koden göra det tunga arbetet.
@@ -195,17 +191,10 @@ Dessa tips hjälper dig att skala **batch‑OCR‑bearbetning** från några få
 **Q: Kan jag använda detta direkt med PDF‑filer?**  
 A: Absolut. Konvertera varje PDF‑sida till en bild först (t.ex. med `pdf2image`) och skicka den resulterande listan till `recognize_batch`. Resten av pipeline förblir oförändrad.
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Comment corriger les erreurs OCR avec un post‑processeur personnalisé 
 url: /fr/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment corriger les erreurs OCR avec un post‑processeur personnalisé en Python
 
 Si vous devez **corriger les erreurs OCR**, l'approche la plus fiable consiste à ajouter un post‑processeur personnalisé qui corrige les erreurs courantes produites par le moteur OCR. Ce tutoriel vous guide à travers l'enregistrement d'un post‑processeur, le nettoyage du texte OCR brut, la gestion de la sortie OCR structurée, et enfin la libération des ressources du modèle. À la fin, vous disposerez d'un pipeline réutilisable qui transforme les résultats OCR bruyants en texte propre et consultable.
@@ -279,7 +275,6 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -287,8 +282,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un post‑processeur OCR personnalisé en Python avec Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Nettoyer le texte OCR avec un post‑processeur OCR personnalisé – Guide complet Python](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Comment améliorer la précision OCR avec le post‑processeur Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام Aspose OCR – دليل Java الكامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نتائج موثوقة؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون استخراج البيانات من ملفات PDF الممسوحة، الإيصالات، أو تقارير المختبر. الخبر السار هو أن Aspose OCR for Java يجعل العملية بأكملها سهلة للغاية، ويمكنك حتى **تحويل الصورة إلى نص** ببضع أسطر فقط.
@@ -206,8 +202,3 @@ import java.io.File;
 ![لقطة شاشة لنتيجة OCR في وحدة التحكم – التعرف على النص من الصورة](/images/ocr_console_result.png "مثال على التعرف على النص من الصورة")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

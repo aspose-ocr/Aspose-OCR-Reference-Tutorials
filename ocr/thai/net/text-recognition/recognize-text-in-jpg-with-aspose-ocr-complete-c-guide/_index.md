@@ -22,10 +22,6 @@ title: จดจำข้อความในไฟล์ JPG ด้วย Aspo
 url: /th/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความใน jpg – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **recognize text in jpg** ในไฟล์แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อลองดึงคำออกจากภาพถ่ายหรือเอกสารที่สแกน  
@@ -217,8 +213,3 @@ namespace ImageToEpubDemo
 ---
 
 ![ภาพหน้าจอผลลัพธ์การจดจำข้อความใน jpg](placeholder-image.png "ตัวอย่างการจดจำข้อความใน jpg")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

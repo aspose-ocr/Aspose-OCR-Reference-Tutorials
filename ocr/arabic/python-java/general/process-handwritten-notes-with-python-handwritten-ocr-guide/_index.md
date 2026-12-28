@@ -24,10 +24,6 @@ title: معالجة الملاحظات المكتوبة يدوياً باستخ�
 url: /ar/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الملاحظات المكتوبة بخط اليد باستخدام بايثون – دليل OCR للخط اليدوي
 
 إذا كنت بحاجة إلى **معالجة الملاحظات المكتوبة بخط اليد** في بايثون، فإن هذا الدليل يوضح لك بالضبط كيف تفعل ذلك. سواء كانت الملاحظات على إيصال ممسوح ضوئياً، أو صورة للسبورة في الصف، أو صورة سريعة لقائمة مهام، ستتعلم **كيفية استخراج النص** من تلك الصور دون عناء.
@@ -204,8 +200,3 @@ if __name__ == "__main__":
 من هنا، جرّب تقنيات معالجة الصور المختلفة، ارفع عتبة الثقة، أو وسّع الحل لمعالجة مئات الملاحظات دفعة واحدة. لا حدود للطموح، والكود الذي تعلمته هو منصة الانطلاق الخاصة بك.
 
 *برمجة سعيدة، ولتتحول ملاحظاتك المكتوبة بخط اليد أخيرًا إلى نص قابل للبحث!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

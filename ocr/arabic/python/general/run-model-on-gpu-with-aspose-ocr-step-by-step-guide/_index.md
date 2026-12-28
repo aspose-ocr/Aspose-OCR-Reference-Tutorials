@@ -25,10 +25,6 @@ title: تشغيل النموذج على وحدة معالجة الرسومات �
 url: /ar/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل النموذج على GPU باستخدام Aspose OCR – دليل كامل
 
 هل تساءلت يوماً كيف **run model on GPU** دون الحاجة إلى التعامل مع شفرة CUDA منخفضة المستوى؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تسريع نموذج لغة كبير لكنهم لا يزالون يرغبون في بساطة مكتبة عالية المستوى. الخبر السار؟ Aspose OCR يأتي بمحرك AI سهل الاستخدام يمكنه سحب نموذج مباشرة من Hugging Face، وتحويله إلى صيغة مضغوطة، ونقل أول عشر طبقات إلى وحدة معالجة الرسومات الخاصة بك—كل ذلك في بضع أسطر من Python.
@@ -159,8 +155,3 @@ print(result.text)
 ---
 
 *برمجة سعيدة! إذا ساعدك هذا الدليل في تشغيل نموذج على GPU، أخبرنا في التعليقات أو شارك تعديلاتك. كلما جربنا معًا، أسرع تتعلم المجتمع.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

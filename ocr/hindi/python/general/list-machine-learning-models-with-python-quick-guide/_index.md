@@ -23,10 +23,6 @@ title: Python के साथ मशीन लर्निंग मॉडल �
 url: /hi/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मशीन लर्निंग मॉडल सूचीबद्ध करें – एक पूर्ण पायथन ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **मशीन लर्निंग मॉडल** को कैसे **सूचीबद्ध** किया जाए जो आपके वर्कस्टेशन पर पहले से इंस्टॉल हैं? शायद आप किसी पाइपलाइन को डिबग कर रहे हैं, या आप सिर्फ यह पुष्टि करना चाहते हैं कि मॉडल का सही संस्करण मौजूद है या नहीं, इससे पहले कि आप ट्रेनिंग शुरू करें। अच्छी खबर यह है कि आपको फ़ोल्डरों में खोज‑बीन करने या कमांड‑लाइन ट्रिक्स से अनुमान लगाने की ज़रूरत नहीं है—पायथन आपको ठीक‑ठीक बता सकता है कि क्या उपलब्ध है, सीधे आपके स्क्रिप्ट से।
@@ -187,8 +183,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *हैप्पी कोडिंग! यदि इस गाइड ने आपको अपने मॉडल सूचीबद्ध करने में मदद की, तो कृपया टिप्पणी में अपने स्वयं के बदलाव साझा करें। जितना अधिक हम AI मॉडल इन्वेंट्री को संभालना जानते हैं, हमारे प्रोजेक्ट उतने ही सुगम चलेंगे।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

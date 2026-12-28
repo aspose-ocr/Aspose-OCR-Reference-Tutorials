@@ -25,10 +25,6 @@ title: Извлечение текста из изображения в C# –
 url: /ru/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в C# – Конвертация в JSON и XML
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения** в проекте .NET, но вы застряли на вопросе «как же действительно получить данные?». Вы не одиноки. Во многих реальных приложениях — например, обработка счетов, сканирование чеков или проверка бейджей — извлечение символов из картинки является первым, критически важным шагом.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Имейте в виду, что более широкий набор языков может
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

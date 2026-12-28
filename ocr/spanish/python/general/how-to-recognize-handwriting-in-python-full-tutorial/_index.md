@@ -22,10 +22,6 @@ title: Cómo reconocer la escritura a mano en Python – Tutorial completo
 url: /es/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reconocer escritura a mano en Python – Tutorial completo
 
 ¿Alguna vez necesitaste **cómo reconocer escritura a mano** en un proyecto Python pero no sabías por dónde empezar? No estás solo: los desarrolladores preguntan constantemente, “¿Puedo extraer texto de una nota escaneada?” La buena noticia es que las bibliotecas OCR modernas hacen esto pan comido. En esta guía recorreremos **cómo reconocer escritura a mano** usando Aspose OCR, y también aprenderás a **extraer texto manuscrito** de forma fiable.
@@ -271,8 +267,3 @@ Hemos cubierto **cómo reconocer escritura a mano** en Python de principio a fin
 A continuación, podrías explorar **handwritten text recognition python** para notas multilingües, o combinar OCR con procesamiento de lenguaje natural para resumir automáticamente actas de reuniones. El cielo es el límite—pruébalo y deja que tu código dé vida a los garabatos.
 
 ¡Feliz codificación, y no dudes en dejar tus preguntas en los comentarios!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

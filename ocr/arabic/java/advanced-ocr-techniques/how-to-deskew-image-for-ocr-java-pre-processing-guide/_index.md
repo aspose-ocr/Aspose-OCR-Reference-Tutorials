@@ -25,10 +25,6 @@ title: كيفية تصحيح انحراف الصورة للتعرف الضوئي
 url: /ar/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة للتعرف الضوئي على الحروف (OCR) – دليل ما قبل المعالجة بجافا
 
 هل تساءلت يومًا **كيف تصحح إمالة الصورة** التي تخرج من الماسح الضوئي بزاوية غريبة؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون استخراج النص من المستندات التي تحتوي على الكثير من الصور. الخبر السار؟ ببضع أسطر من جافا ومكتبة Aspose OCR يمكنك تسوية الصورة، إزالة الضوضاء، واستخراج نص نظيف دون عناء.
@@ -177,8 +173,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 جرّب هذه الأفكار، واختبر قوّات الفلاتر المختلفة، وستحصل قريبًا على خط أنابيب قوي لأي مشروع رقمنة مستندات.
 
 *برمجة سعيدة! إذا واجهت أي مشكلة، اترك تعليقًا أدناه—سأساعدك في ضبط معلمات تصحيح الإمالة وإزالة الضوضاء.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

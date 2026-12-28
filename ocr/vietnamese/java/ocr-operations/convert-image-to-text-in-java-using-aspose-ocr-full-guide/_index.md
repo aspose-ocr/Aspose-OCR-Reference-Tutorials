@@ -33,10 +33,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java Sử Dụng Aspo
 url: /vi/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java Sử Dụng Aspose OCR – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **convert image to text** mà không phải vật lộn với các thủ thuật xử lý ảnh mức thấp? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất văn bản từ các tệp scan hoặc tài liệu TIFF lớn, đặc biệt khi nguồn dữ liệu đến từ một stream thay vì một đường dẫn tệp đơn giản.  
@@ -232,8 +228,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java sử dụng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 Java 中使用 OCR 與 GPU 識別文字圖像
 url: /zh-hant/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR 和 GPU 識別文字圖像
 
 有沒有想過 **how to use OCR**，在不寫上千行程式碼的情況下，從圖片中提取文字？你並不孤單。在許多專案中——發票掃描、收據處理，或僅僅是將舊文件數位化——開發人員需要一種可靠的方法來 **recognize text image** 檔案，尤其是常包含乾淨高解析度圖形的 PNG。  
@@ -245,11 +241,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [使用 Aspose.OCR 偵測區域模式從 Java 影像提取文字](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR 透過語言 OCR 影像文字](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [在 Java 中前處理影像 OCR 以提升準確度並提取文字](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

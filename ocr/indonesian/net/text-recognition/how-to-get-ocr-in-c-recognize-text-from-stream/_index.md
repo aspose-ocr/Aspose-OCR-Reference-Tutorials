@@ -23,10 +23,6 @@ title: Cara Mendapatkan OCR di C# – Mengenali Teks dari Stream
 url: /id/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan OCR di C# – Mengenali Teks dari Stream
 
 Pernah bertanya-tanya **bagaimana cara mendapatkan OCR** yang berfungsi dalam aplikasi .NET tanpa harus menyimpan seluruh gambar ke disk terlebih dahulu? Anda tidak sendirian. Banyak pengembang perlu **mengenali teks dari stream**—misalnya saat memproses gambar yang datang melalui jaringan, umpan kamera, atau API penyimpanan cloud.  
@@ -273,8 +269,3 @@ Cobalah—ganti `sample.jpg` dengan umpan kamera langsung, gambar yang disimpan 
 - Gabungkan ini dengan Azure Functions atau AWS Lambda untuk pipeline ekstraksi teks tanpa server.
 
 Selamat coding, semoga stream Anda selalu jernih dan hasil OCR Anda sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Criar PDF pesquisável em C# – Imagem para PDF OCR
 url: /pt/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em C# – Imagem para PDF OCR
 
 Já precisou **criar PDF pesquisável** a partir de um documento escaneado, mas não sabia por onde começar? Você não está sozinho. Em muitos fluxos de trabalho de escritório, um PDF pesquisável é a diferença entre um arquivo sem saída e um arquivo pesquisável.  
@@ -240,8 +236,3 @@ Se você está pronto para avançar, experimente:
 
 * **Converter TIFF para PDF** para arquivos não pesquisáveis (basta pular a etapa de OCR).  
 * Experimente **imagem para pdf pesquisável**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

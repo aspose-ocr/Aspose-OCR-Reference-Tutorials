@@ -61,10 +61,6 @@ title: 在 C# 中启用 GPU OCR – 更快文本提取的完整指南
 url: /zh/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中启用 GPU OCR – 更快文本提取的完整指南
 
 是否曾想过在 C# 项目中 **enable GPU OCR** 而不必与底层 CUDA 代码搏斗？你并不孤单。在许多真实场景的应用中——比如发票扫描仪或大规模档案数字化——仅使用 CPU 的 OCR 根本跟不上速度。幸运的是，Aspose.OCR 为你提供了一种简洁、托管的方式来开启 GPU 加速，你只需几行代码就能 **recognize text from image C#**。
@@ -304,7 +300,6 @@ A: 可以启动多个 `OcrEngine` 实例，每个实例绑定不同的 `GpuDevic
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索项目中的替代实现方案，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -312,8 +307,3 @@ A: 可以启动多个 `OcrEngine` 实例，每个实例绑定不同的 `GpuDevic
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

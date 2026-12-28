@@ -31,10 +31,6 @@ title: GPU-lagen inschakelen in Aspose AI OCR – Complete programmeergids
 url: /nl/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑lagen inschakelen in Aspose AI OCR – Complete programmeergids
 
 Heb je je ooit afgevraagd hoe je **GPU‑lagen** kunt **inschakelen** bij het uitvoeren van Aspose AI‑verbeterde OCR? Kort gezegd kun je de eerste paar transformer‑lagen naar de grafische kaart verplaatsen, waardoor de inferentietijd vaak met de helft wordt verkort. Deze gids leidt je door het volledige proces — van het ophalen van het model **download model HuggingFace**, tot **configure LLM model**, en uiteindelijk **OCR‑nauwkeurigheid verbeteren** met een kleine spell‑check post‑processor.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

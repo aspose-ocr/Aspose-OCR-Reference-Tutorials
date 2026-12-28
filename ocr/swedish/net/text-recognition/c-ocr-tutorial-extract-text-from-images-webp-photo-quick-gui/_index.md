@@ -22,10 +22,6 @@ title: 'c# OCR-handledning: Extrahera text från bilder (WebP, foto) – Snabbgu
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR‑handledning – Extrahera text från bilder (WebP, foto)
 
 Har du någonsin behövt **extrahera text från bild**‑filer men varit osäker på var du ska börja i C#? Kanske har du en WebP‑skärmdump, en JPEG‑kvitto eller en skannad PDF‑sida och du bara vill ha orden inuti. I den här **c# OCR‑handledningen** går vi igenom ett komplett, färdigt‑att‑köra exempel som läser text från ett foto, hanterar WebP och andra moderna format, och konverterar bilden till ren text – allt på några få rader.
@@ -238,8 +234,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - **Convert image to text** med **Tesseract** för plattformsoberoende projekt.  
 - **Extract text from PDF** genom att rendera varje sida till en bild först.  
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

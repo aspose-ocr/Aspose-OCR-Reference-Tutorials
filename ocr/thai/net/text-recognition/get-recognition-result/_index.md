@@ -47,10 +47,6 @@ url: /th/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR สำหรับ .NET
 
 ## บทนำ
@@ -197,10 +193,3 @@ A5: ได้, คุณสามารถขอไลเซนส์ชั่�
 - [ดึงข้อความจากรูปภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/net/ocr-optimization/)
 - [ดึงข้อความจากรูปภาพ – การตั้งค่า OCR ด้วย Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

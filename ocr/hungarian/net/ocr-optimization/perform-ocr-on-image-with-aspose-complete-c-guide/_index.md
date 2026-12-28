@@ -61,10 +61,6 @@ title: OCR végrehajtása képen az Aspose segítségével – Teljes C# útmuta
 url: /hu/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen az Aspose segítségével – Teljes C# útmutató
 
 Valaha is szükséged volt **perform OCR on image** fájlok feldolgozására, de az eredmények elmosódottak, hiányzó karakterekkel vagy egyszerűen rosszak voltak? Nem vagy egyedül – a nyugták, számlák vagy kézzel írt jegyzetek beolvasása gyakran találgatós játékba torkollik. Ebben az útmutatóban gyakorlati módon bemutatjuk, hogyan **load image for OCR**, tisztítsuk meg, és végül **extract text from receipt**, miközben jelentősen **improve OCR accuracy**.
@@ -280,8 +276,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozó OCR szűrők .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

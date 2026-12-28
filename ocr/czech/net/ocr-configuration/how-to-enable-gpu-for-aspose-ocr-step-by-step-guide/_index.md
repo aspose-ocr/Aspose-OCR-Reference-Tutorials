@@ -60,10 +60,6 @@ title: Jak povolit GPU pro Aspose OCR – kompletní tutoriál
 url: /cs/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro Aspose OCR – kompletní tutoriál
 
 Už jste se někdy zamysleli **jak povolit GPU** při používání Aspose OCR? Nejste jediní — vývojáři pracující s obrovským objemem dokumentů často narazí na výkonnostní limity, protože OCR engine běží na CPU. Dobrá zpráva? Zapnutí akcelerace GPU je poměrně jednoduché a může ušetřit sekundy u každé stránky. V tomto průvodci vás provedeme **jak povolit GPU**, spustíme **dávkové zpracování OCR**, extrahujeme rozpoznaný text a dokonce vybereme správné GPU zařízení. Na konci budete vědět **jak používat Aspose** pro bleskově rychlý extrahování textu OCR.
@@ -318,8 +314,3 @@ A: Engine streamuje data obrázku, takže můžete zpracovat obrázky až do 10�
 - [Jak použít OCR v C pro extrahování textu z obrázků s GPU akcelerací](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Extrahovat text z obrázku s Aspose OCR GPU C průvodcem](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Odstranit pozadí OCR s Aspose OCR kompletním GPU průvodcem](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose OCR ile C#’ta OCR Nasıl Çalıştırılır – Tam Kılavuz
 url: /tr/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile C#’ta OCR Nasıl Çalıştırılır – Tam Kılavuz
 
 C# kullanarak bir fiş görüntüsü üzerinde **how to run OCR** merak ediyorsanız, doğru yerdesiniz. Bu öğreticide **extract text from image** ve ardından Aspose OCR ile **convert image to JSON** ya da **convert image to XML** işlemlerini tek bir, bağımsız programda adım adım göstereceğiz.
@@ -253,8 +249,3 @@ Artık **how to extract text** yapabildiğinize ve yapılandırılmış veri eld
 - Aspose OCR’u bir makine‑öğrenme modeliyle birleştirerek harcama türlerini otomatik sınıflandırın.
 
 Denemekten çekinmeyin—`receipt.png` yerine faturalar, kartvizitler veya el yazısı notlar kullanın. Aynı desen tüm bu durumlarda çalışır
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Cách tải ngôn ngữ OCR và trích xuất văn bản từ hình ảnh
 url: /vi/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải ngôn ngữ OCR và trích xuất văn bản từ hình ảnh
 
 Nếu bạn cần **download OCR language** tài nguyên và trích xuất văn bản từ một hình ảnh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.OCR. Cho dù nguồn là một PNG chứa ký tự Cyrillic hay bất kỳ định dạng nào khác được hỗ trợ, bạn sẽ có một giải pháp hoàn chỉnh, có thể chạy được.
@@ -273,8 +269,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

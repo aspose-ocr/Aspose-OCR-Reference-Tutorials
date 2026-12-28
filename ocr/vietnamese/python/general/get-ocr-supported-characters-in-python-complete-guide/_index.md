@@ -60,10 +60,6 @@ title: Lấy các ký tự được hỗ trợ OCR trong Python – Hướng d�
 url: /vi/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Các Ký Tự Hỗ Trợ OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi cách **get OCR supported characters** cho một ngôn ngữ cụ thể khi đang chơi với một engine OCR chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một máy quét biên lai hay một bộ phân tích tài liệu đa ngôn ngữ, việc biết chính xác các glyph mà engine của bạn có thể nhận dạng là một cứu cánh. Trong tutorial này, chúng ta sẽ đi qua toàn bộ quy trình — cài đặt thư viện, cấu hình ngôn ngữ, và cuối cùng liệt kê các ký tự — để bạn có thể debug và tinh chỉnh pipeline OCR chỉ trong vài phút.
@@ -280,14 +276,8 @@ Chúc lập trình vui vẻ, và hy vọng bộ ký tự của bạn luôn đầ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoạt động đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में इमेज को टेक्स्ट में बदलें: BufferedImage पर Aspose.OCR के साथ OCR
 
 ## परिचय
@@ -211,18 +207,11 @@ A: `AsposeOCR` इंस्टेंस बनाने से पहले `Lic
 **परीक्षित संस्करण:** Aspose.OCR for Java 24.11 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/java/ocr-basics/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

@@ -24,10 +24,6 @@ title: Képszöveg felismerése Java OCR-rel – GPU‑gyorsított példa
 url: /hu/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # képek szövegének felismerése Java OCR-rel – GPU‑gyorsított példa
 
 Volt már szükséged arra, hogy **képek szövegét** felismerd egy hatalmas PNG‑ből, de a CPU‑os változat lassú volt? Nem vagy egyedül. Sok valós környezetben – gondolj a számlák beolvasására vagy a történelmi dokumentumok archiválására – a képméret könnyen óriási lehet, és az alapértelmezett OCR‑motor egyszerűen nem tud lépést tartani.  
@@ -220,8 +216,3 @@ Most már van egy tömör, vég‑a‑végig **java ocr példa**, amely **képek
 Készen állsz a következő lépésre? Próbáld meg egy mappa beolvasott nyugtáit betáplálni ugyanabba a csővezetékbe, vagy kísérletezz az Aspose `TextRegion` API‑jával, hogy megőrizd az eredeti layoutot. Ha bármilyen problémába ütközöl, az Aspose fórumok és a Javadoc kiváló források – csak tartsd szem előtt az itt bemutatott alapokat.
 
 Boldog kódolást, és legyen az OCR‑d villámgyors!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

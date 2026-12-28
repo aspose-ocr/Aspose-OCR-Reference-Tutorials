@@ -33,10 +33,6 @@ title: كيفية التعرف الضوئي على الخط اليدوي في ب
 url: /ar/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص المكتوب بخط اليد في بايثون – التعرف على النص المكتوب بخط اليد
 
 هل تساءلت يومًا **how to OCR handwriting** مباشرةً من صورة دفتر ملاحظاتك؟ لست وحدك. في العديد من المشاريع—سواء كنت تقوم برقمنة محاضر الاجتماعات أو بناء تطبيق لتدوين الملاحظات—**recognize handwritten text** هو العنصر المفقود الذي يحول صورة فوضوية إلى بيانات قابلة للبحث.
@@ -228,8 +224,3 @@ if __name__ == "__main__":
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

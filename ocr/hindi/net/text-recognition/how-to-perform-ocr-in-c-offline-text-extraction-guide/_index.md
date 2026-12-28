@@ -25,10 +25,6 @@ title: C# में OCR कैसे करें – ऑफ़लाइन ट�
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – ऑफ़लाइन टेक्स्ट एक्सट्रैक्शन गाइड
 
 क्या आपने कभी **OCR कैसे किया जाए** को C# एप्लिकेशन में बिना क्लाउड पर कोई डेटा भेजे करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को *इमेज से टेक्स्ट निकालें* फ़ाइलों से टेक्स्ट निकालने का भरोसेमंद तरीका चाहिए, जबकि सब कुछ ऑन‑प्रिमाइसेस रखा जाए—विशेषकर संवेदनशील दस्तावेज़ों के साथ काम करते समय।
@@ -178,8 +174,3 @@ class OfflineDemo
 याद रखें, सफल OCR की कुंजी है अच्छे रिसोर्सेज, उचित प्री‑प्रोसेसिंग, और मल्टी‑पेज डॉक्यूमेंट जैसे किनारे के मामलों को संभालना। अन्य भाषाओं के साथ प्रयोग करने, इंजन सेटिंग्स को ट्यून करने, या कोड को बड़े वर्कफ़्लो में इंटीग्रेट करने में संकोच न करें।
 
 कोडिंग का आनंद लें, और आपका टेक्स्ट हमेशा पढ़ने योग्य रहे! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

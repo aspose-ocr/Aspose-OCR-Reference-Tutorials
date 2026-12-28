@@ -24,10 +24,6 @@ title: Jak wyprostować obraz – przewodnik przetwarzania wstępnego Aspose OCR
 url: /pl/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak prostować obraz – Kompletny przewodnik Aspose OCR
 
 Zastanawiałeś się kiedyś **jak prostować obraz** przed przekazaniem go do silnika OCR? Nie jesteś jedyny. Krzywy skan lub zdjęcie zrobione pod kątem może zaburzyć rozpoznawanie tekstu, pozostawiając Cię z nieczytelnym wynikiem.  
@@ -212,8 +208,3 @@ Gotowy na kolejne wyzwanie? Spróbuj podać wielostronicowy PDF do tego samego p
 Masz pytania lub nietypowy przypadek? Dodaj komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
 ![przykład prostowania obrazu](deskew-example.png "przykład prostowania obrazu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

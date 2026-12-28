@@ -22,10 +22,6 @@ title: 이미지에서 OCR 실행 방법 – 단계별 가이드
 url: /ko/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 실행 방법 – 정확한 텍스트 추출을 위한 전체 튜토리얼
 
 스크린샷에 오타가 많이 섞여 있을 때 **OCR을 어떻게 실행하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 프로젝트에서 개발자는 스캔한 문서, 영수증, 혹은 밈에서 깨끗하고 검색 가능한 텍스트를 추출해야 하는데, 원시 출력은 종종 지저분합니다. 좋은 소식은 몇 줄의 Python 코드만으로 이미지를 로드하고 OCR 엔진을 실행한 뒤, AI‑강화 후처리기로 결과를 향상시킬 수 있다는 것입니다.
@@ -200,8 +196,3 @@ python ocr_demo.py
 행복한 코딩 되세요! 🚀
 
 ![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

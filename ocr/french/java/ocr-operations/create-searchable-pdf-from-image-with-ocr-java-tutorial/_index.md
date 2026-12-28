@@ -25,10 +25,6 @@ title: Créer un PDF consultable à partir d'une image avec OCR – Tutoriel Jav
 url: /fr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'une image avec OCR – Tutoriel Java
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une image numérisée mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils essaient de transformer un JPEG en un PDF réellement interrogeable.  
@@ -193,8 +189,3 @@ Vous pouvez maintenant **convertir une image en PDF**, **reconnaître du texte �
 Des questions sur les cas limites, la licence ou l’optimisation des performances ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
 ![Diagramme illustrant le pipeline OCR – créer un PDF consultable](/images/ocr-pipeline.png "Diagramme de création d’un PDF consultable")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

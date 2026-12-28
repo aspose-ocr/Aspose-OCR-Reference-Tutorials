@@ -73,10 +73,6 @@ title: Przetwarzanie obrazu pod OCR w C# – Kompletny przewodnik programistyczn
 url: /pl/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie obrazu pod OCR w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **przetworzyć obraz pod OCR**, gdy źródłowe zdjęcie ma niski kontrast lub jest zaszumione? Nie jesteś jedyny. W wielu rzeczywistych projektach — myśl o zeskanowanych fakturach, rozmazanych paragonach czy starych dokumentach — surowy obraz po prostu nie jest wystarczająco dobry do niezawodnego wyodrębniania tekstu.
@@ -342,8 +338,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać AspOCR: filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

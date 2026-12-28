@@ -19,10 +19,6 @@ title: Como Executar OCR com Aspose – Guia Completo para Adicionar um Pós-Pro
 url: /pt/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Executar OCR com Aspose – Guia Completo para Adicionar um Pós‑processador
 
 Já se perguntou **como executar OCR** em uma foto sem precisar lidar com dezenas de bibliotecas? Você não está sozinho. Neste tutorial vamos percorrer uma solução em Python que não só executa OCR, mas também mostra **como adicionar um pós‑processador** para melhorar a precisão usando o modelo de IA da Aspose.  
@@ -248,8 +244,3 @@ A partir daqui você pode explorar:
 Teste, ajuste os parâmetros e deixe a IA fazer o trabalho pesado nos seus projetos de OCR. Boa codificação!  
 
 ![Diagrama ilustrando o motor OCR recebendo uma imagem, passando os resultados brutos ao pós‑processador de IA e, finalmente, produzindo texto corrigido – como executar OCR com Aspose e pós‑processar](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

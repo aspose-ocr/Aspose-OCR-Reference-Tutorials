@@ -75,10 +75,6 @@ title: วิธีดาวน์โหลดภาษา OCR และสก�
 url: /th/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดาวน์โหลดภาษา OCR และดึงข้อความจากภาพ
 
 หากคุณต้องการ **download OCR language** resources และดึงข้อความจากภาพ คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียดด้วย Aspose.OCR ไม่ว่าต้นฉบับจะเป็น PNG ที่มีอักขระ Cyrillic หรือรูปแบบอื่นที่รองรับ คุณจะได้โซลูชันที่สมบูรณ์และสามารถรันได้
@@ -273,8 +269,3 @@ A: แต่ละอินสแตนซ์ของ `OcrEngine` ไม่ป�
 - [วิธีทำ OCR ใน C# – จำแนกข้อความ Cyrillic ด้วย Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [วิธีดาวน์โหลดทรัพยากร OCR และจำแนกข้อความจากภาพใน C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [วิธีดาวน์โหลดโมเดล Aspose.OCR และดึงข้อความจาก PNG ใน C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

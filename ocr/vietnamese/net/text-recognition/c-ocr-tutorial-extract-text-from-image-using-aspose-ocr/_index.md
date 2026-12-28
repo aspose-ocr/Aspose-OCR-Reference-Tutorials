@@ -23,10 +23,6 @@ title: Hướng dẫn OCR C# – Trích xuất văn bản từ hình ảnh bằn
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn c# OCR – Trích xuất văn bản từ hình ảnh với Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản từ hình ảnh** mà không làm rối mình không? Trong nhiều ứng dụng thực tế, bạn cần đọc một hoá đơn đã quét, lấy số sê-ri từ một bức ảnh, hoặc đơn giản là chuyển một JPG thành văn bản có thể tìm kiếm. **Hướng dẫn c# ocr** này sẽ chỉ cho bạn cách thực hiện, sử dụng thư viện Aspose OCR, và thậm chí còn đề cập đến những khác biệt tinh tế giữa *recognize text from jpg* và *convert image to text*.
@@ -256,8 +252,3 @@ A: Aspose cung cấp chế độ đánh giá đầy đủ với watermark. Đố
 ## Kết luận
 
 Bạn vừa hoàn thành một **hướng dẫn c# OCR** hướng dẫn cách cài đặt Aspose OCR, khởi tạo engine, và **trích xuất văn bản từ ảnh** – bao gồm cả JPEG – để bạn có thể *chuyển đổi*.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

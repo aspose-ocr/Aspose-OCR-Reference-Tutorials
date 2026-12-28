@@ -24,10 +24,6 @@ title: Hogyan ismerjünk fel képeket – Képfelismerő folyamat automatizálá
 url: /hu/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel képeket – Automatizálj egy képfelismerő csővezetéket
 
 Gondolkodtál már azon, **hogyan lehet képeket felismerni** anélkül, hogy ezer sor kódot írnál? Nem vagy egyedül – sok fejlesztő ugyanabba a falba ütközik, amikor először kell feldolgozni tucat vagy akár száz képet. A jó hír? Néhány egyszerű lépéssel felállíthatsz egy teljes körű képfelismerő csővezetéket, amely önmagától csoportosít, futtat és takarít fel.
@@ -240,8 +236,3 @@ Szeretnél továbbmenni? Próbáld ki a következő lépéseket:
 - Kapcsold a CSV‑írót egy felhő‑tároló buckethez, hogy **képfelismerést automatizálj** elosztott munkások között.  
 
 Nyugodtan kísérletezz, törj el dolgokat, majd javítsd őket – így válik valaki igazi mesterré a képfelismerő csővezetékekben. Ha bármilyen akadályba ütközöl vagy ötleted van a fejlesztésre, írj egy megjegyzést alul. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

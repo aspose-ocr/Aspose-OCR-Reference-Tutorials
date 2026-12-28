@@ -22,10 +22,6 @@ title: Aspose OCR AI에서 모델을 나열하는 방법 – Python 가이드
 url: /ko/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI – Python 가이드에서 모델 목록 확인하기
 
 이미 **설치된 모델을 어떻게 목록화**할 수 있는지 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 프로젝트에서 모델 폴더를 확인하고, 어떤 모델이 존재하는지 검증하거나, 누락된 모델 문제를 디버깅해야 할 때가 있습니다—모두 Python REPL을 떠나지 않고 말이죠.
@@ -244,8 +240,3 @@ A: `list_remote()`를 사용해 Aspose가 제공하는 언어별 모델이 있�
 ![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
 
 *Image alt text:* **모델 목록 스크린샷** (primary keyword 요구 사항을 충족합니다).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

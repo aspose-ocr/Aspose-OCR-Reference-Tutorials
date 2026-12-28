@@ -19,10 +19,6 @@ title: 画像からテキストを認識する – C# 開発者向けオフラ�
 url: /ja/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識 – 完全オフライン OCR チュートリアル
 
 インターネット接続に依存できないアプリで **画像からテキストを認識** する必要があったことはありませんか？たとえば、頑丈なタブレット上で動作するフィールドサービスツールや、データをデバイスから決して外部に出せないセキュアな環境を構築している場合です。そんな状況では、オフライン OCR エンジンが解決策となります。
@@ -187,8 +183,3 @@ Data: 01.01.2023
 次のチャレンジに挑みますか？ポーランド語を英語に差し替えてみる、`System.Drawing` でシンプルな前処理ステップを追加する、あるいは出力を検索可能な PDF に統合するなど、可能性は無限です。必要なコアブロックはすでに手に入っています。
 
 コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

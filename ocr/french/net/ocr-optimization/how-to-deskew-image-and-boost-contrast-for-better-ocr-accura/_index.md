@@ -25,10 +25,6 @@ title: Comment redresser l'image et augmenter le contraste pour améliorer la pr
 url: /fr/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image et augmenter le contraste pour une meilleure précision OCR
 
 Vous vous êtes déjà demandé **how to deskew image** les fichiers provenant d'un scanner ou d'un smartphone ?  
@@ -256,8 +252,3 @@ Bon codage, et que vos résultats OCR soient toujours d’une clarté cristallin
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Mengenali teks dari PNG – Tutorial Aspose OCR C# JSON‑L
 url: /id/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali teks dari png – Panduan Lengkap Aspose OCR C# 
 
 Pernahkah Anda perlu **recognize text from png** file tetapi tidak yakin perpustakaan mana yang akan memberi Anda hasil bersih, baris‑per‑baris? Anda tidak sendirian. Dalam banyak aplikasi usaha kecil, kwitansi berada sebagai gambar PNG, dan mengekstrak jumlah, tanggal, atau nama pedagang adalah masalah harian.  
@@ -245,8 +241,3 @@ Kami baru saja menunjukkan cara **recognize text from png** file menggunakan Asp
 Cobalah dengan beberapa contoh kwitansi, sesuaikan ambang kepercayaan, dan Anda akan melihat seberapa cepat tumpukan gambar berisik berubah menjadi data terstruktur siap untuk analitik. Setelah Anda nyaman, jelajahi batch processing atau tambahkan model ML kecil untuk mengklasifikasikan kategori pengeluaran secara otomatis.
 
 Ada pertanyaan, atau menemukan trik cerdas? Tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

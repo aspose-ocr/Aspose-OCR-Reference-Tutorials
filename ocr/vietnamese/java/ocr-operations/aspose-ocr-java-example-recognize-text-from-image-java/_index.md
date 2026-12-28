@@ -30,10 +30,6 @@ title: 'Ví dụ Aspose OCR Java: nhận dạng văn bản từ hình ảnh Java
 url: /vi/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example: recognize text from image java
 
 Bạn đã bao giờ tự hỏi làm sao để lấy được văn bản sạch, đã được sửa lỗi chính tả từ một bức ảnh nhiễu bằng Java chưa? **aspose ocr java example** chính là giải pháp nhanh chóng mà bạn đang tìm kiếm. Trong hướng dẫn này, chúng ta sẽ đi qua một đoạn mã hoàn chỉnh không chỉ đọc ảnh mà còn áp dụng sửa lỗi chính tả cho nội dung tiếng Anh.
@@ -180,7 +176,6 @@ Tất cả các chủ đề này mở rộng tự nhiên từ **aspose ocr java 
 
 Hãy tự do thay đổi đường dẫn ảnh, thử nghiệm các ngôn ngữ khác, hoặc nhúng đoạn mã này vào pipeline xử lý tài liệu lớn hơn. Nếu gặp khó khăn, để lại bình luận bên dưới—chúc bạn lập trình vui!  
 
-
 ## What Should You Learn Next?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -188,8 +183,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

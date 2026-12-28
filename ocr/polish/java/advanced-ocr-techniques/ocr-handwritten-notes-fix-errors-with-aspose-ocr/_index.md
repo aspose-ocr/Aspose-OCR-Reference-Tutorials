@@ -50,10 +50,6 @@ title: Konwertuj notatki na tekst – napraw błędy za pomocą Aspose OCR
 url: /pl/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj notatki na tekst – napraw błędy za pomocą Aspose OCR
 
 Jeśli potrzebujesz **konwertować notatki na tekst** i masz dość ręcznego poprawiania błędów OCR, jesteś we właściwym miejscu. Potoki od ręcznego pisma do tekstu często błędnie interpretują litery, pomijają znaki lub zamieniają podobne symbole, pozostawiając szumy, które wymagają żmudnego czyszczenia. Wbudowany silnik sprawdzania pisowni Aspose OCR automatycznie **wyciąga czysty tekst** i może być rozszerzony o **słownik niestandardowy** dla słownictwa specyficznego dla domeny. W tym **samouczku Java OCR** przeprowadzimy kompletny, gotowy do uruchomienia przykład, który wczytuje zeskanowany obraz twoich notatek, uruchamia OCR i zwraca dopracowany, przeszukiwalny tekst.
@@ -269,10 +265,3 @@ Masz teraz kompletną, kompleksową rozwiązanie do **konwertowania notatek na t
 - [Jak wykonać OCR obrazu w Javie dla ręcznych notatek z sprawdzaniem pisowni](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Wykrywanie języka obrazu w Javie z Aspose OCR](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Wyodrębnianie tekstu z obrazu w Javie – kompletny przewodnik OCR ze sprawdzaniem pisowni](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

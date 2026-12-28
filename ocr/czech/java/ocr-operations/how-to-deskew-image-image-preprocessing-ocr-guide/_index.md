@@ -28,10 +28,6 @@ title: Jak narovnat obrázek – Průvodce předzpracováním obrazu pro OCR
 url: /cs/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit zkosení obrázku – Průvodce předzpracováním obrazu pro OCR
 
 Už jste se někdy zamýšleli **jak opravit zkosení obrázku**, aby váš OCR engine skutečně četl text? Nejste v tom sami. Nakloněný sken může dokonalý dokument proměnit v nečitelný chaos a většina vývojářů se s tím setká alespoň jednou.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

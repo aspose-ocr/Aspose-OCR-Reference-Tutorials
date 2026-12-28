@@ -51,10 +51,6 @@ title: Извлечение текста из формы с помощью Aspos
 url: /ru/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из формы с помощью Aspose OCR Java – Полное руководство
 
 Когда‑нибудь вам нужно было **extract text from form**, но вы не знали, как нацелиться только на нужные поля? Вы не одиноки — большинство разработчиков сталкиваются с тем же, когда отсканированная форма имеет шумный фон или лишние поля. Хорошая новость? С Aspose OCR for Java вы можете сосредоточиться на конкретном прямоугольнике, автоматически корректировать вращение и получить чистый текст за несколько строк.
@@ -232,8 +228,3 @@ John Doe
 - [Извлечение текста из изображений – Основы OCR с Aspose.OCR для Java](/ocr/english/java/ocr-basics/)
 - [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: ROI बहुभुज बनाएं – चयनित क्षे�
 url: /hi/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ROI Polygon बनाएं – चयनित क्षेत्र पर OCR के लिए पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **create ROI polygon** की आवश्यकता पड़ी है ताकि आप केवल छवि के उस भाग पर OCR चला सकें जो महत्वपूर्ण है? शायद आप रसीदें स्कैन कर रहे हैं और केवल कुल राशि महत्वपूर्ण है, या आपके पास एक फ़ॉर्म है जहाँ केवल हस्ताक्षर फ़ील्ड को पढ़ना आवश्यक है। ऐसे मामलों में, **ocr on selected area** समय बचाता है और सटीकता बढ़ाता है।  
@@ -213,8 +209,3 @@ print(result)
 इसे अपनी इमेजों के साथ आज़माएँ—निर्देशांक बदलें, अधिक पॉलीगॉन जोड़ें, या आउटपुट को डेटाबेस से जोड़ें। एक बार जब आप region‑based OCR में निपुण हो जाते हैं, तो संभावनाएँ असीमित हैं।  
 
 कोई प्रश्न हैं या कोई शानदार उपयोग केस साझा करना चाहते हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

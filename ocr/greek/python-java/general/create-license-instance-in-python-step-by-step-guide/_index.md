@@ -46,10 +46,6 @@ title: Δημιουργία αντικειμένου άδειας σε Python �
 url: /el/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αντικειμένου άδειας σε Python – Οδηγός πλήρους ρύθμισης
 
 Χρειάζεστε **create license instance** για το Aspose OCR σε Python; Βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα σας δείξουμε επίσης πώς να **configure license path** ώστε το SDK να γνωρίζει πού βρίσκεται το αρχείο `.lic` σας.
@@ -236,8 +232,3 @@ Hello, Aspose OCR!
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

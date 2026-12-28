@@ -22,10 +22,6 @@ title: วิธีทำ OCR ด้วย Python – ตัวอย่าง O
 url: /th/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ด้วย Python – ตัวอย่าง OCR พื้นฐานสำหรับการสกัดข้อความ
 
 เคยสงสัย **how to ocr python** เมื่อคุณมีไฟล์ TIFF สแกนอยู่บนโต๊ะของคุณไหม? คุณไม่ได้เป็นคนเดียวที่มองไฟล์รูปภาพหลายไฟล์แล้วถามว่า “จะดึงคำออกจากไฟล์นี้ได้อย่างไร?” ข่าวดีคือการเปลี่ยนรูปภาพให้เป็นข้อความธรรมดานั้นทำได้ง่ายมากเมื่อมีไลบรารีที่เหมาะสมและขั้นตอนที่ชัดเจนไม่กี่ขั้นตอน
@@ -186,8 +182,3 @@ Your scanned document’s text appears here, line by line.
 มีคำถามเกี่ยวกับกรณีขอบ, แพ็คภาษาต่าง ๆ, หรือการปรับประสิทธิภาพ? แสดงความคิดเห็นด้านล่าง, แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

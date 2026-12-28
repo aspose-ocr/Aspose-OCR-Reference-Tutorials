@@ -64,10 +64,6 @@ title: Tạo PDF có thể tìm kiếm từ tệp quét – Hướng dẫn C# đ
 url: /vi/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ các tệp đã quét – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một đống tài liệu đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc. Trong nhiều quy trình văn phòng, việc chuyển đổi PDF đã quét thành PDF có thể tìm kiếm là liên kết còn thiếu giúp biến các hình ảnh tĩnh thành văn bản có thể chỉnh sửa, lập chỉ mục.  
@@ -261,7 +257,6 @@ Bạn cứ để lại bình luận nếu gặp khó khăn hoặc muốn chia s�
 
 ![Lưu đồ tạo PDF có thể tìm kiếm](https://example.com/images/searchable-pdf-flow.png "Lưu đồ tạo PDF có thể tìm kiếm")
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -269,8 +264,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

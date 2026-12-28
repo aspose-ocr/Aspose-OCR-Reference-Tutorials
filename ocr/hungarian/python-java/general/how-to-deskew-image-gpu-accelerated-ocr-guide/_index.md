@@ -23,10 +23,6 @@ title: Képek kiegyenesítése – GPU-gyorsított OCR útmutató
 url: /hu/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését – GPU‑gyorsított OCR útmutató
 
 Valaha is elgondolkodtál **how to deskew image**-en, amikor a nyugtáid furcsa szögben érkeznek? Nem vagy egyedül; egy ferde fénykép tökéletesen olvasható nyugtát is összegabalyodott káossá változtathat. A jó hír, hogy néhány Python sorral automatikusan korrigálhatod a dőlést, növelheted a kontrasztot, és tiszta egyszerű szöveget nyerhetsz ki – manuális Photoshop nélkül.  
@@ -201,8 +197,3 @@ Mindezek a kiterjesztések ugyanazon az alapon nyugszanak, amelyet itt bemutattu
 Próbáld ki néhány saját nyugtáddal, állítsd be a kontrasztot, és hagyd, hogy az OCR végezze a nehéz munkát. Ha valami furcsaságot észlelsz, nézd meg a fenti szélhelyzet‑táblázatot – a legtöbb probléma csak egy apró beállítással orvosolható.
 
 Boldog kódolást, és legyenek a képeid mindig egyenesek és fényesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

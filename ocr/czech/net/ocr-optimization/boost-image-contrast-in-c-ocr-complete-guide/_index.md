@@ -24,10 +24,6 @@ title: Zvýšení kontrastu obrázku v C# OCR – Kompletní průvodce
 url: /cs/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvýšení kontrastu obrazu v C# OCR – Kompletní průvodce
 
 Už jste někdy zkusili **boost image contrast** na roztřeseném skenu a získali jen nesrozumitelný text? Nejste v tom sami. V mnoha reálných projektech je obrázek natočený, šumivý a prostě mdlý, což OCR ztěžuje. Dobrá zpráva? Několik dobře umístěných filtrů může ten nepořádek proměnit v čistý, čitelný text. V tomto tutoriálu vás provedeme přesně tím, jak **boost image contrast**, **remove image noise** a **improve OCR accuracy** pomocí Aspose OCR v C#. Na konci budete vědět, jak **load image OCR**, spustit pipeline a konečně odpovědět na věčnou otázku „**how to OCR C#**?“ bez potíží.
@@ -248,8 +244,3 @@ Začali jsme s rozmazaným, natočeným JPEG a pomocí stručné filtrační pip
 Další kroky? Zkuste nahradit `ContrastBoostFilter` za `GammaCorrectionFilter`, pokud potřebujete jemnější kontrolu, nebo experimentujte s **language-specific dictionaries**, abyste zvýšili přesnost ještě více. Můžete také vyzkoušet uložit vyčištěný obrázek na disk (`inputImage.Save("cleaned.png")`) před rozpoznáním – skvělé pro ladění.
 
 Neváhejte přizpůsobit pipeline svým vlastním datům a šťastné kódování! Pokud narazíte na nějaké problémy, zanechte komentář níže – pojďme je společně vyřešit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

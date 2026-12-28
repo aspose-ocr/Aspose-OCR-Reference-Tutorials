@@ -72,10 +72,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि को Deskew कैसे करें और OCR सटीकता बढ़ाएँ – पूर्ण Aspose OCR गाइड
 
 छवि को deskew करना अक्सर पहली बाधा होती है जब आपको विश्वसनीय OCR परिणाम चाहिए। इस गाइड में हम आपको Aspose.OCR लाइब्रेरी का उपयोग करके OCR के लिए छवि को प्रीप्रोसेस करने की प्रक्रिया दिखाएंगे, जिसमें OCR के लिए छवि लोड करने से लेकर छवि से टेक्स्ट पहचानने और अंत में एक स्मार्ट फ़िल्टर पाइपलाइन के साथ OCR सटीकता सुधारने तक सब कुछ शामिल है।
@@ -299,8 +295,3 @@ A: बिल्कुल। पाइपलाइन निर्माण क�
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

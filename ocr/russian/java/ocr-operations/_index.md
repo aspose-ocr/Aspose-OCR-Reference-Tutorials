@@ -10,12 +10,6 @@ url: /ru/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание текста PDF с помощью Aspose.OCR для Java
 
 ## Введение
@@ -256,10 +250,3 @@ A: Обрабатывайте TIFF‑изображения частями ил�
 
 ### [Как распознать текст PNG‑изображений с Java OCR](./how-to-recognize-text-png-images-with-java-ocr/)
 Пошаговое руководство по распознаванию текста на PNG‑изображениях с использованием Aspose.OCR в Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

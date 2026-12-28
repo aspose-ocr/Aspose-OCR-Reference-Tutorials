@@ -51,10 +51,6 @@ title: Как выполнить OCR на изображении и распоз
 url: /ru/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR на изображении и распознать рукописный текст
 
 Когда‑нибудь вам нужно было **распознать рукописный текст** с фотографии, но получался бессмыслица? Вы не одиноки. Во многих проектах — приложениях для сканирования чеков, заметок или архивных инструментах — распознавание рукописного текста может ощущаться как погоня за движущейся целью.  
@@ -295,11 +291,6 @@ java -cp .:ocr-lib.jar HandwrittenOcrDemo
 **Тестировано с:** Example OCR Library 3.2.1 (Java)  
 **Автор:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -318,11 +309,3 @@ for (String path : imagePaths) {
 - [Пример Aspose Ocr Java Распознавание текста с изображения Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Предобработка изображения OCR в Java для повышения точности извлечения текста](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Как включить GPU для OCR в Java для распознавания текста с изображения](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: estrarre testo russo e impostare il percorso delle risorse in C# – Guid
 url: /it/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # estrarre testo russo & impostare il percorso delle risorse in C# – Guida Aspose OCR
 
 Hai mai dovuto **estrarre testo russo** da un passaporto scansionato ma non sapevi da dove cominciare? In questo tutorial ti guideremo passo passo—come estrarre testo russo usando Aspose OCR, come impostare il percorso delle risorse e come caricare correttamente l’immagine così da leggere i dati del passaporto russo in un attimo.
@@ -243,8 +239,3 @@ Ognuna di queste idee si basa sugli stessi passaggi fondamentali trattati: impos
 In questa guida ti abbiamo mostrato come **estrarre testo russo** da un’immagine di passaporto usando Aspose OCR, passo dopo passo—da **impostare percorso risorse** a **caricare immagine ocr** fino a **leggere passaporto russo**. Il codice completo, pronto da copiare‑incollare, ti permette di partire in pochi minuti, e i consigli di troubleshooting ti evitano i tipici vicoli ciechi.
 
 Sentiti libero di modificare l’esempio, sperimentare con diverse qualità d’immagine, o integrare l’output in una pipeline più ampia di verifica dell’identità. Se incontri difficoltà, ricontrolla la checklist o lascia un commento qui sotto—buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

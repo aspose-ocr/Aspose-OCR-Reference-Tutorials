@@ -24,10 +24,6 @@ title: Cara Meningkatkan Kontras dalam OCR – Panduan Lengkap Pra‑pemrosesan 
 url: /id/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan Kontras pada OCR – Panduan Pra‑pemrosesan Java Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara meningkatkan kontras** sehingga mesin OCR Anda benar‑benar membaca teks alih‑alih menghasilkan karakter acak? Anda tidak sendirian. Kebanyakan pengembang menemui kebuntuan ketika gambar sumbernya redup, miring, atau penuh bintik, dan hasilnya adalah kegagalan “recognize text from image” yang membuat frustrasi.  
@@ -212,8 +208,3 @@ Jika Anda penasaran dengan trik peningkatan gambar lainnya—seperti adaptive th
 ### Selamat Coding!
 
 Sekarang Anda tahu **bagaimana cara meningkatkan kontras** dan seluruh cerita pra‑pemrosesan yang mengubah pemindaian berantakan menjadi teks bersih yang dapat dicari. Tinggalkan komentar jika Anda menemukan kendala, atau bagikan cara Anda menyesuaikan pipeline untuk proyek Anda. Mari teruskan percakapan tentang OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

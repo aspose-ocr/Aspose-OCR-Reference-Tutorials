@@ -49,10 +49,6 @@ title: Przetwarzanie OCR wsadowe w C# – Szybkie konwertowanie obrazów na teks
 url: /pl/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie wsadowe OCR w C# – Szybkie konwertowanie obrazów na tekst
 
 Zastanawiałeś się kiedyś, jak wykonać **przetwarzanie wsadowe OCR** całego folderu skanów bez pisania osobnej pętli dla każdego pliku? Nie jesteś jedyny. W wielu projektach — myśl o automatyzacji faktur, archiwizacji starych dokumentów lub nawet prostym osobistym narzędziu foto‑do‑tekstu — potrzebujesz **konwertować obrazy na tekst** masowo.  
@@ -294,8 +290,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

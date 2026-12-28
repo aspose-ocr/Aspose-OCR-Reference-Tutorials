@@ -51,10 +51,6 @@ url: /el/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο χρησιμοποιώντας OCR από αρχεία ZIP με Aspose.OCR για .NET
 
 Σε αυτό το **tutorial** θα ανακαλύψετε **πώς να εξάγετε κείμενο χρησιμοποιώντας OCR από αρχεία ZIP** με Aspose.OCR για .NET. Είτε χρειάζεστε να μετατρέψετε σαρωμένες εικόνες σε αναζητήσιμες συμβολοσειρές, να δημιουργήσετε μια παγκόσμια διαδικασία εισαγωγής εικόνων, είτε να δημιουργήσετε μια αναζητήσιμη αποθήκη εγγράφων, τα παρακάτω βήματα καλύπτουν τα πάντα—από την εγκατάσταση της βιβλιοθήκης μέχρι την εκτύπωση του αναγνωρισμένου κειμένου για κάθε εικόνα μέσα σε ένα αρχείο ZIP.
@@ -243,11 +239,3 @@ A: Κάθε `RecognitionResult` περιλαμβάνει την ιδιότητα
 - [Εξαγωγή κειμένου από εικόνες χρησιμοποιώντας λειτουργία OCR σε φακέλους](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Πώς να επεξεργαστείτε εικόνες OCR σε παρτίδες με λίστα στο Aspose.OCR για .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Εξαγωγή κειμένου από εικόνες – Ρυθμίσεις OCR με Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

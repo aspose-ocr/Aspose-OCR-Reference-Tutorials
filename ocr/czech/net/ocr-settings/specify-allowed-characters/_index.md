@@ -63,10 +63,6 @@ url: /cs/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit OCR – nastavit povolené znaky pomocí Aspose.OCR pro .NET
 
 V tomto tutoriálu objevíte **jak zlepšit OCR** výsledky **specifikací povolených znaků** při použití Aspose.OCR pro .NET. Omezení OCR enginu na známý whitelist—například jen číslice—zvyšuje přesnost, zkracuje dobu zpracování a odstraňuje nechtěné symboly. Ať už extrahujete sériová čísla, ID faktur nebo odečty měřičů, níže uvedené kroky vám umožní tuto techniku aplikovat během několika minut.
@@ -202,10 +198,3 @@ Po provedení těchto kroků jste se naučili **jak zlepšit OCR** přesnost ome
 - [Nastavení rozpoznávání OCR obrázků – specifikovat ignorované znaky](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Předzpracování OCR obrázku pomocí filtrů Aspose.OCR pro .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrázku](/ocr/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

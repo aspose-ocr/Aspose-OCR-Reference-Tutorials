@@ -27,10 +27,6 @@ title: 在 C# 中從圖片辨識文字 – 完整 OCR 引擎教學
 url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從圖像辨識文字 – 完整 OCR 引擎教學
 
 是否曾需要**從圖像辨識文字**，卻不確定該選哪個 C# 函式庫？你並非唯一面臨此問題的開發者——大家常常要把掃描的收據、螢幕截圖或手寫筆記轉換成可搜尋的文字。好消息是？使用現代的**OCR engine C#**，只需幾行程式碼即可完成，之後還能**將圖像轉換為 JSON**或**將圖像轉換為 XML**以供後續處理。
@@ -237,8 +233,3 @@ Total: $1,234.56
 - [如何使用 Aspose OCR 取得圖像辨識的 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR 以語言選擇擷取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

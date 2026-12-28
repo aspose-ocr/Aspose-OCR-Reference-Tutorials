@@ -56,10 +56,6 @@ title: OCR pro smíšené jazyky v Javě – Kompletní krok‑za‑krokem prův
 url: /cs/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smíšené jazykové OCR v Javě – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **mixed language OCR**, ale nebyli jste si jisti, jak to v Javě provést? Nejste v tom sami. Ať už digitalizujete staré dokumenty, které přecházejí mezi angličtinou a malajálamštinou, nebo vytváříte skenovací aplikaci podporující několik skriptů, výzva je reálná. V tomto tutoriálu vám ukážeme přesně, jak **get OCR text** z bitmapy, která obsahuje oba jazyky, pomocí stručného **image to text Java** workflow.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Rozpoznání textu z obrázku pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

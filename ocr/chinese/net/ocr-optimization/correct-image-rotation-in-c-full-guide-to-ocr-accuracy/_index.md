@@ -20,10 +20,6 @@ title: C# 中的正确图像旋转 – OCR 准确性的完整指南
 url: /zh/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 纠正图像旋转 – 提升 C# 中的 OCR 准确率
 
 是否曾经需要在从扫描文档中提取文本之前**纠正图像旋转**？你并不是唯一遇到这种情况的人。大多数开发者在照片偏离几度或充满斑点时会卡住，OCR 引擎会输出乱码。  
@@ -233,8 +229,3 @@ A: 完全可以。将识别代码放入 `foreach` 循环中；复用同一个 `O
 下一步？尝试使用更高的 `DenoiseStrength`，调试不同的二值化阈值，或将代码集成到接受上传的 ASP.NET Core 端点中。无论是处理发票、护照还是手写笔记，都是相同的原理。
 
 祝编码愉快，愿您的 OCR 结果始终清晰如晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Esegui OCR su immagine con Aspose OCR – Riconosci testo cinese
 url: /it/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su immagine – Guida completa C# per testo cinese
 
 Hai mai dovuto **eseguire OCR su immagine** ma non sapevi quale libreria gestisse il cinese semplificato senza problemi? Non sei solo. Molti sviluppatori si trovano in difficoltà quando cercano di **riconoscere testo cinese** e finiscono per impazzire con i problemi di codifica.  
@@ -215,8 +211,3 @@ Ora puoi riconoscere con sicurezza il **testo cinese** in qualsiasi PNG o JPEG t
 Hai domande su come affinare le impostazioni OCR o gestire altri script? Lascia un commento, e buona programmazione! 
 
 ![Run OCR on image example](image.png "Run OCR on image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

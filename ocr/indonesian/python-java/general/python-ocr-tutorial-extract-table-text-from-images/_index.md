@@ -24,10 +24,6 @@ title: 'Tutorial OCR Python: Ekstrak Teks Tabel dari Gambar'
 url: /id/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python: Ekstrak Teks Tabel dari Gambar
 
 Pernah membutuhkan **python ocr tutorial** yang benar‑benar menunjukkan cara mengambil tabel dari formulir yang dipindai? Anda tidak sendirian. Kebanyakan tutorial berhenti pada ekstraksi teks umum, meninggalkan Anda menebak cara mengisolasi grid data rapi yang Anda butuhkan.  
@@ -232,8 +228,3 @@ Setiap ekstensi ini dibangun di atas konsep inti yang dibahas dalam **python ocr
 ---
 
 *Selamat coding! Jika Anda menemui kendala, tinggalkan komentar di bawah—saya akan dengan senang hati membantu menyempurnakan proses ekstraksi Anda.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

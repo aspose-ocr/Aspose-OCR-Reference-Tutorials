@@ -17,10 +17,6 @@ title: C#で画像からテキストを抽出する – 完全ガイド
 url: /ja/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを抽出する – 完全ガイド
 
 画像からテキストを**迅速かつ確実に抽出**したいですか？Aspose OCR を使えば、C# の数行でそれが実現できます。さらに、**コンソールロガーを追加**する方法も紹介し、OCR エンジンの進行状況をターミナルに直接表示できるようにします。
@@ -270,8 +266,3 @@ public class ConsoleLogger : ILogger
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#で画像からヒンディー語を認識する方法 – ステップ
 url: /ja/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からヒンディー語を認識する方法 – 完全チュートリアル
 
 C# を使って画像内の **ヒンディー語を認識する方法** を疑問に思ったことはありませんか？ あなただけではありません—スキャンした文書やスクリーンショットからヒンディー文字を抽出する必要がある開発者は多く、同じ壁にぶつかります。  
@@ -242,8 +238,3 @@ A: 同じ `OcrEngine` インスタンスを再利用してください。言語�
 ---  
 
 ![ヒンディー語認識例](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: C# में OCR इंजन बनाएं – पूर्ण मा�
 url: /hi/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR इंजन बनाएं – पूर्ण गाइड
 
 क्या आप कभी सोचते रहे हैं कि **create OCR engine** ऑब्जेक्ट्स को C# में अनंत दस्तावेज़ों के बीच खोजे बिना कैसे बनाएं? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें OCR इंजन को शुरू करना, यह जांचना कि वह ट्रायल मोड में चल रहा है या नहीं, और उपयोगकर्ताओं को लाइसेंसिंग स्थिति दिखानी होती है।  
@@ -259,8 +255,3 @@ if (engine == null)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

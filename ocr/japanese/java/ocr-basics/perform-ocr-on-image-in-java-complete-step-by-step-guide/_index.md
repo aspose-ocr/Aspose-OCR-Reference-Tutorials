@@ -46,10 +46,6 @@ title: Javaで画像のOCRを実行する – 完全ステップバイステッ�
 url: /ja/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像のOCRを実行する – 完全ステップバイステップガイド
 
 画像ファイルで **perform OCR on image** を実行する必要があったことはありますか？どの Java ライブラリを選べばよいか分からないこともあるでしょう。レシートスキャナーや文書アーカイバを作る場合でも、単に画像を検索可能なテキストに変換したいだけでも、Javaで **perform OCR on image** を学ぶことは便利なスキルです。
@@ -315,8 +311,3 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: छवि पर OCR करें – साफ परिणाम प्
 url: /hi/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें – परिणाम साफ़ करें और बाउंडिंग बॉक्स कॉर्डिनेट्स दिखाएँ
 
 क्या आपको कभी **perform OCR on image** फ़ाइलों को प्रोसेस करना पड़ा, लेकिन लगातार गड़बड़ टेक्स्ट मिल रहा था और यह नहीं पता चल रहा था कि प्रत्येक शब्द तस्वीर में कहाँ स्थित है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस डिजिटाइज़ेशन, रसीद स्कैनिंग, या साधारण टेक्स्ट एक्सट्रैक्शन—में कच्चा OCR आउटपुट सिर्फ पहला कदम होता है। अच्छी खबर? आप उस आउटपुट को साफ़ कर सकते हैं और तुरंत प्रत्येक क्षेत्र के बाउंडिंग बॉक्स कॉर्डिनेट्स देख सकते हैं, बिना बहुत सारा बायलरप्लेट कोड लिखे।
@@ -179,8 +175,3 @@ python perform_ocr.py sample_invoice.jpg
 यदि आपको कोई अजीब व्यवहार मिलता है, तो याद रखें कि सबसे बड़ा फ़ायदा एक ठोस पोस्ट‑प्रोसेसिंग स्टेप से आता है; एक साफ़ स्ट्रिंग कच्चे कैरेक्टर डंप की तुलना में बहुत आसान होती है।
 
 हैप्पी कोडिंग, और आपके OCR पाइपलाइन हमेशा साफ़ रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

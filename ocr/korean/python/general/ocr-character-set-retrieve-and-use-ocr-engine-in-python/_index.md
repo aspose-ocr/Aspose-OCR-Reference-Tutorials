@@ -29,10 +29,6 @@ title: OCR 문자 집합 – 파이썬에서 OCR 엔진을 가져와 사용하�
 url: /ko/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 문자 집합 – Python에서 OCR 엔진 가져오기 및 사용하기
 
 라이브러리가 지원하는 **ocr 문자 집합**을 알고 싶으신가요? 이 튜토리얼에서는 **OCR 엔진**을 사용하여 다양한 스크립트에 대해 지원되는 문자를 조회하는 방법과 실제 프로젝트에서 왜 중요한지에 대해 보여드립니다.
@@ -241,17 +237,10 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

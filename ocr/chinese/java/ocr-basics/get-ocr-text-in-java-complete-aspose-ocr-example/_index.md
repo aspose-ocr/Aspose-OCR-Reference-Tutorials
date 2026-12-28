@@ -60,10 +60,6 @@ title: 如何在 Java 中使用 OCR – 完整的 Aspose OCR 示例
 url: /zh/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 OCR – 完整的 Aspose OCR 示例
 
 如果您需要从扫描文档中 **获取 OCR 文本**，并且想了解在 Java 项目中 **如何使用 OCR**，那么您来对地方了。无论是自动化发票处理、从多语言收据中提取数据，还是将手写表单转换为可搜索的文本，第一步都是将图像转换为可编辑的字符。本教程演示了一个使用 Aspose OCR for Java 构建的 **java OCR 示例**，展示如何 **加载图像 OCR**、配置语言设置，并通过几行代码 **提取扫描图像文本** 数据。
@@ -266,10 +262,3 @@ A: 能，Aspose OCR for Java 是平台无关的，可在 Docker 容器中运行�
 - [将图像转换为文本 Java 完整 Aspose OCR 示例](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [使用 Aspose OCR Java 加载图像的完整指南](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [如何使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

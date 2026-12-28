@@ -73,10 +73,6 @@ title: Wie man ein Bild entzerrt und die OCR‑Genauigkeit verbessert – Vollst
 url: /de/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild deskewen und OCR‑Genauigkeit steigern – Vollständiger Aspose OCR Leitfaden
 
 Wie man ein Bild deskewt, ist oft das erste Hindernis, wenn zuverlässige OCR‑Ergebnisse benötigt werden. In diesem Leitfaden führen wir Sie Schritt für Schritt durch die Bildvorverarbeitung für OCR mit der Aspose.OCR‑Bibliothek – von dem Laden des Bildes für OCR über die Texterkennung bis hin zur Verbesserung der OCR‑Genauigkeit mit einer intelligenten Filter‑Pipeline.
@@ -300,8 +296,3 @@ Probieren Sie es aus, experimentieren Sie mit zusätzlichen Filtern und sehen Si
 - [Bild für OCR mit Aspose.OCR‑Filtern in .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wie man den Schwellenwert in der OCR‑Bilderkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bilderkennung ausführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

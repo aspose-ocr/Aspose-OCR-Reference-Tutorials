@@ -67,10 +67,6 @@ url: /ru/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в текст на Java: OCR на BufferedImage с Aspose.OCR
 
 ## Введение
@@ -212,18 +208,11 @@ A: Load your license file with `License license = new License(); license.setLice
 **Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/java/ocr-basics/)
 - [Извлечение текста из изображения Java с режимом обнаружения областей Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Как выполнить OCR текста изображения с выбором языка, используя Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

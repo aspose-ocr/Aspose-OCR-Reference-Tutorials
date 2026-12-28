@@ -68,10 +68,6 @@ url: /java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Text in Java: OCR on BufferedImage with Aspose.OCR
 
 ## Introduction
@@ -213,18 +209,11 @@ A: Load your license file with `License license = new License(); license.setLice
 **Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java]({{< relref "/ocr/java/ocr-basics/" >}})
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode]({{< relref "/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/" >}})
-- [How to OCR Image Text with Language Using Aspose.OCR]({{< relref "/ocr/java/ocr-operations/perform-ocr-language-selection/" >}})
-
-
-
-
-
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](../../../ocr/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](../../../ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](../../../ocr/java/ocr-operations/perform-ocr-language-selection/)
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;
@@ -261,10 +250,3 @@ try {
     e.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

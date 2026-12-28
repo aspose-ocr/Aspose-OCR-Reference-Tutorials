@@ -23,10 +23,6 @@ title: Supprimer l'arrière-plan OCR avec Aspose OCR – Guide complet GPU
 url: /fr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remove background ocr avec Aspose OCR – Guide complet GPU
 
 Vous vous êtes déjà demandé comment **remove background ocr** lorsque vous devez extraire du texte d'une numérisation bruyante ? Vous n'êtes pas seul. Dans de nombreux projets réels, le désordre de l'arrière‑plan rend les résultats OCR presque illisibles, et le flux habituel uniquement CPU est très lent. Ce guide vous montre une méthode rapide, alimentée par le GPU, pour *remove background ocr* et obtenir du texte propre à partir d'une image.
@@ -208,8 +204,3 @@ Enregistrez l'image prétraitée sur disque avec `ocrEngine.SavePreprocessedImag
 Vous venez de maîtriser **remove background ocr** avec Aspose OCR sur un GPU. En sélectionnant le bon dispositif GPU, en configurant un pipeline **preprocess image ocr** ciblé, et en exécutant l’étape de reconnaissance, vous pouvez extraire de façon fiable les données **extract text image** à partir de numérisations bruyantes. L’exemple complet et exécutable ci‑dessus vous fournit une base solide pour construire des pipelines de traitement de documents plus vastes, que vous manipuliez des contrats, des factures ou des photos d’archives.  
 
 Prêt pour le prochain défi ? Essayez de combiner cette approche avec les outils de conversion PDF d’Aspose pour OCRiser des portefeuilles PDF entiers, ou expérimentez les flux GPU parallèles pour un débit massif. Le ciel est la limite—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

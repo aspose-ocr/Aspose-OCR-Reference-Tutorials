@@ -47,10 +47,6 @@ title: 使用 Aspose OCR 创建可搜索 PDF – 逐步指南
 url: /zh/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可搜索 PDF – 完整编程教程
 
 是否曾经需要从扫描图像创建**可搜索 PDF**文件，却不知从何入手？你并不孤单。在许多文档密集的工作流中，纯图像的 PDF 对搜索和索引来说是死路。  
@@ -256,10 +252,3 @@ A: 是的。试用许可证可用于评估，但完整许可证会去除评估�
 - [从 PNG 完整 Java 指南创建可搜索 PDF](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [如何使用 Aspose.OCR for Java 对 PDF 文档进行 OCR](/ocr/java/ocr-operations/recognize-pdf/)
 - [如何使用 Aspose.OCR 通过语言对图像文本进行 OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

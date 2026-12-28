@@ -29,10 +29,6 @@ title: สกัดข้อความจากรูปภาพด้วย 
 url: /th/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน Python – คู่มือ OCR แบบชุดเต็ม
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต่าง ๆ มักเผชิญกับความท้าทายในการแปลง PDF ที่สแกน, ใบเสร็จที่ถ่ายรูป, หรือภาพหน้าจอให้เป็นข้อความที่ค้นหาได้ ในบทเรียนนี้เราจะเดินผ่านตัวอย่างที่พร้อมรันเต็มรูปแบบที่แสดงวิธี **แปลงภาพสแกนเป็นข้อความ**, จดจำข้อความจากรูปภาพ, และแม้กระทั่ง **list image files python**‑style. เมื่อเสร็จสิ้นคุณจะได้สคริปต์ที่นำกลับมาใช้ใหม่ได้ซึ่งประมวลผลโฟลเดอร์ทั้งหมดในครั้งเดียว
@@ -281,8 +277,3 @@ Happy coding, and may your text be ever legible!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

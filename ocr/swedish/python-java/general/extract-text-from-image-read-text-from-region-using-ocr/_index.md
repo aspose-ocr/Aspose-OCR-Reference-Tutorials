@@ -33,10 +33,6 @@ title: Extrahera text från bild – Läs text från område med OCR
 url: /sv/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – Läs text från region med OCR
 
 Har du någonsin behövt **extrahera text från bild** men bara en specifik del är viktig—t.ex. totalbeloppet på en faktura? Du är inte ensam. I många verkliga projekt kommer du att behöva **läsa text från region** snarare än att analysera hela bilden. Lyckligtvis kan du med några rader Python ladda en bild för OCR, definiera ett intresseområde (ROI) och hämta exakt de tecken du behöver.
@@ -258,8 +254,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

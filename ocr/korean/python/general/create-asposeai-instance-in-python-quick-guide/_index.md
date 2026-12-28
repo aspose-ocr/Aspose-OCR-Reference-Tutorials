@@ -56,10 +56,6 @@ title: Python에서 AsposeAI 인스턴스 만들기 – 빠른 가이드
 url: /ko/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 AsposeAI 인스턴스 생성 – 빠른 가이드
 
 문서에 파묻히지 않고 Python에서 **create AsposeAI instance** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 챗봇을 프로토타이핑하거나 앱에 비전 기능을 추가하든, Aspose AI 라이브러리를 설치하고 실행하는 것이 첫 번째 장벽입니다.
@@ -265,8 +261,3 @@ SDK에 `ping` 메서드가 없으면 객체 표현이 출력될 것이며, 이�
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Java용 Aspose.OCR으로 PDF 문서 OCR하는 방법](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

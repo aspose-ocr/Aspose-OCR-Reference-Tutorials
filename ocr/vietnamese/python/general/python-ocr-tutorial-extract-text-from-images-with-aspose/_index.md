@@ -23,10 +23,6 @@ title: 'Hướng dẫn OCR Python: Trích xuất văn bản từ hình ảnh b�
 url: /vi/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Python OCR – Chuyển Hình Ảnh Thành Văn Bản Có Thể Chỉnh Sửa
 
 Bạn đang tìm một **python ocr tutorial** thực sự hoạt động? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách trích xuất văn bản từ hình ảnh bằng Aspose OCR, để bạn có thể **convert image to text python** chỉ trong vài dòng. Dù nguồn là JPEG, BMP, hay PNG phức tạp có ký tự Cyrillic, các bước vẫn giống nhau.
@@ -190,8 +186,3 @@ Chúng tôi đã trình bày một **python ocr tutorial** từ đầu đến cu
 Tiếp theo? Hãy thử thay thế Aspose bằng một giải pháp mã nguồn mở như Tesseract để so sánh độ chính xác, hoặc kết hợp bước OCR với xử lý ngôn ngữ tự nhiên (NLTK, spaCy) để trích xuất thực thể từ tài liệu quét. Không gì là không thể, và với hướng dẫn này trong tay, bạn đã sẵn sàng khám phá.
 
 Có câu hỏi hoặc gặp hình ảnh khó xử lý? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

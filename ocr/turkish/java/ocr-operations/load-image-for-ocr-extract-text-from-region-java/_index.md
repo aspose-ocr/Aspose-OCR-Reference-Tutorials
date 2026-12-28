@@ -52,10 +52,6 @@ title: OCR için resmi yükle, bölgeden metni çıkar – Java
 url: /tr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için görüntü yükle, bölgeden metin çıkar – Java
 
 Hiç **load image for OCR** yapmanız gerektiğinde, taramayı sadece ilgilendiğiniz bölüme nasıl sınırlayacağınızı bilemediniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—faturalar, formlar veya kimlik kartları gibi—gerçekten veri içeren **extract text from region** sadece o bölgeden çıkarmak istersiniz, tüm resmi değil.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

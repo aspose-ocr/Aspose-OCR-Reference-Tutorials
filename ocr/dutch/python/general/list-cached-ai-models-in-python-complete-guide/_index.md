@@ -72,10 +72,6 @@ title: Lijst van gecachte AI-modellen in Python – Complete gids
 url: /nl/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijst van gecachte AI-modellen in Python – Complete gids
 
 Heb je je ooit afgevraagd hoe je **gecachte AI-modellen** op je werkstation kunt **opsommen** zonder door obscure mappen te moeten graven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze moeten verifiëren welke modellen al lokaal zijn opgeslagen, vooral bij beperkte bandbreedte of offline implementaties. In deze tutorial zie je een snelle, zonder poespas manier om de AI SDK te bevragen, de cache‑inhoud af te drukken en precies te ontdekken waar die bestanden zich bevinden.
@@ -309,8 +305,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe batch OCR‑afbeeldingen te verwerken met List in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze met behulp van Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe tekst uit ZIP‑archieven te extraheren met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

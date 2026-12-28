@@ -53,10 +53,6 @@ title: Φόρτωση εικόνας για OCR, εξαγωγή κειμένου
 url: /el/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση εικόνας για OCR, εξαγωγή κειμένου από περιοχή – Java
 
 Έχετε χρειαστεί ποτέ να **φορτώσετε εικόνα για OCR** αλλά δεν ήσασταν σίγουροι πώς να περιορίσετε τη σάρωση μόνο στο τμήμα που σας ενδιαφέρει; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε τιμολόγια, φόρμες ή ταυτότητες—θέλετε μόνο να **εξάγετε κείμενο από περιοχή** που περιέχει πραγματικά τα δεδομένα, όχι ολόκληρη η εικόνα.
@@ -233,8 +229,3 @@ public class RoiOcr {
 - [Εξαγωγή κειμένου από εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Εξαγωγή κειμένου από εικόνα Java με λειτουργία ανίχνευσης περιοχών του Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να κάνετε OCR κείμενο εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

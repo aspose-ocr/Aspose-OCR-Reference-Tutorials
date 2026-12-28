@@ -26,10 +26,6 @@ title: 使用 Python OCR 從手寫圖像提取文字 – 步驟指南
 url: /zh-hant/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 從手寫圖像提取文字 – 步驟指南
 
 有沒有想過 **如何辨識手寫文字**，就在手機拍的相片裡？你並不孤單。在許多專案中——無論是數位化課堂筆記或從簽名表格中提取資料——你都需要快速且毫無困擾地 **從手寫圖像提取文字**。  
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在 Aspose.OCR 中為 OCR 文字辨識準備頁面矩形](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [如何使用 OCR - 在未偵測文字區域的情況下辨識圖像](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Extrahera text från bild i Python – Fullständig OCR-guide
 url: /sv/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i Python – Fullständig OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på var du ska börja? I den här handledningen går vi igenom hur du **läser in en bild för OCR**, **utför OCR i Python** och **konverterar kvitto till JSON** — allt med bara några få rader kod.
@@ -256,8 +252,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

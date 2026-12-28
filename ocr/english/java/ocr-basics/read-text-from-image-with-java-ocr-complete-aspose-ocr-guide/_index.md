@@ -50,10 +50,6 @@ title: Read Text from Image with Java OCR – Complete Aspose OCR Guide
 url: /java/ocr-basics/read-text-from-image-with-java-ocr-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Text from Image with Java OCR – Complete Aspose OCR Guide
 
 Ever wondered how to **read text from image** in a Java application without wrestling with low‑level image processing? You're not alone. Most developers hit a wall when they need to extract printed or handwritten words from pictures, especially when the text spans multiple languages.  
@@ -260,17 +256,10 @@ From here you might explore extracting tables, handling PDFs, or integrating the
 
 Got questions about other languages, performance tuning, or integration with Spring Boot? Drop a comment, and let’s keep the conversation going. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

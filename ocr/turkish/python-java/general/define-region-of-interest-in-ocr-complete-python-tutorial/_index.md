@@ -30,10 +30,6 @@ title: OCR'de İlgi Bölgesi Tanımlama – Tam Python Öğreticisi
 url: /tr/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR'de İlgi Alanı Tanımlama – Tam Python Eğitimi
 
 Hiç **OCR'de ilgi alanı tanımlamayı** merak ettiniz mi, böylece sadece gerçekten ihtiyacınız olan görüntü kısmını okuyabilirsiniz? Bu öğreticide tam olarak bunu adım adım gösterecek, ayrıca **OCR için görüntü yükleme** ve bir kimlik kartından sadece birkaç satır Python kodu ile İspanyolca metin çıkarma konularını ele alacağız.  
@@ -201,17 +197,10 @@ Betik çalıştırıldığında isim konsola yazdırılacaktır. Diğer alanlar�
 
 İyi kodlamalar!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [OCR'de Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Aspose.OCR ile Dil Seçimi Kullanarak C#'ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET ile OCR Optimizasyonu – Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

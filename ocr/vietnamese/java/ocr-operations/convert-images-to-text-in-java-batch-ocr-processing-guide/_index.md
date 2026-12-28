@@ -55,10 +55,6 @@ title: Cách trích xuất văn bản từ png trong Java – hướng dẫn OCR
 url: /vi/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ png trong Java – hướng dẫn OCR hàng loạt
 
 Nếu bạn từng cần **trích xuất văn bản từ png** nhưng không chắc cách mở rộng quy mô vượt qua một vài hình ảnh, bạn đang ở đúng nơi. Nhiều nhà phát triển bắt đầu với một lời gọi OCR cho một ảnh duy nhất và nhanh chóng gặp giới hạn hiệu năng khi thư mục tăng lên hàng chục hoặc hàng trăm tệp. Với Aspose OCR cho Java, bạn có thể tạo một quy trình OCR hàng loạt mạnh mẽ, duyệt qua thư mục, lọc chỉ các loại ảnh bạn quan tâm, thực hiện nhận dạng song song và trả về kết quả theo cùng thứ tự với các tệp nguồn. Khi kết thúc hướng dẫn này, bạn sẽ có một đoạn mã Java sẵn sàng sử dụng, xử lý **xử lý OCR hàng loạt** một cách đáng tin cậy và hiệu quả.
@@ -267,11 +263,6 @@ A: Có. Khi khởi tạo `ParallelRecognizer`, truyền số lượng luồng t�
 **Kiểm tra với:** Aspose OCR for Java 24.10  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -428,11 +419,3 @@ public class BatchParallelExample {
 - [Chuyển ảnh thành văn bản trong Java – Hướng dẫn xử lý OCR hàng loạt](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Đọc văn bản từ ảnh trong Java – Hướng dẫn Aspose OCR đầy đủ](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Trích xuất văn bản từ ảnh bằng Aspose.OCR – Ký tự cho phép](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

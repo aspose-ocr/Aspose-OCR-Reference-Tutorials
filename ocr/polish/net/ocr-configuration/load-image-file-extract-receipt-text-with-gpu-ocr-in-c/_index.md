@@ -26,10 +26,6 @@ title: Wczytaj plik obrazu i wyodrębnij tekst paragonu przy użyciu GPU OCR w C
 url: /pl/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj plik obrazu i wyodrębnij tekst paragonu przy użyciu GPU OCR w C#
 
 Kiedykolwiek potrzebowałeś **load image file** i wyciągnąć dokładny tekst z paragonu, ale utknąłeś na etapie OCR? Nie jesteś jedyny. W wielu rzeczywistych aplikacjach — trackerach wydatków, systemach inwentaryzacji czy nawet prostych botach skanujących paragony — możliwość szybkiego odczytania obrazu paragonu może być przełomowa.  
@@ -230,8 +226,3 @@ gpuEngine.Language = OcrLanguage.French;
 Teraz, gdy opanowałeś podstawy, rozważ dalsze eksploracje:
 
 * **Fine‑tuning OCR accuracy** – eksperymentuj z `gpuEngine.RecognitionOptions`, takimi jak `EnableDeskew` lub `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

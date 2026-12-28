@@ -51,10 +51,6 @@ title: Correggi il testo generato dall'IA con un post‑processore di correzione
 url: /it/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Correggere il testo generato dall'IA con un post‑processore di correzione ortografica personalizzato
 
 Se hai bisogno di **correggere il testo generato dall'IA**, questa guida ti mostra un modo conciso per farlo in Python. Applicando **spell checking text** come post‑processore, puoi pulire automaticamente eventuali errori di battitura o scivoloni grammaticali che il modello linguistico potrebbe produrre.
@@ -229,8 +225,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Converti immagine in testo: estrai testo da immagine usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come fare OCR del testo di un'immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

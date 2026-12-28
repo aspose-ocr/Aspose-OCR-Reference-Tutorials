@@ -42,10 +42,6 @@ title: 'Hoe OCR Python te gebruiken: afbeelding laden en regio‑tekst extrahere
 url: /nl/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR in Python te gebruiken: Afbeelding laden en regio‑tekst extraheren
 
 **Hoe OCR in Python te gebruiken** is eenvoudiger dan je denkt. Heb je ooit naar een gescande factuur gekeken en je afgevraagd hoe je alleen het factuurnummer kunt halen zonder de hele pagina te parseren? Je bent niet de enige—veel ontwikkelaars lopen tegen dat probleem aan wanneer ze voor het eerst met optische tekenherkenning spelen. In deze gids lopen we stap voor stap door het laden van een afbeelding voor OCR, het definiëren van een rechthoek, het herkennen van tekst in dat gebied, en uiteindelijk het extraheren van de regio‑tekst. Aan het einde heb je een kant‑klaar script dat elk stukje tekst dat je nodig hebt, kan isoleren.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

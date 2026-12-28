@@ -22,10 +22,6 @@ title: 在 .NET 中讀取嵌入式資源 – 設定 Aspose 授權的完整指南
 url: /zh-hant/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取嵌入式資源 – 設定 Aspose 授權完整指南
 
 有沒有曾經需要在執行時 **read embedded resource**，並想知道如何在不硬編碼路徑的情況下取得 Aspose OCR 函式庫的授權？你並不孤單。在許多企業應用程式中，授權檔案會放在組件內部，這樣就不需要額外傳送檔案或擔心權限不足。本教學會完整示範如何讀取嵌入式資源，並使用 .NET 的 `GetManifestResourceStream` 方法設定 Aspose 授權。
@@ -228,8 +224,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *Happy coding! 若遇到任何問題，歡迎在下方留言或前往 Aspose 論壇尋找更多範例。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

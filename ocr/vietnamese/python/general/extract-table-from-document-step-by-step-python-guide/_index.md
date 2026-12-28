@@ -22,10 +22,6 @@ title: Trích xuất bảng từ tài liệu – Hướng dẫn Python từng b�
 url: /vi/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất bảng từ tài liệu – Hướng dẫn Python toàn diện
 
 Bạn đã bao giờ cần **trích xuất bảng từ tài liệu** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một rào cản khi làm việc với các PDF ẩn dữ liệu trong bảng. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế, từ đầu đến cuối, không chỉ cho bạn **cách đọc bảng từ pdf** mà còn minh họa **cách lặp lại các hàng bảng** để bạn có thể truyền dữ liệu tới bất kỳ nơi nào cần.
@@ -212,8 +208,3 @@ Các bước tiếp theo bạn có thể khám phá:
 - Sử dụng cùng pipeline để **ghi bảng trở lại PDF** mới (luồng ngược).  
 
 Hãy thử script với một vài PDF của bạn và xem bạn có thể nhanh chóng biến các bảng tĩnh thành dữ liệu hành động như thế nào. Chúc bạn trích xuất thành công!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

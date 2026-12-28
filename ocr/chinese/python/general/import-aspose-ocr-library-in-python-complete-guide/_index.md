@@ -49,10 +49,6 @@ title: 在 Python 中导入 Aspose OCR 库 – 完整指南
 url: /zh/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中导入 Aspose OCR 库 – 完整指南
 
 是否曾想过如何在 Python 项目中 **import Aspose OCR library** 而不碰壁？你并不孤单。许多开发者在首次尝试将强大的 OCR 功能引入应用时会遇到同样的难题，尤其是涉及许可证时。  
@@ -227,8 +223,3 @@ print("📝 OCR Result:", result.text)
 - [使用 Aspose OCR 从流中执行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงของภาพ —
 url: /th/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพ — การสอนการเตรียมการ OCR อย่างสมบูรณ์
 
 เคยสงสัยไหมว่า **how to deskew image** ไฟล์ก่อนนำเข้าเครื่อง OCR? บางทีคุณอาจสแกนชุดใบเสร็จและหน้ากระดาษดูเหมือนจะเอียงเล็กน้อย หรือสแกนมีจุดสีสุ่ม นั่นเป็นปัญหาที่พบบ่อย—ภาพที่เอียงและมีเสียงรบกวนทำให้การจดจำข้อความล้มเหลว.  
@@ -163,8 +159,3 @@ ocrEngine.getPreprocessing().apply(); // modifies the internal copy
 - **ฟิลเตอร์ขั้นสูง** – เช่น `setContrastStretch` หรือ `setBinarization` สำหรับการสแกนที่มีคอนทราสต์ต่ำ.  
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็นได้, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

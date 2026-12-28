@@ -24,10 +24,6 @@ title: Como fazer OCR em lote em C# – Extrair texto de digitalizações
 url: /pt/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote em C# – Extrair texto de digitalizações
 
 Já se perguntou **como fazer OCR em lote** quando você tem uma pasta cheia de PDFs ou JPEGs digitalizados? Você não é o único que olha para uma montanha de imagens e pensa: “Tem que haver uma maneira mais rápida de extrair o texto”. Neste tutorial vamos percorrer uma solução prática que não só permite **extrair texto de digitalizações**, mas também acelera as coisas com aceleração por GPU e paralelismo.
@@ -242,8 +238,3 @@ O que vem a seguir? Experimente estas ideias:
 - **Envolver a aplicação console em um Windows Service** para monitoramento contínuo de uma pasta de entrada.
 
 Sinta‑se à vontade para experimentar, ajustar o nível de paralelismo ou trocar o modelo de idioma. Se encontrar algum problema, deixe um comentário abaixo — boa extração de OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /th/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุงความแม่นยำของ OCR – คำนวณมุมเอียงจาก URI
 
 ## บทนำ
@@ -202,15 +198,8 @@ A: ดูที่ [documentation](https://reference.aspose.com/ocr/net/) เพ
 **ทดสอบด้วย:** Aspose.OCR for .NET 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [คำนวณมุมเอียงสำหรับการเตรียมภาพ OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [ปรับปรุงความแม่นยำของ OCR ด้วยการตรวจสอบการสะกดในภาพ](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

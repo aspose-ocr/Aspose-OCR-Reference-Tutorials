@@ -20,10 +20,6 @@ title: 如何在 Python 中對圖像進行 OCR – 將手寫筆記轉換為文�
 url: /zh-hant/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中 OCR 圖像 – 將手寫筆記轉換為文字
 
 有沒有想過 **how to OCR image** 包含雜亂手寫的檔案？你並不孤單。許多開發者在需要將掃描的筆記轉換為可編輯文字時會卡關，尤其是筆記是塗塗寫寫而非打字。好消息是？只要幾行 Python 程式碼，就能從圖像檔案中擷取文字、將筆記轉換為文字，甚至微調引擎以辨識手寫字元。
@@ -280,8 +276,3 @@ A: 嘗試對圖像做前處理：提升對比、套用中值濾波或二值化�
 ## 結論
 
 我們已回答在 Python 中 **how to OCR image** 的核心問題，示範了如何 **extract text from image**，並展示了使用簡潔的 **python OCR example** 來 **convert note to text** 的實用方法。透過切換引擎至
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

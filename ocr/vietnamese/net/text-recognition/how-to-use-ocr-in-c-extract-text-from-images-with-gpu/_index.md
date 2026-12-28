@@ -25,10 +25,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong C# – Trích Xuất Văn Bản từ Hình Ảnh với GPU
 
 Bạn có bao giờ tự hỏi **cách sử dụng OCR** để lấy văn bản từ tài liệu đã quét mà không gặp khó khăn không? Bạn không phải là người duy nhất—các nhà phát triển liên tục hỏi, “Làm sao tôi có thể trích xuất văn bản từ các tệp hình ảnh một cách hiệu quả?” Tin tốt là với Aspose.OCR bạn có thể làm chính xác điều đó, và thậm chí **kích hoạt xử lý GPU** để tăng tốc đáng kể trên phần cứng hỗ trợ.
@@ -184,8 +180,3 @@ Chúng ta vừa **đi qua cách sử dụng OCR** trong một ứng dụng conso
 - Kết hợp OCR với **API dịch thuật** để tự động dịch các tài liệu quét bằng ngôn ngữ nước ngoài.  
 
 Có thêm câu hỏi? Hãy để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

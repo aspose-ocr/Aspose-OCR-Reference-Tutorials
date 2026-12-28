@@ -7,12 +7,6 @@ weight: 22
 url: /pt/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas avançadas de OCR
 
 ## Introdução
@@ -278,9 +272,3 @@ Aprenda a comprimir imagens PDF e aplicar OCR em lote usando Java, gerando PDFs 
 
 ### [Reconhecendo texto de imagem em Java – guia completo de OCR](./recognize-text-from-image-in-java-complete-ocr-guide/)
 Aprenda a reconhecer texto em imagens usando Java com nosso guia completo de OCR, passo a passo e alta precisão.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

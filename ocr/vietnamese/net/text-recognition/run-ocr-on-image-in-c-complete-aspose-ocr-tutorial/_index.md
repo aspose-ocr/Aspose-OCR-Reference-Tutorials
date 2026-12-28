@@ -23,10 +23,6 @@ title: Chạy OCR trên hình ảnh trong C# – Hướng dẫn đầy đủ Asp
 url: /vi/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh trong C# – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **chạy OCR trên hình ảnh** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn này khi làm việc với tài liệu quét, biên lai, hoặc biển hiệu đa ngôn ngữ. Tin tốt là gì? Với Aspose OCR, bạn có thể **chạy OCR trên hình ảnh** chỉ trong vài dòng code và nhận lại văn bản sạch, có thể tìm kiếm được.
@@ -213,8 +209,3 @@ Bạn vừa học cách **chạy OCR trên hình ảnh** bằng Aspose OCR trong
 Hãy thoải mái thử nghiệm—đổi ngôn ngữ Hindi sang English, tinh chỉnh tiền xử lý, hoặc đóng gói mã trong một microservice. Nếu gặp khó khăn, diễn đàn Aspose và tài liệu chính thức là những nơi tuyệt vời để tìm hiểu sâu hơn.
 
 Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn rõ nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

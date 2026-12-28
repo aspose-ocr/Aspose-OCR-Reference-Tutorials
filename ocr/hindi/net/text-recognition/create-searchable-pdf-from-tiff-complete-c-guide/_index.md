@@ -23,10 +23,6 @@ title: TIFF से खोज योग्य PDF बनाएं – पूर�
 url: /hi/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF से खोज योग्य PDF बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी स्कैन किए गए TIFF से **searchable PDF** बनाने की ज़रूरत पड़ी, लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उन्हें आर्काइविंग या अनुपालन के लिए खोज योग्य PDFs चाहिए, और अच्छी बात यह है कि Aspose OCR के साथ समाधान आश्चर्यजनक रूप से सरल है।
@@ -240,8 +236,3 @@ class Program
 ---
 
 *हैप्पी कोडिंग, और आपके PDFs हमेशा खोज योग्य रहें!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

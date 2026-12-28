@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určete ignorované znaky v OCR rozpoznávání obrazu
 
 ## Úvod
@@ -106,9 +102,3 @@ A4: Aspose.OCR podporuje širokou škálu jazyků, což z něj činí všestrann
 ### Q5: Mohu si zakoupit dočasnou licenci pro Aspose.OCR?
 
  A5: Ano, pokud potřebujete dočasnou licenci, můžete ji získat[tady](https://purchase.aspose.com/temporary-license/) pro krátkodobé použití.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

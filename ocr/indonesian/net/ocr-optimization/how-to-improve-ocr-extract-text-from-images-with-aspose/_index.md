@@ -24,10 +24,6 @@ title: Cara Meningkatkan OCR – Ekstrak Teks dari Gambar dengan Aspose
 url: /id/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan OCR – Ekstrak Teks dari Gambar dengan Aspose
 
 Pernah bertanya-tanya **bagaimana cara meningkatkan hasil OCR** ketika gambar sumbernya berbutir, miring, atau hanya berisik? Anda tidak sendirian. Dalam banyak proyek dunia nyata, kwitansi yang blur atau kartu identitas yang miring dapat membuat mesin OCR standar gagal total.  
@@ -197,8 +193,3 @@ Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan trik Anda 
 ---  
 
 ![contoh cara meningkatkan OCR](/images/aspose-ocr-example.png "cara meningkatkan OCR – sebelum dan sesudah penerapan filter")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

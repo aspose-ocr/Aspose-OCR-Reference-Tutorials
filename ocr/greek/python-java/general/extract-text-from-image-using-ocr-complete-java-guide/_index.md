@@ -47,10 +47,6 @@ title: Εξαγωγή κειμένου από εικόνα με OCR – Πλήρ
 url: /el/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με OCR – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **extract text from image using OCR** χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Είτε ψηφιοποιείτε παλιά έγγραφα, δημιουργείτε ένα αναζητήσιμο αρχείο, είτε απλώς χρειάζεστε να μετατρέψετε ένα στιγμιότυπο οθόνης σε επεξεργάσιμο κείμενο, η εξοικείωση με τη ροή εργασίας “extract text from image using OCR” μπορεί να σας εξοικονομήσει αμέτρητες ώρες.
@@ -261,7 +257,6 @@ System.out.println("Text saved to output.txt");
 
 ---
 
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -269,8 +264,3 @@ System.out.println("Text saved to output.txt");
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Rozpoznání textu z obrázku pomocí Java OCR – Průvodce paralelním 
 url: /cs/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznání textu z obrázku pomocí Java OCR – Průvodce paralelním zpracováním
 
 Už jste někdy potřebovali **recognize text from image** soubory, ale uvízli jste v úzkém místě výkonu? Nejste v tom sami. Mnoho vývojářů narazí na limit, když jednovláknový OCR engine prochází multi‑page TIFFy, proměňujíc rychlý úkol v maraton.  
@@ -199,8 +195,3 @@ Dále můžete zkoumat:
 - Nasadit řešení jako mikroservisu za REST endpoint pro OCR na požádání.
 
 Vyzkoušejte to, upravte počet vláken a uvidíte, jak rychlejší se vaše pipeline stane. Pokud narazíte na problémy, zanechte komentář níže—šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

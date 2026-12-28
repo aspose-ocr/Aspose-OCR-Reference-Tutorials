@@ -55,10 +55,6 @@ title: Aspose OCR GPU का उपयोग करके छवि से प�
 url: /hi/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU का उपयोग करके छवि से टेक्स्ट पहचानें
 
 क्या आपने कभी सोचा है कि **छवि से टेक्स्ट पहचानें** बिना हजारों पंक्तियों का कोड लिखे? आप अकेले नहीं हैं। चाहे आप खर्च रिपोर्ट के लिए रसीदें स्कैन कर रहे हों या हाथ से लिखे नोट्स को सर्चेबल PDF में बदल रहे हों, तस्वीर से साफ़ प्लेन‑टेक्स्ट निकालना एक आम आवश्यकता है।
@@ -256,8 +252,3 @@ Happy coding, और आपका OCR हमेशा सटीक रहे!
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

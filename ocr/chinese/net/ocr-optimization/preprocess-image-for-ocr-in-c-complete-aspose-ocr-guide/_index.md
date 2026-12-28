@@ -27,10 +27,6 @@ title: 在 C# 中对图像进行 OCR 预处理 – 完整的 Aspose OCR 指南
 url: /zh/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中对图像进行 OCR 预处理 – 完整的 Aspose OCR 指南
 
 是否曾想过如何 **preprocess image for OCR**，让引擎能够毫无错误地读取每个字符？你并不是唯一有此困惑的人。在许多真实项目中——比如扫描的收据、模糊的身份证照片或倾斜的发票——原始图片根本无法满足需求。好消息是：使用 Aspose OCR 库，你可以在几行代码内对图片进行清理、去倾斜和去噪，然后将其交给 OCR 引擎，获得精准的识别结果。
@@ -217,8 +213,3 @@ Hello World
 ## 结论
 
 我们已经完整演示了如何在 C# 中使用 Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

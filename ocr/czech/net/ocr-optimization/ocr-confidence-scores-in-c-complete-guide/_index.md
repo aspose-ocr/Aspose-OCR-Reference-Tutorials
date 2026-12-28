@@ -31,10 +31,6 @@ title: Skóre důvěry OCR v C# – Kompletní průvodce
 url: /cs/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR confidence scores in C# – Complete Guide
 
 Už jste se někdy zamýšleli, jak získat **OCR confidence scores**, když potřebujete *extrahovat text z obrázku*? Možná se snažíte **read receipt image** soubory pro sledování výdajů a chcete vědět, které znaky jsou pro engine nejisté. Dobrá zpráva? S Aspose.OCR můžete získat procenta důvěry, ohraničující rámečky a prostý text z JPG během několika řádků C#.
@@ -259,8 +255,3 @@ Co dál? Zkuste vizualizovat bounding boxes na původní účence pomocí `Syste
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak získat možnosti znaků OCR pro rozpoznané znaky v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

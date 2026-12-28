@@ -25,10 +25,6 @@ title: Schriftarten in PDF einbetten – Durchsuchbare PDFs aus JPEG erstellen
 url: /de/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in PDF einbetten – Durchsuchbare PDFs aus JPEG erstellen
 
 Haben Sie jemals **Schriftarten in PDF**-Dateien einbetten müssen, die aus gescannten Bildern erzeugt wurden? Sie sind nicht allein. Die meisten Entwickler stoßen auf das Problem, dass das resultierende PDF auf ihrem Rechner gut aussieht, aber beim Öffnen an anderer Stelle fehlenden Text anzeigt, weil die Schriftarten nicht eingebettet wurden.  
@@ -243,8 +239,3 @@ Wir haben die gesamte Pipeline für **Schriftarten in PDF einbetten** während *
 5. Mit den konfigurierten Optionen speichern.
 
 Jetzt können Sie diesen Ablauf in Web‑Services, Desktop‑Utilities oder Batch‑Jobs integrieren, die **Bilder in durchsuchbare PDFs** on‑the‑fly konvertieren müssen. Als Nächstes könnten Sie erkunden, **wie man durchsuchbare PDFs** aus mehrseitigen PDFs oder generierten PDFs erstellt
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

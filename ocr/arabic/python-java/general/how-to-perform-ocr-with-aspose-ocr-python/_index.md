@@ -57,10 +57,6 @@ title: كيفية تنفيذ OCR باستخدام Aspose OCR Python
 url: /ar/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR باستخدام Aspose OCR Python
 
 هل تساءلت يومًا **كيفية إجراء OCR** على إيصال، فاتورة، أو أي مستند ممسوح ضوئيًا باستخدام Python؟ لست وحدك. في العديد من المشاريع الواقعية، استخراج النص من الصور هو الخطوة الأولى نحو الأتمتة، التحليل، أو الأرشفة.  
@@ -274,8 +270,3 @@ if __name__ == "__main__":
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

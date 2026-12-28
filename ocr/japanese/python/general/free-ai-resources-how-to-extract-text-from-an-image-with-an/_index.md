@@ -53,10 +53,6 @@ title: 無料AIリソース：PythonでOCRエンジンを使って画像から�
 url: /ja/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 無料AIリソース: OCRエンジンを使用してPythonで画像からテキストを抽出する
 
 高価なSaaSプラットフォームに支払わずに **画像からテキストを抽出** したいと思ったことはありませんか？ あなたは一人ではありません。領収書、身分証、手書きメモなど、さまざまなプロジェクトで画像からテキストを確実に読み取る方法が必要で、パイプラインはできるだけ軽量にしたいものです。
@@ -300,8 +296,3 @@ Happy coding, and may your OCR pipelines be ever accurate and resource‑light!
 - [Aspose OCR を使って画像からテキストを抽出する – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for Java で URL から画像テキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR を使用した言語選択付き C# の画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

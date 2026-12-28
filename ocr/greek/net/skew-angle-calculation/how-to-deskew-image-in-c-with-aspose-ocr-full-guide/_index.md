@@ -24,10 +24,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας σε C#
 url: /el/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση Εικόνας σε C# – Πλήρες Μάθημα Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση εικόνας** που προέρχεται από έναν σαρωτή που είναι λίγο στραβός; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η πηγή της εικόνας είναι κλινόμενη με μερικές μοίρες, περιέχει θόρυβο τύπου αλατιού‑πιπεριού, και πρέπει ακόμη να διαβαστεί ως απλό κείμενο.  
@@ -252,8 +248,3 @@ class Preprocess
 - Ενσωμάτωση ανίχνευσης γλώσσας για πολυγλωσσικά έγγραφα.
 
 Δοκιμάστε αυτές τις ιδέες, και μη διστάσετε να ρυθμίσετε τις παραμέτρους των φίλτρων ώστε να ταιριάζουν στις δικές σας σαρώσεις. Καλή προγραμματιστική δουλειά, και εύχομαι οι εικόνες σας να είναι πάντα τέλεια ευθείες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

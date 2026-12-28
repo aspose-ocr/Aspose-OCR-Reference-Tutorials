@@ -20,10 +20,6 @@ title: 如何在 C# 中执行 OCR – 多语言指南
 url: /zh/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 多语言指南
 
 是否曾经想过 **如何在包含多种语言的图像** 上执行 OCR？也许你手头有一张俄文收据和一张印地语传单并排放置，需要一次性获取两者的文本，而不必切换不同的工具。这是处理国际文档的用户常见的痛点。  
@@ -215,8 +211,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 祝编码愉快，愿你的文本提取之旅毫无错误！ 
 
 ![如何执行 OCR 示例](/images/ocr-demo.png "如何执行 OCR 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

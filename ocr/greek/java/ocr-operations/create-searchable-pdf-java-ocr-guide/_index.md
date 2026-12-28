@@ -25,10 +25,6 @@ title: Δημιουργία Αναζητήσιμου PDF – Οδηγός Java O
 url: /el/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF – Οδηγός Java OCR
 
 Ποτέ χρειάστηκε να **create searchable PDF** αρχεία από μια στοίβα σαρωμένων βιβλίων αλλά νιώσατε κολλημένοι στο πρώτο εμπόδιο; Δεν είστε οι μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν τα PDF τους μοιάζουν με στατικές εικόνες και δεν μπορούν να ευρετηριαστούν από εργαλεία αναζήτησης. Τα καλά νέα; Με λίγες γραμμές Java και μια μηχανή OCR που μπορεί να αξιοποιήσει την GPU σας, μπορείτε να μετατρέψετε αυτά τα PDF‑μόνο‑εικόνας σε πλήρως αναζητήσιμα έγγραφα σε ελάχιστο χρόνο.
@@ -243,8 +239,3 @@ Give it a try, tweak the settings to match your hardware, and let the searchable
 ---
 
 ![Διάγραμμα δημιουργίας αναζητήσιμου PDF](https://example.com/images/create-searchable-pdf.png "Παράδειγμα δημιουργίας αναζητήσιμου PDF"){: alt="διάγραμμα ροής δημιουργίας αναζητήσιμου PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: OCR phụ đề video trong C# – Hướng dẫn toàn diện
 url: /vi/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR phụ đề video trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **video subtitle ocr** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang số hoá các bản ghi bài giảng, trích xuất phụ đề từ video đào tạo, hay chỉ đơn giản tò mò về cách đọc văn bản từ video, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng C# và Aspose.OCR.  
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: วิธีจดจำข้อความในภาพ PNG ด้�
 url: /th/java/ocr-operations/how-to-recognize-text-png-images-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความในไฟล์ PNG ด้วย Java OCR
 
 หากคุณต้องการ **จดจำข้อความ PNG** ในแอปพลิเคชัน Java คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมรัน คุณจะได้เห็นวิธีโหลดภาพ, รัน OCR, และแสดงสตริงที่สกัดออกมา—ทั้งหมดในไม่กี่บรรทัดของโค้ด
@@ -212,8 +208,3 @@ System.out.println(text);
 - [Learn how to recognize text from PNG images using Aspose OCR in Java – Extract text efficiently](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Extract text from image – convert PNG to text in Java](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

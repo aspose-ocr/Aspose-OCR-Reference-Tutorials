@@ -19,10 +19,6 @@ title: استخراج النص من ملف TIFF – دليل بايثون الك
 url: /ar/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من TIFF – دليل بايثون كامل
 
 هل تحتاج إلى **استخراج النص من صور TIFF** في مشروع بايثون الخاص بك؟ يوضح لك هذا الدليل كيفية **تحويل TIFF إلى نص** باستخدام مكتبة Aspose OCR، ويقوم بذلك بطريقة يمكن للمبتدئ حتى اتباعها.  
@@ -259,8 +255,3 @@ python extract_tiff_text.py /path/to/your/input.tif
 ![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "استخراج النص من TIFF باستخدام بايثون")
 
 *نص بديل الصورة: استخراج النص من TIFF باستخدام بايثون*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

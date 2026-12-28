@@ -57,10 +57,6 @@ title: Tạo thể hiện AsposeAI trong Python – Hướng dẫn nhanh
 url: /vi/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Instance AsposeAI trong Python – Hướng Dẫn Nhanh
 
 Bạn đã bao giờ tự hỏi làm sao **tạo instance AsposeAI** trong Python mà không phải lục lọi tài liệu? Bạn không phải là người duy nhất. Dù bạn đang tạo mẫu một chatbot hay thêm khả năng thị giác vào ứng dụng, việc đưa thư viện Aspose AI lên và chạy là rào cản đầu tiên bạn phải vượt qua.
@@ -261,14 +257,8 @@ Có câu hỏi về cấu hình tùy chỉnh hoặc logging nâng cao? Hãy đ�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

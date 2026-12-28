@@ -24,10 +24,6 @@ title: स्कैन किए गए फ़ाइलों से खोज �
 url: /hi/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सर्चेबल PDF बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी स्कैन किए हुए पृष्ठों के ढेर से **create searchable PDF** बनाना पड़ा है? शायद आप पुराने अनुबंधों को डिजिटल बना रहे हैं, या आप बस चाहते हैं कि आपके PDF Windows Explorer में सर्चेबल हों। किसी भी तरह, आप संभवतः यह जानना चाहते हैं कि **convert scanned pdf** को ऐसी चीज़ में कैसे बदलें जिसे आप वास्तव में खोज सकें।  
@@ -254,8 +250,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 अब आपके पास एक पूर्ण, प्रोडक्शन‑रेडी रेसिपी है जो किसी भी स्कैन किए हुए दस्तावेज़ को **create searchable pdf** उत्कृष्ट कृति में बदल देती है। OCR इंजन को कॉन्फ़िगर करके, स्रोत लोड करके, पहचान चलाकर, और परिणाम सहेजकर, आपने पूरी पाइपलाइन को कवर किया है—कच्ची इमेज से लेकर सर्चेबल, टेक्स्ट‑एक्सट्रैक्टेबल PDF तक।  
 
 इसे अपने फ़ाइलों के साथ आज़माएँ, DPI या भाषा सेटिंग्स को समायोजित करें, और आप
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

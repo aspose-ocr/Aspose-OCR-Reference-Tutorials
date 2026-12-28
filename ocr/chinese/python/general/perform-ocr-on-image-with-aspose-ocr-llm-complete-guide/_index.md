@@ -31,10 +31,6 @@ title: 使用 Aspose OCR 与 LLM 对图像进行 OCR – 完整指南
 url: /zh/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 与 LLM 对图像执行 OCR – 完整指南
 
 是否曾想 **对图像文件执行 OCR**，却卡在“从哪里开始？”的问题上？你并不孤单——许多开发者在首次接触文档自动化时都会遇到这道墙。好消息是，借助 Aspose OCR 和 Hugging Face 的轻量级 LLM，你只需几行 Python 代码，就能将发票的原始扫描件转换为干净、可搜索的文本。
@@ -247,8 +243,3 @@ engine.dispose()
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

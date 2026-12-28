@@ -66,10 +66,6 @@ title: JavaでOCRのGPUを有効にする方法 – 画像からテキストを�
 url: /ja/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRのGPUを有効にする方法 – 画像からテキストを高速に認識する
 
 Java OCR アプリケーションで GPU アクセラレーションを有効にすると、特に大きな画像や大量のバッチからテキストを抽出する必要がある場合、処理時間を劇的に短縮できます。このチュートリアルでは **GPU の有効化方法**、**画像ファイルからテキストを認識する方法**、そして Aspose OCR ライブラリを使用した **PNG からテキストを抽出する** 正確な手順を学びます。また、精度を向上させる画像前処理オプションを解説し、一般的な「テキストを認識する方法」についての質問にも答えていきます。
@@ -294,8 +290,3 @@ A: `ocrEngine.setDebugMode(true)` を設定してください。コンソール�
 - [Aspose OCR 完全版 Java OCR チュートリアルで画像からテキストを認識する](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java で Aspose OCR ライセンスを設定し検証する方法](/ocr/java/ocr-basics/set-license/)
 - [Aspose.OCR の検出領域モードで Java から画像のテキストを抽出する](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

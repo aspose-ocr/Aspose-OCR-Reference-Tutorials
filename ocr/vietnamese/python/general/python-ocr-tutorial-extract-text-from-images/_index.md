@@ -23,10 +23,6 @@ title: Hướng dẫn OCR bằng Python – Trích xuất văn bản từ hình 
 url: /vi/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Trích xuất văn bản từ hình ảnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để biến một bức ảnh biên lai lộn xộn thành văn bản sạch sẽ, có thể tìm kiếm không? Bạn không phải là người duy nhất. Theo kinh nghiệm của tôi, rào cản lớn nhất không phải là engine OCR mà là việc đưa hình ảnh vào định dạng đúng và trích xuất văn bản thuần túy một cách suôn sẻ.  
@@ -225,8 +221,3 @@ Bây giờ bạn đã thành thạo **python ocr tutorial**, hãy cân nhắc kh
 Hãy tự do thử nghiệm: thử các định dạng hình ảnh khác nhau, điều chỉnh độ tương phản, hoặc chuyển ngôn ngữ. Cảnh quan OCR rất rộng, và những kỹ năng bạn vừa học được là nền tảng vững chắc cho bất kỳ dự án tự động hoá tài liệu nào.
 
 Chúc lập trình vui vẻ, và hy vọng văn bản của bạn luôn dễ đọc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

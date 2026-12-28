@@ -71,10 +71,6 @@ title: Preprocess Image for OCR in C# – Complete Programming Guide
 url: /net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR in C# – Complete Programming Guide
 
 Ever wondered how to **preprocess image for OCR** when the source picture is low‑contrast or noisy? You're not the only one. In many real‑world projects—think scanned invoices, blurry receipts, or old documents—the raw image just isn’t good enough for reliable text extraction.
@@ -333,17 +329,10 @@ We’ve just **preprocess image for OCR** in C# from the ground up: a custom bin
 
 If you follow the steps above, you’ll see noticeably higher accuracy on noisy or low‑contrast documents. Next, try experimenting with different thresholds
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

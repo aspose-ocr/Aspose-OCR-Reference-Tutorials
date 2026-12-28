@@ -50,10 +50,6 @@ title: OCR'yi Nasıl Geliştirirsiniz – Doğruluğu Artırmak İçin Tam Rehbe
 url: /tr/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR'yi Nasıl Geliştirirsiniz – Doğruluğu Artırmak İçin Tam Kılavuz
 
 Çıktı karışık bir karmaşa gibi göründüğünde **how to improve OCR** hiç merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, bir görüntüden gelen ham metnin yazım hataları, eksik karakterler veya garip satır sonlarıyla dolu olduğunda bir çıkmaza girer. İyi haber? Hafif bir post‑processor, bu gürültülü dökümleri OCR motorunuzu değiştirmeden temiz, aranabilir metne dönüştürebilir.
@@ -314,8 +310,3 @@ Bu rehberde gösterilen teknikler üzerine inşa edilen, yakından ilgili konula
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [OCR Doğruluğunu Artırma – OCR'da Alanları Algıla Modu](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

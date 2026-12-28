@@ -23,10 +23,6 @@ title: How to Perform OCR in Java – Auto‑Detect Language and Extract Text
 url: /java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in Java – Auto‑Detect Language and Extract Text
 
 Ever needed to know **how to perform OCR** on a photo that mixes English, Spanish, and maybe some Japanese characters? You're not alone—developers constantly hit that roadblock when their apps have to read text from scanned documents, receipts, or multilingual signs.  
@@ -241,8 +237,3 @@ Remember, the key to smooth **auto detect language OCR** is to let the engine de
 Got a scenario that isn’t covered here? Drop a comment, and let’s troubleshoot together. Happy coding!  
 
 ![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

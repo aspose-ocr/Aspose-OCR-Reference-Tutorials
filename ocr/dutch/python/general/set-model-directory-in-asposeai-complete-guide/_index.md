@@ -46,10 +46,6 @@ title: Modelmap instellen in AsposeAI – Complete gids
 url: /nl/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modelmap instellen in AsposeAI – Complete gids
 
 Heb je je ooit afgevraagd hoe je de **modelmap** voor AsposeAI kunt **instellen** zonder handmatig bestanden te zoeken? Je bent niet de enige. Wanneer je automatische downloads inschakelt, kan de bibliotheek de nieuwste modellen on‑the‑fly ophalen, maar je hebt nog steeds een nette plek nodig waar ze kunnen worden opgeslagen. In deze tutorial lopen we door het configureren van AsposeAI zodat het **modellen automatisch downloadt** en **cacht** waar jij wilt.
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je een licentie instelt en de Aspose.OCR‑licentie verifieert in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Aantal threads instellen om OCR‑nauwkeurigheid te verbeteren in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Hoe je een drempelwaarde instelt in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

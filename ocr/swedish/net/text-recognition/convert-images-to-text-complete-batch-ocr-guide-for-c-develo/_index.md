@@ -23,10 +23,6 @@ title: Konvertera bilder till text – Komplett batch‑OCR‑guide för C#‑ut
 url: /sv/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bilder till text – Komplett batch-OCR-guide för C#-utvecklare
 
 Har du någonsin behövt **konvertera bilder till text** men känt dig fast vid frågan “hur bearbetar jag en hel mapp?”? Du är inte ensam. I många verkliga projekt—tänk fakturadigitalisering, kvittoarkivering eller till och med skanning av handskrivna anteckningar—måste utvecklare **extrahera text från bilder** i stora mängder, inte en fil i taget.  
@@ -207,8 +203,3 @@ Vi har gått igenom allt du behöver för att **konvertera bilder till text** me
 Nästa steg? Prova att kedja de genererade `.txt`‑filerna till en fulltextsökengine som **Lucene.NET**, eller mata dem i en maskininlärningspipeline för sentimentanalys. Du kan också utforska **spara OCR som text** i andra format (CSV, JSON) för att bättre passa efterföljande datamodeller.
 
 Lycka till med kodandet, och må dina bilder alltid förvandlas till ren, sökbar text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

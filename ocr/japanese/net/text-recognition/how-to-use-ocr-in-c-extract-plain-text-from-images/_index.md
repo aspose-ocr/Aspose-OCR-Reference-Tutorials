@@ -21,10 +21,6 @@ title: C#でOCRを使用する方法 – 画像からプレーンテキストを
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – 画像からプレーンテキストを抽出する
 
 .NET プロジェクトで **OCR の使い方** に悩んだことはありませんか？スキャンした領収書が入ったフォルダーや、キリル文字のキャプションが付いたスクリーンショットが数枚、あるいは JPEG からテキストをすぐに取り出したいだけかもしれません。朗報です。Aspose OCR を使えば、この一連の作業がとても簡単になります。
@@ -220,8 +216,3 @@ foreach (var line in ocrResult.Lines)
 本稿では C# で **OCR の使い方** を学び、JPEG から **プレーンテキストを抽出** する方法、**画像を OCR 用に読み込む** 手順、**JPG テキストを認識** する流れ、そして画像から **キリル文字テキスト** を取り出す方法を実演しました。サンプルは単一の NuGet パッケージだけで動作し、マルチランゲージ文書やバッチジョブ、リアルタイムスキャンシナリオへも容易に拡張可能です。
 
 次のステップに挑戦してみませんか？キリル語の代わりにアラビア語を指定したり、`AutoRotate` フラグを試したり、認識結果を検索インデックスに統合したり。可能性は無限です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

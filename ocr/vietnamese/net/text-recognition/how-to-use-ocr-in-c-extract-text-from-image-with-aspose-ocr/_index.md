@@ -24,10 +24,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình ảnh
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy văn bản từ một bức ảnh mà không phải gõ tay chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần *trích xuất văn bản từ hình ảnh* như các tệp PNG, và cách sao chép‑dán thông thường không đủ.  
@@ -254,8 +250,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa đầu ra OCR vào m�
 ---
 
 *Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với các mẹo OCR của bạn. Chúc lập trình vui vẻ!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

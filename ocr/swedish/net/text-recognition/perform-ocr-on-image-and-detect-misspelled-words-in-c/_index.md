@@ -30,10 +30,6 @@ title: Utför OCR på bild och upptäck felstavade ord i C#
 url: /sv/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild och upptäck felstavade ord i C#
 
 Har du någonsin funderat på hur man **perform OCR on image**‑filer utan att dra i håret? Du är inte ensam. Oavsett om du digitaliserar gamla brev, skannar kvitton eller bygger ett smart dokumentflöde, är det första hindret att extrahera ren text från bilder. Den goda nyheten? Med Aspose.OCR kan du sätta ihop en lösning på några minuter, och bonusen är att du också kan **detect misspelled words** och **get spelling suggestions** i samma körning.
@@ -227,17 +223,10 @@ Redo för nästa steg? Prova att byta språk till spanska, mata in en flersidig 
 
 Om du stöter på problem eller har idéer för utökningar, lämna en kommentar nedan. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra fler API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

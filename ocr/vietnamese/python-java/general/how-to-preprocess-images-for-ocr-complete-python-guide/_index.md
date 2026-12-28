@@ -52,10 +52,6 @@ title: Cách Tiền Xử Lý Hình Ảnh cho OCR – Hướng Dẫn Python Toàn
 url: /vi/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tiền Xử Lý Ảnh Cho OCR – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tiền xử lý ảnh cho OCR** để văn bản trở nên trong suốt? Bạn không phải là người duy nhất. Các tài liệu được quét—đặc biệt là những trang tiếng Đức nhiễu—có thể là cơn ác mộng đối với bất kỳ công cụ OCR nào. Tin tốt? Một vài bước tiền xử lý thông minh có thể biến một bản quét mờ, bị vệt thành một hình ảnh sạch, có thể đọc được bởi máy.
@@ -222,14 +218,8 @@ Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách Đặt Giá Trị Ngưỡng Trong Nhận Diện Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cách OCR Ảnh – Thực Hiện OCR Trên Ảnh Trong Nhận Diện Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 청구서에서 OCR 실행 방법 – 파이썬으로 이미지에서 텍
 url: /ko/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 청구서에서 OCR 실행 방법 – Python으로 이미지에서 텍스트 추출
 
 스캔한 청구서에 **OCR을 실행**하고 깨끗하고 검색 가능한 텍스트를 얻는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 원시 OCR 출력에 맞춤법 오류, 깨진 줄 바꿈, 누락된 구두점 등이 뒤섞여 있는 상황에 부딪히곤 합니다. 이번 튜토리얼에서는 **이미지에서 텍스트를 추출**할 뿐만 아니라 **Aspose AI 모델**을 활용한 후처리로 OCR 정확도를 **향상**시키는 풀스택 솔루션을 단계별로 살펴보겠습니다.
@@ -302,8 +298,3 @@ ai.set_post_processor([simple_spell_check, extract_totals], None)
 다양한 청구서 레이아웃—예를 들어 손글씨 영수증이나 스캔된 계약서—으로 직접 실험해 보세요. 동일한 파이프라인이 최소한의 수정만으로도 적용 가능하므로, 잘 구조화된 OCR + AI 조합이 문서 자동화 프로젝트에 얼마나 다재다능한 도구인지 확인할 수 있습니다.
 
 이 가이드가 도움이 되었다면 팀원과 공유하거나 Aspose 패키지를 호스팅하는 레포지토리에 ⭐를 남겨 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

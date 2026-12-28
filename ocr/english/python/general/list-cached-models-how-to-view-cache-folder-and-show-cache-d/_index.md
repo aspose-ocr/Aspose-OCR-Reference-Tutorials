@@ -23,10 +23,6 @@ title: list cached models – how to view cache folder and show cache directory
 url: /python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # list cached models – quick guide to view cache directory
 
 Ever wondered how to **list cached models** on your workstation without digging through obscure folders? You're not the only one. Many developers hit a wall when they need to verify which AI models are already stored locally, especially when disk space is at a premium. The good news? In just a handful of lines you can both **list cached models** and **show cache directory**, giving you full visibility into your cache folder.
@@ -211,8 +207,3 @@ We’ve covered everything you need to **list cached models**, **show cache dire
 Next, you might explore **how to clear the cache** programmatically, or integrate these calls into a larger deployment pipeline that validates model availability before launching inference jobs. Either way, you now have the foundation to manage local AI model storage with confidence.
 
 Got questions about a specific AI SDK? Drop a comment below, and happy caching!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

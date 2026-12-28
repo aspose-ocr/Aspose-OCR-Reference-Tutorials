@@ -30,10 +30,6 @@ title: Jak provést OCR PDF pomocí Aspose OCR Cloud – Kompletní průvodce
 url: /cs/python-java/general/how-to-ocr-pdf-with-aspose-ocr-cloud-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR PDF pomocí Aspose OCR Cloud – Kompletní průvodce
 
 Už jste se někdy ptali, **jak provést OCR PDF** soubory bez boje s těžkými desktopovými nástroji? Nejste sami – mnoho vývojářů narazí na tuto překážku, když potřebují rychlý, programový způsob, jak získat text ze skenovaných dokumentů. Dobrá zpráva? S Aspose OCR Cloud můžete **extrahovat text z PDF**, převést každou stránku na PNG a dokonce **uložit obrázky stránek PDF** pro pozdější použití, vše z přehledného Python skriptu.
@@ -189,7 +185,6 @@ python ocr_pdf.py
 
 Měli byste vidět výpis v konzoli textu každé stránky a sérii PNG souborů
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -197,8 +192,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Převést obrázky na PDF C# – Uložit vícestránkový OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

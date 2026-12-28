@@ -26,10 +26,6 @@ title: Δημιουργία Αναζητήσιμου PDF με Aspose OCR – Ο�
 url: /el/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF – Πλήρες Μάθημα Aspose OCR
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από ένα σκαναρισμένο TIFF αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλές εργασιακές ροές η δυνατότητα **αναγνώρισης κειμένου από εικόνα** και ενσωμάτωσης γραμματοσειρών σε PDF είναι κρίσιμη, ειδικά όταν πρέπει να πληροίτε τις απαιτήσεις συμμόρφωσης PDF/A‑2b για αρχειοθέτηση.  
@@ -217,8 +213,3 @@ class Program
 - Επαληθεύστε την ενσωμάτωση γραμματοσειρών και τη συμμόρφωση αν χρειάζεται.
 
 Αυτή είναι η πλήρης ιστορία. Τώρα έχετε έναν αξιόπιστο, έτοιμο για παραγωγή τρόπο να **convert scanned image to pdf**, εξασφαλίζοντας ότι το κείμενο είναι αναζητήσιμο και το έγγραφο παραμένει μελλοντικά ασφαλές. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

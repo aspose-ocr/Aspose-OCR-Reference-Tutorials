@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 快速從圖片提取文字
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 快速從圖片擷取文字
 
 有沒有想過 **如何使用 OCR** 來從圖片中抽取文字？也許你有掃描過的收據、標誌的螢幕截圖，或是一本印地語報紙的頁面，卻無法直接複製貼上文字。這正是典型的 *從圖片擷取文字* 情境，好消息是你不需要雲端服務或計算機視覺博士學位。
@@ -224,8 +220,3 @@ namespace OcrDemo
 ---
 
 ![如何在範例 JPG 圖片上使用 OCR](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

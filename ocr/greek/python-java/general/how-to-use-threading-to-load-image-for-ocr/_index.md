@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε το threading για τη φ�
 url: /el/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε Threading για Φόρτωση Εικόνας για OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε threading** για να φορτώσετε μια εικόνα για OCR χωρίς να παγώσει η εφαρμογή σας; Είναι ένα σενάριο που εμφανίζεται είτε χτίζετε έναν επιτραπέζιο σαρωτή, μια υπηρεσία web, ή ένα απλό script που επεξεργάζεται τεράστιες εικόνες. Τα καλά νέα; Μερικές γραμμές Python και το σωστό μοτίβο threading θα κρατήσουν το UI σας γρήγορο ενώ η μηχανή OCR κάνει τη μαγεία της.
@@ -206,8 +202,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

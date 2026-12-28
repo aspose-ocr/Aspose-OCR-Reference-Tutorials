@@ -44,10 +44,6 @@ title: OCR için Görüntü Yükleme – PNG Dosyalarında OCR Yapma Tam Rehberi
 url: /tr/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntü Yükleme – PNG Dosyalarında OCR Gerçekleştirme İçin Tam Kılavuz
 
 Hiç **load image for OCR** yapmanız gerekti ama doğru hata ayıklamayı nasıl kuracağınızdan emin olmadınız mı? Yalnız değilsiniz. Birçok projede ilk engel, PNG'yi motorun içine almak ve aynı zamanda motorun içinde neler olduğunu görebilmektir.  
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüyü OCR Yapma – OCR Görüntü Tanıma'da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

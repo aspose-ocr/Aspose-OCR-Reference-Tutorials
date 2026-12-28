@@ -23,10 +23,6 @@ title: كيفية إلغاء إمالة الصورة باستخدام Aspose OCR
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح انحراف الصورة باستخدام Aspose OCR – دليل C# الكامل
 
 تصحيح انحراف الصورة هو عائق شائع عندما تحاول استخراج النص من صورة مائلة. إذا واجهت صعوبة في **preprocess image for OCR**، فستقدر ملفًا نظيفًا ومقوّسًا يَقلل أيضًا **reduces noise** قبل أن **recognize text from image**.  
@@ -217,8 +213,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 لقد غطينا **how to deskew image** باستخدام Aspose OCR، واستعرضنا **preprocess image for OCR** مع تقليل الضوضاء، وأظهرنا طريقة نظيفة لـ **recognize text from image** في C#. من خلال ربط `AdaptiveDeskewFilter`، `NoiseReductionFilter`، و`ColorChannelFilter` الاختياري، تحصل على خط أنابيب قوي يعمل على معظم الصور الواقعية.
 
 ما الخطوة التالية؟ جرّب استبدال فلتر القناة الحمراء بـ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hur man kör OCR på bild med Aspose OCR och ökar noggrannheten
 url: /sv/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör OCR på bild med Aspose OCR och förbättrar noggrannheten
 
 Om du behöver **köra OCR på bild**-filer i Python visar den här guiden ett komplett, produktionsklart arbetsflöde. Du kommer att se hur du konfigurerar OCR-modellen, extraherar text från fakturabilder och förbättrar OCR‑noggrannheten med Asposes AI‑postprocessor.
@@ -239,8 +235,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man kör OCR på fakturor – Extrahera text från bild med Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

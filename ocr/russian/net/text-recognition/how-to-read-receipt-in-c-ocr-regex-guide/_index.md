@@ -22,10 +22,6 @@ title: Как считывать чек в C# — руководство по 
 url: /ru/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать чек в C# – руководство по OCR + Regex
 
 Задумывались ли вы когда‑нибудь **как считывать чек** с изображений без ручного ввода каждой строки? Во многих приложениях для малого бизнеса необходимо извлечь общую сумму из фотографии чека, а делать это вручную противоречит цели автоматизации. Хорошая новость? С Aspose OCR вы можете позволить движку выполнить тяжелую работу, а простое регулярное выражение найдёт общую сумму. В этом руководстве мы пройдём через **process receipt with OCR**, извлечём сумму с помощью regex и получим готовое к использованию значение общей суммы.
@@ -305,8 +301,3 @@ Match last = matches.Count > 0 ? matches[matches.Count - 1] : null;
 Готовы к следующему шагу? Попробуйте расширить решение, чтобы извлекать отдельные позиции, автоматически рассчитывать налог или интегрировать с API учёта расходов. И если встретите чек, который ломает шаблон, помните, что подход **regex find total** — лишь отправная точка; вы всегда можете подправить шаблон под свои локальные требования.
 
 Happy coding, and may your receipt‑processing be fast, accurate, and completely automated!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

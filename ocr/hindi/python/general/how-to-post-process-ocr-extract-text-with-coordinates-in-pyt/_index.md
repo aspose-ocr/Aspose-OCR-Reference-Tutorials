@@ -23,10 +23,6 @@ title: OCR को पोस्ट‑प्रोसेस कैसे करे
 url: /hi/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR को पोस्ट‑प्रोसेस कैसे करें – Python में कॉर्डिनेट्स के साथ टेक्स्ट निकालें
 
 क्या आपको कभी **how to post‑process OCR** परिणामों की जरूरत पड़ी है क्योंकि कच्चा आउटपुट शोरयुक्त या गलत‑संरेखित था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—इनवॉइस स्कैनिंग, रसीद डिजिटाइज़ेशन, या यहाँ तक कि AR अनुभवों को बढ़ाने में—OCR इंजन आपको कच्चे शब्द देता है, लेकिन आपको उन्हें साफ़ करना पड़ता है और यह ट्रैक रखना पड़ता है कि प्रत्येक शब्द पेज पर कहाँ स्थित है। यही वह जगह है जहाँ एक structured output मोड और AI‑ड्रिवेन पोस्ट‑प्रोसेसर मिलकर चमकते हैं।
@@ -249,8 +245,3 @@ python ocr_postprocess_demo.py
 अब आपके पास **how to post‑process OCR** और विश्वसनीय रूप से **extract text with coordinates** के लिए एक ठोस, एंड‑टू‑एंड रेसिपी है। Structured output को सक्षम करके, परिणाम को AI सुधार लेयर से गुजारकर, और मूल बाउंडिंग बॉक्स को संरक्षित रखकर, आप शोरयुक्त OCR स्कैन को साफ़, स्पैशियल‑अवेयर टेक्स्ट में बदल सकते हैं जो PDF जेनरेशन, डेटा एंट्री ऑटोमेशन, या ऑगमेंटेड‑रियलिटी ओवरले जैसे डाउनस्ट्रीम टास्क के लिए तैयार है।
 
 अगले कदम के लिए तैयार? स्टब AI को OpenAI `gpt‑4o‑mini` कॉल से बदलें, या पाइपलाइन को FastAPI में इंटीग्रेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

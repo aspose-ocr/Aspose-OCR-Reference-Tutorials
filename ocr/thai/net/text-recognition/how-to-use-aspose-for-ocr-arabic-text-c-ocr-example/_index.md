@@ -21,10 +21,6 @@ title: วิธีใช้ Aspose สำหรับ OCR ข้อความ
 url: /th/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose สำหรับ OCR ข้อความภาษาอาหรับ – ตัวอย่าง C# OCR
 
 การใช้ Aspose สำหรับ OCR ข้อความภาษาอาหรับเป็นคำถามที่พบบ่อยเมื่อคุณต้องการดึงอักขระที่อ่านได้จากป้าย, ใบเสร็จ, หรือกราฟิกที่เขียนจากขวาไปซ้าย หากคุณเคยมองภาพหน้าร้านที่เบลอและสงสัยว่าตัวอักษรดูเหมือนอักษรไร้ความหมาย คุณไม่ได้อยู่คนเดียว ในบทแนะนำนี้เราจะพาไปผ่าน **c# ocr example** ที่สกัดข้อความจากไฟล์ภาพและจดจำข้อความภาษาอาหรับอย่างแม่นยำโดยใช้ไลบรารี Aspose OCR
@@ -217,8 +213,3 @@ Aspose OCR สามารถทำงานบนบิตแมพที่ส
 A: ใช่, Aspose.OCR รองรับ .NET Framework 4.5 ขึ้นไป; เพียงอ้างอิง DLL ที่เหมาะสม.
 
 **Q: ถ้าภาพของฉันเป็นระดับสีเทา**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: gambar ke teks c# – Aspose OCR dengan unduhan dinonaktifkan
 url: /id/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – Panduan Lengkap Aspose OCR
 
 Pernah mencoba mengubah gambar yang dipindai menjadi teks yang dapat diedit menggunakan **image to text c#**, hanya untuk menemui kendala ketika perpustakaan mencoba mengunduh paket bahasa secara otomatis? Anda bukan satu-satunya. Di banyak lingkungan produksi Anda ingin menjaga semuanya offline—tanpa panggilan jaringan yang tak terduga, tanpa latensi tersembunyi. Itulah mengapa panduan ini menunjukkan secara tepat cara **load image OCR**, mematikan fitur **disable automatic download**, dan akhirnya **extract Cyrillic text** dengan Aspose OCR.  
@@ -233,8 +229,3 @@ Akurasi OCR menurun dengan kualitas gambar yang buruk. Lakukan pra‑pemrosesan 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

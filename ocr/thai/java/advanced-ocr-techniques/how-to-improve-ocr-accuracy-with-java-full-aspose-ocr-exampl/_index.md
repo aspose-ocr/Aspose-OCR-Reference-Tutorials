@@ -67,10 +67,6 @@ title: วิธีเพิ่มความแม่นยำของ OCR �
 url: /th/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุงความแม่นยำของ OCR ด้วย Java – ตัวอย่างเต็มของ Aspose OCR
 
 เคยสงสัย **วิธีปรับปรุงผลลัพธ์ของ OCR** เมื่อสแกนของคุณดูเป็นความยุ่งเหยิงหรือไม่? คุณไม่ได้เป็นคนเดียว เอกสารที่มีเสียงรบกวน, แสงไม่สม่ำเสมอ, และข้อความที่คอนทราสต์ต่ำสามารถทำให้เครื่อง OCR ที่สมบูรณ์แบบกลายเป็นเกมเดา ข่าวดีคือ? พายป์ไลน์การเตรียมข้อมูลล่วงหน้าที่ชาญฉลาดสามารถเปลี่ยนภาพที่สั่นคลอนเหล่านั้นให้เป็นข้อความที่สะอาดและอ่านได้โดยเครื่อง
@@ -287,8 +283,3 @@ Aspose OCR จะเปลี่ยนภาพสีเป็นระดับ
 - [วิธีตั้งค่าใบอนุญาตและตรวจสอบใบอนุญาต Aspose.OCR ใน Java](/ocr/english/java/ocr-basics/set-license/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธีคำนวณมุมเอียงใน Java ด้วย Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

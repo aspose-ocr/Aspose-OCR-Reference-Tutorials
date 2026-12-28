@@ -40,10 +40,6 @@ title: 如何在 Python 中辨識手寫文字 – 完整 OCR 指南
 url: /zh-hant/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中辨識手寫文字 – 完整 OCR 指南
 
 有沒有想過 **如何在手機拍攝的相片中辨識手寫文字**？你並不孤單。許多開發者在需要提取手寫筆記、簽名或塗鴉以進行資料輸入時，都會碰到同樣的難題。好消息是？只要幾行 Python 程式碼，就能把雜亂的掃描檔轉換成乾淨、可搜尋的文字。
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 從影像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose OCR 從串流執行影像文字提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

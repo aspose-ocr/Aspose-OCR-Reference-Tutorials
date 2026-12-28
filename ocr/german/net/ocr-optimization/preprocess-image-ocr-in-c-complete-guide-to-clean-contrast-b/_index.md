@@ -24,10 +24,6 @@ title: Bild‑OCR in C# vorverarbeiten – Komplettanleitung zur sauberen, kontr
 url: /de/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild‑OCR vorverarbeiten – Saubere, kontrastverstärkte Textextraktion in C#
 
 Hatten Sie schon einmal das Bedürfnis, **preprocess image OCR** durchzuführen, weil das Quellbild schief, verrauscht oder einfach schwer lesbar ist? Sie sind nicht allein. In vielen realen Projekten – denken Sie an das Scannen von Belegen, das Digitalisieren alter Dokumente oder das Einspeisen von Daten in eine Machine‑Learning‑Pipeline – ist das Rohbild selten perfekt poliert.  
@@ -216,8 +212,3 @@ Viel Spaß beim Coden und möge Ihr OCR‑Ergebnis kristallklar sein!
 
 *Image illustrating the preprocessing pipeline*  
 ![Vorverarbeitungs‑OCR‑Workflow](https://example.com/ocr-workflow.png "Vorverarbeitungs‑OCR‑Workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

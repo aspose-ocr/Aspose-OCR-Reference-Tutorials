@@ -25,10 +25,6 @@ title: Kép konvertálása JSON formátumba Aspose OCR C# útmutatóval
 url: /hu/net/text-recognition/convert-image-to-json-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép JSON formátumba konvertálása Aspose OCR C# útmutatóval
 
 Valaha szükséged volt **convert image to JSON**-ra, de nem tudtad, melyik könyvtár adja meg egyszerre a nyers szöveget és a szavak pontos koordinátáit? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor képfájlokból – különösen nyugtákból – próbál szöveget kinyerni, miközben egy gép‑olvasható JSON terhet is igényelnek a további feldolgozáshoz.
@@ -250,8 +246,3 @@ Most megmutattuk, hogyan **convert image to JSON** Aspose OCR használatával C#
 Mi a következő? Próbáld meg a JSON-t egy front‑end nézőbe betáplálni, amely kiemeli a szavakat, vagy küldd az adatot egy gépi‑tanulási modellnek, amely a nyugták tételeit osztályozza. Kísérletezhetsz más nyelvekkel, magasabb DPI beállításokkal, vagy több kép kötegelt feldolgozásával egy ciklusban.
 
 Ha bármilyen problémába ütközöl, emlékezz a fájlútvonalakra, DPI-re és a nyelvtömbökre vonatkozó tippekre. Nyugodtan hagyj megjegyzést vagy nyiss egy issue-t a GitHub repóban, amelyet ehhez a demóhoz hozol létre. Boldog kódolást, és élvezd a képek strukturált JSON‑ná alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

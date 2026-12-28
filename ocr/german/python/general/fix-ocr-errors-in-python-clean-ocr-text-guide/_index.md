@@ -23,10 +23,6 @@ title: OCR-Fehler in Python beheben – Leitfaden zur Bereinigung von OCR-Text
 url: /de/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Fehler in Python beheben – Leitfaden zum Bereinigen von OCR-Text
 
 Haben Sie schon einmal auf eine gescannte Rechnung gestarrt und gedacht, *„Wie behebe ich OCR‑Fehler, bevor ich das in meine Datenbank einspiele?“* Sie sind nicht allein. In der Welt der Dokumenten‑Automatisierung kann ein einziges falsch gelesenes Zeichen eine gesamte Pipeline zum Stillstand bringen, daher ist es essenziell, **zu lernen, wie man OCR‑Ausgaben bereinigt**.  
@@ -215,8 +211,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, einen Regex‑Validator für P
 ---
 
 *Viel Spaß beim Coden, und mögen Ihre OCR‑Pipelines fehlerfrei bleiben!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

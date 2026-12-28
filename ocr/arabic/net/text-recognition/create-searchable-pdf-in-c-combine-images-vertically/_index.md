@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث في C# – دمج الصور �
 url: /ar/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في C# – دمج الصور عموديًا
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من مجموعة من ملفات PNG الممسوحة ضوئيًا لكن لم تعرف من أين تبدأ؟ لست وحدك. في العديد من مشاريع أتمتة المستندات تكون النقطة الأكثر إزعاجًا هي تحويل مجموعة من ملفات الصور إلى PDF واحد مرتب وقابل للبحث يمكنك فهرسته ومشاركته.
@@ -220,8 +216,3 @@ canvas.Save("combined_manual.png");
 جرّبه، جرب مرشحات مختلفة، وشاهد خط أنابيب أتمتة المستندات يصبح أكثر سلاسة. إذا واجهت أي مشاكل، اترك تعليقًا—برمجة سعيدة!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

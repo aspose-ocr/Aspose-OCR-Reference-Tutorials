@@ -24,10 +24,6 @@ title: Como Corrigir a Inclinação de Imagem – Guia de OCR Acelerado por GPU
 url: /pt/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem – Guia de OCR Acelerado por GPU
 
 Já se perguntou **como desinclinar imagem** quando seus recibos chegam em um ângulo estranho? Você não está sozinho; uma foto inclinada pode transformar um recibo perfeitamente legível em uma bagunça incompreensível. A boa notícia é que, com algumas linhas de Python, você pode desinclinar automaticamente, aumentar o contraste e extrair texto puro limpo — sem precisar do Photoshop manualmente.  
@@ -202,8 +198,3 @@ Percorremos **como desinclinar imagem** usando um motor OCR acelerado por GPU, d
 Experimente com alguns dos seus próprios recibos, ajuste o nível de contraste e deixe o OCR fazer o trabalho pesado. Se encontrar alguma peculiaridade, volte à tabela de casos de borda acima — a maioria dos problemas se resolve com um pequeno ajuste.
 
 Boa codificação, e que suas imagens estejam sempre retas e brilhantes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

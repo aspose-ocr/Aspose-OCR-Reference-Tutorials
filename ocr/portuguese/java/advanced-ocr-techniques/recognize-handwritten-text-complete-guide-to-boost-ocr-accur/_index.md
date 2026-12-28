@@ -50,10 +50,6 @@ title: Como executar OCR em imagem e reconhecer texto manuscrito
 url: /pt/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como executar OCR em imagem e reconhecer texto manuscrito
 
 Já precisou **reconhecer texto manuscrito** a partir de uma foto, mas continuava obtendo gibberish? Você não está sozinho. Em muitos projetos—aplicativos de captura de recibos, aplicativos de anotações ou ferramentas de arquivamento—OCR de manuscritos pode parecer perseguir um alvo em movimento.  
@@ -310,10 +306,3 @@ for (String path : imagePaths) {
 - [Exemplo Aspose Ocr Java Reconhecer Texto de Imagem Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Pré‑processar Imagem Ocr em Java Aumentar Precisão Extrair Texto](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Como Habilitar GPU para Ocr em Java Reconhecer Texto de Imagem](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

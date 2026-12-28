@@ -19,10 +19,6 @@ title: TIFFのOCR方法 – 大きなTIFFをストリーミングし、Javaで�
 url: /ja/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr tiff – 大きな TIFF をストリーミングしテキストタイルを抽出する Java
 
 一度にメモリに読み込めないほど大きな **how to ocr tiff** ファイルについて考えたことはありますか？ あなただけではありません。多くの開発者が TIFF 画像が何十ものタイルに分割され、通常の `ocrEngine.recognize()` 呼び出しが失敗して壁にぶつかります。  
@@ -225,8 +221,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 次のステップは？ `"en"` を別の言語コードに置き換えてみる、あるいは異なる画像フォーマット（`.png`, `.jpg`）で実験してみる。OCR 結果を検索インデックスや PDF ジェネレータに直接流し込むことも可能です。パターンは変わりません：ストリーム → 結合 → 認識。
 
 タイルが数百に増えるケースやエラーハンドリングで困ったことがあれば、下のコメント欄で質問してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

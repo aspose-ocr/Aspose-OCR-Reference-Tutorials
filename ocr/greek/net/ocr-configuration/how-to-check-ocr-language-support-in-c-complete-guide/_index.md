@@ -86,10 +86,6 @@ title: Έλεγχος υποστήριξης γλώσσας OCR σε C# – Οδ
 url: /el/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος υποστήριξης γλώσσας OCR σε C# – Πλήρης οδηγός
 
 Σε πολλά πραγματικά έργα η μηχανή OCR λειτουργεί στο παρασκήνιο, μετατρέποντας σαρωμένες εικόνες σε αναζητήσιμο κείμενο. Πριν κυκλοφορήσετε μια λύση, χρειάζεστε έναν αξιόπιστο τρόπο για **να ελέγξετε τα μοντέλα γλώσσας OCR** ώστε η λειτουργία να μην αποτυγχάνει σε χρόνο εκτέλεσης. Αυτός ο οδηγός σας δείχνει, βήμα προς βήμα, πώς να ελέγξετε την υποστήριξη γλώσσας OCR σε C# με το Aspose.OCR, γιατί η επαλήθευση είναι σημαντική και πώς να αντιδράσετε όταν λείπει ένα απαιτούμενο πακέτο γλώσσας.
@@ -268,11 +264,6 @@ A: Το Aspose παρέχει ένα REST endpoint για λήψη πακέτω�
 **Tested With:** Aspose.OCR 24.10 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ```csharp
 // FullDemo.cs – complete, runnable example
 using System;
@@ -336,11 +327,3 @@ Press any key to exit...
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να εφαρμόσετε άδεια στο Aspose OCR βήμα-βήμα C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Πώς να ενεργοποιήσετε GPU για Aspose OCR βήμα-βήμα Guide](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

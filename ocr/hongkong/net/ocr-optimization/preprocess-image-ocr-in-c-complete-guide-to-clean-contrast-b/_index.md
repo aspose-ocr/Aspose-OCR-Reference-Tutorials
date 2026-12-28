@@ -20,10 +20,6 @@ title: 在 C# 中預處理圖像 OCR – 完整指南：清晰、增強對比的
 url: /zh-hant/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 預處理影像 OCR – 乾淨、對比增強的文字擷取（C#）
 
 是否曾經需要 **preprocess image OCR**，因為來源圖片傾斜、雜訊太多，或是根本難以辨識？你並不孤單。  
@@ -213,8 +209,3 @@ class Program
 
 *Image illustrating the preprocessing pipeline*  
 ![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

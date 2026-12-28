@@ -24,10 +24,6 @@ title: szöveg olvasása PNG-ből – cirill szöveg kinyerése az Aspose OCR-re
 url: /hu/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg olvasása png‑ből – cirill szöveg kinyerése az Aspose OCR‑rel
 
 Szükséged van **png‑ből szöveg olvasására** és a cirill karakterek kinyerésére? Ebben az útmutatóban megmutatjuk, hogyan olvassunk szöveget png‑ből az Aspose OCR‑rel, hogyan nyerjünk ki cirill szöveget, és hogyan **alakítsuk át a képet szöveggé** néhány C#‑sorral.  
@@ -180,8 +176,3 @@ Most már tudod, hogyan **olvass szöveget png‑ből**, **nyerj ki cirill szöv
 Próbáld ki különböző képekkel, kísérletezz a `Settings` beállításokkal, és figyeld, ahogy alkalmazásaid kereshetővé, többnyelvűvé és sokkal intelligensebbé válnak.  
 
 Boldog kódolást, és nyugodtan hagyj megjegyzést, ha bármilyen problémába ütközöl!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

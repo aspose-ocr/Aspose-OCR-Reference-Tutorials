@@ -29,10 +29,6 @@ title: Tutorial Aspose OCR Java – Koreksi Ejaan Gambar Berisik dengan Cepat
 url: /id/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Koreksi Ejaan Gambar Berisik dengan Cepat
 
 Pernah bertanya-tanya bagaimana mengubah pemindaian yang buram dan penuh bintik menjadi teks yang tajam dan dapat dibaca menggunakan Java? Anda tidak sendirian. Dalam **aspose ocr java tutorial** ini kami akan membahas langkah‑langkah tepat untuk memuat lisensi Anda, mengaktifkan koreksi ejaan, dan mengambil string bersih dari gambar berisik.  
@@ -197,7 +193,6 @@ Jalankan kode tersebut, bereksperimen dengan gambar yang berbeda, dan biarkan me
 
 ![Tangkapan layar output OCR di konsol – aspose ocr java tutorial](/images/ocr-console-output.png "output aspose ocr java tutorial")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -205,8 +200,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/english/java/ocr-basics/set-license/)
 - [Ekstrak Teks Gambar – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

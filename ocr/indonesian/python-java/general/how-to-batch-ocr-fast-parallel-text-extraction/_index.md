@@ -23,10 +23,6 @@ title: 'cara melakukan OCR batch: ekstraksi teks paralel cepat'
 url: /id/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara melakukan batch ocr: ekstraksi teks paralel cepat
 
 Pernah bertanya-tanya **cara melakukan batch ocr** ketika Anda memiliki puluhan halaman yang dipindai, tangkapan layar, dan PDF yang berserakan? Anda bukan satu-satunya—sebagian besar pengembang mengalami hal yang sama: memproses setiap file satu per satu menjadi bottleneck yang menyakitkan.  
@@ -242,8 +238,3 @@ Dari sini Anda dapat:
 * Mengganti thread pool bawaan dengan `asyncio` jika perpustakaan OCR Anda menawarkan API async.  
 
 Terus bereksperimen—ganti dengan Tesseract, Azure Cognitive Services, atau Google Vision, dan Anda akan melihat pola yang sama berlaku. Selamat mencoba OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

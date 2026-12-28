@@ -31,10 +31,6 @@ title: Extrahera text från bild i Python – Känn igen text snabbt
 url: /sv/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i Python – Känn igen text snabbt
 
 Har du någonsin behövt **extrahera text från bild** men inte vetat vilket bibliotek du ska välja? Om du någonsin har frågat dig själv *hur man känner igen text från bild* utan att jonglera med externa verktyg, är du på rätt plats. I den här handledningen startar vi en liten OCR‑motor, pekar den på en bild och drar ut texten—inget mer, inget mindre.
@@ -202,8 +198,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konvertera bild till text – utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extrahera text från bild – OCR‑optimering med Aspose OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Python OCR Tutorial: Tekst uit tabellen extraheren uit afbeeldingen'
 url: /nl/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial: Tabeltekst uit afbeeldingen extraheren
 
 Heb je ooit een **python ocr tutorial** nodig gehad die je echt laat zien hoe je een tabel uit een gescand formulier haalt? Je bent niet de enige. De meeste tutorials stoppen bij algemene tekstelextractie, waardoor je moet raden hoe je dat nette raster met gegevens dat je nodig hebt, kunt isoleren.  
@@ -232,8 +228,3 @@ Elk van deze uitbreidingen bouwt voort op de kernconcepten die in deze **python 
 ---
 
 *Happy coding! Als je ergens tegenaan loopt, laat dan een reactie achter—ik help je graag de extractie fijn af te stemmen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

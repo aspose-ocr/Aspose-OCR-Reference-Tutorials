@@ -22,10 +22,6 @@ title: 'c# OCR tutoriál: Rozpoznání textu z obrázku s předzpracováním'
 url: /cs/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Rozpoznání textu z obrázku s předzpracováním
 
 Už jste se někdy zamýšleli, jak **rozpoznat text z obrázku** v C# aplikaci, aniž byste strávili týdny laděním filtrů? Nejste sami. V tomto **c# ocr tutorial** projdeme kompletním, připraveným příkladem, který nejen načte text, ale také **předzpracuje obrázek pro OCR**, aby zvýšil přesnost.
@@ -224,8 +220,3 @@ V tomto **c# ocr tutorial** jsme probrali vše, co potřebujete k **rozpoznání
 Klidně experimentujte – vyzkoušejte jiný filtr, upravte úroveň kontrastu nebo integrujte výsledek do většího datového pipeline. Tyto koncepty platí pro jakoukoli OCR knihovnu: předzpracování je často rozdílem mezi polovičním načtením faktury a perfektně zachyceným dokumentem.
 
 Máte další otázky? Možná vás zajímá zpracování ručně psaného textu nebo hromadné zpracování tisíců souborů. Napište komentář a podíváme se na tyto scénáře společně. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

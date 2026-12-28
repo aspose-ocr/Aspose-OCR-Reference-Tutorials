@@ -23,10 +23,6 @@ title: Hoe PDF OCR'en in C# – Complete Aspose OCR-tutorial
 url: /nl/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF OCR‑en – Complete Aspose OCR‑tutorial voor C#
 
 Heb je je ooit afgevraagd **hoe je PDF‑bestanden kunt OCR‑en** wanneer de ingebouwde tekstlaag ontbreekt of beschadigd is? Misschien heb je een enorm e‑book en moet je **tekst uit PDF extraheren** zonder handmatig pagina voor pagina te kopiëren. In deze tutorial lopen we een praktische oplossing door die precies dat doet, met Aspose OCR voor C#. Aan het einde kun je **OCR PDF uitvoeren** op elk document—groot of klein—en krijg je schone, doorzoekbare tekst terug.
@@ -247,8 +243,3 @@ Probeer het op je eigen PDF‑bestanden, pas de paginalijst aan, en zie hoe snel
 ---
 
 ![hoe pdf ocren](/images/how-to-ocr-pdf.png "hoe PDF OCR – Aspose OCR‑voorbeeld")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

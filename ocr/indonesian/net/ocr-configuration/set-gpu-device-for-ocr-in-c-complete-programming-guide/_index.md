@@ -25,10 +25,6 @@ title: Mengatur Perangkat GPU untuk OCR di C# – Panduan Pemrograman Lengkap
 url: /id/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Perangkat GPU untuk OCR di C# – Panduan Pemrograman Lengkap
 
 Perlu **mengatur perangkat GPU** untuk pemrosesan OCR yang lebih cepat? Pada panduan ini kami akan menunjukkan cara mengatur perangkat GPU menggunakan Aspose OCR, kemudian mengekstrak teks dari gambar struk dalam beberapa baris kode.  
@@ -236,8 +232,3 @@ Siap untuk langkah selanjutnya? Cobalah bereksperimen dengan:
 Jangan ragu meninggalkan komentar jika Anda menemukan kendala, dan selamat coding!
 
 ![Diagram yang menunjukkan cara mengatur perangkat GPU untuk pemrosesan OCR](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

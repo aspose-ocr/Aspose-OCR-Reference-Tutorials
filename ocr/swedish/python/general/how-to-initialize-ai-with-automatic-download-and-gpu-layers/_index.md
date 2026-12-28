@@ -50,10 +50,6 @@ title: Hur man initierar AI med automatisk nedladdning och GPU‑lager
 url: /sv/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man initierar AI med automatisk nedladdning och GPU‑lager
 
 Att initiera AI är det första steget när du vill köra stora språkmodeller på egen hårdvara. Att aktivera automatisk nedladdning säkerställer att de nödvändiga modellfilerna hämtas utan manuella steg, vilket påskyndar utvecklingscyklerna. Denna handledning visar hur du konfigurerar AsposeAI, anger modellens sökväg, möjliggör automatisk nedladdning och specificerar GPU‑lager för snabbare inferens.
@@ -251,17 +247,10 @@ Varje av dessa ämnen bygger på konfigurationskoncepten som behandlats här, oc
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Lista över maskininlärningsmodeller med Python – Snabbguide](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Hur man räta upp bild – GPU‑accelererad OCR‑guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Hur man ställer in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

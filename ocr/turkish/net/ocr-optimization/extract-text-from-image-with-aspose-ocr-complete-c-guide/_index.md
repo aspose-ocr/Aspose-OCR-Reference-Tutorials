@@ -25,10 +25,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – Tam C# Rehberi
 url: /tr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görselden Metin Çıkarma Aspose OCR ile – Tam C# Rehberi
 
 Görselden **metin çıkarmak** gerektiğinde sonuçların hatalarla dolu olduğunu hiç yaşadınız mı? Yalnız değilsiniz—çoğu geliştirici, kaynak resim eğimli, gürültülü veya düşük kontrastlı olduğunda bu sorunla karşılaşır. İyi haber şu ki, kısa bir ön işleme rutini sarsıntılı bir fotoğrafı OCR için temiz bir kaynağa dönüştürebilir ve Aspose OCR bu süreci çocuk oyuncağı hâline getirir.
@@ -212,8 +208,3 @@ Aspose OCR kullanarak **görselden metin çıkarma** sürecini ve çoğu gerç
 Buradan daha gelişmiş filtreleri keşfedebilir, çok sayfalı belgelerle çalışabilir veya OCR sonuçlarını bir arama indeksine entegre edebilirsiniz. Seçtiğiniz yol ne olursa olsun, temel desen—başlat, ön işle, tanı, tüket—değişmez.
 
 Hazır mısınız? Siyah‑beyaz taramalar için bir `BinarizationFilter` ekleyin ya da çıktıyı bir veritabanına kaydedip aranabilir PDF'ler oluşturun. Kodlamanın tadını çıkarın ve Aspose’a beslediğiniz her görselin net, okunabilir metin döndürmesini dileyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

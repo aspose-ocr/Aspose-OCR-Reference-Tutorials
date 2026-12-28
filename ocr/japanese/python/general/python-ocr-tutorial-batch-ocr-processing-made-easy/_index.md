@@ -20,10 +20,6 @@ title: Python OCRチュートリアル – バッチOCR処理を簡単に
 url: /ja/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR チュートリアル – バッチ OCR 処理を簡単に
 
 実際に何十枚もの PNG ファイルに対して OCR を実行でき、頭を抱えることなく使える **python ocr tutorial** が欲しかったことはありませんか？ あなたは一人ではありません。多くの実務プロジェクトでは **load png image** ファイルを読み込み、エンジンに渡し、作業が終わったら AI リソースをクリーンアップする必要があります。  
@@ -289,8 +285,3 @@ def free_resources():
 これで、**python ocr tutorial** として、**load png image** ファイルを読み込み、**batch OCR processing** を実行し、**free AI resources** を適切に管理する方法を示すチュートリアルが手に入りました。完全で実行可能な例は、**recognize text from image** オブジェクトを正確に認識し、後処理でクリーンアップする方法を示しているので、欠けている部品を探すことなく自分のプロジェクトにコピー＆ペーストできます。
 
 次のステップに進む準備はできましたか？ スタブ化した `aocr` と `ai` モジュールを、`pytesseract` や `torchvision` などの実際のライブラリに置き換えてみてください。また、スクリプトを拡張して JSON 出力したり、データベースに結果をプッシュしたり、クラウドストレージバケットと統合したりすることも可能です。可能性は無限です—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

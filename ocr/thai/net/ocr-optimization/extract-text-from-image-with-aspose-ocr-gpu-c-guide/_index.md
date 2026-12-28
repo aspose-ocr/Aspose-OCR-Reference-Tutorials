@@ -50,10 +50,6 @@ title: OCR ความละเอียดสูงด้วย Aspose OCR & G
 url: /th/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำอักขระด้วยความละเอียดสูงด้วย Aspose OCR & GPU ใน C#
 
 เคยต้องการ **ดึงข้อความจากรูปภาพ** ที่มีขนาดใหญ่ มีสคริปต์ซับซ้อน หรือใช้เวลานานมากในการประมวลผลบน CPU หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอข้อจำกัดด้านประสิทธิภาพเมื่อทำ OCR กับสแกนความละเอียดสูง โดยเฉพาะกับอักขระจีน ข่าวดีคือ Aspose OCR มีเส้นทาง **การจดจำอักขระด้วยความละเอียดสูง** ที่ใช้ GPU ที่รองรับ CUDA ทำให้งานที่ช้าแปลงเป็นการทำงานที่เร็วเกือบทันที
@@ -248,10 +244,3 @@ A: .NET 6.0, .NET 5.0, .NET Core 3.1, และ .NET Framework 4.8 �
 - [สกัดข้อความจากรูปภาพด้วย Aspose OCR GPU C Guide](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [สกัดข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/net/ocr-optimization/)
 - [สกัดข้อความจากรูปภาพ – การตั้งค่า OCR ด้วย Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

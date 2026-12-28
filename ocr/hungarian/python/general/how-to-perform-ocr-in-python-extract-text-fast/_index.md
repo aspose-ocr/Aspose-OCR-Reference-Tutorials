@@ -24,10 +24,6 @@ title: Hogyan hajtsunk végre OCR-t Pythonban – Gyors szövegkivonás
 url: /hu/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t Pythonban – Szöveg gyors kinyerése
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy beolvasott nyugta vagy egy homályos PDF esetén? Nem vagy egyedül. Sok projektben a **szöveg kinyerése képből** szükségessé válik hamarabb, mint később, és a szokásos „mindent kézzel beírni” megközelítés egyszerűen nem skálázható.  
@@ -227,8 +223,3 @@ Most már van egy szilárd, vég‑től‑végig megoldásod arra, **hogyan vég
 Mi a következő? Próbálj meg egy fájlkészletet egy ciklusba betáplálni, kísérletezz különböző nyelvekkel, vagy csatlakoztasd a kimenetet egy PDF‑generáló könyvtárhoz, hogy kereshető PDF‑eket hozz létre. A lehetőségek végtelenek, és a most látott kód egy stabil kiindulópont.
 
 Van kérdésed egy konkrét fájlformátummal kapcsolatban, vagy segítségre van szükséged a biztonsági küszöbök finomhangolásához? Írj egy megjegyzést alább – szívesen segítek finomhangolni az OCR‑csővezetékedet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

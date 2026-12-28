@@ -46,10 +46,6 @@ title: Vytvořte prohledávatelný PDF v Pythonu – kompletní krok‑za‑krok
 url: /cs/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného účtenky, ale nevedeli jste, kde začít? Nejste sami – mnoho vývojářů narazí na stejnou překážku, když poprvé zkusí převést obrázek textu na PDF, které můžete skutečně prohledávat.  
@@ -280,7 +276,6 @@ Začali jsme s jednoduchým obrázkem účtenky, **provedli OCR na obrázku**, e
 
 Máte nápad, který byste chtěli sdílet? Zanechte komentář, fork
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -288,8 +283,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – Krok‑za‑krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Převod obrázků na PDF C# – Uložit vícestránkový OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

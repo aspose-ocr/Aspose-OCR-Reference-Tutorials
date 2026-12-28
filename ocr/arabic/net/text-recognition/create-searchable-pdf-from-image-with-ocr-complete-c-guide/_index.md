@@ -44,10 +44,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة باستخدام 
 url: /ar/net/text-recognition/create-searchable-pdf-from-image-with-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من صورة باستخدام OCR – دليل C# كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئيًا لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك — المطورون يواجهون هذه المشكلة باستمرار عندما يحاولون تحويل إيصالات PNG، أو منشورات متعددة اللغات، أو ملفات PDF قديمة إلى مستندات قابلة للبحث بالنص.
@@ -272,8 +268,3 @@ class PdfExportTutorial
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/hindi/net/text-recognition/recognize-pdf/)
 - [كيفية استخدام Aspose.OCR لإجراء OCR لملف PDF في .NET](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

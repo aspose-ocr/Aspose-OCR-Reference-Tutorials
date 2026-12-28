@@ -51,10 +51,6 @@ title: الكشف التلقائي عن اللغة باستخدام OCR – دل
 url: /ar/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الكشف التلقائي عن اللغة باستخدام OCR – دليل بايثون كامل
 
 هل تساءلت يوماً كيف تجعل محرك OCR *يخمن* لغة المستند الممسوح ضوئياً دون أن تخبره بما يبحث عنه؟ هذا بالضبط ما يفعله **الكشف التلقائي عن اللغة**، وهو تغيير جذري عندما تتعامل مع ملفات PDF متعددة اللغات، أو صور لعلامات الشوارع، أو أي صورة تمزج بين خطوط مختلفة.  
@@ -236,8 +232,3 @@ python automatic_language_detection_ocr.py
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

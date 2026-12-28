@@ -53,10 +53,6 @@ title: Hogyan használjuk az OCR-t C#-ban – Kínai szöveg felismerése JPG-b�
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-recognize-chinese-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#-ban – Kínai szöveg felismerése JPG-ből
 
 Gondolkodtál már azon, **hogyan használjunk OCR-t**, hogy szavakat nyerjünk ki egy telefonoddal készített képből? Nem vagy egyedül. Sok valós projektben – gondoljunk csak a nyugtaolvasókra, fordító alkalmazásokra vagy az automatikus adatbevitelre – gyorsan és megbízhatóan kell **szöveget kinyerni képfájlokból**.
@@ -295,8 +291,3 @@ Van kérdésed a teljesítményhangolással, licenceléssel vagy az OCR webszolg
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [szöveg felismerése képen több nyelvhez az Aspose OCR-rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cara Praproses Gambar untuk OCR – Panduan Python Lengkap
 url: /id/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memproses Gambar untuk OCR – Panduan Python Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara memproses gambar untuk OCR** agar teksnya menjadi sangat jelas? Anda bukan satu‑satunya. Dokumen yang dipindai—terutama halaman Jerman yang berisik—bisa menjadi mimpi buruk bagi mesin OCR mana pun. Kabar baik? Beberapa langkah pra‑pemrosesan cerdas dapat mengubah pemindaian yang buram dan berbutir menjadi gambar bersih yang dapat dibaca mesin.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

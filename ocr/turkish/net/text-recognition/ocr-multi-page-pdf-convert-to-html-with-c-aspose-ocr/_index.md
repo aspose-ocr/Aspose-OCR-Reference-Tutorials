@@ -25,10 +25,6 @@ title: OCR çok sayfalı PDF – C# Aspose OCR ile HTML'ye Dönüştür
 url: /tr/net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr çok sayfalı pdf – C# Aspose OCR ile HTML'ye Dönüştür
 
 Hiç **ocr multi page pdf** dosyalarına ihtiyaç duydunuz ama orijinal düzeni nasıl koruyacağınızdan emin değildiniz mi? Yalnız değilsiniz—çok sayıda geliştirici, PDF'den metin çıkarırken sütunları, tabloları ve görüntüleri korumaya çalıştığında bu engelle karşılaşıyor.  
@@ -233,8 +229,3 @@ Herhangi bir dosyayı Chrome'da açtığınızda kaynak sayfanın sadık bir kop
 Artık **ocr multi page pdf** dosyalarını, **convert pdf to html** ve **extract text from pdf** işlemlerini Aspose OCR ve C# kullanarak tam üretim‑hazır bir çözümle yapabiliyorsunuz. Yaklaşım, şifre korumalı belgeler, büyük toplular ve hatta web API'lerine sorunsuz entegrasyon gibi senaryoları da kapsar; böylece herhangi bir belge‑işleme hattı için esnek bir temel sunar.
 
 Sırada ne var? Gereksiz CSS'i temizleyen bir post‑işleme adımı ekleyebilir, HTML'i bir arama motoru indeksleyicisine besleyebilir ya da şunu deneyebilirsiniz:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

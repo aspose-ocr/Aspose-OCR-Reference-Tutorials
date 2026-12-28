@@ -23,10 +23,6 @@ title: Как исправить наклон изображения и извл
 url: /ru/net/ocr-optimization/how-to-deskew-image-and-extract-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения и извлечь текст в C# – Полное руководство
 
 Когда‑нибудь задавались вопросом **как исправить наклон изображения** перед передачей его в OCR‑движок? Вы не одни. Наклонённый скан может превратить идеальную задачу извлечения текста в угадайку, особенно если изображение также шумное или с низким контрастом. В этом руководстве мы пройдём по точным шагам, чтобы выпрямить, очистить и осветлить изображение, чтобы вы могли **надёжно извлечь текст из изображения**. По пути мы также рассмотрим **как удалить шум**, **как повысить контраст** и, наконец, **как извлечь текст** с помощью Aspose.OCR.
@@ -241,8 +237,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Load Image from Bytes – Complete Python OCR Guide
 url: /python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Image from Bytes – Complete Python OCR Guide
 
 Ever needed to **load image from bytes** in Python but weren’t sure how to get the text out of it? You’re not alone. In many real‑world projects you receive images as raw byte streams—think API responses, message queues, or database blobs—and the next step is usually to **extract text from image**.  
@@ -210,8 +206,3 @@ Feel free to tweak the code, add logging, or integrate it into a Flask API—the
 --- 
 
 *Happy coding, and may your bytes always turn into readable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Pra‑Pemrose
 url: /id/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Pra‑Pemrosesan OCR
 
 Pernah bertanya‑tanya **cara mengoreksi kemiringan gambar** sebelum memberi makan ke mesin OCR? Mungkin Anda pernah mencoba mengenali teks dari gambar hanya untuk mendapatkan output yang berantakan karena foto diambil dengan sudut. Itu adalah masalah umum, terutama ketika Anda menangani struk yang dipindai, formulir, atau dokumen apa pun yang tidak sepenuhnya datar.
@@ -232,8 +228,3 @@ Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
 - [Pra‑proses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Cara Mengatur Nilai Ambang dalam Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

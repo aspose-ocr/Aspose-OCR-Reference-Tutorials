@@ -53,10 +53,6 @@ title: OCR licenc URL betöltése Java-ban – Próbavízjel eltávolítása
 url: /hu/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR licenc URL betöltése Java‑ban – Próbaverzió vízjel eltávolítása
 
 Szükséged volt már **OCR licenc URL betöltésére** egy Java projektben, de minden kimeneten ott volt az idegesítő próbaverzió vízjel? Nem vagy egyedül. Sok vállalati környezetben a vízjel nem csak amatőrnek tűnik – akár a további munkafolyamatokat is megzavarhatja.  
@@ -234,8 +230,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

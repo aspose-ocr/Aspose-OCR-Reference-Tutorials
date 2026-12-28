@@ -20,10 +20,6 @@ title: Känn igen text från bild i C# – bädda in Aspose OCR-licens
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild i C# – bädda in Aspose OCR-licens
 
 Har du någonsin behövt **igenkänna text från bild** i en C#-applikation? Att känna igen text från bild med Aspose OCR är en barnlek när du har bäddat in licensen på rätt sätt. I den här guiden visar vi också hur du **extraherar text med OCR** och svarar på den kvarstående frågan **hur man bäddar in licens** utan att röra filsystemet.
@@ -226,8 +222,3 @@ Du vet nu hur du **igenkänner text från bild** i C# med Aspose OCR, hur du **b
 Vad blir nästa steg? Prova att låta motorn bearbeta en batch av filer, experimentera med språkpaket, eller skicka OCR‑utdata till ett sökindex. Samma mönster—bädda‑in‑licens → initiera motor → ladda bild → känna igen—fungerar för PDF‑filer, flersidiga TIFF‑filer och även live‑kameraströmmar.
 
 Har du frågor om kantfall eller behöver hjälp med att felsöka en knepig bild? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Извлечение текста из изображения на C# �
 url: /ru/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в C# – Полный OCR‑урок
 
 Когда‑то вам нужно **извлечь текст из изображения**, но вы не знали, какая библиотека обеспечит и скорость, и точность? Вы не одиноки — многие разработчики сталкиваются с этим при построении конвейеров оцифровки документов. Хорошая новость: с Aspose OCR вы можете вытянуть текст практически из любого битмапа, а несколько строк кода запустят ускорение на GPU в фоновом режиме.
@@ -205,8 +201,3 @@ namespace ExtractTextFromImageDemo
 Готовы к следующему вызову? Попробуйте отключить флаг GPU, чтобы увидеть разницу в производительности, или поэкспериментируйте с другими форматами изображений, такими как PNG или JPEG. Возможности безграничны — приятного кодинга!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

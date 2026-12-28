@@ -52,10 +52,6 @@ title: Aspose OCR로 PNG에서 텍스트 추출 – 완전 C# 가이드
 url: /ko/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 텍스트 추출하기 – Aspose OCR 완전 C# 가이드
 
 **PNG에서 텍스트를 추출**해야 하는데, 기본적으로 키릴 문자 지원을 하는 라이브러리를 찾기 어려우셨나요? 혼자가 아닙니다. 자동 영수증 처리나 다국어 문서 보관과 같은 프로젝트에서는 **이미지를 텍스트로 변환**하는 것이 일상적인 고민거리입니다.  
@@ -245,8 +241,3 @@ Console.WriteLine("Text saved to extracted_text.txt");
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR에서 사각형 영역을 준비해 이미지 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [URL에서 이미지 가져와 OCR 수행 – 이미지에서 텍스트 변환](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

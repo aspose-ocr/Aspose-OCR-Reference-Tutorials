@@ -23,10 +23,6 @@ title: Cara Menjalankan OCR – Mengekstrak Teks dari Gambar dengan Python
 url: /id/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR – Ekstrak Teks dari Gambar dengan Python
 
 Pernah bertanya‑tanya **cara menjalankan OCR** pada faktur yang dipindai atau tangkapan layar dan mendapatkan teks bersih yang dapat dicari? Anda tidak sendirian. Dalam banyak proyek, kendala utama hanyalah memuat gambar untuk OCR dan kemudian memaksa mesin memahami kata‑kata khusus domain.  
@@ -252,8 +248,3 @@ Jika Anda tertarik pada topik yang lebih maju, lihat tutorial tentang **memuat g
 Coba ganti `invoice_terms.txt` dengan daftar istilah medis, tambahkan karakter Yunani, atau beri mesin foto beresolusi rendah untuk melihat seberapa jauh akurasi dapat ditingkatkan. Semakin banyak Anda bereksperimen, semakin baik Anda memahami trade‑off antara pra‑pemrosesan, kosakata khusus, dan pengaturan mesin.
 
 Selamat coding, semoga hasil OCR Anda selalu tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

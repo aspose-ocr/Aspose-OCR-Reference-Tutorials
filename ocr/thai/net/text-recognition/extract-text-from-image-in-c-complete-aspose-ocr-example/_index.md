@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพใน C# – ตัว�
 url: /th/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน C# – ตัวอย่าง Aspose OCR แบบครบถ้วน
 
 เคยต้องการ **extract text from image** แต่ไม่แน่ใจว่าห้องสมุดใดจะทำให้ UI ของคุณตอบสนองได้? คุณไม่ได้อยู่คนเดียว ในหลายแอปพลิเคชันเดสก์ท็อปหรือเว็บ เมื่อคุณเรียกใช้ขั้นตอน OCR ที่หนักหน่วง ทั้งเธรดจะหยุดทำงาน—จนกระทั่งคุณค้นพบความสามารถแบบ async ของ Aspose OCR.  
@@ -246,8 +242,3 @@ class AsyncOcrExample
 ---
 
 *Happy coding! หากคุณเจอปัญหาใด ๆ ขณะพยายาม **extract text from image**, ฝากคอมเมนต์ด้านล่าง—มาช่วยกันแก้ไขกันเถอะ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

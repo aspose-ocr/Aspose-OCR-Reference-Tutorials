@@ -25,10 +25,6 @@ title: JPG'den Aranabilir PDF Nasıl Oluşturulur – Adım Adım Rehber
 url: /tr/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG'den Aranabilir PDF Oluşturma – Tam C# Öğreticisi
 
 Bir belgenin fotoğrafından **searchable pdf** nasıl oluşturulacağını hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak taranmış görüntüleri metin‑aranabilir PDF'lere zahmetsizce dönüştürmek zorunda. Bu rehberde tam olarak bunu göstereceğiz, ayrıca **convert jpg to pdf with ocr**, **create pdf from scanned image**, ve Aspose.OCR kullanarak **generate pdf from ocr** öğrenmenin ekstra faydalarını da ele alacağız.
@@ -175,8 +171,3 @@ Kodu kendi iş akışınıza **dilediğiniz gibi** uyarlayın—belki konsol ç�
 ---
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın, size yardımcı olayım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

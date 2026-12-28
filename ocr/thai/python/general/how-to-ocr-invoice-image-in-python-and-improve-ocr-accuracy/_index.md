@@ -32,10 +32,6 @@ title: วิธีทำ OCR รูปใบแจ้งหนี้ใน Pyth
 url: /th/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปใบแจ้งหนี้ใน Python และปรับปรุงความแม่นยำของ OCR
 
 หากคุณต้องการ **ocr invoice image** ในโครงการ Python คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งานโดยตรง การแนบ AI post‑processor ที่มีน้ำหนักเบาจะทำให้คุณ **improve OCR accuracy** โดยไม่ต้องจ่ายค่าใช้บริการคลาวด์ ด้วยความช่วยเหลือจาก **free AI resources**.
@@ -237,8 +233,3 @@ Total Amount: $1,250.00
 - [วิธีจดจำข้อความจากรูปภาพด้วย Python และ Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [แปลงรูปภาพเป็นข้อความ: สกัดข้อความจากรูปภาพด้วย Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: วิธีสกัดข้อความจากรูปภาพด้วย OCR Engine ใน](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

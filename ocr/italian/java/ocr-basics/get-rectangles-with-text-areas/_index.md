@@ -61,12 +61,6 @@ url: /it/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Immagine a Testo Java – Converti Immagine in Testo e Recupera i Rettangoli delle Aree di Testo
 
 ## Introduzione
@@ -212,10 +206,3 @@ In this **aspose ocr java tutorial** you learned how to **convert image to text*
 - [Estrai Testo da Immagini – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/java/ocr-basics/)
 - [Estrai Testo da Immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Converti Immagine in Testo in Java usando Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

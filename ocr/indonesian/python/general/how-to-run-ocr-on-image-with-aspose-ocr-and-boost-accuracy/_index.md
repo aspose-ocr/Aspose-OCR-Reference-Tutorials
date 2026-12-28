@@ -34,10 +34,6 @@ title: Cara menjalankan OCR pada gambar dengan Aspose OCR dan meningkatkan akura
 url: /id/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menjalankan OCR pada gambar dengan Aspose OCR dan meningkatkan akurasi
 
 Jika Anda perlu **menjalankan OCR pada gambar** file di Python, panduan ini menunjukkan alur kerja lengkap yang siap produksi. Anda akan melihat cara mengonfigurasi model OCR, mengekstrak teks dari foto faktur, dan meningkatkan akurasi OCR dengan post‑processor AI Aspose.
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menjalankan OCR pada Faktur – Mengekstrak Teks dari Gambar dengan Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Mengekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konversi Gambar ke Teks: Mengekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

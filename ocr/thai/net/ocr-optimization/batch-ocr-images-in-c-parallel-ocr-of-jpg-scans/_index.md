@@ -23,10 +23,6 @@ title: การทำ OCR รูปภาพเป็นชุดใน C# – 
 url: /th/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำ OCR รูปภาพเป็นชุดใน C# – OCR ขนานของสแกน JPG
 
 เคยต้องการ **batch OCR images** แต่ไม่แน่ใจว่าจะขยายงานให้ครอบคลุมหลายไฟล์อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนามักเจออุปสรรคเมื่อพยายามอ่านข้อความจากสแกนหนึ่งต่อหนึ่ง ข่าวดีคือด้วย Aspose OCR คุณสามารถ **extract text from jpg** files, **read text from scans**, และ **process image list** รายการได้แบบขนานด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -214,8 +210,3 @@ class BatchDemo
 มีคำถามหรืออยากแชร์การปรับแต่งของคุณ? แสดงความคิดเห็นด้านล่าง, แล้วขอให้สนุกกับการเขียนโค้ด!
 
 ![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak uruchomić OCR z Aspose i Hugging Face – Kompletny przewodnik
 url: /pl/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR z Aspose i Hugging Face – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak uruchomić OCR** na stosie zeskanowanych dokumentów, nie tracąc godzin na dopasowywanie ustawień? Nie jesteś sam. W wielu projektach programiści muszą **rozpoznawać tekst ze skanów** szybko, ale napotykają problemy z pobieraniem modeli i przetwarzaniem końcowym.  
@@ -174,8 +170,3 @@ W zaledwie kilku linijkach pokazaliśmy **jak uruchomić OCR** na folderze skan�
 ---
 
 *Miłego kodowania! Jeśli napotkasz problem, zostaw komentarz poniżej lub sprawdź dokumentację Aspose OCR, aby uzyskać bardziej zaawansowane opcje konfiguracji.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

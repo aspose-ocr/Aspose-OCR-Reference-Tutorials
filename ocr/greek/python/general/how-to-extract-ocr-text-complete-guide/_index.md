@@ -24,10 +24,6 @@ title: Πώς να εξάγετε κείμενο OCR – Πλήρης οδηγό
 url: /el/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Κείμενο OCR – Πλήρης Προγραμματιστική Εκμάθηση
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε OCR** από ένα σαρωμένο έγγραφο χωρίς να καταλήξετε σε ένα χάος ορθογραφικών λαθών και σπασμένων γραμμών; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η ακατέργαστη έξοδος από μια μηχανή OCR μοιάζει με ένα ακατάστατο παράγραφο, και ο καθαρισμός του μοιάζει με κουραστική εργασία.  
@@ -275,8 +271,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

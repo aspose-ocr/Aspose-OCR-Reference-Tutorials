@@ -25,10 +25,6 @@ title: Vytvořte prohledávatelný PDF s Aspose OCR – krok za krokem
 url: /cs/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF – Kompletní tutoriál Aspose OCR
 
 Už jste někdy potřebovali **vytvořit prohledávatelný PDF** ze skenovaného TIFF, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha kancelářských pracovních postupech je schopnost **rozpoznat text z obrázku** a vložit písma do PDF klíčová funkce, zejména když musíte splňovat požadavky PDF/A‑2b pro archivaci.  
@@ -216,8 +212,3 @@ Každý z těchto nápadů staví na základních konceptech **ocr image to pdf*
 - V případě potřeby ověřte vložení písem a soulad s normou.
 
 To je celý příběh. Nyní máte spolehlivý, produkčně připravený způsob, jak **convert scanned image to pdf**, zajistit, že text je prohledávatelný, a dokument zůstane budoucnosti odolný. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

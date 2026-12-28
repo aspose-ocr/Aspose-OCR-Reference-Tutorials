@@ -23,10 +23,6 @@ title: Cara Membuat Mesin OCR di C# – Panduan Pengaturan Offline
 url: /id/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Mesin OCR di C# – Panduan Penyiapan Offline
 
 Pernah bertanya‑tanya **bagaimana cara membuat OCR** yang tidak pernah terhubung ke internet? Mungkin Anda sedang membangun aplikasi desktop yang aman, atau Anda sekadar tidak suka panggilan jaringan yang tidak stabil. Bagaimanapun, Anda menginginkan mesin OCR yang sepenuhnya berada di mesin klien.  
@@ -230,8 +226,3 @@ Kami telah membahas semua yang perlu Anda ketahui tentang **bagaimana cara membu
 Siap untuk tantangan berikutnya? Coba ganti model bahasa Inggris dengan bahasa lain, atau bereksperimen dengan langkah pra‑pemrosesan gambar yang berbeda (konversi ke grayscale, deskewing) untuk meningkatkan akurasi. Pola yang sama tetap berlaku—cukup arahkan mesin ke folder sumber daya yang berbeda.
 
 Jika Anda menemui kendala, tinjau kembali tabel kasus tepi di atas atau tinggalkan komentar; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

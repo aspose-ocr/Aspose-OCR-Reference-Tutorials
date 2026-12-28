@@ -22,10 +22,6 @@ title: Tekst extraheren uit PDF – OCR PDF met Python
 url: /nl/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit PDF – OCR PDF met Python
 
 Heb je ooit **tekst uit PDF** moeten extraheren, maar is het bestand slechts een gescande afbeelding? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze PDF's willen omzetten naar doorzoekbare data. Het goede nieuws? Met Aspose OCR voor Python kun je gescande PDF‑tekst in een paar regels converteren, en zelfs **batch OCR PDF verwerking** uitvoeren wanneer je tientallen bestanden moet verwerken.
@@ -209,8 +205,3 @@ engine.dispose()
 ## Volledig end‑to‑end voorbeeld
 
 Alles samengevoegd, hier is een enkele
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaného dokumentu – kompletní 
 url: /cs/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF ze skenovaného dokumentu – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného papíru, ale nevedeli jste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když poprvé čelí hromadě PDF obsahujících jen obrázky. Dobrou zprávou je, že s několika řádky C# a Aspose OCR můžete **převést skenované PDF**, získat skrytý text a získat soubor, který se chová jako jakékoli nativní PDF.  
@@ -243,8 +239,3 @@ Probrali jsme vše, co potřebujete k **vytvoření prohledávatelných PDF** so
 Co dál? Zkuste zpracovávat dávky v background službě, experimentujte s vlastním předzpracováním obrazu nebo vložte extrahovaný text do full‑textového vyhledávače. Možnosti jsou neomezené, jakmile ovládnete základy **jak OCR PDF**.
 
 Pokud se vám tento průvodce líbil, sdílejte ho, zanechte komentář s vaším případem použití nebo prozkoumejte naše další tutoriály o manipulaci s PDF a automatizaci dokumentů. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

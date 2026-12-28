@@ -22,10 +22,6 @@ title: Estrai testo da immagine in C# – Guida OCR offline
 url: /it/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre testo da un'immagine in C# – Guida OCR offline
 
 Hai mai dovuto **estrarre testo da un'immagine** ma odi l'idea di inviare file su Internet? Non sei solo. In molti settori regolamentati i dati non possono lasciare i locali, quindi una soluzione OCR offline diventa essenziale. Questo tutorial ti mostra esattamente come estrarre testo da un'immagine in C# usando la modalità offline di Aspose OCR—senza chiamate di rete, solo elaborazione locale.
@@ -190,8 +186,3 @@ Ognuna di queste estensioni comporterà anche il caricamento di file immagine in
 - Chiama `Recognize()` e hai **estratto testo da un'immagine** con successo.
 
 Provalo, modifica l'array delle lingue e scopri quanto rapidamente puoi trasformare documenti scansionati in testo ricercabile. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

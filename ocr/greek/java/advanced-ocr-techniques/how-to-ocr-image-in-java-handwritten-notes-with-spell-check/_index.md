@@ -71,10 +71,6 @@ title: Πώς να OCR εικόνα σε κείμενο σε Java με χειρ�
 url: /el/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR εικόνας σε κείμενο σε Java με χειρόγραφες σημειώσεις
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR εικόνας σε κείμενο** όταν η πηγή είναι μια γραπτή λίστα αγορών ή ένα σκίτσο σημειώσεων συνάντησης; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές, οι προγραμματιστές χρειάζεται να διαβάζουν χειρόγραφες σημειώσεις και να τις μετατρέπουν σε αναζητήσιμο κείμενο — χωρίς να απαιτείται χειροκίνητη πληκτρολόγηση.  
@@ -319,10 +315,3 @@ public class SpellCorrectExample {
 - [Πώς να κάνετε OCR εικόνας σε Java με χειρόγραφες σημειώσεις και έλεγχο ορθογραφίας](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Προεπεξεργασία εικόνας OCR σε Java για βελτίωση ακρίβειας και εξαγωγή κειμένου](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Εξαγωγή κειμένου από εικόνα με Aspose OCR Java – Γρήγορος οδηγός](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

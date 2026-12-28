@@ -24,10 +24,6 @@ title: Cara Melakukan OCR pada Dokumen TIFF – Panduan Langkah demi Langkah
 url: /id/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR pada Dokumen TIFF – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana melakukan OCR** pada file TIFF yang dipindai tanpa menghabiskan berjam‑jam mencari pustaka yang tepat? Anda tidak sendirian. Banyak pengembang menemui kendala ketika harus mengekstrak teks dari gambar TIFF, terutama ketika kinerja dan pengaturan bahasa penting.
@@ -222,8 +218,3 @@ Itulah panduan singkat dan lengkap tentang **cara melakukan OCR** pada file TIFF
 Silakan bereksperimen: ubah jumlah thread, ganti bahasa, atau alirkan output OCR ke pipeline pemrosesan bahasa alami. Langit adalah batasnya setelah Anda menguasai dasar‑dasarnya.
 
 Masih ada pertanyaan? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

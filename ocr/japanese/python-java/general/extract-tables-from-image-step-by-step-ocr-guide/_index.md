@@ -20,10 +20,6 @@ title: 画像からテーブルを抽出する – ステップバイステッ�
 url: /ja/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテーブルを抽出 – 完全OCRチュートリアル
 
 画像から **extract tables from image** が必要だったことはありませんか？でもどこから始めればいいか分からない…という方は多いです。PDF やスクリーンショットにテーブル形式のデータが含まれていて、編集可能な行と列に変換しなければならないとき、多くの開発者が壁にぶつかります。朗報です！数行の Python コードと信頼できる OCR エンジンさえあれば、画像を数秒で使えるスプレッドシートに変換できます。
@@ -253,8 +249,3 @@ Row2Col1   Row2Col2   Row2Col3
 次のステップは？PDF ページを画像化して OCR にかけてみる、異なる言語やフォントで実験してみる、あるいは DataFrame を直接データベースやレポートツールに流し込むなど、可能性は無限です。
 
 このガイドが役に立ったら、ぜひシェアしたり、SDK をホストしているリポジトリにスターを付けたり、独自のコツをコメントで共有してください。Happy coding、そしてテーブルが常に完璧にパースされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

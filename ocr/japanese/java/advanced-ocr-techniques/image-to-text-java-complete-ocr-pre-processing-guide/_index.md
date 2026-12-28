@@ -23,10 +23,6 @@ title: 画像からテキストへ（Java） – 完全OCR前処理ガイド
 url: /ja/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – 完全な OCR 前処理ガイド
 
 揺れやノイズが多いスキャンを、**image to text java** を使ってきれいで検索可能なテキストに変換したいことはありませんか？ あなただけではありません—開発者は常に、傾いた写真や斑点、コントラストの低い印刷物と格闘しており、これらが OCR の結果を台無しにします。良いニュースは？ Aspose OCR Java の数行のコードで、最も乱れた画像でも **OCR の精度を大幅に向上** させることができます。
@@ -187,8 +183,3 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 次は何をすべきか？ 抽出したテキストを検索インデックスに統合したり、言語モデルの要約器に渡したり、コントラスト強調などの他の前処理フィルタを試したりしてみてください。可能性は無限に広がります。この土台があれば、拡張はとても簡単です。
 
 コーディングを楽しんで、OCR が常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

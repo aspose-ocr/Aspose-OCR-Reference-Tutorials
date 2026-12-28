@@ -23,10 +23,6 @@ title: كيفية تعطيل OCR في C# – دليل Aspose OCR غير المت
 url: /ar/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعطيل OCR في C# – دليل Aspose OCR غير المتصل
 
 هل تساءلت يومًا **كيف يمكنك تعطيل OCR** عندما تحتاج إلى حل غير متصل تمامًا؟ ربما تقوم ببناء تطبيق سطح مكتب آمن لا يمكنه الاعتماد على اتصال شبكة، أو ربما تريد فقط تجنب التحميلات غير المتوقعة. على أي حال، الخبر السار هو أن Aspose OCR يتيح لك إيقاف جلب الموارد تلقائيًا، وتوجيهه إلى مجلد محلي، والحفاظ على كل شيء داخل المؤسسة. في هذا الدرس ستتعرف أيضًا على **استخراج النص من ملفات الصورة** و**تحميل الصورة لـ OCR** بشكل صحيح دون أي مشاكل.
@@ -161,8 +157,3 @@ class OfflineDemo
 هل أنت مستعد للخطوة التالية؟ جرّب معالجة مجلد كامل من ملفات PDF الممسوحة، جرب حزم لغات مختلفة، أو دمج نتيجة OCR في قاعدة بيانات قابلة للبحث. الإعداد غير المتصل الذي أنشأته اليوم هو أساس قوي لأي سير عمل لمعالجة المستندات داخل المؤسسة.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 在 Java 中预处理图像 OCR – 提升准确率并提取文本
 url: /zh/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中预处理图像 OCR – 完整指南
 
 是否曾因 **preprocess image OCR** 而苦恼，因为你的扫描件看起来像一堆斑点和倾斜的文字？你并不孤单。大多数开发者在原始图像噪声大、倾斜或对比度低时会碰壁，OCR 引擎会输出乱码而不是预期的句子。  
@@ -219,8 +215,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 接下来可以做什么？尝试使用其他预处理功能，例如针对二值图像的 `setBinarizationThreshold`，或将多张图像串联为单个批处理作业。你也可以将结果与 Apache Tika 集成进行索引，或输入到语言模型进行情感分析。一旦掌握了 **how to preprocess OCR** 的基础，想象空间无限。  
 
 对特定文件类型或语言有疑问？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

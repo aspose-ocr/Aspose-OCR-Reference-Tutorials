@@ -24,10 +24,6 @@ title: Arapça Görüntülerde OCR Nasıl Yapılır – C# ile Metin Çıkarma
 url: /tr/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arapça Görüntülerde OCR Nasıl Yapılır – Metni C# ile Çıkar  
 
 Arapça görüntülerde **OCR nasıl yapılır** diye hiç merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz—geliştiriciler, sağ‑dan‑sola yazılan görüntü metinlerini okumaları gerektiğinde sürekli bir duvara çarpıyorlar.  
@@ -222,8 +218,3 @@ Artık Arapça görüntülerde **OCR nasıl yapılır**, **Arapça metin nasıl 
 Bir sonraki zorluğa hazır mısınız? Dili İngilizceye değiştirin, bir PDF besleyin veya çıktıyı bir çeviri API'siyle bütünleştirin. Ayrıca büyük veri setleri için `Parallel.ForEach` kullanarak **JPG dosyalarından metin çıkarma** işlemini paralel olarak keşfedebilirsiniz.
 
 Köşe durumları, performans ayarlamaları veya alternatif kütüphaneler hakkında sorularınız mı var? Aşağıya bir yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

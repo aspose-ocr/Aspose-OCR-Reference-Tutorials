@@ -44,10 +44,6 @@ title: Java के साथ छवि से टेक्स्ट पहचा
 url: /hi/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन परिणामों में डोमेन‑स्पेसिफिक शब्द गायब रहे? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे स्कीमैटिक, मैनुअल या लीगल PDF स्कैन करना—बिल्ट‑इन स्पेल‑चेकर जार्गन को सही नहीं समझ पाता।  
@@ -203,8 +199,3 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

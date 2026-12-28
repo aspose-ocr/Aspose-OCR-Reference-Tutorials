@@ -24,10 +24,6 @@ title: Πώς να κάνετε OCR εικόνας σε Python – Μετατρ�
 url: /el/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR σε εικόνα με Python – Μετατρέψτε χειρόγραφη σημείωση σε κείμενο
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR εικόνας** σε αρχεία που περιέχουν ακατάστατη χειρόγραφη; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να μετατρέψουν μια σκαναρισμένη σημείωση σε επεξεργάσιμο κείμενο, ειδικά όταν η σημείωση είναι γραμμένη χειρόγραφα αντί για τυπωμένη. Τα καλά νέα; Με λίγες γραμμές Python μπορείτε να εξάγετε κείμενο από αρχεία εικόνας, να μετατρέψετε τη σημείωση σε κείμενο και ακόμη να ρυθμίσετε λεπτομερώς τη μηχανή για χειρόγραφους χαρακτήρες.
@@ -266,8 +262,3 @@ print(result.text)
 ## Συμπέρασμα
 
 We've answered the core question of **how to OCR image** in Python, demonstrated how to **extract text from image**, and showed a practical way to **convert note to text** using a concise **python OCR example**. By switching the engine to
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

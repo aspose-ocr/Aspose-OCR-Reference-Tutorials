@@ -57,10 +57,6 @@ title: 使用 Aspose OCR Java 将图像转换为 HTML – 完整一步一步指�
 url: /zh/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像转换为 HTML 使用 Aspose OCR Java – 完整分步指南
 
 是否曾需要**将图像转换为 HTML**，以便在浏览器中直接显示扫描的图片？也许你正在构建文档管理门户，并希望浏览器在不先生成 PDF 的情况下渲染提取的布局。根据我的经验，最快的方法是让 Aspose 的 OCR 引擎完成繁重的工作，并请求其输出 HTML。
@@ -332,10 +328,3 @@ ocrEngine.getLanguage().setLanguage(Language.Russian);
 - [将图像转换为文本的 Aspose Ocr Java 分步指南](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [使用 Aspose Ocr Java 提取图像文本指南](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose Ocr Java 示例：快速将图像转换为文本](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

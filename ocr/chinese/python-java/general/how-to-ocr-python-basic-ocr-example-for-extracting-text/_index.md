@@ -20,10 +20,6 @@ title: 如何在 Python 中进行 OCR – 基本 OCR 示例用于提取文本
 url: /zh/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr python – 基础 OCR 示例：提取文本
 
 有没有想过 **how to ocr python**，当你桌面上摆着一张扫描的 TIFF 时该怎么做？你并不是唯一一个盯着一堆图像文件并自问“怎么把文字取出来？”的人。好消息是，只要使用合适的库并遵循几个清晰的步骤，把图片转换成纯文本其实轻而易举。
@@ -184,8 +180,3 @@ Your scanned document’s text appears here, line by line.
 有关于边缘案例、语言包或性能调优的问题吗？在下方留言吧，祝编码愉快！
 
 ![如何使用 OCR Python 示例](/images/ocr-python-example.png "how to ocr python 脚本输出的截图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

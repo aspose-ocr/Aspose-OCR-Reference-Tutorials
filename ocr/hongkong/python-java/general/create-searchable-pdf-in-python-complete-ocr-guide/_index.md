@@ -52,10 +52,6 @@ title: 使用 Python 建立可搜尋 PDF – 完整 OCR 指南
 url: /zh-hant/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立可搜尋的 PDF – 完整 OCR 指南
 
 有沒有需要從掃描的合約 **create searchable PDF**，但不知從何開始？你並不孤單——許多開發者在首次嘗試將點陣圖影像轉換為可文字搜尋的文件時，都會碰到相同的障礙。好消息是，只要使用一個小小的 Python 程式碼，你就可以 **convert image to PDF**，讓 OCR 引擎辨識每個字，最終得到一個完美可搜尋的檔案。
@@ -282,8 +278,3 @@ if __name__ == "__main__":
 - [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
 - [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [將影像轉換為 PDF C# – 儲存多頁 OCR 結果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

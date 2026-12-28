@@ -20,10 +20,6 @@ title: アラビア語のOCR方法 – アラビア語テキスト抽出のた�
 url: /ja/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アラビア語 OCR の方法 – アラビア語テキスト抽出の完全 C# ガイド
 
 設定に時間を費やすことなく、道路標識の写真からアラビア語テキストを **how to OCR Arabic** したいと思ったことはありませんか？ あなたは一人ではありません。言語の方向が右から左に変わり、文字セットがラテン文字でないため、多くの開発者が壁にぶつかります。良いニュースは、Aspose.OCR を使用すれば、数行の C# で **load image for OCR**、**convert image arabic text**、そして **recognize arabic characters** が可能です。
@@ -213,8 +209,3 @@ namespace ArabicOcrSample
 *Image alt text: コンソールに表示されるアラビア語 OCR 出力の例*
 
 コメントで問題に遭遇したり、便利な前処理テクニックを見つけたらぜひ共有してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: دورة بايثون للتعرف الضوئي على الأحرف – �
 url: /ar/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – استخراج النص من الصور
 
 هل تساءلت يومًا كيف تحول صورة إيصال غير مرتبة إلى نص نظيف وقابل للبحث؟ لست وحدك. في تجربتي، أكبر عقبة ليست محرك OCR نفسه بل الحصول على الصورة بالتنسيق الصحيح واستخراج النص العادي دون أي مشاكل.  
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 لا تتردد في التجربة: جرّب صيغ صور مختلفة، عدّل التباين، أو غيّر اللغات. مجال OCR واسع، والمهارات التي اكتسبتها الآن تشكل أساسًا قويًا لأي مشروع أتمتة مستندات.
 
 برمجة سعيدة، ولتكن نصوصك دائمًا قابلة للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

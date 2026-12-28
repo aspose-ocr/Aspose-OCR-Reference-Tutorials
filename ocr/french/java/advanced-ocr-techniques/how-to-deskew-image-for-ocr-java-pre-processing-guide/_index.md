@@ -23,10 +23,6 @@ title: Comment redresser une image pour l’OCR – Guide de prétraitement Java
 url: /fr/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image pour l'OCR – Guide de pré‑traitement Java
 
 Vous vous êtes déjà demandé **comment redresser une image** qui provient d’un scanner avec un angle étrange ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils essaient d’extraire du texte de documents très illustrés. Bonne nouvelle : avec quelques lignes de Java et Aspose OCR, vous pouvez aligner, débruiter et extraire du texte propre sans effort.
@@ -178,8 +174,3 @@ Testez ces idées, expérimentez avec différentes forces de filtre, et vous dis
 ---
 
 *Bon codage ! Si vous rencontrez un problème, laissez un commentaire ci‑dessous—je vous aiderai à affiner les paramètres de redressement et de débruitage.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как выполнить OCR PDF и сделать его поисков
 url: /ru/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознать PDF и сделать его поисковым – Руководство на Python
 
 Когда‑нибудь задумывались **как распознать PDF** файлы, не тратя состояние на коммерческое программное обеспечение? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить отсканированный контракт, счёт‑фактуру или любой PDF, основанный на изображениях, в поисковый документ. Хорошая новость? С несколькими строками кода на Python и Aspose OCR вы можете конвертировать отсканированный PDF, извлечь текст из PDF и, наконец, сделать PDF поисковым за считанные минуты.
@@ -220,8 +216,3 @@ for src in glob.glob("scans/*.pdf"):
 --- 
 
 ![пример как распознать pdf](image-placeholder.png){alt="пример как распознать pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

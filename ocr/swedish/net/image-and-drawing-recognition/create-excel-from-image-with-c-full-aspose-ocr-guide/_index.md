@@ -24,10 +24,6 @@ title: Skapa Excel från bild med C# – Fullständig Aspose OCR-guide
 url: /sv/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel från bild med C# – Fullständig Aspose OCR-guide
 
 Har du någonsin behövt **create excel from image** men varit osäker på var du ska börja? Du är inte ensam; många utvecklare stöter på detta hinder när de hanterar skannade fakturor, kvitton eller tabeller som tagits från PDF-filer. Den goda nyheten är att med Aspose.OCR kan du **convert image to excel** på bara några rader C#—ingen manuell kopiering‑och‑klistring behövs.
@@ -194,8 +190,3 @@ Vi har precis gått igenom ett praktiskt **create excel from image**‑arbetsfl�
 Nu kan du **convert image to excel**, **extract table from image**, och även hantera råtextkonverteringar med minimal ansträngning. Nästa steg är att kedja ihop detta med en fil‑övervakningstjänst så att varje ny skannad faktura som läggs i en mapp automatiskt blir ett kalkylblad. Eller utforska Aspose.Cells för att programatiskt formatera den genererade arbetsboken.
 
 Har du fler frågor om OCR, Excel‑automatisering eller något annat? Lägg en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

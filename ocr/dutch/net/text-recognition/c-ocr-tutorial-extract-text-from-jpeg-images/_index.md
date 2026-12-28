@@ -23,10 +23,6 @@ title: c# OCR‑tutorial – Tekst extraheren uit JPEG‑afbeeldingen
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Tekst extraheren uit JPEG‑afbeeldingen
 
 Heb je ooit een **c# OCR tutorial** nodig gehad om tekst uit een gescande bon of een foto van een document te halen? Je bent niet de enige. In veel real‑world apps—kostenregistraties, geautomatiseerde gegevensinvoer, of zelfs een snelle notitie‑tool—kom je er wel eens achter dat je **tekst uit JPEG**‑bestanden moet **extraheren**.
@@ -164,8 +160,3 @@ Je hebt nu een **c# OCR tutorial** die je stap voor stap door elke fase leidt va
 - **Overschakelen naar een andere OCR‑provider** – de meeste commerciële SDK’s exposen vergelijkbare klassen (`Engine`, `Config`, `Result`), dus het patroon dat je geleerd hebt, is gemakkelijk overdraagbaar.
 
 Probeer het, pas de instellingen aan, en je zult zien hoe snel OCR een betrouwbaar onderdeel van je C#‑toolbox kan worden. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

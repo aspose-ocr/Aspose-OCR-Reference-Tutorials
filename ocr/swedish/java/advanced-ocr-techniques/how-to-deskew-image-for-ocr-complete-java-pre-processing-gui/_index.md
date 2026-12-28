@@ -60,10 +60,6 @@ title: Hur man deskew bild för OCR – komplett Java pre‑processing guide
 url: /sv/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild för OCR – komplett Java-förbehandlingsguide
 
 Har du någonsin undrat **hur man räta upp bild**‑filer innan de matas in i en OCR‑motor? Du är inte ensam. I många verkliga projekt—tänk skannade fakturor, handskrivna formulär eller gamla tidningsarkiv—kan en sned skanning förstöra igenkänningsnoggrannheten. Den goda nyheten? Med bara några rader Java och Aspose OCR‑biblioteket kan du räta upp, rengöra och binarisera dina bilder så att OCR‑motorn läser dem som ett proffs.
@@ -251,10 +247,3 @@ Om du stött på problem eller har idéer för vidare förbättringar, lämna en
 - [Förbehandla bild OCR i Java för att öka noggrannhet och extrahera text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Minska bildbrus i OCR med Aspose fullständig Java‑guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Beräkna snedvinkel med Aspose OCR Java – Full guide](/ocr/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

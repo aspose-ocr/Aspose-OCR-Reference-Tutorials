@@ -77,10 +77,6 @@ title: GPU‑accelerated Aspose OCR를 사용하여 이미지에서 텍스트를
 url: /ko/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-fast-extraction-of-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU 가속 Aspose OCR로 텍스트 추출하기
 
 Ever wondered **how to enable GPU** for OCR and get instant results from a photo? You're not alone. In many computer‑vision projects the bottleneck is the OCR step, especially when you’re dealing with high‑resolution PNG files. The good news is that Aspose OCR lets you turn on GPU acceleration with a single line of code, which can slash processing time dramatically. In this guide you’ll learn to **extract text from image** files, **recognize text from PNG** assets, **read text from photo** inputs, and ultimately **convert image to text** using the Aspose OCR library.
@@ -258,11 +254,3 @@ Aspose OCR에서 **GPU를 활성화하는 방법**을 다루었고, **이미지�
 - [Java에서 GPU를 사용한 OCR 활성화 및 이미지에서 텍스트 추출](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Aspose OCR GPU Java를 사용한 이미지 텍스트 인식](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Java에서 배치 이미지 OCR, PNG 파일에서 빠르게 텍스트 추출](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: जावा के साथ इमेज पर OCR चलाएँ –
 url: /hi/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ इमेज पर OCR चलाएँ – GPU‑संचालित टेक्स्ट एक्सट्रैक्शन
 
 क्या आपको **इमेज फ़ाइलों पर OCR चलाने** की ज़रूरत थी लेकिन Java में शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स पहली बार स्कैन किए हुए रसीद या PNG स्क्रीनशॉट से टेक्स्ट निकालने की कोशिश करते समय इसी समस्या का सामना करते हैं।  
@@ -205,8 +201,3 @@ TOTAL           $8.30
 कोडिंग का आनंद लें, और आपकी रसीदें हमेशा पठनीय रहें!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

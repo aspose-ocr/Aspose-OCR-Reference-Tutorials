@@ -23,10 +23,6 @@ title: Extraer texto de una imagen en C# – Tutorial de OCR asíncrono
 url: /es/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de imagen – Guía completa de OCR asíncrono en C#
 
 ¿Alguna vez necesitaste **extraer texto de una imagen** pero no estabas seguro de qué API elegir? No estás solo. En muchos proyectos del mundo real —piensa en escáneres de facturas, aplicaciones de recibos o utilidades de vista rápida— la capacidad de extraer texto de una foto es un requisito diario.  
@@ -221,8 +217,3 @@ Ahora tienes un ejemplo sólido y completo que muestra cómo **extraer texto de 
 ¿Listo para el siguiente paso? Prueba cambiar a un PDF, experimenta con diferentes idiomas, o canaliza la salida OCR a un índice de búsqueda. Las posibilidades son prácticamente infinitas, y con el patrón asíncrono no bloquearás tu hilo principal mientras el trabajo pesado ocurre en segundo plano.
 
 ¡Feliz codificación, y que tus imágenes siempre sean lo suficientemente nítidas para un OCR preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

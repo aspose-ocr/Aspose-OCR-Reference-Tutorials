@@ -23,10 +23,6 @@ title: Cách sử dụng Aspose OCR cho hình ảnh đa ngôn ngữ
 url: /vi/java/advanced-ocr-techniques/how-to-use-aspose-ocr-for-mixed-language-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose OCR cho Hình Ảnh Đa Ngôn Ngữ
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Aspose** để trích xuất văn bản từ một hình ảnh chứa nhiều ngôn ngữ cùng một lúc chưa? Bạn không đơn độc—các nhà phát triển thường gặp khó khăn khi một hình ảnh pha trộn tiếng Anh, tiếng Nga, tiếng Hindi hoặc bất kỳ chữ viết nào khác. Tin tốt là Aspose OCR xử lý điều này một cách mượt mà, và bạn thậm chí có thể **recognize text from image** nhanh hơn bằng cách thu hẹp tập ngôn ngữ.
@@ -225,8 +221,3 @@ Bước tiếp theo? Hãy thử:
 * Tích hợp engine vào endpoint REST Spring Boot để khách hàng có thể tải lên ảnh và nhận ngay văn bản đã trích xuất.
 
 Chúc lập trình vui vẻ, và mong các pipeline OCR của bạn luôn nhanh, chính xác và đa ngôn ngữ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

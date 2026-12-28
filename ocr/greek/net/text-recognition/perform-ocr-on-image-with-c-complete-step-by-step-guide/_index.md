@@ -52,10 +52,6 @@ title: Εκτέλεση OCR σε εικόνα με C# – Πλήρης οδηγ�
 url: /el/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτελέστε OCR σε εικόνα με C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **εκτελέσετε OCR σε εικόνα** αρχεία χωρίς να ασχοληθείτε με βαριές διεπαφές χρήστη; Δεν είστε ο μόνος. Είτε ψηφιοποιείτε αποδείξεις, εξάγετε δεδομένα από σαρωμένες φόρμες, είτε απλώς χρειάζεστε να μετατρέψετε ένα PNG σε αναζητήσιμο κείμενο, με λίγες γραμμές C# μπορείτε να το πετύχετε.
@@ -235,8 +231,3 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Εξαγωγή κειμένου από εικόνα – Αναγνώριση γραμμής με Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

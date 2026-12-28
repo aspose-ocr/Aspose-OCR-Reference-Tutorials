@@ -60,10 +60,6 @@ title: Extrahera text från bilder i Python med aocr OCR Batch
 url: /sv/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bilder i Python med aocr OCR Batch
 
 Har du någonsin behövt **extrahera text från bilder** men känt dig överväldigad av dussintals små steg? Du är inte ensam. Oavsett om du digitaliserar inskannade formulär, hämtar data från kvitton eller bygger ett sökbart arkiv, kan det kännas som att klättra uppför en brant kulle att få pålitliga OCR‑resultat i stor skala.
@@ -320,17 +316,10 @@ A: Biblioteket levereras med språkpaket. Installera önskat språkmodul (`pip i
 
 Det var allt—nu har du en solid grund
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i egna projekt.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

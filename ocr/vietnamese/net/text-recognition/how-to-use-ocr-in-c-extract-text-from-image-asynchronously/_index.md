@@ -23,10 +23,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình ảnh một cách bất đồng bộ
 
 Bạn đã bao giờ cần **cách sử dụng OCR** trên một biên lai, hoá đơn, hoặc một mẫu quét và tự hỏi tại sao các ví dụ mã bạn tìm thấy đều không đầy đủ hoặc bị kẹt ở chế độ đồng bộ? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế, bạn muốn **trích xuất văn bản từ hình ảnh** mà không làm đóng băng giao diện người dùng, và bạn cũng muốn có sự linh hoạt để chọn ngôn ngữ phù hợp cho việc nhận dạng.  
@@ -218,8 +214,3 @@ Trong một script tự chứa duy nhất, bạn giờ đã có mọi thứ cầ
 Sẵn sàng cho bước tiếp theo? Hãy thử thay `OcrLanguage.English` bằng ngôn ngữ khác, thử nghiệm với các định dạng hình ảnh khác nhau, hoặc kết nối đầu ra với một cơ sở dữ liệu đơn giản. Các khả năng rộng mở như những tài liệu bạn cần đọc.
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

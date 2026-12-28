@@ -21,10 +21,6 @@ title: Korrigera OCR-fel med Aspose OCR & HuggingFace – Fullständig guide
 url: /sv/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korrigera OCR-fel – Komplett Aspose OCR & HuggingFace-handledning
 
 Har du någonsin behövt **korrigera OCR-fel** men känt dig fast efter den råa utskriften? Du är inte ensam. Många utvecklare stöter på förvrängda tecken när de extraherar text från skannade dokument, särskilt när källan innehåller handskrift eller lågkontrastteckensnitt.  
@@ -188,8 +184,3 @@ Nästa steg kan vara att experimentera med:
 - Kombinera den korrigerade texten med efterföljande NLP‑uppgifter (sammanfattning, entitetsutvinning).
 
 Lycka till med kodningen, och må dina OCR‑resultat bli felfria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

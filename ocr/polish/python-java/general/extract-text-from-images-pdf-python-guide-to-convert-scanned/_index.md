@@ -34,10 +34,6 @@ title: Wyodrębnij tekst z obrazów PDF – Przewodnik Pythona do konwersji zesk
 url: /pl/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazów PDF – Przewodnik Pythona do konwertowania zeskanowanych dokumentów na tekst
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazów pdf** bez spędzania godzin na przepisywaniu? W tym przewodniku pokażemy, jak **przekształcić zeskanowane dokumenty na tekst** przy użyciu prostego asynchronicznego przepływu pracy OCR w Pythonie.  
@@ -212,8 +208,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR – dozwolone znaki](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

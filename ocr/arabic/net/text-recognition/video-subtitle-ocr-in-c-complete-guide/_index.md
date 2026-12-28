@@ -44,10 +44,6 @@ title: دليل شامل للتعرف الضوئي على الأحرف في تر
 url: /ar/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف الضوئي على الأحرف (OCR) للترجمات في الفيديو باستخدام C# – دليل كامل
 
 هل احتجت يومًا إلى **video subtitle ocr** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواءً كنت تقوم برقمنة تسجيلات المحاضرات، أو استخراج الترجمات من مقاطع الفيديو التدريبية، أو مجرد فضول حول قراءة النص من الفيديو، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام C# و Aspose.OCR.  
@@ -273,8 +269,3 @@ Frame 2: ...
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

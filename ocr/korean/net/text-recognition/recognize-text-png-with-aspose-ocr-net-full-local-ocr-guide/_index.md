@@ -23,10 +23,6 @@ title: Aspose OCR .NET으로 PNG 텍스트 인식 – 전체 로컬 OCR 가이�
 url: /ko/net/text-recognition/recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text png – 완전 Aspose OCR .NET 튜토리얼
 
 클라우드 전용 서비스에만 의존해 **recognize text png** 파일을 인식해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 규제 환경에서는 이미지를 외부 API에 보낼 수 없기 때문에 OCR을 로컬에서 실행하는 것이 필수 기술이 됩니다.  
@@ -217,8 +213,3 @@ using (var original = new Bitmap(imagePath))
 다음 단계가 준비되셨나요? OCR 엔진을 간단한 ASP.NET Core API에 통합해 HTTP로 PNG를 업로드하고 즉시 추출된 텍스트를 반환해 보세요. 혹은 배치 처리에 도전해 보세요—이미지 폴더를 순회하며 각 결과를 CSV 파일에 기록합니다. 가능성은 무한하며, 이제 기본을 갖추었으니 멀리 나아갈 수 있습니다.
 
 코딩을 즐기세요, 그리고 OCR 결과가 언제나 선명하기를 바랍니다! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

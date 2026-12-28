@@ -25,10 +25,6 @@ title: Hogyan kiegyenesítsük a képet és növeljük az OCR pontosságát C#�
 url: /hu/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését és növeljük az OCR pontosságát C#-ban
 
 **How to deskew image** egy gyakori akadály, amikor szöveget kell kinyerni egy nem tökéletesen igazított fényképről. Ebben az útmutatóban végigvezetünk a kép betöltésén, előfeldolgozásán, és végül a **recognize text image** használatán az Aspose.OCR erőteljes szűrőláncával.
@@ -192,8 +188,3 @@ Bemutattuk, hogyan lehet **how to deskew image** programozottan, végigvettük a
 Készen állsz a következő kihívásra? Próbáld meg beépíteni ezt a csővezetéket egy web‑API‑ba, vagy kísérletezz kézírás‑felismeréssel a `new BinarizationFilter()` hozzáadásával a deskew előtt. A lehetőségek végtelenek — boldog kódolást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

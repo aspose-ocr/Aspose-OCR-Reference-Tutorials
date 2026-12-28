@@ -29,10 +29,6 @@ title: Definujte oblast zájmu v OCR – kompletní Python tutoriál
 url: /cs/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definování oblasti zájmu v OCR – Kompletní Python tutoriál
 
 Už jste se někdy zamysleli, jak **definovat oblast zájmu v OCR**, abyste četli jen tu část obrázku, kterou skutečně potřebujete? V tomto tutoriálu vás provedeme přesně tímto krokem a také vám ukážeme, jak **načíst obrázek pro OCR** a extrahovat španělský text z občanského průkazu pomocí několika řádků Pythonu.  
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

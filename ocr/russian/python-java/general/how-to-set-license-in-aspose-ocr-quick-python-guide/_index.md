@@ -23,10 +23,6 @@ title: Как установить лицензию в Aspose OCR – Кратк
 url: /ru/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить лицензию в Aspose OCR – Быстрое руководство на Python
 
 Когда‑то задавались вопросом **как установить лицензию** для Aspose OCR, не теряя волосы? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой при первой попытке разблокировать полную мощность библиотеки и видят водяной знак «Trial version». Хорошая новость — исправление довольно простое, и вы можете проверить его сразу.
@@ -191,8 +187,3 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 Мы рассмотрели весь процесс **установки лицензии** для Aspose OCR, продемонстрировали **проверку лицензии** и предоставили полностью рабочий скрипт, выводящий «License OK». Обрабатывая ошибки заранее и используя переменные окружения, вы делаете приложение безопасным и надёжным.
 
 Есть дополнительные вопросы по OCR, лицензированию или интеграции Aspose в более крупный конвейер? Оставляйте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

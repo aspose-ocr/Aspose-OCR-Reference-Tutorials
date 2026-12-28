@@ -15,10 +15,6 @@ url: /es/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir imágenes a PDF C# – Guardar resultado OCR multipágina
 
 ## Introducción
@@ -160,10 +156,3 @@ Ahora dispone de un flujo de trabajo completo y listo para producción para **co
 **Última actualización:** 2026-04-29  
 **Probado con:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

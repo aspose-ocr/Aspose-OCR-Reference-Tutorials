@@ -47,10 +47,6 @@ title: Πώς να βελτιώσετε την ακρίβεια του OCR με 
 url: /el/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε την ακρίβεια OCR με τον επεξεργαστή μετά‑επεξεργασίας Aspose AI
 
 Αν χρειάζεστε **βελτίωση της ακρίβειας OCR**, αυτός ο οδηγός σας δείχνει πώς να χρησιμοποιήσετε τον επεξεργαστή μετά‑επεξεργασίας Aspose AI για να μετατρέψετε τα ακατέργαστα αποτελέσματα OCR σε καθαρό απλό κείμενο και **δομημένη έξοδο OCR**. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα Python, θα μάθετε γιατί κάθε βήμα είναι σημαντικό και θα λάβετε συμβουλές για την αντιμετώπιση ειδικών περιπτώσεων.
@@ -301,8 +297,3 @@ if __name__ == "__main__":
 - [Βελτιώστε την ακρίβεια OCR με Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [πώς να βελτιώσετε το OCR με Aspose OCR & AI – Οδηγός βήμα‑βήμα](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Αύξηση της ακρίβειας OCR με Aspose OCR – Πλήρης Python Guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

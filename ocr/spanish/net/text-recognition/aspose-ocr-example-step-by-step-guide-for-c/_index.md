@@ -48,10 +48,6 @@ title: Ejemplo de OCR de Aspose – Guía paso a paso para C#
 url: /es/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de Aspose OCR – Guía Completa en C#
 
 ¿Alguna vez te has preguntado cómo funciona el **aspose ocr example** cuando necesitas extraer texto de una factura escaneada? No eres el único. En muchos proyectos del mundo real, los desarrolladores se enfrentan al mismo obstáculo: convertir una foto de un documento en texto buscable y editable sin escribir un motor de reconocimiento personalizado.  
@@ -260,8 +256,3 @@ Siéntete libre de experimentar — cambia la imagen de factura por un recibo, u
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

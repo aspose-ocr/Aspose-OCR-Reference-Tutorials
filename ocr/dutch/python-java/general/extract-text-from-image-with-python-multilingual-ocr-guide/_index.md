@@ -24,10 +24,6 @@ title: tekst uit afbeelding halen met Python – Meertalige OCR‑gids
 url: /nl/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding extraheren met Python – Meertalige OCR-gids
 
 Heb je ooit **tekst uit afbeelding** moeten extraheren, maar wist je niet welke bibliotheek gemengde‑taalpagina's aankan? Je bent niet de enige. In veel real‑world toepassingen—denk aan factuurverwerking, social‑media monitoring of meertalige documentarchivering—kom je afbeeldingen tegen die zowel Latijnse als Cyrillische tekens bevatten.  
@@ -221,8 +217,3 @@ Veel programmeerplezier, en moge je OCR‑pijplijnen altijd accuraat zijn!
 ---  
 
 ![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "voorbeeld van tekst uit afbeelding")  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Extrahovat text z PDF obrázků – Python průvodce pro převod naskenov
 url: /cs/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z PDF obrázků – Python průvodce převodem naskenovaných dokumentů na text
 
 Už jste někdy potřebovali **extrahovat text z PDF obrázků** bez strávení hodin přepisováním? V tomto průvodci vám ukážeme, jak **převést naskenované dokumenty na text** pomocí jednoduchého asynchronního OCR workflow v Pythonu.  
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahování textu z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrahování textu z obrázků pomocí Aspose.OCR – povolené znaky](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

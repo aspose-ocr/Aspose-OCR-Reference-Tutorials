@@ -25,10 +25,6 @@ title: Jak vytvořit ePub ze skenovaných obrázků – průvodce krok za krokem
 url: /cs/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit ePub ze skenovaných obrázků – Kompletní C# tutoriál
 
 Už jste se někdy zamysleli **jak vytvořit ePub** z fotografie stránky knihy? Nejste v tom sami. Mnoho vývojářů potřebuje převést staré papírové knihy na digitální ePub soubory, ale proces často připomíná skládání puzzle bez obrázku.  
@@ -288,8 +284,3 @@ Dále zkuste rozšířit tutoriál: přidejte obsah, vložte originální skeny 
 
 *Obrázek ilustrující pracovní postup (alt text: “jak vytvořit epub ze skenovaného obrázku pomocí Aspose OCR a ePub knihoven”)*
 ![jak vytvořit epub ze skenovaného obrázku pomocí Aspose OCR a ePub knihoven](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

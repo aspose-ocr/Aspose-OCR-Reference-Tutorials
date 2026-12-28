@@ -25,10 +25,6 @@ title: Thực hiện OCR trên hình ảnh – Hướng dẫn từng bước
 url: /vi/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên Hình ảnh – Hướng dẫn Lập trình Đầy đủ
 
 Bạn đã bao giờ cần **perform OCR on image** nhưng không chắc nên chọn thư viện nào hoặc làm sao để có kết quả đáng tin cậy? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua mọi thứ bạn cần để **extract text from image**, từ việc tải ảnh lên đến tinh chỉnh các tùy chọn ngôn ngữ để bạn có thể **improve OCR accuracy** ở mỗi bước.
@@ -232,8 +228,3 @@ Chạy script và quan sát console. Nếu bạn thấy khối “OCR Output” 
 | **Ngôn ngữ sai** | Ngôn ngữ mặc định có thể không phải tiếng Anh | Gọi `engine.setLanguage("eng")` trước `recognize()` |
 | **Thiếu từ trong từ điển** | Các từ chuyên ngành bị biến dạng | Thêm chúng qua `setDictionary` như trong Bước 3 |
 | **Ký tự trong blacklist gây |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

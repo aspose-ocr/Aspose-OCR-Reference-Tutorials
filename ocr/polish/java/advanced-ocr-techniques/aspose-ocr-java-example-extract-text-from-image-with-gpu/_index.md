@@ -31,10 +31,6 @@ title: Przykład Aspose OCR w Javie – Wyodrębnianie tekstu z obrazu przy uży
 url: /pl/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład Aspose OCR Java – Wyodrębnianie tekstu z obrazu przy użyciu GPU
 
 Zastanawiałeś się kiedyś, jak **extract text from image Java** aplikacje bez obciążania procesora do granic możliwości? Nie jesteś sam. W wielu rzeczywistych scenariuszach — myśl o skanowaniu paragonów, weryfikacji dowodów tożsamości lub masowym archiwizowaniu dokumentów — wąskim gardłem jest sam silnik OCR.  
@@ -210,8 +206,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Wyodrębnianie tekstu z obrazu Java przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 OCR 수행 방법 – 단계별 가이드
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 완전한 프로그래밍 튜토리얼
 
 휴대폰으로 방금 찍은 사진에서 **how to perform OCR**(OCR 수행 방법) 궁금해 본 적 있나요? 네비게이션 앱을 위해 JPEG에서 거리 표지판 텍스트를 추출하거나, 스캔한 계약서들을 검색 가능한 텍스트로 변환하고 싶을 수도 있습니다. 요컨대, *extract text from image*를 클라우드에 전송하지 않고 수행하고 싶다는 뜻이죠.
@@ -247,8 +243,3 @@ using (Engine ocrEngine = new Engine { ResourceFolder = @"C:\OCRResources" })
 언어 설정을 조정하거나 폴더를 배치 처리하거나 출력을 웹 API에 연결해 보세요. OCR은 기본 블록이며, 이를 더 큰 워크플로에 결합할 때 진정한 힘을 발휘합니다.
 
 코딩 즐겁게 하시고, 이미지가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

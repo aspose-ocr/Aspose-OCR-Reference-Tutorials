@@ -23,10 +23,6 @@ title: C# ile Aranabilir PDF Oluşturma – Görüntüleri Dikey Olarak Birleşt
 url: /tr/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aranabilir PDF Oluşturma – Görüntüleri Dikey Olarak Birleştirme
 
 Bir avuç taranmış PNG'den **aranabilir PDF** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok belge‑otomasyon projesinde en büyük sorun, bir dizi görüntü dosyasını indeksleyebileceğiniz ve paylaşabileceğiniz tek, düzenli, aranabilir PDF'e dönüştürmektir.  
@@ -221,8 +217,3 @@ C#'ta taranmış görüntüler koleksiyonundan **aranabilir PDF oluşturmak** i�
 Deneyin, farklı filtrelerle oynayın ve belge‑otomasyon hattınızın çok daha sorunsuz hale geldiğini izleyin. Herhangi bir sorunla karşılaşırsanız yorum bırakın—iyi kodlamalar!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

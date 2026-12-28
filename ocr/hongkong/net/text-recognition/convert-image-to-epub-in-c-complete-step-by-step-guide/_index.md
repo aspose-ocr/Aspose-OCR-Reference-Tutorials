@@ -42,10 +42,6 @@ title: 在 C# 中將圖片轉換為 ePub – 完整逐步指南
 url: /zh-hant/net/text-recognition/convert-image-to-epub-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將圖像轉換為 ePub – 完整逐步指南
 
 是否曾經需要 **convert image to ePub**（將圖像轉換為 ePub），卻不確定哪個函式庫能在不需要千行教學的情況下完成？你並不孤單。大多數開發者在嘗試將掃描頁面轉換為排版良好的 ePub 時會卡住，尤其是當來源僅是 PNG 或 JPEG 時。  
@@ -305,14 +301,8 @@ namespace ImageToEpubDemo
 
 ![Diagram showing the flow from image file → OCR engine → ePub output (alt text: convert image to epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
 
-
 ## 接下來你應該學習什麼？
 
 - [使用 Aspose.OCR 以語言選擇擷取圖像文字的 C# 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose.OCR .NET 從圖像擷取文字](/ocr/english/net/image-and-drawing-recognition/)
 - [從圖像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

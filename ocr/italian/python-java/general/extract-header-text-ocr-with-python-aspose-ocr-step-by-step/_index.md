@@ -25,10 +25,6 @@ title: Estrai il testo dell'intestazione con OCR in Python Aspose OCR – Guida 
 url: /it/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai Testo Intestazione OCR – Tutorial Completo Python Aspose OCR
 
 Hai mai dovuto **estrarre testo intestazione OCR** da una fattura scansionata senza dover elaborare l'intera pagina? Non sei il solo. In molti flussi di lavoro reali l'intestazione contiene le informazioni più critiche—numero fattura, data, nome fornitore—quindi estrarla rapidamente può far risparmiare molto lavoro a valle.
@@ -243,8 +239,3 @@ Ora disponi di una guida **completa e citabile** per **estrarre testo intestazio
 Come passo successivo, potresti esplorare **estrarre testo da aree specifiche** per altre zone come piè di pagina o righe di dettaglio, o combinare questo approccio con un convertitore PDF‑to‑image per automatizzare pipeline di documenti completi. Le possibilità sono infinite—ricorda solo di mantenere le coordinate ROI precise e le immagini ad alta risoluzione.
 
 Hai un layout difficile? Condividilo nei commenti e aggiusteremo insieme la ROI. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

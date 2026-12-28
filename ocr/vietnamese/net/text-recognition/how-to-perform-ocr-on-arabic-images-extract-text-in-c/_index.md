@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trên ảnh tiếng Ả Rập – Trích xuất v
 url: /vi/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trên Hình Ảnh Tiếng Ả Rập – Trích Xuất Văn Bản trong C#  
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên hình ảnh tiếng Ả Rập mà không làm rối tung đầu? Bạn không phải là người duy nhất—các nhà phát triển luôn gặp khó khăn khi cần đọc văn bản trong hình ảnh viết theo hướng phải‑tới‑trái.  
@@ -222,8 +218,3 @@ Bây giờ bạn đã biết **cách thực hiện OCR** trên hình ảnh tiế
 Sẵn sàng cho thử thách tiếp theo? Hãy đổi ngôn ngữ sang tiếng Anh, thử PDF, hoặc tích hợp đầu ra với API dịch thuật. Bạn cũng có thể khám phá **trích xuất văn bản jpg** song song bằng `Parallel.ForEach` cho các bộ dữ liệu khổng lồ.
 
 Có câu hỏi về các trường hợp đặc biệt, tối ưu hiệu năng, hay thư viện thay thế? Hãy để lại bình luận bên dưới—chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

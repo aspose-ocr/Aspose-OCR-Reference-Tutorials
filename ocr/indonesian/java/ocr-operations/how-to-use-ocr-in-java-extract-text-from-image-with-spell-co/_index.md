@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di Java – Mengekstrak Teks dari Gambar dengan Kore
 url: /id/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di Java – Ekstrak Teks dari Gambar dengan Koreksi Ejaan
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan OCR** untuk mengubah foto struk yang buram menjadi teks bersih yang dapat dicari? Anda tidak sendirian. Dalam banyak proyek—aplikasi pelacakan pengeluaran, pipeline digitalisasi faktur, atau bahkan skrip pencatatan cepat—mendapatkan teks yang dapat diandalkan dari sebuah gambar adalah rintangan pertama.  
@@ -212,8 +208,3 @@ Selanjutnya, pertimbangkan menghubungkan logika ini dengan penulisan kembali ke 
 Selamat coding, semoga hasil OCR Anda selalu lebih bersih daripada struk yang ternoda kopi! 
 
 ![diagram cara menggunakan ocr menunjukkan alur gambar → mesin OCR → teks yang dikoreksi flow]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

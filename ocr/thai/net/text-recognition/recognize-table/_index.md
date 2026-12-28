@@ -52,12 +52,6 @@ url: /th/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำตารางใน OCR การจดจำภาพ
 
 ## บทนำ
@@ -204,10 +198,3 @@ A: After obtaining `result.RecognitionText`, you can parse the rows and columns 
 - [วิธีการดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [วิธีการดึงข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [วิธีการ OCR ภาพ – ทำ OCR บนภาพใน OCR การจดจำภาพ](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

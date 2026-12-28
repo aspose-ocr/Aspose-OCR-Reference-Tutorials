@@ -58,10 +58,6 @@ title: 使用 Aspose 对图像进行 OCR – 完整 C# 指南
 url: /zh/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 执行图像 OCR – 完整 C# 指南
 
 是否曾经需要 **对图像文件执行 OCR**，但结果模糊、缺字符或完全错误？你并不孤单——扫描收据、发票或手写笔记常常变成猜谜游戏。在本指南中，我们将实战演示如何 **加载图像进行 OCR**，对其进行清理，最终 **从收据中提取文本**，并显著 **提升 OCR 准确率**。
@@ -270,7 +266,6 @@ namespace ReceiptOcrDemo
 
 ---
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
@@ -278,8 +273,3 @@ namespace ReceiptOcrDemo
 - [从图像中提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
 - [如何使用 AspOCR：.NET 图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

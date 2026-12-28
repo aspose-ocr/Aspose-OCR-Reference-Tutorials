@@ -73,10 +73,6 @@ title: Förbehandla bild för OCR i C# – Komplett programmeringsguide
 url: /sv/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild för OCR i C# – Komplett programmeringsguide
 
 Har du någonsin funderat på hur man **förbehandlar bild för OCR** när källbilden har låg kontrast eller är brusig? Du är inte ensam. I många verkliga projekt—tänk skannade fakturor, suddiga kvitton eller gamla dokument—är den råa bilden helt enkelt inte tillräckligt bra för pålitlig textutvinning.
@@ -342,8 +338,3 @@ De följande handledningarna behandlar närliggande ämnen som bygger vidare på
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

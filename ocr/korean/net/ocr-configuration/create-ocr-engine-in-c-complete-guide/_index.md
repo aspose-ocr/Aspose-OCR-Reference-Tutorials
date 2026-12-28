@@ -51,10 +51,6 @@ title: C#로 OCR 엔진 만들기 – 완전 가이드
 url: /ko/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 엔진 만들기 – 완전 가이드
 
 끝없는 문서를 뒤져보지 않고 C#에서 **create OCR engine** 객체를 만드는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 OCR 엔진을 시작하고, 트라이얼 모드인지 확인하며, 사용자에게 라이선스 상태를 표시해야 할 때 벽에 부딪히곤 합니다.  
@@ -257,8 +253,3 @@ if (engine == null)
 - [OCR 추출 방법 – OCR 구성](/ocr/english/net/ocr-configuration/)
 - [Aspose.OCR for .NET으로 OCR 결과 얻는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR을 사용한 .NET에서 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

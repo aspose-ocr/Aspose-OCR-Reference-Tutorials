@@ -25,10 +25,6 @@ title: Tạo PDF có thể tìm kiếm – Chuyển đổi PDF đã quét bằng
 url: /vi/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm – Hướng dẫn từng bước  
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một đống các trang đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc—hầu hết các nhà phát triển đều gặp khó khăn này khi lần quét đầu tiên được tải lên máy chủ.  
@@ -237,8 +233,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, từ đầu đến cu
 Tiếp theo, bạn có thể khám phá các kịch bản **chuyển đổi pdf ảnh** khi nguồn là một loạt JPEG được đóng gói trong PDF, hoặc đi sâu hơn vào OCR theo ngôn ngữ để cải thiện độ chính xác cho tài liệu đa ngôn ngữ. Dù sao, quy trình vẫn giống nhau: thiết lập tùy chọn, chạy `recognize()`, và lưu lại.
 
 Hãy thoải mái thử nghiệm—thay đổi phạm vi trang, điều chỉnh DPI, hoặc gắn một từ điển tùy chỉnh. Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc kiểm tra tài liệu chính thức của Aspose để nắm bắt các cập nhật API mới nhất. Chúc bạn OCR vui vẻ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

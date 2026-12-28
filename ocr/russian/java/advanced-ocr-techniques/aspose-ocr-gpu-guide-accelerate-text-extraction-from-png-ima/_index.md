@@ -23,10 +23,6 @@ title: 'Руководство по aspose OCR GPU: ускорение извл�
 url: /ru/java/advanced-ocr-techniques/aspose-ocr-gpu-guide-accelerate-text-extraction-from-png-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr gpu – Быстрое и надёжное извлечение текста из PNG‑изображений
 
 Хотите ускорить работу OCR с помощью **aspose ocr gpu**? С Aspose OCR GPU вы можете **распознавать текст с изображения** гораздо быстрее, используя графический процессор с поддержкой CUDA. Представьте, что обработка высокоразрешённого PNG занимает секунды вместо минут — больше нет необходимости ждать результатов.  
@@ -242,8 +238,3 @@ Active OCR device: GPU
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставляйте комментарий ниже — я с радостью помогу разобраться.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

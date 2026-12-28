@@ -42,10 +42,6 @@ title: OCR Vùng quan tâm – Trích xuất văn bản từ hình chữ nhật 
 url: /vi/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – Trích xuất Văn bản từ Hình chữ nhật trong Python
 
 Bạn đã bao giờ tự hỏi làm sao **ocr region of interest** một phần cụ thể của hoá đơn đã quét mà không phải đưa toàn bộ trang vào engine? Bạn không phải là người đầu tiên nhìn vào một biên lai mờ và nghĩ, “Làm sao tôi lấy được số tiền nằm ở góc dưới bên phải?” Tin tốt là bạn có thể chỉ cho thư viện OCR biết chính xác nơi cần tìm, giúp tăng tốc độ và độ chính xác đáng kể.
@@ -226,14 +222,8 @@ Nếu gặp khó khăn, để lại bình luận bên dưới—chúc bạn OCR 
 
 ![ocr region of interest example](https://example.com/ocr_roi_example.png "ví dụ về OCR region of interest")
 
-
 ## Bạn nên học gì tiếp theo?
 
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

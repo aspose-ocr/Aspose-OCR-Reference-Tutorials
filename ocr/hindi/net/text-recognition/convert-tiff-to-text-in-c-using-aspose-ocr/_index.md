@@ -21,10 +21,6 @@ title: Aspose OCR का उपयोग करके C# में TIFF को �
 url: /hi/net/text-recognition/convert-tiff-to-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR का उपयोग करके TIFF को टेक्स्ट में बदलें
 
 C# में **TIFF को टेक्स्ट में बदलने** की जरूरत है? आप अकेले नहीं हैं—कई डेवलपर्स मल्टी‑पेज TIFF फ़ाइलों से पढ़ने योग्य स्ट्रिंग्स निकालने में जूझते हैं। अच्छी खबर यह है कि Aspose OCR C# इस काम को लगभग बिना किसी परेशानी के कर देता है, और आप **OCR टेक्स्ट** को कंसोल पर दिखा सकते हैं या सेकंडों में इसे किसी अन्य सिस्टम में फीड कर सकते हैं।
@@ -217,8 +213,3 @@ namespace ConvertTiffToText
 हमने एक पूर्ण C# समाधान के माध्यम से **TIFF को टेक्स्ट में बदलना** दिखाया, जो Aspose OCR C# का उपयोग करता है। कोड एक `OcrEngine` बनाता है, वैकल्पिक रूप से लाइसेंस लोड करता है, मल्टी‑पेज TIFF पढ़ता है, OCR चलाता है, और **OCR टेक्स्ट** को पेज दर पेज दिखाता है। प्रदान किए गए पूर्ण उदाहरण के साथ, आप इसे किसी भी .NET प्रोजेक्ट में डाल सकते हैं और तुरंत टेक्स्ट एक्सट्रैक्ट करना शुरू कर सकते हैं।
 
 परफ़ॉर्मेंस, भाषा सपोर्ट, या अन्य Aspose प्रोडक्ट्स के साथ इंटीग्रेशन के बारे में सवाल हैं? नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

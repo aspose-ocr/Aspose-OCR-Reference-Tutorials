@@ -57,10 +57,6 @@ title: 'Darmowe zasoby AI: Jak wyodrębnić tekst z obrazu za pomocą silnika OC
 url: /pl/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Darmowe zasoby AI: wyodrębnianie tekstu z obrazu przy użyciu silnika OCR w Pythonie
 
 Zastanawiałeś się kiedyś, jak **extract text image** pliki bez płacenia za drogie platformy SaaS? Nie jesteś sam. W wielu projektach — paragony, dowody tożsamości, odręczne notatki — potrzebujesz niezawodnego sposobu odczytywania tekstu ze zdjęć i chcesz, aby pipeline był lekki.  
@@ -304,8 +300,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

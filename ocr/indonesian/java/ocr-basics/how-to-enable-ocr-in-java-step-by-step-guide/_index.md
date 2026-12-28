@@ -50,10 +50,6 @@ title: Cara mengaktifkan OCR di Java – Tutorial lengkap
 url: /id/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengaktifkan OCR di Java – Tutorial lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan OCR** dalam proyek Java tanpa membuat frustasi? Anda bukan satu-satunya. Pengembang yang membangun pipeline pemrosesan faktur atau aplikasi pemindaian terus menemui kendala yang sama: mesin OCR berfungsi, tetapi teksnya penuh dengan kesalahan ketik, terutama untuk bahasa non‑Inggris.  
@@ -244,11 +240,3 @@ Ada pertanyaan atau ingin berbagi penyesuaian Anda? Tinggalkan komentar di bawah
 - [Mengenali Teks Gambar dengan Tutorial Lengkap Aspose OCR Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Membaca Teks Dari Gambar di Java Panduan Lengkap Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Cara Mengaktifkan GPU untuk OCR di Java Mengenali Teks Dari Gambar](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

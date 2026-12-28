@@ -24,10 +24,6 @@ title: Aspose OCR AI'da Modelleri Listeleme – Python Rehberi
 url: /tr/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI'de Modelleri Listeleme – Python Rehberi
 
 Makinenizde zaten yüklü olan **modelleri nasıl listeleyeceğinizi** hiç merak ettiniz mi? Bu duvarı yalnızca siz değil, birçok geliştirici de çarpıyor. Birçok projede model klasörünü doğrulamanız, hangi modellerin mevcut olduğunu kontrol etmeniz ya da eksik bir model sorununu hata ayıklamanız gerekir – tüm bunları Python REPL'ınızdan çıkmadan yapabilirsiniz.
@@ -246,8 +242,3 @@ Sonraki adım? Varsayılan modeli el yazısı metin modeliyle değiştirin ya da
 ![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
 
 *Image alt text:* **how to list models screenshot** (fulfills primary keyword requirement).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

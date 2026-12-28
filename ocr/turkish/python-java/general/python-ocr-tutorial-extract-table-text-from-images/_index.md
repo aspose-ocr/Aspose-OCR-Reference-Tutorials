@@ -23,10 +23,6 @@ title: 'Python OCR Öğreticisi: Görsellerden Tablo Metnini Çıkarma'
 url: /tr/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Öğreticisi: Görüntülerden Tablo Metnini Çıkarma
 
 Hiç bir **python ocr tutorial**'a ihtiyacınız oldu mu ki taranmış bir formdan tablo çıkarmayı gerçekten gösteriyor? Tek başınıza değilsiniz. Çoğu öğretici genel metin çıkarımıyla durur, size ihtiyacınız olan düzenli veri ızgarasını nasıl izole edeceğinizi tahmin ettirir.  
@@ -231,8 +227,3 @@ Bu uzantıların her biri, bu **python ocr tutorial**'de ele alınan temel kavra
 ---
 
 *Keyifli kodlamalar! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—çıkarma işlemini ince ayarlamanıza yardımcı olmaktan memnuniyet duyarım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

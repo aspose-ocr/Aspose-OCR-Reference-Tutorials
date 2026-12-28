@@ -24,10 +24,6 @@ title: OCR için Görüntüyü Ön İşleme – Aspose OCR ile Doğruluğu Artı
 url: /tr/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntü Ön İşleme – Tam Bir C# Öğreticisi
 
 Hiç **preprocess image for OCR** yapmanız gerektiğinde, hangi filtrelerin gerçekten fark yarattığından emin olmadınız mı? Yalnız değilsiniz—taranmış sayfalar genellikle eğik, lekeli ya da sadece gürültülü olur ve bu da herhangi bir OCR motorunu bozar.  
@@ -172,8 +168,3 @@ Artık Aspose OCR ile **preprocess image for OCR**, **remove noise from scan**
 Bir sonraki adıma hazır mısınız? Çıktıyı bir CSV yazıcıya beslemeyi, bir arama indeksine itmeyi ya da `ContrastFilter` veya `SharpenFilter` gibi diğer Aspose filtreleriyle denemeler yapmayı deneyin. Güçlü bir OCR motoru ile sağlam ön işleme birleştirildiğinde sınır yoktur.
 
 Kodlamaktan keyif alın, ve taramalarınız her zaman net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

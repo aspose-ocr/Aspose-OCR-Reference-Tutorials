@@ -24,10 +24,6 @@ title: samouczek OCR w C# – zamień obrazy w przeszukiwalne pliki PDF
 url: /pl/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Zamień obrazy w przeszukiwalne PDFy
 
 Zastanawiałeś się kiedyś, jak **rozpoznawać obrazy z tekstem** w projekcie C# bez poszukiwania usług firm trzecich? Nie jesteś sam. W wielu rzeczywistych aplikacjach — pomyśl o skanerach faktur, monitorowaniu paragonów czy wielojęzycznych archiwach dokumentów — programiści potrzebują niezawodnego, lokalnego silnika OCR, który dodatkowo zwraca wyniki z oceną pewności.  
@@ -228,8 +224,3 @@ Wszystko to jest osiągalne przy użyciu kilku linii kodu, darmowej wersji prób
 ---
 
 ![przykładowy obrazek c# ocr tutorial](https://example.com/placeholder-image.jpg "przykładowy obrazek c# ocr tutorial")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

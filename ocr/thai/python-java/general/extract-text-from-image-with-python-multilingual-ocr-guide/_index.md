@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพด้วย Python – �
 url: /th/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากภาพด้วย Python – คู่มือ OCR หลายภาษา
 
 เคยต้องการ **ดึงข้อความจากภาพ** แต่ไม่แน่ใจว่าห้องสมุดไหนสามารถจัดการกับหน้าแบบหลายภาษาได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลาย ๆ ตัว—เช่น การประมวลผลใบแจ้งหนี้, การตรวจสอบโซเชียลมีเดีย, หรือการจัดเก็บเอกสารหลายภาษา—คุณจะเจอรูปภาพที่มีอักษรละตินและซีริลลิกผสมกัน  
@@ -222,8 +218,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ---  
 
 ![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "ตัวอย่างการดึงข้อความจากภาพ")  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

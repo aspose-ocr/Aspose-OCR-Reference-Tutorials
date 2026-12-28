@@ -24,10 +24,6 @@ title: Känna igen hindi‑text i C# med Aspose OCR
 url: /sv/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna hindi‑text i C# med Aspose OCR
 
 Har du någonsin behövt **recognize hindi text** från ett skannat kvitto, men var osäker på vilket bibliotek som kan hantera icke‑latinska skript? Du är inte ensam. I många projekt är det största hindret inte OCR‑motorn i sig—det är att lista ut hur man *set OCR language* så att rätt modell laddas ner och cachas.  
@@ -216,8 +212,3 @@ De viktigaste slutsatserna är:
 Härifrån kan du experimentera med batch‑behandling, integrera översättnings‑API:er, eller till och med bygga en liten skrivbords‑scanner som automatiskt hämtar Hindi‑data från kvitton.  
 
 Har du frågor om hur du hanterar lågkvalitativa skanningar eller kombinerar flera språkpaket? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

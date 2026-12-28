@@ -20,10 +20,6 @@ title: Aspose OCRで画像からテキストを認識する – GPUアクセラ�
 url: /ja/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識 – 完全GPUアクセラレートC#ガイド
 
 画像からテキストを**認識**したいけれど、CPU版が非常に遅いと感じたことはありませんか？レシートの**テキスト抽出**を試みていて、遅延がユーザー体験を損なっているかもしれません。良いニュースは、遅いパフォーマンスに妥協する必要はないということです—Aspose OCR の GPU パッケージを使えば処理が高速化され、コードは数行だけです。
@@ -182,8 +178,3 @@ catch (GpuDeviceNotFoundException)
 *Happy coding, and may your OCR be ever swift!*
 
 ![画像からテキストを認識するデモスクリーンショット](placeholder-image.png "画像からテキストを認識する例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

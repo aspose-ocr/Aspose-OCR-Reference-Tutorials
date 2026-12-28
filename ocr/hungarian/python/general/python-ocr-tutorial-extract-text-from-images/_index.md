@@ -24,10 +24,6 @@ title: Python OCR útmutató – Szöveg kinyerése képekből
 url: /hu/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Bemutató – Szöveg kinyerése képekből
 
 Gondoltad már, hogyan lehet egy rendezetlen nyugta fényképet tiszta, kereshető szöveggé alakítani? Nem vagy egyedül. Tapasztalatom szerint a legnagyobb akadály nem maga az OCR motor, hanem a kép megfelelő formátumba hozása és a sima szöveg hibátlan kinyerése.
@@ -226,8 +222,3 @@ Miután elsajátítottad a **python ocr tutorial**-t, érdemes tovább kutatni:
 Nyugodtan kísérletezz: próbálj ki különböző képformátumokat, állítsd a kontrasztot, vagy válts nyelvet. Az OCR terület széleskörű, és a most megszerzett készségek szilárd alapot nyújtanak bármilyen dokumentum‑automatizálási projekthez.
 
 Boldog kódolást, és legyen a szöveged mindig olvasható!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

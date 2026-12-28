@@ -44,10 +44,6 @@ title: Cải thiện độ chính xác OCR trong Python – Hướng dẫn chi t
 url: /vi/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện độ chính xác OCR trong Python – Hướng dẫn đầy đủ từng bước
 
 Bạn đã bao giờ cố gắng **cải thiện độ chính xác OCR** nhưng chỉ nhận được kết quả rối loạn chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi hình ảnh thô bị nhiễu, lệch, hoặc chỉ đơn giản là độ tương phản thấp. Tin tốt là gì? Một vài thủ thuật tiền xử lý có thể biến một ảnh chụp màn hình mờ thành văn bản sạch, có thể đọc được bởi máy.
@@ -251,8 +247,3 @@ Có câu hỏi về một loại hình ảnh cụ thể hoặc muốn biết cá
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

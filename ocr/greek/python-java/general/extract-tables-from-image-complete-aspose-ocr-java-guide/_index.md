@@ -24,10 +24,6 @@ title: Εξαγωγή πινάκων από εικόνα – Πλήρης οδη
 url: /el/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή πινάκων από εικόνα – Πλήρης Οδηγός Aspose OCR Java
 
 Έχετε ποτέ χρειαστεί να **εξάγετε πίνακες από εικόνα** αρχεία αλλά αντιμετωπίζετε δυσκολίες; Ίσως έχετε μια σαρωμένη απόδειξη ή ένα φωτογραφημένο τιμολόγιο και τα δεδομένα σε μορφή πίνακα είναι κρυμμένα σε ένα PNG. Σε αυτό το σεμινάριο θα δείτε ακριβώς πώς να *φορτώσετε εικόνα για OCR*, να μετατρέψετε αυτή τη φωτογραφία σε δομημένες γραμμές και **να μετατρέψετε το κείμενο πίνακα εικόνας** σε κάτι με το οποίο μπορείτε να εργαστείτε σε Java.  
@@ -245,8 +241,3 @@ public class TableExtractor {
 ![Παράδειγμα εξαγωγής πινάκων από εικόνα](https://example.com/assets/extract-tables-from-image.png "Εξαγωγή πινάκων από εικόνα – δείγμα εξόδου")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

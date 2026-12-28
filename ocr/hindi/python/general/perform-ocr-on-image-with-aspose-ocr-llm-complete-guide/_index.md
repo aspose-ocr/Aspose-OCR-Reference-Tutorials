@@ -33,10 +33,6 @@ title: Aspose OCR और LLM के साथ छवि पर OCR करें 
 url: /hi/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें Aspose OCR & LLM – पूर्ण गाइड
 
 क्या आप कभी **इमेज पर OCR करना** चाहते थे लेकिन “मैं कहाँ से शुरू करूँ?” सवाल पर अटके हुए महसूस किया? आप अकेले नहीं हैं—कई डेवलपर्स दस्तावेज़ ऑटोमेशन को पहली बार संभालते समय इसी समस्या का सामना करते हैं। अच्छी खबर यह है कि Aspose OCR और Hugging Face का हल्का LLM उपयोग करके आप एक इनवॉइस की कच्ची स्कैन को कुछ ही पायथन लाइनों में साफ़, खोज योग्य टेक्स्ट में बदल सकते हैं।
@@ -229,8 +225,3 @@ engine.dispose()
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR अनुकूलन](/ocr/english/net/ocr-optimization/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

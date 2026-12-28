@@ -68,10 +68,6 @@ title: Szöveg felismerése PNG-ből az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése png-ből Aspose OCR-rel – Teljes C# útmutató
 
 Valaha is szükséged volt **szöveg felismerésére png** fájlokból egy .NET alkalmazásban? Az Aspose OCR segítségével gyorsan **kivonhatod a szöveget beolvasott oldalakról** és **OCR-t végezhetsz képeken**, anélkül hogy alacsony szintű képfeldolgozással kellene bajlódnod. Ebben az útmutatóban egy azonnal futtatható C# példát mutatunk be, elmagyarázzuk, miért fontos minden sor, és megmutatjuk, hogyan adaptálhatod a valós projektekhez.
@@ -304,8 +300,3 @@ Ez a kódrészlet megmutatja, hogyan **vonhatsz ki szöveget beolvasott oldalakr
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

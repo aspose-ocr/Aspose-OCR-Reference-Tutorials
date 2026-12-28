@@ -54,10 +54,6 @@ url: /tr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden Metin Çıkarma Aspose.OCR for .NET ile
 
 ## Giriş
@@ -171,10 +167,3 @@ Aspose.OCR for .NET'in gücünü OCR Settings öğreticilerimizle açığa çık
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/net/ocr-optimization/)
 - [Metin Görüntülerini Çıkarma – OCR Ayarları](/ocr/net/ocr-settings/)
 - [Aspose.OCR Filtreleri ile .NET için Görüntü OCR Ön İşleme](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จากรูป�
 url: /th/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้จากรูปภาพใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PDF ที่ค้นหาได้** จากใบแจ้งหนี้ที่สแกนแล้วแต่ไม่อยากพิมพ์ทุกอย่างด้วยมือหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการทำงานของสำนักงาน การแปลงสแกนบิตแมปให้เป็น PDF ที่สามารถค้นหาได้เป็นปัญหาประจำวัน ข่าวดีคือ ด้วยบรรทัดโค้ด C# เพียงไม่กี่บรรทัดและไลบรารี OCR & PDF ของ Aspose คุณสามารถทำให้กระบวนการทั้งหมดเป็นอัตโนมัติ—ไม่ต้องคัดลอก‑วางด้วยมือ
@@ -276,8 +272,3 @@ pdfDocument.Encrypt("ownerPwd", "userPwd", EncryptionAlgorithms.AES256);
 พร้อมก้าวต่อไปหรือยัง? ลองขยายโค้ดเพื่อประมวลผลโฟลเดอร์ใบเสร็จหลายไฟล์, หรือรวมเข้ากับ Web API ที่ส่ง PDF ที่ค้นหาได้แบบเรียลไทม์ คุณยังสามารถทดลองฟอนต์ต่าง ๆ, เพิ่ม metadata, หรือฝังคะแนนความเชื่อมั่นของ OCR เป็น annotation ใน PDF เพื่อเป็นหลักฐานตรวจสอบ
 
 ถ้าคุณพบว่าคู่มือนี้มีประโยชน์ อย่าลืมให้ดาวน์โหลด, แชร์ให้ทีมงาน, หรือแสดงความคิดเห็นพร้อมเทคนิคของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนานและ PDF ของคุณค้นหาได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

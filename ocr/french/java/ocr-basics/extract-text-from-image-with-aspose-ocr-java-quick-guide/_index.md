@@ -70,10 +70,6 @@ title: Comment convertir une image en chaîne de caractères avec Aspose OCR en 
 url: /fr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir une image en chaîne avec Aspose OCR en Java
 
 Si vous devez **convertir une image en chaîne** rapidement et de manière fiable, Aspose OCR pour Java est l’une des solutions les plus précises et prêtes à l’emploi. Que vous ayez un reçu numérisé, une capture d’écran PNG d’une étiquette ou un PDF multi‑pages que vous souhaitez transformer en texte consultable, ce tutoriel vous guide à chaque étape — de l’ajout de la bibliothèque à votre projet, au chargement de l’image, à la reconnaissance des caractères, jusqu’à l’utilisation de la chaîne résultante dans votre application.
@@ -282,11 +278,3 @@ R : Non. Aspose OCR est une bibliothèque pure Java ; tous les composants na
 - [Aspose OCR Java Convertir Image en HTML Guide complet étape par étape](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [OCR d'images en lot en Java Extraire rapidement le texte des fichiers PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Détecter la langue d'une image avec le tutoriel Aspose OCR Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

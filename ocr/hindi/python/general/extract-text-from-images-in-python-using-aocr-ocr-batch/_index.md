@@ -61,10 +61,6 @@ title: Python में aocr OCR बैच का उपयोग करके �
 url: /hi/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में aocr OCR बैच का उपयोग करके छवियों से टेक्स्ट निकालें
 
 क्या आपको कभी **छवियों से टेक्स्ट निकालना** पड़ा है लेकिन दहियों छोटे‑छोटे कदमों से अभिभूत महसूस किया? आप अकेले नहीं हैं। चाहे आप स्कैन किए हुए फ़ॉर्म को डिजिटल बना रहे हों, रसीदों से डेटा निकाल रहे हों, या एक खोज योग्य अभिलेख बना रहे हों, बड़े पैमाने पर भरोसेमंद OCR परिणाम प्राप्त करना एक खड़ी पहाड़ी चढ़ने जैसा लग सकता है।
@@ -328,8 +324,3 @@ python batch_ocr.py
 - [Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [फ़ोल्डरों पर OCR ऑपरेशन का उपयोग करके छवियों से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET में सूची के साथ बैच OCR छवियों को कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

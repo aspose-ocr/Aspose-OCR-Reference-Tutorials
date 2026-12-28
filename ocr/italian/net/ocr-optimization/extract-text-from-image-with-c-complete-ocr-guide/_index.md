@@ -24,10 +24,6 @@ title: Estrai testo da immagine con C# – Guida completa all'OCR
 url: /it/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da immagine – Guida completa OCR
 
 Hai mai avuto bisogno di **estrarre testo da immagine** ma i risultati erano pieni di errori? Non sei solo; una foto rumorosa e inclinata può trasformare anche il miglior motore OCR in un gioco di indovinelli. La buona notizia? Con pochi passaggi di pre‑elaborazione puoi migliorare drasticamente la precisione e ottenere finalmente testo pulito e ricercabile.
@@ -228,8 +224,3 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **estrarre testo da immagine**
 Pronto per la prossima sfida? Prova a inserire il testo estratto in un indice di ricerca full‑text, o sperimenta con note scritte a mano regolando la forza del denoise. Il cielo è il limite una volta che avrai padroneggiato le basi della pre‑elaborazione OCR.
 
 Se hai trovato utile questo tutorial, metti una stella su GitHub, condividilo con un collega, o lascia un commento qui sotto. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

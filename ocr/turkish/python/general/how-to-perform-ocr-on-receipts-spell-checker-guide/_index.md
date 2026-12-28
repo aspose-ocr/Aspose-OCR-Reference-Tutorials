@@ -47,10 +47,6 @@ title: Fişlerde OCR Nasıl Yapılır – Yazım Denetleyici Rehberi
 url: /tr/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Makbuzlarda OCR Nasıl Yapılır – Yazım Denetleyici Kılavuzu
 
 Saçlarınızı çekmeden bir makbuzda **makbuzda OCR nasıl yapılır** merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—gider takipçileri, muhasebe araçları ya da basit bir market listesi tarayıcısı—**makbuzdan metin çıkarma** görüntülerine ihtiyacınız var ve bu metnin okunabilir olmasını sağlamalısınız. İyi haber? Birkaç satır Python ve Aspose AI ile saniyeler içinde temiz, yazım denetimli bir dize elde edebilirsiniz.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

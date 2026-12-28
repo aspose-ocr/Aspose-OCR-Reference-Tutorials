@@ -23,10 +23,6 @@ title: Wczytaj obraz do OCR w Javie – Przewodnik krok po kroku
 url: /pl/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie obrazu do OCR w Javie – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **load image for OCR**, ale nie byłeś pewien, jakie wywołania użyć? Nie jesteś sam — większość programistów napotyka tę barierę, gdy pojawia się pierwszy obraz, a silnik OCR wygląda na zagubiony. Dobrą wiadomością jest to, że rozwiązanie jest dość proste, gdy znasz właściwe kroki.
@@ -202,8 +198,3 @@ Masz teraz kompletny, działający przykład, który pokazuje, jak **load image 
 Następnie spróbuj eksperymentować z różnymi formatami obrazów (TIFF, BMP) lub dodać krok wstępnego przetwarzania z OpenCV, aby poprawić dokładność przy szumnych skanach. Jeśli jesteś ciekawy obsługi wielu stron, rozszerz pętlę w `RoiOcrExample`, aby iterować po indeksach stron.
 
 Miłego kodowania i niech wyniki OCR będą zawsze krystalicznie czyste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hogyan engedélyezzük a GPU-t a Java OCR-ben – Teljes lépésről lép
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t a Java OCR‑ben – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál **hogyan engedélyezheted a GPU‑t** az optikai karakterfelismeréshez Java‑ban? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Gyorsíthatom‑e az OCR‑t anélkül, hogy mindent újraírnék?” A rövid válasz igen, a részletes válasz pedig itt van. Ebben a tutorialban egy **java ocr example**‑t mutatunk be, amely **szöveget nyer ki JPEG** fájlokból, **képet konvertál szöveggé**, és **GPU‑gyorsított OCR‑t** használ a villámgyors eredményekért.
@@ -248,8 +244,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

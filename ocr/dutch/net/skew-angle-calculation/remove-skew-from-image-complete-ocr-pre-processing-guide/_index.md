@@ -24,10 +24,6 @@ title: Verwijder scheefstand van afbeelding – Complete OCR‑voorverwerkingsgi
 url: /nl/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scheefstand uit afbeelding verwijderen – Complete OCR‑preprocessinggids
 
 Heb je ooit **remove skew from image** nodig gehad voordat je het aan een OCR‑engine voedt? Je bent niet de enige—gescande documenten, foto’s van bonnen of screenshots komen vaak scheef binnen, en die kleine hoek kan de teksterkenning saboteren.  
@@ -241,8 +237,3 @@ We hebben laten zien hoe je **remove skew from image**, **reduce noise in image*
 Klaar voor de volgende stap? Probeer een `BinarizeFilter` toe te voegen om zwart‑wit output af te dwingen, of experimenteer met verschillende `ContrastBoostFilter`‑niveaus om te zien hoe ze de herkenningsnauwkeurigheid beïnvloeden. Hoe meer je met de pipeline speelt, hoe beter je begrijpt hoe elk filter bijdraagt aan een schone OCR‑resultaat.
 
 Happy coding, en moge je afbeeldingen altijd recht blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

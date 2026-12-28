@@ -29,10 +29,6 @@ title: Wie man ein Bild begradigt – Vollständiger Leitfaden zur OCR‑Vorvera
 url: /de/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild deskewt – Vollständiger Leitfaden zur OCR‑Vorverarbeitung
 
 Haben Sie sich schon einmal gefragt, **wie man ein Bild deskewt**, das aussieht, als wäre es von einem schiefen Scanner aufgenommen worden? Sie sind nicht allein. In vielen realen Projekten ist das Erste, was Sie tun müssen, bevor Sie **Text aus Bild extrahieren** können, das Bild zu begradigen.  
@@ -222,8 +218,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wie man ein Bild OCRt – OCR auf Bild in der Bild‑ und Zeichenerkennung durchführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

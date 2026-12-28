@@ -23,10 +23,6 @@ title: 'OCR ภาพภาษาเกาหลี: คู่มือฉบั
 url: /th/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Korean Image – คู่มือฉบับสมบูรณ์สำหรับการดึงข้อความจากรูปภาพ
 
 เคยต้องการ **OCR Korean image** แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการกับ Hangul ได้อย่างน่าเชื่อถือหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง **how to extract text** จากป้ายภาษาเกาหลี เมนู หรือเอกสารสแกน  
@@ -224,8 +220,3 @@ Now you can **how to extract text** from Korean signage, menus, or scanned docum
 **Ready to level up?** Try swapping `Language.Korean` with `Language.Arabic` or `Language.Tamil` to see how the same pipeline **recognize text from image** in other scripts. Or experiment with the `ocrEngine.Config` properties to fine‑tune performance for noisy scans.
 
 Happy coding, and may your OCR results always be crisp and accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: ดึงข้อความจากภาพใน C# – คู่�
 url: /th/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพใน C# – คู่มือ OCR ครบถ้วน
 
 เคยต้องการ **extract text from image** แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการกับ TIFF ขนาดมหึมาโดยไม่ค้างหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการแปลงใบแจ้งหนี้เป็นดิจิทัลหรือการเก็บถาวรของหนังสือสแกน—ความสามารถในการโหลดภาพสำหรับ OCR แล้วจดจำข้อความจาก TIFF อย่างรวดเร็วกลายเป็นฟีเจอร์ที่สำคัญหรือทำให้ล้มเหลว
@@ -175,8 +171,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 ตอนนี้คุณมีตัวอย่างครบวงจรที่ **extracts text from image** ไฟล์โดยใช้ Aspose OCR ใน C#. ด้วยการโหลดภาพสำหรับ OCR, เรียกใช้เอนจินเพื่อจดจำข้อความจาก TIFF, และจัดการสถานการณ์ GPU vs. CPU, คู่มือนี้ให้พื้นฐานพร้อมใช้งานในระดับผลิตที่คุณสามารถปรับใช้กับใบแจ้งหนี้, หนังสือเดินทาง, หรือเอกสารสแกนใด ๆ
 
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยน TIFF เป็น PDF หลายหน้า, ทดลองใช้ language pack ที่กำหนดเอง, หรือส่งผลลัพธ์เข้าสู่ pipeline การประมวลผลภาษาธรรมชาติสำหรับการสกัดข้อมูลอัตโนมัติ. ไม่มีขีดจำกัด—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

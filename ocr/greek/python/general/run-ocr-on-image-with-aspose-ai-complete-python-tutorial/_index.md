@@ -36,10 +36,6 @@ title: Εκτέλεση OCR σε εικόνα με το Aspose AI – Πλήρη
 url: /el/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με Aspose AI – Πλήρες Python Tutorial
 
 Έχετε ποτέ αναρωτηθεί πώς να **run OCR on image** αρχεία χωρίς να παλεύετε με χαμηλού επιπέδου APIs; Δεν είστε μόνοι. Σε πολλά έργα—επεξεργασία τιμολογίων, σάρωση αποδείξεων ή ψηφιοποίηση παλιών εγγράφων—η λήψη καθαρού, αναζητήσιμου κειμένου από μια εικόνα είναι το πρώτο, και συχνά το πιο δύσκολο, βήμα.
@@ -249,8 +245,3 @@ ai.free_resources()
 - [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

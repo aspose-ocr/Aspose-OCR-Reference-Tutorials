@@ -23,10 +23,6 @@ title: अरबी PNG पर OCR कैसे चलाएँ – छवि �
 url: /hi/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अरबी PNG पर OCR चलाएँ – छवि से टेक्स्ट निकालें
 
 क्या आपने कभी **how to run OCR** किसी ऐसी छवि पर करने के बारे में सोचा है जिसमें अरबी लिपि हो? शायद आपके पास कोई स्कैन किया हुआ रसीद, एक ऐतिहासिक पांडुलिपि, या बस सोशल‑मीडिया पोस्ट की स्क्रीनशॉट है और आपको टेक्स्ट को सर्चेबल फ़ॉर्मेट में चाहिए। आप अकेले नहीं हैं—दुनिया भर के डेवलपर्स राइट‑टू‑लेफ़्ट भाषाओं के साथ काम करते समय इसी समस्या का सामना करते हैं।
@@ -223,7 +219,3 @@ Each of these topics builds on the fundamentals covered here, and they’ll help
 ---
 
 ![अरबी PNG पर OCR चलाने का तरीका](
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

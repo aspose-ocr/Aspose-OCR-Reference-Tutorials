@@ -52,10 +52,6 @@ title: Afbeelding voor OCR pre-processen in C# – Complete gids
 url: /nl/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding Voorverwerken voor OCR in C# – Complete Gids
 
 Heb je je ooit afgevraagd waarom je OCR-resultaten eruitzien als een warboel, terwijl de bronfoto redelijk duidelijk is? De waarheid is dat de meeste OCR-engines — waaronder Aspose OCR — een schone, goed uitgelijnde afbeelding verwachten. **Preprocess image for OCR** is de eerste stap om een wankele, laag‑contrast scan om te zetten in een scherpe, machinaal leesbare tekst.
@@ -178,8 +174,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe AspOCR te gebruiken: Preprocess Image OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Tekst extraheren uit afbeelding – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [Hoe tekst uit afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

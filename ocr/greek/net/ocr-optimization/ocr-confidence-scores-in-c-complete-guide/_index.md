@@ -31,10 +31,6 @@ title: Βαθμοί εμπιστοσύνης OCR σε C# – Πλήρης οδη
 url: /el/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βαθμοί εμπιστοσύνης OCR σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **βάλετε βαθμούς εμπιστοσύνης OCR** όταν χρειάζεται να *εξάγετε κείμενο από εικόνα*; Ίσως προσπαθείτε να **διαβάσετε εικόνα από απόδειξη** για παρακολούθηση εξόδων και θέλετε να ξέρετε ποιοι χαρακτήρες είναι αβέβαιοι για τη μηχανή. Τα καλά νέα; Με το Aspose.OCR μπορείτε να εξάγετε ποσοστά εμπιστοσύνης, περιοριστικά πλαίσια (bounding boxes) και απλό κείμενο από ένα JPG με λίγες μόνο γραμμές C#.
@@ -254,14 +250,8 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 
 ![Console output showing OCR confidence scores and bounding boxes for a receipt
 
-
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Mengaktifkan OCR di Java dengan Aspose – Panduan Langkah demi Lang
 url: /id/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan OCR di Java dengan Aspose – Tutorial Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara mengaktifkan OCR** dalam proyek Java tanpa harus menambahkan banyak dependensi? Anda tidak sendirian. Banyak pengembang menemui kendala ketika harus memindai gambar yang berisik, mengekstrak teks, dan tetap mendapatkan ejaan yang layak. Dalam panduan ini kami akan menunjukkan **bagaimana cara mengaktifkan OCR** menggunakan pustaka Aspose OCR, memuat gambar untuk OCR, dan membuat korektor ejaan bawaan bekerja secara otomatis.
@@ -225,8 +221,3 @@ Silakan bereksperimen—ganti bahasa, beri catatan tulisan tangan, atau gabungka
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah dan kami akan membantu menyelesaikannya bersama.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

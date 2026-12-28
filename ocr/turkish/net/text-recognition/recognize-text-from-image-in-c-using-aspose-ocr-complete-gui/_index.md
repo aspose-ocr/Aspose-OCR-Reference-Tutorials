@@ -52,10 +52,6 @@ title: Aspose OCR kullanarak C#'ta görüntüden metin tanıma – Tam Kılavuz
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden metin tanıma C# ile Aspose OCR – Tam Kılavuz
 
 Görüntüden **metin tanıma** ihtiyacı hiç duydunuz mu ama hangi kütüphanenin Rusça ya da diğer Kiril alfabesini destekleyebileceğinden emin değildiniz? Yalnız değilsiniz. Birçok otomasyon projesinde kaynak basit bir PNG dosyasıdır, ancak doğru karakterleri çıkarmak diş çekmek gibi hissettirebilir.  
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Birden fazla dil için Aspose OCR ile görüntü metni tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

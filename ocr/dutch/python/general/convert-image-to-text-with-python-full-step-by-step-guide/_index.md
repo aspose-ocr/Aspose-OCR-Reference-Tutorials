@@ -26,10 +26,6 @@ title: Afbeelding naar tekst converteren met Python – Volledige stapsgewijze h
 url: /nl/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Text – Complete Python Tutorial
 
 Heb je ooit **een afbeelding naar tekst moeten converteren** en kreeg je rommelige resultaten? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de OCR‑output vol staat met spelfouten, vreemde symbolen of verkeerde regeleinden. Het goede nieuws? Met een paar regels Python en Aspose OCR kun je eenvoudige tekst uit elke afbeelding halen **en** deze automatisch opschonen.
@@ -267,8 +263,3 @@ Als je de volgende stap wilt zetten, overweeg dan:
 * Resultaten opslaan in een vector‑database voor semantisch zoeken.
 
 Probeer het, experimenteer met de model‑parameters, en laat de OCR‑naar‑tekst‑pijplijn een vaste waarde worden in je data‑ingest‑toolbox. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

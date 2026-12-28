@@ -31,10 +31,6 @@ title: Como Desinclinar Imagem – Guia Completo para Pré‑processamento de OC
 url: /pt/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem – Guia Completo para Pré‑processamento de OCR
 
 Já se perguntou **como desinclinar imagens** que parecem ter sido tiradas de um scanner torto? Você não está sozinho. Em muitos projetos reais, a primeira coisa que você precisa fazer antes de **extrair texto de imagem** é endireitar essa inclinação.
@@ -224,8 +220,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem para OCR em .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extrair Texto de Imagem em C# com Seleção de Idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Como Fazer OCR em Imagem – Realizar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

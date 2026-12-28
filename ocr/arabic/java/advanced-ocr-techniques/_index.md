@@ -7,12 +7,6 @@ weight: 22
 url: /ar/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات التعرف الضوئي على الحروف المتقدمة
 
 ## مقدمة
@@ -249,10 +243,3 @@ url: /ar/java/advanced-ocr-techniques/
 ### [كيفية تمكين GPU للتعرف الضوئي على الحروف في Java باستخدام Aspose.OCR](./how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/)
 اكتشف كيفية تسريع عملية OCR باستخدام GPU في Java مع Aspose.OCR لاستخراج النص بسرعة ودقة.
 ### [كيفية تمكين GPU واستخراج النص من الصور في Java](./how-to-enable-gpu-and-extract-text-from-images-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

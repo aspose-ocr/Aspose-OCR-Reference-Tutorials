@@ -25,10 +25,6 @@ title: Extraire du texte d’une image en C# – Guide pas à pas de l’OCR hor
 url: /fr/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image en C# – Guide pas à pas de l'OCR hors ligne
 
 Vous avez déjà eu besoin d'**extraire du texte d'une image** mais votre application ne peut pas dépendre d'une connexion Internet ? Peut‑être construisez‑vous un scanner sécurisé qui fonctionne sur un appareil sandboxé, ou vous voulez simplement éviter les pics de latence. Dans les deux cas, la bonne nouvelle est qu'Aspose.OCR vous permet d'**reconnaître du texte à partir de fichiers png** entièrement hors ligne.  
@@ -189,8 +185,3 @@ Vous savez maintenant comment **extraire du texte d'une image** entièrement hor
 Et après ? Essayez de remplacer le pack de langue anglais par une autre langue, expérimentez le prétraitement d’image (seuillage, redressement), ou alimentez la sortie OCR dans un pipeline de traitement du langage naturel pour l’analyse de sentiment. Le ciel est la limite lorsque vous combinez l’OCR hors ligne avec les outils .NET modernes.
 
 Bon codage, et que vos numérisations soient toujours d’une clarté cristalline !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python으로 OCR 하는 방법 – 텍스트 추출을 위한 기본 OCR 
 url: /ko/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr python – 텍스트 추출을 위한 기본 OCR 예제
 
 스캔한 TIFF 파일이 책상 위에 놓여 있을 때 **how to ocr python**이 궁금했던 적 있나요? 이미지 파일들을 바라보며 “이 안에서 텍스트를 어떻게 뽑아낼까?”라고 고민하는 당신만은 아닙니다. 올바른 라이브러리와 몇 가지 명확한 단계만 있으면 사진을 순수 텍스트로 바꾸는 일은 식은 죽 먹기입니다.
@@ -186,8 +182,3 @@ OCR 백엔드를 교체하거나 전처리를 조정하거나, 결과를 후속 
 궁금한 점—예외 상황, 언어 팩, 성능 튜닝 등—이 있다면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

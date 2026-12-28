@@ -23,10 +23,6 @@ title: Bild‑OCR in C# vorverarbeiten – Vollständige Schritt‑für‑Schrit
 url: /de/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild‑OCR in C# vorverarbeiten – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie schon einmal **Bild‑OCR vorverarbeiten** müssen, weil Ihre gescannten Fotos nur wirren Text zurückgeben? Sie sind nicht allein. In vielen realen Projekten – denken Sie an Quittungen, Ausweise oder handschriftliche Notizen – ist das Rohbild selten sofort für die Erkennung bereit. Die gute Nachricht? Ein paar einfache Vorverarbeitungsschritte können die Genauigkeit dramatisch steigern, und Sie können das alles in C# mit Aspose.OCR erledigen.
@@ -244,8 +240,3 @@ Probieren Sie es mit ein paar verschiedenen Fotos, spielen Sie mit dem Filter‑
 Viel Spaß beim Coden und möge Ihre OCR stets sauber lesen! 
 
 ![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – Vorher und Nachher Verarbeitung")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

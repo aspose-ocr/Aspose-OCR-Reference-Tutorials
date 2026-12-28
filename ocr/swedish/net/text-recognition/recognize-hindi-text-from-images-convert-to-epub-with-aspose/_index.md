@@ -25,10 +25,6 @@ title: Känna igen hindi‑text från bilder – Konvertera till ePub med Aspose
 url: /sv/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna Hindi-text – Från bild till ePub i C#
 
 Har du någonsin behövt **igenkänna Hindi-text** i en skannad sida men inte ville spendera timmar på att skriva för hand? Du är inte ensam. I många lokalisationsprojekt stöter utvecklare på exakt detta scenario: en bitmap med Devanagari-tecken som måste bli sökbar text eller en portabel e‑bok.  
@@ -207,8 +203,3 @@ Du vet nu hur du **igenkänner Hindi-text** från en bild, **extraherar text fr�
 Nästa steg? Prova att mata in en flersidig PDF i samma pipeline, experimentera med olika exportformat (PDF, DOCX), eller integrera OCR‑steget i ett webb‑API så att användare kan ladda upp bilder i realtid. Möjligheterna är oändliga, och kärnmönstret—ladda → igenkänna → exportera—förblir detsamma.
 
 Lycka till med kodningen, och må dina OCR‑resultat alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

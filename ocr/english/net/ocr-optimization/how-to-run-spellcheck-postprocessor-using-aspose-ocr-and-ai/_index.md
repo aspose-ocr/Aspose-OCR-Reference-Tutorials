@@ -49,10 +49,6 @@ title: Run Aspose OCR AI spellcheck postprocessor in C#
 url: /net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to run spellcheck postprocessor using Aspose OCR and AI
 
 If you need to **run spellcheck postprocessor** on OCR output, this guide shows you a complete, ready‑to‑run solution. Whether you are cleaning scanned invoices, processing forms, or improving text extracted from photos, the steps below let you attach Aspose’s AI‑powered spell‑check processor to any `OcrResult` object.
@@ -296,8 +292,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Odstranění pozadí OCR pomocí Aspose OCR – Kompletní průvodce GPU
 url: /cs/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # odstranění pozadí OCR pomocí Aspose OCR – kompletní průvodce GPU
 
 Už jste se někdy zamýšleli, jak **odstranit pozadí OCR**, když potřebujete získat text z hlučného skenu? Nejste sami. V mnoha reálných projektech rušivé pozadí činí výsledky OCR téměř nečitelné a běžný pouze CPU‑pouze tok je pomalý. Tento průvodce vám ukáže rychlý, GPU‑poháněný způsob, jak *odstranit pozadí OCR* a získat čistý text z obrázku.
@@ -210,8 +206,3 @@ Uložte předzpracovaný obrázek na disk pomocí `ocrEngine.SavePreprocessedIma
 Právě jste zvládli **odstranit pozadí OCR** pomocí Aspose OCR na GPU. Výběrem správného GPU zařízení, konfigurací cílené pipeline **preprocess image ocr** a spuštěním kroku rozpoznání můžete spolehlivě **extrahovat textový obrázek** z hlučných skenů. Kompletní, spustitelný příklad výše vám poskytuje pevný základ pro tvorbu větších pipeline pro zpracování dokumentů, ať už pracujete se smlouvami, fakturami nebo archivními fotografiemi.
 
 Jste připraveni na další výzvu? Zkuste kombinovat tento přístup s nástroji Aspose pro konverzi PDF a provést OCR celých PDF portfolií, nebo experimentujte s paralelními GPU streamy pro masivní propustnost. Obloha je limit – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

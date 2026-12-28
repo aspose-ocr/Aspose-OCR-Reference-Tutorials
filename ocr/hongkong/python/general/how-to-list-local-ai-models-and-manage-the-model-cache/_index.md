@@ -53,10 +53,6 @@ title: 如何列出本地 AI 模型並管理模型快取
 url: /zh-hant/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何列出本地 AI 模型並管理模型快取
 
 如果您需要 **列出本地 AI 模型**，本指南將向您展示一種可靠的方法來檢查快取、定位模型儲存的資料夾，並確認 AI 引擎已準備好執行。無論您是除錯開發環境，還是建立一個報告模型可用性的工具，以下步驟都涵蓋您所需的一切。
@@ -277,8 +273,3 @@ INFO:root:AI engine ready for inference.
 - [如何顯示資訊 – 列出本地模型、名稱、大小、最後使用時間](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [列出快取模型 – 如何檢視快取資料夾並顯示快取目錄](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [如何在 Python 中刪除檔案 – 清除模型快取教學](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

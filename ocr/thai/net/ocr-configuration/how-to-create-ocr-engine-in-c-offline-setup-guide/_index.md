@@ -22,10 +22,6 @@ title: วิธีสร้างเครื่องมือ OCR ด้ว�
 url: /th/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง OCR Engine ใน C# – คู่มือการตั้งค่าแบบออฟไลน์
 
 เคยสงสัยไหมว่า **how to create OCR** ที่ไม่เคยติดต่ออินเทอร์เน็ต? บางทีคุณอาจกำลังสร้างแอปเดสก์ท็อปที่ปลอดภัย, หรือคุณแค่ไม่ชอบการเรียกเครือข่ายที่ไม่เสถียร. ไม่ว่ากรณีใด คุณก็ต้องการ OCR engine ที่ทำงานทั้งหมดบนเครื่องลูกค้า.  
@@ -229,8 +225,3 @@ namespace OfflineOcrDemo
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองสลับโมเดลภาษาอังกฤษเป็นภาษาอื่น, หรือทดลองขั้นตอนการเตรียมภาพต่าง ๆ (แปลงเป็นระดับสีเทา, แก้ไขการเอียง) เพื่อเพิ่มความแม่นยำ. รูปแบบเดียวกันนี้ใช้ได้กับทุกกรณี—แค่ชี้ engine ไปยังโฟลเดอร์ทรัพยากรที่ต่างออกไป.
 
 หากเจอปัญหาใด ๆ, กลับไปตรวจสอบตารางกรณีขอบด้านบนหรือแสดงความคิดเห็น; Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

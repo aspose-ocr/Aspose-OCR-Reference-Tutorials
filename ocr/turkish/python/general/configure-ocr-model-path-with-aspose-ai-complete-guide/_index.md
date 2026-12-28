@@ -34,10 +34,6 @@ title: Aspose AI ile OCR Model Yolu'nu Yapılandırma – Tam Kılavuz
 url: /tr/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI ile OCR Model Yolu Yapılandırma – Tam Kılavuz
 
 Hiç **configure OCR model path** yapmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok projede model konumu, özellikle otomatik indirme ve özel post‑processing istediğinizde gizli bir hata kaynağıdır. Bu öğreticide, adım adım model dizinini nasıl ayarlayacağınızı, isteğe bağlı indirmeyi nasıl etkinleştireceğinizi ve **Aspose AI OCR** yardımcı sınıfını kullanarak bir imla‑denetleyici‑stilinde post‑processor nasıl ekleyeceğinizi göstereceğiz.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

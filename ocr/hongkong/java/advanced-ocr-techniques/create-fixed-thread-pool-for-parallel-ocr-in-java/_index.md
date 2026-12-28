@@ -47,10 +47,6 @@ title: 如何在 Java 中建立固定執行緒池以進行平行 OCR
 url: /zh-hant/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立固定執行緒池以進行平行 OCR
 
 如果你需要 **create fixed thread pool java** 來加速 OCR 工作，這裡就是正確的地方。單執行緒的 OCR 在處理數十張圖片時很快會成為瓶頸。透過啟動一個平行執行的工作執行緒池，你可以大幅縮短整體處理時間，同時保持 CPU 使用率在可控範圍。此指南將帶領你從圖片中擷取文字、有效執行 OCR，以及在 Java 中將圖片轉換為文字，而不會使系統負荷過重。
@@ -220,11 +216,6 @@ A: 範例是以 Aspose OCR for Java 23.10 編譯並執行的。
 **測試環境：** Aspose OCR for Java 23.10  
 **作者：** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 import java.util.*;
@@ -272,11 +263,3 @@ public class ParallelOcrTutorial {
 - [固定執行緒池 Java 平行 OCR（適用於 PNG）](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [使用 Java OCR 平行處理辨識圖片文字](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose OCR Java 範例：以平行方式從 TIFF 提取文字](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

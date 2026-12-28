@@ -42,10 +42,6 @@ title: Use Aspose OCR to Batch Process Images in Python – Complete Step‑by�
 url: /python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Aspose OCR to Batch Process Images in Python – Complete Step‑by‑Step Guide
 
 Ever wondered **how to batch OCR** a stack of scanned pages without writing a loop that blocks your UI? You're not the only one. Processing dozens of PNG files one‑by‑one can feel like watching paint dry, especially when each image takes a second or two to decode.  
@@ -289,17 +285,10 @@ Give it a spin, tweak the language settings, and maybe even replace `pyocr` with
 
 *Happy coding!*
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan engedélyezzük a GPU-t az OCR-hez C#-ban – Szöveg felismerése
 url: /hu/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az OCR-hez C#‑ban – Szöveg felismerése
 
 Gondolkodtál már azon, **hogyan engedélyezzük a GPU‑t** az OCR-hez, amikor szöveget kell felismerni képfájlokból? Nem vagy egyedül – a fejlesztők gyakran a lassú CPU‑alapú felismerés falába ütköznek, különösen nagy nyugták vagy nagy felbontású beolvasások esetén. A jó hír? Néhány C# sorral átkapcsolhatod a motor működését a GPU-ra, és még a memóriahasználatot is korlátozhatod.
@@ -264,8 +260,3 @@ Most már **mesterszintű tudással** rendelkezel arról, **hogyan engedélyezz�
 Próbáld ki, állítsd be a memóriahatárt a hardveredhez, és figyeld, ahogy a sebesség ugrik. Amikor készen állsz, merülj el az előfeldolgozásban vagy a kötegelt feldolgozásban, hogy egy egyszerű demót vállalati szintű megoldássá alakíts.
 
 Boldog kódolást, és legyen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

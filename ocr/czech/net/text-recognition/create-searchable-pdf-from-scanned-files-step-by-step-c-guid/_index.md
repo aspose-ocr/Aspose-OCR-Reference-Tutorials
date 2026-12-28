@@ -23,10 +23,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaných souborů – krok za krok
 url: /cs/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit prohledávatelný PDF** z hromady naskenovaných stránek? Možná digitalizujete staré smlouvy, nebo jen chcete, aby vaše PDF byla prohledávatelná ve Windows Průzkumníku. Každopádně se pravděpodobně ptáte, jak **převést naskenovaný PDF** na něco, co můžete skutečně prohledávat.  
@@ -252,8 +248,3 @@ Všechny tyto body staví na základním konceptu **jak spustit OCR** efektivně
 Nyní máte kompletní, připravený recept na převod libovolného skenovaného dokumentu na **vytvoření prohledávatelného PDF** mistrovské dílo. Konfigurací OCR enginu, načtením zdroje, spuštěním rozpoznání a uložením výsledku jste pokryli celý pipeline – od surového obrázku po prohledávatelný, textově extrahovatelný PDF.  
 
 Vyzkoušejte to na svých souborech, pohrávejte si s DPI nebo nastavením jazyka a uvidíte, jak se vám to podaří.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

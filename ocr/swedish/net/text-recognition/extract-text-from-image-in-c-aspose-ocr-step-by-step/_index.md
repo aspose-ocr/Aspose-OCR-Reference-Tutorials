@@ -23,10 +23,6 @@ title: extrahera text från bild i C# – Aspose OCR steg för steg
 url: /sv/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahera text från bild i C# – Komplett Aspose OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek som ger pålitliga resultat? Kanske har du en massa DJVU‑skanningar och bara vill ha ren text utan att rota med tredjepartsverktyg. I den här handledningen löser vi problemet på några minuter med Aspose OCR för .NET.
@@ -243,8 +239,3 @@ Det är det kompletta receptet för att omvandla vilken stödd bild—inklusive 
 Känn dig fri att experimentera med olika bildformat, justera förbehandlingsinställningarna eller kedja denna kod med andra Aspose‑bibliotek. Om du stöter på problem, lämna en kommentar nedan—lycka till med kodandet!  
 
 ![extrahera text från bild exempel](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

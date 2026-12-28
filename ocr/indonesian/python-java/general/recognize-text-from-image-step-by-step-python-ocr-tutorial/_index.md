@@ -25,10 +25,6 @@ title: Mengenali teks dari gambar – Tutorial OCR Python Langkah demi Langkah
 url: /id/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar – Panduan Lengkap OCR dengan Python
 
 Pernah perlu **mengenali teks dari gambar** tetapi tidak tahu harus mulai dari mana? Mungkin Anda memiliki formulir yang dipindai, kwitansi, atau tangkapan layar dan hanya ingin mengambil kata‑kata di dalam kotak tertentu. Kabar baiknya, dengan beberapa baris Python Anda dapat memuat gambar untuk OCR, memfokuskan pada satu wilayah, dan mengambil teks yang tepat—tanpa menyalin secara manual.
@@ -200,8 +196,3 @@ Selanjutnya, Anda dapat menjelajahi:
 - Beralih ke layanan OCR berbasis cloud (Google Vision, Azure Computer Vision) bila Anda memerlukan keandalan lebih tinggi pada skala besar.
 
 Cobalah, sesuaikan koordinat persegi panjang agar cocok dengan formulir Anda, dan saksikan otomatisasi bekerja. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

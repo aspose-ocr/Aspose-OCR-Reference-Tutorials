@@ -23,10 +23,6 @@ title: Jak použít OCR k rozpoznání ručně psaného textu – kompletní pr�
 url: /cs/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít OCR k rozpoznání rukopisu – Kompletní průvodce
 
 Jak použít OCR pro ručně psané poznámky, je otázka, kterou si klade mnoho vývojářů, když potřebují digitalizovat skici, zápisy ze schůzek nebo rychlé nápady. V tomto průvodci projdeme přesné kroky k rozpoznání rukopisu, extrakci rukopisného textu a převodu obrázku s rukopisem na čisté, prohledávatelné řetězce.  
@@ -217,8 +213,3 @@ Všechny tyto nápady stále vycházejí z hlavních konceptů **rozpoznat rukop
 Ukázali jsme vám **jak použít OCR** k rozpoznání rukopisu, jeho extrakci a vylepšení výsledku na použitelný řetězec. Kompletní skript je připraven k běhu, workflow je vysvětleno krok za krokem a máte nyní kontrolní seznam pro běžné okrajové případy. Pořiďte si fotografii další schůzkové poznámky, vložte ji do skriptu a nechte stroj psát za vás.  
 
 Šťastné programování a ať jsou vaše poznámky vždy čitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

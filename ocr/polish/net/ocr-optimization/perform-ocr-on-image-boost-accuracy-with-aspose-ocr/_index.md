@@ -23,10 +23,6 @@ title: Wykonaj OCR na obrazie – zwiększ dokładność dzięki Aspose OCR
 url: /pl/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie – Zwiększ dokładność z Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **perform OCR on image** plików, ale otrzymywałeś zniekształcony wynik? Nie jesteś sam. W wielu rzeczywistych projektach szumy i skośne skany mogą zakłócić nawet najlepsze silniki OCR, pozostawiając tekst, który wygląda jakby został wpisany przez kota przechodzącego po klawiaturze.
@@ -220,8 +216,3 @@ Właśnie pokazaliśmy, jak **perform OCR on image** pliki przy użyciu Aspose O
 Śmiało eksperymentuj z siłą filtrów, wypróbuj różne formaty obrazów lub zintegrować ten kod z większą usługą przetwarzania dokumentów. Nie ma granic, gdy pipeline OCR jest solidny.
 
 Masz pytania lub ciekawy przypadek użycia? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

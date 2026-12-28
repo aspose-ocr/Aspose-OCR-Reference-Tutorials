@@ -55,10 +55,6 @@ title: AsposeAI Model Yapılandırmasını Oluştur – Adım Adım Rehber
 url: /tr/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI Model Yapılandırması Oluştur – Tam Kılavuz
 
 AsposeAI model yapılandırmasını **create AsposeAI model config** nasıl oluşturacağınızı hiç merak ettiniz mi, sonsuz belgeler arasında kaybolmadan? Tek başınıza değilsiniz. Birçok OCR projesinde model dosyaları ya eksik ya da manuel olarak kopyalamanız gerekiyor, bu da hızla bir sorun haline geliyor.  
@@ -296,8 +292,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [OCR Nasıl Çıkarılır – OCR Yapılandırması](/ocr/english/net/ocr-configuration/)
 - [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

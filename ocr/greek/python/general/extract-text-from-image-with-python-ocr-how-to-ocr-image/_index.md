@@ -57,10 +57,6 @@ title: Εξαγωγή κειμένου από εικόνα με Python OCR – �
 url: /el/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με Python OCR – Πώς να Κάνετε OCR σε Εικόνα
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να χειριστεί τα παράξενα σύμβολα όπως “Ł”, “Ž”, ή “ß”; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε σαρωμένες αποδείξεις, πολυγλωσσικές πινακίδες ή ιστορικά έγγραφα—η δυνατότητα **αναγνώρισης ειδικών χαρακτήρων** μπορεί να είναι η διαφορά μεταξύ ενός χρήσιμου συνόλου δεδομένων και ενός αδιέξοδου.
@@ -294,8 +290,3 @@ A: Απόλυτα. Τυλίξτε τη συνάρτηση `main` σε βρόχο
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

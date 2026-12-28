@@ -20,10 +20,6 @@ title: C#で画像の傾き補正とOCR精度向上を行う方法 – ステッ
 url: /ja/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正と OCR 精度向上（C#）
 
 **画像の傾き補正** は、写真からテキストを抽出する際に、画像が完全に整列していない場合に頻繁に直面する課題です。このガイドでは、画像の読み込み、前処理、そして最終的に **テキスト画像認識** を Aspose.OCR の強力なフィルタチェーンで実行する手順を解説します。
@@ -187,8 +183,3 @@ A: もちろんです。`foreach (var path in Directory.GetFiles(...))` ルー�
 次のステップに挑戦したいですか？このパイプラインを Web API に組み込んだり、`new BinarizationFilter()` を傾き補正前に追加して手書きノート認識に挑戦してみてください。可能性は無限大です—楽しいコーディングを！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

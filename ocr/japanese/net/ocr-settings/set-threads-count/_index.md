@@ -12,10 +12,6 @@ url: /ja/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スレッド数を設定してOCR精度を向上させる方法
 
 ## はじめに
@@ -132,10 +128,3 @@ Console.WriteLine(result.RecognitionText);
 **最終更新日:** 2026-04-29  
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

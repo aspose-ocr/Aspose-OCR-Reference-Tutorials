@@ -21,10 +21,6 @@ title: C#でバッチOCRを行う方法 – 大量画像テキスト抽出の完
 url: /ja/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バッチ OCR の方法 – 完全機能を備えた C# チュートリアル
 
 Ever wondered **how to batch OCR** a whole folder of pictures without writing a separate routine for each file? You're not the only one. In many real‑world projects—think invoice processing, archival of scanned books, or mass‑digitizing receipts—developers need a fast, reliable way to extract text from dozens or even thousands of images.  
@@ -320,8 +316,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## 結論
 
 You now have a **complete, production‑ready solution for how to batch OCR** using C#. The tutorial covered everything from installing Aspose.OCR, initializing the engine, processing an entire folder, exporting a CSV summary
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

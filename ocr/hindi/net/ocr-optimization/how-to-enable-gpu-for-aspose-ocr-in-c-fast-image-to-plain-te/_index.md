@@ -23,10 +23,6 @@ title: C# में Aspose OCR के लिए GPU कैसे सक्षम
 url: /hi/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR में GPU कैसे सक्षम करें C# – तेज़ इमेज से प्लेन टेक्स्ट
 
 क्या आप कभी सोचते रहे हैं **GPU को कैसे सक्षम करें** जब आप Aspose OCR का उपयोग करके तस्वीर को संपादन योग्य टेक्स्ट में बदलते हैं? आप अकेले नहीं हैं—कई डेवलपर्स बड़े इनवॉइस या स्कैन किए गए कॉन्ट्रैक्ट्स को प्रोसेस करते समय प्रदर्शन की दीवार से टकराते हैं। अच्छी खबर? एक इमेज को प्लेन टेक्स्ट में बदलना बहुत तेज़ हो सकता है जब आप अपने ग्राफ़िक्स कार्ड का उपयोग करते हैं।
@@ -214,8 +210,3 @@ foreach (var file in files)
 <img src="gpu-ocr.png" alt="Aspose OCR के साथ GPU कैसे सक्षम करें C# – इमेज को तेज़ी से प्लेन टेक्स्ट में बदलें">
 
 *कोडिंग का आनंद लें! यदि कोई समस्या आती है, तो नीचे टिप्पणी करें या गहराई से सीखने के लिए Aspose के आधिकारिक फ़ोरम देखें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

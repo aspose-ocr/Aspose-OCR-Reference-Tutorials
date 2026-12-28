@@ -57,10 +57,6 @@ url: /ko/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 사용 방법 – Aspose.OCR로 이미지에서 텍스트 추출
 
 현대 Java 애플리케이션에서 **OCR 사용 방법**은 흔한 질문이며, 특히 스캔한 청구서, 영수증 또는 인쇄된 양식을 검색 가능한 텍스트로 변환해야 할 때 그렇습니다. 이 튜토리얼은 **Aspose.OCR for Java** 예제를 전체적으로 안내합니다: 이미지에서 텍스트 추출, 출력 문자열을 사용자 정의 문자 집합으로 제한, 그리고 빠른 평가를 위한 임시 라이선스 적용.
@@ -178,15 +174,8 @@ A: 이 라이브러리는 블록, 단락 및 전체 페이지 인식, 언어 팩
 **테스트 환경:** Aspose.OCR for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.OCR 라이선스 설정 및 확인 방법](/ocr/java/ocr-basics/set-license/)
 - [Aspose.OCR BufferedImage를 사용하여 Java에서 이미지를 텍스트로 변환](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose OCR Java 예제 – 이미지에서 라인 인식](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

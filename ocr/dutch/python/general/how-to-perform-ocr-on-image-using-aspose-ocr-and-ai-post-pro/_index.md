@@ -37,10 +37,6 @@ title: Hoe OCR op een afbeelding uit te voeren met Aspose OCR en AI‑postproces
 url: /nl/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren op afbeelding met Aspose OCR en AI post‑processor in Python
 
 Als je **perform OCR on image**‑bestanden in Python moet verwerken, laat deze tutorial je een complete, kant‑klaar werkende oplossing zien. Je leert hoe je **load image for OCR** laadt, de Aspose OCR‑engine uitvoert, en **recognize text from receipt**‑documenten herkent met optionele AI‑gedreven post‑processing.
@@ -228,8 +224,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

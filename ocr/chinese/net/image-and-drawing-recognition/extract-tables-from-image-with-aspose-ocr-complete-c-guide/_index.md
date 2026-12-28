@@ -64,10 +64,6 @@ title: 使用 Aspose OCR 从图像中提取表格 – 完整 C# 指南
 url: /zh/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取表格 – 完整 C# 指南
 
 是否曾经需要**从图像中提取表格**却不知从何入手？你并不孤单；许多开发者在尝试将扫描的发票或收据转换为可用数据时都会遇到这个难题。好消息是？使用 Aspose OCR，你只需几行 C# 代码就能**将图像转换为表格**。
@@ -336,8 +332,3 @@ class Program
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: 'Cara Menggunakan OCR Python: Memuat Gambar dan Mengekstrak Teks Wilayah'
 url: /id/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR Python: Memuat Gambar dan Mengekstrak Teks Wilayah
 
 **How to use OCR in Python** lebih sederhana daripada yang Anda pikirkan. Pernah menatap faktur yang dipindai dan bertanya-tanya bagaimana cara mengambil hanya nomor faktur tanpa harus mem‑parsing seluruh halaman? Anda tidak sendirian—banyak pengembang mengalami kendala itu saat pertama kali mencoba optical character recognition. Dalam panduan ini kami akan menjelaskan cara memuat gambar untuk OCR, mendefinisikan sebuah persegi panjang, mengenali teks di wilayah tersebut, dan akhirnya mengekstrak teks wilayah. Pada akhir tutorial Anda akan memiliki skrip siap‑jalankan yang mengisolasi potongan teks apa pun yang Anda butuhkan.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditu
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Cara Menggunakan AspOCR: Filter Pra‑proses Gambar OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

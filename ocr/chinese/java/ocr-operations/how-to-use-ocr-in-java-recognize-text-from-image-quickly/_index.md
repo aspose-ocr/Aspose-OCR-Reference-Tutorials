@@ -20,10 +20,6 @@ title: 如何在 Java 中使用 OCR —— 快速从图像识别文本
 url: /zh/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR – 快速识别图像中的文本
 
 有没有想过 **如何使用 OCR** 从收据的照片中提取文字？也许你尝试过一些在线工具，却只得到乱码或无法解析的格式。好消息是，只需几行 Java 代码，你就可以 **recognize text from image** 文件、**extract text from PNG** 收据，甚至 **convert receipt to JSON** 进行下游处理。  
@@ -237,8 +233,3 @@ Aspose OCR 会自动检测并纠正轻微旋转。对于严重倾斜的图像，
 接下来，你可以探索更高级的场景：将 JSON 输入到 Apache Kafka 进行实时处理、使用正则表达式提取项目总计，或集成云 OCR 服务以实现可扩展性。无论选择何种方式，你刚学到的基础仍然适用。  
 
 有疑问或在实践中遇到问题？在下方留言，我们一起排查。祝编码愉快，享受将凌乱的收据图像转换为干净、可搜索数据的过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

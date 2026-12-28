@@ -49,10 +49,6 @@ title: Jak používat Aspose OCR v C# – Kompletní průvodce
 url: /cs/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose OCR v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak používat aspose** k získání textu ze zásobníku PNG snímků? Nejste v tom sami. Ať už digitalizujete staré účtenky, získáváte data ze skenovaných zpráv, nebo jen převádíte obrázky na prohledávatelné PDF, zvládnutí Aspose OCR v C# je skutečným zvýšením produktivity.
@@ -287,8 +283,3 @@ Máte otázky nebo jste narazili na problém? Zanechte komentář níže a šťa
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

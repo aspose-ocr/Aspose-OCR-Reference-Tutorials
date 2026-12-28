@@ -23,10 +23,6 @@ title: Jak vyrovnat zkosení obrázku v C# – Kompletní průvodce OCR
 url: /cs/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak deskew obrázek v C# – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **jak deskew obrázek** před spuštěním OCR, ale nebyli jste si jisti, které filtry použít? Nejste v tom sami – mnoho vývojářů narazí na stejný problém, když je zdrojová fotografie trochu nakřivo nebo špinavá. Dobrá zpráva? S několika řádky C# a Aspose.OCR můžete obrázek narovnat, vyčistit a nakonec z něj extrahovat text s působivou přesností.
@@ -236,8 +232,3 @@ Další kroky? Zkuste vyměnit `MedianDenoiseFilter` za `GaussianDenoiseFilter` 
 --- 
 
 ![příklad deskew obrázku](/images/deskew-example.png "příklad deskew obrázku")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

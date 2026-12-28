@@ -25,10 +25,6 @@ title: Преобразование изображения в JSON – учеб
 url: /ru/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в JSON – C# OCR‑урок для чеков
 
 Когда‑нибудь вам нужно было **convert image to JSON**, но вы не знали, с чего начать? В этом руководстве мы проведём вас через полный, сквозной C# OCR‑урок, который берёт фото чека, распознаёт текст и выдаёт аккуратный JSON‑payload.  
@@ -209,8 +205,3 @@ Custom JSON output:
 Не стесняйтесь экспериментировать с различными форматами изображений (PNG, TIFF) или попробовать поток **process receipt with OCR** на фотографиях, сделанных мобильным устройством. Возможности безграничны, как только у вас есть надёжный способ **convert image to JSON**.
 
 Есть вопросы или возникли проблемы? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#で画像からテキストを抽出する – オフラインOCRステ
 url: /ja/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを抽出 – オフライン OCR ステップバイステップ ガイド
 
 インターネット接続に依存できないアプリで、**画像からテキストを抽出**したいことはありませんか？サンドボックス化されたデバイス上で動作するセキュアなスキャナを構築しているか、単に遅延のスパイクを回避したいだけかもしれません。いずれの場合も、Aspose.OCR を使用すれば **png からテキストを認識** できることをオフラインで実現できます。  
@@ -187,8 +183,3 @@ PDF ライブラリ（例: Aspose.PDF）を使用して各ページを画像と�
 次は何をすべきでしょうか？英語の言語パックを別の言語に差し替えてみたり、画像前処理（しきい値処理、デスキュー）を試したり、OCR の出力を自然言語処理パイプラインに渡して感情分析を行ったりしてみてください。オフライン OCR と最新の .NET ツールを組み合わせれば、可能性は無限です。
 
 コーディングを楽しんで、スキャンが常にクリアでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

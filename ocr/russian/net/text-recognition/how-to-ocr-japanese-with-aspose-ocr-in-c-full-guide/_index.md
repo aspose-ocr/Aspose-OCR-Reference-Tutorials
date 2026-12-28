@@ -24,10 +24,6 @@ title: Как распознавать японский язык с помощь
 url: /ru/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как распознать японский с помощью Aspose OCR в C# – Полный учебник
 
 Задумывались ли вы когда‑нибудь **how to ocr japanese**, когда на ваш стол попадает вывеска, чек или скриншот? Вы не одиноки; многие разработчики сталкиваются с этой проблемой при создании многоязычных приложений. В этом руководстве мы покажем вам точно **how to ocr japanese**, извлечём японский текст из изображения и превратим его в поисковые строки — всё это с помощью нескольких строк кода на C#.
@@ -164,8 +160,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 Теперь у вас есть полное, готовое к продакшну решение **how to ocr japanese** с использованием Aspose OCR в C#. Следуя пяти шагам — создать движок, включить японский, загрузить изображение, запустить OCR и вывести текст — вы сможете **extract japanese text**, **convert image to text** и **read japanese characters** всего несколькими строками кода. Не стесняйтесь экспериментировать с пакетной обработкой, предобработкой изображений или поддержкой нескольких языков, чтобы адаптировать решение под ваш конкретный проект.
 
 Удачной разработки, и пусть ваше следующее приложение безупречно распознаёт каждую японскую вывеску, которую вы ему бросите!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

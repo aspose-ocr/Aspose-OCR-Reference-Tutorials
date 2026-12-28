@@ -23,10 +23,6 @@ title: Skapa sökbar PDF från skannade filer – Steg‑för‑steg C#‑guide
 url: /sv/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF – Komplett C#-handledning
 
 Har du någonsin behövt **skapa sökbar PDF** från en hög med skannade sidor? Kanske digitaliserar du gamla kontrakt, eller så vill du bara att dina PDF-filer ska vara sökbara i Windows Explorer. Oavsett så undrar du förmodligen hur du **konverterar skannad pdf** till något du faktiskt kan söka i.  
@@ -238,8 +234,3 @@ Alla dessa bygger på kärnkonceptet **hur man kör OCR** effektivt samtidigt so
 Du har nu ett komplett, produktionsklart recept för att förvandla vilket skannat dokument som helst till ett **skapa en sökbar PDF**‑mästerverk. Genom att konfigurera OCR‑motorn, ladda källan, köra igenkänning och spara resultatet har du täckt hela pipeline‑processen—från rå bild till en sökbar, textutdragbar PDF.  
 
 Prova det med dina egna filer, justera DPI‑ eller språkinställningarna, och du kommer
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

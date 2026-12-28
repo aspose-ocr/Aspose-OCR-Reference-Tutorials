@@ -24,10 +24,6 @@ title: Jak povolit OCR v Javě s Aspose – kompletní průvodce krok za krokem
 url: /cs/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit OCR v Javě – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli **jak povolit OCR** ve své Java aplikaci, aniž byste strávili dny procházením API dokumentace? Nejste v tom sami. Většina vývojářů narazí na problém, když potřebují **rozpoznat text z obrázku** – zejména velkých PNG souborů – a zároveň udržet přijatelný výkon.  
@@ -228,8 +224,3 @@ Jste připraveni na další krok? Zkuste zpracovat celý adresář PNG, experime
 Máte otázky nebo narazili na problém? Zanechte komentář a pojďme to společně vyřešit. Šťastné kódování!  
 
 ![ilustrace jak povolit OCR](https://example.com/placeholder-image.png "jak povolit OCR v Javě s Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

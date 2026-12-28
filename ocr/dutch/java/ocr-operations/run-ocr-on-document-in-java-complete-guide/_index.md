@@ -50,10 +50,6 @@ title: OCR uitvoeren op een document in Java – Complete gids
 url: /nl/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op Document in Java – Complete Gids
 
 Heb je ooit **OCR op document**‑bestanden moeten uitvoeren maar wist je niet waar te beginnen? Je bent niet de enige. Of je nu oude archieven digitaliseert of gegevens uit gescande formulieren haalt, betrouwbare tekst uit afbeeldingen halen is een veelvoorkomend pijnpunt.
@@ -232,8 +228,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit Afbeeldingen Extraheren – OCR Basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
 - [Hoe TIFF te herkennen met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Hoe OCR‑Afbeeldingstekst met Taal uit te voeren met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

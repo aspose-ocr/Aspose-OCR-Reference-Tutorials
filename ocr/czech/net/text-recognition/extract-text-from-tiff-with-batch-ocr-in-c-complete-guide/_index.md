@@ -24,10 +24,6 @@ title: Extrahujte text z TIFF pomocí dávkového OCR v C# – Kompletní průvo
 url: /cs/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z TIFF – Kompletní průvodce hromadným OCR
 
 Už jste někdy potřebovali **extrahovat text z TIFF** souborů, ale uvízli jste u hromadného zpracování? Nejste v tom sami. V mnoha projektech automatizace dokumentů může zpracování desítek vysoce rozlišených TIF obrázků rychle vytvořit úzké hrdlo – zejména když chcete mít živou zpětnou vazbu o průběhu.
@@ -246,8 +242,3 @@ Právě jsme ukázali, jak **extrahovat text z TIFF** souborů efektivně pomoc�
 Odtud můžete výstup integrovat do databází, generovat prohledávatelné PDF nebo posílat text do downstream NLP pipeline. Možnosti jsou neomezené – experimentujte s jazykovými nastaveními, úpravou DPI a paralelním spouštěním, aby vyhovovaly vašemu konkrétnímu zatížení.
 
 Máte otázky nebo chcete sdílet, jak jste batch upravili? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

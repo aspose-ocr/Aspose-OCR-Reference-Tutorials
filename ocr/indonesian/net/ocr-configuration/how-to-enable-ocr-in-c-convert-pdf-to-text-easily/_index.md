@@ -23,10 +23,6 @@ title: Cara Mengaktifkan OCR di C# – Mengonversi PDF ke Teks dengan Mudah
 url: /id/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan OCR di C# – Mengonversi PDF ke Teks dengan Mudah
 
 Cara mengaktifkan OCR di C# adalah pertanyaan yang sering diajukan oleh banyak pengembang ketika mereka perlu mengekstrak teks dari PDF. Jika Anda pernah menatap faktur yang dipindai dan bertanya *“Bagaimana saya bisa mengekstrak teks itu tanpa mengetik ulang semuanya?”* maka Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membimbing Anda melalui solusi lengkap yang siap dijalankan, yang tidak hanya menunjukkan **cara mengaktifkan OCR** tetapi juga mendemonstrasikan **cara mengonversi PDF ke teks**, **cara mengekstrak teks** dari dokumen multibahasa, dan **cara mengenali konten PDF** menggunakan C#.
@@ -219,8 +215,3 @@ Kami telah membahas **cara mengaktifkan OCR** di C#, menunjukkan **cara mengonve
 Langkah selanjutnya? Coba ubah flag bahasa untuk menyertakan Cina atau Korea, eksperimen dengan `ImageProcessingOptions` untuk pemindaian berisik, atau alirkan teks yang diekstrak ke pipeline pemrosesan bahasa alami. Semua ekstensi tersebut tetap bergantung pada prinsip inti yang sama: **cara mengaktifkan OCR** dengan benar di awal.
 
 Selamat coding, semoga PDF Anda selalu dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

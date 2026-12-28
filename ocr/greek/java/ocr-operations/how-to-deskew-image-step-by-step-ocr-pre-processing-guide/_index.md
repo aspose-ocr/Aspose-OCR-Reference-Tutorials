@@ -28,10 +28,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας — Ο�
 url: /el/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση μιας Εικόνας — Πλήρης Οδηγός Προεπεξεργασίας OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** πριν τη δώσετε σε μια μηχανή OCR; Ίσως έχετε σαρώσει μια σειρά αποδείξεων και οι σελίδες φαίνονται ελαφρώς κεκλιμένες, ή η σάρωση είναι γεμάτη τυχαίες κουκκίδες. Αυτό είναι ένα κοινό πρόβλημα—κλινόμενες, θορυβώδεις εικόνες κάνουν την αναγνώριση κειμένου να δυσκολεύεται.  
@@ -169,8 +165,3 @@ ocrEngine.getPreprocessing().apply(); // modifies the internal copy
 - **Advanced filters** – όπως `setContrastStretch` ή `setBinarization` για σάρωσεις χαμηλής αντίθεσης.  
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

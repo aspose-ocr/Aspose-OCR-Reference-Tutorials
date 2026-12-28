@@ -42,10 +42,6 @@ title: 'كيفية استخدام OCR في بايثون: تحميل الصورة
 url: /ar/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في بايثون: تحميل الصورة واستخراج نص المنطقة
 
 **كيفية استخدام OCR في بايثون** أسهل مما تتصور. هل سبق وأن نظرت إلى فاتورة ممسوحة ضوئياً وتساءلت كيف تستخرج رقم الفاتورة فقط دون تحليل الصفحة بأكملها؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يبدؤون أول مرة مع التعرف الضوئي على الأحرف. في هذا الدليل سنستعرض خطوات تحميل صورة للـ OCR، تعريف مستطيل، التعرف على النص داخل تلك المنطقة، وأخيراً استخراج نص المنطقة. في النهاية ستحصل على سكريبت جاهز للتنفيذ يعزل أي قطعة نص تحتاجها.
@@ -236,8 +232,3 @@ python extract_invoice.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

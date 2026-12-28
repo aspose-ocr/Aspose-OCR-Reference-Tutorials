@@ -23,10 +23,6 @@ title: 'แปลงภาพเป็นข้อความ: ดึงข้�
 url: /th/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความ – คู่มือ Python ฉบับสมบูรณ์
 
 เคยต้องการ **convert image to text** แต่ไม่แน่ใจว่าจะใช้ไลบรารีใด? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนต้องต่อสู้กับการดึงข้อความจากไฟล์รูปภาพ โดยเฉพาะเมื่อแหล่งที่มาคือ PNG หรือเอกสารที่สแกน ข่าวดีคือ Aspose OCR ทำให้กระบวนการทั้งหมดง่ายดายเหมือนเค้ก
@@ -244,8 +240,3 @@ engine.language = ocr.Language.French | ocr.Language.English
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองป้อนโฟลเดอร์ของใบเสร็จสแกนเข้าไปในสคริปต์, หรือผสานผลลัพธ์ OCR เข้ากับฐานข้อมูล SQLite ที่ค้นหาได้ ความเป็นไปได้ไม่มีที่สิ้นสุด และด้วย Aspose OCR คุณมี engine ที่เชื่อถือได้อยู่เบื้องหลัง.
 
 หากคุณเจออุปสรรคใด ๆ ทิ้งคอมเมนต์ด้านล่างหรือดูเอกสาร Aspose OCR สำหรับตัวเลือกการกำหนดค่าขั้นสูง ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการแปลงรูปภาพเป็นข้อความที่ค้นหาได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

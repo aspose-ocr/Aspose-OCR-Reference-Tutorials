@@ -38,12 +38,6 @@ url: /it/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come migliorare l'accuratezza OCR riconoscendo i rettangoli di pagina in Aspose.OCR
 
 Nelle moderne pipeline di automazione dei documenti, **recognize page rectangles** è la tecnica chiave che ti consente di indicare al motore OCR esattamente dove guardare. Limitando Aspose.OCR alle aree che contengono effettivamente testo, aumenti la velocità, riduci il rumore e ottieni risultati più puliti. In questo tutorial percorreremo ogni passaggio—configurazione della libreria, licenza, definizione dei rettangoli e infine chiamata all'API OCR—così potrai estrarre testo da qualsiasi immagine con fiducia e **improve OCR accuracy**.
@@ -180,10 +174,3 @@ import java.util.ArrayList;
 - [Estrai testo da immagine Java con Aspose.OCR modalità Rileva Aree](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Esempio Aspose OCR Java – Riconoscimento delle linee nelle immagini](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Riconoscimento ottico dei caratteri Java: pagina OCR specifica](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

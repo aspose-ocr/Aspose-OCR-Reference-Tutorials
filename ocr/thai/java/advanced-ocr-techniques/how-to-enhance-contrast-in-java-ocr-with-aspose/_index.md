@@ -62,10 +62,6 @@ title: วิธีเพิ่มความคอนทราสต์ใน 
 url: /th/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มคอนทราสต์ใน Java OCR ด้วย Aspose
 
 เคยสงสัย **วิธีเพิ่มคอนทราสต์** ขณะทำ OCR บนภาพที่สั่นและมีเสียงรบกวนหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการสแกนใบเสร็จบนมือถือหรือการดึงข้อมูลจากแบบฟอร์มที่สแกน—ภาพดิบมักไม่สมบูรณ์เลย โชคดีที่ Aspose OCR สำหรับ Java มี pipeline การเตรียมข้อมูลที่เรียบร้อยซึ่งสามารถ **recognize text from image** ได้แม้แหล่งภาพจะดูเหมือนเซลฟี่แย่ๆ
@@ -232,8 +228,3 @@ public class FilterPipelineDemo {
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

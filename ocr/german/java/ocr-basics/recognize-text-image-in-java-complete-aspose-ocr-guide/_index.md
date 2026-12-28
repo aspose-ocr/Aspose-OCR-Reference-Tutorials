@@ -51,10 +51,6 @@ title: Text in Bildern mit Java erkennen – Vollständiger Aspose OCR‑Leitfad
 url: /de/java/ocr-basics/recognize-text-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textbilder in Java erkennen – Vollständiger Aspose OCR Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **recognize text image**‑Dateien direkt aus Ihrer Java‑Anwendung heraus erkennt? Vielleicht haben Sie einen Stapel gescannter Belege, einen Haufen PNG‑Screenshots oder ein PDF, das in Bilder umgewandelt wurde, und benötigen die rohen Zeichen ohne manuelles Kopieren‑Einfügen. Das ist ein häufiges Problem, besonders wenn Sie die Dateneingabe automatisieren oder ein durchsuchbares Archiv erstellen wollen.
@@ -288,8 +284,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild in Java extrahieren mit Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Bild zu Text Java: Bild in Text konvertieren mit Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

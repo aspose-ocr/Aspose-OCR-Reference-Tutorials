@@ -23,10 +23,6 @@ title: Загрузка изображения из байтов — Пол�
 url: /ru/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка изображения из байтов – Полное руководство по OCR в Python
 
 Когда‑то вам нужно было **загрузить изображение из байтов** в Python, но вы не знали, как извлечь из него текст? Вы не одиноки. Во многих реальных проектах изображения приходят в виде необработанных потоков байтов — это могут быть ответы API, сообщения в очередях или BLOB‑ы в базе данных — и следующий шаг обычно состоит в **извлечении текста из изображения**.  
@@ -211,8 +207,3 @@ for txt in texts:
 --- 
 
 *Счастливого кодинга, и пусть ваши байты всегда превращаются в читаемый текст!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

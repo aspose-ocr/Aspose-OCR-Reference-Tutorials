@@ -25,10 +25,6 @@ title: c# ocr tutorial – Extract Text from Images and Export as Indented JSON
 url: /net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extract Text from Images and Export as Indented JSON
 
 Ever needed a **c# ocr tutorial** that goes from a picture of text straight to a nicely formatted JSON file? You're not the only one. In many projects – think invoice scanning, receipt parsing, or even simple meme‑text extraction – you end up with a PNG file and wonder how to pull the words out without writing a custom recognizer.  
@@ -242,8 +238,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

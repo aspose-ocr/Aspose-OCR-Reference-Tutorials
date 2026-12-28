@@ -21,10 +21,6 @@ title: แปลงข้อความจากภาพ – คู่มื�
 url: /th/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพ – คำแนะนำ OCR แบบออฟไลน์เต็มรูปแบบ
 
 เคยต้อง **จดจำข้อความจากภาพ** แต่แอปของคุณไม่สามารถพึ่งพาการเชื่อมต่ออินเทอร์เน็ตได้หรือไม่? บางทีคุณอาจกำลังสร้างเครื่องมือบริการภาคสนามที่ทำงานบนแท็บเล็ตทนทาน, หรือสภาพแวดล้อมที่ต้องรักษาความปลอดภัยโดยข้อมูลต้องไม่ออกจากอุปกรณ์เลย. ในสถานการณ์เช่นนั้น, เครื่องมือ OCR แบบออฟไลน์คือคำตอบ.
@@ -187,8 +183,3 @@ Data: 01.01.2023
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองสลับภาษาโปแลนด์เป็นอังกฤษ, เพิ่มขั้นตอนการประมวลผลล่วงหน้าด้วย `System.Drawing`, หรือผสานผลลัพธ์เข้าสู่ PDF ที่ค้นหาได้. ไม่มีขีดจำกัด, และคุณมีบล็อกพื้นฐานที่จำเป็นเพื่อก้าวไปข้างหน้า.
 
 ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

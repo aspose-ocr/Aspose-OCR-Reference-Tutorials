@@ -22,14 +22,6 @@ title: Исправление ошибок OCR с помощью Aspose OCR и H
 url: /ru/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Исправление ошибок OCR – Полный учебник по Aspose OCR и HuggingFace
 
 Когда‑то вам нужно было **исправить ошибки OCR**, но вы застряли после получения «сырого» вывода? Вы не одиноки. Многие разработчики сталкиваются с искажёнными символами при извлечении текста из отсканированных документов, особенно когда источник содержит рукописный текст или шрифты с низким контрастом.  
@@ -189,8 +181,3 @@ ai_processor.free_resources()
 - Комбинированием исправленного текста с последующими задачами NLP (резюмирование, извлечение сущностей).
 
 Счастливого кодинга, и пусть ваши результаты OCR будут безупречными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

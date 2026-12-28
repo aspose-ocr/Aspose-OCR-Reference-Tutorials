@@ -67,12 +67,6 @@ url: /ja/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォルダー上でのOCR操作による画像からのテキスト抽出
 
 ## はじめに
@@ -241,10 +235,3 @@ A: コミュニティサポートは [Aspose.OCR forum](https://forum.aspose.com
 - [Aspose.OCR for .NET でリストを使用したバッチ OCR 画像の方法](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR for .NET を使用した ZIP アーカイブからのテキスト抽出方法](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [画像からテキスト抽出 – Aspose.OCR の OCR 設定](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

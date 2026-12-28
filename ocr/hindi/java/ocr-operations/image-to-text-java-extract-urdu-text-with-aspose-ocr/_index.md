@@ -23,10 +23,6 @@ title: 'इमेज टू टेक्स्ट जावा: Aspose OCR क�
 url: /hi/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज टू टेक्स्ट जावा: Aspose OCR के साथ उर्दू टेक्स्ट निकालें
 
 यदि आपको उर्दू दस्तावेज़ों के लिए **image to text java** रूपांतरण करने की आवश्यकता है, तो आप सही जगह पर हैं। कभी सोचा है *कैसे टेक्स्ट निकालें* एक हाथ से लिखे नोट या स्कैन किए हुए समाचार पत्र के पृष्ठ की तस्वीर से? यह गाइड आपको एक **java ocr example** के माध्यम से दिखाएगा जो Aspose OCR का उपयोग करके इमेज से सीधे उर्दू अक्षर निकालता है।
@@ -174,8 +170,3 @@ java -cp ".:aspose-ocr-23.10.jar" UrduDemo
 अब आपके पास एक ठोस **image to text java** वर्कफ़्लो है जो Aspose OCR का उपयोग करके इमेज से उर्दू अक्षर निकालता है। ट्यूटोरियल ने हर चरण को कवर किया—लाइसेंसिंग और भाषा चयन से लेकर इमेज लोड करने और परिणाम प्रिंट करने तक—ताकि आप कोड को किसी भी Java प्रोजेक्ट में पेस्ट कर सकें और इसका कार्य देख सकें।
 
 अगला, बड़े PDFs, विभिन्न स्क्रिप्ट्स के साथ प्रयोग करें, या OCR चरण को Spring Boot REST एंडपॉइंट में इंटीग्रेट करने की कोशिश करें। वही सिद्धांत—**how to extract text**, **load image o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

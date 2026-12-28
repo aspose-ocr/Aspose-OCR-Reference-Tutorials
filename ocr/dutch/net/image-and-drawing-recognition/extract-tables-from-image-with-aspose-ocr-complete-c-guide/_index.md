@@ -68,10 +68,6 @@ title: Tabellen extraheren uit afbeelding met Aspose OCR – Complete C#‑gids
 url: /nl/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen uit afbeelding extraheren – Complete C# gids
 
 Heb je ooit **tabellen uit een afbeelding moeten extraheren** maar wist je niet waar te beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dit probleem aan wanneer ze gescande facturen of bonnetjes willen omzetten naar bruikbare gegevens. Het goede nieuws? Met Aspose OCR kun je **een afbeelding naar een tabel converteren** in slechts een paar regels C#‑code.
@@ -340,8 +336,3 @@ We hebben je net laten zien hoe je
 - [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [Hoe tekst uit een afbeelding te extraheren door rechthoeken voor OCR voor te bereiden](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

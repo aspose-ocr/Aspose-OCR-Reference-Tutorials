@@ -10,10 +10,6 @@ url: /hu/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk képet – Kép OCR felismerés végrehajtása
 
 ## Bevezetés
@@ -140,10 +136,3 @@ A fenti lépések követésével most már tudja, **how to OCR image** fájlokat
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

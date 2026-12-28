@@ -25,10 +25,6 @@ title: OCR végrehajtása képen Java-val – Szöveg felismerése PNG-ből
 url: /hu/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Java – Recognize Text from PNG
 
 Valaha szükséged volt **perform OCR on image** fájlok feldolgozására, de csak összezavarodott eredményeket kaptál? Nem vagy egyedül – zajos beolvasások, alacsony kontrasztú PNG-k és furcsa betűtípusok egy tiszta dokumentumot karakterrengetegévé változtathatják.  
@@ -212,8 +208,3 @@ A képernyőképen bal oldalon egy zajos PNG, jobb oldalon pedig a tiszta, helye
 ## Következtetés
 
 Most végigmentünk egy teljes, vég‑től‑végig megoldáson, amely bemutatja, hogyan **perform OCR on image** fájlokat használva az Aspose OCR-t Java-ban. A beépített helyesírás-javítási flag engedélyezésével **improve 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

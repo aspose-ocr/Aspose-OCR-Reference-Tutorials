@@ -52,10 +52,6 @@ title: Wie man arabischen Text in C# OCRt – vollständiger Leitfaden
 url: /de/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arabischen Text in C# OCR‑t – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Arabisch** per OCR in C# erkennt, ohne Tage damit zu verbringen, die passende Bibliothek zu finden? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie arabischen Text aus einer PNG‑Datei extrahieren wollen, insbesondere weil Rechts‑zu‑Links‑Schriften besondere Behandlung benötigen.  
@@ -247,14 +243,8 @@ Ab hier können Sie die Engine mit einer Reihe von Straßenschild‑Fotos fütte
 
 Haben Sie weitere Fragen zum Erkennen von Text aus PNG‑Dateien, zum Umgang mit anderen Rechts‑zu‑Links‑Sprachen oder zur Optimierung der OCR‑Geschwindigkeit? Hinterlassen Sie einen Kommentar unten – und happy coding!
 
-
 ## Verwandte Tutorials
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

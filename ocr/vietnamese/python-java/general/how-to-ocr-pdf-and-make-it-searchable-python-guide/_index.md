@@ -24,10 +24,6 @@ title: Cách OCR PDF và làm cho nó có thể tìm kiếm – Hướng dẫn P
 url: /vi/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF và Làm Cho Nó Có Thể Tìm Kiếm – Hướng Dẫn Python
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** mà không phải chi trả một khoản tiền lớn cho phần mềm thương mại chưa? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi cần chuyển một hợp đồng đã quét, một hoá đơn, hoặc bất kỳ PDF dựa trên hình ảnh nào thành tài liệu có thể tìm kiếm. Tin tốt? Chỉ với vài dòng Python và Aspose OCR, bạn có thể chuyển đổi PDF đã quét, trích xuất văn bản PDF, và cuối cùng làm PDF có thể tìm kiếm trong vài phút.
@@ -218,8 +214,3 @@ Có thêm câu hỏi về **ocr scanned pdf python** hoặc cần trợ giúp kh
 --- 
 
 ![how to ocr pdf example](image-placeholder.png){alt="cách OCR pdf ví dụ"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách sử dụng bộ lọc trong Aspose OCR – Tăng cường trích x
 url: /vi/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Bộ Lọc trong Aspose OCR – Tăng Cường Trích Xuất Văn Bản
 
 Bạn đã bao giờ tự hỏi **cách sử dụng bộ lọc** để có kết quả sạch hơn khi đọc văn bản từ hình ảnh chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi các biên lai nhiễu hoặc ảnh quét lệch góc làm sai lệch kết quả OCR. Tin tốt là Aspose OCR cung cấp một loạt các bộ lọc tiền xử lý có thể **cải thiện độ chính xác OCR** một cách đáng kể mà không cần viết mã xử lý ảnh tùy chỉnh.
@@ -218,8 +214,3 @@ Tất cả các chủ đề này đều dựa trên nền tảng: **cách sử d
 ---
 
 *Chúc bạn lập trình vui vẻ! Nếu gặp khó khăn hoặc có combo bộ lọc thông minh muốn chia sẻ, hãy để lại bình luận bên dưới. Cùng nhau duy trì cuộc trò chuyện nhé.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

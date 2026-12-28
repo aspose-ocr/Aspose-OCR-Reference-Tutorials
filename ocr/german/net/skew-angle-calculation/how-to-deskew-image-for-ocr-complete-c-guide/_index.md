@@ -24,10 +24,6 @@ title: Wie man ein Bild für OCR entzerrt – Vollständige C#‑Anleitung
 url: /de/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild für OCR entzerrt – Vollständige C#‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Bilddateien entgeistert**, bevor man sie an eine OCR‑Engine übergibt? Sie sind nicht allein – die meisten Entwickler stoßen auf dasselbe Problem, wenn ein gescanntes Foto leicht gekippt, verrauscht oder einfach schwer lesbar ist. Die gute Nachricht? Mit Aspose OCR können Sie das Bild geradelegen, säubern und dann den Text in wenigen C#‑Zeilen extrahieren.
@@ -245,8 +241,3 @@ Bereit für die nächste Herausforderung? Probieren Sie einen **Spracherkennungs
 Viel Spaß beim Coden, und mögen Ihre Bilder immer perfekt gerade sein! 
 
 ![Illustration eines korrigierten Dokuments nach Entzerren](deskewed_example.png "wie man ein Bild entgeistert")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

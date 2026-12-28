@@ -19,10 +19,6 @@ title: Hur man batch-OCR:ar bilder – Snabb guide för att extrahera text från
 url: /sv/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man batch‑OCR:ar bilder – Snabbguide för att extrahera text från JPEG‑filer
 
 Har du någonsin undrat **hur man batch‑OCR:ar bilder** utan att skriva ett separat skript för varje fil? Du är inte ensam. I många projekt—fakturaskanning, arkivdigitalisering eller innehållsmoderering—behöver vi hämta text från dussintals eller hundratals JPEG‑filer på en gång. Den goda nyheten är att du kan göra det med bara några rader Python, och du får en återanvändbar motor som du kan slänga in i vilken pipeline som helst.
@@ -207,8 +203,3 @@ Du vet nu **hur man batch‑OCR:ar bilder** och på ett pålitligt sätt **extra
 Redo för nästa steg? Prova att byta `ocr`‑biblioteket mot Tesseract, experimentera med olika bild‑förbehandlingar (tröskling, storleksändring) eller mata in den extraherade texten i en natural‑language‑processing‑modell för automatisk kategorisering. Himlen är gränsen, och du har nu en solid grund att bygga vidare på.
 
 Lycka till med kodandet, och må dina OCR‑batcher alltid vara felfria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

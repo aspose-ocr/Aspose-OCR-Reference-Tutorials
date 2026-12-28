@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة في C# – دل�
 url: /ar/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من صورة في C# – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من فاتورة ممسوحة ضوئيًا لكنك لا تريد كتابة كل شيء يدويًا؟ لست وحدك. في العديد من سير عمل المكاتب، تحويل مسح bitmap إلى PDF يمكنك البحث فيه هو مصدر إزعاج يومي. الخبر السار؟ ببضع أسطر من C# ومكتبات Aspose للـ OCR وPDF، يمكنك أتمتة العملية بالكامل—بدون الحاجة إلى النسخ واللصق اليدوي.
@@ -281,8 +277,3 @@ pdfDocument.Encrypt("ownerPwd", "userPwd", EncryptionAlgorithms.AES256);
 هل أنت مستعد للخطوة التالية؟ جرّب توسيع الكود لمعالجة مجلد من الإيصالات دفعةً، أو دمجه في واجهة ويب API تُعيد PDFs قابلة للبحث فورًا. يمكنك أيضًا تجربة خطوط مختلفة، إضافة بيانات تعريفية، أو حتى تضمين درجات ثقة OCR كتعليقات توضيحية في PDF لتتبع المراجعات.
 
 إذا وجدت هذا الدليل مفيدًا، أعطه نجمة، شاركه مع زملائك، أو اترك تعليقًا بتعديلاتك الخاصة. برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

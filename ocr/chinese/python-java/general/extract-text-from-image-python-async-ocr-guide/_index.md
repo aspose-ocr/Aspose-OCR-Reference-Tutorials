@@ -17,10 +17,6 @@ title: 使用 Python 从图像提取文本 – 异步 OCR 指南
 url: /zh/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本（Python） – 异步 OCR 指南
 
 是否曾经需要在 **extract text from image Python** 脚本中提取文本，但在 OCR 部分卡住了？你并不是唯一遇到这种情况的人。许多开发者在面对扫描文档并想将其转换为可搜索文本时会感到束手无策。
@@ -183,8 +179,3 @@ if __name__ == "__main__":
 - 与 Web 框架（如 FastAPI）集成，提供 RESTful OCR 服务。
 
 祝编码愉快，尽情将扫描图像转换为可搜索、可编辑的文本吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

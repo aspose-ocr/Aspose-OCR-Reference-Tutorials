@@ -44,10 +44,6 @@ title: Как получить OCR в Java – Полное руководств
 url: /ru/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить OCR в Java – Полное руководство по извлечению исходного текста
 
 Вы когда‑нибудь задавались вопросом, **как получить OCR** результаты без автоматической очистки библиотеки? Возможно, вы работаете с рукописной заметкой и вам нужны точные символы, которые увидел движок, а не «красиво отформатированная» версия. В этом руководстве мы пройдем практический пример, который показывает, как именно **получить OCR** вывод, как **извлечь исходный текст**, и почему вам может понадобиться **отключить проверку орфографии** при распознавании рукописного текста. К концу вы также узнаете, **как загрузить изображение** в движок Aspose OCR без проблем.
@@ -282,8 +278,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 - [Как выполнить OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [распознавание текста изображения с Aspose OCR – Полное руководство по Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

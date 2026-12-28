@@ -22,10 +22,6 @@ title: Python'da ROI'yi OCR'lamak – Ön işleme nasıl ayarlanır
 url: /tr/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da ROI’yi OCR’lamak – Ön İşleme Nasıl Ayarlanır
 
 Gürültülü bir fatura görüntüsünde **ROI’yi OCR’lamak** için tüm sayfayı belleğe almadan nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede sadece birkaç alana ihtiyacımız var—müşteri adı, adres, toplamlar—bu yüzden belgenin tamamını taramak gereksiz.  
@@ -210,8 +206,3 @@ Artık **ROI’yi OCR’lamak** için tam, çalıştırılabilir bir örneğe sa
 Bir sonraki adıma hazır mısınız? Farklı bir belge türü için ROI koordinatlarını ayarlamayı deneyin ya da `sharpen` veya `noise_reduction` gibi ek ön işleme bayraklarıyla oynayın. Aspose OCR’un esnekliği, neredeyse her görüntü kalitesine uyacak bir pipeline oluşturmanıza olanak tanır.
 
 Bir sorunla karşılaşırsanız, boş bölgeler için konsol çıktısını kontrol edin ve ön işleme ayarlarını yeniden gözden geçirin. Kodlamanın tadını çıkarın, OCR’unuz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

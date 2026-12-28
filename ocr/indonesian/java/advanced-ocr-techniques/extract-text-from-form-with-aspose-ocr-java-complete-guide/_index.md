@@ -51,10 +51,6 @@ title: Ekstrak Teks dari Formulir dengan Aspose OCR Java – Panduan Lengkap
 url: /id/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Formulir dengan Aspose OCR Java – Panduan Lengkap
 
 Pernah membutuhkan untuk **mengekstrak teks dari formulir** tetapi tidak yakin bagaimana menargetkan hanya bidang yang Anda butuhkan? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika formulir yang dipindai memiliki latar belakang berisik atau margin yang tidak diinginkan. Kabar baik? Dengan Aspose OCR untuk Java Anda dapat memfokuskan pada persegi panjang tertentu, secara otomatis memperbaiki rotasi, dan mengambil teks bersih dalam beberapa baris.
@@ -232,8 +228,3 @@ Apa selanjutnya? Cobalah memperluas ROI untuk menangkap beberapa bidang, bereksp
 - [Ekstrak Teks Gambar – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

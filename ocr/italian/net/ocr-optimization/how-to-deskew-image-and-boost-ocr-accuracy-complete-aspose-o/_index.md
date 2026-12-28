@@ -73,10 +73,6 @@ title: Come correggere l'inclinazione dell'immagine e migliorare l'accuratezza O
 url: /it/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione dell'immagine e migliorare l'accuratezza OCR – Guida completa Aspose OCR
 
 Correggere l'inclinazione dell'immagine è spesso il primo ostacolo quando si hanno bisogno di risultati OCR affidabili. In questa guida ti mostreremo come pre‑elaborare l'immagine per OCR usando la libreria Aspose.OCR, coprendo tutto, dal caricamento dell'immagine per OCR al riconoscimento del testo dall'immagine e infine come migliorare l'accuratezza OCR con una pipeline di filtri intelligente.
@@ -298,8 +294,3 @@ Provalo, sperimenta con filtri aggiuntivi, e guarda i risultati OCR passare da �
 - [Pre‑elaborare l'immagine OCR con filtri Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Come impostare il valore di soglia nel riconoscimento OCR di immagini](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Come fare OCR su immagine – Eseguire OCR su immagine nel riconoscimento OCR di immagini](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

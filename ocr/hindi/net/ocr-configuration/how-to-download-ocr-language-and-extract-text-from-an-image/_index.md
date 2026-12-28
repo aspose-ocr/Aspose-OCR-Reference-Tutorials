@@ -75,10 +75,6 @@ title: OCR भाषा कैसे डाउनलोड करें और �
 url: /hi/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR भाषा डाउनलोड करने और छवि से टेक्स्ट निकालने का तरीका
 
 यदि आपको **download OCR language** संसाधन डाउनलोड करने और छवि से टेक्स्ट निकालने की आवश्यकता है, तो यह गाइड आपको Aspose.OCR के साथ यह कैसे करना है, बिल्कुल दिखाता है। चाहे स्रोत एक PNG हो जिसमें Cyrillic अक्षर हों या कोई अन्य समर्थित फ़ॉर्मेट, आपको एक पूर्ण, चलाने योग्य समाधान मिलेगा।
@@ -274,8 +270,3 @@ dotnet run
 - [C# में OCR कैसे करें – Aspose के साथ Cyrillic टेक्स्ट पहचानें](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [C# में OCR संसाधन डाउनलोड करें और इमेज से टेक्स्ट पहचानें](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [C# में Aspose.OCR मॉडल डाउनलोड करें और PNG से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

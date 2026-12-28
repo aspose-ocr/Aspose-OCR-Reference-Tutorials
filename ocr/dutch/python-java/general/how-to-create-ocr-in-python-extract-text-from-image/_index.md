@@ -24,10 +24,6 @@ title: Hoe OCR in Python te maken – Tekst uit afbeelding extraheren
 url: /nl/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te maken in Python – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je OCR kunt maken** die je gescande PDF's, screenshots of handgeschreven notities kan lezen? Je bent niet de enige. In veel real‑world projecten moeten we *tekst uit afbeelding* bestanden extraheren, maar de kant‑en‑klaar engines struikelen vaak over domeinspecifieke woorden.  
@@ -235,8 +231,3 @@ Probeer het script, pas het woordenboek aan om je eigen jargon te matchen, en je
 Als je tegen problemen aanloopt, laat dan een reactie achter—ik help graag. En vergeet niet je succesverhalen te delen; de community leert het beste van real‑world voorbeelden.  
 
 **Klaar om je papierwerk te automatiseren?** Pak de code, pas deze aan, en begin vandaag nog met het omzetten van pixels naar doorzoekbare tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

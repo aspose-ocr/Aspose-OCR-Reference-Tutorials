@@ -24,10 +24,6 @@ title: Esegui OCR sull'immagine – Converti l'immagine scritta a mano in testo
 url: /it/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine – Estrazione di Testo a Mano Full‑Stack
 
 Ti è mai capitato di dover **perform OCR on image** file ma non eri sicuro che il motore potesse leggere una scrittura a mano disordinata? Non sei il solo. In molte applicazioni reali — pensa a scanner di ricevute di spese o a utility per prendere appunti — ti imbatterai in foto di scarabocchi che devono essere trasformati in testo semplice.  
@@ -223,8 +219,3 @@ Abbiamo appena attraversato un esempio concreto di come **perform OCR on image**
 Da qui potresti **extract text from jpg** file in massa, inviare l'output a un'app per prendere appunti, o combinarlo con sintesi vocale per l'accessibilità. Il cielo è il limite, e il codice sopra ti fornisce una solida base per sperimentare.  
 
 Hai un trucco da condividere — forse un formato di file diverso o un'astuta tecnica di pre‑elaborazione? Lascia un commento e continuiamo la conversazione. Buon coding e divertiti a trasformare quei scarabocchi in oro digitale!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

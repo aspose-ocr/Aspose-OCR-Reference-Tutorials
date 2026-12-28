@@ -53,10 +53,6 @@ title: स्कैन किए गए चित्रों से खोज �
 url: /hi/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन किए गए इमेज से सर्चेबल PDF बनाएं – जावा OCR गाइड
 
 क्या आप कभी सोचते हैं कि थर्ड‑पार्टी सेवाओं पर बड़ी रकम खर्च किए बिना स्कैन किए गए पेजों के ढेर से **create searchable PDF** कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब उन्हें **convert scanned PDF** फ़ाइलों को ऐसे रूप में बदलना पड़ता है जिसे उनके उपयोगकर्ता वास्तव में खोज सकें।  
@@ -247,8 +243,3 @@ searchablePdf.getInfo().setAuthor(original.getInfo().getAuthor());
 - [PDF टेक्स्ट को पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java में PDF दस्तावेज़ों की OCR पहचान](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

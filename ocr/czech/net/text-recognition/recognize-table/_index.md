@@ -52,12 +52,6 @@ url: /cs/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání tabulky v OCR rozpoznávání obrazu
 
 ## Úvod
@@ -196,10 +190,3 @@ A: Po získání `result.RecognitionText` můžete řádky a sloupce parsovat a 
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Jak OCR obrázek – provést OCR na obrázku v OCR rozpoznávání obrazu](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

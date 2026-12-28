@@ -24,10 +24,6 @@ title: Tekst extraheren OCR – Complete gids met Aspose OCR
 url: /nl/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Complete gids met Aspose OCR
 
 Heb je ooit **extract text ocr** nodig gehad van een scheve scan, maar wist je niet waarom de resultaten eruitzagen als onzin? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer de afbeelding scheef, ruisachtig of gewoonweg weinig contrast heeft. Het goede nieuws is dat een paar configuratiewijzigingen een rommelige afbeelding kunnen omzetten in schone, doorzoekbare tekst. In deze tutorial lopen we een volledig, end‑to‑end voorbeeld door dat laat zien hoe je ocr‑nauwkeurigheid verbetert, image ocr laadt, image ocr voorbewerkt, en uiteindelijk een OCR‑scan uitvoert met Aspose OCR voor Python.
@@ -170,8 +166,3 @@ We hebben behandeld hoe je **extract text ocr** gebruikt met Aspose OCR voor Pyt
 - **Verken batchverwerking** voor honderden scans — wikkel de stappen in een functie en geef een map met afbeeldingen.
 
 Voel je vrij om de code aan te passen, je eigen logging toe te voegen, of het in een grotere document‑management pipeline te integreren. Als je ergens tegenaan loopt, laat dan een reactie achter—veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

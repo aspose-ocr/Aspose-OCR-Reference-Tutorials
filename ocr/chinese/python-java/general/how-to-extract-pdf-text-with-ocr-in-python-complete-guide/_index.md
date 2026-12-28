@@ -52,10 +52,6 @@ title: 如何在 Python 中使用 OCR 提取 PDF 文本——完整指南
 url: /zh/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 OCR 在 Python 中提取 PDF 文本 – 完整指南
 
 是否曾想过 **如何提取 PDF** 内容，而文件仅是扫描的图像？你并不孤单。在许多真实项目中——比如合同、发票或历史档案——收到的 PDF 没有可选取的文本。好消息是，只需几行 Python 代码，就能将这些仅图像的页面转换为可搜索、可编辑的文本。
@@ -225,8 +221,3 @@ print(full_text)
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

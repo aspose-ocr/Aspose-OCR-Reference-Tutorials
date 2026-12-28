@@ -25,10 +25,6 @@ title: Làm sạch văn bản do AI tạo – Bật kiểm tra chính tả và t
 url: /vi/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clean AI Generated Text – Bật Kiểm Tra Chính Tả và Tự Động Sửa
 
 Bạn đã bao giờ nhận được một đoạn văn từ LLM trông có vẻ ổn lúc đầu nhưng lại đầy những lỗi chính tả tinh vi? Đó là vấn đề **clean ai generated text** cổ điển, và nó xảy ra thường xuyên hơn bạn nghĩ. Trong tutorial này chúng ta sẽ đi qua **cách bật kiểm tra chính tả**, kết nối bộ xử lý hậu kỳ tích hợp, và thu được đầu ra đã được làm sạch, tự động sửa lỗi mà bạn có thể đưa thẳng vào ứng dụng.
@@ -195,8 +191,3 @@ Hãy thoải mái thử nghiệm: thay thế spell‑check tích hợp bằng AP
 ---
 
 *Chúc lập trình vui! Nếu bạn gặp bất kỳ vấn đề nào khi **cleaning AI generated text**, hãy để lại bình luận bên dưới hoặc nhắn tin cho tôi trên Twitter. Hãy cùng giữ cho các đầu ra luôn sáng bóng.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

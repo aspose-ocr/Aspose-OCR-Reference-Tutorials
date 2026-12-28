@@ -24,10 +24,6 @@ title: Python में OCR त्रुटियों को ठीक कर�
 url: /hi/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR त्रुटियों को ठीक करें – OCR टेक्स्ट को साफ़ करने का गाइड
 
 क्या आपने कभी स्कैन किए हुए इनवॉइस को देखा है और सोचा है, *“डेटाबेस में डालने से पहले OCR त्रुटियों को कैसे ठीक करूँ?”* आप अकेले नहीं हैं। दस्तावेज़ ऑटोमेशन की दुनिया में, एक ही गलत पढ़ा गया अक्षर पूरी पाइपलाइन को तोड़ सकता है, इसलिए **how to clean OCR** आउटपुट सीखना आवश्यक है।  
@@ -216,8 +212,3 @@ test_correct_ocr_errors()
 ---
 
 *कोडिंग का आनंद लें, और आपकी OCR पाइपलाइन त्रुटि‑मुक्त रहे!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

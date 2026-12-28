@@ -56,10 +56,6 @@ title: Szöveg kinyerése DjVu-ból C#-val – Teljes útmutató
 url: /hu/net/text-recognition/extract-text-from-djvu-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése DjVu-ból C#-val – Teljes útmutató
 
 Szükséged van **szöveg kinyerésére DjVu** fájlokból egy .NET alkalmazásban? Ez az útmutató megmutatja, hogyan nyerjünk ki szöveget DjVu-ból az Aspose OCR használatával, és bemutatja, hogyan **konvertáljuk DjVu-t szöveggé** hatékonyan. Akár régi kézikönyveket digitalizálsz, akár kereshető karakterláncokat szeretnél kinyerni beolvasott könyvekből, az alábbi kód másodpercek alatt elvégzi a feladatot.
@@ -208,8 +204,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szöveg kinyerése képből – OCR optimalizálás az Aspose.OCR for .NET segítségével](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

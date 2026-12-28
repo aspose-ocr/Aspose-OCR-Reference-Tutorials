@@ -57,10 +57,6 @@ title: Get Aspose OCR Version in C# – Complete Guide
 url: /net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Aspose OCR Version in C# – Complete Guide
 
 Ever wondered how to **get Aspose OCR version** from within your .NET project? Maybe you’re troubleshooting a mismatch, or you just want to log the exact library build that’s running in production. Whatever the reason, you’ve landed in the right spot.
@@ -278,17 +274,10 @@ Next steps? Try pairing this version check with an actual OCR call (`OcrEngine` 
 
 Happy coding, and may your OCR pipelines stay sharp!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

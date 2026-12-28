@@ -9,10 +9,6 @@ url: /nl/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layoutanalyse OCR – Verkrijg lijnrechthoeken uit afbeeldingen
 
 ## Inleiding
@@ -150,10 +146,3 @@ Gefeliciteerd! Je hebt met succes **OCR‑lijnrechthoeken** verkregen voor een a
 **Laatst bijgewerkt:** 2026-02-22  
 **Getest met:** Aspose.OCR 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: จดจำข้อความลายมือใน Python – ค�
 url: /th/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความลายมือใน Python – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความลายมือ** จากรูปถ่ายบันทึกการประชุมของคุณแต่ไม่รู้ว่าจะใช้ไลบรารีใดหรือไม่? คุณไม่ได้เป็นคนเดียว ในโลกของการแปลงโน้ตเป็นดิจิทัล การเปลี่ยนสเก็ตช์อย่างรวดเร็วให้เป็นข้อความที่ค้นหาได้อาจรู้สึกเหมือนเวทมนตร์—จนกว่าคุณจะเห็นโค้ดทำงานจริง
@@ -242,8 +238,3 @@ Handwritten text:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

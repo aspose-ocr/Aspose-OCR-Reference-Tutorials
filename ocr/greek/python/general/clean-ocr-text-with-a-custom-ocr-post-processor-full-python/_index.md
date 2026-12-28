@@ -33,10 +33,6 @@ title: Καθαρισμός κειμένου OCR με προσαρμοσμένο
 url: /el/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθαρισμός Κειμένου OCR με Προσαρμοσμένο OCR Post Processor – Πλήρης Οδηγός Python
 
 Έχετε ποτέ χρειαστεί να **καθαρίσετε κείμενο OCR** αλλά η ακατέργαστη έξοδος συνέχιζε να προκαλεί προβλήματα με αλλαγές γραμμής, περιττά κενά και χαρακτήρες χαμηλής εμπιστοσύνης; Δεν είστε ο μόνος. Σε πολλές πραγματικές ροές εργασίας η μηχανή OCR σας παρέχει ένα μπλοκ κειμένου μαζί με ένα σκορ εμπιστοσύνης, και εσείς πρέπει να βρείτε πώς να το μετατρέψετε σε κάτι χρήσιμο.  
@@ -266,8 +262,3 @@ print("Structured JSON:", structured_result.text)
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Εκτελέσετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να Αναγνωρίσετε Ορθογώνια Σελίδας για OCR Αναγνώριση Κειμένου σε Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

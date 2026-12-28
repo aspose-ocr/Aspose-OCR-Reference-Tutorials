@@ -53,10 +53,6 @@ title: Text aus Bild in Java erkennen – vollständiger OCR-Leitfaden
 url: /de/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texterkennung aus Bild in Java – vollständiger OCR-Leitfaden
 
 Wenn Sie **Texte aus Bild erkennen** in einer Java-Anwendung benötigen, zeigt Ihnen dieses Tutorial genau, wie es geht. Am Ende des Leitfadens können Sie Text aus Bilddateien extrahieren, die OCR‑Genauigkeit verbessern und OCR auf PNG‑Assets mit Multi‑Core‑ und GPU‑Unterstützung ausführen.
@@ -240,7 +236,6 @@ public class BatchOcrDemo {
         ip.set
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -248,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Bild zu Text Java: Bild mit Aspose.OCR in Text konvertieren](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

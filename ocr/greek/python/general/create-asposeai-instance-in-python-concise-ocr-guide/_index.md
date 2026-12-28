@@ -56,10 +56,6 @@ title: Δημιουργία αντικειμένου AsposeAI σε Python – σ
 url: /el/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αντικειμένου AsposeAI σε Python – σύντομος οδηγός OCR
 
 Αν χρειάζεστε **να δημιουργήσετε ένα αντικείμενο AsposeAI** σε Python, αυτό το tutorial σας καθοδηγεί βήμα‑βήμα. Είτε χτίζετε μια αλυσίδα επεξεργασίας εγγράφων είτε πειραματίζεστε με OCR, θα δείτε πώς να δημιουργήσετε το αντικείμενο με τις προεπιλεγμένες ρυθμίσεις καθώς και με μια προσαρμοσμένη συνάρτηση καταγραφής.
@@ -207,8 +203,3 @@ OCR succeeded, detected text length: 42
 - [Μετατροπή Εικόνας σε Κείμενο: Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Πώς να Καταγράψετε AI με Aspose OCR – Παράδειγμα Προσαρμοσμένου Logger](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

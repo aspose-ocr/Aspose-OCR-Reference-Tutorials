@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adja meg a figyelmen kívül hagyott karaktereket az OCR képfelismerésben
 
 ## Bevezetés
@@ -106,9 +102,3 @@ Console.WriteLine(result.RecognitionText);
 ### 5. kérdés: Vásárolhatok ideiglenes licencet az Aspose.OCR számára?
 
  5. válasz: Igen, ha ideiglenes engedélyre van szüksége, beszerezheti[itt](https://purchase.aspose.com/temporary-license/) rövid távú használatra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

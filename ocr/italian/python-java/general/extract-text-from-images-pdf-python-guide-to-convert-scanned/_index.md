@@ -32,10 +32,6 @@ title: Estrai testo da PDF di immagini – Guida Python per convertire documenti
 url: /it/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai Testo da PDF Immagini – Guida Python per Convertire Documenti Scansionati in Testo
 
 Hai mai avuto bisogno di **estrarre testo da PDF immagini** senza passare ore a riscrivere? In questa guida ti mostreremo come **convertire documenti scansionati in testo** usando un semplice flusso di lavoro OCR asincrono in Python.  
@@ -210,8 +206,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Estrai Testo da Immagini Usando l'Operazione OCR su Cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Estrai Testo da Immagini Usando Aspose.OCR – Caratteri Consentiti](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt – Trích xuất văn bản từ �
 url: /vi/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện Batch OCR – Trích Xuất Văn Bản Từ Các Tập Tin Quét Hiệu Quả
 
 Bạn đã bao giờ tự hỏi **cách batch OCR** một đống tài liệu PDF đã quét mà không mất trí không? Bạn không phải là người duy nhất—các nhà phát triển liên tục hỏi, *“Làm sao tôi có thể trích xuất văn bản từ các tập tin quét trong một lần?”* Tin tốt là chỉ với vài dòng Python, công việc tẻ nhạt đó có thể biến thành một quy trình tự động mượt mà.
@@ -229,8 +225,3 @@ Bạn sẽ thấy văn bản thô đã được OCR trích xuất được in ra
 Chúng ta vừa vừa hoàn thành **cách batch OCR** một thư mục đầy ảnh đã quét và **trích xuất văn bản từ các tập tin quét** thành các tệp JSON sạch, có thể đọc được bởi máy. Cách tiếp cận được thiết kế đơn giản: thiết lập engine một lần, chỉ định thư mục, và để thư viện thực hiện phần nặng. Từ đây bạn có thể:
 
 - Kết nối JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

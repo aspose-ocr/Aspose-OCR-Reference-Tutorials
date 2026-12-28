@@ -25,10 +25,6 @@ title: HuggingFace modell letöltése Pythonban – Lépésről‑lépésre OCR 
 url: /hu/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # download huggingface model python – Teljes OCR Fejlesztési Bemutató
 
 Próbálta már **download HuggingFace model python**‑t letölteni, és kicsit elveszettnek érezte magát? Nem egyedül van ezzel. Sok projektben a legnagyobb szűk keresztmetszet a megfelelő modell gépre hozatala, majd az OCR‑eredmények valóban hasznosá tétele.
@@ -184,8 +180,3 @@ Lépésről‑lépésre végigjártunk egy teljes, vég‑végi példán, amely 
 Mi a következő? Próbálja ki egy másik HuggingFace modellt, kísérletezzen más nyelvi csomagokkal, vagy adja át a megtisztított szöveget egy downstream NLP csővezetéknek (pl. entitás‑kivonás számlatételhez). A lehetőségek végtelenek, és az alap, amit most felépített, szilárd.
 
 Van kérdése vagy egy nehéz kép, ami még mindig megzavarja az OCR‑t? Hagyjon kommentet alább, és együtt megoldjuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

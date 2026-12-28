@@ -47,10 +47,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu OCR – Kompletny przewodnik 
 url: /pl/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu OCR – Kompletny przewodnik Java
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z obrazu przy użyciu OCR** bez tracenia włosów? Nie jesteś sam. Niezależnie od tego, czy digitalizujesz stare dokumenty, tworzysz przeszukiwalne archiwum, czy po prostu potrzebujesz zamienić zrzut ekranu w edytowalny tekst, opanowanie procesu „wyodrębnić tekst z obrazu przy użyciu OCR” może zaoszczędzić Ci niezliczone godziny.
@@ -261,17 +257,10 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy — zaw
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

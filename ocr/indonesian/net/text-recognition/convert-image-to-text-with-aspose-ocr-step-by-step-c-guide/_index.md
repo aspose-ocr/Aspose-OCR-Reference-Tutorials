@@ -25,10 +25,6 @@ title: Mengonversi Gambar menjadi Teks dengan Aspose OCR – Panduan C# Langkah 
 url: /id/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks dengan Aspose OCR – Panduan Langkah‑per‑Langkah C#
 
 Pernah perlu **mengonversi gambar ke teks** tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ketika gambar berisi karakter non‑Latin seperti Cyrillic. Pada tutorial ini kami akan menelusuri solusi lengkap yang siap dijalankan, menunjukkan cara mendaftarkan modul bahasa, memuat gambar untuk OCR, dan akhirnya mengekstrak teks dari gambar menggunakan Aspose OCR untuk .NET.
@@ -243,8 +239,3 @@ Siap untuk langkah selanjutnya? Cobalah bereksperimen dengan konversi PDF multi�
 ![contoh mengonversi gambar ke teks](image-placeholder.png "mengonversi gambar ke teks")
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah dan kami akan membantu memecahkan bersama.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

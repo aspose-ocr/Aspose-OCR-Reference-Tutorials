@@ -66,10 +66,6 @@ title: Detekce jazyka z obrázku v C# – Kompletní programovací průvodce
 url: /cs/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce jazyka z obrázku v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **detect language from image** bez odesílání souboru externí službě? Nejste v tom sami. Mnoho vývojářů potřebuje získat vícejazyčný text přímo z fotografie a poté pracovat s jazykem, který engine zjistí.  
@@ -306,8 +302,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznání textu na obrázku pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

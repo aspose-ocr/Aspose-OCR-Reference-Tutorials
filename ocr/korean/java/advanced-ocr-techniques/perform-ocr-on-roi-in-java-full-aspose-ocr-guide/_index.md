@@ -51,10 +51,6 @@ title: Java에서 ROI에 OCR 수행 – 전체 Aspose OCR 가이드
 url: /ko/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 ROI에 OCR 수행 – 완전한 Aspose OCR 튜토리얼
 
 Java에서 **perform OCR on ROI** 하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 끊임없이 *“전체 이미지를 스캔하지 않고 청구서의 표 부분만 추출하려면 어떻게 해야 할까?”* 라고 묻습니다. 이 가이드에서는 Aspose OCR을 사용해 **perform OCR on ROI** 하는 정확한 방법을 단계별로 안내하고, 서로 다른 언어가 나란히 표시될 때 **recognize text in region** 하는 방법도 보여드립니다.
@@ -256,8 +252,3 @@ public class RoiDemo {
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

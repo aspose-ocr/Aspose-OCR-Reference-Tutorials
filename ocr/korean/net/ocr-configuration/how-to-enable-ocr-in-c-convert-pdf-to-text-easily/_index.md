@@ -23,10 +23,6 @@ title: C#에서 OCR 활성화 방법 – PDF를 텍스트로 쉽게 변환
 url: /ko/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 활성화하기 – PDF를 텍스트로 쉽게 변환
 
 C#에서 OCR을 활성화하는 방법은 PDF에서 텍스트를 추출해야 할 때 많은 개발자들이 묻는 질문입니다. 스캔된 청구서를 바라보며 *“모든 내용을 다시 입력하지 않고 텍스트를 어떻게 추출할 수 있을까?”* 라고 생각해 본 적이 있다면, 여기가 바로 맞는 곳입니다. 이 튜토리얼에서는 **how to enable OCR**을 보여줄 뿐만 아니라 **how to convert PDF to text**, **how to extract text**를 다국어 문서에서 추출하고, C#을 사용해 **how to recognize PDF** 콘텐츠를 인식하는 완전하고 바로 실행 가능한 솔루션을 단계별로 안내합니다.
@@ -219,8 +215,3 @@ Welcome to our report...
 다음 단계는 어떨까요? 언어 플래그를 교체해 중국어나 한국어를 포함해 보고, 노이즈가 많은 스캔에 대해 `ImageProcessingOptions`를 실험하거나, 추출된 텍스트를 자연어 처리 파이프라인에 연결해 보세요. 이러한 모든 확장은 동일한 핵심 원칙, 즉 **how to enable OCR**을 올바르게 초기 설정하는 것에 기반합니다.
 
 행복한 코딩 되세요, 그리고 여러분의 PDF가 언제나 검색 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

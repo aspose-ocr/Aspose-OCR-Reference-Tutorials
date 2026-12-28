@@ -21,10 +21,6 @@ title: 在 Java 中提升 OCR 准确率 – 完整的 Aspose OCR 指南
 url: /zh/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中提升 OCR 准确率 – 完整 Aspose OCR 指南
 
 是否曾经想过为什么你的 OCR 结果看起来像是小孩的涂鸦？如果你正遭遇漏字、错误单词或彻底的乱码，你并不孤单。**提升 OCR 准确率** 是大多数开发者在文本提取不可靠时首先想到的措施。  
@@ -249,8 +245,3 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 ## 结论
 
 我们已经**提升了 OCR  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak opravit OCR pomocí AsposeAI – krok za krokem průvodce
 url: /cs/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak opravit OCR – kompletní tutoriál AsposeAI
 
 Už jste se někdy zamýšleli **jak opravit OCR** výsledky, které vypadají jako chaotický zmatek? Nejste v tom sami. V mnoha reálných projektech je surový text, který OCR engine vygeneruje, plný překlepů, rozbitých zalomení řádků a prostého nesmyslu. Dobrá zpráva? S AI post‑processorem Aspose.OCR můžete vše automaticky vyčistit – bez nutnosti ručního regexu.
@@ -270,8 +266,3 @@ Zkuste zvýšit `context_size` na `4096`. Delší kontext umožní modelu zohled
 
 ### 4. *Mohu použít jiný model HuggingFace?*  
 Určitě. Stačí nahradit `hugging_face_repo_id` jiným repozitářem, který obsahuje GGUF soubor kompatibilní s kvantizací `int8`. Zachovejte
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

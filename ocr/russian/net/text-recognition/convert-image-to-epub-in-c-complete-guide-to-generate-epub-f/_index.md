@@ -24,10 +24,6 @@ title: Конвертировать изображение в ePub на C# –
 url: /ru/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в ePub на C# – Полное руководство по созданию ePub файла
 
 Когда‑нибудь вам нужно было **convert image to ePub**, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой, когда у них есть отсканированные страницы книг (часто файлы TIF) и они хотят получить аккуратный ePub для e‑ридеров.  
@@ -208,8 +204,3 @@ class EpubExportExample
 Далее вы можете изучить **adding cover images**, **styling the ePub with CSS**, или **batch‑processing an entire scanned book**. Все эти расширения базируются на тех же основных шагах, которые мы только что рассмотрели.
 
 Есть вопросы по конкретному случаю? Оставьте комментарий, и удачной e‑публикации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

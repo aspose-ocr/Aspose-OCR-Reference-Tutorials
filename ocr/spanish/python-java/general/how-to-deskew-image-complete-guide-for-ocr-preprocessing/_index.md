@@ -31,10 +31,6 @@ title: Cómo enderezar una imagen – Guía completa para el preprocesamiento OC
 url: /es/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo corregir la inclinación de una imagen – Guía completa para el preprocesamiento OCR
 
 ¿Alguna vez te has preguntado **cómo corregir la inclinación de una imagen** que parece haber sido escaneada con el escáner torcido? No eres el único. En muchos proyectos del mundo real lo primero que debes hacer antes de **extraer texto de una imagen** es enderezar esa distorsión.
@@ -224,8 +220,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cómo hacer OCR a una imagen – Realizar OCR en imagen en reconocimiento de imágenes OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

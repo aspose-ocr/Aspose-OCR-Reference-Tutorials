@@ -26,10 +26,6 @@ title: How to Enable GPU in Aspose OCR Engine for C# – Complete Programming Gu
 url: /net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable GPU in Aspose OCR Engine for C# – Complete Programming Guide
 
 Ever wondered **how to enable GPU** when you’re running an OCR workload in C#? You’re not the only one—developers constantly hit the wall of slow CPU‑only processing, especially with high‑resolution scans.  
@@ -212,16 +208,10 @@ If you hit any snags or have ideas for improvement, drop a comment—happy codin
 
 ---
 
-
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to OCR Image – Perform OCR on Image]({{< relref "ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/_index.md" >}})
-- [How to Use Aspose to Recognize Image from Stream]({{< relref "ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/_index.md" >}})
-- [How to Set Threshold Value]({{< relref "ocr/english/net/ocr-settings/set-threshold-value/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to OCR Image – Perform OCR on Image](../../image-and-drawing-recognition/perform-ocr-on-image/)
+- [How to Use Aspose to Recognize Image from Stream](../../image-and-drawing-recognition/recognize-image-from-stream/)
+- [How to Set Threshold Value](../../ocr-settings/set-threshold-value/)

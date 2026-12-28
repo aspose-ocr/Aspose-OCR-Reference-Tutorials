@@ -24,10 +24,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не знали, какую библиотеку выбрать? В моём последнем проекте мне требовался надёжный способ извлечения рукописных заметок из шумных JPEG, и Aspose OCR оказался отличным выбором. В этом руководстве вы увидите, как **создать OCR‑движок**, **загрузить изображение для OCR**, **применить медианный фильтр** и, наконец, **выполнить распознавание OCR**, чтобы получить чистый текстовый вывод.
@@ -194,8 +190,3 @@ The quick brown fox jumps over the lazy dog.
 - Скомбинируйте с `Tesseract` для гибридного подхода, когда Aspose сталкивается с определёнными шрифтами.
 
 Не стесняйтесь экспериментировать, настраивать параметры фильтра и делиться результатами в комментариях. Приятного кодинга, и пусть ваши изображения всегда читаемы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

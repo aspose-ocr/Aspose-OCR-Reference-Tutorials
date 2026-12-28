@@ -60,10 +60,6 @@ title: Python ile aocr OCR Batch kullanarak Görsellerden Metin Çıkar
 url: /tr/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden Metin Çıkarma Python ile aocr OCR Batch Kullanarak
 
 Hiç **görüntülerden metin çıkarma** ihtiyacı duydunuz mu, ama onlarca küçük adım karşısında bunalmış hissettiniz mi? Tek başınıza değilsiniz. Tarama formlarını dijitalleştiriyor, makbuzlardan veri çekiyor ya da aranabilir bir arşiv oluşturuyorsanız, ölçekli ve güvenilir OCR sonuçları elde etmek dik bir tepeyi tırmanmak gibi görünebilir.
@@ -320,17 +316,10 @@ C: Kütüphane dil paketleriyle gelir. İstediğiniz dil modülünü kurun (`pip
 
 Bu kadar—artık sağlam bir temele sahipsiniz
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

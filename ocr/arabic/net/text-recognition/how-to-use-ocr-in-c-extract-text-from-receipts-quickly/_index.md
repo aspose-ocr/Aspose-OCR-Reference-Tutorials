@@ -22,10 +22,6 @@ title: كيفية استخدام OCR في C# – استخراج النص من ا
 url: /ar/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في C# – استخراج النص من الإيصالات بسرعة
 
 هل تساءلت يومًا **كيفية استخدام OCR** لاستخراج البيانات مباشرةً من صورة إيصال بقالة؟ لست وحدك. في العديد من تطبيقات الأعمال الصغيرة، تكون العقبة هي تحويل صورة PNG غير واضحة إلى نص منظم يمكنك العمل به فعليًا.  
@@ -223,8 +219,3 @@ foreach (var word in layout["Words"])
 
 **س: هل يعمل هذا مع صور هاتفية مأخوذة بزاوية؟**  
 ج: المحرك يتضمن تصحيحًا بسيطًا للانحراف، لكن للصور المائلة بشدة قد تحتاج إلى معالجة مسبقة باستخدام مكتبة معالجة صور (مثل OpenCV) لتصحيح الإيصال أولًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hogyan állítsuk be a nyelvet az OCR-hez és nyerjünk ki kézírásos s
 url: /hu/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a nyelvet az OCR-hez és vonjuk ki a kézírásos szöveget – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan állítsuk be a nyelvet** az OCR‑motoron, hogy tényleg megértse a szükséges karaktereket? Lehet, hogy van egy fényképed egy bevásárlólistáról, egy megbeszélés jegyzetéről, vagy egy vázlatos diagramról, és egyszerűen nem tudod kinyerni a szöveget. A jó hír? Nem kell PhD‑nek lenned a számítógépes látás területén – csak néhány Python sorra és a megfelelő kapcsolókra van szükség.
@@ -219,8 +215,3 @@ Ugyanazt a kimenetet kell látnod, mint a korábbi kódrészletben, ami megerős
 Most próbálj ki különböző nyelvi csomagokat, kötegeld egy mappát képekkel, vagy integráld ezt a logikát egy webszolgáltatásba, amely JSON eredményt ad vissza. A alapelvek változatlanok, és az `ocr` könyvtár rugalmassága lehetővé teszi, hogy szinte bármilyen felhasználási esethez alkalmazkodj.
 
 Van kérdésed a szélsőséges esetekkel, a teljesítménnyel vagy a script más nyelvekre való kiterjesztésével kapcsolatban? Írj kommentet vagy üzenj a GitHub‑on – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

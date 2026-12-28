@@ -25,10 +25,6 @@ title: Aspose OCR ile Görüntüden Excel Oluşturma – Adım Adım Rehber
 url: /tr/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüden Excel Oluşturma – Tam Kılavuz
 
 Görselden **Excel oluşturma** ihtiyacı hiç duydunuz mu ama hangi kütüphanenin tabloları güvenilir bir şekilde işleyebileceğinden emin değildiniz? Yalnız değilsiniz—birçok geliştirici, taranmış bir makbuzu ya da PDF‑dışa aktarılmış bir grafiği düzenli bir tabloya dönüştürmeye çalışırken bir duvara çarpar.
@@ -241,8 +237,3 @@ Bir sonraki zorluğa hazır mısınız? Bu iş akışını otomatik bir e‑post
 ![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
 
 *Görsel açıklaması: Oluşturulan Excel dosyası, PNG'de yakalanan orijinal tabloyu yansıtır.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

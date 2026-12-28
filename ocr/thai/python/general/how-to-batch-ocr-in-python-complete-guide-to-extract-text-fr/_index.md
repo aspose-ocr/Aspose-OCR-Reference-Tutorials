@@ -28,10 +28,6 @@ title: วิธีทำ OCR แบบชุดใน Python – คู่ม�
 url: /th/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ใน Python – คู่มือครบถ้วนสำหรับการดึงข้อความจากรูปภาพ
 
 หากคุณกำลังสงสัย **วิธีทำ batch OCR ใน Python** คุณมาถูกที่แล้ว บทแนะนำนี้จะแสดงวิธีที่รวดเร็วในการ **ดึงข้อความจากรูปภาพ** และ **แปลงหน้าสแกนเป็นข้อความ** ด้วยการใช้อินสแตนซ์ของ OCR engine เพียงหนึ่งตัว ไม่ต้องคัดลอก‑วางไฟล์ทีละไฟล์อีกต่อไป—ให้โค้ดทำงานหนักแทน
@@ -198,8 +194,3 @@ A: แน่นอน. แปลงแต่ละหน้าของ PDF เ�
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากรูปภาพโดยใช้การทำ OCR บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [วิธีดึงข้อความจากไฟล์ ZIP โดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

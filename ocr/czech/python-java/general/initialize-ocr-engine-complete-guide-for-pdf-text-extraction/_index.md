@@ -45,10 +45,6 @@ title: Inicializace OCR enginu – Kompletní průvodce extrakcí textu z PDF
 url: /cs/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inicializace OCR enginu – Kompletní průvodce extrakcí textu z PDF
 
 Už jste někdy potřebovali **initialize OCR engine** pro dávku vietnamských faktur, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha reálných projektech je první překážkou přimět OCR knihovnu komunikovat s vašimi PDF, zejména když musíte ladit jazyk, předzpracování nebo vlastní slovník.  
@@ -288,8 +284,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

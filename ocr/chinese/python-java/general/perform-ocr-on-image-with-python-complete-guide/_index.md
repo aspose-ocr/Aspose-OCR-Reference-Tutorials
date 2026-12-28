@@ -28,10 +28,6 @@ title: 使用 Python 对图像进行 OCR – 完整指南
 url: /zh/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 对图像执行 OCR – 完整指南
 
 是否曾经需要对图像文件进行 **对图像执行 OCR**，但不确定在 Python 中从何入手？你并非唯一。无论是数字化收据、从噪声较大的调查表单中提取数据，还是仅仅将扫描的 PDF 转换为可搜索的文本，从扫描表单中提取文本都是许多开发者每天面临的痛点。
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [使用 Aspose.OCR 通过语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

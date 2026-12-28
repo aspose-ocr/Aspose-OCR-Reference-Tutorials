@@ -33,10 +33,6 @@ title: 如何在 C# 中使用 OCR 进行图像识别
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 OCR 进行图像识别的方式
 
 如果您需要在 C# 应用程序中 **how to use OCR**，本指南将带您完整了解整个过程。无论是数字化扫描的合同还是从照片中提取信息，您都将学习如何快速且可靠地 **recognize text image** 文件。
@@ -183,8 +179,3 @@ class Program
 - [在 C# 中使用 Windows.Media.Ocr 识别文本图像 – 完整 OCR 指南](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [如何在 C# 中使用 OCR – 异步提取图像文本](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [如何在 C# 中使用 OCR – 使用 Aspose OCR 提取图像文本](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

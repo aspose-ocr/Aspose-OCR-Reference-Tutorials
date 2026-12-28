@@ -24,10 +24,6 @@ title: Lakukan OCR pada Gambar – Konversi Gambar Tertulis Tangan menjadi Teks
 url: /id/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar – Ekstraksi Teks Tangan Full‑Stack
 
 Pernahkah Anda **melakukan OCR pada gambar** tetapi tidak yakin apakah mesin dapat membaca tulisan tangan yang berantakan? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—misalnya pemindai kwitansi pengeluaran atau utilitas pencatatan—Anda akan menemui foto coretan yang perlu diubah menjadi teks biasa.  
@@ -223,8 +219,3 @@ Kami baru saja menelusuri contoh konkret tentang cara **melakukan OCR pada gamba
 Dari sini Anda dapat **mengekstrak teks dari jpg** secara massal, mengalirkan output ke aplikasi pencatatan, atau menggabungkannya dengan sintesis suara untuk aksesibilitas. Langit adalah batasnya, dan kode di atas memberi Anda fondasi yang kuat untuk bereksperimen.
 
 Punya trik lain yang ingin dibagikan—mungkin format file berbeda atau pra‑pemrosesan unik? Tinggalkan komentar, dan mari teruskan diskusi. Selamat coding, dan nikmati mengubah coretan menjadi emas digital!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

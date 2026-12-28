@@ -25,10 +25,6 @@ title: إنشاء ملف PDF قابل للبحث في C# – دليل خطوة �
 url: /ar/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في C# – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من مستند ممسوح ضوئياً لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ كثير من المطورين يواجهون هذه المشكلة عندما يتطلب سير العمل أرشيفًا قابلاً للبحث بدلاً من صورة ثابتة. الخبر السار؟ ببضع أسطر من C# و Aspose OCR يمكنك تحويل أي ملف TIFF ممسوح (أو أي صورة أخرى) إلى ملف PDF/A‑2b يصبح قابلًا للبحث فورًا وجاهزًا لاستخراج النص.
@@ -212,8 +208,3 @@ class PdfAExample
 ما الخطوة التالية؟ جرّب تجميع عشرات ملفات TIFF، جرب لغات OCR مختلفة، أو دمج النتيجة في نظام إدارة مستندات. يمكنك أيضًا استكشاف إضافة علامات مائية، توقيعات رقمية، أو ضغط PDF النهائي لتوفير مساحة التخزين.
 
 لا تتردد في ترك تعليق إذا واجهت مشكلة، أو مشاركة كيف طورت هذا المثال في مشاريعك الخاصة. برمجة سعيدة، واستمتع بتحويل تلك المسحات الثابتة إلى ملفات PDF قابلة للبحث ومؤمنة للمستقبل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

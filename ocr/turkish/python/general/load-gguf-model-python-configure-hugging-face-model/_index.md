@@ -56,10 +56,6 @@ title: GGUF Modelini Python’da Yükle – Hugging Face Modelini Yapılandır
 url: /tr/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GGUF Model Python Yükleme – Hugging Face Modelini Yapılandırma
 
 GGUF model python'ı belirsiz CLI araçlarıyla uğraşmadan nasıl **load GGUF model python** yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede en büyük engel, kuantize edilmiş bir GGUF dosyasını yerel makinede verimli çalıştırabilmektir, özellikle uzun istemler için daha büyük bir bağlam penceresine ihtiyacınız olduğunda.  
@@ -218,8 +214,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR ile Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

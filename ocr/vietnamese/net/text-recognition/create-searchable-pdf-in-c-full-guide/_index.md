@@ -23,10 +23,6 @@ title: Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn đầy đủ
 url: /vi/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm bằng C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một cuốn sách đã quét nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều dự án—lưu trữ pháp lý, thư viện nghiên cứu, hoặc chỉ đơn giản là ghi chú cá nhân—việc chuyển đổi PDF raster thành PDF có thể tìm kiếm là một kỹ năng cần thiết.  
@@ -204,8 +200,3 @@ Chúng ta vừa trình bày cách **tạo PDF có thể tìm kiếm** bằng C# 
 Bước tiếp theo? Hãy thử thêm phông chữ tùy chỉnh để cải thiện độ chính xác OCR, hoặc tích hợp quy trình này vào một Web API để người dùng có thể tải lên bản quét và nhận ngay PDF có thể tìm kiếm. Bạn cũng có thể khám phá các thành phần Aspose khác như `Aspose.PDF` để gộp, tách hoặc dán watermark vào PDF sau khi OCR.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

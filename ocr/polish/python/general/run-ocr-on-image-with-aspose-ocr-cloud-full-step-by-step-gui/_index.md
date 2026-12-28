@@ -24,10 +24,6 @@ title: Uruchom OCR na obrazie przy użyciu Aspose OCR Cloud – Kompletny przewo
 url: /pl/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom OCR na obrazie – Kompletny samouczek Aspose OCR Cloud
 
 Czy kiedykolwiek musiałeś wykonać OCR na plikach graficznych, a surowy wynik wyglądał jak nieuporządkowany bałagan? Z mojego doświadczenia największym problemem nie jest samo rozpoznawanie – to czyszczenie. Na szczęście Aspose OCR Cloud pozwala podłączyć post‑procesor LLM, który może *automatycznie wyczyścić tekst OCR*. W tym samouczku przeprowadzimy Cię przez wszystko, czego potrzebujesz: od **pobrania modelu z Hugging Face** po skonfigurowanie LLM, uruchomienie silnika OCR i ostateczne wypolerowanie wyniku.
@@ -214,8 +210,3 @@ Jeśli ten pipeline Ci odpowiada, rozważ eksperymenty z:
 Śmiało modyfikuj wartość `gpu_layers`, wymieniaj model lub podłącz własny prompt. Niebo jest granicą, a kod, który masz teraz, to dopiero start.
 
 Miłego kodowania i niech Twoje wyniki OCR będą zawsze czyste! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

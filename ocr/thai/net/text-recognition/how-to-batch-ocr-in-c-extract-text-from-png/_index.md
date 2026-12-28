@@ -22,10 +22,6 @@ title: วิธีทำ OCR แบบแบตช์ใน C# – ดึงข
 url: /th/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR เป็นชุดใน C# – ดึงข้อความจาก PNG
 
 เคยสงสัย **วิธีทำ OCR เป็นชุด** กับกองของภาพหน้าจอโดยไม่ต้องเขียนโปรแกรมแยกสำหรับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการเรามักมี PNG หลายสิบไฟล์ที่ต้องดึงข้อความออกมา และการทำแบบทีละไฟล์นั้นน่าเบื่อ  
@@ -220,8 +216,3 @@ lic.SetLicense("Aspose.OCR.lic");
 คุณสามารถปรับระดับขนาน, เปลี่ยนแหล่งภาพของคุณเอง, หรือเชื่อมผลลัพธ์เข้ากับดัชนีการค้นหาได้ตามต้องการ ท้องฟ้าเป็นขอบเขตเมื่อคุณเชี่ยวชาญ **วิธีทำ OCR เป็นชุด** ใน C#
 
 ขอให้เขียนโค้ดอย่างสนุกและ OCR ของคุณทำงานเร็วและปราศจากข้อผิดพลาด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

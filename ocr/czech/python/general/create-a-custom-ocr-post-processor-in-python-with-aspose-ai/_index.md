@@ -39,10 +39,6 @@ title: Vytvořte vlastní OCR postprocesor v Pythonu s Aspose AI
 url: /cs/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte vlastní OCR post‑processor v Pythonu s Aspose AI
 
 Pokud potřebujete **vytvořit vlastní OCR post‑processor** logiku v Pythonu, tento průvodce vám přesně ukáže, jak to provést s Aspose OCR AI. Uvidíte, jak povolit automatické stahování modelu, definovat funkci post‑processoru, zaregistrovat ji a spustit vylepšený OCR workflow.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak logovat AI s Aspose OCR – Příklad vlastního loggeru](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Převod obrázku na text: Extrahování textu z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR post‑processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

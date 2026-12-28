@@ -38,10 +38,6 @@ title: Python में कस्टम पोस्ट‑प्रोसेस�
 url: /hi/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में कस्टम पोस्ट‑प्रोसेसर के साथ OCR त्रुटियों को कैसे ठीक करें
 
 यदि आपको **how to fix OCR errors** की आवश्यकता है, तो सबसे भरोसेमंद तरीका यह है कि एक कस्टम पोस्ट‑प्रोसेसर जोड़ें जो OCR इंजन द्वारा उत्पन्न सामान्य गलतियों को सुधारता है। यह ट्यूटोरियल आपको पोस्ट‑प्रोसेसर को रजिस्टर करने, साधारण OCR टेक्स्ट को साफ करने, संरचित OCR आउटपुट को संभालने, और अंत में मॉडल संसाधनों को रिलीज़ करने की प्रक्रिया दिखाता है। अंत तक आपके पास एक पुन: उपयोग योग्य पाइपलाइन होगी जो शोरयुक्त OCR परिणामों को साफ़, खोज योग्य टेक्स्ट में बदल देती है।
@@ -216,8 +212,6 @@ OCR SDK GPU मेमोरी, फ़ाइल हैंडल, या थ्�
 
 नीचे एक स्व-निहित स्क्रिप्ट है जो सभी चरणों को जोड़ती है। इसे `python ocr_fix_pipeline.py` के रूप में चलाएँ।
 
-
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
@@ -225,8 +219,3 @@ OCR SDK GPU मेमोरी, फ़ाइल हैंडल, या थ्�
 - [Python में Aspose AI के साथ कस्टम OCR पोस्ट‑प्रोसेसर बनाएं](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [कस्टम OCR पोस्ट प्रोसेसर के साथ OCR टेक्स्ट साफ़ करें – पूर्ण Python गाइड](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Aspose AI पोस्ट‑प्रोसेसर के साथ OCR सटीकता कैसे सुधारें](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

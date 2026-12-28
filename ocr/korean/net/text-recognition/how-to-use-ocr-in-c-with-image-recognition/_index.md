@@ -35,10 +35,6 @@ title: C#에서 이미지 인식을 활용한 OCR 사용 방법
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 인식을 활용한 OCR 사용 방법
 
 C# 애플리케이션에서 **OCR 사용 방법**이 필요하다면, 이 가이드는 전체 과정을 단계별로 안내합니다. 스캔된 계약서를 디지털화하거나 사진에서 정보를 추출하든, **텍스트 이미지 인식**을 빠르고 안정적으로 배우게 됩니다.
@@ -185,8 +181,3 @@ class Program
 - [Windows.Media.Ocr를 사용해 C#에서 텍스트 이미지 인식 – 전체 OCR 가이드](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [C#에서 OCR 사용 방법 – 비동기적으로 이미지에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [C#에서 OCR 사용 방법 – Aspose OCR로 이미지에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: แยกข้อความจาก PNG ด้วย Aspose OCR Pytho
 url: /th/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก png ด้วย Aspose OCR Python – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจาก png** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่สะอาดโดยไม่ต้องกำหนดค่ามากมายหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอัตโนมัติขั้นตอนแรกคือการ *แปลงภาพเป็นข้อความ* เพื่อให้ตรรกะต่อไปทำงานกับคำจริงแทนพิกเซล  
@@ -284,8 +280,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cómo crear un motor OCR en C# – Guía de configuración offline
 url: /es/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un motor OCR en C# – Guía de configuración offline
 
 ¿Alguna vez te has preguntado **cómo crear OCR** que nunca se conecte a internet? Tal vez estés construyendo una aplicación de escritorio segura, o simplemente no te gusten las llamadas de red poco fiables. Sea cual sea el caso, querrás un motor OCR que viva completamente en la máquina cliente.  
@@ -229,8 +225,3 @@ Hemos cubierto todo lo que necesitas saber sobre **cómo crear OCR** en un proye
 ¿Listo para el siguiente reto? Prueba cambiar el modelo de inglés por otro idioma, o experimenta con diferentes pasos de preprocesamiento de imágenes (conversión a escala de grises, corrección de inclinación) para mejorar la precisión. El mismo patrón se aplica—solo apunta el motor a una carpeta de recursos diferente.
 
 Si encuentras algún inconveniente, revisa la tabla de casos límite anterior o deja un comentario; ¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Nhận dạng văn bản từ hình ảnh trong C# bằng Aspose OCR
 url: /vi/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh trong C# bằng Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng không chắc thư viện nào sẽ hỗ trợ phông chữ tùy chỉnh? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi một tệp PNG chứa phông chữ độc quyền mà các engine OCR mặc định không nhận ra.  
@@ -222,8 +218,3 @@ Bạn đã có một công thức vững chắc, sẵn sàng cho sản xuất đ
 Tiếp theo bạn sẽ làm gì? Hãy thử thay đổi mô hình ONNX sang ngôn ngữ khác, thử nghiệm với TIFF đa trang, hoặc tích hợp lời gọi OCR vào một web API để bạn có thể xử lý các tệp tải lên ngay lập tức. Mẫu giống nhau—tạo engine, đặt `CustomModelPath`, gọi `RecognizeImage`—đều áp dụng cho tất cả các kịch bản đó.
 
 Có câu hỏi về chuyển đổi mô hình, tối ưu hiệu năng, hoặc giấy phép? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

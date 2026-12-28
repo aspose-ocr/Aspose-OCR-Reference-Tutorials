@@ -22,10 +22,6 @@ title: How to Perform OCR in C# – Extract Text and Write JSON
 url: /net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in C# – Complete Guide
 
 How to perform OCR in C# is a common hurdle when you need to **extract text from image** files. In this guide we’ll walk through recognizing text from PNG, exporting the detailed result to a JSON string, and finally **write JSON file C#** style. Ever stared at a scanned form and wondered how to turn those squiggles into searchable text? You’re not alone; many developers hit this snag early on.
@@ -216,8 +212,3 @@ We’ve walked through **how to perform OCR** in C# from start to finish, showin
 Next, you might explore batch OCR pipelines, integrate the JSON output with Azure Cognitive Search, or experiment with custom language models. The sky’s the limit once you’ve mastered the basics of OCR in C#.
 
 If you ran into any snags or have ideas for further extensions, drop a comment below. Happy coding, and enjoy turning those pixelated scans into clean, searchable data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

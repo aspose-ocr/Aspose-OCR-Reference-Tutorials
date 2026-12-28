@@ -26,10 +26,6 @@ title: C# में इमेज से टेक्स्ट कैसे प�
 url: /hi/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानने का तरीका – पूर्ण Aspose OCR गाइड
 
 क्या आपने कभी सोचा है **इमेज से टेक्स्ट कैसे पहचानें** जब फ़ाइल बहुत बड़ी हो और आपका CPU ट्रैफ़िक में फँसा हुआ महसूस करे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे इनवॉइस स्कैनिंग या बैच दस्तावेज़ आर्काइविंग—बॉटलनेक आमतौर पर OCR चरण होता है, न कि पाइपलाइन के बाकी हिस्से।
@@ -228,7 +224,6 @@ Processing time: 2.87s
 
 ![Aspose OCR GPU का उपयोग करके इमेज से टेक्स्ट पहचानना](ocr_gpu_example.png)
 
-
 ## आप को अगला क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -236,8 +231,3 @@ Processing time: 2.87s
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Ställ in maxtrådar i Aspose OCR Java – Snabba upp OCR
 url: /sv/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # sätt max trådar i Aspose OCR Java – Snabba upp OCR
 
 Har du någonsin undrat hur man **sätter max trådar** när man använder Aspose OCR i Java? Att sätta max trådar låter dig **snabba upp OCR** och **extract text image**-filer mycket snabbare på flerkärniga maskiner. I den här handledningen går vi igenom ett komplett, färdigt‑att‑köra exempel som visar exakt hur du konfigurerar parallell bearbetning, varför det är viktigt och vad du kan förvänta dig som resultat.
@@ -190,8 +186,3 @@ Om du kraftigt överskrider antalet fysiska kärnor kommer OS att börja kontext
 
 1. **Profilera först** – Kör en baslinje utan några parallella inställningar, aktivera sedan `setMaxParallelThreads` och jämför tiderna.  
 2. **Batchprocess** – Om du har dussintals bilder, mata dem sekventiellt genom samma `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

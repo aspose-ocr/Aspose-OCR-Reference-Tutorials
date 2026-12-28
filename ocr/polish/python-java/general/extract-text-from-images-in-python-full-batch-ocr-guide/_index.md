@@ -32,10 +32,6 @@ title: Wyodrębnianie tekstu z obrazów w Pythonie – Pełny przewodnik po OCR 
 url: /pl/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazów w Pythonie – Kompletny przewodnik po OCR wsadowym
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazów**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — programiści stale stają przed wyzwaniem przekształcania zeskanowanych PDF‑ów, sfotografowanych paragonów czy zrzutów ekranu w tekst możliwy do przeszukiwania. W tym tutorialu przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który pokazuje, jak **zamienić zeskanowane obrazy na tekst**, rozpoznać tekst ze zdjęć oraz **list image files python**‑style. Po zakończeniu będziesz mieć wielokrotnego użytku skrypt, który przetwarza cały folder jednorazowo.
@@ -284,8 +280,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

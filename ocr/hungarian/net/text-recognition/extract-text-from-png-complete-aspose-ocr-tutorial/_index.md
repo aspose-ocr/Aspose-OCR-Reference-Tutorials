@@ -24,10 +24,6 @@ title: Szöveg kinyerése PNG-ből – Teljes Aspose OCR útmutató
 url: /hu/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG-ből szöveg kinyerése – Teljes Aspose OCR bemutató
 
 Valaha is szükséged volt **szöveg kinyerése PNG-ből** fájlokból, de az eredmények tele voltak érthetetlen szöveggel? Nem vagy egyedül. Sok valós projektben – számlák, bizonylatok vagy beolvasott űrlapok – az OCR kimenet minősége döntő lehet az automatizálási folyamatok sikerében.  
@@ -218,8 +214,3 @@ Készen állsz a következő lépésre? Próbáld ki a PNG‑t egy beolvasott bi
 Boldog kódolást, és legyen az OCR mindig pontos!
 
 ![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

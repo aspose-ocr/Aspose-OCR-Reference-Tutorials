@@ -56,10 +56,6 @@ title: Configurer le modèle OCR Aspose – Guide complet Python
 url: /fr/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurer le modèle Aspose OCR – Guide complet Python
 
 Vous êtes-vous déjà demandé comment **configurer le modèle Aspose OCR** pour qu’il fonctionne immédiatement ? Peut‑être avez‑vous parcouru la documentation, vous êtes resté perplexe et vous vous êtes demandé : « Existe‑t‑il un moyen plus simple d’obtenir un modèle sur ma machine sans téléchargements manuels ? » Vous n’êtes pas seul. Dans ce tutoriel, nous passerons en revue l’ensemble de la configuration, et nous montrerons même **comment activer le téléchargement automatique du modèle** afin que vous n’ayez plus jamais à chercher des fichiers.
@@ -228,14 +224,8 @@ Chacun de ces sujets s’appuie sur les bases que nous venons de poser, et tous 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Comment extraire du texte d’une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extraire du texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

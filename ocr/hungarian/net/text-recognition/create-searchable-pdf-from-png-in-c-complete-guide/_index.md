@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása PNG-ből C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása PNG-ből C#‑ben – Teljes útmutató
 
 Szükséged van **kereshető PDF** létrehozására PNG fájlból C#‑ban? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor a beolvasott képeket szeretnék **megtekinthető** és **szöveg‑kereshető** formában is elérni. Ebben a tutorialban végigvezetünk a teljes folyamaton: **kép konvertálása PDF‑be**, OCR futtatása a **szöveg kinyeréséhez PNG‑ból**, majd a végeredmény mentése **PDF/A‑2b** kompatibilis kereshető dokumentumként.  
@@ -219,8 +215,3 @@ Megmutattuk, hogyan **create searchable pdf**-t hozhatsz létre PNG‑ból Aspos
 4. Mentsd a fájlt és ellenőrizd a kereshető réteget.
 
 Próbáld ki, finomítsd a beállításokat, és hamarosan egy robusztus csővezetéked lesz bármely beolvasott kép archiválásra, kereshető PDF‑vé alakítására. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

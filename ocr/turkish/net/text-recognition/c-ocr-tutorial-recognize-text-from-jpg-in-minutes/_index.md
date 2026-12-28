@@ -22,10 +22,6 @@ title: c# ocr öğretici – JPG'den Dakikalar İçinde Metin Tanıma
 url: /tr/net/text-recognition/c-ocr-tutorial-recognize-text-from-jpg-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – JPG'den Metin Tanıma Dakikalar İçinde
 
 Hiç **c# ocr tutorial** aradınız mı ve sıfırdan bir JPEG dosyasındaki metni okuyabilmek istediniz mi? Yalnız değilsiniz. Pasaport tarayıcısı, fiş kaydedici geliştirseiniz ya da sadece resimlerden kelime çıkarmaya meraklıysanız, bu kılavuz **Aspose.OCR** kullanarak **jpg'den metin tanıma** işlemini tam olarak nasıl yapacağınızı gösteriyor.  
@@ -233,8 +229,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 - OCR adımını bir web API'sine entegre ederek anlık görüntü işleme sağlamak.
 
 Farklı görüntü kaliteleriyle denemeler yapmaktan, ön işleme (gürültü giderme, ikilileştirme) eklemekten veya çıktıyı aranabilir arşivler için bir veritabanıyla birleştirmekten çekinmeyin. Kodlamanın tadını çıkarın, OCR sonuçlarınız her zaman kristal berraklığında olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

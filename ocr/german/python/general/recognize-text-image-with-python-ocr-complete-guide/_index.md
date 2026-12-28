@@ -29,10 +29,6 @@ title: Texterkennung in Bildern mit Python OCR – Komplettanleitung
 url: /de/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textbild mit Python OCR erkennen – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, wie man **Text aus einem Bild** in einem Python‑Skript erkennt, ohne ein schwergewichtiges Framework zu verwenden? Sie sind nicht allein. Viele Entwickler benötigen eine schnelle Möglichkeit, *Bild‑OCR* für einen Screenshot, eine gescannte Quittung oder ein einfaches PNG zu laden und den Text zurückzubekommen.  
@@ -242,17 +238,10 @@ Probieren Sie es mit Ihren eigenen Screenshots, spielen Sie mit Bildvorverarbeit
 
 ![Beispiel für Textbild-Erkennung](placeholder.png)
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man Bild‑Text‑Extraktion aus einem Stream mit Aspose OCR durchführt](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

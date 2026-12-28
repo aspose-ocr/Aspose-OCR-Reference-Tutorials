@@ -52,10 +52,6 @@ title: Πώς να ενεργοποιήσετε το OCR σε Java – Πλήρ�
 url: /el/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το OCR σε Java – Πλήρης οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το OCR** σε ένα έργο Java χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Οι προγραμματιστές που δημιουργούν pipelines επεξεργασίας τιμολογίων ή εφαρμογές σάρωσης αντιμετωπίζουν συνεχώς το ίδιο πρόβλημα: η μηχανή OCR λειτουργεί, αλλά το κείμενο είναι γεμάτο τυπογραφικά λάθη, ειδικά για μη‑αγγλικές γλώσσες.  
@@ -244,11 +240,3 @@ Montant TTC: 1 250,00 €
 - [Αναγνώριση κειμένου εικόνας με Aspose OCR πλήρης οδηγός Java OCR](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Ανάγνωση κειμένου από εικόνα σε Java πλήρης οδηγός Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Πώς να ενεργοποιήσετε GPU για OCR σε Java Αναγνώριση κειμένου από εικόνα](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Zestaw znaków OCR – Pobieranie i użycie silnika OCR w Pythonie
 url: /pl/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zestaw znaków OCR – Pobieranie i używanie silnika OCR w Pythonie
 
 Chcesz poznać **ocr character set**, który obsługuje Twoja biblioteka? W tym samouczku pokażemy, jak **use OCR engine**, aby zapytać o obsługiwane znaki dla różnych skryptów i dlaczego ma to znaczenie w rzeczywistych projektach.
@@ -243,7 +239,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
@@ -251,8 +246,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
 - [Postprocessing OCR – Pobieranie wyborów znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

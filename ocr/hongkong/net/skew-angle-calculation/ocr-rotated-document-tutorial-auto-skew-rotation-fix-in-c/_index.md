@@ -28,10 +28,6 @@ title: OCR 旋轉文件教學 – C# 自動去斜與旋轉校正
 url: /zh-hant/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 旋轉文件教學 – C# 開發者完整指南  
 
 有沒有遇過 **ocr rotated document tutorial**，當掃描的表單是橫向或斜放時？你並不孤單。這類變形的影像會破壞文字擷取的品質，好消息是 Aspose OCR 能自動幫你校正。  
@@ -265,8 +261,3 @@ dotnet run
 - [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Use Windows.Media.Ocr to recognize text image in C# – Full OCR Guide
 url: /net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text image in C# – Complete OCR Tutorial
 
 Ever wondered how to **recognize text image** directly from a scanned photo using C#? You're not the only one. Whether you're digitizing old receipts, pulling data from a business card, or just turning a low‑res scan into editable text, the ability to extract text from an image is a handy trick every developer should have in their toolbox.
@@ -227,17 +223,10 @@ Ready for the next step? Try adding a simple UI with WinForms or WPF, experiment
 
 Happy coding, and may your scans always be crisp!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Exemplo de OCR em Java – Carregar Imagem e Reconhecer Texto com Aspose
 url: /pt/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemplo de OCR em Java – Carregar Imagem e Reconhecer Texto com Aspose
 
 Já se perguntou como **java ocr example** uma maneira rápida de extrair texto de uma imagem? Você não está sozinho — desenvolvedores precisam constantemente transformar recibos escaneados, carteiras de identidade ou até capturas de tela em strings editáveis. A boa notícia? Com o Aspose.OCR para Java você pode carregar uma imagem, executar OCR e obter texto limpo em apenas algumas linhas.
@@ -231,8 +227,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

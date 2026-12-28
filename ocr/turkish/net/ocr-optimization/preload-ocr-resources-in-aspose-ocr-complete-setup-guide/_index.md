@@ -47,10 +47,6 @@ title: Aspose.OCR'de OCR Kaynaklarını Önceden Yükleme – Tam Kurulum Kılav
 url: /tr/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR’da OCR Kaynaklarını Önceden Yükleme – Tam Kurulum Kılavuzu
 
 Uygulamanızın metni anında, hatta çevrim dışı olarak tanıyabilmesi için **OCR kaynaklarını önceden yüklemenin** nasıl yapılacağını hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, ilk OCR çağrısının dil paketlerini anlık olarak indirmeye çalışması nedeniyle gereksiz gecikme yaşar. Bu öğreticide, Aspose.OCR ile **OCR motorunu kurmanın** tam adımlarını gösterecek ve gerektiğinde ek diller için **OCR verilerini indirme** işlemini nasıl yapacağınızı anlatacağız.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java ile URL’den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: สร้าง PDF ที่ค้นหาได้ใน C# – รว
 url: /th/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ใน C# – รวมภาพในแนวตั้ง
 
 เคยต้องการ **create searchable PDF** จากภาพ PNG ที่สแกนหลายไฟล์แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอัตโนมัติเอกสาร จุดเจ็บปวดที่ใหญ่ที่สุดคือการแปลงกองไฟล์ภาพให้เป็น PDF ที่เรียบร้อยและค้นหาได้ซึ่งคุณสามารถทำดัชนีและแชร์ได้.
@@ -219,8 +215,3 @@ canvas.Save("combined_manual.png");
 ลองใช้งาน, ทดลองกับฟิลเตอร์ต่าง ๆ, แล้วคุณจะเห็น pipeline การอัตโนมัติเอกสารของคุณทำงานได้ราบรื่นขึ้นมาก. หากคุณพบปัญหาใด ๆ, แสดงความคิดเห็นได้—ขอให้เขียนโค้ดอย่างสนุก!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: एआई पाइपलाइन में स्पेल चेकर
 url: /hi/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI पाइपलाइन में स्पेल चेकर जोड़ें – चरण-दर-चरण गाइड
 
 यदि आपको AI पाइपलाइन में **स्पेल चेकर जोड़ना** है, तो यह ट्यूटोरियल आपको बिल्कुल बताता है कि इसे कैसे किया जाए। आप देखेंगे कि पोस्ट प्रोसेसर कैसे सेट करें, पोस्ट प्रोसेसिंग कैसे जोड़ें, और न्यूनतम कोड के साथ स्पेल चेकिंग कैसे लागू करें।
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - [इमेज में स्पेल चेकिंग के साथ OCR सटीकता सुधारें](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्रीप्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

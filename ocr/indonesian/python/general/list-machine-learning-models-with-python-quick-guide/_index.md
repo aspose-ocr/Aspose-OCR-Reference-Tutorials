@@ -23,10 +23,6 @@ title: Daftar model pembelajaran mesin dengan Python – Panduan Cepat
 url: /id/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # list machine learning models – A Complete Python Tutorial
 
 Pernah bertanya-tanya bagaimana **menampilkan daftar model machine learning** yang sudah terpasang di workstation Anda? Mungkin Anda sedang men-debug pipeline, atau hanya ingin memastikan versi model yang tepat sudah ada sebelum memulai pelatihan. Kabar baiknya, Anda tidak perlu mengutak‑atik folder atau menebak‑tebak dengan trik command‑line—Python dapat memberi tahu Anda secara tepat apa yang tersedia, langsung dari skrip Anda.
@@ -187,8 +183,3 @@ Jika Anda penasaran dengan integrasi yang lebih dalam, lihat dokumentasi library
 ---
 
 *Selamat coding! Jika panduan ini membantu Anda menampilkan model, silakan bagikan penyesuaian Anda di kolom komentar. Semakin banyak kita tahu tentang mengelola inventaris model AI, semakin lancar proyek kita berjalan.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

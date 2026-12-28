@@ -46,10 +46,6 @@ title: คอมไพล์โปรเจกต์ Java ด้วย Maven แ
 url: /th/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คอมไพล์โปรเจกต์ Java ด้วย Maven และรันจากบรรทัดคำสั่ง
 
 หากคุณต้องการ **compile java project maven** และเรียกใช้คลาสที่ได้โดยตรงจากเทอร์มินัล คู่มือนี้จะแสดงให้คุณทราบอย่างชัดเจน ในตอนท้ายของบทเรียนคุณจะสามารถทำความสะอาด artifacts เก่า, คอมไพล์ซอร์สโค้ด, และ **execute java class command line** ด้วยการใช้คำสั่ง Maven เพียงชุดเดียว
@@ -204,8 +200,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 - [วิธีใช้ OCR ใน Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอนเต็มรูปแบบ](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [รัน OCR บนภาพด้วย Java – คู่มือ Aspose OCR เต็มรูปแบบ](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [วิธีทำ OCR ด้วย Aspose OCR ใน Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

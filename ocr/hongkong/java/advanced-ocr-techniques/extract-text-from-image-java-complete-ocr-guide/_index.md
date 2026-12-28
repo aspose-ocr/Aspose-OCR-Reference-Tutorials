@@ -43,10 +43,6 @@ title: 從圖像提取文字（Java）– 完整 OCR 指南
 url: /zh-hant/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從影像中提取文字 Java – 完整 OCR 指南
 
 是否曾需要**從影像中提取文字**卻不確定該選擇哪個函式庫？你並不孤單——許多開發者在首次嘗試從圖片讀取馬來亞拉姆文、印地語或任何非拉丁文字時都會遇到這個問題。好消息是？使用 Aspose OCR 只需幾行程式碼，本教學將會完整示範。
@@ -214,11 +210,6 @@ public class LanguageOcrExample {
 **測試環境：** Aspose.OCR 23.10 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -255,11 +246,3 @@ System.out.println(ocrResult.getText());
 - [Aspose Ocr Java 範例：使用 GPU 提取影像文字](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [使用 Aspose Ocr Java 教學偵測影像語言](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [使用 Aspose Ocr Java 完整指南從表單提取文字](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

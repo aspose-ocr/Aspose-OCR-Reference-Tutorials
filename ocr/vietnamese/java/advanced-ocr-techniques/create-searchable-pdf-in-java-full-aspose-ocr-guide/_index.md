@@ -62,10 +62,6 @@ title: Tạo PDF có thể tìm kiếm trong Java – Hướng dẫn đầy đ�
 url: /vi/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong Java – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo PDF có thể tìm kiếm** trực tiếp từ Java mà không phải loay hoay với hàng chục công cụ dòng lệnh? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chuyển các PDF đã quét thành tài liệu có thể tìm kiếm bằng văn bản, đặc biệt khi các PDF nguồn có nhiều trang.
@@ -272,8 +268,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
 - [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

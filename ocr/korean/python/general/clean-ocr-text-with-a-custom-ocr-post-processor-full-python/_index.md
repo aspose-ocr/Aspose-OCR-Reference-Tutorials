@@ -29,10 +29,6 @@ title: 맞춤형 OCR 후처리기로 OCR 텍스트 정리하기 – 전체 파�
 url: /ko/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤형 OCR 후처리기로 OCR 텍스트 정리하기 – 전체 Python 가이드
 
 원시 OCR 텍스트를 **정리**하고 싶었지만 줄바꿈, 불필요한 공백, 낮은 신뢰도 문자 때문에 어려움을 겪은 적이 있나요? 당신만 그런 것이 아닙니다. 실제 파이프라인에서는 OCR 엔진이 텍스트와 신뢰도 점수를 제공하고, 이를 어떻게 활용할지 여러분이 직접 결정해야 합니다.  
@@ -262,8 +258,3 @@ print("Structured JSON:", structured_result.text)
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR로 언어별 이미지 텍스트 OCR 수행하기](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR에서 페이지 사각형을 준비해 OCR 텍스트 인식하기](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Reconnaître du texte à partir d'une image – Guide OCR hors ligne pour
 url: /fr/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaître du texte à partir d'une image – Tutoriel complet d'OCR hors ligne
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir d'une image** mais votre application ne peut pas dépendre d'une connexion Internet ? Peut‑être construisez‑vous un outil de service sur le terrain qui fonctionne sur des tablettes robustes, ou un environnement sécurisé où les données ne doivent jamais quitter l'appareil. Dans ces situations, un moteur OCR hors ligne est la solution.  
@@ -193,8 +189,3 @@ Vous savez maintenant comment **reconnaître du texte à partir d'une image** da
 Prêt pour le prochain défi ? Essayez de remplacer la langue polonaise par l’anglais, ajoutez une étape simple de pré‑traitement avec `System.Drawing`, ou intégrez la sortie dans un PDF consultable. Le ciel est la limite, et vous avez les blocs de construction essentiels pour y arriver.
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

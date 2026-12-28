@@ -22,10 +22,6 @@ title: Jak vyrovnat obrázek v C# s Aspose OCR – Kompletní průvodce
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit sklon obrazu v C# – Kompletní tutoriál Aspose OCR
 
 Už jste se někdy zamýšleli **jak opravit sklon obrazu** souborů, které pocházejí ze skeneru, jenž je mírně nakřivo? Nejste v tom sami. V mnoha reálných projektech je zdrojový obrázek nakloněn o několik stupňů, posetý šumem typu sůl‑a‑pepř, a přesto je potřeba jej přečíst jako prostý text.
@@ -227,8 +223,3 @@ Zde můžete dále zkoumat:
 - Integraci detekce jazyka pro vícejazyčné dokumenty.
 
 Vyzkoušejte tyto nápady a nebojte se upravit parametry filtrů podle vašich konkrétních skenů. Šťastné programování a ať jsou vaše obrázky vždy dokonale rovné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

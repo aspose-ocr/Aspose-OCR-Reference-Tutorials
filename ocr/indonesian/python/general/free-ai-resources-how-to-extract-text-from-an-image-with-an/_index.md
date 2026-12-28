@@ -58,10 +58,6 @@ title: 'Sumber Daya AI Gratis: Cara Mengekstrak Teks dari Gambar dengan Mesin OC
 url: /id/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sumber Daya AI Gratis: Ekstrak Teks dari Gambar Menggunakan Mesin OCR di Python
 
 Pernah bertanya‑tanya bagaimana cara **extract text image** file tanpa harus membayar platform SaaS yang mahal? Anda tidak sendirian. Dalam banyak proyek—kwitansi, kartu ID, catatan tulisan tangan—Anda memerlukan cara yang andal untuk membaca teks dari gambar, dan Anda ingin menjaga alur kerja tetap ringan.  
@@ -305,8 +301,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

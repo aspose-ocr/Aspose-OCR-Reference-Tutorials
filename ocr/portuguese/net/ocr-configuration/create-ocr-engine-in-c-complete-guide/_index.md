@@ -53,10 +53,6 @@ title: Criar motor OCR em C# – Guia completo
 url: /pt/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um OCR Engine em C# – Guia Completo
 
 Já se perguntou como **criar OCR engine** objetos em C# sem precisar vasculhar uma infinidade de documentos? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam iniciar um OCR engine, verificar se ele está em modo de avaliação e exibir o status da licença para os usuários.  
@@ -259,8 +255,3 @@ Experimente essas ideias e você terá uma base robusta de OCR pronta para qualq
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

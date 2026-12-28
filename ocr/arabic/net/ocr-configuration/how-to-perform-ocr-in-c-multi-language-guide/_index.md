@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR في C# – دليل متعدد اللغات
 url: /ar/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في C# – دليل متعدد اللغات
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على صور تحتوي على أكثر من لغة؟ ربما لديك إيصال روسي وكتيب هندي جنبًا إلى جنب، وتحتاج إلى النص من كليهما دون الحاجة إلى أدوات منفصلة. هذه مشكلة شائعة لأي شخص يتعامل مع مستندات دولية.  
@@ -233,8 +229,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 برمجة سعيدة، ولتكن مغامرات استخراج النص خالية من الأخطاء!
 
 ![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

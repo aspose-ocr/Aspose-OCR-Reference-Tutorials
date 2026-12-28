@@ -21,10 +21,6 @@ title: 画像をJSONに変換 – レシート用C# OCRチュートリアル
 url: /ja/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像を JSON に変換 – C# OCR チュートリアル（レシート編）
 
 画像を **JSON に変換** したいけど、どこから始めればいいか分からない…ということはありませんか？本ガイドでは、レシートの写真を撮影し、テキストを認識して、きれいな JSON ペイロードを出力する、エンドツーエンドの C# OCR チュートリアルをステップバイステップで解説します。
@@ -205,8 +201,3 @@ Custom JSON output:
 画像形式（PNG、TIFF）を変えてみたり、モバイルで撮影した写真で **OCR でレシートを処理** してみたり、自由に実験してみてください。信頼できる **画像を JSON に変換** 手段があれば、可能性は無限大です。
 
 質問や問題があれば下のコメント欄へどうぞ。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

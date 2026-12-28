@@ -50,10 +50,6 @@ url: /hi/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें
 
 ## परिचय
@@ -215,14 +211,8 @@ A: आधिकारिक Aspose दस्तावेज़ और GitHub र
 **परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/net/text-recognition/get-recognition-result/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/net/ocr-optimization/)
 - [अनुमत कैरेक्टर निर्दिष्ट करें OCR – Aspose.OCR for .NET का उपयोग करके](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

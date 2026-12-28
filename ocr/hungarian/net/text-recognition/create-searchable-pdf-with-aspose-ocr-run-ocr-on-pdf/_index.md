@@ -52,10 +52,6 @@ title: Kereshető PDF létrehozása az Aspose OCR-rel – OCR futtatása PDF-en
 url: /hu/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Aspose OCR-rel – OCR futtatása PDF-en
 
 Valaha szükséged volt már **kereshető PDF** fájlok létrehozására egy halom beolvasott dokumentumból? Nem vagy egyedül. Sok irodai munkafolyamatban az egyetlen dolog, ami megakadályozza, hogy teljesen kereshető archívumot kapj, néhány kódsor, amely OCR-t futtat a PDF oldalakon.  
@@ -292,8 +288,3 @@ Nyugodtan módosítsd a mintát, integráld a dokumentumkezelő folyamatodba, va
 - [Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hogyan készíts OCR-t PDF-re .NET-ben az Aspose.OCR-rel](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [Hogyan végezz OCR-t PDF fájlon .NET-ben az Aspose.OCR használatával](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из PNG с помощью OCR без обнаружения текстовых областей
 
 ## Введение
@@ -174,10 +170,3 @@ A: Да, вы можете тонко настроить распознаван�
 **Последнее обновление:** 2026-02-22  
 **Тестировано с:** Aspose.OCR for .NET 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: OCR auf PNG ausführen – Vollständiger Python‑Leitfaden zum Extrahie
 url: /de/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf PNG ausführen – Vollständiger Python‑Leitfaden zum Extrahieren von Text aus Bildern
 
 Haben Sie jemals **OCR auf PNG**‑Dateien ausführen müssen, waren sich aber nicht sicher, welche Bibliothek saubere, strukturierte Ergebnisse liefert? Sie sind nicht allein. In vielen realen Projekten – denken Sie an Rechnungsautomatisierung oder Beleg‑Scanning – ist der erste Schritt, **Text aus Bild**‑Dateien zu extrahieren, und PNG ist ein gängiges Format, weil es verlustfreie Qualität bewahrt.
@@ -278,8 +274,3 @@ Als Nächstes könnten Sie folgendes erkunden:
 Probieren Sie es aus, passen Sie die Vertrauens‑Schwellenwerte an und sehen Sie, wie Ihr Dokumenten‑Verarbeitungs‑Workflow zum Kinderspiel wird. Haben Sie weitere Fragen oder ein cooles Anwendungsbeispiel? Hinterlassen Sie unten einen Kommentar – happy OCRing!
 
 ![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

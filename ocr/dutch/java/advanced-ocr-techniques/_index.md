@@ -7,10 +7,6 @@ weight: 22
 url: /nl/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde OCR-technieken
 
 ## Invoering
@@ -166,12 +162,6 @@ Leer hoe u handgeschreven notities kunt OCR'en en fouten kunt corrigeren met Asp
 ### [Zoekbare PDF maken – Java-gids voor het converteren van gescande PDF's](./create-searchable-pdf-java-guide-to-convert-scanned-pdfs/)
 Leer hoe u met Aspose.OCR in Java gescande PDF's omzet naar doorzoekbare PDF's voor efficiënte tekstextractie.
 
-
-
-
-
-
-
 ### [GPU inschakelen voor OCR en tekst uit TIFF extraheren](./how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/)
 Leer hoe u GPU-ondersteuning activeert voor OCR en efficiënt tekst uit TIFF-bestanden haalt met Aspose.OCR voor Java.
 ### [OCR uitvoeren op afbeelding met Aspose OCR – Java stap‑voor‑stapt‑handleiding](./perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
@@ -292,10 +282,3 @@ Leer hoe u het contrast van afbeeldingen verhoogt voor betere OCR‑resultaten i
 
 ### [Tekst herkennen uit afbeelding in Java – volledige OCR-gids](./recognize-text-from-image-in-java-complete-ocr-guide/)
 Volledige gids voor het herkennen van tekst uit afbeeldingen in Java met Aspose.OCR. Stap‑voor‑stap instructies voor optimale resultaten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-

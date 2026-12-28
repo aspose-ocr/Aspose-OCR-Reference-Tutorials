@@ -22,10 +22,6 @@ title: Hur man batchar OCR i C# – Komplett guide för att extrahera text från
 url: /sv/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så batchar du OCR i C# – Komplett guide för att extrahera text från bilder
 
 Har du någonsin undrat **hur man batchar OCR** på ett dussin skannade sidor utan att skriva ett separat anrop för varje fil? Du är inte ensam. I många projekt—fakturautomatisering, arkivdigitalisering eller helt enkelt att hämta data från skärmdumpar—behöver utvecklare ett pålitligt sätt att **extrahera text från bilder** i stora mängder.  
@@ -242,8 +238,3 @@ Alla dessa scenarier återanvänder samma kärnmönster som vi just gick igenom:
 Vi har just avmystifierat **hur man batchar OCR** i C# med Aspose.OCR. Handledningen visade dig hur du **extraherar text från bilder**, specifikt **läser igenom text från PNG**‑filer, och finjusterar **batch‑OCR‑bearbetningen** för hastighet och pålitlighet. Med den kompletta koden, förklaringar av varje inställning och ett antal praktiska tips, är du redo att integrera detta i dina egna projekt—oavsett om du digitaliserar kvitton, arkiverar gamla manualer eller bygger ett sökbart bildarkiv.
 
 Ge det ett försök, justera parallellismen, byt språk, och se ditt textutvinnings‑pipeline komma till liv. Om du stöter på problem eller har idéer för ytterligare optimering, lämna gärna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

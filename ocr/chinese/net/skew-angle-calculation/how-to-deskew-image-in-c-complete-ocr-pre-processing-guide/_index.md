@@ -20,10 +20,6 @@ title: 如何在 C# 中去除图像倾斜 – 完整的 OCR 预处理指南
 url: /zh/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正图像倾斜 – 完整的 OCR 预处理指南
 
 有没有想过在将图像文件输入 OCR 引擎之前 **如何校正图像倾斜**？你并不是唯一有此困惑的人。扫描的文档常常倾斜、噪声大或对比度低，这会影响任何文字识别的尝试。  
@@ -236,8 +232,3 @@ and the OCR engine has correctly read them.
 下一步？尝试不同的过滤强度，添加 `BinarizationFilter` 以获得纯黑白输出，或将清理后的图像输入后续的 NLP 流水线。同样的模式同样适用于收据、护照和历史文档等。  
 
 对其他语言或框架下的 **如何使用 OCR** 还有疑问吗？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

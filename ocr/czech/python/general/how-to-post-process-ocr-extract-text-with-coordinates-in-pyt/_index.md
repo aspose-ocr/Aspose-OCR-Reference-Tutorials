@@ -23,10 +23,6 @@ title: Jak post‑processovat OCR – Extrahovat text s koordináty v Pythonu
 url: /cs/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak post‑processovat OCR – Extrahovat text s koordináty v Pythonu
 
 Už jste někdy potřebovali **jak post‑processovat OCR** výsledky, protože surový výstup byl šumivý nebo nesprávně zarovnaný? Nejste v tom sami. V mnoha reálných projektech—skenování faktur, digitalizace účtenek nebo dokonce rozšiřování AR zážitků—OCR engine vám poskytuje surová slova, ale stále je musíte vyčistit a sledovat, kde se každé slovo nachází na stránce. Právě zde se ukáže síla režimu strukturovaného výstupu kombinovaného s AI‑řízeným post‑procesorem.
@@ -265,8 +261,3 @@ Pokud máte nainstalované skutečné knihovny, skript zpracuje váš `input.png
 Nyní máte solidní, end‑to‑end recept na **jak post‑processovat OCR** a spolehlivě **extrahovat text s koordináty**. Povolením strukturovaného výstupu, předáním výsledku přes AI korekční vrstvu a zachováním původních ohraničovacích rámečků můžete převést šumivé OCR skeny na čistý, prostorově‑vědomý text připravený pro následné úkoly jako generování PDF, automatizace zadávání dat nebo rozšířené realitní překrytí.
 
 Připraven na další krok? Zkuste nahradit stub AI voláním OpenAI `gpt‑4o‑mini`, nebo integrujte pipeline do FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

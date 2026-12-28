@@ -35,10 +35,6 @@ title: 'OCR tiếng Hàn với Aspose: Chuyển hình ảnh sang PDF và Trích 
 url: /vi/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR tiếng Hàn với Aspose: Chuyển ảnh sang PDF và Trích xuất Văn bản trong C#
 
 Bạn có bao giờ tự hỏi làm thế nào để chạy **Korean Language OCR** trên một bức ảnh mà không cần gửi bất kỳ dữ liệu nào lên đám mây không? Bạn không phải là người duy nhất. Dù bạn đang số hoá biển hiệu đường phố, xử lý biên lai, hay xây dựng một chỉ mục tìm kiếm đa ngôn ngữ, khả năng nhận dạng ký tự Hàn Quốc cục bộ có thể giúp bạn tiết kiệm thời gian, chi phí và tránh các rắc rối về quyền riêng tư.
@@ -278,8 +274,3 @@ What’s next
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Trích xuất Văn bản từ Ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

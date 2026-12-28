@@ -25,10 +25,6 @@ title: Como fazer OCR em lote em Java com processamento paralelo
 url: /pt/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote em Java – Um Guia Completo
 
 Já se perguntou **como fazer OCR em lote** quando você tem dezenas de capturas de tela PNG olhando de volta para você? Você não está sozinho. A maioria dos desenvolvedores bate em um muro assim que a demonstração de imagem única funciona e a carga de trabalho real — centenas de arquivos — começa a sobrecarregar a CPU.  
@@ -236,8 +232,3 @@ Feliz codificação, e que seus pipelines de OCR rodem tão rápido quanto sua m
 ---
 
 ![Diagrama mostrando fluxo de trabalho OCR paralelo – como fazer OCR em lote em vários núcleos da CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

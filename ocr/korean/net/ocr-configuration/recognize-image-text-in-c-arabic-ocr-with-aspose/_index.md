@@ -22,10 +22,6 @@ title: C#에서 이미지 텍스트 인식 – Aspose를 사용한 아랍어 OCR
 url: /ko/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 텍스트 인식 – Aspose를 이용한 아랍어 OCR
 
 아랍어로 작성된 영수증에서 **이미지 텍스트를 인식**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 오른쪽에서 왼쪽으로 쓰는 스크립트를 다룰 때 이 문제에 부딪힙니다. 이 튜토리얼에서는 아랍어 텍스트를 추출하고, 필요한 언어 모델을 자동으로 다운로드하며, 결과를 콘솔에 출력하는 완전한 실행 가능한 C# OCR 예제를 단계별로 살펴보겠습니다.
@@ -213,8 +209,3 @@ From here you might explore:
 - 해결책을 히브리어나 페르시아어와 같은 다른 오른쪽‑왼쪽 언어로 확장하기.
 
 한 번 시도해 보고, 전처리 옵션을 조정하며 OCR이 무거운 작업을 담당하도록 하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Szöveg felismerése PNG-ből Java-ban – Aspose OCR útmutató
 url: /hu/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from png in Java – Complete Aspose OCR Guide
 
 Valaha is szükséged volt **szöveg felismerésére png‑ből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – sok Java fejlesztő szembesül ezzel a problémával, amikor először próbál meg képalapú adatkinyerést végezni. A jó hír, hogy az Aspose OCR szinte fájdalommentessé teszi a teljes folyamatot, és ebben az útmutatóban pontosan megmutatjuk, hogyan **extract text from image java** projekteknél **process image with OCR** módon, szálbiztonságban.
@@ -212,8 +208,3 @@ Most **recognize text from png** egy tömör Java programmal, bemutattuk, hogyan
 Nyugodtan kísérletezz – cseréld le a képet, módosítsd a szálak számát, vagy válts nyelvet. Az OCR motor elég rugalmas ahhoz, hogy a legtöbb forgatókönyvet kezelje, és a most megszerzett alapokkal a bővítés gyerekjáték.
 
 Van kérdésed, vagy találtál egy okos optimalizációt? Írj egy megjegyzést alul, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

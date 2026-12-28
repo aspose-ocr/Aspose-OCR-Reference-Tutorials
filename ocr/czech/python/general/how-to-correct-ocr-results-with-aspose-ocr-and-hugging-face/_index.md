@@ -25,10 +25,6 @@ title: Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – krok za k
 url: /cs/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – krok za krokem průvodce
 
 Už jste se někdy zamysleli nad tím, **jak opravit OCR** výstup, který po první průchodu stále vypadá jako čmáranice? Nejste v tom sami. Ručně psané poznámky, snímky s nízkým kontrastem nebo levné fotografie z telefonu často nechají OCR motor hádat a surový výsledek může být plný pravopisných chyb. V tomto tutoriálu projdeme kompletní řešení, které **spustí OCR na obrázku**, použije Aspose OCR k extrakci surového textu a poté využije **model Hugging Face** k vyčištění pravopisu a gramatiky – čímž efektivně odpovídá na otázku „jak opravit OCR“.
@@ -232,8 +228,3 @@ V tomto průvodci jsme ukázali **how to correct OCR** výsledky řetězením As
 Nyní můžete sebejistě vyčistit ručně psané poznámky, účtenky nebo jakýkoli nízkokvalitní sken, aniž byste museli ručně upravovat každou řádku. Chcete jít dál? Zkuste vyměnit model Qwen za větší variantu LLaMA, nebo integrujte skript do Flask API, aby vaše webová aplikace mohla opravovat OCR za běhu.  
 
 Máte otázky ohledně načítání obrázku pro OCR, ladění promptu nebo škálování řešení? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

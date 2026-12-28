@@ -22,10 +22,6 @@ title: 從圖像辨識印地語文字 – 使用 Aspose OCR 轉換為 ePub（C#�
 url: /zh-hant/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 識別印地語文字 – 從圖像到 ePub（C#）
 
 Ever needed to **識別印地語文字** inside a scanned page but didn’t want to spend hours manually typing? You’re not alone. In many localization projects, developers face exactly that scenario: a bitmap full of Devanagari characters that must become searchable text or a portable e‑book.  
@@ -222,8 +218,3 @@ You now know how to **識別印地語文字** from an image, **從圖像提取�
 Next steps? Try feeding a multi‑page PDF into the same pipeline, experiment with different export formats (PDF, DOCX), or integrate the OCR step into a web API so users can upload images on the fly. The possibilities are endless, and the core pattern—load → recognize → export—remains the same.
 
 Happy coding, and may your OCR results always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

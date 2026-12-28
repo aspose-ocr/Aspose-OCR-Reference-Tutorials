@@ -65,10 +65,6 @@ title: Otomatik algılama için java ocr maven bağımlılığını ekleyin
 url: /tr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatik algılama için java ocr maven bağımlılığını ekleyin
 
 Otomatik dil algılama, birden fazla betik içeren görüntülerden metin almanız gerektiğinde oyunu değiştiren bir özelliktir—örneğin İngilizce ve Rusça karışık makbuzlar ya da Latin ve Kiril karakterlerini birleştiren sosyal medya memeleri. Java'da Aspose OCR for Java, bir görüntüde bulunan dil(ler)i otomatik olarak tanıyabilir, böylece dil ayarını kendiniz sabit kodlamak zorunda kalmazsınız. Bu öğreticide **java ocr example** gösterilerek **java ocr maven dependency** nasıl eklenir, **automatic language detection** nasıl etkinleştirilir, karışık‑dilli bir PNG nasıl işlenir ve çıkarılan metin nasıl konsola yazdırılır gösterilmektedir. Sonunda sadece birkaç satır kodla **convert png to text** yapabileceksiniz.
@@ -275,10 +271,3 @@ Algılama sorunlarıyla karşılaşırsanız, görüntünün net, yeterli kontra
 - [Aspose Ocr Java Öğreticisi ile Dil Görüntüsü Algılama](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Java'da Görüntüden Metin Çıkarma Tam Ocr Örneği](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Java'da Toplu Görüntü Ocr PNG Dosyalarından Hızlı Metin Çıkarma](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

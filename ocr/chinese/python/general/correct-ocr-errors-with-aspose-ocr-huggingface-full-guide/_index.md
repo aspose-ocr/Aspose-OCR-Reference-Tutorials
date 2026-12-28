@@ -19,10 +19,6 @@ title: 使用 Aspose OCR 与 HuggingFace 纠正 OCR 错误 – 完整指南
 url: /zh/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 正确纠正 OCR 错误 – 完整 Aspose OCR 与 HuggingFace 教程
 
 是否曾经想要 **纠正 OCR 错误**，但在原始输出后卡住了？你并不孤单。许多开发者在从扫描文档中提取文本时会遇到乱码，尤其是源文件包含手写或低对比度字体时。
@@ -186,8 +182,3 @@ ai_processor.free_resources()
 - 将纠正后的文本与下游 NLP 任务（摘要、实体抽取）结合。
 
 祝编码愉快，愿你的 OCR 结果完美无瑕！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

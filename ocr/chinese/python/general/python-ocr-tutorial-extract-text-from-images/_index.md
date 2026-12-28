@@ -20,10 +20,6 @@ title: Python OCR 教程——从图像中提取文本
 url: /zh/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教程 – 从图像中提取文本
 
 有没有想过如何把一张凌乱的收据照片转换成干净、可搜索的文本？你并不是唯一有这种想法的人。根据我的经验，最大的障碍并不是 OCR 引擎本身，而是将图像转换为正确的格式并顺利提取纯文本。
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 随意尝试：更换不同的图像格式、调整对比度或切换语言。OCR 领域广阔，你刚学到的技能是任何文档自动化项目的坚实基础。
 
 祝编码愉快，愿你的文本始终可读！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

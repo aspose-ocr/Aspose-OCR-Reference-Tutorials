@@ -25,10 +25,6 @@ title: Comment utiliser Aspose OCR en C# – Guide complet
 url: /fr/net/text-recognition/how-to-use-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose OCR en C# – Guide complet
 
 Vous avez déjà eu besoin d’extraire du texte d’une image sans savoir quelle bibliothèque ferait réellement le travail ? Vous n’êtes pas seul. **Comment utiliser Aspose** pour la reconnaissance optique de caractères (OCR) est une question qui revient sur les forums, les fils Stack Overflow et même lors de sessions de débogage nocturnes. Bonne nouvelle : Aspose rend cela étonnamment simple, surtout si vous l’associez à quelques lignes de C#.
@@ -196,8 +192,3 @@ N’hésitez pas à expérimenter : changez le pack de langue, traitez une pag
 Des questions sur la prise en charge d’autres scripts ou sur le passage à des centaines d’images ? Laissez un commentaire, et bon codage !  
 
 ![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

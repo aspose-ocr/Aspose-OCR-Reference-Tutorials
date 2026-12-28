@@ -51,10 +51,6 @@ title: Provést OCR na ROI v Javě – Kompletní průvodce Aspose OCR
 url: /cs/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proveďte OCR na ROI v Javě – Kompletní tutoriál Aspose OCR
 
 Už jste se někdy zamýšleli, jak **perform OCR on ROI** v Javě? Nejste jediní – vývojáři se stále ptají: *„Jak mohu extrahovat jen část tabulky z faktury, aniž bych skenoval celý obrázek?“* V tomto průvodci si ukážeme, jak **perform OCR on ROI** pomocí Aspose OCR, a také jak **recognize text in region**, když se vedle sebe objeví různé jazyky.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

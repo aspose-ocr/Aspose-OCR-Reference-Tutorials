@@ -31,10 +31,6 @@ title: Python ile Görsellerden Metin Çıkarma – Tam Batch OCR Kılavuzu
 url: /tr/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Görüntülerden Metin Çıkarma – Tam Batch OCR Kılavuzu
 
 Görüntülerden **metin çıkarmak** istediğiniz ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz—geliştiriciler sürekli taranmış PDF'leri, fotoğraflanmış fişleri veya ekran görüntülerini aranabilir metne dönüştürme zorluğuyla karşılaşıyor. Bu öğreticide, **taran görüntüleri metne dönüştürmeyi**, resimlerden metin tanımayı ve hatta **list image files python**‑stilinde görüntü dosyalarını listelemeyi gösteren eksiksiz, çalıştırmaya hazır bir örnek üzerinden ilerleyeceğiz. Sonunda, bir klasörü tek seferde işleyen yeniden kullanılabilir bir betiğe sahip olacaksınız.
@@ -283,8 +279,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

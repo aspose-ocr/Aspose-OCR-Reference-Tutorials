@@ -23,10 +23,6 @@ title: Jak wyodrębnić tekst z PDF przy użyciu OCR – Kompletny przewodnik kr
 url: /pl/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z PDF przy użyciu OCR – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak wyodrębnić PDF** pliki, które w rzeczywistości są tylko zeskanowanymi obrazami? Nie jesteś sam — wielu programistów napotyka ten problem, gdy potrzebują przeszukiwalnej treści, a mają jedynie PDF‑y zawierające tylko obrazy. Dobre wieści? Kilka linijek kodu i solidna biblioteka OCR mogą w mgnieniu oka zamienić te obrazkowe PDF‑y na zwykły tekst.  
@@ -219,8 +215,3 @@ Co dalej? Spróbuj przełączyć domyślny tryb silnika na ustawienie wysokiej d
 ![przykład wyodrębniania pdf](images/ocr_flowchart.png){alt="diagram przepływu jak wyodrębnić pdf"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

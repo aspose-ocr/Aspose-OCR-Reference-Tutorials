@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből Python segítségével – Többnyelvű OCR �
 url: /hu/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg kinyerése képből Python‑nal – Többnyelvű OCR útmutató
 
 Valaha is szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár tudja kezelni a vegyes nyelvű oldalakat? Nem vagy egyedül. Sok valós alkalmazásban—például számlafeldolgozás, közösségi média monitorozás vagy többnyelvű dokumentumarchiválás—olyan képekkel találkozol, amelyek latin és cirill karaktereket egyaránt tartalmaznak.
@@ -210,8 +206,3 @@ Boldog kódolást, és legyen az OCR csővezetéked mindig pontos!
 ---
 
 ![Képernyőkép a kinyert többnyelvű szövegről – szöveg kinyerése képből példa](image-placeholder.png "szöveg kinyerése képből példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

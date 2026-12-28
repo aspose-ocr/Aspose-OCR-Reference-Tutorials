@@ -31,10 +31,6 @@ title: Convertir imagen a texto Java – Ejemplo completo de OCR con Aspose
 url: /es/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Imagen a Texto Java – Guía Completa de Aspose OCR
 
 ¿Alguna vez necesitaste **convertir imagen a texto java** pero no estabas seguro de qué biblioteca haría realmente el trabajo pesado? No estás solo. Muchos desarrolladores se topan con un muro cuando intentan leer texto de archivos de imagen java, solo para descubrir que un motor OCR sólido marca la diferencia entre un prototipo inestable y una solución lista para producción.
@@ -217,14 +213,8 @@ Siéntete libre de experimentar: prueba diferentes idiomas, alimenta PDFs median
 
 ![convert image to text java example output](image.png "convert image to text java")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

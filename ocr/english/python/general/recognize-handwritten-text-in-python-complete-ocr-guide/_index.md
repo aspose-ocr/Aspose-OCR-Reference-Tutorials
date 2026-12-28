@@ -46,10 +46,6 @@ title: recognize handwritten text in Python – Complete OCR Guide
 url: /python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize handwritten text in Python – Complete OCR Guide
 
 Ever needed to **recognize handwritten text** from a photo of your meeting scribbles but didn't know which library to reach for? You're not the only one. In the world of digitizing notes, turning a quick sketch into searchable text can feel like magic—until you actually see the code run.
@@ -235,17 +231,10 @@ Give it a try with your own notebook snapshots, tweak the preprocessing steps, a
 
 Happy coding, and may your digital notes be ever‑clear!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

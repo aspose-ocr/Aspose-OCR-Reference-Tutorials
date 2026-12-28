@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dari PNG di C# – Panduan Lengkap
 url: /id/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari PNG di C# – Panduan Lengkap
 
 Perlu **membuat PDF yang dapat dicari** dari file PNG di C#? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika ingin gambar yang dipindai dapat **ditampilkan** **dan** dapat dicari teksnya. Pada tutorial ini kami akan membahas seluruh alur: **mengonversi gambar ke PDF**, menjalankan OCR untuk **mengekstrak teks dari png**, dan akhirnya menyimpan semuanya sebagai dokumen **PDF/A‑2b** yang dapat dicari.  
@@ -219,8 +215,3 @@ Kami menunjukkan cara **create searchable pdf** dari PNG menggunakan Aspose OC
 4. Simpan file dan verifikasi lapisan yang dapat dicari.
 
 Cobalah, sesuaikan opsi-opsinya, dan Anda akan memiliki pipeline yang kuat untuk mengubah gambar yang dipindai menjadi PDF yang siap arsip dan dapat dicari. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

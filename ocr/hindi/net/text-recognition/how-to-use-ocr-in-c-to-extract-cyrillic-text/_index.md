@@ -38,10 +38,6 @@ title: C# में OCR का उपयोग करके सिरिलि�
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग करके सायरिलिक टेक्स्ट निकालना
 
 यदि आपको स्कैन किए गए दस्तावेज़ों से सायरिलिक टेक्स्ट निकालने के लिए C# में **how to use OCR** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप यह भी सीखेंगे कि **preprocess image for OCR** कैसे किया जाता है, और टेक्स्ट पहचानने के बाद **convert image to PDF** या **convert image to HTML** कैसे किया जाता है।
@@ -178,8 +174,3 @@ class Program
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract OCR Text in C# – Complete Step‑by‑Step Guide](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

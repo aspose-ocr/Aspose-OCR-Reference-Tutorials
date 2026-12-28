@@ -23,10 +23,6 @@ title: Cách thực hiện OCR trên hình ảnh tiếng Trung – Hướng dẫ
 url: /vi/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trên Hình Ảnh Tiếng Trung – Hướng Dẫn Đầy Đủ cho C#  
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bức ảnh chứa ký tự tiếng Trung chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng—quét biên lai, số hoá sách giáo khoa, hoặc xây dựng công cụ tìm kiếm đa ngôn ngữ—việc lấy được văn bản sạch từ ảnh là tính năng quyết định thành công hay thất bại.  
@@ -260,8 +256,3 @@ Chạy chương trình, mở `out.txt` hoặc `out.epub`, và bạn sẽ thấy 
 ## Kết Luận  
 
 Chúng ta vừa hoàn thành **cách thực hiện OCR** trên hình ảnh tiếng Trung từ đầu đến cuối, cho bạn biết cách **extract Chinese text**, **convert the result to an ePub**, và áp dụng một loạt mẹo để nâng cao độ chính xác.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

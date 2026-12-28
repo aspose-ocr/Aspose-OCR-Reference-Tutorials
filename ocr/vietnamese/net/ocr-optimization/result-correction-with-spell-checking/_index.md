@@ -15,10 +15,6 @@ url: /vi/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện độ chính xác OCR với Kiểm tra chính tả trong Hình ảnh
 
 Khi bạn làm việc với Nhận dạng ký tự quang học (OCR), mục tiêu cuối cùng là **cải thiện độ chính xác OCR** sao cho văn bản trích xuất khớp hoàn toàn với hình ảnh gốc. Các từ bị viết sai là nguồn gây lỗi phổ biến, đặc biệt khi hình ảnh nguồn có nhiễu hoặc chứa phông chữ lạ. Aspose.OCR cho .NET cung cấp khả năng kiểm tra chính tả tích hợp sẵn, không chỉ sửa các lỗi đó mà còn cho phép bạn mở rộng engine bằng từ điển tùy chỉnh. Trong hướng dẫn này, bạn sẽ học cách sử dụng kiểm tra chính tả để nâng cao kết quả OCR, xem đầu ra trước và sau, và khám phá cách tùy chỉnh quá trình sửa lỗi cho nhu cầu ngôn ngữ cụ thể của bạn.
@@ -168,10 +164,3 @@ A5: Truy cập [diễn đàn Aspose.OCR](https://forum.aspose.com/c/ocr/16) đ�
 **Cập nhật lần cuối:** 2026-04-29  
 **Kiểm tra với:** Aspose.OCR for .NET latest version  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

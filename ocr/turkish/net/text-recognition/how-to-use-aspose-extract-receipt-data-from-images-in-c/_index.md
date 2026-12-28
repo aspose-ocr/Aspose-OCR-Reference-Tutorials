@@ -24,10 +24,6 @@ title: Aspose Nasıl Kullanılır – Görsellerden Makbuz Verilerini C# ile Ç�
 url: /tr/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Nasıl Kullanılır – C#'ta Görsellerden Makbuz Verilerini Çıkarma
 
 Hiç **Aspose nasıl kullanılır** sorusunu bir makbuz fotoğrafından yapılandırılmış bilgi çekmek için düşündünüz mü? Tek başınıza değilsiniz. İster bir gider‑takip uygulaması geliştiriyor olun ister fatura girişini otomatikleştiriyor olun, sorun aynı: elinizde bir PNG ya da JPEG var ve satıcı adı, tarih ve toplam tutarı manuel olarak yazmadan elde etmeniz gerekiyor.
@@ -244,8 +240,3 @@ Bu rehberde **Aspose nasıl kullanılır** konusunu, **makbuz görselini yüklem
 Sonraki adımlar? Çıkarılan değerleri bir veritabanına kaydetmeyi, PDF makbuz özeti oluşturmayı ya da harcama sınıflandırması için bir makine‑öğrenme modeline beslemeyi deneyin. Ayrıca faturalar veya gönderi etiketleri gibi diğer yapılandırılmış belge türleriyle de deney yapabilirsiniz—Aspose'ın `ExtractInvoiceData` işlevi çok benzer şekilde çalışır.
 
 Kenar durumlarıyla ilgili sorularınız mı var ya da çok sayfalı PDF'leri nasıl ele alacağınızı görmek mi istiyorsunuz? Yorum bırakın ya da gelişmiş senaryolar için resmi Aspose.OCR dokümantasyonuna göz atın. Kodlamanın tadını çıkarın ve makbuz otomasyonu için **how to use Aspose**'ın sadeliğinden keyif alın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

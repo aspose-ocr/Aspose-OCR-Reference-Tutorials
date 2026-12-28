@@ -21,10 +21,6 @@ title: Java OCRで画像テキストを認識する – GPUアクセラレート
 url: /ja/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCRで画像テキストを認識 – GPUアクセラレーション例
 
 大量のPNGから **画像テキストを認識** したいのに、CPU版が遅すぎて困ったことはありませんか？ あなただけではありません。請求書のスキャンや歴史的文書のアーカイブなど、実際のパイプラインでは画像サイズが非常に大きくなり、デフォルトのOCRエンジンでは追いつけません。  
@@ -229,8 +225,3 @@ public class GpuExample {
 次のステップは？ 同じパイプラインでスキャンした領収書のフォルダを処理したり、Aspose の `TextRegion` API を試して元のレイアウトを保持したりしてみてください。問題が発生したら、Aspose フォーラムや Javadoc が有力な情報源です—本稿で解説した基本を忘れずに。
 
 Happy coding, and may your OCR be lightning‑fast!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Hugging Face OCRモデル：Python 用 Aspose AI の設定
 url: /ja/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hugging Face OCRモデル：Python 用 Aspose AI の設定
 
 Python プロジェクトで Hugging Face OCR モデルを使用する必要がある場合、このチュートリアルでは OCR の設定方法、スペルチェックのポストプロセッサの添付方法、リソースのクリーンな解放方法を示します。Aspose AI ヘルパーと OCR エンジンを統合した、完全で実行可能な例をご覧いただけます。
@@ -228,8 +224,3 @@ ai_helper.free_resources()
 - [Aspose OCR と Hugging Face を使用した OCR 結果の修正方法 – ステップバイステップ](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Aspose OCR と Hugging Face を使用した OCR 結果の修正方法 – ステップバイステップ ガイド](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Aspose OCR と Hugging Face を使用した OCR 結果の修正方法 – ステップバイステップ ガイド](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

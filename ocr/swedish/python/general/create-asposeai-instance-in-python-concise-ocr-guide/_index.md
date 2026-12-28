@@ -55,10 +55,6 @@ title: Skapa AsposeAI‑instans i Python – kort OCR‑guide
 url: /sv/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa AsposeAI‑instans i Python – kortfattad OCR‑guide
 
 Om du behöver **skapa en AsposeAI‑instans** i Python går den här handledningen igenom de exakta stegen. Oavsett om du bygger en dokument‑behandlingspipeline eller experimenterar med OCR, kommer du att se hur du initierar objektet med både standardinställningar och en anpassad loggnings‑callback.
@@ -199,17 +195,10 @@ Om filen saknas eller bilden inte stöds kommer loggaren att avge en varning, oc
 
 ## Rec
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

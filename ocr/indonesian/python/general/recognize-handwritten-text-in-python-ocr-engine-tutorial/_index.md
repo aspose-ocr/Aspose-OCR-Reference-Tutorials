@@ -24,10 +24,6 @@ title: Mengenali teks tulisan tangan di Python – Tutorial Mesin OCR
 url: /id/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks tulisan tangan di Python – Tutorial Mesin OCR
 
 Pernah butuh **mengenali teks tulisan tangan** tetapi merasa terjebak pada “dari mana saya mulai?”? Anda tidak sendirian. Baik Anda mendigitalkan coretan rapat atau mengambil data dari formulir yang dipindai, mendapatkan hasil OCR yang dapat diandalkan bisa terasa seperti mengejar unicorn.  
@@ -197,8 +193,3 @@ Dalam satu skrip mandiri Anda dapat beralih dari foto buram coretan rapat ke tek
 - **Integrasi UI:** Gabungkan dengan Flask atau FastAPI untuk menawarkan layanan unggah berbasis web.
 
 Memiliki pertanyaan tentang format gambar tertentu atau butuh bantuan menyetel model? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

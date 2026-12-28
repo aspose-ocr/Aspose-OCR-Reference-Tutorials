@@ -22,10 +22,6 @@ title: Python में OCR कैसे करें – तेज़ी से
 url: /hi/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR कैसे करें – तेज़ी से टेक्स्ट निकालें
 
 क्या आपने कभी स्कैन किए हुए रसीद या धुंधली PDF पर **how to perform OCR** करने के बारे में सोचा है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में **extract text from image** की आवश्यकता जल्दी ही सामने आती है, और सामान्य “हाथ से सब टाइप करो” वाला तरीका स्केलेबल नहीं है।  
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 अगला क्या? फ़ाइलों के बैच को लूप में फीड करने की कोशिश करें, विभिन्न भाषाओं के साथ प्रयोग करें, या आउटपुट को PDF जेनरेशन लाइब्रेरी में प्लग करके सर्चेबल PDFs बनाएं। संभावनाएँ असीमित हैं, और आपने जो कोड देखा वह एक मजबूत लॉन्चपैड है।
 
 क्या आपके पास किसी विशेष फ़ाइल फ़ॉर्मेट के बारे में सवाल हैं या कॉन्फिडेंस थ्रेशोल्ड को ट्यून करने में मदद चाहिए? नीचे कमेंट डालें—हम आपके OCR पाइपलाइन को फाइन‑ट्यून करने में मदद करने के लिए खुश हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

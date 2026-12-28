@@ -75,10 +75,6 @@ title: 'ตัวอย่าง Aspose OCR Java: ดึงข้อความ
 url: /th/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Aspose OCR Java: ดึงข้อความจากภาพ
 
 เคยต้องการ **extract text from image java** แต่ผลลัพธ์เต็มไปด้วยข้อผิดพลาดหรือไม่? คุณไม่ได้อยู่คนเดียว. ใบเสร็จสแกน, ภาพหน้าจอที่มีเสียงรบกวน, และ PDF ความละเอียดต่ำทั้งหมดทำให้ผลลัพธ์เป็นข้อความที่ยุ่งยาก, และนักพัฒนาส่วนใหญ่ต้องทำความสะอาดข้อความด้วยตนเอง.  
@@ -281,10 +277,3 @@ A: รองรับ runtime ของ Java 8+ ทั้งหมด, รว�
 ## บทแนะนำที่เกี่ยวข้อง
 - [จดจำข้อความจากภาพใน Java อย่างครบถ้วนด้วย Aspose OCR Spell](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [ตัวอย่าง Java OCR โหลดภาพและจดจำข้อความด้วย Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

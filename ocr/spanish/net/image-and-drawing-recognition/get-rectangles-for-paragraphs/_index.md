@@ -10,10 +10,6 @@ url: /es/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer rectángulos para párrafos en reconocimiento de imágenes OCR
 
 ## Introducción
@@ -128,10 +124,3 @@ En este tutorial hemos mostrado **cómo extraer rectángulos** para párrafos us
 **Última actualización:** 2025-12-17  
 **Probado con:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

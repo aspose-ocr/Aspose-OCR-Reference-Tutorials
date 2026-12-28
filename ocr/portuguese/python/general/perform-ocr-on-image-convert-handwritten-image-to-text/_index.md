@@ -23,10 +23,6 @@ title: Realizar OCR em Imagem – Converter Imagem Escrita à Mão em Texto
 url: /pt/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR em Imagem – Extração de Texto Manuscrito Full‑Stack
 
 Já precisou **realizar OCR em arquivos de imagem** mas não tinha certeza se o motor conseguiria ler caligrafia bagunçada? Você não está sozinho. Em muitas aplicações reais — pense em scanners de recibos de despesas ou utilitários de anotação — você encontrará fotos de rabiscos que precisam ser transformados em texto simples.  
@@ -222,8 +218,3 @@ Acabamos de percorrer um exemplo concreto de como **realizar OCR em arquivos de 
 A partir daqui, você pode **extrair texto de jpg** em lote, alimentar a saída em um aplicativo de anotações ou combiná‑la com síntese de voz para acessibilidade. O céu é o limite, e o código acima fornece uma base sólida para experimentação.
 
 Tem alguma variação que gostaria de compartilhar — talvez um formato de arquivo diferente ou um truque de pré‑processamento curioso? Deixe um comentário e vamos manter a conversa fluindo. Feliz codificação, e aproveite para transformar aqueles rabiscos em ouro digital!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

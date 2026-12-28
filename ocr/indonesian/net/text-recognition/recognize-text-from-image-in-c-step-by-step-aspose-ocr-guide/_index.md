@@ -53,10 +53,6 @@ title: Mengenali teks dari gambar di C# – panduan Aspose OCR langkah demi lang
 url: /id/net/text-recognition/recognize-text-from-image-in-c-step-by-step-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar di C# – panduan langkah‑per‑langkah Aspose OCR
 
 Jika Anda perlu **mengenali teks dari gambar** dalam aplikasi .NET, tutorial ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat cara mengekstrak teks dari file PNG, mengonversi gambar ke teks, dan menangani karakter Cyrillic—semua dengan pustaka Aspose.OCR untuk C#.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

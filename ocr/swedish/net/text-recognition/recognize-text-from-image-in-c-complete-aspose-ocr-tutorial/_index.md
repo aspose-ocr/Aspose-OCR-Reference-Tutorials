@@ -21,10 +21,6 @@ title: Igenkänna text från bild i C# – Komplett Aspose OCR-handledning
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild i C# – Komplett Aspose OCR-handledning
 
 Har du någonsin behövt **igenkänna text från bild** men varit osäker på vilket bibliotek som ger både hastighet och noggrannhet? Du är inte ensam—utvecklare frågar ständigt, “Hur kan jag extrahera text från en skanning utan att skriva ett eget neuralt nätverk?” Den goda nyheten är att Aspose OCR gör det tunga arbetet, och med dess GPU‑tillägg kan du turbo‑ladda processen.
@@ -223,8 +219,3 @@ Redo för nästa utmaning? Prova att bearbeta en batch av bilder parallellt, exp
 ![recognize text from image](/images/ocr-sample.png "recognize text from image example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

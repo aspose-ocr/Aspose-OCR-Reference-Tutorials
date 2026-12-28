@@ -53,12 +53,6 @@ url: /it/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riconoscere la tabella nel riconoscimento OCR delle immagini
 
 ## Introduzione
@@ -203,10 +197,3 @@ R: Dopo aver ottenuto `result.RecognitionText`, potete analizzare righe e colonn
 - [Come estrarre testo da un'immagine usando Aspose.OCR per .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Come estrarre testo da un'immagine preparando rettangoli in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Come eseguire OCR su un'immagine – Eseguire OCR su immagine nel riconoscimento OCR delle immagini](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Kép konvertálása HTML-re az Aspose OCR Java segítségével – teljes
 url: /hu/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép konvertálása HTML-re az Aspose OCR Java-val – teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **convert image to HTML**-re, hogy egy beolvasott képet közvetlenül a böngészőben jeleníthess meg? Lehet, hogy egy dokumentumkezelő portált építesz, és azt szeretnéd, hogy a böngésző a PDF generálása nélkül jelenítse meg a kinyert elrendezést. Tapasztalatom szerint a leggyorsabb mód, hogy eljussunk ide, ha az Aspose OCR motorra bízzuk a nehéz munkát, és HTML kimenetet kérünk tőle.  
@@ -337,10 +333,3 @@ Ha bármilyen problémába ütközöl – például hiányzó nyelvi csomag vagy
 - [Kép konvertálása szöveggé Aspose OCR Java lépésről‑lépésre útmutatóval](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [Szöveg kinyerése képből Aspose OCR Java útmutató](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose OCR Java példa: Kép gyors konvertálása szöveggé](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

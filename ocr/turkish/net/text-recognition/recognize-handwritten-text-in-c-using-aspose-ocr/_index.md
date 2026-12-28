@@ -23,10 +23,6 @@ title: C#'de Aspose OCR kullanarak el yazısı metni tanıma
 url: /tr/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose OCR kullanarak el yazısı metni tanıma
 
 Bir market listesi fotoğrafından **el yazısı metni tanıma** ihtiyacı hiç duydunuz mu, ancak sonuç anlamsız gibiydi? Yalnız değilsiniz—el yazısı notlar son derece dağınıktır ve çoğu genel OCR aracı kıvrımlı harflerde zorlanır.  
@@ -210,8 +206,3 @@ Diğer görüntü formatlarıyla ilgileniyorsanız, BMP, GIF ve TIFF için Aspos
 **Özet:** Sadece birkaç C# satırıyla bir JPEG veya taranmış belgelerden güvenilir bir şekilde **el yazısı metni tanıyabilir**, dağınık karalamaları temiz, aranabilir dizelere dönüştürebilirsiniz. Bir deneyin, ön işleme bayraklarını ayarlayın ve notlarınızın anında aranabilir hale geldiğini izleyin.  
 
 İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

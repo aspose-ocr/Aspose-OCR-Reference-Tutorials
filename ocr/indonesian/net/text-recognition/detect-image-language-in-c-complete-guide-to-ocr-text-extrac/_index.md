@@ -24,10 +24,6 @@ title: Mendeteksi Bahasa Gambar dalam C# – Panduan Lengkap OCR & Ekstraksi Tek
 url: /id/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # deteksi bahasa gambar di C# – Panduan Lengkap OCR & Ekstraksi Teks
 
 Pernah perlu mendeteksi bahasa gambar sebelum mengekstrak teksnya? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—misalnya pemindai struk atau pembaca tanda multibahasa—Anda pertama‑tama harus mengetahui *bahasa apa* yang ada dalam gambar, baru kemudian dapat mengekstrak karakter dengan aman.  
@@ -241,8 +237,3 @@ Anda kini memiliki contoh lengkap end‑to‑end yang **mendeteksi bahasa gambar
 Selanjutnya, coba ganti `Language.Ukrainian` dengan bahasa lain yang didukung atau alirkan output OCR ke API terjemahan. Ingin memproses PDF atau dokumen ter‑scan? Pola yang sama berlaku—cukup beri bitmap yang diekstrak dari halaman PDF.
 
 Silakan bereksperimen, bagikan temuan Anda, atau ajukan pertanyaan di kolom komentar. Selamat coding, semoga proyek OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

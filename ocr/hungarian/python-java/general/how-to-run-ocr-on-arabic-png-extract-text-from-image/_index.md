@@ -24,10 +24,6 @@ title: Hogyan futtassunk OCR-t arab PNG-n – Szöveg kinyerése a képből
 url: /hu/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t arab nyelvű PNG-n – Szöveg kinyerése a képből
 
 Gondoltad már valaha, **hogyan futtassunk OCR-t** egy olyan képen, amely arab írást tartalmaz? Lehet, hogy egy beolvasott nyugtát, egy történelmi kéziratot vagy csak egy közösségi média bejegyzés képernyőképet kaptál, és a szöveget kereshető formátumban szeretnéd. Nem vagy egyedül – a fejlesztők világszerte szembesülnek ezzel a problémával, amikor jobbról balra író nyelvekkel dolgoznak.
@@ -224,8 +220,3 @@ Ezek a témák a jelen cikkben lefektetett alapokra épülnek, és segítenek eg
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

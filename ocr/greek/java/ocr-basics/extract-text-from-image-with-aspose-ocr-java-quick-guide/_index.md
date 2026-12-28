@@ -70,10 +70,6 @@ title: Πώς να μετατρέψετε εικόνα σε συμβολοσει
 url: /el/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε εικόνα σε συμβολοσειρά με Aspose OCR σε Java
 
 Αν χρειάζεστε να **convert image to string** γρήγορα και αξιόπιστα, το Aspose OCR για Java είναι μία από τις πιο ακριβείς, έτοιμες λύσεις. Είτε έχετε μια σαρωμένη απόδειξη, ένα στιγμιότυπο PNG μιας ετικέτας, είτε ένα πολυ‑σελίδων PDF που θέλετε να μετατρέψετε σε αναζητήσιμο κείμενο, αυτό το tutorial σας καθοδηγεί βήμα προς βήμα—από την προσθήκη της βιβλιοθήκης στο έργο σας, τη φόρτωση της εικόνας, την αναγνώριση των χαρακτήρων, και τέλος τη χρήση της προκύπτουσας συμβολοσειράς στην εφαρμογή σας.
@@ -282,10 +278,3 @@ A: Όχι. Το Aspose OCR είναι μια καθαρή βιβλιοθήκη J
 - [Aspose OCR Java Μετατροπή Εικόνας σε HTML Πλήρης Οδηγός Βήμα-Βήμα](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Batch Image OCR σε Java: Εξαγωγή Κειμένου από Αρχεία PNG Γρήγορα](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Ανίχνευση Γλώσσας Εικόνας με Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

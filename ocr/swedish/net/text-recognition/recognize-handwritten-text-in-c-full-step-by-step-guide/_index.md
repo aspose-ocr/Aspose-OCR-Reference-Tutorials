@@ -32,10 +32,6 @@ title: Känn igen handskriven text i C# – Fullständig steg‑för‑steg‑gu
 url: /sv/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känn igen handskriven text i C# – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin behövt **känna igen handskriven text** men var osäker på vilket API du ska välja? Du är inte ensam—handwritten notes finns överallt, från mötesklotter till klassrumswhiteboards, och att omvandla dem till sökbara strängar kan kännas som magi.  
@@ -241,8 +237,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

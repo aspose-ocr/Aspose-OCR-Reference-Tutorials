@@ -24,10 +24,6 @@ title: Wie man OCR verbessert – Text aus Bildern mit Aspose extrahieren
 url: /de/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR verbessert – Text aus Bildern mit Aspose extrahiert
 
 Haben Sie sich jemals gefragt, **wie man OCR**‑Ergebnisse verbessert, wenn das Ausgangsbild körnig, schief oder einfach nur verrauscht ist? Sie sind nicht allein. In vielen realen Projekten kann ein verschwommener Beleg oder ein schräg gehaltenes Ausweisdokument eine Standard‑OCR‑Engine völlig aus der Bahn werfen.  
@@ -197,8 +193,3 @@ Hinterlassen Sie gern einen Kommentar, wenn Sie auf ein Problem stoßen, oder te
 ---  
 
 ![Beispiel zur Verbesserung von OCR](/images/aspose-ocr-example.png "Verbesserung von OCR – Vorher und nach Anwendung des Filters")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

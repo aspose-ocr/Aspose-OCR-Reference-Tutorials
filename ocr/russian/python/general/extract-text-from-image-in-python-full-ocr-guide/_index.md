@@ -56,10 +56,6 @@ title: Извлечение текста из изображения в Python 
 url: /ru/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в Python – Полное руководство по OCR
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не знали, с чего начать? В этом руководстве мы покажем, как **загрузить изображение для OCR**, **выполнить OCR в Python** и **преобразовать чек в JSON** — всё это с помощью всего лишь нескольких строк кода.
@@ -257,8 +253,3 @@ python receipt_ocr.py
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Как извлечь таблицу из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

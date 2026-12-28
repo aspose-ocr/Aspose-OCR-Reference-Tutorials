@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből az Aspose OCR-rel – Lépésről lépésre �
 url: /hu/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató
 
 Gyorsan **szöveget szeretnél kinyerni egy képből**? Nem vagy egyedül – a fejlesztők állandóan küzdenek zajos szkennelésekkel, nyugtákkal és számlákkal. Ebben a tutorialban végigvezetünk egy komplett megoldáson, amely nem csak azt mutatja meg, hogyan *kinyerj szöveget a képből*, hanem azt is, hogyan **definiálj érdeklődési területet**, **tölts be képet OCR‑hez**, és hogyan húzd ki a számláról a pontos sort, amire szükséged van.  
@@ -197,8 +193,3 @@ Készen állsz a következő lépésre? Próbáld meg beépíteni ezt a szkripte
 Boldog kódolást, és legyen mindig tiszta a kinyert szöveg!  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Workflow to extract text from image using Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

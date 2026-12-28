@@ -25,10 +25,6 @@ title: Cómo corregir la inclinación de una imagen – Guía completa en C# par
 url: /es/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen – Guía completa en C# para el pre‑procesamiento OCR
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** que salió de un escáner con un ángulo extraño? No eres el único; muchos desarrolladores se topan con ese problema al intentar alimentar una foto a un motor OCR. La buena noticia es que con unas pocas líneas de C# y Aspose OCR puedes alinear, eliminar ruido y aumentar el contraste en una única canalización ordenada—sin necesidad de Photoshop.
@@ -217,8 +213,3 @@ Hemos cubierto **cómo enderezar una imagen**, **eliminar el ruido de la imagen*
 ¿Tienes preguntas o una imagen complicada que aún no coopera? Deja un comentario abajo y lo solucionaremos juntos. ¡Feliz codificación!
 
 ![ejemplo de cómo enderezar una imagen](/images/deskew-example.png "Ilustración de cómo enderezar una imagen usando Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

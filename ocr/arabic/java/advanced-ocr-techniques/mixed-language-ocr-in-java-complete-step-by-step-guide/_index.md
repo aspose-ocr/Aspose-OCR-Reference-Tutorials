@@ -57,10 +57,6 @@ title: التعرف الضوئي على الأحرف متعدد اللغات ف�
 url: /ar/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف الضوئي على الأحرف (OCR) متعدد اللغات في جافا – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **mixed language OCR** لكن لم تكن متأكدًا من كيفية تحقيق ذلك في جافا؟ لست وحدك. سواءً كنت تقوم برقمنة مستندات قديمة تتنقل بين الإنجليزية والمالايالام، أو تبني تطبيق ماسح يدعم عدة خطوط، فإن التحدي حقيقي. في هذا الدرس سنوضح لك بالضبط كيف **get OCR text** من صورة bitmap تحتوي على اللغتين، باستخدام سير عمل **image to text Java** مختصر.
@@ -267,8 +263,3 @@ mixed-ocr-demo/
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

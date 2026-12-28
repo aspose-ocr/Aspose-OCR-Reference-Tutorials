@@ -21,10 +21,6 @@ title: 使用 C# 从图像生成可搜索 PDF – 步骤指南
 url: /zh/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从图像生成可搜索 PDF – 完整教程
 
 是否曾需要 **从扫描图片生成可搜索 PDF**，却不知从何入手？你并不孤单——大多数开发者在第一次接触 OCR 时都会遇到这个难题。好消息是，使用 Aspose OCR 只需几行 C# 代码，就能 **从图像中提取文本**、**输出纯文本**，以及 **将图像转换为 PDF**。
@@ -213,8 +209,3 @@ else
 ---
 
 **祝编码愉快！** 如遇任何问题，欢迎在下方留言或查阅 Aspose OCR 文档获取更深入的内容。无论是发票、档案归档，还是构建可搜索的知识库，下一个项目都将变得轻而易举。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

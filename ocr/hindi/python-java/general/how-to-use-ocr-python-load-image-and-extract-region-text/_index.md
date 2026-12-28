@@ -42,10 +42,6 @@ title: 'OCR Python का उपयोग कैसे करें: छवि �
 url: /hi/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Python का उपयोग कैसे करें: इमेज लोड करें और क्षेत्र का टेक्स्ट निकालें
 
 **Python में OCR का उपयोग कैसे करें** उतना ही आसान है जितना आप सोचते हैं। कभी स्कैन की हुई इनवॉइस को देखकर सोचा है कि पूरे पेज को पार्स किए बिना सिर्फ इनवॉइस नंबर कैसे निकाला जाए? आप अकेले नहीं हैं—कई डेवलपर्स को ऑप्टिकल कैरेक्टर रिकग्निशन के साथ पहली बार काम करते समय यही समस्या आती है। इस गाइड में हम इमेज को OCR के लिए लोड करने, एक आयत (rectangle) परिभाषित करने, उस क्षेत्र में टेक्स्ट पहचानने, और अंत में उस क्षेत्र का टेक्स्ट निकालने की प्रक्रिया को चरण‑दर‑चरण देखेंगे। अंत तक आपके पास एक तैयार‑स्क्रिप्ट होगी जो आपको चाहिए हुआ किसी भी टेक्स्ट को अलग‑अलग निकाल सकेगी।
@@ -236,8 +232,3 @@ python extract_invoice.py
 - [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR में आयतें तैयार करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR का उपयोग: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेस](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: كيفية تمكين وحدة معالجة الرسومات في محر�
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU في محرك الاستدلال Java – دليل كامل
 
 هل تساءلت يومًا **كيف تُفعّل GPU** لمحرك الاستدلال Java الخاص بك لكنك توقفت عند مرحلة التكوين؟ لست وحدك. في العديد من مشاريع التعلم الآلي يكون عنق الزجاجة هو الـ CPU، وتبديل التشغيل إلى GPU يمكن أن يقتطع ثوانٍ—أو حتى دقائق—من كل توقع.  
@@ -209,8 +205,3 @@ engine.initialize();
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

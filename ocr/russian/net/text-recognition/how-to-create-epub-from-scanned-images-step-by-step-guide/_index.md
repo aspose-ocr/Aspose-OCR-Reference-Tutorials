@@ -25,10 +25,6 @@ title: Как создать ePub из отсканированных изобр
 url: /ru/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать ePub из отсканированных изображений – Полный учебник на C#
 
 Когда‑нибудь задавались вопросом **как создать ePub** из фотографии страницы книги? Вы не одиноки. Многие разработчики нуждаются в преобразовании старых бумажных книг в цифровые ePub‑файлы, но процесс часто ощущается как сборка пазла без картинки.  
@@ -290,8 +286,3 @@ Aspose ePub соответствует спецификации EPUB 3.2, п
 
 *Изображение, иллюстрирующее рабочий процесс (alt text: “как создать epub из отсканированного изображения с использованием библиотек Aspose OCR и ePub”)*  
 ![как создать epub из отсканированного изображения с использованием библиотек Aspose OCR и ePub](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

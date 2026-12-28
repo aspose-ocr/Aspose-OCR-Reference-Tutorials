@@ -49,10 +49,6 @@ title: igenkänn text från bild i Python – Fullständig installationsguide f�
 url: /sv/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild i Python – Komplett installationshandledning
 
 Har du någonsin undrat hur man **recognize text from image** med bara några rader Python? Du är inte ensam. Oavsett om du bygger en kvittoscanner, en dokumentdigitaliserare eller ett enkelt hobbyprojekt, så är förmågan att extrahera text från bild en färdighet som snabbt lönar sig.  
@@ -252,8 +248,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bild – Känn igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

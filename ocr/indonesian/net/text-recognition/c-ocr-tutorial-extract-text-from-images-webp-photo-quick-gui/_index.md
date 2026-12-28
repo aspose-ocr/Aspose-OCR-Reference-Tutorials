@@ -23,10 +23,6 @@ title: 'Tutorial OCR c#: Ekstrak Teks dari Gambar (WebP, Foto) – Panduan Cepat
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# OCR – Ekstrak Teks dari Gambar (WebP, Foto)
 
 Pernah membutuhkan untuk **mengekstrak teks dari gambar** file tetapi tidak yakin harus mulai dari mana di C#? Mungkin Anda memiliki screenshot WebP, JPEG dari kwitansi, atau halaman PDF yang dipindai dan Anda hanya ingin kata‑katanya. Dalam **c# OCR tutorial** ini kami akan membahas contoh lengkap yang siap‑jalan yang membaca teks dari foto, menangani WebP dan format modern lainnya, dan mengonversi gambar menjadi teks biasa—semua dalam beberapa baris.
@@ -239,8 +235,3 @@ API `Windows.Media.Ocr` hanya tersedia di Windows. Pada platform non‑Windows, 
 - **Convert image to text** menggunakan **Tesseract** untuk proyek lintas‑platform.
 - **Extract text from PDF** dengan merender setiap halaman menjadi gambar terlebih dahulu.
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

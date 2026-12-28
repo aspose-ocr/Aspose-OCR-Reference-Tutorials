@@ -23,10 +23,6 @@ title: Jak narovnat obrázek pomocí Aspose OCR – Kompletní průvodce C#
 url: /cs/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak vyrovnat obrázek pomocí Aspose OCR – Kompletní průvodce v C#  
 
 Už jste se někdy zamysleli nad tím, **jak vyrovnat obrázek** před tím, než jej předáte OCR enginu? Nejste v tom sami—nakloněné skeny, fotografie pořízené pod úhlem nebo dokonce mírně poškozené PDF mohou zmást jakoukoli knihovnu pro rozpoznávání textu.  
@@ -208,8 +204,3 @@ Jste připraveni na další výzvu? Zkuste spojit více obrázků dohromady a vy
 Máte otázky ohledně konkrétního typu souboru nebo potřebujete pomoci s doladěním hodnoty `ContrastBoost`? Zanechte komentář níže nebo se připojte k Aspose fóru. Šťastné kódování a ať je váš OCR vždy přesný!  
 
 ![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram ukazující původní nakloněný obrázek vlevo a vyrovnaný, vyčištěný výsledek vpravo")  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

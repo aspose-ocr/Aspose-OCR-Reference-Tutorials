@@ -20,10 +20,6 @@ title: 'مثال Aspose OCR بلغة Java: استخراج النص من منطق
 url: /ar/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال Aspose OCR Java: استخراج النص من منطقة
 
 هل تبحث عن **مثال Aspose OCR Java** يتيح لك استخراج الجزء الذي تحتاجه فقط من صورة؟ في هذا الدليل سنستعرض **تحميل صورة للـ OCR** و **استخراج النص من منطقة**، وهو مثالي لأرقام الفواتير، حقول النماذج، أو أي قطعة من البيانات المخفية داخل صورة أكبر.
@@ -166,8 +162,3 @@ java -cp ".:aspose-ocr-23.10.jar" RegionOcrExample
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو تحقق من منتديات Aspose حيث يشارك المجتمع تعديلات واقعية لتنسيقات صعبة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

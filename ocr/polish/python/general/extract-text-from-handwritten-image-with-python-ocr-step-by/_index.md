@@ -30,10 +30,6 @@ title: Wyodrębnij tekst z obrazu odręcznego za pomocą Python OCR – przewodn
 url: /pl/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu odręcznego przy użyciu Python OCR – przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak rozpoznać odręczny tekst** na zdjęciu zrobionym telefonem? Nie jesteś sam. W wielu projektach — czy to digitalizacja notatek z wykładów, czy wyciąganie danych z podpisanych formularzy — potrzebujesz **wyodrębnić tekst z obrazu odręcznego** szybko i bez problemów.  
@@ -209,8 +205,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak rozpoznać prostokąty stron dla rozpoznawania tekstu OCR w Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Jak używać OCR – rozpoznawanie obrazu bez wykrywania obszaru tekstowego](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

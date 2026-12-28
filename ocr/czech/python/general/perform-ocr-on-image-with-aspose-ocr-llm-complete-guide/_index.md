@@ -32,10 +32,6 @@ title: Provést OCR na obrázku s Aspose OCR a LLM – Kompletní průvodce
 url: /cs/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Aspose OCR & LLM – Complete Guide
 
 Už jste někdy chtěli **perform OCR on image** soubory, ale uvízli jste u otázky „kde začít?“? Nejste sami – mnoho vývojářů narazí na tuto překážku, když poprvé řeší automatizaci dokumentů. Dobrou zprávou je, že s Aspose OCR a lehkým LLM od Hugging Face můžete převést surový sken faktury na čistý, prohledávatelný text během několika řádků Pythonu.
@@ -230,8 +226,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

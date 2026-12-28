@@ -10,10 +10,6 @@ url: /vi/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ png bằng OCR mà không cần phát hiện vùng văn bản
 
 ## Giới thiệu
@@ -174,10 +170,3 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách sử d�
 **Cập nhật lần cuối:** 2026-02-22  
 **Kiểm tra với:** Aspose.OCR for .NET 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

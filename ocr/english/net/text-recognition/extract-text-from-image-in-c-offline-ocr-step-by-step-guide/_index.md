@@ -25,10 +25,6 @@ title: Extract Text from Image in C# – Offline OCR Step‑by‑Step Guide
 url: /net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in C# – Offline OCR Step‑by‑Step Guide
 
 Ever needed to **extract text from image** but your app can’t rely on an internet connection? Maybe you’re building a secure scanner that runs on a sandboxed device, or you simply want to avoid latency spikes. In either case, the good news is that Aspose.OCR lets you **recognize text from png** files completely offline.  
@@ -189,8 +185,3 @@ You now know how to **extract text from image** files completely offline using A
 What’s next? Try swapping the English language pack for another language, experiment with image preprocessing (thresholding, deskew), or feed the OCR output into a natural‑language pipeline for sentiment analysis. The sky’s the limit when you combine offline OCR with modern .NET tooling.
 
 Happy coding, and may your scans always be crystal clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

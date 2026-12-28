@@ -23,10 +23,6 @@ title: C#에서 검색 가능한 PDF 만들기 – 전체 프로그래밍 가이
 url: /ko/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 검색 가능한 PDF 만들기 – 전체 프로그래밍 가이드
 
 스캔한 이미지에서 **검색 가능한 PDF**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음으로 잡음이 많은 PNG를 검색 가능하고 보관용 PDF로 변환하려 할 때 같은 장벽에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 코드만으로 해결할 수 있으며, **이미지를 PDF로 변환**, **PDF 메타데이터 설정**, **OCR 정확도 향상** 방법도 함께 배울 수 있습니다.
@@ -213,8 +209,3 @@ class Program
 실험하고, 오류를 만들고, 다시 고치는 과정을 즐기세요—최고의 코드는 바로 그런 과정을 통해 탄생합니다. 문제가 생기면 아래 댓글을 남기거나 Aspose 커뮤니티 포럼을 확인해 보세요. 커뮤니티가 빠르게 답변해 줍니다.
 
 행복한 코딩 되시고, 정적 스캔을 검색 가능한 PDF로 변환하는 즐거움을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

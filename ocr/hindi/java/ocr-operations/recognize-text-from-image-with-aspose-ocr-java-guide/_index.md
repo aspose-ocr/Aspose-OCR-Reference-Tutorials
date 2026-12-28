@@ -31,10 +31,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट पह
 url: /hi/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR – Java गाइड के साथ छवि से टेक्स्ट पहचानें
 
 क्या आपको कभी **छवि से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी जर्मन PDFs, PNGs को संभाल सकती है, और यहाँ तक कि एक स्प्रेडशीट भी बना सकती है? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम एक पूर्ण Java उदाहरण के माध्यम से चलेंगे जो न केवल अक्षरों को निकालता है बल्कि **छवि को docx में बदलता** है, **png से टेक्स्ट निकालता** है, और यहाँ तक कि **स्कैन की गई छवि को स्प्रेडशीट में बदलता** है—सिर्फ कुछ लाइनों के साथ।
@@ -181,8 +177,3 @@ Aspose OCR आउटपुट को DOCX फ़ाइल में निर्
 - [Java में Aspose.OCR BufferedImage का उपयोग करके छवि को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Detect Areas Mode के साथ Java में छवि से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

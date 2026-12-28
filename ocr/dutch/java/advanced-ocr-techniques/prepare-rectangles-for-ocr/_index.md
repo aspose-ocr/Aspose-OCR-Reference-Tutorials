@@ -38,12 +38,6 @@ url: /nl/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de OCR‑nauwkeurigheid te verbeteren door pagina‑rechthoeken te herkennen in Aspose.OCR
 
 In moderne document‑automatiseringspijplijnen is **pagina‑rechthoeken herkennen** de sleuteltechniek die je de OCR‑engine precies laat weten waar te zoeken. Door Aspose.OCR te beperken tot de gebieden die daadwerkelijk tekst bevatten, verhoog je de snelheid, verminder je ruis en krijg je schonere resultaten. In deze tutorial lopen we elke stap door—het instellen van de bibliotheek, licenties, het definiëren van rechthoeken en uiteindelijk het aanroepen van de OCR‑API—zodat je met vertrouwen tekst uit elke afbeelding kunt extraheren en **OCR‑nauwkeurigheid verbeteren**.
@@ -180,10 +174,3 @@ import java.util.ArrayList;
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR Java‑voorbeeld – Lijnen herkennen in afbeeldingen](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Java Optical Character Recognition: OCR specifieke pagina](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

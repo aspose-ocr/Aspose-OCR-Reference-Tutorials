@@ -72,10 +72,6 @@ url: /hu/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítható az OCR pontosság – ferdeségi szög kiszámítása URI-ból
 
 ## Bevezetés
@@ -204,15 +200,8 @@ A: Tekintse meg a [dokumentációt](https://reference.aspose.com/ocr/net/) a ren
 **Tesztelve:** Aspose.OCR for .NET 24.11  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Ferdeségi szög kiszámítása OCR képelőfeldolgozáshoz](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/net/ocr-optimization/)
 - [OCR pontosság javítása helyesírás-ellenőrzéssel a képeken](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

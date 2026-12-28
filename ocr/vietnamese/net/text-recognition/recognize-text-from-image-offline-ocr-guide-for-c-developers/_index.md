@@ -22,10 +22,6 @@ title: Nhận dạng văn bản từ hình ảnh – Hướng dẫn OCR offline 
 url: /vi/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh – Hướng dẫn OCR Offline đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng ứng dụng của mình không thể dựa vào kết nối internet? Có thể bạn đang xây dựng một công cụ dịch vụ hiện trường chạy trên máy tính bảng chịu va đập, hoặc một môi trường bảo mật nơi dữ liệu không bao giờ được rời khỏi thiết bị. Trong những trường hợp đó, một engine OCR offline là câu trả lời.
@@ -190,8 +186,3 @@ Bây giờ bạn đã biết cách **nhận dạng văn bản từ hình ảnh**
 Sẵn sàng cho thử thách tiếp theo? Hãy thử đổi ngôn ngữ từ Ba Lan sang tiếng Anh, thêm một bước tiền xử lý đơn giản bằng `System.Drawing`, hoặc tích hợp kết quả vào PDF có thể tìm kiếm. Không có giới hạn, và bạn đã có những khối xây dựng cốt lõi để tiến tới.
 
 Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

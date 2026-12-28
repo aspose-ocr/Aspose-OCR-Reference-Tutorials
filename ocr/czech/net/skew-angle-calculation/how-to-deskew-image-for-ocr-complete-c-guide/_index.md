@@ -22,10 +22,6 @@ title: Jak vyrovnat obrázek pro OCR – Kompletní průvodce v C#
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narovnat obrázek pro OCR – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli nad tím, **jak narovnat obrázek** před tím, než jej předáte OCR enginu? Nejste sami – většina vývojářů narazí na stejný problém, když je naskenovaná fotografie mírně nakloněná, špinavá nebo prostě těžko čitelná. Dobrá zpráva? S Aspose OCR můžete obrázek narovnat, vyčistit a poté získat text během několika řádků C#.
@@ -243,8 +239,3 @@ Jste připraveni na další výzvu? Zkuste přidat **krok detekce jazyka** nebo 
 Šťastné kódování a ať jsou vaše obrázky vždy dokonale rovné! 
 
 ![Ilustrace opraveného dokumentu po narovnání](deskewed_example.png "jak narovnat obrázek")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Az OCR pontosságának javítása Java-ban – Teljes Aspose OCR útmutat
 url: /hu/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az OCR pontosságának javítása Java-ban – Teljes Aspose OCR útmutató
 
 Gondolkodtál már azon, miért néznek az OCR eredményeid úgy, mint egy kisgyermek kézírása? Ha hiányzó betűkkel, rossz szavakkal vagy egyszerűen csak érthetetlen szöveggel küzdesz, nem vagy egyedül. **Az OCR pontosságának javítása** az első dolog, amit a legtöbb fejlesztő megtesz, amikor a szövegkinyerés megbízhatatlannak tűnik.  
@@ -237,8 +233,3 @@ A konzolon a javított többnyelvű szöveget kell látnod.
 ## Következtetés
 
 Épp most **javítottuk az OCR-t  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

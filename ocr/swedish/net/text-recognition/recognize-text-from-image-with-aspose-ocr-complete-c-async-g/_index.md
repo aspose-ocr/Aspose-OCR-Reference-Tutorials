@@ -24,10 +24,6 @@ title: igenkänn text från bild med Aspose OCR – komplett C# Async‑guide
 url: /sv/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild – Komplett C# Async Guide
 
 Har du någonsin behövt **recognize text from image** men varit osäker på vilket API du ska välja? Du är inte ensam. Många utvecklare stöter på problem när de har en massiv TIFF eller en skannad PDF och vill extrahera orden snabbt. Den goda nyheten? Med Aspose OCR kan du **recognize text from image** på några rader C#—och du kan göra det asynkront så att ditt UI förblir responsivt.
@@ -202,8 +198,3 @@ Lycka till med kodandet, och må dina bilder alltid vara kristallklara!
 - Lär dig hur du **extract text from document**‑PDF:er med Aspose.PDF.  
 - Utforska språk‑specifika OCR‑inställningar för flerspråkiga skanningar.  
 - Integrera den asynkrona OCR‑flödet i ett ASP.NET Core Web API för on‑the‑fly‑dokumentbearbetning.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

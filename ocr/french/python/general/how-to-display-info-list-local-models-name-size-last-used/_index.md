@@ -26,10 +26,6 @@ title: Comment afficher les informations – Liste des modèles locaux, nom, tai
 url: /fr/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment afficher les informations – Lister les modèles locaux, nom, taille, dernière utilisation
 
 Vous vous êtes déjà demandé **comment afficher les informations** de votre installation AsposeAI sans fouiller dans les journaux ou l'interface ? Vous n'êtes pas le seul. Dans de nombreux pipelines de data‑science, la première chose dont vous avez besoin est un aperçu rapide des modèles présents sur votre machine, de leurs noms, de leur taille et de la dernière fois que vous les avez utilisés.
@@ -182,8 +178,3 @@ Nous avons parcouru **comment afficher les informations** depuis AsposeAI en **l
 Rappelez‑vous, une visibilité claire sur votre inventaire de modèles fait gagner du temps, réduit l'encombrement du stockage, et maintient vos services d'IA en bon fonctionnement. Testez le script, ajustez le formatage à votre goût, et laissez‑le devenir un incontournable de votre boîte à outils.
 
 Bon codage, et que vos modèles restent toujours frais !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

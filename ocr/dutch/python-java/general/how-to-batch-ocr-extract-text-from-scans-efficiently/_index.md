@@ -22,10 +22,6 @@ title: Hoe batch-OCR – Tekst efficiënt uit scans extraheren
 url: /nl/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch-OCR uit te voeren – Tekst uit scans efficiënt extraheren
 
 Heb je je ooit afgevraagd **hoe je batch-OCR** kunt toepassen op een berg gescande PDF's zonder je verstand te verliezen? Je bent niet de enige—ontwikkelaars vragen voortdurend, *“Hoe kan ik tekst uit scans in één keer extraheren?”* Het goede nieuws is dat een paar regels Python die saaie klus kunnen omtoveren tot een soepel, geautomatiseerd pipeline. In deze tutorial lopen we stap voor stap door een complete, kant‑klaar oplossing die **tekst uit scans** extraheert, de resultaten opslaat als JSON, en je aan het einde een snelle sanity‑check geeft. Geen externe services, geen tovenarij—gewoon pure Python, de `OcrEngine`‑klasse, en een beetje map‑beheer.
@@ -224,8 +220,3 @@ Je zou de ruwe OCR‑geëxtraheerde tekst in de console moeten zien verschijnen.
 We hebben zojuist **hoe je batch-OCR** kunt toepassen op een volledige map met gescande afbeeldingen en **tekst uit scans** kunt extraheren naar schone, machine‑leesbare JSON‑bestanden. De aanpak is opzettelijk simpel: initialiseert de engine één keer, wijs een map aan, en laat de bibliotheek het zware werk doen. Vanaf hier kun je:
 
 - Plug the JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: OCR‑ondersteunde tekens ophalen in Python – Complete gids
 url: /nl/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑ondersteunde tekens ophalen in Python – Complete gids
 
 Heb je je ooit afgevraagd hoe je **OCR‑ondersteunde tekens** voor een specifieke taal kunt **krijgen** terwijl je met een OCR‑engine experimenteert? Je bent niet de enige. Of je nu een kassabon‑scanner bouwt of een meertalige document‑parser, precies weten welke glyphs je engine kan herkennen, is een levensredder. In deze tutorial lopen we het volledige proces door – de bibliotheek installeren, de taal configureren en uiteindelijk die tekens opsommen – zodat je je OCR‑pipeline in enkele minuten kunt debuggen en afstemmen.
@@ -285,8 +281,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ title: Extraire du texte d’une image à l’aide d’Aspose OCR en C#
 url: /fr/net/text-recognition/extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image avec Aspose OCR en C#
 
 Si vous devez **extraire du texte d'une image** dans une application .NET, ce guide vous accompagne pas à pas à travers une solution complète, prête à l'emploi. Vous verrez comment **charger une image pour l'OCR**, choisir le module de langue approprié, exécuter le moteur OCR, et enfin **convertir l'image en texte** en quelques lignes de C#.
@@ -264,8 +260,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
 - [Comment effectuer l'extraction de texte d'image depuis un flux en utilisant Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

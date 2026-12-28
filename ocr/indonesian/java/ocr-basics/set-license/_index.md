@@ -56,10 +56,6 @@ url: /id/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur lisensi OCR dan memverifikasinya di Java
 
 ## Pendahuluan
@@ -209,10 +205,3 @@ A: Ya, selama file lisensi disalin ke dalam image kontainer atau dipasang sebaga
 - [Ekstrak Teks Gambar – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/java/ocr-basics/)
 - [Mengenali Gambar Teks dengan Tutorial OCR Java Lengkap Aspose Ocr](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR Mengenali Dokumen PDF dalam Aspose.OCR untuk Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

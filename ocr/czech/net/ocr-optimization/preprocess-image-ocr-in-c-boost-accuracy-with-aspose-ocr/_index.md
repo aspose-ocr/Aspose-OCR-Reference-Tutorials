@@ -24,10 +24,6 @@ title: Předzpracování OCR obrázku v C# – Zvyšte přesnost pomocí Aspose 
 url: /cs/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – Boost Accuracy with Aspose OCR
 
 Už jste se někdy zamýšleli, jak **preprocess image ocr**, aby engine skutečně četl, co je na stránce? Nejste sami — většina vývojářů narazí na problém, když špinavý, nakloněný sken odmítá spolupracovat. Dobrou zprávou je, že několik chytrých kroků předzpracování může proměnit katastrofální obrázek v čistý, čitelný text.
@@ -262,8 +258,3 @@ A: Ano — stačí nastavit `ocrEngine.Settings.Language = OcrLanguage.Spani
 
 **Q: Jak zacházet s více‑stránkovými PDF?**  
 A: Každou stránku převedete na obrázek (Aspose.PDF to umí) a předáte je po jedné stejnému `OcrEngine` instance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

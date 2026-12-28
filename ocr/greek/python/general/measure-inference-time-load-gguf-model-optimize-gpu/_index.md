@@ -24,10 +24,6 @@ title: Μέτρηση Χρόνου Συμπερασμού – Φόρτωση Μ�
 url: /el/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μέτρηση Χρόνου Εκτέλεσης – Φόρτωση Μοντέλου GGUF & Βελτιστοποίηση GPU
 
 Κάποτε χρειάστηκε να **μετρήσετε τον χρόνο εκτέλεσης** για ένα μεγάλο μοντέλο γλώσσας αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν πρώτα κατεβάζουν ένα αρχείο GGUF από το Hugging Face και προσπαθούν να το τρέξουν σε ένα μεικτό περιβάλλον CPU/GPU.
@@ -220,8 +216,3 @@ python measure_inference.py
 - Συνδυάστε το μοντέλο με μια πραγματική ροή OCR αντί του ψεύτικου κειμένου που χρησιμοποιήσαμε εδώ.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι οι αριθμοί latency σας να παραμένουν πάντα χαμηλοί!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

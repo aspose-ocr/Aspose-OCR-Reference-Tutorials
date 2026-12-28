@@ -24,10 +24,6 @@ title: Jak stáhnout OCR zdroje a rozpoznat text z obrázku v C#
 url: /cs/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stáhnout OCR zdroje a rozpoznat text z obrázku v C#
 
 Už jste se někdy zamýšleli, **jak stáhnout OCR** moduly, abyste mohli spouštět OCR bez připojení k internetu? Nejste jediní — mnoho vývojářů narazí na tento problém, když potřebují zpracovávat obrázky na notebooku v odlehlém místě. Dobrou zprávou je, že Aspose OCR vám umožní snadno stáhnout potřebné jazykové balíčky, nasměrovat engine do lokální složky a pak **rozpoznat text z obrázku**.  
@@ -193,8 +189,3 @@ Probrali jsme **jak stáhnout OCR** jazykové balíčky, nakonfigurovat Aspose�
 Dalším krokem může být **extrakce hindštiny z obrázku do PDF** nebo integrace OCR výstupu s překladovým API. Ať už se vydáte kamkoli, offline zdroje, které jste právě stáhli, udrží vaši aplikaci rychlou a spolehlivou, i když není k dispozici internet.
 
 Máte otázky nebo narazili na problém? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

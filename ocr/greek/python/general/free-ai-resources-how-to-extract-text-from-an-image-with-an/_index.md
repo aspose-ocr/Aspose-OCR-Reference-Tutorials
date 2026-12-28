@@ -57,10 +57,6 @@ title: 'Δωρεάν Πόροι AI: Πώς να Εξάγετε Κείμενο α
 url: /el/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δωρεάν Πόροι AI: Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Μηχανή OCR σε Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε κείμενο από εικόνες** χωρίς να πληρώνετε για ακριβές SaaS; Δεν είστε μόνοι. Σε πολλά έργα—αποδείξεις, ταυτότητες, χειρόγραφες σημειώσεις—χρειάζεστε έναν αξιόπιστο τρόπο ανάγνωσης κειμένου από εικόνες, και θέλετε η διαδικασία να παραμένει ελαφριά.  
@@ -304,8 +300,3 @@ Hello World On 2026
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Εξαγωγή κειμένου από εικόνα σε C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

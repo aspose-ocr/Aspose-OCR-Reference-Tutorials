@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn chi
 url: /vi/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh – Hướng dẫn C# Đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng lại bối rối về “làm sao thực hiện?” chưa? Bạn không phải là người duy nhất. Dù là hoá đơn siêu thị, hợp đồng đã quét, hay ảnh chụp màn hình một biển hiệu tiếng Nga, việc biến dữ liệu hình ảnh thành văn bản có thể chỉnh sửa giống như phép màu.  
@@ -210,8 +206,3 @@ Mỗi mục này dựa trên các khái niệm cốt lõi chúng ta đã đề c
 Chúng ta đã đi qua toàn bộ quy trình để trích xuất văn bản từ hình ảnh bằng C#: tạo engine OCR, tải gói ngôn ngữ tiếng Nga, chọn ngôn ngữ, nhận dạng văn bản từ ảnh hoá đơn, và cuối cùng in ra kết quả. Ví dụ ngắn gọn này cho thấy cách **chuyển đổi hình ảnh thành văn bản**, **đọc ảnh hoá đơn**, **nhận dạng văn bản tiếng Nga**, và **nhận dạng văn bản từ tệp** mà không cần dịch vụ bên ngoài hay cấu hình phức tạp.
 
 Hãy thử ngay—thay ảnh của bạn, chơi với các ngôn ngữ khác, và xem OCR có thể nhanh chóng trở thành một phần mạnh mẽ của bộ công cụ .NET của bạn. Nếu gặp khó khăn, hãy quay lại phần khắc phục sự cố hoặc để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: TIFF'ten Aranabilir PDF Oluşturma – Tam C# Rehberi
 url: /tr/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'ten Aranabilir PDF Oluşturma – Tam C# Kılavuzu
 
 Hiç taranmış bir TIFF'ten **aranabilir PDF** oluşturmanız gerekti, ancak nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, arşivleme veya uyumluluk için aranabilir PDF'lere ihtiyaç duyduklarında bu engelle karşılaşır ve iyi haber şu ki, çözüm Aspose OCR ile şaşırtıcı derecede basittir.
@@ -240,8 +236,3 @@ Farklı dil modelleri, DPI ayarları ve PDF/A seviyeleriyle denemeler yapmaktan 
 ---
 
 *Kodlamanız keyifli olsun, PDF'leriniz her zaman aranabilir olsun!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

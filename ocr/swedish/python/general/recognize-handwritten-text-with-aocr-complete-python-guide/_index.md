@@ -63,10 +63,6 @@ title: Igenkänn handskriven text med Aocr – komplett Python‑guide
 url: /sv/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känna igen handskriven text med Aocr – Komplett Python‑guide
 
 Har du någonsin undrat hur man **känner igen handskriven text** på ett foto utan att rycka ur håret? Du är inte ensam. Oavsett om du digitaliserar mötesanteckningar, bearbetar formulär eller bara leker med AI för skojs skull, kan det kännas som magi att få ren, sökbar text från ett klotter.  
@@ -271,8 +267,3 @@ Har du fler frågor eller vill dela dina resultat? Lämna en kommentar nedan, oc
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 OCR 사용 방법 – 영수증에서 텍스트를 빠르게 추
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 영수증에서 텍스트를 빠르게 추출하기
 
 식료품 영수증 사진에서 데이터를 바로 추출하기 위해 **how to use OCR**이(가) 궁금했나요? 당신만 그런 것이 아닙니다. 많은 소규모 비즈니스 앱에서 병목 현상은 흐릿한 PNG를 실제로 활용할 수 있는 구조화된 텍스트로 변환하는 것입니다.  
@@ -228,8 +224,3 @@ A: `Parallel.ForEach` 루프를 사용하고 단일 `OcrEngine` 인스턴스를 
 
 **Q: 각도가 있는 모바일 사진에서도 작동하나요?**  
 A: 엔진에는 기본적인 기울기 보정 기능이 포함되어 있지만, 심하게 기울어진 이미지의 경우 이미지 처리 라이브러리(예: OpenCV)를 사용해 영수증을 먼저 정렬하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Preload OCR Resources in Aspose.OCR – Complete Setup Guide
 url: /net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preload OCR Resources in Aspose.OCR – Complete Setup Guide
 
 Ever wondered how to **preload OCR resources** so your application can recognize text instantly, even offline? You're not alone. Many developers hit a snag when the first OCR call tries to fetch language packs on the fly, causing unnecessary latency. In this tutorial we’ll walk through the exact steps to **setup OCR engine** with Aspose.OCR and also show you how to **download OCR data** for additional languages when needed.
@@ -270,17 +266,10 @@ Ready to go further? Try feeding an image to `ocrEngine.RecognizeImage(...)` and
 
 If you hit any snags, drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

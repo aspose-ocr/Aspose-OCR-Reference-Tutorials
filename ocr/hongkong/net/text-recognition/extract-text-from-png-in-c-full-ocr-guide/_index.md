@@ -20,10 +20,6 @@ title: 在 C# 中從 PNG 提取文字 – 完整 OCR 教學
 url: /zh-hant/net/text-recognition/extract-text-from-png-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 中提取文字（C#）– 完整 OCR 指南
 
 曾經需要 **extract text from PNG** 檔案，但不知從何入手嗎？你並不孤單——大多數開發者在第一次面對需要轉換為可搜尋文字的掃描圖形或螢幕截圖時，都會卡在這裡。好消息是，只要幾行 C# 程式碼加上 Aspose OCR，就能瞬間把任何 PNG 轉換成可編輯的字串。
@@ -245,8 +241,3 @@ receipt-202.png: Thank you for your purchase!   Order #12345   Amount: $89.99...
 對於邊緣案例、效能調校或授權問題有任何疑問，歡迎留言或在 Aspose 社群發問——祝開發順利！
 
 ![從 PNG 中提取文字範例](extract-text-png.png "使用 Aspose OCR 從 PNG 提取文字")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

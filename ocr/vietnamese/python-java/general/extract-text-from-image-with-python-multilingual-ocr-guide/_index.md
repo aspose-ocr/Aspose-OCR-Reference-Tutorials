@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫ
 url: /vi/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫn OCR đa ngôn ngữ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào có thể xử lý các trang đa ngôn ngữ? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như xử lý hoá đơn, giám sát mạng xã hội, hoặc lưu trữ tài liệu đa ngôn ngữ—bạn sẽ gặp những hình ảnh chứa cả ký tự Latin và Cyrillic.  
@@ -225,8 +221,3 @@ Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn luôn c
 ---  
 
 ![Ảnh chụp màn hình văn bản đa ngôn ngữ đã trích xuất – ví dụ trích xuất văn bản từ hình ảnh](image-placeholder.png "ví dụ trích xuất văn bản từ hình ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR 엔진을 사용하여 TIFF에서 텍스트 추출 – 완전�
 url: /ko/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF에서 텍스트 추출 – C# 전체 OCR 엔진 예제
 
 멀티‑페이지 파일을 처리할 수 있는 라이브러리를 찾느라 고민했던 적이 있나요? 특히 **TIFF에서 텍스트를 추출**해야 하는데 복잡한 우회 방법이 필요했을 때 말이죠. 여러분만 그런 것이 아닙니다. 많은 레거시 시스템에서는 문서가 멀티‑페이지 TIFF 스캔 형태로 들어오며, 원시 텍스트를 추출하는 기능은 검색, 규정 준수, 데이터 입력 자동화 등에 필수적입니다.
@@ -255,8 +251,3 @@ namespace TiffOcrDemo
 ## 결론
 
 우리는 Aspose OCR을 사용해 **TIFF에서 텍스트를 추출**하고, 깔끔한 JSON 및 선택적인 XML을 출력하는 **전체 OCR 엔진 예제**를 단계별로 살펴보았습니다. 코드는 독립형이며, 각 단계 뒤에 “왜”라는 설명을 포함해 이해를 돕습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

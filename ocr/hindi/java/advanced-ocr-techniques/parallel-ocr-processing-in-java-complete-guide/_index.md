@@ -45,10 +45,6 @@ title: जावा में समानांतर OCR प्रोसेस
 url: /hi/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में समानांतर OCR प्रोसेसिंग – पूर्ण गाइड
 
 क्या आपको **समानांतर OCR प्रोसेसिंग** की ज़रूरत रही है लेकिन बड़े मल्टी‑पेज TIFF फ़ाइलों के लिए इसे स्केल करने का तरीका नहीं पता था? आप अकेले नहीं हैं—डेवलपर्स लगातार सैकड़ों पेज वाले दस्तावेज़ों के साथ धीमी सिंगल‑थ्रेडेड स्कैनिंग से जूझते रहते हैं।  
@@ -222,8 +218,3 @@ Page 2: Another line appears here.
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

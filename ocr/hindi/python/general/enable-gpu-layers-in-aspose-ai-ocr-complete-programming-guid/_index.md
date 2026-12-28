@@ -32,10 +32,6 @@ title: Aspose AI OCR में GPU लेयर्स सक्षम करे�
 url: /hi/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI OCR में GPU लेयर्स सक्षम करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **GPU लेयर्स** को Aspose AI‑सहायता प्राप्त OCR चलाते समय कैसे सक्षम किया जाए? संक्षेप में, आप पहले कुछ ट्रांसफ़ॉर्मर लेयर्स को ग्राफ़िक्स कार्ड पर ऑफ़लोड कर सकते हैं, जिससे अक्सर इन्फ़रेंस समय आधा हो जाता है। यह गाइड आपको पूरी प्रक्रिया से गुज़राता है—**download model HuggingFace** से मॉडल को खींचने से लेकर **configure LLM model** तक, और अंत में एक छोटे स्पेल‑चेक पोस्ट‑प्रोसेसर के साथ **improve OCR accuracy** तक।
@@ -243,8 +239,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

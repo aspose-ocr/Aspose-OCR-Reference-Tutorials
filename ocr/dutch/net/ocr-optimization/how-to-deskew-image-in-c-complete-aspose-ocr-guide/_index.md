@@ -55,10 +55,6 @@ title: Hoe een afbeelding rechtzetten in C# – Complete Aspose.OCR-gids
 url: /nl/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding te deskewen in C# – Complete Aspose.OCR-gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding kunt deskewen** voordat je ze aan een OCR‑engine voert? Je bent niet de enige. Gescande documenten komen vaak scheef binnen, en die kleine rotatie kan de herkenningsresultaten ernstig belemmeren. Het goede nieuws? Met Aspose.OCR kun je afbeeldingen rechtzetten (deskewen) en opschonen in slechts een paar regels C#.
@@ -283,8 +279,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe AspOCR te gebruiken: Afbeelding OCR-filters voorbewerken voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe een afbeelding OCR‑en – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Hoe drempelwaarde in OCR Image Recognition in te stellen](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

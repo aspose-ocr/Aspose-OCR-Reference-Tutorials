@@ -24,10 +24,6 @@ title: Python के साथ छवि से टेक्स्ट निक�
 url: /hi/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ इमेज से टेक्स्ट निकालें – मल्टिलिंगुअल OCR गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी मिश्रित‑भाषा वाले पेजों को संभाल सकती है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे इनवॉइस प्रोसेसिंग, सोशल‑मीडिया मॉनिटरिंग, या बहुभाषी दस्तावेज़ आर्काइविंग—में आपको ऐसी तस्वीरें मिलेंगी जिनमें लैटिन और सिरीलिक दोनों अक्षर होते हैं।  
@@ -216,8 +212,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ---  
 
 ![निकाले गए बहुभाषी टेक्स्ट का स्क्रीनशॉट – इमेज से टेक्स्ट निकालने का उदाहरण](image-placeholder.png "इमेज से टेक्स्ट निकालने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

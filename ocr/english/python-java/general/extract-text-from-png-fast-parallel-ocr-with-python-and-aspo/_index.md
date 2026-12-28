@@ -25,10 +25,6 @@ title: Extract Text from PNG – Fast Parallel OCR with Python and Aspose
 url: /python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from PNG – Fast Parallel OCR with Python
 
 Ever needed to **extract text from PNG** files but found single‑threaded OCR painfully slow? You're not alone. Whether you're digitizing a stack of scanned receipts or turning lecture slides into searchable PDFs, the bottleneck is usually the OCR step itself.  
@@ -243,8 +239,3 @@ If you’re ready to push this further, try:
 Remember, the key to high‑performance OCR isn’t just a faster engine—it’s also about feeding that engine work in a way that maximizes concurrency. With the pattern shown here, you can handle dozens or even hundreds of PNG scans with minimal code changes.
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

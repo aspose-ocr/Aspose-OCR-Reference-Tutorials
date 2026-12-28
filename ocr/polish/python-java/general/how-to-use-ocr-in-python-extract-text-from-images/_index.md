@@ -49,10 +49,6 @@ title: Jak używać OCR w Pythonie – wyodrębnianie tekstu z obrazów
 url: /pl/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Pythonie – Wyodrębnianie tekstu z obrazów
 
 Zastanawiałeś się kiedyś **jak używać OCR** w projekcie Pythona? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz skaner paragonów, archiwizator dokumentów, czy po prostu jesteś ciekawy, jak zamienić zrzut ekranu w edytowalny tekst, możliwość **wyodrębniania tekstu z obrazu** jest przełomowa.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

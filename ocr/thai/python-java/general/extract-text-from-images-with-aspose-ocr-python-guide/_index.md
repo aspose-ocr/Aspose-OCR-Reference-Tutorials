@@ -22,10 +22,6 @@ title: ดึงข้อความจากรูปภาพด้วย Asp
 url: /th/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือ Python
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องเผชิญกับความยุ่งยากในการแปลง PDF ที่สแกน, ภาพหน้าจอที่มีสัญญาณรบกวน, หรือใบเสร็จที่ถ่ายเป็นรูปให้เป็นสตริงที่ค้นหาและแก้ไขได้  
@@ -258,8 +254,3 @@ python batch_ocr.py
 พร้อมก้าวต่อไปหรือยัง? ลองผสาน pipeline OCR นี้กับเครื่องมือรวม PDF เพื่อสร้าง PDF ที่ค้นหาได้, หรือเชื่อมต่อกับ trigger ของคลาวด์สตอเรจเพื่อให้ทุกการอัปโหลดสแกนถูกประมวลผลทันที ความเป็นไปได้ไม่มีที่สิ้นสุด, และคุณมีพื้นฐานที่มั่นคงเพื่อสร้างต่อ
 
 มีคำถามหรือไอเดียปรับปรุง? แสดงความคิดเห็นด้านล่าง, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

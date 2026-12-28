@@ -10,10 +10,6 @@ url: /fr/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à partir d'une image avec Aspose.OCR .NET
 
 ## Introduction
@@ -104,10 +100,3 @@ R : Non, une seule licence Aspose.OCR couvre toutes les plateformes .NET prise
 **Dernière mise à jour :** 2025-12-17  
 **Testé avec :** Aspose.OCR 24.11 for .NET  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

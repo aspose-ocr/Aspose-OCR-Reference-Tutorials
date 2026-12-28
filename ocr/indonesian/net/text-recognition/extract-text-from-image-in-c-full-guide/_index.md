@@ -19,10 +19,6 @@ title: Ekstrak Teks dari Gambar di C# – Panduan Lengkap
 url: /id/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Panduan Lengkap
 
 Butuh **ekstrak teks dari gambar** dengan cepat dan andal? Dengan Aspose OCR Anda dapat melakukannya dalam beberapa baris C#.  
@@ -289,8 +285,3 @@ public class ConsoleLogger : ILogger
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

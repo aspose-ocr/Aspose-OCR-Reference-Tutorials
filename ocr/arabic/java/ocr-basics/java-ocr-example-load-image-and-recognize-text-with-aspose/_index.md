@@ -42,10 +42,6 @@ title: مثال OCR في جافا – تحميل الصورة والتعرف ع�
 url: /ar/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال OCR بلغة Java – تحميل الصورة والتعرف على النص باستخدام Aspose
 
 هل تساءلت يومًا كيف يمكنك **java ocr example** طريقة سريعة لاستخراج النص من صورة؟ لست وحدك—المطورون يحتاجون باستمرار إلى تحويل الإيصالات الممسوحة ضوئيًا، بطاقات الهوية، أو حتى لقطات الشاشة إلى سلاسل قابلة للتحرير. الخبر السار؟ مع Aspose.OCR for Java يمكنك تحميل صورة، تشغيل OCR، والحصول على نص نظيف في بضع أسطر فقط.
@@ -231,8 +227,3 @@ public class JavaOcrExample {
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل بلغة Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

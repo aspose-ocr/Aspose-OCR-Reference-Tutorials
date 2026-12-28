@@ -20,10 +20,6 @@ title: 執行圖像 OCR – 將手寫圖像轉換為文字
 url: /zh-hant/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 全端手寫文字擷取
 
 Ever needed to **perform OCR on image** files but weren’t sure whether the engine could read messy handwriting? You’re not alone. In many real‑world apps—think expense‑receipt scanners or note‑taking utilities—you’ll run into photos of scribbles that need to be turned into plain text.  
@@ -219,8 +215,3 @@ We’ve just walked through a concrete example of how to **perform OCR on image*
 From here you might **extract text from jpg** files in bulk, feed the output into a note‑taking app, or combine it with speech synthesis for accessibility. The sky’s the limit, and the code above gives you a solid foundation to experiment.
 
 Got a twist you’d like to share—maybe a different file format or a quirky preprocessing trick? Drop a comment, and let’s keep the conversation going. Happy coding, and enjoy turning those scribbles into digital gold!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

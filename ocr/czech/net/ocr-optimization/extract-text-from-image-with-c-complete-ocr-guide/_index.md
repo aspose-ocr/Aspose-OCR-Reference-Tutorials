@@ -24,10 +24,6 @@ title: Extrahujte text z obrázku pomocí C# – Kompletní průvodce OCR
 url: /cs/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale výsledky byly plné chyb? Nejste v tom sami; špinavá, nakloněná fotografie může i ten nejlepší OCR engine proměnit ve hru na hádání. Dobrá zpráva? S několika kroky předzpracování můžete dramaticky zlepšit přesnost a konečně získat čistý, prohledávatelný text.
@@ -228,8 +224,3 @@ Probrali jsme vše, co potřebujete k **extrahování textu z obrázku** pomocí
 Jste připraveni na další výzvu? Zkuste předat extrahovaný text do full‑textového vyhledávacího indexu nebo experimentujte s ručně psanými poznámkami úpravou síly denoise. Možnosti jsou neomezené, jakmile ovládnete základy OCR předzpracování.
 
 Pokud se vám tento tutoriál líbil, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegou nebo zanechte komentář níže. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

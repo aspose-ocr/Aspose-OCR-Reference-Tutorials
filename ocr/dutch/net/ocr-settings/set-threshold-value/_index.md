@@ -69,12 +69,6 @@ url: /nl/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel drempelwaarde in OCR-beeldherkenning
 
 Welkom in de spannende wereld van Aspose.OCR voor .NET! In deze tutorial leer je **hoe je de drempel instelt** in OCR-beeldherkenning, en duik je diep in de mogelijkheden van Aspose.OCR – een krachtig hulpmiddel dat optische tekenherkenning een fluitje van een cent maakt in .NET-toepassingen. Of je nu een ervaren ontwikkelaar bent of net begint, we leiden je stap voor stap zodat je de OCR-nauwkeurigheid kunt verbeteren en OCR-resultaten van afbeeldingen met vertrouwen kunt herkennen.
@@ -234,10 +228,3 @@ Gefeliciteerd met het voltooien van deze uitgebreide tutorial over Aspose.OCR vo
 - [OCR-beeldherkenningsinstellingen - Specificeer genegeerde tekens](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding van URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

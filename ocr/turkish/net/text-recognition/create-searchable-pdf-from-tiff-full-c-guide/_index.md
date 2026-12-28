@@ -23,10 +23,6 @@ title: TIFF'ten Aranabilir PDF Oluşturma – Tam C# Rehberi
 url: /tr/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'ten Aranabilir PDF Oluşturma – Tam C# Rehberi
 
 Tarayıcıdan alınmış bir TIFF'ten **create searchable PDF** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, arama motorları tarafından indekslenebilen bir PDF/A‑2b belgesine ihtiyaç duyduklarında bu engelle karşılaşıyor. Bu öğreticide ihtiyacınız olan tam kodu adım adım inceleyecek, her satırın neden önemli olduğunu açıklayacak ve **convert tiff to pdf** işlemini metni kaybetmeden nasıl yapacağınızı göstereceğiz.
@@ -227,8 +223,3 @@ Aspose.OCR kullanarak çok sayfalı bir TIFF'ten **created searchable PDF** olu�
 Sonraki adımlar? Bir fatura topluluğunu işleyin, farklı dil ayarlarıyla deney yapın veya bu iş akışını bir belge yönetim sistemiyle birleştirin. **create searchable pdf**'i ölçekli olarak nasıl yapacağınızı bildiğinizde, sınır yoktur.
 
 Herhangi bir sorunla karşılaşırsanız veya geliştirme fikirleriniz varsa, yorum bırakmaktan çekinmeyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

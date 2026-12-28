@@ -46,10 +46,6 @@ title: 如何在 Java 中使用 parallel OCR 从 PNG 提取文本
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用并行 OCR 从 PNG 提取文本
 
 如果您需要快速且可靠地 **extract text from PNG** 文件，您来对地方了。无论是数字化发票、将截图转为可搜索记录，还是构建大规模档案，图像转文本都是关键步骤。在本教程中，您将获得一个完整、可直接运行的 Java 示例，使用 Aspose OCR 的内置并行引擎在大规模上 **extract text from PNG** 文件。
@@ -294,11 +290,3 @@ A: 安全。`ParallelOptions` 配置确保在多次 OCR 调用间的线程安全
 - [Aspose Ocr Java 示例 快速将图像转换为文本](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [在 Java 中批量 OCR 处理指南：将图像转换为文本](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose Ocr Java 示例 使用 GPU 从图像提取文本](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

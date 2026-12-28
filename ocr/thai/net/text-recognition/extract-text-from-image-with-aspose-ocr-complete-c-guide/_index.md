@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR �
 url: /th/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **ดึงข้อความจากภาพ** แต่ติดขัดกับคำถาม “จะนำพิกเซลเข้าสู่โค้ดได้อย่างไร?” หรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลายกรณี—เช่น เครื่องสแกนใบเสร็จ, การตรวจสอบบัตรประจำตัว, หรือแค่การแปลงโน้ตมือเป็นดิจิทัล—การได้ผลลัพธ์ OCR ที่เชื่อถือได้เป็นฟีเจอร์ที่สำคัญ
@@ -236,8 +232,3 @@ class Program
 พร้อมก้าวต่อไปหรือยัง? ลองสลับแพ็ค Tamil เป็นภาษาอื่น หรือทดลองประมวลผลหลายไฟล์พร้อมกันแบบขนาน คุณอาจอยากสำรวจ **image preprocessing utilities** ของ Aspose เพื่อเพิ่มความแม่นยำให้กับสแกนที่ยากต่อการอ่าน
 
 หากเจอปัญหาใด ๆ แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

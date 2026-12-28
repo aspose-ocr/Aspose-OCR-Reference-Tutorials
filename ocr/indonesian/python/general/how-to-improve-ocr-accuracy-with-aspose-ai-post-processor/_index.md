@@ -46,10 +46,6 @@ title: Cara meningkatkan akurasi OCR dengan post‑processor AI Aspose
 url: /id/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara meningkatkan akurasi OCR dengan post‑processor Aspose AI
 
 Jika Anda perlu **meningkatkan akurasi OCR**, panduan ini menunjukkan cara menggunakan post‑processor Aspose AI untuk mengubah hasil OCR mentah menjadi teks biasa yang bersih dan **output OCR terstruktur**. Anda akan melihat contoh Python lengkap yang dapat dijalankan, mempelajari mengapa setiap langkah penting, dan mendapatkan tips untuk menangani kasus tepi.
@@ -301,8 +297,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun pada teknik yang dit
 - [Meningkatkan Akurasi OCR dengan Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [cara meningkatkan ocr dengan Aspose OCR & AI – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Meningkatkan Akurasi OCR dengan Aspose OCR – Panduan Python Lengkap](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

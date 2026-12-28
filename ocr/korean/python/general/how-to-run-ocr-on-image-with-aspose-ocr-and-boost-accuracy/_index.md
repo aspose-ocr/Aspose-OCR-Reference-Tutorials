@@ -33,10 +33,6 @@ title: Aspose OCR로 이미지에서 OCR을 실행하고 정확도를 높이는 
 url: /ko/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용하여 이미지에서 OCR 실행 및 정확도 향상하기
 
 Python에서 **이미지에 OCR을 실행**해야 한다면, 이 가이드는 완전하고 프로덕션 수준의 워크플로우를 보여줍니다. OCR 모델을 구성하고, 청구서 이미지에서 텍스트를 추출하며, Aspose의 AI 후처리기로 OCR 정확도를 향상시키는 방법을 확인할 수 있습니다.
@@ -241,8 +237,3 @@ python process_invoice.py
 - [청구서에서 OCR 실행 방법 – Python으로 이미지에서 텍스트 추출하기](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지를 텍스트로 변환: Aspose OCR(Python)으로 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment effectuer la reconnaissance optique de caractères (OCR) sur un d
 url: /fr/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer une OCR sur un document TIFF – Guide complet
 
 Vous vous êtes déjà demandé **comment effectuer une OCR** sur un fichier TIFF numérisé sans passer des heures à chercher la bonne bibliothèque ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent extraire du texte d'images TIFF, surtout lorsque les performances et les paramètres de langue sont importants.
@@ -221,8 +217,3 @@ Voilà—un guide concis et entièrement fonctionnel sur **comment effectuer une
 N'hésitez pas à expérimenter : ajustez le nombre de threads, changez de langue, ou alimentez la sortie OCR dans un pipeline de traitement du langage naturel. Le ciel est la limite une fois que vous avez maîtrisé les bases.
 
 Vous avez d'autres questions ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

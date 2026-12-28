@@ -76,10 +76,6 @@ title: Come rilevare le lingue nelle immagini con Java – Guida completa all'OC
 url: /it/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Rilevare le Lingue nelle Immagini con Java – Guida Completa a Aspose OCR
 
 Ti sei mai chiesto **come rilevare le lingue** all'interno di un'immagine senza specificarle manualmente? Non sei solo. In molte applicazioni reali—pensate a scanner di ricevute, lettori di segnaletica multilingue o analisi di immagini sui social media—la capacità di individuare automaticamente la/e lingua/e e estrarre il testo è un vero punto di svolta.  
@@ -307,14 +303,8 @@ Buon coding, e che le tue applicazioni leggano sempre il mondo correttamente!
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

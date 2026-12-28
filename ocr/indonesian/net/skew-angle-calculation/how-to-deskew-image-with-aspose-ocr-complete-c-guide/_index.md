@@ -25,10 +25,6 @@ title: Cara Mengoreksi Kemiringan Gambar dengan Aspose OCR – Panduan Lengkap C
 url: /id/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar dengan Aspose OCR – Panduan Lengkap C# 
 
 Mengoreksi kemiringan gambar adalah tantangan umum ketika Anda mencoba mengekstrak teks dari foto yang miring. Jika Anda pernah kesulitan **preprocess image for OCR**, Anda akan menghargai file yang bersih dan lurus yang juga **reduces noise** sebelum Anda **recognize text from image**.  
@@ -219,8 +215,3 @@ Berikut ilustrasi placeholder yang menunjukkan gambar miring asli di sebelah kir
 Kami telah membahas **how to deskew image** menggunakan Aspose OCR, menjelaskan **preprocess image for OCR** dengan reduksi noise, dan mendemonstrasikan cara bersih untuk **recognize text from image** dalam C#. Dengan menggabungkan `AdaptiveDeskewFilter`, `NoiseReductionFilter`, dan `ColorChannelFilter` opsional, Anda mendapatkan pipeline yang kuat yang bekerja pada kebanyakan foto dunia nyata.
 
 Apa selanjutnya? Coba ganti filter saluran merah dengan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

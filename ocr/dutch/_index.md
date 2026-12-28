@@ -49,10 +49,6 @@ tags:
 title: Aspose OCR-tutorial – tekst nauwkeurig uit afbeeldingen extraheren
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR-tutorial – tekst nauwkeurig uit afbeeldingen extraheren
 
 ## Snelle antwoorden
@@ -115,25 +111,23 @@ Aspose.OCR ondersteunt **30+ talen**, inclusief complexe scripts zoals Arabisch 
 - Een Aspose.OCR‑proefversie of gelicentieerd pakket gedownload van de Aspose‑website.  
 
 ## Aspose.OCR voor .NET‑tutorials
-{{% alert color="primary" %}}
-Ontgrendel het volledige potentieel van OCR‑beeldherkenning met Aspose.OCR voor .NET. Van nauwkeurige scheefhoekberekening tot teksterkenning en optimalisatie, onze uitgebreide tutorials bieden stap‑voor‑stap begeleiding. Verhoog de nauwkeurigheid en efficiëntie van je projecten moeiteloos, en zorg voor een naadloze integratie van geavanceerde OCR‑mogelijkheden. Duik in de wereld van Aspose.OCR voor .NET en revolutio­neer je tekst‑extractiereis.
-{{% /alert %}}
+> [!NOTE]
+> Ontgrendel het volledige potentieel van OCR‑beeldherkenning met Aspose.OCR voor .NET. Van nauwkeurige scheefhoekberekening tot teksterkenning en optimalisatie, onze uitgebreide tutorials bieden stap‑voor‑stap begeleiding. Verhoog de nauwkeurigheid en efficiëntie van je projecten moeiteloos, en zorg voor een naadloze integratie van geavanceerde OCR‑mogelijkheden. Duik in de wereld van Aspose.OCR voor .NET en revolutio­neer je tekst‑extractiereis.
 
-- [Skew Angle Calculation]({{< relref "net/skew-angle-calculation" >}})
-- [Image and Drawing Recognition]({{< relref "net/image-and-drawing-recognition" >}})
-- [Text Recognition]({{< relref "net/text-recognition" >}})
-- [OCR Configuration]({{< relref "net/ocr-configuration" >}})
-- [OCR Optimization]({{< relref "net/ocr-optimization" >}})
-- [OCR Settings]({{< relref "net/ocr-settings" >}})
+- [Skew Angle Calculation](net/skew-angle-calculation/)
+- [Image and Drawing Recognition](net/image-and-drawing-recognition/)
+- [Text Recognition](net/text-recognition/)
+- [OCR Configuration](net/ocr-configuration/)
+- [OCR Optimization](net/ocr-optimization/)
+- [OCR Settings](net/ocr-settings/)
 
 ## Aspose.OCR voor Java‑tutorials
-{{% alert color="primary" %}}
-Ontketen de kracht van tekst‑extractie in Java‑applicaties met Aspose.OCR! Onze Java‑tutorialpagina is je toegangspoort tot het moeiteloos beheersen van OCR‑mogelijkheden. Duik in uitgebreide gidsen over teksterkenning, configuratie en optimalisatie. Verhoog je Java‑projecten door de precisie en efficiëntie van Aspose.OCR te benutten, waardoor naadloze integratie en nauwkeurige resultaten worden gegarandeerd. Verken de tutorials vandaag nog en geef je Java‑applicaties de modernste OCR‑technologie.
-{{% /alert %}}
+> [!NOTE]
+> Ontketen de kracht van tekst‑extractie in Java‑applicaties met Aspose.OCR! Onze Java‑tutorialpagina is je toegangspoort tot het moeiteloos beheersen van OCR‑mogelijkheden. Duik in uitgebreide gidsen over teksterkenning, configuratie en optimalisatie. Verhoog je Java‑projecten door de precisie en efficiëntie van Aspose.OCR te benutten, waardoor naadloze integratie en nauwkeurige resultaten worden gegarandeerd. Verken de tutorials vandaag nog en geef je Java‑applicaties de modernste OCR‑technologie.
 
-- [OCR Basics]({{< relref "java/ocr-basics" >}})
-- [OCR Operations]({{< relref "java/ocr-operations" >}})
-- [Advanced OCR Techniques]({{< relref "java/advanced-ocr-techniques" >}})
+- [OCR Basics](java/ocr-basics/)
+- [OCR Operations](java/ocr-operations/)
+- [Advanced OCR Techniques](java/advanced-ocr-techniques/)
 
 ## Veelvoorkomende problemen en oplossingen
 | Probleem | Typische oorzaak | Snelle oplossing |
@@ -169,10 +163,3 @@ A: Converteer elke PDF‑pagina naar een afbeelding (bijv. met Aspose.PDF) en vo
 **Laatst bijgewerkt:** 2026-12-23  
 **Getest met:** Aspose.OCR nieuwste release (vanaf 2026)  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak provádět dávkové OCR v C# – převést vícestránkový TIFF na 
 url: /cs/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést hromadné OCR v C# – Převod vícestránkového TIFF na text
 
 Už jste se někdy zamysleli nad **tím, jak provést hromadné OCR** zásobník naskenovaných stránek, aniž byste museli psát smyčku pro každý obrázek? Nejste v tom sami. V mnoha projektech—například při zpracování faktur nebo digitalizaci archivů—se denně objevuje potřeba **převést TIFF na text**, a provádět to stránku po stránce se rychle stane noční můrou.
@@ -254,8 +250,3 @@ Probrali jsme **jak provést hromadné OCR** vícestránkového TIFF pomocí Asp
 Jste připraveni na další krok? Zkuste zkombinovat tento přístup s knihovnou pro generování PDF a vytvořit prohledávatelná PDF, nebo napojte výstup do databáze pro prohledávatelné archivy. Můžete také experimentovat s jinými formáty obrázků (PNG, JPEG) výměnou `Image.FromMultiPageFile` za `Image.FromFile`.
 
 Máte další otázky ohledně OCR, licencování nebo ladění výkonu? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

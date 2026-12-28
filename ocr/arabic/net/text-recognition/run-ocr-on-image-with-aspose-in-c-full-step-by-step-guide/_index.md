@@ -24,10 +24,6 @@ title: تشغيل OCR على الصورة باستخدام Aspose في C# – د
 url: /ar/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل OCR على صورة باستخدام Aspose في C# – دليل كامل
 
 هل احتجت يومًا إلى **تشغيل OCR على صورة** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نتائج فورية؟ لست وحدك — المطورون يتعاملون باستمرار مع معالجة الصور مسبقًا، حزم اللغات، وأحيانًا موارد مفقودة.  
@@ -205,8 +201,3 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 ج: بالتأكيد — فقط تأكد من تثبيت حزمة `libgdiplus` لأن `System.Drawing.Common` يعتمد عليها على المنصات غير Windows.  
 
 **هل أنت مستعد لتطبيق مهارات OCR الجديدة؟** احصل على مجموعة من العلامات متعددة اللغات، عدّل خاصية `Language`، وشاهد Aspose يحول الصور إلى نص قابل للبحث في ثوانٍ. برمجة سعيدة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

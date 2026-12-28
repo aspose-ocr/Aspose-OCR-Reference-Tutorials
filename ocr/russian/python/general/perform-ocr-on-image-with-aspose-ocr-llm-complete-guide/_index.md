@@ -33,10 +33,6 @@ title: Выполните OCR на изображении с помощью Aspo
 url: /ru/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении с Aspose OCR & LLM – Полное руководство
 
 Когда‑нибудь хотели **perform OCR on image** файлы, но застряли на вопросе «с чего начать?»? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые берутся за автоматизацию документов. Хорошая новость в том, что с Aspose OCR и лёгкой LLM от Hugging Face вы можете превратить сырое сканирование счета в чистый, поисковый текст всего за несколько строк Python.
@@ -247,8 +243,3 @@ engine.dispose()
 - [Извлечь текст из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечь текст из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Преобразовать изображение в текст – выполнить OCR на изображении из URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

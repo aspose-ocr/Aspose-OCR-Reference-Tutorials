@@ -48,10 +48,6 @@ title: Vytvořte prohledávatelný PDF v C# – Kompletní průvodce s Aspose OC
 url: /cs/net/text-recognition/create-searchable-pdf-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v C# – Kompletní průvodce s Aspose OCR
 
 Už jste se někdy zamýšleli, jak **vytvořit prohledávatelné PDF** přímo z obrázku, aniž byste opustili svůj C# projekt? Nejste v tom sami. Ať už digitalizujete vícejazyčné dokumenty nebo budujete aplikaci pro skenování účtenek, převod obrázku na PDF, který lze prohledávat, je revoluční schopnost.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

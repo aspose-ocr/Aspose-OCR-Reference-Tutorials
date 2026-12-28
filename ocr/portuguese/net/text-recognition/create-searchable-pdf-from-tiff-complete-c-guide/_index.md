@@ -23,10 +23,6 @@ title: Criar PDF pesquisável a partir de TIFF – Guia completo de C#
 url: /pt/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie PDF pesquisável a partir de TIFF – Guia Completo em C#
 
 Já precisou **criar PDF pesquisável** a partir de um TIFF digitalizado, mas não sabia por onde começar? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo quando precisam de PDFs pesquisáveis para arquivamento ou conformidade, e a boa notícia é que a solução é surpreendentemente simples com o Aspose OCR.
@@ -240,8 +236,3 @@ Sinta‑se à vontade para experimentar diferentes modelos de idioma, configura�
 ---
 
 *Feliz codificação, e que seus PDFs estejam sempre pesquisáveis!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

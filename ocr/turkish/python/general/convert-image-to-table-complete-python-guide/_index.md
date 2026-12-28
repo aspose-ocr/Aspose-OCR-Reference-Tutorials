@@ -22,10 +22,6 @@ title: Görüntüyü tabloya dönüştür – Tam Python Rehberi
 url: /tr/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü tabloya dönüştür – Tam Python Rehberi
 
 Hiç **görüntüyü tabloya dönüştür**mek isterken bulanık bir ekran görüntüsüne bakıp takıldıysanız? Tek başınıza değilsiniz. Veri odaklı birçok projede, sayısal verileri bir veri çerçevesine (dataframe) en hızlı şekilde aktarmanın yolu, basılı bir tablonun fotoğrafını çekmek ve bir betiğin işi halletmesini sağlamaktır. İyi haber? Modern bir OCR motoru ve küçük bir AI post‑işlemcisiyle, neredeyse her görüntüden temiz, yapılandırılmış bir tablo çıkarabilirsiniz.
@@ -185,8 +181,3 @@ Herhangi bir elektronik tablo ekran görüntüsü alın, betiği ona yönlendiri
 Bir sonraki meydan okumaya hazır mısınız? Boru hattını canlı video kareleriyle besleyin ya da eksik sütun adlarını tahmin edebilen dil‑modeli‑tabanlı post‑işlemciler deneyin. Ufuklar geniş, ve artık üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 İyi kodlamalar! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

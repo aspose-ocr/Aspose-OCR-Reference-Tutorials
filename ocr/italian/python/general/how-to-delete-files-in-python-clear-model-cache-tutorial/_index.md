@@ -24,14 +24,6 @@ title: come eliminare file in Python – tutorial per svuotare la cache del mode
 url: /it/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come eliminare file in Python – tutorial per svuotare la cache del modello
 
 Ti sei mai chiesto **come eliminare file** di cui non hai più bisogno, soprattutto quando intasano una directory di cache del modello? Non sei solo; molti sviluppatori incontrano questo ostacolo quando sperimentano con grandi modelli linguistici e finiscono con una montagna di file *.gguf*.
@@ -207,8 +199,3 @@ Abbiamo percorso **come eliminare file** in Python con un focus sullo svuotament
 Quali sono i prossimi passi? Prova ad adattare lo script ad altre estensioni (ad esempio `.bin` o `.ckpt`) o integralo in una routine di pulizia più ampia che venga eseguita dopo ogni download di modello. Potresti anche esplorare `pathlib` per un approccio più orientato agli oggetti, o programmare lo script con `cron`/`Task Scheduler` per mantenere automaticamente il tuo workspace pulito.
 
 Hai domande sui casi limite, o vuoi vedere come funziona su Windows vs. Linux? Lascia un commento qui sotto, e buona pulizia!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

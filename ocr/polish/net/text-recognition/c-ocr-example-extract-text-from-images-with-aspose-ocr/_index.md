@@ -23,10 +23,6 @@ title: przykład OCR w C# – wyodrębnianie tekstu z obrazów przy użyciu Aspo
 url: /pl/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr example – Wyodrębnianie tekstu z obrazów przy użyciu Aspose OCR
 
 Zastanawiałeś się kiedyś, jak **extract text from image c#** projekty bez tracenia włosów? Może masz stos zeskanowanych paragonów, wielojęzyczne PDF‑y lub kilka zrzutów ekranu, które muszą być przeszukiwalne. Dobre wieści? Dzięki jednemu **c# ocr example** możesz przekształcić te obrazy w edytowalne ciągi znaków w kilka sekund.
@@ -250,8 +246,3 @@ Jeśli masz ochotę na więcej, spróbuj:
 - Eksperymentować z właściwościami `Config`, aby precyzyjnie dostroić dokładność przy skanach o niskiej rozdzielczości.
 
 Szczęśliwego kodowania i niech wyniki OCR będą zawsze dokładne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

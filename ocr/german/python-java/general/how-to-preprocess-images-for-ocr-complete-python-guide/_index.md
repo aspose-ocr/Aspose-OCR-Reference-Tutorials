@@ -52,10 +52,6 @@ title: Wie man Bilder für OCR vorverarbeitet – Vollständiger Python‑Leitfa
 url: /de/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder für OCR vorverarbeitet – Vollständiger Python‑Leitfaden
 
 Haben Sie sich jemals gefragt **wie man Bilder für OCR vorverarbeitet**, damit der Text kristallklar herauskommt? Sie sind nicht allein. Gescannte Dokumente – besonders verrauschte deutsche Seiten – können für jede OCR‑Engine ein Albtraum sein. Die gute Nachricht? Ein paar clevere Vorverarbeitungsschritte können einen unscharfen, gesprenkelten Scan in ein sauberes, maschinenlesbares Bild verwandeln.
@@ -227,8 +223,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wie man Schwellenwert im OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Wie man ein Bild OCR‑t – OCR auf Bild ausführen in OCR‑Bilderkennung](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

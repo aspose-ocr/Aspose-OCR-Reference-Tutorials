@@ -23,10 +23,6 @@ title: Ekstrak Teks dari PDF dengan OCR – Panduan Python Lengkap
 url: /id/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PDF dengan OCR – Panduan Python Lengkap
 
 Pernah perlu **mengekstrak teks dari PDF** tetapi file tersebut hanya berupa gambar yang dipindai? Anda bukan satu‑satunya yang mengalami hal itu. Dalam banyak proyek dunia nyata, PDF yang Anda terima hanya berupa gambar, sehingga panggilan “baca PDF” biasa tidak menghasilkan apa‑apa. Di sinilah OCR berperan, dan hari ini kami akan menunjukkan **cara mengekstrak teks PDF** menggunakan Aspose OCR untuk Python.
@@ -226,8 +222,3 @@ Setiap ekstensi ini dibangun di atas kode inti yang baru saja kita bahas, sehing
 Kami telah menelusuri solusi lengkap‑end‑to‑end yang memungkinkan Anda **mengekstrak teks dari PDF** menggunakan Aspose OCR di Python. Dengan memuat PDF untuk OCR, melakukan pengenalan terstruktur, dan mengiterasi melalui halaman, blok, baris, serta kata, Anda tidak hanya mendapatkan teks mentah tetapi juga kepercayaan per‑kata—penting untuk kontrol kualitas.  
 
 Silakan sesuaikan skrip, tambahkan pra‑pemrosesan, atau hubungkan ke alur kerja pemrosesan dokumen yang lebih besar. Jika menemukan kendala, tinggalkan komentar di bawah; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

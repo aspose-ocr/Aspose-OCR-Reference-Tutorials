@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 傾斜角計算
 
 ## 介紹
@@ -60,10 +56,3 @@ url: /zh-hant/net/skew-angle-calculation/
 完整指南教您如何使用 Aspose OCR 在 C# 中去除影像斜角，提升 OCR 準確度。
 ### [OCR 旋轉文件教程 – 自動校正傾斜與旋轉修正（C#）](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 深入了解如何使用 Aspose.OCR for .NET 自動校正旋轉文件的傾斜與旋轉，提升 C# 應用的文字辨識精度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

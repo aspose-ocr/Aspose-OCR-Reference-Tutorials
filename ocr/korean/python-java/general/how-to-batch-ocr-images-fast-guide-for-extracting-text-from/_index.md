@@ -19,10 +19,6 @@ title: 이미지를 일괄 OCR하는 방법 – JPEG 파일에서 텍스트 추�
 url: /ko/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 배치 OCR 방법 – JPEG 파일에서 텍스트 추출을 위한 빠른 가이드
 
 여러 파일마다 별도의 스크립트를 작성하지 않고 **이미지를 배치 OCR하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 청구서 스캔, 아카이브 디지털화, 콘텐츠 검열 등 많은 프로젝트에서 한 번에 수십 개에서 수백 개의 JPEG 파일에서 텍스트를 추출해야 합니다. 좋은 소식은 파이썬 몇 줄만으로 이를 수행할 수 있으며, 어떤 파이프라인에도 끼워 넣을 수 있는 재사용 가능한 엔진을 만들 수 있다는 점입니다.
@@ -207,8 +203,3 @@ for path, res in zip(jpeg_paths, results):
 다음 단계가 준비되셨나요? `ocr` 라이브러리를 Tesseract로 교체해 보거나, 이미지 전처리(임계값 적용, 리사이징)를 실험해 보세요. 추출된 텍스트를 자연어 처리 모델에 넣어 자동 분류까지 진행할 수 있습니다. 가능성은 무한하며, 이제 튼튼한 기반을 갖추었습니다.
 
 행복한 코딩 되시고, OCR 배치가 언제나 오류 없이 작동하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

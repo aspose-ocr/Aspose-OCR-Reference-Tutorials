@@ -47,10 +47,6 @@ title: Βελτιώστε την ακρίβεια OCR στη Java – Πλήρη
 url: /el/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την Ακρίβεια OCR σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **βελτιώσετε την ακρίβεια OCR** όταν εργάζεστε με σκαναρισμένα παλιά βιβλία ή θολές αποδείξεις; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η ακατέργαστη έξοδος από μια μηχανή OCR φαίνεται σαν κρυπτικό χάος, και αυτό συμβαίνει συνήθως επειδή η εικόνα δεν προεπεξεργάστηκε σωστά πριν **perform OCR image**.  
@@ -259,8 +255,3 @@ A: Μετατρέψτε κάθε σελίδα σε εικόνα (χρησιμο�
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

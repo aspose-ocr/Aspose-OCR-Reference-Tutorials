@@ -21,10 +21,6 @@ title: Pythonで手書きノートを処理する – 手書きOCRガイド
 url: /ja/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで手書きメモを処理する – 手書き OCR ガイド
 
 Pythonで**手書きメモを処理**する必要がある場合、このガイドが具体的な手順を示します。メモがスキャンした領収書、教室のホワイトボードの写真、あるいはやることリストのセルフィーであっても、**テキストを抽出する方法**を汗をかかずに学べます。
@@ -201,8 +197,3 @@ Python と Aspose OCR を使って **process handwritten notes** するための
 ここからは、さまざまな画像前処理手法を試したり、信頼度閾値を上げたり、数百枚のメモをバッチ処理したりしてみてください。可能性は無限大です。学んだコードがあなたの出発点です。
 
 *Happy coding, and may your handwritten notes finally become searchable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

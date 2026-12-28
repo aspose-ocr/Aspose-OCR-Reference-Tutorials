@@ -20,10 +20,6 @@ title: 如何校正影像傾斜以供 OCR – Java 前置處理指南
 url: /zh-hant/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正影像以供 OCR – Java 前置處理指南
 
 有沒有想過 **如何校正影像** 檔案在掃描器輸出時會呈現奇怪的角度？你並不是唯一遇到這個問題的人——許多開發者在嘗試從大量影像文件中擷取文字時，都會卡在這裡。好消息是，只要寫幾行 Java 程式並使用 Aspose OCR，就能將影像校正、去噪，並輕鬆取得乾淨的文字。
@@ -175,8 +171,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 ---
 
 *Happy coding! If you hit a snag, drop a comment below—I'll help you fine‑tune the deskew and denoise parameters.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

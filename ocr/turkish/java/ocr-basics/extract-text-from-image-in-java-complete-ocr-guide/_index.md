@@ -51,10 +51,6 @@ title: Java'da Görüntüden Metin Çıkarma – Tam OCR Rehberi
 url: /tr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Görüntüden Metin Çıkarma – Tam OCR Rehberi
 
 Görüntüden **metin çıkarmak** gerektiğinde ama hangi Java kütüphanesini seçeceğinizi bilemediğiniz oldu mu? Yalnız değilsiniz. Makbuzları dijitalleştiriyor, PDF'leri tarıyor ya da aranabilir bir arşiv oluşturuyorsanız, bir PNG'den metin çekmek birçok geliştirici için günlük bir sorun.
@@ -320,8 +316,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR Detect Areas Mode ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Aspose.OCR ile Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

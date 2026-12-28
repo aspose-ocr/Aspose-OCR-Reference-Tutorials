@@ -49,10 +49,6 @@ url: /ja/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for Java を使用した PDF のテキスト変換
 
 ## はじめに
@@ -204,10 +200,3 @@ A: はい、[here](https://releases.aspose.com/) からトライアルをダウ�
 - [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/java/ocr-basics/)
 - [Aspose OCR ライセンスの設定と Java での検証方法](/ocr/java/ocr-basics/set-license/)
 - [Aspose.OCR の検出領域モードで画像からテキストを抽出（Java）](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

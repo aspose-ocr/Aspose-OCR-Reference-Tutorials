@@ -22,10 +22,6 @@ title: สกัดตารางจากภาพด้วย Aspose OCR – 
 url: /th/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดตารางจากรูปภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **extract table from image** แต่ไม่แน่ใจว่ามีไลบรารีใดที่ทำได้โดยไม่ต้องทำการแยกข้อมูลด้วยมือจำนวนมากหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการการประมวลผลใบแจ้งหนี้หรือการสแกนใบเสร็จ จุดเจ็บปวดที่แท้จริงคือการแปลงบิตแมพที่มีเสียงรบกวนให้เป็นตารางที่มีโครงสร้างซึ่งระบบต่อไปของคุณสามารถใช้งานได้.  
@@ -271,8 +267,3 @@ First cell value: Item
 ### สรุป
 
 เราเพิ่งแสดงให้คุณเห็นวิธี **extract table from image** ด้วย Aspose OCR แปลงตารางนั้นเป็น JSON ที่สะอาด และแม้กระทั่งดีซีเรียลไลซ์เป็นอ็อบเจ็กต์ C# รูปแบบเดียวกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

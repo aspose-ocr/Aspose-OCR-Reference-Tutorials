@@ -60,10 +60,6 @@ title: Utför OCR på bild med Aspose – Komplett C#‑guide
 url: /sv/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild med Aspose – Komplett C#-guide
 
 Har du någonsin behövt **perform OCR on image** filer men resultaten var suddiga, saknade tecken eller helt fel? Du är inte ensam—att skanna kvitton, fakturor eller handskrivna anteckningar blir ofta ett gissningsspel. I den här guiden går vi igenom ett praktiskt sätt att **load image for OCR**, rengöra den och slutligen **extract text from receipt** med märkbart **improve OCR accuracy**.
@@ -279,8 +275,3 @@ Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Hur man använder AspOCR: Förbehandlingsfilter för bild‑OCR för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

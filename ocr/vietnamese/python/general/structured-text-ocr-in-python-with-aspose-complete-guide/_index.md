@@ -45,10 +45,6 @@ title: OCR Văn bản có cấu trúc trong Python với Aspose – Hướng d�
 url: /vi/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Văn bản có cấu trúc trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **structured text OCR** một ghi chú viết tay mà không phải tốn hàng giờ điều chỉnh cài đặt? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng **load image OCR** và giữ nguyên bố cục gốc. Tin tốt? Aspose OCR cho Python giúp việc này trở nên dễ dàng, và bạn thậm chí có thể thêm kiểm tra chính tả dựa trên AI như một bước **OCR post processing** sạch sẽ.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cách OCR văn bản ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

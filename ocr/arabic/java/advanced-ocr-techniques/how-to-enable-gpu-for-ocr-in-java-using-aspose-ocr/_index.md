@@ -50,10 +50,6 @@ title: كيفية تمكين GPU للتعرف الضوئي على الحروف (
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين وحدة معالجة الرسومات (GPU) للتعرف الضوئي على الأحرف (OCR) في جافا باستخدام Aspose.OCR
 
 إذا كنت بحاجة إلى **كيفية تمكين GPU** للتعرف الضوئي على الأحرف في جافا، فإن هذا الدليل يوضح لك الخطوات الدقيقة. تمكين تسريع GPU يتيح لك **التعرف على نص الصورة** بسرعة أكبر بضع مرات، وهو أمر أساسي عندما تحتاج إلى **استخراج نص من ملفات JPG** بالجملة. سنغطي أيضًا **كيفية إضافة مرشح**، **كيفية تعيين اللغة**، وكيفية استرجاع النتيجة النهائية.
@@ -296,8 +292,3 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 - [كيفية قراءة النص من صورة في جافا باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [معالجة صورة OCR مسبقًا في جافا باستخدام Aspose OCR – تحسين الدقة واستخراج النص](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

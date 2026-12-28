@@ -25,10 +25,6 @@ title: Controlla il flag di licenza in Aspose OCR – Guida rapida per verificar
 url: /it/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # verifica flag licenza – Verifica la licenza Aspose OCR in C#
 
 Ti sei mai chiesto come **verificare il flag di licenza** per Aspose OCR senza dover setacciare infinite documentazioni? Non sei l’unico. Molti sviluppatori si trovano bloccati nel capire se la loro app sta funzionando con una licenza completa o è bloccata in modalità di valutazione. La buona notizia? È una singola riga in C# e vedrai il risultato immediatamente.
@@ -230,8 +226,3 @@ Qual è il prossimo passo? Prova a integrare questo controllo in una pipeline OC
 Se hai incontrato difficoltà, lascia un commento qui sotto. Buona programmazione, e che le tue esecuzioni OCR rimangano sempre licenziate! 
 
 ![screenshot del controllo della licenza](/images/check-license-flag.png "screenshot del controllo della licenza in output console Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

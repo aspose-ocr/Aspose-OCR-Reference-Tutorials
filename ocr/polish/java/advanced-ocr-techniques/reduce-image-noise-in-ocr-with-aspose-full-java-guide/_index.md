@@ -54,10 +54,6 @@ title: Image preprocessing dla OCR z Aspose w Javie – przewodnik
 url: /pl/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie obrazu przed OCR z Aspose w Javie – przewodnik
 
 Jeśli kiedykolwiek próbowałeś wyodrębnić tekst ze szumu skanu, wiesz, jak szybko może spaść dokładność OCR. **Image preprocessing for OCR** to zestaw kroków, które oczyszczają obraz przed uruchomieniem silnika rozpoznawania – usuwanie plamek, prostowanie przechylonych stron i zwiększanie kontrastu. W tym samouczku przeprowadzimy kompletny, uruchamialny przykład w Javie, który dokładnie pokazuje, jak zastosować te filtry z Aspose OCR, dlaczego każdy filtr jest ważny i jakie wyniki można oczekiwać.
@@ -222,8 +218,3 @@ Omówiliśmy kompletną, kompleksową rozwiązanie, które **redukuje szum obraz
 - [Rozpoznaj tekst na obrazie z pełnym samouczkiem Aspose OCR Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Redukcja szumu obrazu w OCR z Aspose – pełny przewodnik Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR w trybie wykrywania obszarów](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

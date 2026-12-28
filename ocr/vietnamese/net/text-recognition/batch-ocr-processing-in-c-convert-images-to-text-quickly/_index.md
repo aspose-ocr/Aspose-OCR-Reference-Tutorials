@@ -49,10 +49,6 @@ title: Xử lý OCR hàng loạt trong C# – Chuyển ảnh thành văn bản n
 url: /vi/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý OCR hàng loạt trong C# – Chuyển đổi hình ảnh thành văn bản nhanh chóng
 
 Bạn đã bao giờ tự hỏi làm thế nào để **batch OCR processing** một toàn bộ thư mục các bản quét mà không cần viết một vòng lặp riêng cho mỗi tệp? Bạn không phải là người duy nhất. Trong nhiều dự án—như tự động hoá hoá đơn, lưu trữ tài liệu cũ, hoặc thậm chí một công cụ cá nhân chuyển ảnh thành văn bản—bạn cần **convert images to text** với số lượng lớn.  
@@ -292,8 +288,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ hình ảnh bằng thao tác OCR trên thư mục](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Cách Batch OCR ảnh với List trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Cách trích xuất văn bản từ tệp ZIP bằng Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Télécharger le modèle OCR avec Aspose OCR Python – Guide étape par 
 url: /fr/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # télécharger le modèle ocr – Tutoriel complet Aspose OCR Python
 
 Vous vous êtes déjà demandé comment **télécharger le modèle ocr** avec Aspose OCR en Python sans fouiller dans d'innombrables documents ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque le modèle n'est pas présent localement et que le SDK lance une erreur cryptique. Bonne nouvelle ? La solution ne tient qu'à quelques lignes, et vous aurez le modèle prêt à l'emploi en quelques minutes.
@@ -232,8 +228,3 @@ Nous venons de couvrir le processus complet pour **download ocr model** avec Asp
 Ensuite, vous voudrez peut‑être explorer l'appel OCR réel (`ocr_ai.recognize_image(...)`) ou expérimenter avec un autre modèle Hugging Face pour améliorer la précision. Dans tous les cas, la base que vous avez construite ici—configuration claire, téléchargement automatique et vérification du chemin—facilitera toute intégration future.
 
 Des questions sur les cas limites, ou envie de partager comment vous avez ajusté le répertoire du modèle pour des déploiements cloud ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

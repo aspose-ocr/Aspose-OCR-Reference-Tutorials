@@ -25,10 +25,6 @@ title: Java'da OCR Nasıl Kullanılır – Çok Sayfalı PDF'lerden Metin Çıka
 url: /tr/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR Kullanımı – Çok Sayfalı PDF’lerden Metin Çıkarma
 
 **How to use OCR** bir Java projesinde? PDF dosyalarından PDF’nin iç metin katmanına güvenmeden metin çıkarmanız gerektiğinde, doğru yerdesiniz. Bu öğretici, **PDF’den metin tanıma**, PDF’yi metne dönüştürme ve hatta **OCR çok sayfalı PDF**'yi tek bir çağrı ile işleme gibi tam, çalıştırılabilir bir çözümü adım adım gösterir.
@@ -211,8 +207,3 @@ Artık herhangi bir Java projesine ekleyebileceğiniz tam, üretim‑hazır bir 
 Herhangi bir sorunla karşılaşırsanız, Aspose forumları yardım almak için harika bir yerdir ve API referansı burada kullanılan her metodun ayrıntılı açıklamasını sunar.
 
 Kodlamanın tadını çıkarın ve inatçı taramaları aranabilir metne dönüştürmenin keyfini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

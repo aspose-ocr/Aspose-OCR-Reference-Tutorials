@@ -30,10 +30,6 @@ title: Tekst extraheren uit handgeschreven afbeelding met Python OCR – Stapsge
 url: /nl/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit handgeschreven afbeelding met Python OCR – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je handgeschreven tekst** kunt herkennen in een foto die je met je telefoon hebt gemaakt? Je bent niet de enige. In veel projecten—of het nu gaat om het digitaliseren van college‑notities of het ophalen van gegevens uit ondertekende formulieren—heb je snel en zonder gedoe **tekst uit handgeschreven afbeelding** nodig.  
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe pagina‑rechthoeken te herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Hoe OCR te gebruiken – Afbeelding herkennen zonder detectie van tekstgebied](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

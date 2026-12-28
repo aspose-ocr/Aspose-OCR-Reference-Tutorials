@@ -69,8 +69,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -81,10 +81,6 @@ tags:
 title: Meningkatkan Kontras Gambar dalam OCR Java – Panduan Pemrograman Lengkap
 url: /id/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Meningkatkan Kontras Gambar dalam Java OCR – Panduan Pemrograman Lengkap
 
@@ -336,8 +332,3 @@ A: Memperkuat kontras secara berlebihan dapat menciptakan tepi keras yang mengga
 
 **Q: Bagaimana perbedaan antara denoising dan sharpening?**  
 A: Denoising menghaluskan lonjakan piksel acak, sementara sharpening mempertegas tepi. Menjalankannya dalam urutan ini (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

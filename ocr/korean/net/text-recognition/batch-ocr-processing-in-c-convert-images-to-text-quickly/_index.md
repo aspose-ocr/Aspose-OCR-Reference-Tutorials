@@ -47,10 +47,6 @@ title: C# 배치 OCR 처리 – 이미지를 빠르게 텍스트로 변환
 url: /ko/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 처리 – 이미지를 빠르게 텍스트로 변환하기
 
 전체 스캔 폴더를 **배치 OCR 처리**하고 각각의 파일에 대해 별도의 루프를 작성하지 않아도 된다고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—예를 들어 청구서 자동화, 오래된 문서 보관, 혹은 간단한 개인 사진‑to‑텍스트 유틸리티—에서 **이미지를 텍스트로 변환**해야 할 때가 있습니다.  
@@ -292,8 +288,3 @@ OCR 대상이 PDF이거나 다페이지 TIFF를 다루는 등 특별한 상황�
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

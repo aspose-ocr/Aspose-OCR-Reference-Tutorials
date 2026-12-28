@@ -37,10 +37,6 @@ title: Cómo realizar OCR en una imagen usando Aspose OCR y un postprocesador de
 url: /es/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar OCR en una imagen usando Aspose OCR y el post‑procesador de IA en Python
 
 Si necesitas **realizar OCR en archivos de imagen** con Python, este tutorial te muestra una solución completa y lista para ejecutar. Aprenderás cómo **cargar la imagen para OCR**, ejecutar el motor Aspose OCR y **reconocer texto de documentos de recibos** con post‑procesamiento opcional impulsado por IA.
@@ -228,8 +224,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

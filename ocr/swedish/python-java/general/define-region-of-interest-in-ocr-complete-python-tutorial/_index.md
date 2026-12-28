@@ -29,10 +29,6 @@ title: Definiera intresseområde i OCR – Komplett Python‑handledning
 url: /sv/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera intresseområde i OCR – Komplett Python‑handledning
 
 Har du någonsin undrat hur man **definierar intresseområde i OCR** så att du bara läser den del av en bild du faktiskt behöver? I den här handledningen går vi igenom exakt det, samt visar hur du **laddar bild för OCR** och extraherar spansk text från ett ID‑kort med bara några rader Python.  
@@ -207,8 +203,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

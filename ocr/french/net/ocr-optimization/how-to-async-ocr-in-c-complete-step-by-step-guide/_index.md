@@ -25,10 +25,6 @@ title: Comment faire de l'OCR asynchrone en C# – Guide complet étape par éta
 url: /fr/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR asynchrone en C# – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment faire de l'OCR asynchrone en C#** sans bloquer le fil d'exécution de votre UI ? Vous n'êtes pas le seul. Lorsque vous devez extraire du texte de documents numérisés tout en conservant une application réactive, l'OCR asynchrone est la sauce secrète. Dans ce tutoriel, nous passerons en revue les étapes exactes pour réaliser de l'OCR asynchrone avec Aspose OCR, expliquerons pourquoi chaque élément est important, et vous fournirons un exemple prêt à l'emploi que vous pouvez intégrer dans n'importe quel projet .NET.
@@ -184,8 +180,3 @@ Prochaines étapes ? Essayez de traiter un lot de PDF, expérimentez avec diff
 Des questions sur **Aspose OCR async** ou besoin d’aide pour ajuster le code à votre cas d’utilisation ? Laissez un commentaire ci‑dessous, et bon codage !
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

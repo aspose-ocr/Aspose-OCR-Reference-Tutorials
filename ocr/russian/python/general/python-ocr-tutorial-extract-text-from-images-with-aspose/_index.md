@@ -24,12 +24,6 @@ title: 'Учебник по OCR на Python: извлечение текста �
 url: /ru/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Преобразование изображений в редактируемый текст
 
 Ищете **python ocr tutorial**, который действительно работает? В этом руководстве мы покажем, как извлекать текст из изображения с помощью Aspose OCR, чтобы вы могли **convert image to text python** в несколько строк. Независимо от того, является ли источник JPEG, BMP или сложным PNG с кириллическими символами, шаги остаются теми же.
@@ -193,8 +187,3 @@ if __name__ == "__main__":
 Что дальше? Попробуйте заменить Aspose на открытый аналог, например Tesseract, чтобы сравнить точность, или соедините шаг OCR с обработкой естественного языка (NLTK, spaCy) для извлечения сущностей из отсканированных документов. Возможности безграничны, и с этим руководством вы готовы к новым экспериментам.
 
 Есть вопросы или столкнулись с необычным изображением? Оставьте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

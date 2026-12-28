@@ -53,10 +53,6 @@ url: /ko/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 라이선스를 설정하고 확인하는 방법
 
 ## 소개
@@ -211,10 +207,3 @@ A: 네, 라이선스 파일을 컨테이너 이미지에 복사하거나 볼륨�
 - [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/java/ocr-basics/)
 - [Aspose OCR 전체 Java OCR 튜토리얼로 텍스트 이미지 인식](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR for Java에서 PDF 문서 OCR 인식](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

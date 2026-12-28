@@ -26,10 +26,6 @@ title: Hogyan használjuk az Aspose‑t – Kép konvertálása ePub formátumba
 url: /hu/net/text-recognition/how-to-use-aspose-convert-image-to-epub-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose – Kép konvertálása ePub‑ba C#‑ban
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose**‑t, hogy egy beolvasott oldalt rendezett ePub fájlba alakítsunk? Nem vagy egyedül. Sok fejlesztő akad el, amikor *szöveget kell kinyerni PNG‑ből*, majd azt a szöveget egy olvasható e‑könyv formátumba kell csomagolni. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan **konvertáljunk képet ePub‑ba** az Aspose.OCR segítségével, a PNG betöltésétől a végső ePub írásáig. A végére képes leszel **ePub‑t létrehozni képfájlokból**, sőt **beolvasott könyv ePub‑gyűjteményeket konvertálni** könnyedén.
@@ -211,8 +207,3 @@ Most már tudod, **hogyan használjuk az Aspose**‑t **kép konvertálásához 
 Készen állsz a következő kihívásra? Próbáld ki az OCR nyelvfelismerést, vagy integráld ezt a folyamatot egy web‑API‑ba, hogy a felhasználók képeket tölthessenek fel, és helyben megkapják az ePub fájlokat. Jó kódolást, és élvezd a poros beolvasott anyagok elegáns digitális könyvekké alakítását!
 
 ![hogyan használjuk az Aspose OCR‑t ePub fájl létrehozásához](/images/aspose-ocr-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

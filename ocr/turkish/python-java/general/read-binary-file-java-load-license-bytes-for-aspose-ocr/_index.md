@@ -23,10 +23,6 @@ title: Java’da İkili Dosya Okuma – Aspose OCR için Lisans Baytlarını Yü
 url: /tr/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Binary Dosya Okuma – Aspose OCR için Lisans Baytlarını Yükleme
 
 Üçüncü‑taraf bir kütüphane lisansıyle uğraşırken **binary dosya okuma Java** yapmanız gerektiğinde hiç zorlandınız mı? Yalnız değilsiniz. Çoğu Java geliştiricisi, bir `.lic` dosyasını OCR motoruna beslemeye çalıştığında bu sorunu yaşar ve geleneksel metin‑dosyası yöntemleri işe yaramaz.  
@@ -238,8 +234,3 @@ Artık **binary dosya okuma Java** kullanarak bir Aspose OCR lisansını nasıl 
 Bundan sonra gerçek OCR görevlerine—PDF, görüntü veya taranmış belgelerden metin çıkarma—geçebilir, lisans katmanının sizi zorlamayacağından emin olabilirsiniz. İlgili konular hakkında merakınız varsa, **Java FileInputStream**, **binary data handling Java** ve **read license file Java** üzerine diğer kütüphaneler için öğreticilere göz atın.
 
 Kodlamanın tadını çıkarın, OCR sonuçlarınız kristal gibi olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

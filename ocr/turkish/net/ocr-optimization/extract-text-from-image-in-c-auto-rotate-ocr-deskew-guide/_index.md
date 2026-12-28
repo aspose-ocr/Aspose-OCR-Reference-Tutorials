@@ -24,10 +24,6 @@ title: C# ile Görüntüden Metin Çıkarma – Otomatik Döndürme OCR ve Eğik
 url: /tr/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# – Otomatik Döndürme OCR & Çarpıtma Düzeltme Rehberi
 
 Görüntüden **extract text from image** ihtiyacınız hiç oldu mu, ancak dosya garip bir açıyla geldi? Bu, özellikle taranmış faturalar, fotoğraflanmış makbuzlar veya eğik PDF'lerle uğraşırken yaygın bir baş ağrısıdır. İyi haber şu ki, kendiniz özel bir döndürme algoritması yazmak zorunda değilsiniz. Aspose OCR'nun yerleşik *auto rotate OCR* özelliğini kullanarak motorun resmi düzleştirmesine izin verebilir ve ardından **extract text from image** tek bir adımda yapabilirsiniz.  
@@ -211,8 +207,3 @@ Aspose OCR'nin *auto rotate OCR* ve zorlayıcı *how to deskew scanned image* 
 Daha büyük toplu işlemler, farklı diller ya da çıktıyı aranabilir bir PDF'e entegre etme gibi deneyler yapmaktan çekinmeyin. OCR motoru ağır işi üstlendiğinde, siz sadece iş akışınızı geliştirebilirsiniz.
 
 **Belge hattınızı bir üst seviyeye taşımaya hazır mısınız?** Kodu alın, kendi taramalarınıza yönlendirin ve döndürme açıları kaybolsun. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak extrahovat tabulky z obrázků pomocí Aspose OCR (C#)
 url: /cs/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat tabulky z obrázků pomocí Aspose OCR (C#)
 
 Už jste se někdy zamysleli **jak extrahovat tabulky** ze skenované faktury nebo snímku obrazovky tabulky? Nejste v tom sami. V mnoha reálných projektech potřebujeme převést obrázek tabulky na něco, co můžeme dotazovat – obvykle CSV nebo DataTable. Dobrá zpráva? Aspose OCR to dělá hračkou a můžete to udělat během několika řádků C#.
@@ -255,8 +251,3 @@ Nyní, když víte **how to extract tables** z obrázků, můžete chtít prozko
 Neváhejte experimentovat s různými formáty souborů, ladit nastavení OCR nebo přímo přenést CSV výstup do databáze. Možnosti jsou neomezené.
 
 *Šťastné programování! Pokud narazíte na potíže nebo máte nápady na vylepšení, zanechte komentář níže. Společně to vyřešíme.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

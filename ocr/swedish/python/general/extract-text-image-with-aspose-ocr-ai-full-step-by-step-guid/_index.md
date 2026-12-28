@@ -62,10 +62,6 @@ title: Extrahera text från bild med Aspose OCR & AI – Fullständig steg‑fö
 url: /sv/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild med Aspose OCR & AI – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **extract text image** innehåll utan att spendera en förmögenhet på molntjänster? Du är inte ensam. Många utvecklare stöter på problem när den råa OCR‑utdata ser ut som en rörig röra, särskilt på brusiga skanningar.  
@@ -283,8 +279,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

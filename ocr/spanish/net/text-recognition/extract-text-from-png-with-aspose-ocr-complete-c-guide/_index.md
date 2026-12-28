@@ -53,10 +53,6 @@ title: Extraer texto de PNG con Aspose OCR – Guía completa en C#
 url: /es/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de PNG con Aspose OCR – Guía completa en C#
 
 ¿Alguna vez necesitaste **extraer texto de PNG** pero no estabas seguro de qué biblioteca podía manejar caracteres cirílicos sin configuración adicional? No estás solo. En muchos proyectos—piensa en procesamiento automatizado de recibos o archivado multilingüe de documentos—poder **convertir imagen a texto** es un problema cotidiano.  
@@ -244,8 +240,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cómo extraer texto de imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Convertir imagen a texto – Realizar OCR en imagen desde URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: Hướng dẫn cách sử dụng image to text java với Aspose OCR
 url: /vi/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng image to text java với hướng dẫn Aspose OCR
 
 Bạn đã bao giờ **đọc văn bản từ một hình ảnh** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi: “Làm sao tôi có thể chuyển đổi image to text mà không phát điên?” Tin tốt là với Aspose OCR cho Java, bạn có thể thực hiện **image to text java** chỉ trong vài dòng mã. Trong **java OCR tutorial** này, chúng tôi sẽ hướng dẫn toàn bộ quy trình, từ tải tệp PNG đến nhận được kết quả sạch, đã được kiểm tra chính tả.
@@ -209,11 +205,6 @@ Có câu hỏi, trường hợp đặc biệt, hoặc mẹo muốn chia sẻ? Đ
 **Tested With:** Aspose OCR for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 
@@ -316,11 +307,3 @@ public class FullOcrDemo {
 - [Ví dụ Java OCR tải ảnh và nhận dạng văn bản với Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Phát hiện ngôn ngữ trong ảnh với Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose OCR Java Chuyển đổi Image sang HTML - Hướng dẫn chi tiết](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

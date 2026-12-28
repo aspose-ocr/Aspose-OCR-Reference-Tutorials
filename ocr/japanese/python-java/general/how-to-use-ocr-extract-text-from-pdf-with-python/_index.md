@@ -21,10 +21,6 @@ title: OCRの使い方 – PythonでPDFからテキストを抽出する
 url: /ja/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の使い方 – Python で PDF からテキストを抽出する
 
 スキャンされた契約書、領収書、または電子書籍からテキストを抽出するために **OCR の使い方** を疑問に思ったことはありませんか？ あなただけではありません。実際のプロジェクトでは、受け取る PDF が単なる画像であることが多く、OCR がなければ内容を検索したり、インデックス付けしたり、分析したりすることができません。
@@ -222,8 +218,3 @@ Happy coding, and may your PDFs always be searchable!
 ![OCR の使い方例](/images/ocr_workflow.png "OCR の使い方")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

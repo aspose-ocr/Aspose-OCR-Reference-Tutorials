@@ -49,10 +49,6 @@ title: Extraire un tableau à partir d'une image – Convertir une image en TSV 
 url: /fr/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire un tableau à partir d'une image – Convertir une image en TSV avec Python
 
 Vous vous êtes déjà demandé comment extraire un tableau d'une image sans perdre patience ? Dans ce tutoriel, nous allons parcourir **comment extraire les données d'un tableau** à partir d'une image en utilisant la bibliothèque `aocr`, puis transformer ces données en un fichier TSV propre. Pas de magie, juste quelques lignes de Python et un peu de post‑traitement alimenté par l'IA.
@@ -263,7 +259,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
         writer = csv.writer(tsv_file, delimiter="\
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -271,8 +266,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte d'une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Comment extraire un tableau d'une image en utilisant Aspose.OCR pour .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

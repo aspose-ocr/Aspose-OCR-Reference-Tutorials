@@ -65,10 +65,6 @@ url: /hu/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk az OCR-t – Engedélyezett karakterek beállítása az Aspose.OCR for .NET segítségével
 
 Ebben az oktatóanyagban megtudhatja, **hogyan javíthatja az OCR** eredményeket **engedélyezett karakterek megadásával** az Aspose.OCR for .NET használata során. Az OCR motor korlátozása egy ismert fehérlistára – például csak számjegyekre – növeli a pontosságot, csökkenti a feldolgozási időt, és megszünteti a nem kívánt szimbólumokat. Akár sorozatszámokat, számlaazonosítókat vagy mérőállásokat szeretne kinyerni, az alábbi lépések segítségével percek alatt alkalmazhatja ezt a technikát.
@@ -206,11 +202,3 @@ Ezeknek a lépéseknek a követésével megtanulta, **hogyan javítsa az OCR** p
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

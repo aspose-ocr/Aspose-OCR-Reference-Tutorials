@@ -78,10 +78,6 @@ title: كيفية تحويل صفحة ممسوحة ضوئياً إلى PDF في 
 url: /ar/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل صفحة ممسوحة ضوئياً إلى PDF في C# باستخدام OCR
 
 إذا كنت بحاجة إلى **تحويل صفحة ممسوحة ضوئياً إلى PDF** مع الحفاظ على إمكانية البحث في النص، فأنت في المكان المناسب. يشرح هذا الدليل كيفية استخدام Aspose OCR لـ **preprocess image for OCR**، **recognize Korean text image**، وأخيراً **create searchable PDF image** – كل ذلك من تطبيق كونسول بسيط بلغة C#.
@@ -293,11 +289,3 @@ ocrEngine.Filters.Add(new ResizeFilter { MaxWidth = 1240, MaxHeight = 1754 });
 - [إنشاء PDF قابل للبحث من ملفات ممسوحة باستخدام Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [خط أنابيب ما قبل معالجة OCR كيفية التعرف على النص من الصورة](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [التعرف على النص من الصورة باستخدام Aspose Ocr دليل C كامل](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

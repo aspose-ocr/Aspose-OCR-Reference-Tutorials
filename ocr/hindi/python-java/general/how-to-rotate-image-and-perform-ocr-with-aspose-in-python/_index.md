@@ -24,10 +24,6 @@ title: Python में Aspose के साथ इमेज को घुमा
 url: /hi/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे इमेज को घुमाएँ और Aspose के साथ Python में OCR करें
 
 क्या आपने कभी सोचा है **इमेज को कैसे घुमाएँ** ताकि OCR इंजन वास्तव में टेक्स्ट पढ़ सके? शायद आपने कोई फॉर्म स्कैन किया जो साइडवेज़ आया, या कैमरा कैप्चर 90° क्लॉकवाइज़ घुमा हुआ था। ऐसे में टेक्स्ट इंसान की आँखों को ठीक लगता है, लेकिन OCR इंजन को गड़बड़ दिखता है। अच्छी खबर? केवल कुछ ही पंक्तियों के Python और Aspose लाइब्रेरीज़ के साथ ओरिएंटेशन ठीक करना, इच्छित क्षेत्र को क्रॉप करना, और फिर टेक्स्ट निकालना बहुत आसान है।
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 - **डाउन्स्ट्रीम सिस्टम्स** के साथ इंटीग्रेशन (जैसे एक्सट्रैक्टेड डेटा को डेटाबेस में फीड करना)
 
 कोड को अपनी ज़रूरतों के अनुसार एडजस्ट करें, और हैप्पी कोडिंग! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

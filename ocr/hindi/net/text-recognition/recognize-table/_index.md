@@ -52,12 +52,6 @@ url: /hi/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR इमेज पहचान में तालिका पहचानें
 
 ## परिचय
@@ -202,10 +196,3 @@ A: `result.RecognitionText` प्राप्त करने के बाद,
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/net/text-recognition/get-recognition-result/)
 - [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [इमेज को OCR करना – OCR इमेज पहचान में इमेज पर OCR निष्पादित करना](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

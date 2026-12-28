@@ -24,10 +24,6 @@ title: распознавание текста с изображения в C# �
 url: /ru/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения в C# с использованием Aspose OCR
 
 Когда‑нибудь вам нужно было **распознать текст с изображения**, но вы не были уверены, какая библиотека справится с пользовательским шрифтом? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда PNG содержит проприетарный шрифт, который стандартные OCR‑движки не распознают.  
@@ -234,8 +230,3 @@ dotnet run
 Что дальше? Попробуйте заменить модель ONNX на другую язык, поэкспериментировать с многостраничными TIFF, или интегрировать вызов OCR в веб‑API, чтобы обрабатывать загрузки «на лету». Тот же шаблон — создать движок, задать `CustomModelPath`, вызвать `RecognizeImage` — применим ко всем этим сценариям.
 
 Есть вопросы о конвертации модели, настройке производительности или лицензировании? Оставьте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Αναγνώριση κειμένου από εικόνα με Aspose OCR
 url: /el/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα με Aspose OCR – οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να διαχειριστεί γερμανικά PDF, PNG και ακόμη να παράγει ένα υπολογιστικό φύλλο; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από ένα πλήρες παράδειγμα Java που όχι μόνο εξάγει τους χαρακτήρες αλλά επίσης **μετατρέπει εικόνα σε docx**, **εξάγει κείμενο από png**, και ακόμη **μετατρέπει σαρωμένη εικόνα σε υπολογιστικό φύλλο**—όλα με λίγες γραμμές.
@@ -179,8 +175,3 @@ public class ExportDemo {
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /cs/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR obrázku – Proveďte OCR na obrázku v rozpoznávání obrázků
 
 ## Úvod
@@ -138,10 +134,3 @@ Postupováním podle výše uvedených kroků nyní víte, **jak provést OCR ob
 **Last Updated:** 2026-02-22  
 **Testováno s:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: जावा में सर्चेबल पीडीएफ बना
 url: /hi/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में सर्चेबल PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ से **searchable PDF** बनाने की ज़रूरत पड़ी लेकिन “मैं इसे कैसे करूँ?” भाग पर अटक गए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में, TIFF या JPEG को ऐसे PDF में बदलना जिसे आप वास्तव में खोज सकें, एक *अत्यावश्यक* फीचर है, ख़ासकर जब आप **PDF में इमेज कॉम्प्रेस** करना चाहते हैं ताकि फ़ाइल आकार नियंत्रित रहे।  
@@ -227,8 +223,3 @@ public class PdfOcrDemo {
 - [PDF टेक्स्ट को पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java में PDF दस्तावेज़ों को OCR के साथ पहचानें](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [.NET में Aspose.OCR के साथ PDF को OCR कैसे करें](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Kereshető PDF létrehozása C#‑ban – Teljes útmutató az Aspose OCR
 url: /hu/net/text-recognition/create-searchable-pdf-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ban – Teljes útmutató az Aspose OCR‑rel
 
 Gondolkodtál már azon, hogyan **hozz létre kereshető PDF‑et** közvetlenül egy képből anélkül, hogy elhagynád a C# projektedet? Nem vagy egyedül. Akár többnyelvű dokumentumokat digitalizálsz, akár egy nyugták beolvasására szolgáló alkalmazást építesz, egy kép PDF‑vé alakítása, amelyben kereshetsz, forradalmi lehetőség.
@@ -258,8 +254,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Képek PDF‑be konvertálása C#‑ban – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hogyan OCR‑elj PDF‑et .NET‑ben az Aspose.OCR segítségével](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

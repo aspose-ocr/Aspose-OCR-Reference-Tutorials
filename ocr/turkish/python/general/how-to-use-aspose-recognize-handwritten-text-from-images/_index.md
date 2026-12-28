@@ -23,10 +23,6 @@ title: 'Aspose Nasıl Kullanılır: Görsellerden El Yazısı Metni Tanıma'
 url: /tr/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Nasıl Kullanılır: Görüntülerden El Yazısı Metni Tanıma
 
 Hiç bir fotoğraf içinde bulunan **el yazısı notları** okumanız gerekti ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz—geliştiriciler sürekli bulanık bir toplantı taslağını aranabilir metne dönüştürmekle uğraşıyor. İyi haber? Bu iş için **Aspose nasıl kullanılır** oldukça basit, özellikle Python için Aspose OCR kütüphanesiyle.
@@ -179,8 +175,3 @@ Bir sonraki meydan okumaya hazır mısınız? OCR çıktısını aranabilir bir 
 ---
 
 ![Aspose OCR örneği nasıl kullanılır](/images/aspose-ocr-handwriting.png "Aspose OCR ile el yazısı notları okuma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

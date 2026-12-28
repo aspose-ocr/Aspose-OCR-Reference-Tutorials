@@ -48,10 +48,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Aspose 
 url: /th/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้องการ **สร้าง PDF ที่ค้นหาได้** จากภาพสแกนแต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในกระบวนการทำงานที่มีเอกสารจำนวนมาก PDF ที่เป็นเพียงภาพอย่างเดียวเป็นจุดสิ้นสุดสำหรับการค้นหาและการทำดัชนี.  
@@ -286,10 +282,3 @@ A: ใช่. A trial license works for evaluation, but a full license removes e
 - [สร้าง PDF ที่ค้นหาได้จาก PNG คู่มือ Java ครบถ้วน](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [วิธี OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: كيفية التعرف الضوئي على الحروف العربية �
 url: /ar/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص العربي – دليل كامل بلغة C#
 
 هل تساءلت يومًا **كيفية التعرف الضوئي على النص العربي** مباشرةً من عقد ممسوح ضوئيًا أو لقطة شاشة؟ لست وحدك—المطورون يسألون باستمرار، “هل يمكنني حقًا استخراج الأحرف العربية من ملف PNG دون فقدان الاتجاهية؟” الجواب المختصر هو نعم، وهذا الدليل سيقودك عبر العملية بالكامل، من تحميل الصورة إلى طباعة النتيجة.
@@ -198,8 +194,3 @@ namespace ArabicOcrDemo
 إذا واجهت أي مشكلة أو لديك تحسين ذكي ترغب في مشاركته، اترك تعليقًا أدناه. برمجة سعيدة!  
 
 ![how to ocr arabic example](arabic-ocr-example.png){alt="مثال على التعرف الضوئي على النص العربي"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

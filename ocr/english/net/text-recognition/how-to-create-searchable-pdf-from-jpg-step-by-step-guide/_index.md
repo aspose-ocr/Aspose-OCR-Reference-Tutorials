@@ -24,10 +24,6 @@ title: How to Create Searchable PDF from JPG – Step‑by‑Step Guide
 url: /net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Searchable PDF from JPG – Complete C# Tutorial
 
 Ever wondered **how to create searchable pdf** from a picture of a document? You’re not alone—developers constantly need to turn scanned images into text‑searchable PDFs without breaking a sweat. In this guide we’ll show you exactly that, plus the extra benefits of learning to **convert jpg to pdf with ocr**, **create pdf from scanned image**, and **generate pdf from ocr** using Aspose.OCR.
@@ -174,8 +170,3 @@ Feel free to adapt the code to your own workflow—maybe replace the console out
 ---
 
 *Happy coding! If you hit any snags, drop a comment below and I’ll help you troubleshoot.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Pra-proses Gambar untuk OCR – Tingkatkan Akurasi dengan Pra-pemrosesan
 url: /id/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra-proses Gambar untuk OCR – Tingkatkan Akurasi dengan Pra-pemrosesan
 
 Pernah bertanya-tanya mengapa hasil OCR Anda terlihat seperti kekacauan meskipun gambar sumber tampak baik? Dalam kebanyakan kasus penyebabnya tersembunyi di dalam gambar—kemiringan, noise, kontras rendah—hal-hal yang mengacaukan bahkan pengenalan paling pintar. **Preprocess image for OCR** dan Anda akan melihat lonjakan dramatis dalam kualitas.  
@@ -228,15 +224,8 @@ public class PreprocessDemo {
 
 Simpan ini sebagai `PreprocessDemo.java`, tambahkan Aspose OCR JAR ke classpath Anda (atau deklarasikan di Maven), dan jalankan:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cara menghitung sudut kemiringan java menggunakan Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

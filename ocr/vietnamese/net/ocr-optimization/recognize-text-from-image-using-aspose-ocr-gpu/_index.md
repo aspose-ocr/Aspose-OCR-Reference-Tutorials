@@ -54,10 +54,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR GPU
 url: /vi/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh bằng Aspose OCR GPU
 
 Bạn đã bao giờ tự hỏi làm thế nào **nhận dạng văn bản từ hình ảnh** mà không phải viết hàng ngàn dòng mã? Bạn không phải là người duy nhất. Dù bạn đang quét biên lai cho báo cáo chi phí hay chuyển các ghi chú viết tay thành PDF có thể tìm kiếm, việc lấy văn bản thuần túy từ một bức ảnh là nhu cầu phổ biến.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come usare l'OCR in C# – Riconoscere il testo dalle immagini
 url: /it/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare OCR in C# – Riconoscere il testo dalle immagini
 
 Ti sei mai chiesto **come usare OCR** per trasformare uno screenshot in testo modificabile? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono *riconoscere il testo da un'immagine* ma non hanno un esempio chiaro e pronto all'uso.  
@@ -232,8 +228,3 @@ Abbiamo coperto **come usare OCR** in C# dal caricamento di una licenza all'estr
 Pronto per la prossima sfida? Prova ad aggiungere il ritaglio di regioni di interesse, integrare con Azure Blob storage, o alimentare l'output OCR in una pipeline di elaborazione del linguaggio naturale. Il cielo è il limite, e ora hai una solida base su cui costruire.
 
 ![Diagramma che mostra il flusso OCR: carica licenza → crea motore → carica stream di immagine → riconosci → output testo](image-placeholder.png "come usare OCR per riconoscere il testo da immagine")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

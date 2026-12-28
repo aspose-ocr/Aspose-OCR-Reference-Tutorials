@@ -22,10 +22,6 @@ title: วิธีจดจำภาษาฮินดีจากภาพใ�
 url: /th/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจดจำภาษา Hindi จากรูปภาพใน C# – คำแนะนำฉบับเต็ม
 
 เคยสงสัย **วิธีจดจำภาษา Hindi** ในรูปภาพด้วย C# หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องดึงอักขระ Hindi จากเอกสารสแกนหรือสกรีนช็อต  
@@ -246,8 +242,3 @@ A: ใช้อินสแตนซ์ `OcrEngine` เดียวกัน; �
 ---  
 
 ![วิธีการจดจำ Hindi ตัวอย่าง](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

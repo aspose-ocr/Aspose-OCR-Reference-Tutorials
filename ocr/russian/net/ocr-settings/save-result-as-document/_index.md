@@ -57,12 +57,6 @@ url: /ru/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить результат OCR в документ
 
 ## Введение
@@ -172,10 +166,3 @@ Console.WriteLine("SaveResultAsDocument executed successfully");
 - [Извлечение текста из изображения с помощью Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [Конвертация изображений в PDF C# – Сохранение многостраничного результата OCR](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Извлечение текстовых изображений – Параметры OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

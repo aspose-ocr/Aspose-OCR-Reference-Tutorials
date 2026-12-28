@@ -32,10 +32,6 @@ title: Преобразование изображения в текст на Ja
 url: /ru/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в текст Java – Полный обзор Aspose OCR
 
 Когда‑то вам нужно было **convert image to text java**, но вы не знали, какая библиотека действительно справится с задачей? Вы не одиноки. Многие разработчики сталкиваются с проблемой при попытке прочитать текст из файлов изображений Java, и только надёжный OCR‑движок делает разницу между хрупким прототипом и готовым к продакшн решением.
@@ -218,14 +214,8 @@ Hello World
 
 ![пример вывода convert image to text java](image.png "пример вывода convert image to text java")
 
-
 ## What Should You Learn Next?
 
 - [распознать текст на изображении с Aspose OCR – Полный Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Преобразовать изображение в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Как извлечь текст из изображения по URL с помощью Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

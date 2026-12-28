@@ -24,10 +24,6 @@ title: Képből szöveg kinyerése C#-ban – Offline OCR példa
 url: /hu/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése C#‑ban – Offline OCR példa
 
 Valaha szükséged volt **szöveg kinyerésére képből**, de hálózati függő API‑kba ütköztél? Nem vagy egyedül. Sok fejlesztő szembesül a problémával, amikor az OCR szolgáltatás futásidőben megpróbál nyelvi csomagokat letölteni, különösen korlátozott környezetekben.
@@ -218,8 +214,3 @@ Most mutattuk meg, hogyan **extract text from image** egy teljesen offline C# OC
 Nyugodtan módosítsd a kódot, adj hozzá több nyelvet, vagy csatlakoztasd a kimenetet egy adatbázishoz. A lehetőségek végtelenek, ha már elsajátítottad a kép betöltését OCR‑hez és a szöveg felismerését egy útlevél‑stílusú fotón.
 
 Van kérdésed vagy szeretnéd megosztani a saját módosításaidat? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

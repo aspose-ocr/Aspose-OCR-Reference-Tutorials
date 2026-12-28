@@ -20,10 +20,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Przewodnik po offline OCR
 url: /pl/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Przewodnik po trybie offline OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie lubisz pomysłu wysyłania plików przez internet? Nie jesteś sam. W wielu regulowanych branżach dane nie mogą opuszczać siedziby, więc rozwiązanie OCR w trybie offline jest niezbędne. Ten poradnik pokazuje dokładnie, jak wyodrębnić tekst z obrazu w C# przy użyciu trybu offline Aspose OCR — bez wywołań sieciowych, tylko czyste przetwarzanie lokalne.
@@ -188,8 +184,3 @@ Każde z tych rozszerzeń będzie również wymagało ładowania plików obrazó
 - Wywołaj `Recognize()` i pomyślnie **wyodrębniłeś tekst z obrazu**.
 
 Spróbuj, dostosuj tablicę języków i zobacz, jak szybko możesz zamienić zeskanowane dokumenty w tekst przeszukiwalny. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

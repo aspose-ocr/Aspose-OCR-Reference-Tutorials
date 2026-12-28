@@ -20,10 +20,6 @@ title: 載入圖像 OCR – 使用 Python 建立 OCR 引擎 – 完整指南
 url: /zh-hant/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入影像 OCR – 在 Python 中建立 OCR 引擎
 
 有沒有曾經需要 **載入影像 OCR**，卻不知從何開始？也許你嘗試過某個函式庫，卻收到難以理解的例外，心想「接下來怎麼辦？」你並不孤單。在本教學中，我們將一步步說明如何從頭建立 OCR 引擎、安全載入影像，並處理檔案遺失或損毀時不可避免的錯誤。
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - 將 OCR 輸出整合至資料庫或搜尋索引，以支援文件檢索的使用情境。  
 
 有任何問題或遇到奇怪的邊緣案例嗎？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

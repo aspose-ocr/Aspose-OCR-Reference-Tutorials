@@ -70,10 +70,6 @@ url: /pl/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać konwersję obrazu na tekst ze strumienia przy użyciu Aspose OCR
 
 W tym tutorialu dowiesz się, jak zamienić surowy strumień obrazu w przeszukiwalny, edytowalny tekst przy użyciu **Aspose.OCR for .NET**. Niezależnie od tego, czy budujesz pipeline przetwarzania dokumentów, automatyzujesz wprowadzanie danych, czy po prostu eksperymentujesz z OCR, poniższe kroki poprowadzą Cię od strumienia PNG do czystego ciągu znaków w kilku linijkach kodu C#.
@@ -190,15 +186,8 @@ Teraz opanowałeś **konwersję obrazu na tekst** ze strumienia przy użyciu Asp
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane tutoriale
 
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

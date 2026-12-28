@@ -30,10 +30,6 @@ title: كيفية إلغاء ميلان الصورة – دليل شامل لم�
 url: /ar/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة – دليل كامل لمعالجة ما قبل OCR
 
 هل تساءلت يومًا **كيفية تصحيح إمالة الصورة** التي تبدو كأنها مأخوذة من ماسح مائل؟ لست وحدك. في العديد من المشاريع الواقعية، أول شيء يجب القيام به قبل أن تتمكن من **استخراج النص من الصورة** هو تعديل هذا الانحراف.
@@ -223,8 +219,3 @@ show_comparison(raw_image, preprocessed)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

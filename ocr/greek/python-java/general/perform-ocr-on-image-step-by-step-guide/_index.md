@@ -25,10 +25,6 @@ title: Διενέργεια OCR σε εικόνα – Οδηγός βήμα‑β
 url: /el/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα – Πλήρης Προγραμματιστικό Εγχειρίδιο
 
 Κάποτε χρειάστηκε να **perform OCR on image** αλλά δεν ήξερες ποια βιβλιοθήκη να επιλέξεις ή πώς να πάρεις αξιόπιστα αποτελέσματα; Δεν είσαι μόνος. Σε αυτόν τον οδηγό θα περάσουμε από όλα όσα χρειάζεσαι για **extract text from image**, από τη φόρτωση της εικόνας μέχρι τη ρύθμιση των επιλογών γλώσσας ώστε να **improve OCR accuracy** σε κάθε βήμα.
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 | **Λάθος γλώσσα** | Η προεπιλεγμένη γλώσσα μπορεί να είναι κάτι διαφορετικό από τα Αγγλικά | Κλήση `engine.setLanguage("eng")` πριν από `recognize()` |
 | **Λείπουν όροι λεξικού** | Οι ειδικοί όροι του τομέα γίνονται ακατανόητοι | Προσθέστε τους μέσω `setDictionary` όπως φαίνεται στο Βήμα 3 |
 | **Οι αποκλεισμένοι χαρακτήρες προκαλούν** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

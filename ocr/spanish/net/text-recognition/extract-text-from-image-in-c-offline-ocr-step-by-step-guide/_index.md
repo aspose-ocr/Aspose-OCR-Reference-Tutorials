@@ -25,10 +25,6 @@ title: Extraer texto de una imagen en C# – Guía paso a paso de OCR sin conexi
 url: /es/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen en C# – Guía paso a paso de OCR offline
 
 ¿Alguna vez necesitaste **extraer texto de una imagen** pero tu aplicación no puede depender de una conexión a internet? Tal vez estés construyendo un escáner seguro que se ejecuta en un dispositivo aislado, o simplemente quieras evitar picos de latencia. En cualquier caso, la buena noticia es que Aspose.OCR te permite **reconocer texto de archivos png** completamente sin conexión.  
@@ -189,8 +185,3 @@ Ahora sabes cómo **extraer texto de imágenes** completamente offline usando As
 ¿Qué sigue? Prueba cambiar el paquete de idioma inglés por otro, experimenta con preprocesamiento de imágenes (umbralizado, corrección de inclinación), o alimenta la salida OCR a una cadena de procesamiento de lenguaje natural para análisis de sentimiento. El cielo es el límite cuando combinas OCR offline con las herramientas modernas de .NET.
 
 ¡Feliz codificación, y que tus escaneos siempre sean nítidos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

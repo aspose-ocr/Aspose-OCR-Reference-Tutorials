@@ -57,10 +57,6 @@ title: Jak wykonać OCR tabeli w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak przeprowadzić OCR tabeli w Javie – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **how to ocr table** z zeskanowanego dokumentu bez wczytywania całej strony do pamięci? Nie jesteś jedyny. W wielu projektach rzeczywistych — pomyśl o przetwarzaniu faktur lub migracji danych z przestarzałych PDF‑ów — istotny jest tylko obszar tabeli, a reszta to tylko szum.  
@@ -230,7 +226,6 @@ Miłego kodowania, a w razie pytań lub historii sukcesu śmiało zostaw komenta
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -238,8 +233,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

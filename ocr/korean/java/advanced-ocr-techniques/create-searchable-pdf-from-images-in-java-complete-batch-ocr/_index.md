@@ -30,10 +30,6 @@ title: Java에서 이미지로 검색 가능한 PDF 만들기 – 완전한 배�
 url: /ko/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지로 검색 가능한 PDF 만들기 – 완전 배치 OCR 가이드
 
 스캔한 사진 여러 장으로부터 **create searchable PDF** 파일을 만들어야 했던 적이 있나요? 당신만 그런 것이 아닙니다—기업들은 종이 아카이브를 검색 가능한 PDF로 변환해 데이터를 즉시 찾을 수 있게 합니다.  
@@ -219,8 +215,3 @@ PDF 크기가 적당함을 확인할 수 있습니다. Aspose는 전체 해상�
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

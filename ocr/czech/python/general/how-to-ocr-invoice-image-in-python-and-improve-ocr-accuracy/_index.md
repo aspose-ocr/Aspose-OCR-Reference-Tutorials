@@ -32,10 +32,6 @@ title: Jak provést OCR faktury v Pythonu a zlepšit přesnost OCR
 url: /cs/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR fakturu z obrázku v Pythonu a zlepšit přesnost OCR
 
 Pokud potřebujete **ocr invoice image** v Python projektu, tento návod vám ukáže kompletní, připravené řešení. Připojením lehkého AI post‑processoru **zlepšíte přesnost OCR** bez placení za cloudové služby, díky **free AI resources**.  
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak rozpoznat text z obrázku v Pythonu s Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Jak extrahovat text z obrázku pomocí OCR engine v](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

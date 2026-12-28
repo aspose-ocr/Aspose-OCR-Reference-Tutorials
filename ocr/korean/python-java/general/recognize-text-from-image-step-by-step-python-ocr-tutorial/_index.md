@@ -22,10 +22,6 @@ title: 이미지에서 텍스트 인식 – 단계별 파이썬 OCR 튜토리얼
 url: /ko/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image – Complete Python OCR Walkthrough
 
 이미지에서 **텍스트를 인식**해야 하는데 어디서 시작해야 할지 몰랐던 적이 있나요? 스캔한 양식, 영수증, 스크린샷 등 특정 박스 안의 단어만 추출하고 싶을 때가 있죠. 좋은 소식은 몇 줄의 Python 코드만으로 이미지를 OCR에 로드하고, 단일 영역에 집중해 정확한 텍스트를 추출할 수 있다는 점입니다—수동 복사 없이 바로 가능합니다.
@@ -197,8 +193,3 @@ if __name__ == "__main__":
 - 대규모 운영 시 높은 신뢰성을 위해 Google Vision, Azure Computer Vision 같은 클라우드 OCR 서비스로 전환  
 
 코드를 실행해보고, 사각형 좌표를 자신의 양식에 맞게 조정해 보세요. 자동화가 여러분을 대신해 작업을 처리하게 될 것입니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

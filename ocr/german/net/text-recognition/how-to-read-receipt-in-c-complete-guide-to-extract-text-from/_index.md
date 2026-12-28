@@ -26,10 +26,6 @@ title: Wie man Quittungen in C# liest – Vollständige Anleitung zum Extrahiere
 url: /de/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Quittungen in C# liest – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Quittungs‑Bilder** programmgesteuert ausliest? Vielleicht entwickeln Sie eine Ausgaben‑Tracking‑App und müssen Positionen aus einem Foto einer Supermarkt‑Quittung extrahieren. In meiner Erfahrung ist der größte Schmerzpunkt, das verschwommene JPEG in strukturierte Daten zu verwandeln, die Sie tatsächlich nutzen können. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose OCR können Sie **Text aus Bild extrahieren** und dann **Bild zu JSON konvertieren** – fast wie Magie.
@@ -271,8 +267,3 @@ Mögliche nächste Schritte:
 - **Aspose OCR** durch eine andere Engine (Tesseract, Microsoft Azure OCR) ersetzen, falls Lizenzkosten ein Thema sind – behalten Sie einfach das gleiche „load image file C#“‑Muster bei.
 
 Experimentieren Sie, brechen Sie Dinge und kommen Sie dann hier für eine Auffrischung zurück. Wenn Sie auf Probleme stoßen, sind die Community (und die Aspose‑Foren) großartige Anlaufstellen. Viel Spaß beim Coden und beim Umwandeln von Papier‑Quittungen in saubere, durchsuchbare Daten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

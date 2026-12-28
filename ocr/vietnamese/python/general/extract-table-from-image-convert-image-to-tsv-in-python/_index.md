@@ -46,10 +46,6 @@ title: Trích xuất bảng từ hình ảnh – Chuyển đổi hình ảnh san
 url: /vi/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Bảng từ Hình ảnh – Chuyển Hình ảnh sang TSV trong Python
 
 Bạn đã bao giờ tự hỏi làm sao để trích xuất bảng từ hình ảnh mà không phải đau đầu không? Trong hướng dẫn này, chúng ta sẽ đi qua **cách trích xuất dữ liệu bảng** từ một bức ảnh bằng thư viện `aocr`, sau đó chuyển dữ liệu đó thành một tệp TSV gọn gàng. Không có phép màu, chỉ cần vài dòng Python và một chút xử lý hậu‑xử lý dựa trên AI.
@@ -262,7 +258,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
         writer = csv.writer(tsv_file, delimiter="\
 ```
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -270,8 +265,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

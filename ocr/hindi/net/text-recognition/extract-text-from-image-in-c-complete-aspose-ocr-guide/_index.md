@@ -24,10 +24,6 @@ title: C# में इमेज से टेक्स्ट निकाले
 url: /hi/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है लेकिन शुरुआत कहाँ से करें, यह नहीं पता था? आप अकेले नहीं हैं; कई डेवलपर्स स्कैन किए गए PDFs, मल्टी‑पेज TIFFs, या फोटो‑आधारित रसीदों से निपटते समय इस समस्या का सामना करते हैं। अच्छी खबर यह है कि Aspose OCR के साथ आप सिर्फ कुछ ही C# लाइनों में **स्कैन किए गए दस्तावेज़ का टेक्स्ट बदल** सकते हैं।
@@ -246,8 +242,3 @@ dotnet run
 बिना हिचकिचाहट प्रयोग करें: विभिन्न भाषाओं को आज़माएँ, JSON आउटपुट पर स्विच करें, या इस लॉजिक को वेब API में इंटीग्रेट करें जो अपलोड को रियल‑टाइम प्रोसेस करता है। मूल पैटर्न वही रहता है—लोड करें, पहचानें, इकट्ठा करें, और सहेजें।
 
 OCR, Aspose लाइसेंसिंग, या बड़े दस्तावेज़ बैच को संभालने के बारे में और सवाल हैं? नीचे कमेंट डालें या गहरी जानकारी के लिए Aspose की आधिकारिक डॉक्यूमेंटेशन देखें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,12 +42,6 @@ url: /ja/net/ocr-optimization/prepare-rectangles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 矩形で画像からテキストを抽出 – OCR ガイド
 
 ## はじめに
@@ -220,10 +214,3 @@ foreach (string s in result.RecognitionAreasText)
 - [OCR 画像認識で段落用矩形を抽出する方法](/ocr/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/)
 - [OCR 画像の実行 – OCR 画像認識で画像に OCR を実行する方法](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Aspose.OCR for .NET を使用して画像からテキストを抽出する方法](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

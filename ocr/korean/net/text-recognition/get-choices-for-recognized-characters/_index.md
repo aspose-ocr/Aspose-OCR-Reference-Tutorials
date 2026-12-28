@@ -49,10 +49,6 @@ url: /ko/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 후처리 – 문자 선택 가져오기
 
 ## 소개
@@ -214,14 +210,8 @@ A: 공식 Aspose 문서와 GitHub 저장소에 추가 예제와 전체 **Aspose 
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.OCR for .NET을 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/net/text-recognition/get-recognition-result/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/net/ocr-optimization/)
 - [허용 문자 지정 OCR – Aspose.OCR for .NET 사용](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

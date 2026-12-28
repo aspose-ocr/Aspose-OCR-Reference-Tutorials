@@ -59,10 +59,6 @@ title: 'Cách sử dụng Aspose: Chuyển đổi hình ảnh sang HTML với OC
 url: /vi/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose: Chuyển Đổi Hình Ảnh Sang HTML với OCR
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Aspose** để chuyển một bức ảnh đã quét thành HTML gọn gàng chưa? Có thể bạn có một trang tạp chí, một biên lai, hoặc một ghi chú viết tay và bạn cần giữ nguyên văn bản và bố cục để xuất bản trên web. Tin tốt là bạn không cần viết một trình phân tích tùy chỉnh hay đấu tranh với xử lý ảnh mức thấp—Aspose.OCR sẽ thực hiện phần việc nặng cho bạn.
@@ -265,7 +261,6 @@ Hãy thử, điều chỉnh các thiết lập và xem Aspose biến ảnh thàn
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -273,8 +268,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

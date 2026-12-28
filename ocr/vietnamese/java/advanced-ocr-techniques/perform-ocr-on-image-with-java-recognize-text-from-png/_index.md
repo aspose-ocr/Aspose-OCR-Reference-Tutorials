@@ -25,10 +25,6 @@ title: Thực hiện OCR trên hình ảnh bằng Java – Nhận dạng văn b�
 url: /vi/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh bằng Java – Nhận dạng văn bản từ PNG
 
 Bạn đã bao giờ cần **thực hiện OCR trên hình ảnh** nhưng luôn nhận được kết quả rối rắm? Bạn không phải là người duy nhất—các bản scan nhiễu, PNG độ tương phản thấp và phông chữ lạ có thể biến một tài liệu sạch thành một mớ ký tự.  
@@ -232,8 +228,3 @@ Bạn sẽ thấy **văn bản đã được sửa** được in ra, xác nhận
 ## Kết luận
 
 Chúng ta vừa đi qua một giải pháp toàn diện, từ đầu đến cuối, để **thực hiện OCR trên hình ảnh** bằng Aspose OCR cho Java. Bằng cách bật cờ sửa lỗi chính tả tích hợp, bạn có thể **cải thiện
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

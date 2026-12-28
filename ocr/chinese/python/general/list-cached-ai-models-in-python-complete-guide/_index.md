@@ -69,10 +69,6 @@ title: Python 中列出缓存的 AI 模型——完整指南
 url: /zh/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中列出缓存的 AI 模型 – 完整指南
 
 是否曾想过如何在工作站上 **列出缓存的 AI 模型**，而不必在晦涩的文件夹中翻找？你并不孤单。许多开发者在需要确认本地已经存储了哪些模型时会卡住，尤其是在带宽受限或离线部署的情况下。在本教程中，你将看到一种快速、无废话的方式来查询 AI SDK、打印缓存内容，并准确定位这些文件所在的位置。
@@ -308,8 +304,3 @@ Enter a model name to purge (or press Enter to skip):
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

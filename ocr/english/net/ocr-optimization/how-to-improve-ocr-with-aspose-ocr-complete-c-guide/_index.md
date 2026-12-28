@@ -23,10 +23,6 @@ title: How to Improve OCR with Aspose OCR – Complete C# Guide
 url: /net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Improve OCR with Aspose OCR – Complete C# Guide
 
 Ever wondered **how to improve OCR** results when the engine keeps misreading medical jargon or product codes? You’re not the only one. In many real‑world projects the out‑of‑the‑box model misses domain‑specific words, leading to a frustrating drop in **improve OCR accuracy**.  
@@ -252,8 +248,3 @@ Running this on a properly prepared image will produce clean, dictionary‑aware
 You now have a concrete answer to **how to improve OCR** using Aspose OCR’s custom dictionary feature. By feeding the engine the vocabulary it’s missing, you **improve OCR accuracy** without swapping out the engine or paying for cloud services.  
 
 Give it a try on your own datasets—swap out the medical terms for legal jargon, product SKUs, or any niche lexicon you need. The same pattern applies, and you’ll see immediate
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

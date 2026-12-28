@@ -28,10 +28,6 @@ title: Распознавание текста в ROI с Aspose OCR – учеб
 url: /ru/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста в ROI с Aspose OCR – Java Tutorial
 
 Когда‑то вам нужно **распознать текст в ROI**, но вы не знали, как изолировать нужную часть? Вы не одиноки. Будь то извлечение поля «Имя» из отсканированной формы или получение серийного номера с этикетки, фокусировка OCR на конкретной области экономит время и повышает точность.
@@ -201,14 +197,8 @@ System.out.println(testEngine.recognize());
 
 ---
 
-
 ## Что изучать дальше?
 
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text – Recognize Text from Image and Retrieve Text Area Rectangles](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

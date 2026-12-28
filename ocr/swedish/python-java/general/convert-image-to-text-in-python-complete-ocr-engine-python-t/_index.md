@@ -30,10 +30,6 @@ title: Konvertera bild till text i Python – Komplett OCR-motor Python-handledn
 url: /sv/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bild till text i Python – Komplett OCR-motor Python-handledning
 
 Har du någonsin behövt **convert image to text** men varit osäker på vilket bibliotek du ska lita på? Du är inte ensam—många utvecklare stöter på samma problem när de första gången försöker hämta tecken från ett skannat kvitto eller ett foto av ett skylt. De goda nyheterna? Pythons OCR-ekosystem gör jobbet nästan smärtfritt.
@@ -172,8 +168,6 @@ Dessa justeringar förvandlar ofta ett mediokert **python ocr example** till pro
 
 Nedan är det kompletta, färdiga skriptet som sätter ihop alla delar. Spara det som `convert_image_to_text.py` och kör `python convert_image_to_text.py`.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -181,8 +175,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

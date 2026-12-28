@@ -47,10 +47,6 @@ title: Définir le répertoire du modèle dans AsposeAI – Guide complet
 url: /fr/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le répertoire des modèles dans AsposeAI – Guide complet
 
 Vous vous êtes déjà demandé comment **définir le répertoire des modèles** pour AsposeAI sans devoir rechercher les fichiers manuellement ? Vous n'êtes pas le seul. Lorsque vous activez les téléchargements automatiques, la bibliothèque peut récupérer les derniers modèles à la volée, mais vous avez toujours besoin d'un endroit propre où les stocker. Dans ce tutoriel, nous allons parcourir la configuration d'AsposeAI afin qu'il **télécharge les modèles automatiquement** et **les mette en cache** où vous le souhaitez.
@@ -254,8 +250,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Définir le nombre de threads pour améliorer la précision OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

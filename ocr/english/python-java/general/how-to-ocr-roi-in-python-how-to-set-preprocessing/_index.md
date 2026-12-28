@@ -22,10 +22,6 @@ title: How to OCR ROI in Python – How to set preprocessing
 url: /python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR ROI in Python – How to set preprocessing
 
 Ever wondered **how to OCR ROI** in a noisy invoice image without pulling the whole page into memory? You're not the only one. In many real‑world projects we only need a handful of fields—customer name, address, totals—so scanning the entire document is overkill.  
@@ -210,8 +206,3 @@ You now have a complete, runnable example that shows **how to OCR ROI** in Pytho
 Ready for the next step? Try adjusting the ROI coordinates for a different document type, or experiment with additional preprocessing flags like `sharpen` or `noise_reduction`. The flexibility of Aspose OCR means you can tailor the pipeline to virtually any image quality.
 
 If you hit a snag, check the console output for empty regions and revisit the preprocessing settings. Happy coding, and may your OCR be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

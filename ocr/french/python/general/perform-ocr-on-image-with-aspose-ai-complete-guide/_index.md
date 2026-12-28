@@ -49,10 +49,6 @@ title: Effectuer la reconnaissance optique de caractères sur une image avec Asp
 url: /fr/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer la reconnaissance optique de caractères (OCR) sur une image avec Aspose AI – Guide complet
 
 Vous êtes-vous déjà demandé comment **perform OCR on image** sans vous battre avec des bibliothèques lourdes ? Dans de nombreuses applications réelles, il suffit d’extraire le texte d’une facture ou d’un reçu numérisé, puis éventuellement de le nettoyer avec un correcteur orthographique. La bonne nouvelle, c’est qu’Aspose AI rend cela très simple, et vous pouvez également **extract plain text from image** en un seul script lisible.
@@ -243,8 +239,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

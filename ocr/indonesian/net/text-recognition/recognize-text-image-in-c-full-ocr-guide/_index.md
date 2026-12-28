@@ -46,10 +46,6 @@ title: Mengenali gambar teks di C# – Panduan OCR Lengkap
 url: /id/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali gambar teks dalam C# – Tutorial OCR Lengkap
 
 Pernah bertanya-tanya bagaimana cara **recognize text image** langsung dari foto yang dipindai menggunakan C#? Anda tidak sendirian. Baik Anda mendigitalkan kwitansi lama, mengambil data dari kartu nama, atau sekadar mengubah pemindaian resolusi rendah menjadi teks yang dapat diedit, kemampuan mengekstrak teks dari gambar adalah trik berguna yang harus dimiliki setiap pengembang dalam kotak peralatannya.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

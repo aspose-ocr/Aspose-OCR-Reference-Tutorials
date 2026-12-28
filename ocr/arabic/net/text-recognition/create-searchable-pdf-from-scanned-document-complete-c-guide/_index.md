@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من مستند ممسوح ضو
 url: /ar/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من مستند ممسوح ضوئياً – دليل C# كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من مسح ورقي لكن لم تعرف من أين تبدأ؟ لست وحدك؛ كثير من المطورين يواجهون هذه المشكلة عندما يصادفون مجموعة من ملفات PDF التي تحتوي على صور فقط. الخبر السار هو أنه ببضع أسطر من C# و Aspose OCR يمكنك **تحويل PDF ممسوح**، استخراج النص المخفي، والحصول على ملف يتصرف كأي PDF أصلي.  
@@ -243,8 +239,3 @@ Console.WriteLine("✅ Plain text saved to extracted_text.txt");
 ما الخطوة التالية؟ جرّب معالجة دفعات في خدمة خلفية، جرب معالجة صورة مخصصة، أو اغذِ النص المستخرج إلى محرك بحث نص كامل. السماء هي الحد بمجرد إتقانك أساسيات **كيفية OCR PDF**.
 
 إذا وجدت هذا الدليل مفيدًا، شاركه، اترك تعليقًا حول حالتك، أو استكشف دروسنا الأخرى حول معالجة PDF وأتمتة المستندات. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Εκτέλεση OCR σε εικόνα με Python – Πλήρης οδ�
 url: /el/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα με Python – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε εικόνα** αρχεία αλλά να νιώσατε κολλημένοι στην πρώτη γραμμή κώδικα; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα σας δείξουμε ακριβώς πώς να **φορτώσετε εικόνα για OCR**, να ρυθμίσετε μια ελαφριά **μηχανή OCR**, και τελικά να **αναγνωρίσετε κείμενο από PNG** με λίγες μόνο εντολές.
@@ -200,8 +196,3 @@ Recognized text: SN12345
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Πώς να Χρησιμοποιήσετε το AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# में छवि को डेस्क्यू कैसे क�
 url: /hi/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू कैसे करें – पूर्ण OCR प्री‑प्रोसेसिंग गाइड
 
 क्या आपने कभी सोचा है **how to deskew image** फ़ाइलों के बारे में जो ऐसा लगती हैं जैसे वे हिलती हुई कैमरा से ली गई हों? शायद आपने एक टेढ़ी स्कैन को OCR इंजन में फीड करने की कोशिश की और गड़बड़ आउटपुट मिला। यह एक आम समस्या है—विशेषकर जब स्रोत चित्र दोनों ही tilted *और* noisy हो।  
@@ -228,8 +224,3 @@ class Program
 हमने एक पूर्ण C# समाधान को कवर किया जो **how to deskew image**, **remove noise from image**, **load image from file**, और अंत में **extract text from image** को Aspose.OCR के माध्यम से दिखाता है। कोड स्वयं‑समाहित है, टिप्पणी‑युक्त है, और प्रत्येक ऑपरेशन के “क्यों” को समझाता है—जिससे यह SEO‑फ्रेंडली और AI असिस्टेंट्स के लिए उद्धरण‑योग्य बनता है।
 
 इसे आज़माएँ, फ़िल्टर को ट्यून करें, और OCR इंजन को भारी काम करने दें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

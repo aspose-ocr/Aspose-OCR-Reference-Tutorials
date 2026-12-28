@@ -23,10 +23,6 @@ title: Hogyan ismerjünk fel kézírást Pythonban – Teljes útmutató
 url: /hu/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel kézírást Pythonban – Teljes útmutató
 
 Valaha szükséged volt **hogyan ismerjünk fel kézírást** egy Python projektben, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Kivonhatok szöveget egy beolvasott jegyzetből?” A jó hír, hogy a modern OCR könyvtárak ezt gyerekjátékra változtatják. Ebben az útmutatóban végigvezetünk a **kézírás felismerésének** folyamatán az Aspose OCR használatával, és megtanulod, hogyan **vonj ki kézírásos szöveget** megbízhatóan.
@@ -272,8 +268,3 @@ Természetesen. A `recognize_handwriting` függvény állapotmentes, így töké
 A következő lépésben felfedezheted a **handwritten text recognition python** lehetőségeit többnyelvű jegyzetekhez, vagy kombinálhatod az OCR-t természetes nyelvfeldolgozással, hogy automatikusan összefoglalja a megbeszélések jegyzeteit. A lehetőségek végtelenek – próbáld ki, és hagyd, hogy a kódod életre keltse a firkókat.
 
 Boldog kódolást, és nyugodtan tedd fel kérdéseidet a megjegyzésekben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

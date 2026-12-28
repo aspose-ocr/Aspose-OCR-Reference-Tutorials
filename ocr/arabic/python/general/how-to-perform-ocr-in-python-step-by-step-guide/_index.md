@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR في بايثون – دليل خطوة بخط�
 url: /ar/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تقوم بإجراء OCR في بايثون – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **إجراء OCR** على لقطة شاشة تحتوي على أحرف لاتينية وسيريلية؟ لست وحدك. في العديد من المشاريع—سواء كان ذلك لتحويل الإيصالات إلى نص، فهرسة مستندات متعددة اللغات، أو بناء أرشيف قابل للبحث—**كيفية إجراء OCR** تصبح سؤالًا محوريًا بسرعة.  
@@ -228,8 +224,3 @@ python ocr_demo.py path/to/multilingual.png
 - دمج خطوة OCR في واجهة Flask API ليتمكن الخدمات الأخرى من استدعائها.  
 
 إذا صادفت أي صعوبات، فإن مجتمع معظم مكتبات OCR نشط—ابحث عن “ocr library language pack installation” أو اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتحويل الصور إلى نص قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

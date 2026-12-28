@@ -23,10 +23,6 @@ title: كيفية سرد النماذج في Aspose OCR AI – دليل بايث
 url: /ar/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية سرد النماذج في Aspose OCR AI – دليل Python
 
 هل تساءلت يومًا **كيف تقوم بسرد النماذج** المثبتة بالفعل على جهازك عند العمل مع Aspose OCR AI؟ لست الوحيد الذي يواجه هذه المشكلة. في العديد من المشاريع تحتاج إلى التحقق من مجلد النماذج، تأكيد النماذج الموجودة، أو حتى تصحيح مشكلة نموذج مفقود—كل ذلك دون مغادرة بيئة Python REPL.
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 ![لقطة شاشة لكيفية سرد النماذج](https://example.com/images/how-to-list-models.png "كيفية سرد النماذج")
 
 *نص بديل الصورة:* **لقطة شاشة لكيفية سرد النماذج** (يفي بمتطلبات الكلمة المفتاحية الأساسية).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

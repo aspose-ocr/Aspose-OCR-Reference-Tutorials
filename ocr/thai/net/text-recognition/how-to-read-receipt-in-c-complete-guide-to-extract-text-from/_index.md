@@ -24,10 +24,6 @@ title: วิธีอ่านใบเสร็จใน C# – คู่ม�
 url: /th/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านใบเสร็จใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีอ่านใบเสร็จ** จากรูปภาพโดยอัตโนมัติหรือไม่? บางทีคุณอาจกำลังสร้างแอปติดตามค่าใช้จ่ายและต้องการดึงรายการจากรูปถ่ายใบเสร็จของร้านค้า ประสบการณ์ของผมบอกว่า ปัญหาที่ใหญ่ที่สุดคือการเปลี่ยน JPEG ที่เบลอให้เป็นข้อมูลโครงสร้างที่คุณสามารถใช้งานได้ ข่าวดีคือ ด้วยบรรทัดโค้ด C# ไม่กี่บรรทัดและ Aspose OCR คุณสามารถ **extract text from image** แล้ว **convert image to JSON** ได้อย่างเหมือนเวทมนตร์
@@ -269,8 +265,3 @@ namespace ReceiptReaderDemo
 - **Swap Aspose OCR** เป็นเอนจินอื่น (Tesseract, Microsoft Azure OCR) หากกังวลเรื่องลิขสิทธิ์—แค่รักษาแพทเทิร์น “load image file C#” เดิมไว้
 
 ลองทำ, ทดลองทำให้พัง, แล้วกลับมาที่นี่เพื่อรีเฟรชความรู้ หากเจออุปสรรค ชุมชน (และฟอรั่ม Aspose) เป็นแหล่งที่ดีในการถามคำถาม ขอให้เขียนโค้ดอย่างสนุกและเปลี่ยนใบเสร็จกระดาษให้กลายเป็นข้อมูลที่ค้นหาได้ง่าย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

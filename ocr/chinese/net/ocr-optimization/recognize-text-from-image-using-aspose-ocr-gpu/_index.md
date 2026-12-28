@@ -51,10 +51,6 @@ title: 使用 Aspose OCR GPU 从图像中识别文本
 url: /zh/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR GPU 识别图像中的文本
 
 有没有想过在不编写上千行代码的情况下 **识别图像中的文本**？你并不是唯一有此需求的人。无论是扫描收据以用于费用报告，还是将手写笔记转换为可搜索的 PDF，从图片中获取干净的纯文本都是常见需求。
@@ -252,8 +248,3 @@ ocrEngine.Settings.Language = OcrLanguage.French;
 - [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
 - [使用 Aspose.OCR for .NET 进行 OCR 优化提取图像文本](/ocr/english/net/ocr-optimization/)
 - [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Preprocesar OCR de imágenes en C# – Guía completa para la extracción
 url: /es/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocesar OCR de Imagen – Extracción de Texto Limpio y con Contraste Mejorado en C#
 
 ¿Alguna vez necesitaste **preprocess image OCR** porque la foto de origen está sesgada, ruidosa o simplemente es difícil de leer? No estás solo. En muchos proyectos del mundo real —piensa en escanear recibos, digitalizar documentos antiguos o alimentar datos a una canalización de aprendizaje automático—la imagen cruda rara vez sale perfectamente pulida.  
@@ -218,8 +214,3 @@ Acabamos de **preprocess image OCR** de principio a fin: cargar el archivo, **el
 
 *Imagen que ilustra la cadena de preprocesamiento*  
 ![flujo de trabajo de preprocess image OCR](https://example.com/ocr-workflow.png "flujo de trabajo de preprocess image OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

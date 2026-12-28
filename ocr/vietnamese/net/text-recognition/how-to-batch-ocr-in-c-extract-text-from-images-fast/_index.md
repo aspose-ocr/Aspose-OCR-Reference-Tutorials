@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt trong C# – Trích xuất văn bả
 url: /vi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt trong C# – Trích xuất văn bản từ hình ảnh nhanh chóng
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** khi có hàng trăm bức ảnh nằm trong một thư mục chưa? Bạn không phải là người duy nhất—các nhà phát triển liên tục hỏi cách trích xuất văn bản từ hình ảnh mà không phải viết vòng lặp cho từng tệp. Tin tốt là Aspose.OCR cung cấp cho bạn một cách sạch sẽ, sẵn sàng song song để **chuyển đổi hình ảnh thành văn bản** chỉ trong vài dòng C#.
@@ -264,8 +260,3 @@ Chúng ta vừa khám phá **cách thực hiện OCR hàng loạt** trong C# b�
 Sẵn sàng bước tiếp? Hãy thử thay `OcrOutputFormat.PlainText` bằng `SearchablePdf` và xem việc tạo PDF có thể tìm kiếm dễ dàng như thế nào. Hoặc thử các giá trị `MaxDegreeOfParallelism` khác nhau để khai thác tối đa mọi mili giây trên máy đa lõi.
 
 Nếu gặp khó khăn, hãy kiểm tra lại đường dẫn thư mục, đảm bảo các ảnh có thể đọc được, và xác nhận enum ngôn ngữ khớp với văn bản trong ảnh của bạn. Chúc lập trình vui vẻ, và chúc các batch OCR của bạn nhanh chóng và chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

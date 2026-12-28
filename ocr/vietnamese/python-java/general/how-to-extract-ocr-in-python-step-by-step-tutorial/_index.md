@@ -22,10 +22,6 @@ title: Cách trích xuất OCR trong Python – Hướng dẫn từng bước
 url: /vi/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách trích xuất OCR trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách trích xuất OCR** từ một biên lai mờ hoặc một hoá đơn đã quét chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi cần văn bản sạch, có thể đọc được bằng máy từ hình ảnh. Tin tốt là gì? Chỉ với vài dòng Python, bạn có thể biến một bức ảnh biên lai thành văn bản có độ tin cậy cao và có thể tìm kiếm.
@@ -201,8 +197,3 @@ Mỗi chủ đề này tự nhiên bao gồm các từ khóa phụ của chúng 
 Chúng ta vừa đi qua một **python ocr example** hoàn chỉnh, cho thấy **cách trích xuất OCR** văn bản từ ảnh biên lai, lọc bỏ các ký tự độ tin cậy thấp, và xuất kết quả sạch. Các bước đơn giản, mã tự chứa, và cách tiếp cận đủ linh hoạt để áp dụng cho các dự án lớn hơn.
 
 Hãy thử với các biên lai của bạn, điều chỉnh ngưỡng độ tin cậy, và sau đó mở rộng lên xử lý hàng loạt. Nếu gặp những bất thường—như logo mờ hoặc phông chữ lạ—hãy nhớ các mẹo trường hợp đặc biệt ở trên. Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

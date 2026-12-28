@@ -25,10 +25,6 @@ title: OCR auf Bild ausführen – Ergebnisse bereinigen und Bounding‑Box‑Ko
 url: /de/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild ausführen – Ergebnisse bereinigen und Begrenzungsbox‑Koordinaten anzeigen
 
 Haben Sie jemals **OCR auf Bild**‑Dateien ausführen müssen, aber immer wieder unordentlichen Text erhalten und nicht sicher sein können, wo jedes Wort im Bild liegt? Sie sind nicht allein. In vielen Projekten – Rechnungsdigitalisierung, Belegscan oder einfache Textextraktion – ist die Roh‑OCR‑Ausgabe nur das erste Hindernis. Die gute Nachricht? Sie können diese Ausgabe bereinigen und sofort die Begrenzungsbox‑Koordinaten jeder Region sehen, ohne eine Menge Boiler‑Plate‑Code zu schreiben.
@@ -180,8 +176,3 @@ Sie haben gerade **how to perform OCR on image** gelernt, die Rohausgabe bereini
 Wenn Sie auf Eigenheiten stoßen, denken Sie daran, dass der größte Gewinn aus einem soliden Nachbearbeitungsschritt resultiert; ein bereinigter String ist viel einfacher zu verarbeiten als ein Rohdump von Zeichen.
 
 Viel Spaß beim Coden, und mögen Ihre OCR‑Pipelines stets ordentlich sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

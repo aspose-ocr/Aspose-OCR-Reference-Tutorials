@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα σε C# – Πλήρ�
 url: /el/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα σε C# – Πλήρες Μάθημα OCR
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει ταχύτητα *και* ακρίβεια; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν pipelines ψηφιοποίησης εγγράφων. Τα καλά νέα; Με το Aspose OCR μπορείτε να εξάγετε κείμενο από πρακτικά οποιοδήποτε bitmap, και με λίγες γραμμές κώδικα θα έχετε επιτάχυνση GPU να λειτουργεί στο παρασκήνιο.
@@ -205,8 +201,3 @@ A: Ορίστε `ocrEngine.Language = OcrLanguage.Spanish` (ή οποιαδήπ�
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να απενεργοποιήσετε τη σημαία GPU για να δείτε τη διαφορά στην απόδοση, ή πειραματιστείτε με διαφορετικές μορφές εικόνας όπως PNG ή JPEG. Ο ουρανός είναι το όριο—καλή προγραμματιστική!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

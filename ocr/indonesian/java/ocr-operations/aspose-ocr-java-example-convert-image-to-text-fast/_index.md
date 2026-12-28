@@ -22,10 +22,6 @@ title: Contoh Aspose OCR Java – Konversi Gambar ke Teks dengan Cepat
 url: /id/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example – Mengonversi Gambar ke Teks dengan Cepat
 
 Pernah membutuhkan **aspose ocr java example** yang benar‑benar bekerja langsung? Anda bukan satu‑satunya—para pengembang terus bertanya *bagaimana cara mengekstrak teks* dari tangkapan layar, faktur yang dipindai, atau catatan tulisan tangan tanpa membuat rambut mereka rontok.  
@@ -222,8 +218,3 @@ Apa selanjutnya? Coba ganti kode bahasa menjadi `"en"` untuk bahasa Inggris, ber
 Ada pertanyaan atau gambar sulit yang tidak dapat diproses? Tinggalkan komentar di bawah—selamat coding!  
 
 ![contoh output aspose ocr java](https://example.com/placeholder.png "Tangkapan layar output konsol yang menampilkan teks Ukraina")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: إنشاء مسجل وحدة تحكم في C# – دليل كامل لت�
 url: /ar/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مسجل وحدة تحكم في C# – دليل كامل لتمكين التحميل التلقائي وتصحيح نص OCR
 
 هل تساءلت يوماً كيف **تنشئ مسجل وحدة تحكم** في تطبيق .NET Console بينما تسمح لمحرك Aspose AI بتحميل نموذجه تلقائيًا؟ إذا كنت تواجه نص OCR غير ثابت، فأنت لست وحدك. في هذا الدرس سنقوم بتهيئة مسجل بسيط، وتفعيل **enable auto download** لنموذج AI، وأخيرًا **correct OCR text** باستخدام معالج التدقيق الإملائي من Aspose. في النهاية ستحصل على مثال جاهز للتنفيذ يقوم بكل ذلك دون أي خطوات غامضة.
@@ -345,7 +341,6 @@ This is a test
 
 1. **معالجة دفعات**
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -353,8 +348,3 @@ This is a test
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

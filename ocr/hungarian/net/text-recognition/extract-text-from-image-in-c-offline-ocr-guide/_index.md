@@ -22,10 +22,6 @@ title: Kép szövegének kinyerése C#-ban – Offline OCR útmutató
 url: /hu/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből C#-ban – Offline OCR útmutató
 
 Szükséged volt már **szöveg kinyerésére képből**, de utáltad a fájlok interneten keresztüli küldésének gondolatát? Nem vagy egyedül. Sok szabályozott iparágban az adatok nem hagyhatják el a helyszínt, ezért egy offline OCR megoldás elengedhetetlen. Ez az útmutató pontosan megmutatja, hogyan lehet szöveget kinyerni képből C#-ban az Aspose OCR offline módjával – hálózati hívások nélkül, csak tiszta helyi feldolgozás.
@@ -190,8 +186,3 @@ Ezek a kiterjesztések is magukban foglalják a képfájl betöltését C#‑ban
 - Hívd meg a `Recognize()`‑t, és sikeresen **szöveget nyertél ki képből**.
 
 Próbáld ki, módosítsd a nyelvi tömböt, és nézd meg, milyen gyorsan alakíthatod a beolvasott dokumentumokat kereshető szöveggé. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

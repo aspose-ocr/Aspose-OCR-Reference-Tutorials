@@ -22,10 +22,6 @@ title: How to Batch OCR in C# – Extract Text from Images Quickly
 url: /net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Batch OCR in C# – Full Step‑by‑Step Guide
 
 Ever wondered **how to batch OCR** a whole folder of pictures without writing a separate program for each file? You're not the only one. Many developers hit a wall when they need to pull text out of dozens—or even thousands—of scanned pages, receipts, or screenshots. The good news? With Aspose.OCR you can automate the whole pipeline, **extract text from images**, and **convert images to txt** with just a handful of lines.
@@ -220,8 +216,3 @@ If you’re curious about post‑processing, check out tutorials on “Parsing O
 ---
 
 **Happy coding!** Feel free to tweak the parallelism, add more preprocessing steps, or wrap the whole thing in a Windows service for continuous monitoring. The sky’s the limit when you combine Aspose.OCR’s batch capabilities with a little .NET ingenuity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Comment activer forms c# et extraire des tableaux avec OCR en C#
 url: /fr/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer les formulaires c# et extraire des tableaux avec OCR en C#
 
 Si vous devez **activer les formulaires c#** lors du traitement de factures, reçus ou de tout scan structuré, ce guide vous montre exactement comment le faire. Vous apprendrez également **comment extraire des tableaux c#** de la même image et exécuter l’OCR sur l’image en un seul appel. À la fin du tutoriel, vous disposerez d’un programme console C# prêt à l’emploi qui détecte les tableaux, extrait les paires clé‑valeur et affiche tout dans la console.
@@ -322,11 +318,3 @@ public class OcrDemo
 - [Comment appliquer une licence dans Aspose OCR étape par étape guide C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Comment activer le GPU pour Aspose OCR guide étape par étape](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

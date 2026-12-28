@@ -22,10 +22,6 @@ title: Cách chạy OCR trên PDF – Hướng dẫn từng bước với chế 
 url: /vi/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trên PDF – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một tệp PDF đa ngôn ngữ chứa chữ viết tay lộn xộn chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như số hoá hoá đơn hoặc lưu trữ các lá thư lịch sử—việc trích xuất văn bản thuần túy không đủ. Hướng dẫn này sẽ chỉ cho bạn cách chạy OCR trên PDF, tải PDF OCR, chuyển sang chế độ OCR chữ viết tay, và sau đó tinh chỉnh kết quả bằng một **mô hình OCR của Hugging Face** để sửa lỗi chính tả và ngữ pháp.
@@ -194,8 +190,3 @@ Hãy thử nghiệm với các tài liệu của bạn, khám phá các mô hìn
 - Tìm hiểu sâu hơn về các kỹ thuật lượng tử hoá của Hugging Face để giảm kích thước mô hình hơn nữa.  
 
 Chúc bạn hack OCR vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

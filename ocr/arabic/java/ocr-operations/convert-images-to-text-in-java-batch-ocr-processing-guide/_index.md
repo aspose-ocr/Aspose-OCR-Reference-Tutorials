@@ -53,10 +53,6 @@ title: كيفية استخراج النص من png في Java – دليل OCR ا
 url: /ar/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص من png في Java – دليل OCR الدفعي
 
 إذا كنت قد احتجت يومًا إلى **extract text from png** ولكنك لم تكن متأكدًا من كيفية توسيع العملية إلى ما بعد عدد قليل من الصور، فأنت في المكان الصحيح. يبدأ العديد من المطورين باستدعاء OCR لصورة واحدة بسرعة ويواجهون جدران أداء عندما ينمو المجلد إلى عشرات أو مئات الملفات. باستخدام Aspose OCR for Java يمكنك إنشاء خط أنابيب OCR دفعي قوي يمشي عبر دليل، يفلتر فقط أنواع الصور التي تهمك، ينفذ التعرف بشكل متوازي، ويعيد النتائج بنفس ترتيب ملفات المصدر. بنهاية هذا الدليل ستحصل على مقتطف Java جاهز للإسقاط يتعامل مع **batch OCR processing** بشكل موثوق وفعال.
@@ -275,11 +271,6 @@ public class BatchOcrDemo {
 **تم الاختبار مع:** Aspose OCR for Java 24.10  
 **المؤلف:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -436,11 +427,3 @@ public class BatchParallelExample {
 - [تحويل الصور إلى نص في دليل معالجة OCR الدفعي بـ Java](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [قراءة النص من الصورة في Java – دليل Aspose OCR الكامل](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [استخراج النص من الصور باستخدام Aspose.OCR – الأحرف المسموح بها](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

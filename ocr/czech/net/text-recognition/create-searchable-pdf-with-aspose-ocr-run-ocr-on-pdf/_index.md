@@ -52,10 +52,6 @@ title: Vytvořte prohledávatelný PDF pomocí Aspose OCR – Proveďte OCR na P
 url: /cs/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF pomocí Aspose OCR – Spuštění OCR na PDF
 
 Už jste někdy potřebovali **create searchable PDF** soubory ze zásobníku naskenovaných dokumentů? Nejste v tom sami. V mnoha kancelářských pracovních postupech je jedinou překážkou mezi vámi a plně prohledávatelným archivem několik řádků kódu, které spustí OCR na PDF stránkách.  
@@ -292,8 +288,3 @@ Neváhejte upravit ukázku, integrovat ji do vašeho pipeline pro správu dokume
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

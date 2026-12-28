@@ -23,10 +23,6 @@ title: Chạy OCR trên hình ảnh – Hướng dẫn toàn diện về trích 
 url: /vi/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên hình ảnh – Hướng dẫn đầy đủ về Trích xuất Văn bản có cấu trúc
 
 Bạn đã bao giờ cần **run OCR on image** trên các tệp hình ảnh nhưng không chắc làm sao để giữ nguyên vị trí chính xác của từng từ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—quét biên lai, số hoá biểu mẫu, hoặc kiểm thử UI—bạn không chỉ cần văn bản thô mà còn cần các bounding box cho biết mỗi dòng nằm ở đâu trên ảnh.  
@@ -247,8 +243,3 @@ Bây giờ bạn đã có một giải pháp vững chắc, tự chứa để **
 Tiếp theo? Hãy thử thay thế engine `aocr` bằng một thư viện khác (Tesseract, EasyOCR) và xem cách đầu ra có cấu trúc của chúng khác nhau như thế nào. Thử nghiệm các chiến lược post‑processing khác nhau, như kiểm tra chính tả hoặc bộ lọc regex tùy chỉnh, để nâng cao độ chính xác cho lĩnh vực của bạn. Và nếu bạn đang xây dựng một pipeline lớn hơn, hãy cân nhắc lưu trữ các cặp `(text, bounds)` trong cơ sở dữ liệu để phân tích sau này.
 
 Chúc lập trình vui vẻ, và chúc các dự án OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

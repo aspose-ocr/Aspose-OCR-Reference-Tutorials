@@ -24,10 +24,6 @@ title: Wsadowkie OCR obrazów w C# – Pełny przewodnik po wyodrębnianiu tekst
 url: /pl/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wsadowkie OCR obrazów w C# – Pełny przewodnik po wyodrębnianiu tekstu
 
 Kiedykolwiek potrzebowałeś **wsadowkiego OCR obrazów**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy po raz pierwszy próbują **wyodrębnić tekst z obrazów** masowo. Dobrą wiadomością jest to, że kilka linii C# i Aspose.OCR pozwoli zamienić folder pełen zdjęć w schludne pliki `.txt` w mgnieniu oka.
@@ -165,8 +161,3 @@ Kolejne kroki? Spróbuj dodać prosty interfejs UI przy użyciu WinForms lub WPF
 Miłego kodowania i niech Twoje wsadowe OCR będą wolne od błędów!  
 
 ![Diagram procesu wsadowego OCR obrazów](batch-ocr-images-diagram.png "Przebieg wsadowego OCR obrazów")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

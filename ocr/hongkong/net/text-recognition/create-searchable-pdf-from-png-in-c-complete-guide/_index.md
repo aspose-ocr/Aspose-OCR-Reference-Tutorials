@@ -21,10 +21,6 @@ title: 使用 C# 從 PNG 建立可搜尋的 PDF – 完整指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 PNG 建立可搜尋 PDF – 完整指南
 
 需要 **從 PNG 檔案建立可搜尋的 PDF** 嗎？你並不孤單——許多開發者在想要讓掃描圖像同時可檢視 **且** 可文字搜尋時，常會卡在這裡。在本教學中，我們將完整走過整個流程：**將影像轉成 PDF**、執行 OCR **從 png 中擷取文字**，最後儲存為符合 **PDF/A‑2b** 標準的可搜尋文件。
@@ -216,8 +212,3 @@ class Program
 4. 儲存檔案並驗證可搜尋層。
 
 試試看、調整參數，你很快就能擁有一條穩定的管線，將任何掃描影像轉換成符合保存需求的可搜尋 PDF。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

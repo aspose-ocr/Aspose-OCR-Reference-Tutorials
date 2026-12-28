@@ -51,10 +51,6 @@ title: Riconoscere il testo da JPG usando Aspose OCR in Java
 url: /it/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere testo da jpg usando Aspose OCR in Java – Guida completa
 
 Ti è mai capitato di dover **riconoscere testo da jpg** ma non sapevi quale libreria fosse la più semplice? Non sei solo. Che tu stia digitalizzando vecchie fatture, estraendo dati da moduli scannerizzati o semplicemente curioso di trasformare le foto in stringhe ricercabili, questo tutorial mostra esattamente come **caricare immagine per OCR**, **estrarre testo dall'immagine** e **convertire immagine in testo** con Aspose OCR in Java.
@@ -246,8 +242,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (uguale allo snippet precedente, con eventuali modifiche)
 
-
-
 ## Cosa Dovresti Imparare Dopo
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -255,8 +249,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [riconoscere immagine di testo con Aspose OCR – Tutorial OCR Java completo](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Come eseguire OCR su testo di immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Estrarre testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

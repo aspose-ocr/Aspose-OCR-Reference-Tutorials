@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn Python
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đối mặt với việc chuyển đổi các tệp PDF đã quét, ảnh chụp màn hình nhiễu, hoặc biên lai chụp ảnh thành các chuỗi có thể tìm kiếm và chỉnh sửa.  
@@ -261,8 +257,3 @@ Trong hướng dẫn này, chúng tôi đã chỉ cho bạn cách **trích xuấ
 Sẵn sàng cho bước tiếp theo? Hãy cân nhắc kết hợp pipeline OCR này với một công cụ gộp PDF để tạo PDF có thể tìm kiếm, hoặc kết nối nó với trigger lưu trữ đám mây để mỗi bản quét được tải lên đều được xử lý ngay lập tức. Bầu trời là giới hạn, và bạn đã có nền tảng vững chắc để xây dựng.
 
 Có câu hỏi hoặc ý tưởng cải tiến? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: ตัวอย่าง OCR ด้วย Java – โหลดภาพ�
 url: /th/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Java OCR – โหลดภาพและจดจำข้อความด้วย Aspose
 
 เคยสงสัยไหมว่า **java ocr example** วิธีเร็ว ๆ ในการดึงข้อความออกจากรูปภาพ? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องแปลงใบเสร็จสแกน, บัตรประชาชน, หรือแม้แต่ภาพหน้าจอให้เป็นสตริงที่แก้ไขได้อย่างต่อเนื่อง ข่าวดีคือ? ด้วย Aspose.OCR for Java คุณสามารถโหลดภาพ, รัน OCR, และรับข้อความที่สะอาดได้ในไม่กี่บรรทัด
@@ -231,8 +227,3 @@ A: มี. `result.getWords()` คืนคอลเลกชันที่แ�
 - [จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ Java OCR ฉบับเต็ม](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

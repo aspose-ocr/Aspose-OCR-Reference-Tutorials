@@ -24,10 +24,6 @@ title: OCR uitvoeren op PNG met GPU – Complete C#-gids
 url: /nl/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op PNG met GPU – Complete C#‑gids
 
 Heb je ooit **OCR op PNG**‑bestanden moeten uitvoeren maar liep je tegen prestatieproblemen aan? Je bent niet de enige. In veel real‑world pipelines kan één enkele high‑resolution PNG een CPU‑enige OCR‑engine vertragen, waardoor een snelle lookup verandert in een minuut‑lange wachttijd.  
@@ -268,8 +264,3 @@ Vanaf hier kun je:
 Onthoud, de sleutel is niet alleen de code maar ook het begrijpen waarom elke instelling belangrijk is. Als je weet hoe je **GPU‑geheugenlimiet** moet instellen en wanneer je moet terugvallen op CPU, bouw je OCR‑oplossingen die elegant schalen.
 
 Heb je vragen over een specifieke PNG‑grootte, multi‑page TIFF’s, of het troubleshooten van GPU‑fouten? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

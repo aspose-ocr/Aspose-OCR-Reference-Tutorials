@@ -54,10 +54,6 @@ title: تحميل نموذج GGUF في بايثون – تكوين نموذج Hu
 url: /ar/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل نموذج GGUF في بايثون – تكوين نموذج Hugging Face
 
 هل تساءلت يوماً كيف **load GGUF model python** دون الحاجة إلى أدوات سطر أوامر غامضة؟ لست وحدك. في كثير من المشاريع، العقبة الأكبر هي تشغيل ملف GGUF مضغوط بكفاءة على جهاز محلي، خاصة عندما تحتاج إلى نافذة سياق أكبر للمطالبات الطويلة.  
@@ -216,8 +212,3 @@ scattering, gives the sky its characteristic blue hue during daylight.
 - [كيفية ضبط الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
 - [كيفية استخراج نص الصورة باستخدام لغة معينة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

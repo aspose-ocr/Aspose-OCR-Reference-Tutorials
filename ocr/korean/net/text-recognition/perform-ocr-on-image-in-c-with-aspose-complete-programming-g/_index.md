@@ -47,10 +47,6 @@ title: C#에서 Aspose를 사용한 이미지 OCR 수행 – 완전한 프로그
 url: /ko/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지에 OCR 수행 – 완전한 프로그래밍 가이드
 
 이미지 파일에 **perform OCR on image**(OCR 수행) 해야 할 때가 있었지만 원시 픽셀을 사용 가능한 텍스트로 변환하는 방법을 몰랐나요? 당신만 그런 것이 아닙니다. 영수증을 스캔하거나, 여권에서 데이터를 추출하거나, 오래된 문서를 디지털화하든, 프로그래밍 방식으로 **perform OCR on image** 데이터를 처리할 수 있는 능력은 모든 .NET 개발자에게 게임 체인저입니다.
@@ -251,8 +247,3 @@ class JsonResultDemo
 - [이미지 인식에서 JSON 결과를 위한 Aspose OCR 사용 방법](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR for .NET을 사용하여 이미지에서 텍스트 추출하기](/ocr/english/net/text-recognition/get-recognition-result/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

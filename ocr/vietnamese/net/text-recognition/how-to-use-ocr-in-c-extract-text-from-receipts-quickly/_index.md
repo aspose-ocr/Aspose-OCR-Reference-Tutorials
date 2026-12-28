@@ -23,10 +23,6 @@ title: cách sử dụng OCR trong C# – Trích xuất văn bản từ biên la
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Trích xuất văn bản từ biên lai nhanh chóng
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy dữ liệu trực tiếp từ một bức ảnh biên lai mua hàng chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp nhỏ, nút thắt là việc chuyển đổi một tệp PNG mờ thành văn bản có cấu trúc mà bạn có thể thực sự làm việc.
@@ -227,8 +223,3 @@ A: Tạo một vòng lặp `Parallel.ForEach` và tái sử dụng một thể h
 
 **Q: Điều này có hoạt động với ảnh chụp bằng điện thoại di động ở góc nghiêng không?**  
 A: Engine bao gồm chức năng cân chỉnh cơ bản, nhưng với ảnh nghiêng mạnh bạn có thể tiền xử lý bằng thư viện xử lý ảnh (ví dụ, OpenCV) để làm thẳng biên lai trước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

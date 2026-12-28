@@ -26,10 +26,6 @@ title: Ekstrak Teks dari PNG – OCR Paralel Cepat dengan Python dan Aspose
 url: /id/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PNG – OCR Paralel Cepat dengan Python
 
 Pernah perlu **mengekstrak teks dari PNG** tetapi menemukan OCR satu‑thread sangat lambat? Anda tidak sendirian. Baik Anda mendigitalkan tumpukan struk yang dipindai atau mengubah slide kuliah menjadi PDF yang dapat dicari, kendala biasanya terletak pada langkah OCR itu sendiri.  
@@ -244,8 +240,3 @@ Jika Anda siap melangkah lebih jauh, coba:
 Ingat, kunci OCR berperforma tinggi bukan hanya mesin yang lebih cepat—tetapi juga cara memberi mesin kerja secara yang memaksimalkan konkruensi. Dengan pola yang ditunjukkan di sini, Anda dapat menangani puluhan bahkan ratusan pemindaian PNG dengan perubahan kode minimal.
 
 Selamat coding, dan semoga PDF Anda selalu dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

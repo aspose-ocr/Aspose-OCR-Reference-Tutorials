@@ -75,10 +75,6 @@ title: Come scaricare la lingua OCR ed estrarre il testo da un'immagine
 url: /it/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come scaricare la lingua OCR ed estrarre testo da un'immagine
 
 Se hai bisogno di **download OCR language** risorse e di estrarre testo da un'immagine, questa guida ti mostra esattamente come farlo con Aspose.OCR. Che la sorgente sia un PNG contenente caratteri cirillici o qualsiasi altro formato supportato, otterrai una soluzione completa e eseguibile.
@@ -273,8 +269,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

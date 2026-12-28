@@ -55,10 +55,6 @@ title: Fixed thread pool java – OCR song song cho PNG
 url: /vi/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixed thread pool java – OCR song song cho PNG
 
 Nếu bạn cần **tăng tốc OCR trên một bộ sưu tập lớn các tệp PNG**, một **fixed thread pool java** cung cấp khả năng đồng thời bạn cần đồng thời giữ việc sử dụng tài nguyên dự đoán được. Trong hướng dẫn này, bạn sẽ học cách **trích xuất văn bản từ PNG** ảnh một cách song song, **chuyển đổi văn bản các trang đã quét** thành các chuỗi sạch, và **tắt dịch vụ executor** một cách đúng cách để ứng dụng của bạn thoát một cách nhẹ nhàng. Bạn sẽ thấy tại sao cách tiếp cận này mở rộng trên CPU đa nhân và cách Aspose OCR làm cho việc triển khai trở nên đơn giản.
@@ -245,10 +241,3 @@ Bằng cách kết hợp **fixed thread pool java** với `OcrEngine` thread‑s
 - [Tạo Fixed Thread Pool cho OCR Song Song trong Java](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [OCR Hình ảnh Hàng loạt trong Java - Trích xuất Văn bản từ Tệp PNG Nhanh](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Chuyển Đổi Hình ảnh Thành Văn bản trong Java - Hướng dẫn Xử lý OCR Hàng loạt](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

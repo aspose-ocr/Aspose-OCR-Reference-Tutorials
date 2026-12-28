@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 去除背景 – 完整 GPU 指南
 url: /zh-hant/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remove background ocr with Aspose OCR – 完整 GPU 指南
 
 有沒有想過在需要從雜訊掃描中提取文字時，如何**remove background ocr**？你並不孤單。在許多實務專案中，背景雜訊會讓 OCR 結果幾乎無法閱讀，而僅使用 CPU 的流程速度緩慢。此指南將向你展示一種快速、GPU 加速的方式來*remove background ocr*，並從影像中取得乾淨的文字。
@@ -209,8 +205,3 @@ Aspose OCR 需要相容 CUDA 的 GPU。若使用舊版顯示卡，可改用 CPU 
 你剛剛已掌握使用 Aspose OCR 在 GPU 上的 **remove background ocr**。透過選擇適當的 GPU 裝置、設定針對性的 **preprocess image ocr** 流程，並執行辨識步驟，即可可靠地從雜訊掃描中 **extract text image** 資料。上方完整且可執行的範例為你建立更大型文件處理管線奠定堅實基礎，無論是合約、發票或檔案照片皆適用。
 
 準備好接受下一個挑戰了嗎？可將此方法與 Aspose 的 PDF 轉換工具結合，對整個 PDF 文件集執行 OCR，或嘗試平行 GPU 串流以達到大規模吞吐量。沒有極限—祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

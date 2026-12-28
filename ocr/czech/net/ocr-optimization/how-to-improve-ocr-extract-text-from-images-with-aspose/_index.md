@@ -22,10 +22,6 @@ title: Jak vylepšit OCR – Extrahovat text z obrázků pomocí Aspose
 url: /cs/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit OCR – Extrahování textu z obrázků pomocí Aspose
 
 Už jste se někdy zamýšleli **jak zlepšit výsledky OCR**, když je zdrojový obrázek zrnitý, nakřivo nebo prostě jen hlučný? Nejste v tom sami. V mnoha reálných projektech může rozmazaný účtenka nebo nakloněná občanská průkaz úplně vyřadit standardní OCR engine.
@@ -195,8 +191,3 @@ Neváhejte zanechat komentář, pokud narazíte na problém, nebo sdílet své v
 ---  
 
 ![příklad, jak zlepšit OCR](/images/aspose-ocr-example.png "jak zlepšit OCR – před a po aplikaci filtrů")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

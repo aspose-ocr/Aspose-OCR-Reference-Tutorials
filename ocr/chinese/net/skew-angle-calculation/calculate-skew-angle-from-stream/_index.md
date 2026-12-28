@@ -62,10 +62,6 @@ url: /zh/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中从流计算倾斜角度 – 图像识别教程
 
 ## 介绍
@@ -188,11 +184,3 @@ Console.WriteLine(angle);
 - [计算 OCR 图像预处理的倾斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [如何使用 OCR – 从 URI 计算倾斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [如何使用 AspOCR：为 .NET 预处理图像 OCR 过滤器](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

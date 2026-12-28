@@ -51,10 +51,6 @@ title: Java ile PNG Metin Tanıma – Tam Aspose OCR Rehberi
 url: /tr/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile metin png tanıma – Tam Aspose OCR Rehberi
 
 Hiç **metin png** dosyalarını tanımanız gerekti ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak *görüntüyü metne nasıl dönüştürürüm* sorusunu soruyor ve saçlarını yolmak istiyorlar. Bu öğreticide sadece **metin png** tanıyan bir çözüm görmekle kalmayacak, aynı zamanda **OCR metnini al**, **metin görüntüsü java çıkar**, ve **görüntü metni java oku** nasıl yapılır da göreceksiniz, hepsi temiz ve yeniden üretilebilir bir şekilde.
@@ -217,14 +213,8 @@ Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiy
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Aspose.OCR BufferedImage kullanarak Java’da Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR ile Dil Kullanarak Görüntü Metnini OCR’lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Detect Areas Mode ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

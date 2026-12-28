@@ -45,10 +45,6 @@ title: 在 C# 中辨識中文文字 – 完整程式設計指南
 url: /zh-hant/net/text-recognition/recognize-chinese-text-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識中文文字 – 完整程式指南
 
 是否曾需要從螢幕截圖中 **辨識中文文字**，但又不想依賴網路服務？你並不孤單。許多開發者在打造離線工具時會碰到這個問題，尤其當目標語言是簡體中文時。
@@ -229,8 +225,3 @@ Confidence: 98.73%
 - [使用 Aspose.OCR 於 C# 提取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 辨識多語言影像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

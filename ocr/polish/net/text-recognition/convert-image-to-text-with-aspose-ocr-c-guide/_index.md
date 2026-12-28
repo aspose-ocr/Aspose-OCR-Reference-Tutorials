@@ -24,10 +24,6 @@ title: konwertuj obraz na tekst za pomocą Aspose OCR – przewodnik C#
 url: /pl/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konwertowanie obrazu na tekst przy użyciu Aspose OCR – przewodnik C#
 
 Chcesz **convert image to text** w aplikacji C#? Konwertowanie obrazu na tekst jest powszechnym zadaniem, szczególnie gdy potrzebujesz **extract text from picture** plików zawierających skrypty niełacińskie. W tym tutorialu przeprowadzimy kompletny, gotowy‑do‑uruchomienia przykład, który pokazuje **how to extract Arabic text**, jak **load image for OCR**, oraz dokładne kroki potrzebne do **recognize Arabic** znaków przy użyciu biblioteki Aspose.OCR.
@@ -228,8 +224,3 @@ Uzbrojony w tę wiedzę, możesz teraz zintegrować OCR w dowolnym projekcie .NE
 - Użyj właściwości `ocrResult.Confidence`, aby filtrować linie o niskiej pewności przed ich zapisaniem.
 
 Masz pytania dotyczące przypadków brzegowych lub optymalizacji wydajności? Dodaj komentarz lub napisz w wątku dyskusyjnym. Szczęśliwego kodowania i niech Twoje obrazy zawsze zwracają czysty, przeszukiwalny tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

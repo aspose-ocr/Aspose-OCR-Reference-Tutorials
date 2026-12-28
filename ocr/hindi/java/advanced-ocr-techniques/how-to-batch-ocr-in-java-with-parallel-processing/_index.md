@@ -24,10 +24,6 @@ title: जावा में समानांतर प्रोसेसि�
 url: /hi/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में बैच OCR कैसे करें – एक पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to batch OCR** जब आपके पास दर्जनों PNG स्क्रीनशॉट्स हैं जो आपके सामने हैं? आप अकेले नहीं हैं। अधिकांश डेवलपर्स एक बाधा का सामना करते हैं जब एक‑छवि डेमो काम करता है और वास्तविक कार्यभार—सैकड़ों फ़ाइलें—CPU को दबा देना शुरू हो जाता है।  
@@ -235,8 +231,3 @@ public class ParallelOcrDemo {
 ---
 
 ![Diagram showing parallel OCR workflow – how to batch OCR across multiple CPU cores]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

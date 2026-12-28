@@ -79,10 +79,6 @@ title: Как преобразовать отсканированную стра
 url: /ru/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать отсканированную страницу в PDF на C# с OCR
 
 Если вам нужно **преобразовать отсканированную страницу в PDF**, сохранив возможность поиска текста, вы попали по адресу. В этом руководстве мы покажем, как использовать Aspose OCR для **preprocess image for OCR**, **recognize Korean text image**, и, наконец, **create searchable PDF image** — всё из простого консольного приложения C#.
@@ -294,10 +290,3 @@ ocrEngine.Filters.Add(new ResizeFilter { MaxWidth = 1240, MaxHeight = 1754 });
 - [Создать поисковый PDF из отсканированных файлов с использованием Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [Конвейер предобработки OCR: как распознать текст с изображения](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Распознать текст с изображения с помощью Aspose Ocr: полное руководство C](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

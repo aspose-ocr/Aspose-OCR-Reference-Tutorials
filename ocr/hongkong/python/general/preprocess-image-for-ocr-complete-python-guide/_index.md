@@ -51,10 +51,6 @@ title: OCR 圖像預處理 – 完整 Python 指南
 url: /zh-hant/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 預處理影像以供 OCR – 完整 Python 指南
 
 有沒有想過如何 **preprocess image for OCR**，讓引擎真的能讀取你所看到的內容？你並不孤單——大多數開發者在掃描文件變得亂碼時，都會碰到同樣的問題。好消息是？只要幾個恰當的步驟——auto‑rotate、binarization 與 denoising——就能把雜亂的照片變成乾淨、機器可讀的文字。
@@ -219,8 +215,3 @@ JSON 的片段可能長這樣：
 - [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從影像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [如何設定 OCR 影像辨識的閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

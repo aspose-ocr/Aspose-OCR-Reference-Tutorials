@@ -63,10 +63,6 @@ title: Python에서 OCR을 위한 이미지 전처리 – 완전 가이드
 url: /ko/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR을 위한 이미지 전처리 – 완전 가이드
 
 스캔한 페이지가 비뚤어져 있거나 대비가 고르지 않을 때 텍스트가 깨끗하고 신뢰할 수 있게 나오도록 **이미지를 OCR용으로 전처리**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—대부분의 개발자가 같은 문제에 부딪힙니다. 좋은 소식은 몇 줄의 Python 코드만으로 그 혼란을 바로잡고, 이미지를 이진화하며, 선명하고 검색 가능한 텍스트를 얻을 수 있다는 점입니다.
@@ -255,17 +251,10 @@ Python을 사용해 **이미지를 OCR용으로 전처리**하고 **스캔 문�
 
 행복한 코딩 되시고, OCR이 언제나 선명하길 바랍니다!
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 자료는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose OCR으로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

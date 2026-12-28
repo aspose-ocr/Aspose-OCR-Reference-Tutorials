@@ -34,10 +34,6 @@ title: C#에서 모든 리소스 및 언어 팩 다운로드 – 완전 가이�
 url: /ko/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 모든 리소스 및 언어 팩 다운로드 – 완전 가이드
 
 언어 데이터를 다루는 라이브러리의 **모든 리소스**를 다운로드해야 한다면, 이 가이드는 C#에서 정확히 어떻게 수행하는지 보여줍니다. OCR용 **언어 팩 다운로드**, **자동 리소스 다운로드** 설정, 혹은 특정 파일을 가져오는 등 아래 단계는 모든 상황을 포괄합니다.
@@ -270,8 +266,3 @@ OCR result: The quick brown fox jumps over the lazy dog.
 - [Aspose와 함께 C#에서 OCR 언어 모델 다운로드 – 전체 가이드](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [C#에서 OCR 언어 지원 확인 방법 – 완전 가이드](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

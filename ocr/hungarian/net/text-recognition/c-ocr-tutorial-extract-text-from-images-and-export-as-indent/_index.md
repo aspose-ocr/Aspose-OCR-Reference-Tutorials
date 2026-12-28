@@ -25,10 +25,6 @@ title: c# OCR útmutató – Szöveg kinyerése képekből és exportálása beh
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Szöveg kinyerése képekből és exportálása behúzott JSON-ba
 
 Szükséged volt már egy **c# ocr tutorial**-ra, ami a szöveges képről közvetlenül egy szépen formázott JSON fájlba juttatja az eredményt? Nem vagy egyedül. Sok projektben – gondolj csak a számla beolvasásra, nyugta feldolgozásra vagy akár egyszerű mém‑szöveg kinyerésére – egy PNG fájlt kapsz, és azon tűnődsz, hogyan lehet a szavakat kinyerni anélkül, hogy saját recognizert írnál.
@@ -242,8 +238,3 @@ Boldog kódolást, és legyenek az OCR pipeline‑jaid mindig pontosak!
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Προεπεξεργασία εικόνας για OCR σε C# – Πλή
 url: /el/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία Εικόνας για OCR σε C# – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **προεπεξεργαστείτε εικόνα για OCR** ώστε η μηχανή να διαβάζει κάθε χαρακτήρα άψογα; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα—σκεφτείτε σαρωμένες αποδείξεις, θολές φωτογραφίες ταυτότητας ή περιστραμμένα τιμολόγια—η ακατέργαστη εικόνα απλώς δεν αρκεί. Το καλό νέο; Με τη βιβλιοθήκη Aspose OCR μπορείτε να καθαρίσετε, διορθώσετε την κλίση και να αφαιρέσετε τον θόρυβο μιας εικόνας σε λίγες γραμμές κώδικα, και μετά να τη δώσετε στη μηχανή OCR για ακριβή αποτελέσματα.
@@ -220,8 +216,3 @@ Hello World
 ## Συμπέρασμα
 
 Μόλις καλύψαμε πώς να **προεπεξεργαστείτε εικόνα για OCR** σε C# χρησιμοποιώντας το Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

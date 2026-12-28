@@ -22,10 +22,6 @@ title: Jak použít OCR v C# – Rozpoznat text z obrázků
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Rozpoznávat text z obrázků
 
 Už jste se někdy zamysleli **jak používat OCR** k převodu snímku obrazovky na editovatelný text? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují *rozpoznat text z obrázku* souborů, ale postrádají jasný, připravený k běhu příklad.  
@@ -218,8 +214,3 @@ Probrali jsme **jak používat OCR** v C# od načtení licence po extrahování 
 Jste připraveni na další výzvu? Zkuste přidat ořezání oblasti zájmu, integraci s Azure Blob storage, nebo předat výstup OCR do pipeline pro zpracování přirozeného jazyka. Obloha je limit a nyní máte pevný základ, na kterém můžete stavět.
 
 ![Diagram ukazující tok OCR: load license → create engine → load image stream → recognize → output text](image-placeholder.png "jak používat OCR k rozpoznání textu z obrázku")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

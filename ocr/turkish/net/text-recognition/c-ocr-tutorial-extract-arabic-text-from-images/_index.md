@@ -22,10 +22,6 @@ title: c# OCR öğreticisi – Görsellerden Arapça Metin Çıkarma
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Görsellerden Arapça Metin Çıkarma
 
 Arapça belgelerde gerçekten çalışan bir **c# ocr tutorial**'a hiç ihtiyaç duydunuz mu? Yalnız değilsiniz. Birçok projede taranmış bir resimden **extract arabic text** yapmaya çalışırken bir duvara çarptık ve genellikle “image to text c#” kod parçacıkları ya dili kaçırıyor ya da bir dağ kadar yapılandırma gerektiriyor.  
@@ -233,8 +229,3 @@ Sorularınız mı var ya da işbirliği yapmayan zor bir görüntünüz mü var?
 ---
 
 ![c# ocr tutorial Arapça metni resimden çıkarma](https://example.com/placeholder-image.jpg "c# ocr tutorial – arapça metni görüntüden çıkarma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

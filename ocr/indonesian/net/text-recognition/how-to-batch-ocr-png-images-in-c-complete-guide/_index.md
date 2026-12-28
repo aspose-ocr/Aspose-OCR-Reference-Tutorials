@@ -23,10 +23,6 @@ title: Cara Memproses OCR PNG Secara Batch di C# – Panduan Lengkap
 url: /id/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR Gambar PNG di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** sebuah folder penuh screenshot tanpa membuka setiap file secara manual? Anda bukan satu-satunya—para pengembang terus-menerus menanyakan cara batch OCR koleksi PNG yang besar, terutama ketika tujuannya adalah mengekstrak teks dari file PNG untuk analisis lanjutan.  
@@ -182,8 +178,3 @@ Kami baru saja membahas **cara batch OCR** gambar PNG di C# dari awal hingga akh
 Apa selanjutnya? Coba ganti penyedia OCR, tambahkan pemrosesan pasca‑multithread (mis., pemeriksaan ejaan), atau masukkan file `.txt` ke dalam indeks pencarian. Langit adalah batasnya setelah Anda menguasai alur kerja batch.
 
 Punya variasi yang ingin dibagikan? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

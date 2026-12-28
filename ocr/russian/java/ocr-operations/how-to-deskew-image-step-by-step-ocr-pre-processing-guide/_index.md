@@ -24,10 +24,6 @@ title: Как выпрямить изображение — пошагово
 url: /ru/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения — Полный учебник по предобработке OCR
 
 Когда‑нибудь задумывались **как исправить наклон изображения** перед передачей его в OCR‑движок? Возможно, вы отсканировали партию чеков, и страницы выглядят слегка наклонёнными, или скан содержит случайные точки. Это распространённая проблема — наклонные, шумные картинки мешают распознаванию текста.  
@@ -165,8 +161,3 @@ Median‑фильтры заменяют каждый пиксель медиа�
 - **Продвинутые фильтры** — например, `setContrastStretch` или `setBinarization` для сканов с низким контрастом.  
 
 Есть вопросы? Оставляйте комментарий, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

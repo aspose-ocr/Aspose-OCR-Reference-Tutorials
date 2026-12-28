@@ -25,10 +25,6 @@ title: Как пакетно выполнять OCR JPEG‑изображени�
 url: /ru/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пакетно выполнять OCR JPEG‑изображений в C# – Полное руководство
 
 Когда‑нибудь задавались вопросом **как пакетно выполнять OCR** папки, полной картинок, без написания отдельной программы для каждого файла? В этом руководстве мы покажем, как **пакетно выполнять OCR** JPEG‑файлов с помощью Aspose.OCR, чтобы **извлекать текст из jpg** и **конвертировать jpg в txt** всего несколькими строками кода.  
@@ -258,8 +254,3 @@ class Program
 Экспериментируйте — меняйте язык, отключайте GPU или передавайте текст в базу данных. Основной шаблон остаётся тем же, а теперь у вас есть надёжный фундамент для дальнейшего развития.
 
 Счастливого кодинга, и пусть ваши OCR‑конвейеры будут быстрыми и точными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

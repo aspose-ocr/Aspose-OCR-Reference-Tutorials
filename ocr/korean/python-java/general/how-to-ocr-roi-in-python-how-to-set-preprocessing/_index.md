@@ -21,10 +21,6 @@ title: Python에서 ROI OCR하는 방법 – 전처리 설정 방법
 url: /ko/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 ROI OCR하기 – 전처리 설정 방법
 
 노이즈가 많은 청구서 이미지에서 전체 페이지를 메모리로 로드하지 않고 **ROI를 OCR하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 고객 이름, 주소, 합계와 같은 몇 개의 필드만 필요하기 때문에 전체 문서를 스캔하는 것은 과도합니다.  
@@ -209,8 +205,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 다음 단계가 준비되셨나요? 다른 문서 유형에 맞게 ROI 좌표를 조정하거나 `sharpen`, `noise_reduction` 같은 추가 전처리 플래그를 실험해 보세요. Aspose OCR의 유연성 덕분에 거의 모든 이미지 품질에 맞게 파이프라인을 맞춤 설정할 수 있습니다.
 
 문제가 발생하면 콘솔에 빈 영역이 출력되는지 확인하고 전처리 설정을 다시 검토하세요. 즐거운 코딩 되시고, OCR이 언제나 정확하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

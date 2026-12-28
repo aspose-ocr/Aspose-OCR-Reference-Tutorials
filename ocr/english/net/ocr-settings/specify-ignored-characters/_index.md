@@ -12,12 +12,6 @@ keywords:
 - Aspose OCR settings
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image Recognition Settings: Specify Ignored Characters
 
 In modern digital workflows, **ignore characters ocr** is the most effective way to keep noisy scans from polluting your searchable text. Whether you’re processing invoices, passports, or multilingual forms, fine‑tuning the OCR image recognition settings lets you exclude characters that would otherwise cause false positives. This tutorial walks you through configuring the *IgnoredCharacters* option with Aspose.OCR for .NET, so you gain tighter control over the OCR output and reduce downstream cleanup work.
@@ -140,10 +134,3 @@ Mastering **ignore characters ocr** through the `IgnoredCharacters` option lets 
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

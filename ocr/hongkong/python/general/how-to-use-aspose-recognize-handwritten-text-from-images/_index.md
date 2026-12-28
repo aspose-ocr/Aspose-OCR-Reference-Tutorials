@@ -20,10 +20,6 @@ title: 如何使用 Aspose：從圖像中辨識手寫文字
 url: /zh-hant/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose：從圖像中辨識手寫文字
 
 是否曾需要 **讀取照片中的手寫筆記**，卻不知從何下手？你並不孤單——開發者常常要把模糊的會議草圖轉換成可搜尋的文字。好消息是，**如何使用 Aspose** 完成這項工作相當簡單，特別是搭配 Aspose OCR for Python。
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan használjunk OCR-t C#-ban – Szöveg kinyerése képekből GPU gy
 url: /hu/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#-ban – Teljes útmutató
 
 Valaha elgondolkodtál már azon, **hogyan használjunk OCR-t** egy .NET projektben anélkül, hogy ezer sor kódot írnál? Lehet, hogy egy hatalmas TIFF fájlt szkenneltél be, és gyorsan szükséged van a szövegre, vagy egyszerűen csak karaktereket akarsz számolni egy jelentéstábla számára. Bármelyik esetben a megfelelő helyen vagy. Ebben az útmutatóban végigvezetünk a képről történő szöveg kinyerésen, a karakterek számának megjelenítésén, és a folyamat **GPU gyorsítású OCR**‑rel való felpörgetésén – mindezt a **C# Aspose OCR** könyvtárral.
@@ -292,8 +288,3 @@ Innen tovább bővítheted – tárolhatod a szöveget egy adatbázisban, betáp
 - A megoldás skálázása Azure Functions vagy AWS Lambda környezetben GPU‑támogatással.  
 
 Próbáld ki, törjön össze, majd javítsd. Így épülnek a valós OCR projektek. Boldog kódolást, és legyenek a szkenjeid mindig olvashatóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

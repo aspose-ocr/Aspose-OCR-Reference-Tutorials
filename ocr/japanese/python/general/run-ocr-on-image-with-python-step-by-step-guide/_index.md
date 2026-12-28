@@ -33,10 +33,6 @@ title: Pythonで画像のOCRを実行する – ステップバイステップ�
 url: /ja/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで画像にOCRを実行する – ステップバイステップガイド
 
 画像ファイルに対して **OCR を実行** したい場合、このガイドはワークフロー全体を解説します。**画像からテキストを抽出** し、**OCR テキストの補正** を適用し、数行のコードだけで **OCR の精度を向上** させる方法を学びます。
@@ -249,8 +245,3 @@ Python で **画像に OCR を実行** し、生テキストを抽出し、ポ�
 - [画像をテキストに変換: Aspose OCR (Python) を使用して画像からテキストを抽出](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose OCRで画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像からテキストを抽出 – Aspose.OCR for .NET を使用したOCR最適化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

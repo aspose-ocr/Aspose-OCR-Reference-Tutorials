@@ -22,10 +22,6 @@ title: Cách chỉnh nghiêng ảnh – Hướng dẫn OCR tăng tốc bằng GP
 url: /vi/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Khôi Hình Ảnh – Hướng Dẫn OCR Tăng Tốc GPU
 
 Bạn đã bao giờ tự hỏi **how to deskew image** khi các biên lai của bạn xuất hiện ở góc kỳ lạ chưa? Bạn không phải là người duy nhất; một bức ảnh nghiêng có thể biến một biên lai dễ đọc thành một mớ hỗn độn. Tin tốt là với vài dòng Python, bạn có thể tự động định khôi, tăng độ tương phản và trích xuất văn bản thuần – không cần Photoshop thủ công.  
@@ -200,8 +196,3 @@ Chúng ta đã đi qua **how to deskew image** bằng một engine OCR tăng t�
 Hãy thử với một vài biên lai của bạn, điều chỉnh mức độ tương phản, và để OCR làm phần việc nặng. Nếu gặp khó khăn, hãy xem lại bảng các trường hợp cạnh trên — hầu hết vấn đề chỉ cần một chút tinh chỉnh.
 
 Chúc lập trình vui vẻ, và mong rằng ảnh của bạn luôn thẳng và sáng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

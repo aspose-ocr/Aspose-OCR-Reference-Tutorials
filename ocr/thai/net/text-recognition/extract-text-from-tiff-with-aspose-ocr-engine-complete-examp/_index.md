@@ -23,10 +23,6 @@ title: สกัดข้อความจากไฟล์ TIFF ด้วย 
 url: /th/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก TIFF – ตัวอย่างเครื่องมือ OCR เต็มรูปแบบใน C#
 
 เคยต้องการ **extract text from TIFF** images แต่ไม่แน่ใจว่าห้องสมุดใดสามารถจัดการไฟล์หลายหน้าได้โดยไม่ต้องใช้วิธีแก้ไขซับซ้อนหรือไม่? คุณไม่ได้เป็นคนเดียว ในระบบเก่าหลายระบบ เอกสารถูกส่งมาเป็นสแกน TIFF หลายหน้า และการดึงข้อความดิบออกมานั้นเป็นฟีเจอร์ที่จำเป็นสำหรับการค้นหา การปฏิบัติตามข้อกำหนด หรือการอัตโนมัติการป้อนข้อมูล
@@ -255,8 +251,3 @@ namespace TiffOcrDemo
 ## Conclusion
 
 เราได้เดินผ่าน **complete OCR engine example** ที่ทำให้คุณ **extract text from TIFF** ด้วย Aspose OCR พร้อมส่งออก JSON ที่สะอาดและ XML ทางเลือกสำหรับ workflow downstream ใด ๆ โค้ดเป็นอิสระและคำอธิบายครอบคลุม “ทำไม” ของแต่ละขั้นตอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

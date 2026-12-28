@@ -22,10 +22,6 @@ title: How to Recognize Hindi from Images in C# – Step‑by‑Step Guide
 url: /net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Recognize Hindi from Images in C# – Complete Tutorial
 
 Ever wondered **how to recognize Hindi** in a picture using C#? You're not the only one—many developers hit the same wall when they need to pull Hindi characters out of scanned documents or screenshots.  
@@ -246,8 +242,3 @@ If you found this guide helpful, give it a star, share it with a teammate, or di
 ---  
 
 ![how to recognize hindi example](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

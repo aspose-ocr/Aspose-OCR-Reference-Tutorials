@@ -19,10 +19,6 @@ title: استخراج النص من الصورة باستخدام بايثون �
 url: /ar/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة Python – دليل OCR غير المتزامن
 
 هل احتجت يوماً إلى **استخراج النص من صورة Python** في سكريبتاتك لكن شعرت بأنك عالق في جزء OCR؟ لست وحدك. يواجه العديد من المطورين جداراً عندما يكون لديهم مستند ممسوح ضوئياً ويرغبون في تحويله إلى نص قابل للبحث دون أن يفتتحوا شعرهم.
@@ -187,8 +183,3 @@ if __name__ == "__main__":
 - دمج مع إطار ويب مثل FastAPI لتوفير خدمة OCR RESTful.
 
 برمجة سعيدة، واستمتع بتحويل تلك الصور الممسوحة إلى نص قابل للبحث والتحرير!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

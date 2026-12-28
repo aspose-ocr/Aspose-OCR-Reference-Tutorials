@@ -50,10 +50,6 @@ title: Ubah catatan menjadi teks – perbaiki kesalahan dengan Aspose OCR
 url: /id/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah catatan menjadi teks – perbaiki kesalahan dengan Aspose OCR
 
 Jika Anda perlu **mengubah catatan menjadi teks** dan Anda lelah memperbaiki kesalahan OCR secara manual, Anda berada di tempat yang tepat. Pipeline tulisan tangan‑ke‑teks sering salah menafsirkan huruf, menghilangkan karakter, atau menukar simbol yang mirip, meninggalkan output yang berisik dan memerlukan pembersihan yang melelahkan. Mesin pemeriksa ejaan bawaan Aspose OCR secara otomatis **mengekstrak teks bersih** dan dapat diperluas dengan **kamus khusus** untuk kosakata spesifik domain. Dalam **tutorial OCR Java** ini kami akan membahas contoh lengkap yang dapat dijalankan yang memuat gambar hasil pemindaian catatan Anda, menjalankan OCR, dan mengembalikan teks yang rapi dan dapat dicari.
@@ -269,10 +265,3 @@ Silakan sesuaikan contoh, tambahkan kamus Anda sendiri, dan bagikan pengalaman A
 - [Cara Ocr Gambar dalam Java Catatan Tangan dengan Pemeriksaan Ejaan](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Deteksi Bahasa Gambar dengan Tutorial Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Ekstrak Teks dari Gambar Java Panduan OCR Lengkap dengan Pemeriksaan Ejaan](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

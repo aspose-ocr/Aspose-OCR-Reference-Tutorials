@@ -46,10 +46,6 @@ title: 'c# OCR チュートリアル: Aspose を使用した PNG レシートか
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR チュートリアル – Aspose を使用した PNG レシートからのテキスト抽出
 
 実際に作業を完了できる **c# OCR tutorial** が必要だったことはありませんか？ 無限に検索する必要はありません。ここが正しい場所です。このガイドでは **load image file c#**、**recognize png text**、そして **read receipt OCR** の結果を取得し、Aspose OCR を使用した **perform OCR image** 処理のやり方も紹介します。
@@ -211,8 +207,3 @@ Console.WriteLine(jsonResult);
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像からテキスト抽出 – .NET 用 Aspose.OCR の OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [OCR の使い方 - テキスト領域検出なしで画像を認識](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

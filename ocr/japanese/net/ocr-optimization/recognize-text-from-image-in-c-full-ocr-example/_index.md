@@ -48,10 +48,6 @@ title: C#で画像からテキストを認識する – 完全OCRサンプル
 url: /ja/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを認識する – 完全 OCR 例
 
 ぼやけたスキャンで髪の毛を抜くような苦労をせずに、C# アプリケーションで **画像からテキストを認識** する方法を考えたことはありませんか？ あなたは一人ではありません。領収書をデジタル化したり、フォームからデータを抽出したり、AI 搭載の画像トリックで遊んだりする場合でも、クリーンな OCR 結果を得るには適切な前処理が鍵です—たとえば auto deskew image とノイズ除去を考えてください。
@@ -260,8 +256,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

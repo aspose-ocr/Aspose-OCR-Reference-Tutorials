@@ -43,10 +43,6 @@ title: PDF에서 OCR 실행 – 정확도 향상을 위한 완전 가이드
 url: /ko/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 OCR 실행 – 정확도 향상을 위한 완전 가이드
 
 상업용 SDK에 큰 비용을 들이지 않고 **PDF에서 OCR을 실행**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 인보이스를 디지털화하거나, 스캔된 보고서에서 데이터를 추출하거나, AI‑강화 텍스트 추출에 단순히 호기심이 있든, **PDF에서 OCR을 효율적으로 실행**하는 능력은 현대 개발자에게 필수적인 기술입니다.
@@ -256,8 +252,3 @@ LLM은 **Hugging Face 모델 설정**한 모델이 대상 언어를 지원하는
 - [.NET에서 Aspose.OCR을 사용해 PDF OCR하는 방법](/ocr/english/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용해 PDF OCR하는 방법](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

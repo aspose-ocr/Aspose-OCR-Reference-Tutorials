@@ -23,10 +23,6 @@ title: cách cấu hình GPU cho OCR – nhận dạng văn bản từ hình ả
 url: /vi/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cấu hình GPU cho OCR – Nhận dạng văn bản từ hình ảnh
 
 Bạn đã bao giờ tự hỏi **cách cấu hình GPU** để OCR của mình chạy siêu tốc chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên Java gặp khó khăn khi muốn tối ưu hiệu năng cho các pipeline chuyển ảnh thành văn bản, đặc biệt khi khối lượng công việc tăng đột biến.  
@@ -192,8 +188,3 @@ Chúng ta đã tìm hiểu **cách cấu hình GPU** cho Aspose OCR, hướng d�
 Bước tiếp theo? Hãy thử thay đổi giá trị `deviceId` trên một workstation có nhiều GPU, hoặc kết hợp đầu ra OCR với một mô hình ngôn ngữ để hiệu chỉnh lỗi. Bạn cũng có thể khám phá phương thức `OcrEngine.setLanguage` để cải thiện độ chính xác trên các script không phải Latin.
 
 Chúc lập trình vui vẻ, và chúc GPU của bạn luôn mát mẻ trong khi OCR của bạn chạy nhanh! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

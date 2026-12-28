@@ -47,10 +47,6 @@ title: Jak provést OCR na účtenkách – Průvodce kontrolou pravopisu
 url: /cs/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR na účtenkách – Průvodce kontrolou pravopisu
 
 Už jste se někdy zamysleli, **jak provést OCR** na účtence, aniž byste si trhali vlasy? Nejste v tom sami. V mnoha reálných aplikacích — sledovačích výdajů, účetních nástrojích nebo dokonce jednoduchém skeneru nákupního seznamu — potřebujete **extrahovat text z účtenky** z obrázků a zajistit, aby byl text čitelný. Dobrá zpráva? Několik řádků Pythonu a Aspose AI vám během několika sekund poskytne čistý řetězec s kontrolou pravopisu.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

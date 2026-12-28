@@ -53,10 +53,6 @@ title: إجراء التعرف الضوئي على الأحرف (OCR) على م�
 url: /ar/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على ROI في Java – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا كيف تقوم **perform OCR on ROI** في Java؟ أنت لست الوحيد—المطورون يسألون باستمرار، *“كيف يمكنني استخراج جزء الجدول فقط من الفاتورة دون مسح الصورة بالكامل؟”* في هذا الدليل سنستعرض بالتفصيل كيفية **perform OCR on ROI** باستخدام Aspose OCR، وسنظهر لك أيضًا كيفية **recognize text in region** عندما تظهر لغات مختلفة جنبًا إلى جنب.
@@ -256,8 +252,3 @@ public class RoiDemo {
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

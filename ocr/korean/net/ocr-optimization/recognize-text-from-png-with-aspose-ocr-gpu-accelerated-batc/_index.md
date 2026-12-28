@@ -23,10 +23,6 @@ title: Aspose OCR로 PNG에서 텍스트 인식 – GPU 가속 배치 데모
 url: /ko/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png에서 텍스트 인식 – 전체 C# GPU 가속 배치 튜토리얼
 
 png 이미지에서 텍스트를 **인식**해야 했지만 과정이 너무 느리다고 느낀 적이 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 간단한 OCR 호출로 시작하지만, 폴더에 수십 개의 스크린샷이 있으면 콘솔이 달팽이처럼 느리게 움직이는 것을 보게 됩니다.  
@@ -204,8 +200,3 @@ class GpuBatchDemo
 다중 페이지 PDF 처리에 대한 질문이 있거나 Aspose OCR을 Tesseract와 비교하고 싶으신가요? 댓글을 남기거나 **batch OCR C#**, **OCR performance tips**, **GPU‑driven image processing**에 관한 다른 튜토리얼을 확인해 보세요. 즐거운 코딩 되세요!  
 
 ![GPU 가속을 사용한 png에서 텍스트 인식 – PNG 파일의 인식된 문자 수를 보여주는 콘솔 출력](image-placeholder.png "png 텍스트 인식 출력 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

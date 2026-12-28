@@ -52,10 +52,6 @@ title: إنشاء تكوين نموذج AsposeAI – دليل خطوة بخطو�
 url: /ar/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تكوين نموذج AsposeAI – دليل شامل
 
 هل تساءلت يومًا كيف **إنشاء تكوين نموذج AsposeAI** دون الغوص في مستندات لا تنتهي؟ لست وحدك. في العديد من مشاريع OCR تكون ملفات النموذج إما مفقودة أو عليك نسخها يدويًا، مما يصبح سريعًا نقطة ألم.  
@@ -296,8 +292,3 @@ The quick brown fox jumps over the lazy dog.
 - [كيفية استخراج OCR – إعداد OCR](/ocr/english/net/ocr-configuration/)
 - [كيفية ضبط قيمة العتبة في التعرف على صور OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [كيفية استخدام AspOCR: فلاتر تحسين صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

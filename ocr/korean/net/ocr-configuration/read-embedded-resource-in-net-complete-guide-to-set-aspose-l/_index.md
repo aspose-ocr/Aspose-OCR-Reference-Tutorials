@@ -23,10 +23,6 @@ title: .NET에서 임베디드 리소스 읽기 – Aspose 라이선스 설정 �
 url: /ko/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 임베디드 리소스 읽기 – Aspose 라이선스 설정 완전 가이드
 
 런타임에 **임베디드 리소스 읽기**가 필요했으며, 경로를 하드코딩하지 않고 Aspose OCR 라이브러리 라이선스를 적용하는 방법을 궁금해 본 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 애플리케이션에서 라이선스 파일은 어셈블리 내부에 존재하므로 별도의 파일을 배포하거나 권한 문제를 걱정할 필요가 없습니다. 이 튜토리얼에서는 .NET `GetManifestResourceStream` 메서드를 사용하여 임베디드 리소스를 읽고 Aspose 라이선스를 설정하는 정확한 방법을 보여드립니다.
@@ -229,8 +225,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남기거나 Aspose 포럼에서 추가 예제를 확인하세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

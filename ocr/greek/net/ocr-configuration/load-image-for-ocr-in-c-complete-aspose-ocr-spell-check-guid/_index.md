@@ -25,10 +25,6 @@ title: Φόρτωση εικόνας για OCR σε C# – Πλήρης Οδη�
 url: /el/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση εικόνας για OCR σε C# – Πλήρη Εκπαίδευση Aspose OCR & Spell‑Check
 
 Έχετε σκεφτεί ποτέ πώς να **φορτώσετε εικόνα για OCR** σε μια κονσόλα C# χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Οι περισσότεροι προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να συνδυάσουν το ακατέργαστο αποτέλεσμα OCR με έξυπνο έλεγχο ορθογραφίας, ειδικά όταν χρησιμοποιούν βιβλιοθήκες τρίτων όπως το **Aspose OCR**.
@@ -243,8 +239,3 @@ class SpellCheckTutorial
 |----------|--------|
 | **Τι γίνεται αν η εικόνα είναι σε ροή (stream) αντί για αρχείο;** | Χρησιμοποιήστε `OcrImage.FromStream(yourStream)` – το υπόλοιπο της pipeline παραμένει ίδιο. |
 | **Μπορώ να επεξεργαστώ πολλές εικόνες σε βρόχο;** | Φυσικά. Δημιουργήστε ένα `OcrEngine` και ένα `Asp...` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

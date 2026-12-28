@@ -26,10 +26,6 @@ title: Leggere la risorsa incorporata in .NET – Guida completa per impostare l
 url: /it/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggere Risorsa Incorporata – Guida Completa per Impostare la Licenza Aspose
 
 Hai mai dovuto **leggere una risorsa incorporata** a runtime e ti sei chiesto come ottenere la licenza della tua libreria Aspose OCR senza codificare percorsi? Non sei l'unico. In molte applicazioni aziendali il file di licenza vive all'interno dell'assembly, così non devi distribuire file aggiuntivi né preoccuparti di permessi mancanti. Questo tutorial ti mostra esattamente come leggere una risorsa incorporata e impostare la licenza Aspose usando il metodo .NET `GetManifestResourceStream`.
@@ -232,8 +228,3 @@ Sentiti libero di sperimentare—potresti incorporare più licenze per moduli di
 ---
 
 *Buon coding! Se incontri difficoltà, lascia un commento qui sotto o controlla i forum Aspose per altri esempi.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Kép betöltése OCR-hez Pythonban – Teljes útmutató
 url: /hu/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép betöltése OCR-hez Pythonban – Teljes útmutató
 
 Valaha is szükséged volt **kép betöltése OCR-hez** Pythonban, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő elakad ebben a lépésben, amikor először próbál szöveget kinyerni képekből. Ebben a tutorialban egy teljes, futtatható példán keresztül mutatjuk be, **hogyan használjuk az OCR könyvtárat**, a csomag telepítésétől a karakterek kinyeréséig, sőt a teljesítmény méréséig.
@@ -263,14 +259,8 @@ Van kérdésed egy konkrét képformátummal kapcsolatban, vagy szeretnéd tudni
 
 ## Mit tanulj meg legközelebb?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy mesteri szintre emeld az API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

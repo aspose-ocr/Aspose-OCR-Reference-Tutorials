@@ -23,10 +23,6 @@ title: Wie man Bilder erkennt – Automatisieren einer Bild­erkennungs‑Pipeli
 url: /de/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder erkennt – Automatisieren einer Bild‑Erkennungs‑Pipeline
 
 Haben Sie sich jemals gefragt, **wie man Bilder erkennt**, ohne tausende Zeilen Code zu schreiben? Sie sind nicht allein – viele Entwickler stoßen an dieselbe Grenze, wenn sie zum ersten Mal Dutzende oder Hunderte von Bildern verarbeiten müssen. Die gute Nachricht? Mit ein paar übersichtlichen Schritten können Sie eine vollwertige Bild‑Erkennungs‑Pipeline aufsetzen, die Stapel verarbeitet, ausführt und sich selbst aufräumt.
@@ -239,8 +235,3 @@ Möchten Sie weitergehen? Probieren Sie die nächsten Schritte aus:
 - Binden Sie den CSV‑Writer in einen Cloud‑Storage‑Bucket ein, um **Bild‑Erkennung zu automatisieren** über verteilte Worker hinweg.  
 
 Experimentieren Sie, brechen Sie Dinge und reparieren Sie sie anschließend – so meistern Sie Bild‑Erkennungs‑Pipelines wirklich. Wenn Sie auf Probleme stoßen oder Ideen für Verbesserungen haben, hinterlassen Sie einen Kommentar unten. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

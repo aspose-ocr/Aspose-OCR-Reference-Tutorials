@@ -23,10 +23,6 @@ title: Cách sửa lỗi OCR bằng Aspose OCR AI trong Python – Hướng dẫ
 url: /vi/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sửa lỗi OCR bằng Aspose OCR AI trong Python
 
 Bạn đã bao giờ tự hỏi **cách sửa lỗi OCR** mà không phải tốn hàng giờ chỉnh sửa thủ công chưa? Bạn không phải là người duy nhất. Theo kinh nghiệm của tôi, hầu hết các nhà phát triển đều gặp cùng một rào cản: engine OCR tạo ra văn bản đầy lỗi chính tả, và logic downstream dừng lại.  
@@ -229,8 +225,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

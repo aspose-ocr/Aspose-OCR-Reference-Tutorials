@@ -61,10 +61,6 @@ title: Java'da Taralı Görüntüden Metin Çıkarma – Tam Aspose OCR Rehberi
 url: /tr/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarama Görüntüsünden Metin Çıkarma – Tam Aspose OCR Kılavuzu
 
 Tarama görüntüsünden **metin çıkarmak** gerektiğinde ama “nasıl?” sorusunda takılmış mıydınız? Tek başınıza değilsiniz. İster eski arşivleri dijitalleştiriyor olun, faturalardan veri çekiyor olun ya da aranabilir bir PDF kütüphanesi oluşturuyor olun, bir TIFF taramasından güvenilir metin elde etmek sorunlu bir nokta olabilir.  
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.OCR for Java ile tiff nasıl tanınır](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

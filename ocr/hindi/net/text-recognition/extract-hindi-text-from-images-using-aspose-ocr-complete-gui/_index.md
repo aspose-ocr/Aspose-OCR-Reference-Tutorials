@@ -61,10 +61,6 @@ title: Aspose OCR का उपयोग करके छवियों से 
 url: /hi/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Hindi Text from Images Using Aspose OCR – Complete Guide
 
 क्या आपको कभी **फ़ोटो से हिन्दी टेक्स्ट निकालना** पड़ा, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी भरोसेमंद है? Aspose OCR के साथ आप सिर्फ कुछ ही C# लाइनों में **हिन्दी टेक्स्ट निकाल** सकते हैं और SDK बाकी काम संभाल लेगा।  
@@ -208,8 +204,3 @@ Console.WriteLine(liveText);
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

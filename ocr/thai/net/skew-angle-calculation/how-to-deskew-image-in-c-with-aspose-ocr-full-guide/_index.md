@@ -22,10 +22,6 @@ title: วิธีแก้เอียงภาพใน C# ด้วย Aspos
 url: /th/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to deskew image** ไฟล์ที่มาจากสแกนเนอร์ที่เอียงเล็กน้อย? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ภาพต้นฉบับอาจเอียงหลายองศา มีจุดรบกวนแบบเกลือและพริกไทย และยังต้องการแปลงเป็นข้อความธรรมดา  
@@ -229,8 +225,3 @@ class Preprocess
 - การรวมการตรวจจับภาษาเพื่อเอกสารหลายภาษา.
 
 ลองใช้แนวคิดเหล่านี้, และปรับค่าพารามิเตอร์ของฟิลเตอร์ตามสแกนของคุณได้ตามต้องการ. ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ภาพของคุณเสมอเรียงตรงอย่างสมบูรณ์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

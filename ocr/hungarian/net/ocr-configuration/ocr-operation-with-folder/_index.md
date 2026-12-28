@@ -70,12 +70,6 @@ url: /hu/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szövegének kinyerése OCR művelettel mappákon
 
 ## Bevezetés
@@ -232,10 +226,3 @@ A: Látogasd meg az [Aspose.OCR fórumot](https://forum.aspose.com/c/ocr/16) a k
 - [Hogyan végezzünk kötegelt OCR képeket listával az Aspose.OCR for .NET-ben](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Hogyan nyerjünk ki szöveget ZIP archívumokból az Aspose.OCR for .NET használatával](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [Képek szövegének kinyerése – OCR beállítások az Aspose.OCR-rel](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

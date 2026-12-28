@@ -23,10 +23,6 @@ title: Tworzenie przeszukiwalnego PDF z obrazu w C# – Przewodnik krok po kroku
 url: /pl/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z obrazu w C# – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanej faktury, ale nie chciałeś przepisywać wszystkiego ręcznie? Nie jesteś sam. W wielu procesach biurowych przekształcenie skanu bitmapowego w PDF, który naprawdę da się przeszukać, jest codziennym problemem. Dobra wiadomość? Kilka linijek C# oraz biblioteki OCR i PDF od Aspose pozwolą Ci zautomatyzować cały proces – bez ręcznego kopiowania i wklejania.
@@ -276,8 +272,3 @@ Pokazaliśmy, jak **utworzyć przeszukiwalny PDF** z prostych obrazów przy uży
 Gotowy na kolejny krok? Spróbuj rozszerzyć kod o przetwarzanie wsadowe folderu z paragonami lub zintegrować go z API webowym, które na żądanie zwraca przeszukiwalne PDF‑y. Możesz także eksperymentować z różnymi czcionkami, dodać metadane lub osadzić wyniki pewności OCR jako adnotacje PDF dla celów audytu.
 
 Jeśli ten przewodnik okazał się pomocny, daj mu gwiazdkę, podziel się nim z zespołem lub zostaw komentarz z własnymi usprawnieniami. Szczęśliwego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

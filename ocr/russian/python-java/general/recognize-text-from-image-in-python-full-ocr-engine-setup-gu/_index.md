@@ -51,10 +51,6 @@ title: Распознавание текста на изображении в Py
 url: /ru/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознать текст на изображении в Python – Полный учебник по настройке
 
 Задумывались ли вы когда‑нибудь, как **распознать текст на изображении** с помощью всего лишь нескольких строк кода на Python? Вы не одиноки. Независимо от того, создаёте ли вы сканер чеков, цифровизатор документов или простой хобби‑проект, возможность **извлечь текст из изображения** — навык, который быстро окупается.  
@@ -254,8 +250,3 @@ python ocr_demo.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

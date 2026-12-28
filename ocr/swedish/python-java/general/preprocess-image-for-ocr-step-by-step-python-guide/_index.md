@@ -66,10 +66,6 @@ title: Förbehandla bild för OCR – Steg‑för‑steg Python‑guide
 url: /sv/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild för OCR – Fullständig Python‑handledning
 
 Om du behöver **preprocess image for OCR**, har du förmodligen stött på brusiga skanningar, sneda sidor eller lågkontrastfoton som bara vägrar samarbeta. Har du någonsin försökt extrahera text från en bild bara för att få ett rörigt mess? Det är där en solid förbehandlingskedja kan göra skillnaden mellan ett fåtal läsbara ord och en fullständig transkriptionsmardröm.
@@ -244,8 +240,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man använder AspOCR: Förbehandla bild OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

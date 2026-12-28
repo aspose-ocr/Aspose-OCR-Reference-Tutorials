@@ -24,10 +24,6 @@ title: Nhận dạng văn bản tiếng Trung bằng Aspose OCR trong C#
 url: /vi/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản tiếng Trung bằng Aspose OCR trong C#
 
 Bạn đã bao giờ cần **nhận dạng văn bản tiếng Trung** từ một bức ảnh nhưng không chắc nên chọn thư viện nào chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên gặp biển hiệu, hoá đơn hoặc tài liệu quét bằng tiếng Mandarin. Tin tốt là gì? Với Aspose OCR, bạn có thể **nhận dạng văn bản tiếng Trung** hoàn toàn offline, và toàn bộ quy trình chỉ cần vài dòng C#.
@@ -257,8 +253,3 @@ Chúc lập trình vui vẻ, và nếu gặp khó khăn, hãy nhớ kiểm tra l
 --- 
 
 ![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

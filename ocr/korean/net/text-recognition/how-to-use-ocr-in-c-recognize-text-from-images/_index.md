@@ -22,11 +22,6 @@ title: C#에서 OCR 사용 방법 – 이미지에서 텍스트 인식
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 이미지에서 텍스트 인식하기
 
 스크린샷을 편집 가능한 텍스트로 변환하기 위해 **OCR을 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 *이미지에서 텍스트 인식*이 필요하지만 명확하고 바로 실행할 수 있는 예제가 없어 난관에 부딪히곤 합니다.  
@@ -235,8 +230,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Spanish;
 다음 도전에 준비되셨나요? 관심 영역 자르기를 추가하고, Azure Blob 스토리지와 통합하거나, OCR 출력을 자연어 처리 파이프라인에 연결해 보세요. 가능성은 무한하며, 이제 튼튼한 기반이 마련되었습니다.
 
 ![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

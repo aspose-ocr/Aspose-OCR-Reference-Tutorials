@@ -45,10 +45,6 @@ title: Εκτελέστε OCR σε PDF – Πλήρης Οδηγός για τη
 url: /el/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτελέστε OCR σε PDF – Πλήρης Οδηγός για Βελτίωση Ακρίβειας
 
 Έχετε αναρωτηθεί ποτέ πώς να **run OCR on PDF** αρχεία χωρίς να ξοδέψετε μια περιουσία σε εμπορικά SDKs; Δεν είστε μόνοι. Είτε ψηφιοποιείτε τιμολόγια, εξάγετε δεδομένα από σαρωμένες αναφορές, είτε απλώς είστε περίεργοι για την εξαγωγή κειμένου με ενίσχυση AI, η δυνατότητα να **run OCR on PDF** αποδοτικά είναι μια απαραίτητη δεξιότητα για κάθε σύγχρονο προγραμματιστή.
@@ -256,8 +252,3 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Πώς να κάνετε OCR PDF σε .NET χρησιμοποιώντας Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [Πώς να κάνετε OCR PDF σε .NET χρησιμοποιώντας Aspose.OCR](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

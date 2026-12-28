@@ -22,10 +22,6 @@ title: วิธีแสดงข้อมูล – รายการโม�
 url: /th/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแสดงข้อมูล – รายการโมเดลในเครื่อง, ชื่อ, ขนาด, ครั้งสุดท้ายที่ใช้
 
 เคยสงสัย **วิธีแสดงข้อมูล** จากการติดตั้ง AsposeAI ของคุณโดยไม่ต้องค้นหาผ่านบันทึกหรือ UI หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของ data‑science สิ่งแรกที่คุณต้องการคือการมองอย่างรวดเร็วว่าโมเดลใดบ้างที่อยู่บนเครื่องของคุณ ชื่ออะไร มีขนาดเท่าไหร่ และคุณใช้มันครั้งสุดท้ายเมื่อไหร่
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 จำไว้ว่า การมองเห็นสต็อกโมเดลอย่างชัดเจนช่วยประหยัดเวลา, ลดปัญหาเก็บข้อมูลเกิน, และทำให้บริการ AI ของคุณทำงานได้อย่างราบรื่น ให้ลองสคริปต์นี้ ปรับรูปแบบตามใจคุณ แล้วให้มันกลายเป็นเครื่องมือสำคัญในกล่องเครื่องมือของคุณ
 
 Happy coding, and may your models always be fresh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

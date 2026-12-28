@@ -23,10 +23,6 @@ title: इमेज से टेक्स्ट निकालें C# – �
 url: /hi/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें C# – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **इमेज से टेक्स्ट निकालें C#** कैसे किया जाए बिना लो‑लेवल पिक्सेल प्रोसेसिंग के झंझट के? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—इनवॉइस स्कैनिंग, रसीद डिजिटाइज़ेशन, या सिर्फ स्क्रीनशॉट को सर्चेबल टेक्स्ट में बदलना—एक तस्वीर से शब्द निकालने की क्षमता एक आवश्यक कौशल है।
@@ -188,8 +184,3 @@ Preview:
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें या उन्नत कॉन्फ़िगरेशन विकल्पों के लिए Aspose.OCR डॉक्यूमेंटेशन देखें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

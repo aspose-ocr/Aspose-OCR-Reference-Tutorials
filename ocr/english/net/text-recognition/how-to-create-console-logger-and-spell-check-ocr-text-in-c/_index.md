@@ -32,10 +32,6 @@ title: How to create console logger and spell‑check OCR text in C#
 url: /net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create console logger and spell‑check OCR text in C#
 
 If you need to **create console logger** for diagnostic output while processing scanned documents, this guide shows you a complete solution. By the end of the tutorial you will be able to **correct OCR text** with a built‑in spell‑check post‑processor using the Aspose AI SDK.
@@ -177,17 +173,10 @@ You now know how to **create console logger** in C# and integrate a **spell chec
 
 Next, consider extending this pipeline with additional post‑processors such as language detection or entity extraction. You can also experiment with alternative logging frameworks like Serilog to capture richer diagnostic data. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

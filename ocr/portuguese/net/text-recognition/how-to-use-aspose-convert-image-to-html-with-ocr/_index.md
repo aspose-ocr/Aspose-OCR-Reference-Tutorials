@@ -57,10 +57,6 @@ title: 'Como usar o Aspose: converter imagem em HTML com OCR'
 url: /pt/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar Aspose: Converter imagem em HTML com OCR
 
 Já se perguntou **como usar Aspose** para transformar uma foto escaneada em HTML organizado? Talvez você tenha uma página de revista, um recibo ou um bilhete manuscrito e precise que o texto e o layout sejam preservados para publicação na web. A boa notícia é que você não precisa escrever um analisador personalizado ou lidar com processamento de imagem de baixo nível—Aspose.OCR faz o trabalho pesado para você.
@@ -268,8 +264,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Converter imagem em texto – Executar OCR em imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Reconhecer texto em imagem com Aspose OCR para múltiplos idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

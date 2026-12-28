@@ -33,10 +33,6 @@ title: Cómo obtener la ruta de recursos en Java y establecer la carpeta de desc
 url: /es/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo obtener la ruta de recursos java y establecer la carpeta de descarga
 
 Si necesitas **obtener la ruta de recursos java** para un proyecto que descarga archivos, esta guía te muestra una solución completa y lista para ejecutar. Aprenderás a configurar la carpeta de descarga y a almacenar la ubicación de los archivos descargados sin dejar cabos sueltos.
@@ -182,8 +178,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo establecer la licencia Aspose OCR y verificarla en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cómo leer texto de una imagen en Java usando Aspose OCR – Guía completa](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Cómo habilitar OCR en Java – Guía paso a paso](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

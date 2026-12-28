@@ -23,10 +23,6 @@ title: 이미지에서 검색 가능한 PDF 만들기 – C# Aspose OCR 가이�
 url: /ko/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 검색 가능한 PDF 만들기 – C# Aspose OCR 가이드
 
 스캔한 사진에서 **검색 가능한 PDF**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? PNG 영수증, 계약서의 JPEG, 혹은 검색할 수 있는 PDF로 변환하고 싶은 비트맵이 있을 수도 있습니다. 특히 폴더에 방치된 오래된 스캔 파일을 다룰 때 흔히 겪는 문제입니다.
@@ -229,8 +225,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 다음 단계는 무엇일까요? 워터마크를 추가하거나 PDF를 암호화하거나 추출한 텍스트를 Elasticsearch와 같은 검색 인덱스로 전달해 보세요. 가능성은 무궁무진하며, 동일한 패턴—로드 → 인식 → 저장—이 모든 OCR 기반 워크플로에 잘 맞습니다.
 
 문제가 발생하거나 멋진 사용 사례를 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 고집스러운 스캔을 검색 가능한 보물로 바꾸세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

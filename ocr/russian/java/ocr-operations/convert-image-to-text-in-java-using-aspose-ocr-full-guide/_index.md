@@ -31,10 +31,6 @@ title: Преобразование изображения в текст в Java
 url: /ru/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в текст на Java с использованием Aspose OCR – Полное руководство
 
 Ever wondered how to **convert image to text** without wrestling with low‑level image processing tricks? You're not alone. Many developers hit a wall when they need to extract text from scan files or large TIFF documents, especially when the source comes from a stream rather than a simple file path.  
@@ -230,8 +226,3 @@ System.out.println("Text saved to " + outputPath);
 - [Как извлечь текст из TIFF с помощью Aspose.OCR для Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Преобразовать изображение в текст на Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Как выполнить OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

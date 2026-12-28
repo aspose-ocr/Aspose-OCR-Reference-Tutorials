@@ -22,10 +22,6 @@ title: 'c# OCR tutoriál: Extrahovat text z JPG obrázků'
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Převod obrázků na editovatelný text
 
 Už jste někdy potřebovali **c# OCR tutorial** pro rychlý proof‑of‑concept, ale nebyli jste si jisti, kde začít? Nejste v tom sami. Ať už vytváříte skener účtenek, archiv dokumentů, nebo si jen hrajete s převodem obrázku na text, schopnost *extract text from image* souborů je užitečná dovednost pro každého .NET vývojáře.
@@ -175,8 +171,3 @@ Vše, co zde bylo představeno, je samostatné; můžete zkopírovat úryvky, vl
 - Kombinujte výstup OCR s **Natural Language Processing** pro automatické tagování dokumentů nebo naplňování databází.
 
 Máte otázku ohledně konkrétního scénáře, nebo chcete sdílet, jak jste upravili pipeline? Zanechte komentář níže – rádi vám pomůžeme získat co nejvíce z vaší *c# OCR tutorial* cesty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

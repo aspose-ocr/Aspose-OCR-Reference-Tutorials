@@ -39,10 +39,6 @@ title: Tạo bộ xử lý hậu OCR tùy chỉnh bằng Python với Aspose AI
 url: /vi/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bộ xử lý hậu xử lý OCR tùy chỉnh trong Python với Aspose AI
 
 Nếu bạn cần **tạo bộ xử lý hậu xử lý OCR tùy chỉnh** trong Python, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose OCR AI. Bạn sẽ thấy cách bật tải mô hình tự động, định nghĩa một hàm hậu xử lý, đăng ký nó, và chạy quy trình OCR được cải tiến.
@@ -210,8 +206,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

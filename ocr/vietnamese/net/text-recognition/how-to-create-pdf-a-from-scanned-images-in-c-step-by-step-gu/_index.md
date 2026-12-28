@@ -22,10 +22,6 @@ title: Cách tạo PDF/A từ hình ảnh đã quét trong C# – Hướng dẫn
 url: /vi/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo PDF/A Từ Hình Ảnh Được Quét trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tạo PDF/A** từ một bức ảnh đã quét mà không phải tìm kiếm các công cụ dòng lệnh khó hiểu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án quản lý tài liệu, nhu cầu **chuyển đổi hình ảnh sang PDF** đồng thời giữ cho tệp có thể tìm kiếm luôn xuất hiện, và yêu cầu tuân thủ (PDF/A‑2b) có thể cảm giác như một cú bất ngờ.  
@@ -218,8 +214,3 @@ Từ đây bạn có thể:
 Bạn có thể thoải mái thử nghiệm các cài đặt ngôn ngữ, tùy chọn tiền xử lý, hoặc thậm chí nhúng siêu dữ liệu tùy chỉnh. Giới hạn duy nhất là đặc tả PDF—và trí tưởng tượng của bạn.
 
 Có một cách tiếp cận nào bạn muốn chia sẻ? Hãy để lại bình luận, hoặc nhắn tin cho tôi trên GitHub. Chúc lập trình vui vẻ, và tận hưởng các PDF đã lưu trữ mới của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

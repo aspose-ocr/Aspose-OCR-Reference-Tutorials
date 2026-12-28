@@ -23,10 +23,6 @@ title: 'jak wykonać OCR obrazu: zwiększ kontrast, usuń szum'
 url: /pl/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wykonać OCR obrazu – zwiększ kontrast i usuń szum w C#
 
 Zastanawiałeś się kiedyś **jak wykonać OCR obrazu**, który jest przechylony, ziarnisty lub po prostu trudny do odczytania? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o skanowaniu paragonów czy digitalizacji starych dokumentów — surowe zdjęcie rzadko jest idealne. Dobra wiadomość? Kilka linijek C# i Aspose OCR pozwoli Ci **usunąć szum obrazu**, **zwiększyć kontrast obrazu** i w końcu **wyodrębnić tekst z obrazu** bez większego wysiłku.
@@ -144,8 +140,3 @@ Załaduj obraz w niższej rozdzielczości (`Image.Load(path, new LoadOptions { D
 
 ### Czy mogę uruchomić to w API webowym?  
 Oczywiście. Owiń tę samą logikę w kontrolerze ASP.NET Core, przyjmij `IFormFile` i zwróć wynik OCR jako JSON. Pamiętaj o zwalnianiu obiektów `Image`, aby
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

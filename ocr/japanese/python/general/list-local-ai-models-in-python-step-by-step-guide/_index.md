@@ -33,10 +33,6 @@ title: PythonでローカルAIモデルを一覧表示 – ステップバイス
 url: /ja/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でローカル AI モデルを一覧表示する – ステップバイステップガイド
 
 開発マシン上で **ローカル AI モデルを一覧表示** したい場合、本チュートリアルでその手順を詳しく解説します。AI モデルが初期化されているかの確認、モデルが存在しない場合の自動ダウンロードのトリガー、そしてモデルを格納しているディレクトリの表示方法を学びます。
@@ -249,8 +245,3 @@ Python で **ローカル AI モデルを一覧表示** し、**AI モデルの�
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

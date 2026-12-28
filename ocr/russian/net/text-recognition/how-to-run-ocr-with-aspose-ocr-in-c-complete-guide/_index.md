@@ -24,10 +24,6 @@ title: Как запустить OCR с помощью Aspose OCR в C# – По
 url: /ru/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как запустить OCR с Aspose OCR в C# – Полное руководство
 
 Если вы задаётесь вопросом **как запустить OCR** на изображении чека с помощью C#, вы попали по адресу. В этом руководстве мы пройдём через **extract text from image** и затем **convert image to JSON** или **convert image to XML** с Aspose OCR — всё в одной самостоятельной программе.
@@ -255,8 +251,3 @@ class StructuredOutputDemo
 - Комбинировать Aspose OCR с моделью машинного обучения для автоматической классификации типов расходов.
 
 Экспериментируйте — заменяйте `receipt.png` на счета, визитные карточки или рукописные заметки. Та же схема работает для
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

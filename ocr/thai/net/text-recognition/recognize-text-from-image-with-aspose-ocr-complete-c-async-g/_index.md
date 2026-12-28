@@ -22,10 +22,6 @@ title: แยกข้อความจากภาพด้วย Aspose OCR �
 url: /th/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพ – คู่มือ C# Async ฉบับสมบูรณ์
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าจะเลือก API ไหนใช่ไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อมีไฟล์ TIFF ขนาดใหญ่หรือ PDF ที่สแกนและต้องการดึงข้อความออกอย่างรวดเร็ว ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถ **recognize text from image** ได้ด้วยไม่กี่บรรทัดของ C#—และทำแบบอะซิงโครนัสเพื่อให้ UI ของคุณตอบสนองได้
@@ -200,8 +196,3 @@ Happy coding, and may your images always be crystal‑clear!
 - เรียนรู้วิธี **extract text from document** PDFs ด้วย Aspose.PDF
 - สำรวจการตั้งค่า OCR เฉพาะภาษา สำหรับสแกนหลายภาษา
 - ผสานรวมกระบวนการ OCR แบบ async เข้า ASP.NET Core Web API เพื่อประมวลผลเอกสารแบบ on‑the‑fly
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

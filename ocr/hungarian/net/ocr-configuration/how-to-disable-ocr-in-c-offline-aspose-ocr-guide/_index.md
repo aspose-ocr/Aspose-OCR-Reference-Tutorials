@@ -25,10 +25,6 @@ title: Hogyan tiltsuk le az OCR-t C#-ban – Offline Aspose OCR útmutató
 url: /hu/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan tiltsuk le az OCR-t C#‑ban – Offline Aspose OCR útmutató
 
 Gondolkodtál már azon, **hogyan lehet letiltani az OCR‑t**, amikor valóban offline megoldásra van szükséged? Lehet, hogy egy biztonságos asztali alkalmazást építesz, amely nem támaszkodhat hálózati kapcsolatra, vagy egyszerűen csak el akarod kerülni a váratlan letöltéseket. Akármi is legyen az ok, a jó hír, hogy az Aspose OCR lehetővé teszi az automatikus erőforrás‑letöltés kikapcsolását, egy helyi mappára mutatást, és minden adatot a helyszínen tart. Ebben az útmutatóban azt is megmutatjuk, hogyan **vonj ki szöveget képfájlokból** és hogyan **tölts be képet OCR‑hez** problémamentesen.
@@ -163,8 +159,3 @@ Most már tudod, **hogyan tiltsuk le az OCR-t** az Aspose OCR‑ben C#‑ban, é
 Készen állsz a következő lépésre? Próbáld ki egy egész mappa beolvasását beolvasott PDF‑ekből, kísérletezz különböző nyelvi csomagokkal, vagy integráld az OCR‑eredményt egy kereshető adatbázisba. Az ma felépített offline beállítás szilárd alapot nyújt bármely helyi dokumentum‑feldolgozó munkafolyamathoz.
 
 Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

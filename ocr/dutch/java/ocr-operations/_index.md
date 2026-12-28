@@ -9,12 +9,6 @@ url: /nl/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herken PDF-tekst met Aspose.OCR voor Java
 
 ## Introductie
@@ -253,10 +247,3 @@ Leer hoe u met Aspose.OCR in Java een doorzoekbare PDF maakt van een afbeelding.
 Ontgrendel de kracht van batch OCR om meerdere afbeeldingen in Java naar tekst te converteren.
 ### [Maak doorzoekbare PDF met Aspose OCR – Stapsgewijze gids](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
 Leer hoe u met Aspose OCR een doorzoekbare PDF maakt in een eenvoudige stap‑voor‑stap handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'cách OCR hình ảnh: tăng độ tương phản, loại bỏ nhiễu'
 url: /vi/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thực hiện OCR ảnh – Tăng Độ Tương Phản & Loại Bỏ Nhiễu trong C#
 
 Bạn đã bao giờ tự hỏi **cách OCR ảnh** khi ảnh bị nghiêng, nhiễu, hoặc khó đọc chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như quét biên lai hoặc số hoá tài liệu cũ—ảnh gốc hiếm khi hoàn hảo. Tin tốt là gì? Chỉ với vài dòng C# và Aspose OCR, bạn có thể **loại bỏ nhiễu ảnh**, **tăng độ tương phản ảnh**, và cuối cùng **trích xuất văn bản từ ảnh** mà không gặp khó khăn.
@@ -143,8 +139,3 @@ Tải ảnh với độ phân giải thấp hơn (`Image.Load(path, new LoadOpti
 
 ### Có thể chạy đoạn code này trong một Web API không?  
 Chắc chắn rồi. Đóng gói logic tương tự trong một controller ASP.NET Core, nhận `IFormFile`, và trả về kết quả OCR dưới dạng JSON. Đừng quên giải phóng các đối tượng `Image` để
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Cách cải thiện OCR – tiền xử lý hình ảnh cho OCR trong Jav
 url: /vi/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR – hướng dẫn Java hoàn chỉnh
 
 Bạn đã bao giờ cần **tiền xử lý hình ảnh cho OCR** nhưng không chắc thiết lập nào thực sự tạo ra sự khác biệt? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển chỉ đưa một hình ảnh vào công cụ OCR và hy vọng phép màu xảy ra, nhưng lại nhận được kết quả rối rắm. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế, từ đầu đến cuối, trong đó **tăng độ tương phản của hình ảnh**, điều chỉnh **mức độ tương phản**, và cuối cùng **nhận dạng văn bản từ hình ảnh** bằng Aspose OCR cho Java.
@@ -268,11 +264,3 @@ Hãy chạy thử mã, điều chỉnh **mức độ tương phản**, và quan 
 - [Trích xuất văn bản từ hình ảnh với hướng dẫn Aspose OCR Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Nhận dạng văn bản hình ảnh bằng Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Tạo engine OCR Java để nhận dạng văn bản từ hình ảnh lớn](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

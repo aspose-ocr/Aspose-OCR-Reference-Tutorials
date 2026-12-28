@@ -25,10 +25,6 @@ title: Jak wykonać OCR wsadowo w C# – szybki sposób na wyodrębnianie tekstu
 url: /pl/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać wsadowe OCR w C# – Szybki sposób na wyodrębnienie tekstu z plików PNG
 
 Zastanawiałeś się kiedyś **jak wykonać wsadowe OCR** na całym folderze zrzutów ekranu, nie pisząc pętli dla każdego pliku? Nie jesteś sam. W wielu projektach — myśl o cyfryzacji faktur lub archiwizacji zeskanowanych paragonów — kończysz z dziesiątkami, a czasem setkami plików PNG, z których trzeba wyciągnąć tekst. Dobra wiadomość? Dzięki Aspose.OCR możesz **wyodrębnić tekst z obrazów PNG** równolegle, a cały proces zamknąć w kilku linijkach C#.
@@ -245,8 +241,3 @@ Masz teraz solidny, gotowy do produkcji przepis na **jak wykonać wsadowe OCR** 
 Gotowy na kolejny krok? Spróbuj zmienić callback, aby zapisywać wyniki w bazie danych, lub dodaj wstępne przetwarzanie obrazu (np. deskew) przed OCR. Wzorzec skaluje się łatwo, więc możesz go dopasować do dowolnego scenariusza przetwarzania wsadowego.
 
 Miłego kodowania i niech Twoje pipeline’y OCR będą szybkie i wolne od błędów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

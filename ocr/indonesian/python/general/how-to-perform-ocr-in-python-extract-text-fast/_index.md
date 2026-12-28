@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di Python – Ekstrak Teks dengan Cepat
 url: /id/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di Python – Ekstrak Teks dengan Cepat
 
 Pernah bertanya-tanya **bagaimana cara melakukan OCR** pada kwitansi yang dipindai atau PDF yang buram? Anda tidak sendirian. Dalam banyak proyek kebutuhan untuk **mengekstrak teks dari gambar** muncul lebih cepat daripada yang diperkirakan, dan pendekatan “mengetik semuanya secara manual” tidak dapat diskalakan.  
@@ -229,8 +225,3 @@ Anda sekarang memiliki jawaban yang solid, menyeluruh untuk **cara melakukan OCR
 Apa selanjutnya? Cobalah memproses sekumpulan file dalam loop, bereksperimen dengan bahasa yang berbeda, atau menghubungkan output ke perpustakaan pembuatan PDF untuk membuat PDF yang dapat dicari. Tidak ada batasan, dan kode yang baru saja Anda lihat adalah landasan yang kuat.
 
 Ada pertanyaan tentang format file tertentu atau membutuhkan bantuan menyesuaikan ambang kepercayaan? Tinggalkan komentar di bawah—senang membantu Anda menyempurnakan pipeline OCR Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

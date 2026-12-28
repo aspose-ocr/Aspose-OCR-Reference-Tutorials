@@ -21,10 +21,6 @@ title: 画像でOCRを実行 – 結果をクリーンにし、バウンディ�
 url: /ja/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像でOCRを実行 – 結果をクリーンアップしバウンディングボックス座標を表示
 
 画像ファイルで **OCRを実行** したいけれど、テキストが乱雑で画像上の各単語の位置が分からない、という経験はありませんか？ 多くのプロジェクト—請求書のデジタル化、レシートのスキャン、シンプルなテキスト抽出—で、OCR の生データを取得するだけでも最初のハードルです。 良いニュースは、出力をクリーンにして、膨大なボイラープレートコードを書かずに各領域のバウンディングボックス座標を即座に確認できることです。
@@ -176,8 +172,3 @@ python perform_ocr.py sample_invoice.jpg
 問題が発生したら、最大の効果はしっかりしたポストプロセッシングにあることを思い出してください。クリーンな文字列は、生の文字列の塊よりもはるかに扱いやすくなります。
 
 Happy coding, and may your OCR pipelines be ever tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

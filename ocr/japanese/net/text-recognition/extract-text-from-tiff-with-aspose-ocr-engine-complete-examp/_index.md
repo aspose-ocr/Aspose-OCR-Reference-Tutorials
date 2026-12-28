@@ -21,10 +21,6 @@ title: Aspose OCRエンジンでTIFFからテキストを抽出 – 完全サン
 url: /ja/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFFからテキストを抽出 – 完全なOCRエンジン例（C#）
 
 Ever needed to **TIFFからテキストを抽出** images but weren’t sure which library could handle multi‑page files without a circus of workarounds? You’re not the only one. In many legacy systems, documents arrive as multi‑page TIFF scans, and pulling the raw text out is a must‑have feature for search, compliance, or data entry automation.
@@ -260,8 +256,3 @@ namespace TiffOcrDemo
 ## 結論
 
 ここでは、Aspose OCR を使用して **TIFF からテキストを抽出** できる **完全な OCR エンジン例** を解説し、クリーンな JSON とオプションの XML を下流のワークフロー向けに出力しました。コードは単体で完結しており、各ステップの「なぜ」も説明しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

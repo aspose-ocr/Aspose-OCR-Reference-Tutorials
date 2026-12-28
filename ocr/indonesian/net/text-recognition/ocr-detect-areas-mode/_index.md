@@ -77,10 +77,6 @@ url: /id/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # meningkatkan akurasi OCR – mode deteksi area dalam pengenalan gambar OCR
 
 ## Pendahuluan
@@ -220,8 +216,6 @@ Dengan menguasai **ocr document mode** dan opsi Detect Areas Mode, Anda dapat me
 **Diuji Dengan:** Aspose.OCR 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -258,8 +252,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Cara mengekstrak tabel dari gambar menggunakan Aspose.OCR untuk .NET](/ocr/net/text-recognition/recognize-table/)
 - [Meningkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

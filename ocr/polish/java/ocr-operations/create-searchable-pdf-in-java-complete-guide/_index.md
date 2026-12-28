@@ -31,10 +31,6 @@ title: Tworzenie przeszukiwalnego PDF w Javie – Kompletny przewodnik
 url: /pl/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF w Javie – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanego dokumentu, ale utknąłeś przy części „jak‑to‑zrobić”? Nie jesteś sam. W wielu projektach przekształcenie pliku TIFF lub JPEG w PDF, który naprawdę da się przeszukiwać, jest funkcją *must‑have*, szczególnie gdy chcesz także **kompresować obrazy w PDF**, aby utrzymać rozmiary plików w rozsądnych granicach.  
@@ -220,17 +216,10 @@ Gotowy na kolejny wyzwanie? Spróbuj dodać pakiety językowe OCR, przetwarzanie
 
 Masz pytania lub chcesz podzielić się własnymi trikami? zostaw komentarz poniżej i powodzenia w kodowaniu!
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyczerpujące wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

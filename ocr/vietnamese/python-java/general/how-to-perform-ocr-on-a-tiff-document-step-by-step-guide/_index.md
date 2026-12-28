@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trên tài liệu TIFF – Hướng dẫn từng 
 url: /vi/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trên Tài Liệu TIFF – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một tệp TIFF đã quét mà không phải mất hàng giờ tìm kiếm thư viện phù hợp chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất văn bản từ ảnh TIFF, đặc biệt khi hiệu năng và cài đặt ngôn ngữ quan trọng.
@@ -222,8 +218,3 @@ Vậy là bạn đã có một hướng dẫn ngắn gọn, đầy đủ về **
 Hãy thoải mái thử nghiệm: điều chỉnh số luồng, chuyển đổi ngôn ngữ, hoặc đưa đầu ra OCR vào pipeline xử lý ngôn ngữ tự nhiên. Khi đã nắm vững nền tảng, bạn có thể mở rộng vô hạn.
 
 Có câu hỏi thêm? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

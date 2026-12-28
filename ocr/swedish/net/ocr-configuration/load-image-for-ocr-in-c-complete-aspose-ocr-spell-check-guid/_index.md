@@ -23,10 +23,6 @@ title: Ladda bild för OCR i C# – Komplett Aspose OCR‑ och stavningskontroll
 url: /sv/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load image for ocr in C# – Full Aspose OCR & Spell‑Check Tutorial
 
 Har du någonsin funderat på hur du **load image for ocr** i en C#‑konsolapp utan att dra i håret? Du är inte ensam. De flesta utvecklare stöter på problem när de försöker kombinera rå OCR‑utdata med intelligent stavningskontroll, särskilt när de använder tredjepartsbibliotek som **Aspose OCR**.
@@ -241,8 +237,3 @@ När du kör programmet mot en typisk kvittobild bör du se ett prydligt textblo
 |----------|--------|
 | **What if the image is in a stream instead of a file?** | Use `OcrImage.FromStream(yourStream)` – the rest of the pipeline stays identical. |
 | **Can I process multiple images in a loop?** | Absolutely. Create one `OcrEngine` and one `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

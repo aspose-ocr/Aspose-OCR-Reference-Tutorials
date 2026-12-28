@@ -24,10 +24,6 @@ title: C# OCR में GPU मेमोरी उपयोग को सीम�
 url: /hi/net/ocr-optimization/limit-gpu-memory-usage-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # limit gpu memory usage in C# OCR – Complete Guide
 
 क्या आपको कभी **GPU मेमोरी उपयोग को सीमित** करने की ज़रूरत पड़ी है जब आप रसीदों की एक बैच प्रोसेस कर रहे हों? आप अकेले नहीं हैं—डेवलपर्स अक्सर आउट‑ऑफ़‑मेमोरी त्रुटियों का सामना करते हैं जब GPU को एक साथ बहुत सारी इमेजेज़ संभालनी पड़ती हैं। अच्छी खबर यह है कि Aspose.OCR आपको मेमोरी फुटप्रिंट **सीमित** करने और एक ही लाइन कोड में GPU एक्सेलेरेशन चालू करने की सुविधा देता है।  
@@ -220,8 +216,3 @@ A: हाँ, बशर्ते आपके पास CUDA 11+ के सा
 अब आप अधिक उन्नत **c# OCR tutorial** विषयों—जैसे बैच प्रोसेसिंग, कस्टम लैंग्वेज पैक्स, या परिणामों को डेटाबेस में इंटीग्रेट करने—की खोज कर सकते हैं। विभिन्न `GpuMemoryLimitMb` वैल्यूज़ के साथ प्रयोग करें ताकि आपके वर्कलोड के लिए सबसे उपयुक्त सेटिंग मिल सके, और मेमोरी‑यूज़ डायग्नोस्टिक पर नजर रखें ताकि कोई सरप्राइज़ न हो।
 
 Happy coding, and may your GPU stay cool while your OCR stays sharp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

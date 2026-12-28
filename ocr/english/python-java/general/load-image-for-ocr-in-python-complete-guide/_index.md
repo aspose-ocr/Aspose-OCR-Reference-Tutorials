@@ -29,10 +29,6 @@ title: Load Image for OCR in Python – Complete Guide
 url: /python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Image for OCR in Python – Complete Guide
 
 Ever needed to **load image for OCR** in Python but weren’t sure where to begin? You’re not the only one; many developers hit that wall when they first tackle text extraction from pictures. In this tutorial we’ll walk through a full, runnable example that shows **how to use OCR library**, from installing the package to pulling out every character and even measuring performance.
@@ -259,17 +255,10 @@ What’s next? Try swapping `ocr` for `pytesseract` and see how the API changes,
 
 Got questions about a specific image type, or want to know how to handle PDFs directly? Drop a
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Zlepšete přesnost OCR v Pythonu – kompletní průvodce
 url: /cs/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení přesnosti OCR v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **zlepšit přesnost OCR**, když text, který skenujete, obsahuje podivné symboly, kódy produktů nebo značky? Nejste v tom sami. V mnoha projektech výchozí engine jenom vrhá nesmysly a to je skutečný zabiják produktivity.
@@ -302,17 +298,10 @@ Máte otázky nebo zvláštní okrajový případ? Zanechte komentář níže a 
 
 ![improve OCR accuracy
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

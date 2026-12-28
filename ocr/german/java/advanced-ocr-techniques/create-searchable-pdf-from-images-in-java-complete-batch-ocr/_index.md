@@ -32,10 +32,6 @@ title: Durchsuchbares PDF aus Bildern in Java erstellen – Vollständiger Batch
 url: /de/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDFs aus Bildern in Java erstellen – Vollständiger Batch‑OCR‑Leitfaden
 
 Haben Sie schon einmal **durchsuchbare PDF**‑Dateien aus einem Stapel gescannter Bilder erstellen müssen? Sie sind nicht allein – Unternehmen wandeln ständig Papierarchive in durchsuchbare PDFs um, damit ihre Daten sofort auffindbar werden.  
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

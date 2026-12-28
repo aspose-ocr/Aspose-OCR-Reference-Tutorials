@@ -25,10 +25,6 @@ title: Lakukan OCR pada Gambar dengan Java – Kenali Teks dari PNG
 url: /id/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dengan Java – Mengenali Teks dari PNG
 
 Pernah membutuhkan untuk **perform OCR on image** file tetapi terus mendapatkan hasil yang berantakan? Anda tidak sendirian—pemindaian yang berisik, PNG dengan kontras rendah, dan font yang aneh dapat mengubah dokumen bersih menjadi kumpulan karakter yang kacau.  
@@ -232,8 +228,3 @@ Screenshot menggambarkan PNG berisik di sebelah kiri dan output bersih yang tela
 ## Kesimpulan
 
 Kami baru saja menelusuri solusi lengkap, end‑to‑end untuk cara **perform OCR on image** file menggunakan Aspose OCR untuk Java. Dengan mengaktifkan flag koreksi ejaan bawaan, Anda dapat **improve
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

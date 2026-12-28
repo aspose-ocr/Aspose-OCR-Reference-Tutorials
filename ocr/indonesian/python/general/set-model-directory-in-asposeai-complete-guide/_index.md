@@ -47,10 +47,6 @@ title: Mengatur Direktori Model di AsposeAI – Panduan Lengkap
 url: /id/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Direktori Model di AsposeAI – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **set model directory** untuk AsposeAI tanpa harus mencari file secara manual? Anda bukan satu-satunya. Ketika Anda mengaktifkan unduhan otomatis, perpustakaan dapat mengambil model terbaru secara langsung, tetapi Anda tetap membutuhkan tempat yang rapi untuk menyimpannya. Dalam tutorial ini kami akan menjelaskan cara mengkonfigurasi AsposeAI sehingga ia **mengunduh model secara otomatis** dan **menyimpannya** di lokasi yang Anda inginkan.
@@ -256,8 +252,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

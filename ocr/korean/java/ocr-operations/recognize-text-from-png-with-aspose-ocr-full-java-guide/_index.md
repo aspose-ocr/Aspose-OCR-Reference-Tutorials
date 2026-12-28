@@ -20,10 +20,6 @@ title: Aspose OCR로 PNG에서 텍스트 인식 – 전체 Java 가이드
 url: /ko/java/ocr-operations/recognize-text-from-png-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 PNG 텍스트 인식 – 완전한 Java 튜토리얼
 
 PNG 파일에서 **텍스트를 인식**해야 했지만, 혼합 언어를 원활하게 처리할 수 있는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 영수증, 여권, 다국어 표지판 등을 읽어야 할 때 이 문제에 부딪힙니다.  
@@ -221,8 +217,3 @@ Feel free to experiment: try adding `setDetectOrientation(true)` if you have rot
 You now have a solid, end‑to‑end example that shows how to **recognize text from png** using Aspose OCR, **extract text from image**, and **enable auto language detection** for mixed‑language content. The code is complete, the explanations cover both the “how” and the “why,” and you’ve seen the expected output so you can verify everything works on your machine.
 
 Got a different use case? Drop a comment, share your findings, or explore the next steps above. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Как выпрямить изображение — Полное рук�
 url: /ru/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения – Полное руководство по предобработке для OCR
 
 Когда‑нибудь задумывались **как исправить наклон изображения**, которое выглядит так, будто его отсканировали криво? Вы не одиноки. Во многих реальных проектах первой задачей перед тем, как **извлечь текст из изображения**, является выравнивание этого наклона.  
@@ -224,8 +220,3 @@ show_comparison(raw_image, preprocessed)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

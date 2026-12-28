@@ -43,10 +43,6 @@ title: Tải ảnh cho OCR – Hướng dẫn toàn diện để thực hiện O
 url: /vi/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Ảnh cho OCR – Hướng Dẫn Đầy Đủ Thực Hiện OCR trên Tệp PNG
 
 Bạn đã bao giờ cần **tải ảnh cho OCR** nhưng không chắc cách gỡ lỗi đúng cách? Bạn không đơn độc. Trong nhiều dự án, rào cản đầu tiên là đưa tệp PNG vào engine mà vẫn có thể quan sát những gì đang diễn ra bên trong.  
@@ -240,14 +236,8 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn khôn
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

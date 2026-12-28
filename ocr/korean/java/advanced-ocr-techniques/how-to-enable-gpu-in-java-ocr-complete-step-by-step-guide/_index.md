@@ -54,10 +54,6 @@ title: Java OCR에서 GPU를 활성화하는 방법 – 완전 단계별 가이�
 url: /ko/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR에서 GPU 활성화 방법 – 완전 단계별 가이드
 
 Ever wondered **how to enable GPU** for optical character recognition in Java? You’re not the only one—developers constantly ask, “Can I make OCR faster without rewriting everything?” The short answer is yes, and the long answer is right here. In this tutorial we’ll walk through a **java ocr example** that **extracts text from JPEG** files, **converts image to text**, and leverages **GPU accelerated OCR** for blazing‑quick results.
@@ -310,8 +306,3 @@ The following tutorials cover closely related topics that build on the technique
 - [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
 - [Java에서 Aspose.OCR BufferedImage 사용하여 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

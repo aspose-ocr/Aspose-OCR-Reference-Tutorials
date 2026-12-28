@@ -48,10 +48,6 @@ title: 'Samouczek wsadowego OCR w Pythonie: Efektywne przetwarzanie wielu plikó
 url: /pl/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – Szybki wielowątkowy OCR dla obrazów PNG
 
 Zastanawiałeś się kiedyś, jak **python batch ocr tutorial** przejść przez setki zrzutów ekranu PNG, nie dopuszczając do przegrzania procesora? Nie jesteś jedyny. Czy cyfryzujesz zeskanowane formularze, wyodrębniasz tekst z paragonów, czy budujesz przeszukiwalne archiwum, solidny potok batch OCR zaoszczędzi Ci godziny.
@@ -234,7 +230,6 @@ Got questions? Feel free to comment below, and happy coding!
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -242,8 +237,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
 - [Jak przetwarzać wsadowo obrazy OCR z listą w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中实现 OCR – 从流中识别文本
 url: /zh/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中获取 OCR – 从流中识别文本
 
 是否曾想过 **如何在 .NET 应用中实现 OCR**，而不必先把整张图片保存到磁盘？你并不孤单。许多开发者需要 **从流中识别文本**——例如在处理通过网络、摄像头或云存储 API 传来的图像时。
@@ -270,8 +266,3 @@ static async Task<string> OcrFromAsyncStream(OcrEngine engine, Stream asyncSourc
 - 将此方案与 Azure Functions 或 AWS Lambda 结合，构建无服务器文本提取管道。
 
 祝编码愉快，愿你的流始终清晰，OCR 结果完美无瑕！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

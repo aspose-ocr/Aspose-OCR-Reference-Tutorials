@@ -21,10 +21,6 @@ title: Aspose OCR Javaで画像をテキストに変換する – ステップ�
 url: /ja/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Javaで画像をテキストに変換 – 完全チュートリアル
 
 画像をテキストに **変換** したいのに、結果が文字化けしていませんか？ あなただけではありません。多くの開発者が OCR の出力でタイプミスや欠落文字、あるいは全く意味不明な文字列に直面しています。  
@@ -243,8 +239,3 @@ Aspose OCR Java を使って **画像をテキストに変換** し、スペル�
 質問や拡張アイデアがあればコメントで教えてください。コーディングを楽しみながら、画像を検索可能なテキストに変換しましょう！
 
 ![convert image to text example](image-placeholder.png "convert image to text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปภาพ – Perform OCR on Image in OCR Image Recognition
 
 ## บทนำ
@@ -140,10 +136,3 @@ A: ใช่, มี **free trial** ที่ทำงานเต็มรู�
 **อัปเดตล่าสุด:** 2026-02-22  
 **ทดสอบด้วย:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

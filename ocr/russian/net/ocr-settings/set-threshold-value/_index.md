@@ -69,12 +69,6 @@ url: /ru/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить значение порога в распознавании изображений OCR
 
 Добро пожаловать в захватывающий мир Aspose.OCR для .NET! В этом руководстве вы узнаете **как установить порог** в распознавании изображений OCR, глубоко погрузившись в возможности Aspose.OCR — мощного инструмента, который делает оптическое распознавание символов простым в приложениях .NET. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете, мы проведём вас через каждый шаг, чтобы вы могли повысить точность OCR и уверенно распознавать результаты OCR изображений.
@@ -234,10 +228,3 @@ A5: Чтобы открыть все функции, посетите стран
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

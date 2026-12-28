@@ -22,15 +22,6 @@ title: Oprava chyb OCR pomocí Aspose OCR a HuggingFace – Kompletní průvodce
 url: /cs/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oprava chyb OCR – Kompletní tutoriál Aspose OCR & HuggingFace
 
 Už jste někdy potřebovali **opravit chyby OCR**, ale po získání surového výstupu jste se zasekli? Nejste v tom sami. Mnoho vývojářů narazí na zkreslené znaky při extrahování textu ze skenovaných dokumentů, zejména když zdroj obsahuje ručně psaný text nebo písma s nízkým kontrastem.  
@@ -180,8 +171,3 @@ Dále můžete experimentovat s:
 - Kombinací opraveného textu s následnými NLP úkoly (shrnutí, extrakce entit).
 
 Šťastné kódování a ať jsou vaše výsledky OCR bezchybné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

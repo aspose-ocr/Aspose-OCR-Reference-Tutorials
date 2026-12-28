@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث من ملفات ممسوحة ض
 url: /ar/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من ملفات ممسوحة ضوئيًا – دليل Java
 
 هل احتجت يومًا إلى **create searchable PDF** من مجموعة من الصور الممسوحة ضوئيًا لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما تتطلب سير عمل المستندات إمكانية البحث بالنص. الخبر السار؟ ببضع أسطر من Java و Aspose OCR يمكنك تحويل PDF ممسوح عادي إلى مستند قابل للبحث بالكامل في ثوانٍ.
@@ -191,8 +187,3 @@ public class PdfToSearchableDemo {
 * **دمج مع تحليلات النص** – اغذِ النص المستخرج إلى خطوط أنابيب NLP للتصنيف الآلي أو الإخفاء.
 
 لا تتردد في تجربة لغات مختلفة، تعديل إعدادات GPU، أو ربط الكود مع خط أنابيب المستندات الحالي لديك. إذا واجهت أي مشاكل، اترك تعليقًا أدناه—نتمنى لك OCR موفق! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

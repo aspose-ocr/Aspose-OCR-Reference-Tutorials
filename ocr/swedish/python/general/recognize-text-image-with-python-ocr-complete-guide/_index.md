@@ -29,10 +29,6 @@ title: Känn igen text i bild med Python OCR – Komplett guide
 url: /sv/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen textbild med Python OCR – Komplett guide
 
 Har du någonsin undrat hur man **recognize text image** i ett Python‑skript utan att dra in ett tungt ramverk? Du är inte ensam. Många utvecklare behöver ett snabbt sätt att *load image OCR* ett skärmklipp, ett skannat kvitto eller en enkel PNG och få tillbaka texten.  
@@ -242,17 +238,10 @@ Kör det med dina egna skärmklipp, lek med bildförbehandling, så kommer du sn
 
 ![recognize text image example](placeholder.png)
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man utför bildtextextraktion från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

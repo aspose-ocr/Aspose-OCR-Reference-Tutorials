@@ -23,10 +23,6 @@ title: Text aus TIFF mit Aspose OCR‑Engine extrahieren – komplettes Beispiel
 url: /de/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus TIFF extrahieren – Vollständiges OCR‑Engine‑Beispiel in C#
 
 Haben Sie jemals **Text aus TIFF**‑Bildern extrahieren müssen, waren sich aber nicht sicher, welche Bibliothek mehrseitige Dateien ohne ein Flickwerk von Workarounds verarbeiten kann? Sie sind nicht allein. In vielen Altsystemen kommen Dokumente als mehrseitige TIFF‑Scans an, und das Herausziehen des Rohtexts ist eine unverzichtbare Funktion für Suche, Compliance oder Daten‑Entry‑Automatisierung.
@@ -255,8 +251,3 @@ Wenn Sie neugierig auf andere Bildformate sind, funktioniert das gleiche Muster 
 ## Fazit
 
 Wir haben ein **komplettes OCR‑Engine‑Beispiel** durchgearbeitet, das Ihnen ermöglicht, **Text aus TIFF**‑Dateien mit Aspose OCR zu extrahieren und sauberes JSON sowie optionales XML für jeden nachgelagerten Workflow zu erzeugen. Der Code ist eigenständig, die Erklärungen decken das „Warum“ jedes Schrittes ab.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

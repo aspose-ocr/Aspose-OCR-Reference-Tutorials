@@ -28,10 +28,6 @@ title: Mooi afdrukken JSON Python – Volledige gids voor formatteren en convert
 url: /nl/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pretty Print JSON Python – Volledige Gids voor Formatteren & Converteren
 
 Heb je ooit **pretty print JSON Python** moeten doen en je afgevraagd waarom de output altijd eruitziet als één enkele, onleesbare regel? Je bent niet de enige. In veel projecten is de ruwe JSON‑string een wirwar, waardoor debuggen voelt als zoeken naar een speld in een hooiberg.  
@@ -303,8 +299,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij beeldherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

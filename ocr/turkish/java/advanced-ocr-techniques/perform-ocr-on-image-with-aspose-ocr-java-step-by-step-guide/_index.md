@@ -85,10 +85,6 @@ title: Java'da Aspose OCR ile görüntülerde OCR nasıl yapılır
 url: /tr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Yapma – Tam Java Öğreticisi
 
 Java kullanarak görüntü dosyalarında **how to perform OCR** yapmak için güvenilir bir yol arıyorsanız, doğru yere geldiniz. Aspose OCR for Java ile sadece birkaç satır kodla görüntü varlıklarından metin çıkarabilir, özel bir sözlükle doğruluğu artırabilir ve gürültülü taramaları temizlemek için yazım‑düzeltmeyi etkinleştirebilirsiniz. Bu öğretici, OCR için görüntüyü yüklemekten düzeltilmiş metni yazdırmaya kadar her adımı size gösterir; böylece uygulamalarınıza görüntü‑metin dönüşümünü bugün entegre edebilirsiniz.
@@ -257,8 +253,6 @@ Bu uzantıların her biri, yukarıda kapsanan temel adımlara dayanır; geçişi
 **Test Edilen:** Aspose OCR 24.12 for Java  
 **Yazar:** Aspose  
 
-
-
 ## Sık Sorulan Sorular
 
 **Q: Aspose OCR internet bağlantısı gerektiriyor mu?**  
@@ -311,11 +305,3 @@ public class SpellCorrectDemo {
 - [Görüntüde OCR Yapma – Aspose OCR Java Adım Adım Kılavuzu](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [Java'da Görüntü OCR Ön‑İşleme – Doğruluğu Artırma ve Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Java'da OCR için GPU Nasıl Etkinleştirilir – Görüntüden Metin Tanıma](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

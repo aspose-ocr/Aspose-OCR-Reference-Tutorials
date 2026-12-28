@@ -24,10 +24,6 @@ title: Hogyan használjunk OCR-t C#-ban – Szöveg felismerése adatfolyamból
 url: /hu/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#-ban – Szöveg felismerése adatfolyamból
 
 Gondolkodtál már azon, **hogyan lehet OCR-t** működtetni egy .NET alkalmazásban anélkül, hogy előbb lementenéd a teljes képet a lemezre? Nem vagy egyedül. Sok fejlesztőnek szüksége van **szöveg felismerésére adatfolyamból** — például amikor hálózaton, kameraáramlaton vagy felhő tároló API-n keresztül érkező képeket dolgoz fel.  
@@ -274,8 +270,3 @@ Próbáld ki – cseréld le a `sample.jpg`‑t egy élő kameraáramra, felhőb
 - Kombináld ezt Azure Functions‑nel vagy AWS Lambda‑val szerver‑ nélküli szövegkinyerő csővezetékekhez.
 
 Boldog kódolást, és legyenek a streamjeid mindig tiszták, az OCR eredményeid pedig hibátlanok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

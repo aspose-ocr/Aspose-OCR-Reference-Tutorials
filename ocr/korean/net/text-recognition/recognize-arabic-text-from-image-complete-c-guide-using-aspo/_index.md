@@ -61,10 +61,6 @@ title: 이미지에서 아랍어 텍스트 인식 – Aspose OCR을 사용한 �
 url: /ko/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 아랍어 텍스트 인식 – Aspose OCR을 사용한 완전한 C# 가이드
 
 이미지에서 아랍어 텍스트를 인식해야 할 때가 있었지만 첫 번째 코드 라인에서 막혔나요? 당신만 그런 것이 아닙니다. 영수증 스캐너, 표지판 번역기, 다국어 챗봇 등 많은 실제 애플리케이션에서 아랍어 문자를 정확히 추출하는 것은 필수 기능입니다.
@@ -295,8 +291,3 @@ Vietnamese: Hoá đơn: 12345
 - [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET을 사용한 이미지에서 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

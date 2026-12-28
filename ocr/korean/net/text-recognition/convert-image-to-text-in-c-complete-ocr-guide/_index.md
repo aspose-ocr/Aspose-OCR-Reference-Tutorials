@@ -22,10 +22,6 @@ title: C#에서 이미지 텍스트 변환 – 완전한 OCR 가이드
 url: /ko/net/text-recognition/convert-image-to-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 변환 (C#) – 완전한 OCR 가이드
 
 .NET 프로젝트에서 **이미지를 텍스트로 변환**해야 할 때, 어떤 라이브러리를 선택해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스크린샷, 스캔한 PDF, 손글씨 등에서 문자를 추출하려 애쓰며 결국 휠을 다시 만들게 됩니다.  
@@ -214,8 +210,3 @@ dotnet run
 이제 Aspose OCR을 사용해 C#에서 **convert image to text**하는 방법을 알게 되었습니다. **create OCR engine**, **load image file C#**, **read image stream C#**, **extract image text C#**를 익히면 몇 초 만에 텍스트가 포함된 사진을 검색 가능한 문자열로 변환할 수 있습니다.  
 
 다양한 언어, 대용량 배치, 실시간 웹캠 피드 등으로 시도해 보세요 – 동일한 패턴이 적용됩니다. 문제가 발생하면 위의 트러블슈팅 표를 확인하거나 Aspose 커뮤니티 포럼을 방문하세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

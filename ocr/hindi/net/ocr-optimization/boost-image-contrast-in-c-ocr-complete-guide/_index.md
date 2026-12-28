@@ -24,10 +24,6 @@ title: C# OCR में छवि कंट्रास्ट बढ़ाएँ
 url: /hi/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR में इमेज कॉन्ट्रास्ट बढ़ाएँ – पूर्ण गाइड
 
 क्या आपने कभी धुंधली स्कैन पर **इमेज कॉन्ट्रास्ट बढ़ाने** की कोशिश की और गड़बड़ टेक्स्ट मिला? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में तस्वीर घुड़ी हुई, शोरयुक्त और बिल्कुल फीकी होती है, जिससे OCR फँस जाता है। अच्छी खबर? कुछ सही‑से फ़िल्टर इस गड़बड़ी को साफ़, पढ़ने योग्य टेक्स्ट में बदल सकते हैं। इस ट्यूटोरियल में हम बिल्कुल वही दिखाएंगे कि कैसे **इमेज कॉन्ट्रास्ट बढ़ाएँ**, **इमेज शोर हटाएँ**, और **OCR की सटीकता सुधारें** Aspose OCR का उपयोग करके C# में। अंत तक आप जानेंगे कैसे **इमेज OCR लोड करें**, पाइपलाइन चलाएँ, और अंततः “**how to OCR C#**?” सवाल का जवाब बिना किसी परेशानी के दें।
@@ -248,8 +244,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 अगला कदम? यदि आपको फाइन‑कंट्रोल चाहिए तो `ContrastBoostFilter` को `GammaCorrectionFilter` से बदलें, या **भाषा‑विशिष्ट डिक्शनरी** के साथ एक्सपेरिमेंट करें ताकि सटीकता और बढ़े। आप क्लीन इमेज को डिस्क पर (`inputImage.Save("cleaned.png")`) सेव करने का भी प्रयास कर सकते हैं—डिबगिंग के लिए बहुत उपयोगी।
 
 पाइपलाइन को अपने डेटा के अनुसार अनुकूलित करें, और कोडिंग का आनंद लें! यदि कोई अजीब बात मिले, तो नीचे कमेंट करें—आइए साथ में ट्रबलशूट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

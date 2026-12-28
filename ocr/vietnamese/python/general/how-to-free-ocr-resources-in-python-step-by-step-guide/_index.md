@@ -22,10 +22,6 @@ title: Cách Giải Phóng Tài Nguyên OCR trong Python – Hướng Dẫn Từ
 url: /vi/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Giải Phóng Tài Nguyên OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **how to free ocr** tài nguyên sau khi xử lý xong hình ảnh chưa? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn khi engine OCR giữ bộ nhớ hoặc các handle file mở lâu sau khi công việc kết thúc. Trong hướng dẫn này, chúng tôi sẽ trả lời câu hỏi đó ngay lập tức, và cũng sẽ chỉ cho bạn **how to list ai** các mô hình tồn tại trên đĩa, cùng một mẹo nhanh về **how to get ocr** đường dẫn mô hình và **list ocr models** để bảo trì.
@@ -258,8 +254,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thay thế mô hình Aspose
 Có câu hỏi hoặc mẹo thông minh của bạn? Để lại bình luận, chia sẻ kinh nghiệm, và hãy cùng duy trì cộng đồng OCR sôi động. Chúc lập trình vui vẻ! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

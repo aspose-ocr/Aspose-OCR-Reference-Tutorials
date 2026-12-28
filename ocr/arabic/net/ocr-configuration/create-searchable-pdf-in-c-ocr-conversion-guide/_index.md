@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث في C# – دليل تحويل
 url: /ar/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في C# – دليل التحويل الكامل باستخدام OCR
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من مستند ممسوح ضوئيًا لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يكون لديهم مجموعة من ملفات PDF أو الصور التي تبدو كصور بدلاً من نص حقيقي.  
@@ -200,8 +196,3 @@ namespace SearchablePdfDemo
 
 - **استخراج النص برمجيًا** من الـ PDF المُولد باستخدام `Aspose.Pdf` – مثالي لبناء فهارس قابلة للبحث.  
 - **خطوط تحويل دفعية** تراقب مجلد لـ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

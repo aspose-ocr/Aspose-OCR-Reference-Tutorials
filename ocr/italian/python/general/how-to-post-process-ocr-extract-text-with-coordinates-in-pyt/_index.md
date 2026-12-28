@@ -23,10 +23,6 @@ title: Come post‑elaborare l'OCR – Estrarre il testo con coordinate in Pytho
 url: /it/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come post‑processare l'OCR – Estrarre testo con coordinate in Python
 
 Hai mai dovuto **post‑processare l'OCR** perché l'output grezzo era rumoroso o disallineato? Non sei l'unico. In molti progetti reali—scansione di fatture, digitalizzazione di ricevute o anche il potenziamento di esperienze AR—il motore OCR ti fornisce parole grezze, ma devi comunque pulirle e tenere traccia di dove ogni parola si trovi nella pagina. È qui che una modalità di output strutturato combinata con un post‑processore guidato da AI brilla.
@@ -265,8 +261,3 @@ Se hai le librerie reali installate, lo script elaborerà il tuo `input.png`. Al
 Ora disponi di una ricetta solida, end‑to‑end, per **post‑processare l'OCR** e **estrarre testo con coordinate** in modo affidabile. Abilitando l'output strutturato, passando il risultato attraverso uno strato di correzione AI e preservando le bounding box originali, puoi trasformare scansioni OCR rumorose in testo pulito e consapevole dello spazio, pronto per compiti a valle come generazione di PDF, automazione di inserimento dati o overlay in realtà aumentata.
 
 Pronto per il passo successivo? Prova a sostituire l'AI stub con una chiamata OpenAI `gpt‑4o‑mini`, oppure integra la pipeline in una FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 在 C# 中辨識圖像文字 – 完整指南與 JSON 匯出
 url: /zh-hant/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識影像文字 – 完整步驟指南
 
 有沒有曾經需要 **辨識影像文字**，例如從掃描的收據中擷取文字，但又不確定該選哪個函式庫？你並不是唯一的疑惑者。於許多實務應用——如費用追蹤、發票處理、甚至無障礙工具——從圖片中抽取文字往往是第一道關卡。
@@ -244,8 +240,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 ---
 
 ![OCR JSON 輸出截圖 – 辨識影像文字範例](https://example.com/ocr-example.png "辨識影像文字範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

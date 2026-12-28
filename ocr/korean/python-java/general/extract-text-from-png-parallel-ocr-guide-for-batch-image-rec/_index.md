@@ -24,10 +24,6 @@ title: PNG에서 텍스트 추출 – 배치 이미지 인식을 위한 병렬 O
 url: /ko/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 텍스트 추출 – 배치 이미지 인식을 위한 병렬 OCR 가이드
 
 단일 이미지 처리에 시간이 너무 오래 걸려 **PNG에서 텍스트를 추출**해야 할 때 막히신 적 있나요? 당신만 그런 것이 아닙니다. 인보이스 스캐너, 영수증 디지털화, 아카이브 도구와 같은 실제 프로젝트에서는 속도가 중요하며, PNG를 하나씩 처리하는 방식은 절대 충분하지 않습니다.  
@@ -272,8 +268,3 @@ def main():
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

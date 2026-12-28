@@ -64,10 +64,6 @@ title: OCR 圖像前處理 – 逐步 Python 指南
 url: /zh-hant/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖像前處理以進行 OCR – 完整 Python 教程
 
 如果你需要 **前處理圖像以進行 OCR**，大概已經遇過噪點掃描、頁面傾斜或低對比度照片無法配合的情況。曾經嘗試從圖像中擷取文字，卻只得到一團亂碼嗎？這時一條完整的前處理流程就能決定是只有少量可讀文字，還是整個轉錄噩夢。
@@ -250,8 +246,3 @@ A: 當然可以。`ImagePreprocessor` 可擴充——只要再呼叫一次 `add_
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Ekstrak tabel dari dokumen – Panduan Python Langkah demi Langkah
 url: /id/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak tabel dari dokumen – Tutorial Python Lengkap
 
 Pernah membutuhkan untuk **extract table from document** tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang menghadapi hal yang sama saat menangani PDF yang menyembunyikan data di dalam tabel. Dalam tutorial ini kami akan membahas solusi praktis end‑to‑end yang tidak hanya menunjukkan **how to read tables from pdf** file, tetapi juga mendemonstrasikan **how to iterate table rows** sehingga Anda dapat mengalirkan data ke mana pun Anda perlukan.
@@ -214,8 +210,3 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 - Menggunakan pipeline yang sama untuk **write tables back** ke PDF baru (aliran terbalik).  
 
 Cobalah skrip ini dengan beberapa PDF Anda sendiri dan lihat seberapa cepat Anda dapat mengubah tabel statis menjadi data yang dapat ditindaklanjuti. Selamat mengekstrak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

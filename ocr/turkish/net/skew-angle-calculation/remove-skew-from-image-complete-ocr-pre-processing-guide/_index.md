@@ -23,10 +23,6 @@ title: Görüntüdeki Eğimi Kaldır – Tam OCR Ön İşleme Rehberi
 url: /tr/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Eğimi Kaldırma – Tam OCR Ön İşleme Kılavuzu
 
 Bir OCR motoruna vermeden önce **remove skew from image** yapmanız gerektiğinde hiç oldu mu? Tek başınıza değilsiniz—taratılmış belgeler, makbuz fotoğrafları veya ekran görüntüleri sık sık eğik gelir ve bu küçük açı metin tanımasını sabote edebilir.  
@@ -240,8 +236,3 @@ Aspose OCR’nin güçlü filtre boru hattını kullanarak **remove skew from 
 Bir sonraki adıma hazır mısınız? Siyah‑beyaz çıktı zorlamak için bir `BinarizeFilter` ekleyin ya da farklı `ContrastBoostFilter` seviyeleriyle deneme yaparak tanıma doğruluğuna etkisini görün. Boru hattıyla ne kadar çok oynarsanız, her filtrenin temiz bir OCR sonucuna nasıl katkı sağladığını o kadar iyi anlarsınız.
 
 İyi kodlamalar, ve görüntüleriniz her zaman düz kalsın!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

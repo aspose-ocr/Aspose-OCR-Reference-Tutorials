@@ -62,10 +62,6 @@ title: Hogyan konvertáljunk OCR képet JSON formátumba C#-ban az Aspose.OCR se
 url: /hu/net/text-recognition/how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk OCR képet JSON formátumba C#-ban az Aspose.OCR segítségével
 
 Ha **ocr image to json** funkcióra van szükséged egy .NET alkalmazásban, ez az útmutató megmutatja, hogyan valósítható meg az Aspose.OCR használatával. Végigvezetünk a kép betöltésén, a szöveg felismerésén a fényképről, és a végeredmény JSON formátumba konvertálásán, hogy az adatot API-k vagy adatbázisok felhasználhassák.
@@ -281,8 +277,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [recognize text from image in C# – Complete Guide to OCR and JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

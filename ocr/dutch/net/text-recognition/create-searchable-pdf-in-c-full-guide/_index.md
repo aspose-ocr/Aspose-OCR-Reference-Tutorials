@@ -23,10 +23,6 @@ title: Maak doorzoekbare PDF in C# – Volledige gids
 url: /nl/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken in C# – Volledige gids
 
 Heb je ooit een **searchable PDF** moeten maken van een gescand boek, maar wist je niet waar je moest beginnen? Je bent niet de enige. In veel projecten—juridische archieven, onderzoeksbibliotheken, of gewoon persoonlijke notities—het omzetten van een raster‑PDF naar een doorzoekbare is een onmisbare vaardigheid.  
@@ -204,8 +200,3 @@ We hebben zojuist laten zien hoe je **searchable PDF**‑bestanden in C# van beg
 Volgende stappen? Probeer aangepaste lettertypen toe te voegen om de OCR‑nauwkeurigheid te verbeteren, of integreer de workflow in een web‑API zodat gebruikers scans kunnen uploaden en direct doorzoekbare PDF's ontvangen. Je kunt ook andere Aspose‑componenten verkennen, zoals `Aspose.PDF`, voor het samenvoegen, splitsen of stempelen van PDF's na OCR.
 
 Veel programmeerplezier, en moge je PDF's altijd doorzoekbaar zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

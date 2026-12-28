@@ -24,16 +24,6 @@ title: Как удалить файлы в Python – учебник по очи
 url: /ru/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как удалить файлы в Python – руководство по очистке кэша модели
 
 Когда‑нибудь задавались вопросом **how to delete files**, которые вам больше не нужны, особенно когда они захламляют каталог кэша модели? Вы не одиноки; многие разработчики сталкиваются с этой проблемой, экспериментируя с большими языковыми моделями и получая гору файлов *.gguf*.
@@ -209,8 +199,3 @@ print("\nOld model files removed.")
 Что дальше? Попробуйте адаптировать скрипт под другие расширения (например, `.bin` или `.ckpt`) или интегрировать его в более крупную процедуру очистки, которая будет запускаться после каждой загрузки модели. Вы также можете изучить `pathlib` для более объектно‑ориентированного подхода или запланировать запуск скрипта через `cron`/`Task Scheduler`, чтобы автоматически поддерживать рабочее пространство в порядке.
 
 Есть вопросы о граничных случаях или хотите увидеть, как это работает в Windows и Linux? Оставляйте комментарий ниже, и удачной очистки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

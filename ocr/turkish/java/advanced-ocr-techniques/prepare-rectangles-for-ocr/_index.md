@@ -36,12 +36,6 @@ url: /tr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR'da Sayfa Dikdörtgenlerini Tanıyarak OCR Doğruluğunu Nasıl Artırabilirsiniz
 
 Modern belge‑otomasyon hatlarında, **sayfa dikdörtgenlerini tanıma** OCR motoruna tam olarak nerede bakması gerektiğini söyleyen temel tekniktir. Aspose.OCR'ı yalnızca metin içeren bölgelere sınırlayarak hız artışı sağlarsınız, gürültüyü azaltırsınız ve daha temiz sonuçlar elde edersiniz. Bu öğreticide, kütüphaneyi kurma, lisanslama, dikdörtgenleri tanımlama ve nihayet OCR API'sini çağırma adımlarını adım adım göstereceğiz; böylece herhangi bir görüntüden metin çıkartabilir ve **OCR doğruluğunu artırabilirsiniz**.
@@ -178,10 +172,3 @@ import java.util.ArrayList;
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Java Optical Character Recognition: OCR Specific Page](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Kép JSON formátumba konvertálása az Aspose OCR segítségével – l�
 url: /hu/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert image to json with Aspose OCR – step‑by‑step guide
 
 Valaha szükséged volt **convert image to json**-ra egy downstream API-hoz, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok adatcsővezeték‑szcenárióban először **read text from jpg** fájlokból kell szöveget kiolvasni, a nyers szöveget strukturált formátummá alakítani, majd JSON‑ként továbbküldeni.
@@ -232,8 +228,3 @@ Próbáld ki – cseréld le a `form.jpg`‑t egy beolvasott számlára, egy nyu
 Got questions, edge‑case scenarios, or ideas for the next tutorial? Drop a comment below or ping me on Twitter. Happy coding!
 
 Van kérdésed, szokatlan eset, vagy ötleted a következő bemutatóhoz? Írj egy megjegyzést alább, vagy jelezd Twitteren. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

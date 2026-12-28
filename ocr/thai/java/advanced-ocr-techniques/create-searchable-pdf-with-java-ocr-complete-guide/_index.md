@@ -40,10 +40,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Java OC
 url: /th/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้ด้วย Java OCR – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง PDF ที่สามารถค้นหาได้** จากเอกสารสแกนแต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเดียวกันเมื่อต้องแปลง PDF ที่เป็นภาพอย่างเดียวให้เป็นเนื้อหาที่ค้นหาได้, โดยเฉพาะเมื่อประสิทธิภาพเป็นสิ่งสำคัญ
@@ -239,8 +235,3 @@ mvn compile exec:java -Dexec.mainClass="com.example.ocr.QuickDemo"
 - [จดจำข้อความ PDF – การดำเนินการ OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/)
 - [OCR จดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

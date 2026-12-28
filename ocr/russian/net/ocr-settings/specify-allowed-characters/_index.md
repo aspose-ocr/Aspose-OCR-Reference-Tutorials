@@ -64,10 +64,6 @@ url: /ru/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить OCR – установить разрешённые символы с Aspose.OCR для .NET
 
 В этом руководстве вы узнаете **как улучшить результаты OCR** путем **указания разрешённых символов** при использовании Aspose.OCR для .NET. Ограничение OCR‑движка известным белым списком — например, только цифрами — повышает точность, сокращает время обработки и устраняет нежелательные символы. Независимо от того, извлекаете ли вы серийные номера, идентификаторы счетов или показания счётчиков, нижеописанные шаги позволят вам применить эту технику за несколько минут.
@@ -207,11 +203,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [Настройки распознавания OCR‑изображений — указание игнорируемых символов](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Предобработка изображения OCR с фильтрами Aspose.OCR для .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Как установить пороговое значение в распознавании OCR‑изображений](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

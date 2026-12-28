@@ -63,10 +63,6 @@ url: /el/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# example – Αναγνώριση κειμένου σε εικόνα με Aspose OCR σε .NET
 
 ## Εισαγωγή
@@ -181,15 +177,8 @@ Console.WriteLine(result);
 **Δοκιμάστηκε με:** Aspose.OCR 24.12 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή κειμένου από εικόνες – Ρυθμίσεις OCR](/ocr/net/ocr-settings/)
 - [Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -20,10 +20,6 @@ title: C# OCR 教程 – 从图像提取文本
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 从图像中提取文本
 
 有没有想过如何使用 C# 从图片中提取文字？你并不是唯一的疑问者。在本 **c# ocr tutorial** 中，我们将逐步演示如何 **extract text from image** 文件，无论是 JPEG、PNG 还是扫描的 PDF。
@@ -158,8 +154,3 @@ var inputImage = Image.Load(@"YOUR_DIRECTORY/sample.png");
 在本 **c# ocr tutorial** 中，我们从安装 Aspose.OCR 到从 JPEG 文件中提取可读字符串全部演示完毕。现在你已经知道如何 **extract text from image**、**recognize text from jpg**，以及如何仅用几行代码 **convert image to text**。
 
 动手试一试示例，修改语言，尝试不同文件类型，你会快速体会到 OCR 在现代 C# 应用中的强大威力。有什么问题或遇到难搞的图像？在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

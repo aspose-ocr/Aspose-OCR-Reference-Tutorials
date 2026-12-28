@@ -22,10 +22,6 @@ title: C#에서 이미지 OCR 전처리 – Aspose OCR로 정확도 향상
 url: /ko/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 OCR 전처리 – Aspose OCR으로 정확도 향상
 
 엔진이 실제로 페이지에 있는 내용을 읽도록 **이미지 OCR 전처리** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 잡음이 많고 기울어진 스캔 이미지가 협조하지 않을 때 벽에 부딪힙니다. 좋은 소식은 몇 가지 스마트한 전처리 단계만으로 재난 지역 이미지가 깨끗하고 읽기 쉬운 텍스트로 바뀔 수 있다는 것입니다.
@@ -260,8 +256,3 @@ A: 네—`ocrEngine.Settings.Language = OcrLanguage.Spanish;`와 같이 지원�
 
 **Q: 다중 페이지 PDF는 어떻게 처리하나요?**  
 A: 각 페이지를 이미지로 변환(Aspose.PDF 활용)한 뒤, 동일한 `OcrEngine` 인스턴스로 한 장씩 전달하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

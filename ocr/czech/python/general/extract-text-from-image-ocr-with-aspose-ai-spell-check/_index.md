@@ -25,10 +25,6 @@ title: Extrahovat text z obrázku – OCR s Aspose AI kontrolou pravopisu
 url: /cs/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahovat text z obrázku – Kompletní průvodce OCR a kontrolou pravopisu
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna vám poskytne jak rychlost, tak přesnost? Nejste v tom sami. V mnoha reálných projektech – například při zpracování faktur, digitalizaci účtenek nebo skenování smluv – získání čistého, prohledávatelného textu z fotografie je první překážka.
@@ -223,8 +219,3 @@ A: Přibližně 1,5 GB pro kvantovanou verzi `q4_k_m`. Po prvním spuštění 
 V tomto tutoriálu jsme ukázali, jak **extrahovat text z obrázku** pomocí Aspose OCR, nakonfigurovat malý AI model, aplikovat post‑processor pro kontrolu pravopisu a bezpečně **uvolnit GPU prostředky**. Pracovní postup pokrývá vše od načtení obrázku až po úklid po sobě, což vám poskytuje spolehlivý pipeline pro scénáře **rozpoznat text z faktury**.
 
 Další kroky? Vyzkoušejte výměnu kontroly pravopisu za vlastní model pro extrakci entit
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

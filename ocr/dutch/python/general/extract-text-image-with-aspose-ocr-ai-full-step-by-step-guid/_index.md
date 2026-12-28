@@ -64,10 +64,6 @@ title: Afbeeldingstekst extraheren met Aspose OCR & AI – volledige stap‑voor
 url: /nl/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren met Aspose OCR & AI – Volledige stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe je **tekst uit een afbeelding** kunt extraheren zonder een fortuin uit te geven aan clouddiensten? Je bent niet de enige. Veel ontwikkelaars lopen vast wanneer de ruwe OCR‑output eruitziet als een warboel, vooral bij ruisvolle scans.  
@@ -285,8 +281,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

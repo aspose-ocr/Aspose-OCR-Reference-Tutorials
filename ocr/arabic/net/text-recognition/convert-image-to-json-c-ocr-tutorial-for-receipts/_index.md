@@ -23,10 +23,6 @@ title: تحويل الصورة إلى JSON – درس OCR بلغة C# للإيص
 url: /ar/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى JSON – دليل OCR بلغة C# للإيصالات
 
 هل احتجت يوماً إلى **تحويل الصورة إلى JSON** لكن لم تكن متأكدًا من أين تبدأ؟ في هذا الدليل سنرشدك عبر دورة كاملة من البداية إلى النهاية لتقنية OCR بلغة C# التي تلتقط صورة لإيصال، تتعرف على النص، وتنتج حمولة JSON منظمة.  
@@ -207,8 +203,3 @@ Custom JSON output:
 لا تتردد في تجربة صيغ صور مختلفة (PNG، TIFF) أو تجربة تدفق **معالجة الإيصال باستخدام OCR** على صور تم التقاطها من الهاتف. السماء هي الحد عندما يكون لديك طريقة موثوقة لـ **تحويل الصورة إلى JSON**.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

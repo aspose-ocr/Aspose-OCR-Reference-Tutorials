@@ -27,10 +27,6 @@ title: Effectuer la reconnaissance optique de caractères sur une image avec acc
 url: /fr/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer l'OCR sur une image avec accélération GPU – Guide complet C#
 
 Vous avez déjà eu besoin d'**effectuer l'OCR sur une image** mais votre CPU était submergé par d'énormes fichiers TIFF ? Vous n'êtes pas seul. Dans de nombreux projets réels, le traitement de gros documents peut transformer quelques secondes en minutes, et ce ralentissement pénalise à la fois les utilisateurs et les budgets.  
@@ -202,8 +198,3 @@ Nous venons de vous montrer **comment effectuer l'OCR sur une image** en utilisa
 N’hésitez pas à expérimenter — remplacez `OcrLanguage.English` par une autre langue, testez différents formats d’image, ou intégrez le moteur dans une API ASP.NET. Le ciel est la limite lorsque vous **use GPU OCR** de manière responsable.
 
 Bon codage, et que vos tâches OCR s’exécutent à la vitesse de l’éclair !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

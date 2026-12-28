@@ -63,10 +63,6 @@ title: Cách Tăng Độ Tương Phản trong OCR Java bằng Aspose
 url: /vi/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tăng Độ Tương Phản trong OCR Java với Aspose
 
 Bạn đã bao giờ tự hỏi **cách tăng độ tương phản** khi chạy OCR trên một bức ảnh rung, nhiễu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—hãy nghĩ đến việc quét biên lai trên điện thoại di động hoặc trích xuất dữ liệu từ các mẫu quét—hình ảnh gốc không hề hoàn hảo. May mắn thay, Aspose OCR cho Java cung cấp cho bạn một quy trình tiền xử lý gọn gàng có thể **nhận dạng văn bản từ hình ảnh** ngay cả khi nguồn trông giống như một bức selfie kém.
@@ -233,8 +229,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cách tính góc nghiêng trong Java bằng Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

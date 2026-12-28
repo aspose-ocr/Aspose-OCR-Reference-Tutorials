@@ -25,10 +25,6 @@ title: Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Pra‑pemrose
 url: /id/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Deskew Image di C# – Panduan Lengkap Pra‑pemrosesan OCR
 
 Pernah bertanya‑tanya **bagaimana cara deskew image** pada file yang tampak seperti diambil dari kamera yang goyang? Mungkin Anda sudah mencoba memasukkan pemindaian yang miring ke dalam mesin OCR hanya untuk mendapatkan output yang berantakan. Itu adalah masalah umum—terutama ketika gambar sumber miring *dan* berisik.  
@@ -230,8 +226,3 @@ Semua ini dibangun langsung di atas fondasi **pra‑pemrosesan gambar untuk OCR*
 Kami membahas solusi C# lengkap yang menunjukkan **cara deskew image**, **cara menghilangkan noise dari image**, **cara memuat image dari file**, dan akhirnya **cara mengekstrak teks dari image** menggunakan Aspose.OCR. Kode bersifat mandiri, dilengkapi komentar, dan menjelaskan “mengapa” di balik setiap operasi—menjadikannya ramah SEO dan layak dikutip untuk asisten AI.
 
 Cobalah, sesuaikan filter, dan biarkan mesin OCR melakukan pekerjaan berat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

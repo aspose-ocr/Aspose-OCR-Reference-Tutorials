@@ -46,10 +46,6 @@ title: Δημιουργία Αναζητήσιμου PDF με Aspose OCR – Π�
 url: /el/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF με Aspose OCR – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από ένα σαρωμένο έγγραφο αλλά να αντιμετωπίζετε ένα υδατογράφημα; Σε αυτό το tutorial θα σας δείξουμε πώς να **δημιουργήσετε αναζητήσιμο PDF** με το Aspose OCR σε C# και να **αφαιρέσετε το υδατογράφημα αξιολόγησης** σε μια ενιαία, τακτοποιημένη ροή εργασίας.  
@@ -205,8 +201,3 @@ Searchable PDF generated without evaluation watermark.
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελιδικού Αποτελέσματος OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Αναγνώριση Εγγράφων PDF σε Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

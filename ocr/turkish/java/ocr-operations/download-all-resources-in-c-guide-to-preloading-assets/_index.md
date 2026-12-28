@@ -35,10 +35,6 @@ title: C#'de tüm kaynakları indirin – varlıkları önceden yükleme rehberi
 url: /tr/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta tüm kaynakları indirin – varlıkları önceden yükleme rehberi
 
 Uygulamanız başlamadan **tüm kaynakları indirmeniz** gerekiyorsa, bu rehber size eksiksiz bir çözüm gösterir. Varlıkları önceden yüklemek, ilk‑çalıştırma gecikmesini azaltır ve OCR motorları gibi gerekli modellerin, kullanıcının bir istek başlattığında mevcut olmasını garanti eder.
@@ -229,8 +225,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [OCR Nasıl Çıkarılır – OCR Yapılandırması](/ocr/english/net/ocr-configuration/)
 - [.NET'te OCR Doğruluğunu Artırmak İçin İş Parçacığı Sayısını Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threads-count/)
 - [.NET için Aspose.OCR'de Liste ile OCR Görüntülerini Toplu İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

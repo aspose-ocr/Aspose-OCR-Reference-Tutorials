@@ -55,10 +55,6 @@ title: Hogyan állítsuk be az Aspose license-t C#-ban – teljes útmutató
 url: /hu/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az Aspose licencet C#-ban – teljes útmutató
 
 Ha **set Aspose license C#**-t szeretne beállítani az OCR könyvtárhoz, és elkerülni az alapértelmezett próbaverzió korlátozásait, jó helyen jár. Ez az oktatóanyag minden lépésen végigvezet – a `.lic` fájl nyers bájtokként történő olvasásától a `MemoryStream`‑be való betáplálásig, majd végül a `License.SetLicense` meghívásáig. A végére egy újrahasználható kódrészletet kap, amely működik konzolos alkalmazásokban, webszolgáltatásokban, Azure Functions‑ben vagy bármely .NET 6+ projektben.
@@ -192,8 +188,6 @@ A következő lépések közé tartozhat a licencfájl **aszinkron** beolvasása
 **Tesztelve a következővel:** Aspose.OCR 24.11 for .NET  
 **Szerző:** Aspose  
 
-
-
 ## Gyakran ismételt kérdések
 
 **K: Beállíthatom a licencet egy ASP.NET Core webalkalmazásban?**  
@@ -276,11 +270,3 @@ class LicenseDemo
 - [Hogyan ellenőrizze az OCR nyelvtámogatást C#-ban – teljes útmutató](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Hogyan engedélyezze a GPU-t az Aspose OCR-hoz – lépésről lépésre útmutató](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Szöveg kinyerése képből az Aspose OCR segítségével – teljes C# útmutató](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

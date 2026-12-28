@@ -22,10 +22,6 @@ title: كيفية تصحيح انحراف الصورة في C# – دليل كا
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة في C# – دليل كامل باستخدام Aspose OCR
 
 هل تساءلت يومًا **كيف تصحح إمالة الصورة** للملفات التي خرجت من الماسح الضوئي مائلة بزاوية غريبة؟ لست وحدك—فالعديد من المطورين يواجهون هذه المشكلة عندما يحاولون استخراج النص من الإيصالات، الفواتير، أو الملاحظات المكتوبة يدويًا. الخبر السار هو أنه باستخدام Aspose OCR يمكنك تصحيح دوران الصورة واستخراج نص نظيف قابل للبحث ببضع أسطر فقط.
@@ -212,8 +208,3 @@ namespace DeskewDemo
 - تجربة إعدادات OCR مختلفة مثل `ocrEngine.Settings.Language` أو `ocrEngine.Settings.RecognitionMode` لتحسين الدقة للوثائق غير الإنجليزية.
 
 جرّبه، عدّل الإعدادات، ودع المحرك يقوم بالعمل الشاق. كما هو الحال دائمًا، إذا واجهت مشكلة أو لديك تحسين ذكي لتشاركه، اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

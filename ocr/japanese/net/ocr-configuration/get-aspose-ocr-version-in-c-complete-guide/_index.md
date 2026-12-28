@@ -57,10 +57,6 @@ title: C#でAspose OCRのバージョンを取得する – 完全ガイド
 url: /ja/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose OCR のバージョンを取得する – 完全ガイド
 
 .NET プロジェクト内で **Aspose OCR のバージョンを取得** する方法を考えたことはありませんか？バージョン不一致のトラブルシューティングをしているか、あるいは本番環境で実行されている正確なライブラリビルドをログに残したいだけかもしれません。理由は何であれ、ここが正しい場所です。
@@ -285,8 +281,3 @@ C# 環境で **Aspose OCR のバージョンを取得** するために必要な
 - [Aspose.OCR for .NET で OCR 結果を取得する方法](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET でリストを使って画像をバッチ OCR する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

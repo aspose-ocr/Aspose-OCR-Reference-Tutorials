@@ -15,10 +15,6 @@ url: /tr/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artırma
 
 Optik Karakter Tanıma (OCR) ile çalıştığınızda nihai hedef **OCR doğruluğunu artırmak** ve çıkarılan metnin orijinal görüntüyle mükemmel bir şekilde eşleşmesini sağlamaktır. Yanlış yazılmış kelimeler, özellikle kaynak görüntü gürültülü olduğunda veya alışılmadık yazı tipleri içerdiğinde yaygın bir hata kaynağıdır. Aspose.OCR for .NET, yalnızca bu hataları düzeltmekle kalmayıp aynı zamanda motoru özel sözlüklerle genişletmenize olanak tanıyan yerleşik bir yazım denetimi özelliği sunar. Bu öğreticide yazım denetimini kullanarak OCR sonuçlarını nasıl artıracağınızı, ön‑ve‑son çıktıyı göreceğinizi ve düzeltme sürecini belirli dil ihtiyaçlarınıza göre nasıl özelleştireceğinizi öğreneceksiniz.
@@ -168,10 +164,3 @@ A5: Topluluk desteği ve rehberlik için [Aspose.OCR forum](https://forum.aspose
 **Son Güncelleme:** 2026-04-29  
 **Test Edilen Versiyon:** Aspose.OCR for .NET latest version  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

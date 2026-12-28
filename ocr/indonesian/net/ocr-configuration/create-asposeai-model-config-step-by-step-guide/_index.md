@@ -54,10 +54,6 @@ title: Buat Konfigurasi Model AsposeAI – Panduan Langkah demi Langkah
 url: /id/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Konfigurasi Model AsposeAI – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat konfigurasi model AsposeAI** tanpa harus menggali dokumen yang tak berujung? Anda bukan satu-satunya. Dalam banyak proyek OCR, file model sering tidak ada atau Anda harus menyalinnya secara manual, yang dengan cepat menjadi titik masalah.  
@@ -298,8 +294,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditu
 - [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
 - [Cara Mengatur Nilai Threshold dalam Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cara Menggunakan AspOCR: Filter Pra‑proses Gambar OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

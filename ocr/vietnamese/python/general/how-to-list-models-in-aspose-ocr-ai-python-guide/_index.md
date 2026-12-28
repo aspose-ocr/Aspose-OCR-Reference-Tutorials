@@ -24,10 +24,6 @@ title: Cách liệt kê các mô hình trong Aspose OCR AI – Hướng dẫn Py
 url: /vi/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách liệt kê mô hình trong Aspose OCR AI – Hướng dẫn Python
 
 Bạn đã bao giờ tự hỏi **cách liệt kê các mô hình** đã được cài đặt trên máy của mình khi làm việc với Aspose OCR AI chưa? Bạn không phải là người duy nhất gặp khó khăn này. Trong nhiều dự án, bạn cần kiểm tra thư mục mô hình, xác nhận các mô hình nào có sẵn, hoặc thậm chí gỡ lỗi vấn đề mô hình bị thiếu—tất cả mà không rời khỏi Python REPL.
@@ -246,8 +242,3 @@ Chúc bạn lập trình vui vẻ, và hy vọng danh sách mô hình của bạ
 ![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
 
 *Văn bản thay thế hình ảnh:* **cảnh chụp màn hình cách liệt kê mô hình** (đáp ứng yêu cầu từ khóa chính).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Python OCR – Полное руководство
 
 Когда‑то вам нужно было **извлечь текст из изображения**, но вы не знали, какая библиотека может автоматически обрабатывать несколько языков? Вы не одиноки — разработчики постоянно спрашивают, *как извлечь OCR‑текст* при работе с международными документами, чеками или отсканированными листовками. В этом руководстве мы пройдем практический пример на Python, который не только извлекает текст из изображения, но и **определяет язык** на лету, делая многоязычный OCR простым.
@@ -211,8 +207,3 @@ Welcome to our multilingual brochure.
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

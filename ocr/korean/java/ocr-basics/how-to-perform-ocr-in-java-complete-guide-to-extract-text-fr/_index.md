@@ -45,10 +45,6 @@ title: Java에서 OCR 수행 방법 – 이미지에서 텍스트 추출을 위�
 url: /ko/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 수행 방법 – 이미지에서 텍스트 추출 완전 가이드
 
 휴대폰으로 찍은 사진에서 **OCR을 수행하는 방법**이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 영수증 스캔 앱을 만들든 스캔한 PDF에서 텍스트를 추출하든, Java에서 **OCR을 수행하는 방법**은 빠르게 보상을 얻을 수 있는 기술입니다. 이 튜토리얼에서는 **이미지에서 텍스트를 추출**하고, **이미지를 텍스트로 변환**하며, 몇 줄의 코드만으로 **jpg에서 텍스트를 읽는 방법**을 보여주는 실용적인 예제를 살펴보겠습니다.
@@ -237,8 +233,3 @@ for (File img : new File("batchFolder").listFiles()) {
 - [텍스트 이미지 추출 – Aspose.OCR for Java 기본](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR를 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Prétraiter l'image pour l'OCR – Améliorer la précision avec Aspose O
 url: /fr/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraiter l'image pour OCR – Un tutoriel complet C#
 
 Vous avez déjà eu besoin de **prétraiter l'image pour OCR** mais vous n'étiez pas sûr quels filtres font réellement une différence ? Vous n'êtes pas seul — les pages numérisées sont souvent de travers, granuleuses ou simplement bruyantes, et cela perturbe tout moteur OCR.  
@@ -172,8 +168,3 @@ Vous disposez maintenant d’un exemple complet, prêt à l’exécution, qui **
 Prêt pour l’étape suivante ? Essayez d’alimenter la sortie dans un générateur CSV, de l’insérer dans un index de recherche, ou d’expérimenter d’autres filtres Aspose comme `ContrastFilter` ou `SharpenFilter`. Le ciel est la limite lorsque vous combinez un prétraitement solide avec un moteur OCR puissant.
 
 Bon codage, et que vos scans soient toujours nets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

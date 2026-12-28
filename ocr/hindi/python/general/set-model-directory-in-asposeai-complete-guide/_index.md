@@ -47,10 +47,6 @@ title: AsposeAI में मॉडल डायरेक्टरी सेट 
 url: /hi/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI में मॉडल डायरेक्टरी सेट करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **set model directory** को AsposeAI के लिए मैन्युअली फ़ाइलों को ढूँढे बिना कैसे सेट किया जाए? आप अकेले नहीं हैं। जब आप ऑटोमैटिक डाउनलोड को सक्षम करते हैं, तो लाइब्रेरी रीयल‑टाइम में नवीनतम मॉडल्स को खींच सकती है, लेकिन फिर भी आपको उनके लिए एक व्यवस्थित स्थान चाहिए। इस ट्यूटोरियल में हम AsposeAI को इस तरह कॉन्फ़िगर करेंगे कि वह **मॉडल्स को ऑटोमैटिकली डाउनलोड** करे और **आपके द्वारा निर्दिष्ट स्थान पर कैश** करे।
@@ -256,8 +252,3 @@ except Exception as e:
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

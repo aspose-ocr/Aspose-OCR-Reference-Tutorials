@@ -24,10 +24,6 @@ title: Пакетное OCR изображений в Java – быстрое �
 url: /ru/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетное распознавание изображений OCR в Java – Быстрое извлечение текста из PNG‑файлов
 
 Когда‑нибудь вам нужно было выполнить **batch image OCR** в папке со сканами PNG, но вы беспокоитесь о скорости? Вы не одиноки. Во многих реальных проектах — оцифровка счетов, архивирование отсканированных книг или обработка чеков — разработчики должны **extract text from PNG** изображения быстро и надёжно.  
@@ -228,8 +224,3 @@ lic.setLicense("Aspose.OCR.Java.lic");
 Счастливого кодинга, и пусть ваше извлечение текста будет быстрым и точным! 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Диаграмма, показывающая параллельных OCR‑работников, обрабатывающих несколько PNG‑файлов"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Python के साथ छवि पर OCR करें – पूर�
 url: /hi/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें – पूर्ण गाइड
 
 क्या आपको कभी **इमेज फ़ाइलों पर OCR करना** पड़ा है लेकिन Python में कहाँ से शुरू करें, यह नहीं पता था? आप अकेले नहीं हैं। चाहे आप रसीदें डिजिटाइज़ कर रहे हों, शोरयुक्त सर्वे फ़ॉर्म से डेटा निकाल रहे हों, या सिर्फ़ स्कैन किए गए PDF को सर्चेबल टेक्स्ट में बदल रहे हों, स्कैन किए गए फ़ॉर्म से टेक्स्ट निकालना कई डेवलपर्स के लिए रोज़मर्रा की समस्या है।
@@ -215,7 +211,6 @@ if __name__ == "__main__":
 
 ![इमेज पर OCR करने का उदाहरण](example.png "इमेज पर OCR करने का उदाहरण")
 
-
 ## अगला आप क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों से निकटता से जुड़े हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -223,8 +218,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

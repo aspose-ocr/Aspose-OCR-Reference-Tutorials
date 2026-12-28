@@ -25,10 +25,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام Aspose OCR –
 url: /ar/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث – دليل Aspose OCR الكامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من ملف TIFF ممسوح ضوئياً ولكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من سير عمل المكاتب، القدرة على **التعرف على النص من صورة** وإدراج الخطوط في PDF تُعد ميزة حاسمة، خاصةً عندما يتعين عليك الالتزام بمعيار PDF/A‑2b للأرشفة.
@@ -216,8 +212,3 @@ class Program
 - تحقق من تضمين الخطوط والامتثال إذا لزم الأمر.
 
 هذا هو كل ما تحتاجه. لديك الآن طريقة موثوقة وجاهزة للإنتاج **لتحويل صورة ممسوحة ضوئيًا إلى PDF**، مع ضمان قابلية البحث وثبات الوثيقة للمستقبل. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

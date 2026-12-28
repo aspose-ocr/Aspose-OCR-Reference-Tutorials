@@ -44,10 +44,6 @@ title: Przeprowadź OCR na obrazie w C# – Kompletny przykład Aspose OCR
 url: /pl/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie w C# – Kompletny przykład Aspose OCR
 
 Kiedykolwiek potrzebowałeś **perform OCR on image** plików z aplikacji konsolowej C#, ale nie wiedziałeś, jak wydobyć tekst i przechowywać go w przejrzysty sposób? Nie jesteś jedyny. W wielu pipeline'ach automatyzacji — pomyśl o digitalizacji faktur lub archiwizacji dokumentów wielojęzycznych — możliwość przekształcenia obrazu w przeszukiwalny tekst i następnie **c# write json file** to prawdziwy przyspieszenie produktywności.
@@ -276,8 +272,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać Aspose OCR do wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak wykonać wyodrębnianie tekstu z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

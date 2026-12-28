@@ -22,10 +22,6 @@ title: 在 C# OCR 中提升影像對比度 – 完整指南
 url: /zh-hant/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# OCR 中提升影像對比度 – 完整指南
 
 有沒有試過在模糊的掃描圖上**提升影像對比度**，結果卻得到一堆亂碼？你並不孤單。在許多實務專案中，圖片會被旋轉、雜訊多且顏色暗淡，導致 OCR 無法正確辨識。好消息是，只要使用幾個恰當的濾鏡，就能把這些混亂的圖像變成乾淨、可讀的文字。在本教學中，我們將一步步說明如何使用 Aspose OCR 在 C# 中**提升影像對比度**、**去除影像雜訊**，以及**提升 OCR 準確度**。完成後，你將會知道如何**載入影像 OCR**、執行整個管線，並最終解答那個長久以來的問題「**how to OCR C#**？」而不費吹灰之力。
@@ -226,8 +222,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 接下來的步驟？如果需要更細緻的控制，可將 `ContrastBoostFilter` 換成 `GammaCorrectionFilter`，或嘗試使用**特定語言字典**以進一步提升準確度。你也可以在辨識前將清理過的影像儲存至磁碟（`inputImage.Save("cleaned.png")`）——這對除錯非常有幫助。
 
 歡迎自行調整管線以符合你的資料，祝開發愉快！如果遇到任何問題，請在下方留言——讓我們一起排除故障。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

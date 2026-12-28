@@ -49,10 +49,6 @@ title: كيفية تمكين وحدة معالجة الرسومات واستخر
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-and-extract-text-from-images-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU واستخراج النص من الصور في Java
 
 إذا كنت بحاجة إلى **كيفية تمكين GPU** للتعرف الضوئي على الحروف، يوضح لك هذا الدليل الخطوات الدقيقة. من خلال تشغيل تسريع GPU يمكنك **التعرف على النص من الصورة** بسرعة أعلى بضع مرات مقارنةً بالمعالجة باستخدام المعالج المركزي فقط. يستخدم المثال Aspose OCR for Java، لكن المفاهيم تنطبق على أي مكتبة OCR متوافقة مع GPU.
@@ -239,8 +235,3 @@ public class GpuEnabledOcrExample {
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

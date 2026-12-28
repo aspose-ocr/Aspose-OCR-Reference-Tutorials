@@ -23,10 +23,6 @@ title: ดึงข้อความจากภาพใน C# – บทเ�
 url: /th/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพ – คู่มือ OCR แบบ Async ด้วย C# ครบถ้วน
 
 เคยต้องการ **extract text from image** แต่ไม่แน่ใจว่าจะเลือก API ไหนไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น เครื่องสแกนใบแจ้งหนี้, แอปใบเสร็จ, หรือยูทิลิตี้ดูอย่างรวดเร็ว—ความสามารถในการดึงข้อความจากรูปภาพเป็นความต้องการประจำวัน  
@@ -221,8 +217,3 @@ else
 พร้อมก้าวต่อไปหรือยัง? ลองเปลี่ยนเป็น PDF, ทดลองกับภาษาต่าง ๆ, หรือส่งผลลัพธ์ OCR ไปยังดัชนีการค้นหา ความเป็นไปได้แทบไม่มีที่สิ้นสุด และด้วยแพทเทิร์น async คุณจะไม่บล็อกเธรดหลักขณะทำงานหนักเบื้องหลัง  
 
 ขอให้เขียนโค้ดสนุกและขอให้รูปภาพของคุณคมชัดพอสำหรับ OCR ที่แม่นยำ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: जावा के साथ इमेज से सर्चेबल P
 url: /hi/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से सर्चेबल PDF बनाएं Java – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **सर्चेबल PDF** बनाना पड़ा है स्कैन की हुई इमेज से, लेकिन नहीं पता था कहाँ से शुरू करें? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं कि PNG को ऐसे PDF में कैसे बदलें जिसे आप वास्तव में सर्च कर सकें। इस गाइड में हम Aspose OCR for Java का उपयोग करके एक इमेज को पूरी तरह सर्चेबल PDF डॉक्यूमेंट में बदलने के सटीक कदमों को दिखाएंगे। अंत तक आपके पास एक तैयार‑से‑उपयोग समाधान होगा जो *image to searchable PDF* कन्वर्ज़न को संभालता है, और आप समझेंगे कि प्रत्येक सेटिंग क्यों महत्वपूर्ण है।
@@ -196,8 +192,3 @@ public class PdfSearchableExample {
 अगला कदम? एक फ़ोल्डर की सारी इमेजेज़ को सरल `for‑each` लूप से कन्वर्ट करें, या *java ocr pdf* फीचर्स जैसे बारकोड डिटेक्शन के साथ प्रयोग करें। आप Aspose PDF का उपयोग करके वॉटरमार्क जोड़ने या कई सर्चेबल PDFs को एक सिंगल रिपोर्ट में मर्ज करने पर भी विचार कर सकते हैं।  
 
 *png to pdf java* के बारे में कोई सवाल या Aspose OCR लाइसेंसिंग डिटेल्स के बारे में पूछना है? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

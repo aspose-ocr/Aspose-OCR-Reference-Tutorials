@@ -32,10 +32,6 @@ title: كيفية إنشاء مسجل وحدة تحكم وتدقيق إملائ�
 url: /ar/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مسجل وحدة تحكم وتصحيح نص OCR باستخدام التدقيق الإملائي في C#
 
 إذا كنت بحاجة إلى **إنشاء مسجل وحدة تحكم** لإخراج التشخيص أثناء معالجة المستندات الممسوحة ضوئياً، يوضح لك هذا الدليل حلاً كاملاً. بنهاية البرنامج التعليمي ستكون قادرًا على **تصحيح نص OCR** باستخدام معالج ما بعد التدقيق الإملائي المدمج عبر Aspose AI SDK.
@@ -184,8 +180,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Crea PDF ricercabile da TIF – Converti immagine in PDF, aggiungi metada
 url: /it/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da TIF – Guida Completa C#
 
 Ti è mai capitato di **creare un PDF ricercabile** da una fattura scannerizzata senza sapere come mantenere il testo indicizzabile e i metadati del file ordinati? Non sei l'unico. In molti progetti di automazione il PDF deve essere sia leggibile dalla macchina sia correttamente etichettato con informazioni come titolo, autore e soglie di confidenza.  
@@ -194,8 +190,3 @@ Tutte queste estensioni si basano sul modello di base appena mostrato: **crea PD
 ---
 
 *Buon coding! Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazione di Aspose.OCR per gli ultimi aggiornamenti dell’API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Aspose OCR के साथ टेक्स्ट इमेज को प
 url: /hi/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ टेक्स्ट इमेज पहचान – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **टेक्स्ट इमेज पहचान** करनी पड़ी लेकिन आप यह नहीं जानते थे कि कौन सी लाइब्रेरी सेटअप की झंझट के बिना साफ़ परिणाम देगी? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस प्रोसेसिंग, स्कैन की गई किताबों का अभिलेखन, या तेज़ डेटा एंट्री—में चित्र से टेक्स्ट निकालना एक दैनिक समस्या है।  
@@ -211,8 +207,3 @@ class ExportDemo
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR के साथ भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Korrigera AI-genererad text med en anpassad stavningskontroll‑postproce
 url: /sv/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korrigera AI‑genererad text med en anpassad stavningskontroll‑postprocessor
 
 Om du behöver **korrigera AI‑genererad text** visar den här guiden ett koncist sätt att göra det i Python. Genom att **tillämpa stavningskontroll av text** som en post‑processor kan du automatiskt rensa bort stavfel eller grammatiska missöden som språkmodellen kan producera.
@@ -226,8 +222,3 @@ De följande handledningarna behandlar närbesläktade ämnen som bygger vidare 
 - [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

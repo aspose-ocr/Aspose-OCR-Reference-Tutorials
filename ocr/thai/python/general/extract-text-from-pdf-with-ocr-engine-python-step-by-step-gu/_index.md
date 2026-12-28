@@ -22,10 +22,6 @@ title: สกัดข้อความจาก PDF ด้วย OCR Engine Py
 url: /th/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก PDF ด้วย OCR Engine Python – บทเรียนเต็ม
 
 เคยต้อง **ดึงข้อความจาก PDF** แต่ไฟล์เป็นแค่ภาพสแกนหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง ๆ PDF ที่ได้รับมักไม่มีข้อความที่สามารถเลือกได้ ดังนั้นวิธีเดียวที่ทำได้คือ **อ่าน PDF ด้วย OCR**  
@@ -258,8 +254,3 @@ python extract_pdf_ocr.py
 - ผสานกับ `pdf2image` เพื่อพรี‑โปรเซส PDF ที่มีเลย์เอาต์ซับซ้อน  
 
 ลองใช้กับชุดใบแจ้งหนี้หลายหน้า ปรับค่า threshold ของความเชื่อมั่น และดูว่าคุณสามารถแปลง PDF สแกนเป็นข้อความที่ค้นหาและแก้ไขได้เร็วแค่ไหน หากเจอปัญหาใด ๆ คอมเมนต์ด้านล่างได้เลย — Happy OCRing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

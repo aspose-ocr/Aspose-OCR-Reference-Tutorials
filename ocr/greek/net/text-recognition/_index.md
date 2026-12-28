@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου
 
 ## Εισαγωγή
@@ -32,7 +28,6 @@ url: /el/net/text-recognition/
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
-
 ### [Εκτέλεση OCR σε εικόνα σε JSON με C# και Aspose](./perform-ocr-on-image-to-json-in-c-with-aspose/)
 Μάθετε πώς να μετατρέψετε εικόνες σε JSON χρησιμοποιώντας το Aspose OCR με C# σε βήμα-βήμα οδηγό.
 
@@ -48,7 +43,6 @@ url: /el/net/text-recognition/
 Ξεκλειδώστε τις δυνατότητες του OCR στο .NET με το Aspose.OCR. Εξάγετε κείμενο από αρχεία PDF χωρίς κόπο και ενσωματώστε απρόσκοπτα στις εφαρμογές σας. Αυτό το σεμινάριο παρέχει έναν περιεκτικό οδηγό για την αναγνώριση κειμένου σε PDF, διασφαλίζοντας μια απρόσκοπτη και αποτελεσματική εμπειρία ενσωμάτωσης.
 
 ### [How to perform OCR on an image in C# with Aspose.OCR](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
-
 
 ### [Πώς να κάνετε OCR PDF σε C# – Πλήρης οδηγός για εξαγωγή κειμένου από PDF](./how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/)
 Μάθετε πώς να εξάγετε κείμενο από αρχεία PDF χρησιμοποιώντας Aspose.OCR σε C# με έναν ολοκληρωμένο οδηγό βήμα-βήμα.
@@ -177,9 +171,6 @@ url: /el/net/text-recognition/
 ### [Πώς να επεξεργαστείτε μαζικά εικόνες JPEG με OCR σε C# – Πλήρης Οδηγός](./how-to-batch-ocr-jpeg-images-in-c-complete-guide/)
 Μάθετε πώς να επεξεργάζεστε μαζικά εικόνες JPEG με OCR σε C# βήμα‑βήμα, για αποδοτική εξαγωγή κειμένου.
 
-
-
-
 ### [Πώς να κατεβάσετε το μοντέλο OCR και να εξάγετε κείμενο από PNG χρησιμοποιώντας Aspose.OCR σε C#](./how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 Μάθετε πώς να κατεβάσετε το μοντέλο OCR και να εξάγετε κείμενο από εικόνες PNG με Aspose.OCR σε C#.
 
@@ -293,15 +284,10 @@ url: /el/net/text-recognition/
 ### [Πώς να χρησιμοποιήσετε OCR σε C# για εξαγωγή κυριλλικού κειμένου](./how-to-use-ocr-in-c-to-extract-cyrillic-text/)
 Μάθετε πώς να εξάγετε κυριλλικό κείμενο από εικόνες χρησιμοποιώντας OCR σε C# με το Aspose.OCR.
 
-
-
-
 ### [Πώς να αναγνωρίσετε κείμενο από εικόνα με Aspose.OCR σε C#](./how-to-recognize-text-from-image-with-aspose-ocr-in-c/)
 Μάθετε βήμα‑βήμα πώς να εξάγετε κείμενο από εικόνες χρησιμοποιώντας Aspose.OCR σε C#.
 ### [Πώς να μετατρέψετε μια εικόνα OCR σε JSON σε C# με το Aspose.OCR](./how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/)
 Μάθετε πώς να μετατρέψετε τα αποτελέσματα OCR σε μορφή JSON χρησιμοποιώντας C# και Aspose.OCR.
-
-
 
 ### [Πώς να εκτελέσετε OCR σε C# – Αναγνώριση κυριλλικού κειμένου με το Aspose](./how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 Μάθετε πώς να χρησιμοποιήσετε το Aspose.OCR σε C# για αναγνώριση κυριλλικού κειμένου σε εικόνες.
@@ -309,12 +295,6 @@ url: /el/net/text-recognition/
 Μάθετε πώς να εξάγετε κείμενο OCR σε C# με έναν πλήρη οδηγό βήμα προς βήμα.
 ### [Αναγνώριση κειμένου PNG με Aspose OCR .NET – Πλήρης Οδηγός Τοπικού OCR](./recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/)
 Μάθετε βήμα‑βήμα πώς να αναγνωρίζετε κείμενο PNG τοπικά με το Aspose OCR για .NET.
-
-
-
-
-
-
 
 ### [c# OCR σεμινάριο: Εξαγωγή κειμένου από εικόνα με Aspose OCR](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
 Μάθετε πώς να εξάγετε κείμενο από εικόνες χρησιμοποιώντας το Aspose OCR σε εφαρμογές C#.
@@ -704,9 +684,3 @@ url: /el/net/text-recognition/
 Μάθετε πώς να εκτελείτε OCR σε C# χρησιμοποιώντας το Aspose.OCR για να εξάγετε κείμενο από αρχεία εικόνας. Αυτός ο οδηγός σας δείχνει πώς να μετατρέπετε εικόνα σε κείμενο και να αναγνωρίζετε κείμενο από JPEG.
 ### [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου από εικόνα με Aspose OCR](./how-to-perform-ocr-on-image-in-c-using-aspose-ocr/)
 Μάθετε πώς να εκτελέσετε OCR σε εικόνα με C# χρησιμοποιώντας το Aspose.OCR σε βήμα‑βήμα οδηγό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

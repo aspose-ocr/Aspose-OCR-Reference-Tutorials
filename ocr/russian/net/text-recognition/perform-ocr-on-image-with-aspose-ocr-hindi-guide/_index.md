@@ -55,10 +55,6 @@ title: Выполнить OCR изображения с помощью Aspose OC
 url: /ru/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение OCR на изображении с Aspose OCR – Руководство на хинди
 
 Когда‑нибудь вам нужно было **выполнить OCR на изображении** файлов, но вы не знали, как получить из них хинди‑символы? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые пытаются читать нелатинские скрипты. Хорошая новость в том, что Aspose OCR делает это довольно просто, и вы можете даже делать это полностью офлайн.
@@ -265,8 +261,3 @@ Recognized text:
 - [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Распознавание текста на изображении с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

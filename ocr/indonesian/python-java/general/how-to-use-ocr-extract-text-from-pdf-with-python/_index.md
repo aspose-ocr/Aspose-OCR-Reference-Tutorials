@@ -25,10 +25,6 @@ title: Cara menggunakan OCR – Ekstrak Teks dari PDF dengan Python
 url: /id/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan OCR – Ekstrak Teks dari PDF dengan Python
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan OCR** untuk mengambil teks dari kontrak, kwitansi, atau ebook yang dipindai? Anda tidak sendirian. Dalam banyak proyek dunia nyata PDF yang Anda terima hanyalah gambar, dan tanpa OCR Anda tidak dapat mencari, mengindeks, atau menganalisis isinya.  
@@ -226,8 +222,3 @@ Selamat coding, semoga PDF Anda selalu dapat dicari!
 ![contoh cara menggunakan OCR](/images/ocr_workflow.png "cara menggunakan OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

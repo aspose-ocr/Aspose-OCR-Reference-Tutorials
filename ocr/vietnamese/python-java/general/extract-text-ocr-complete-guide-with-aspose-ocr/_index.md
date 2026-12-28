@@ -23,10 +23,6 @@ title: Trích xuất văn bản OCR – Hướng dẫn đầy đủ với Aspose
 url: /vi/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Hướng dẫn đầy đủ với Aspose OCR
 
 Bạn đã bao giờ cần **extract text ocr** từ một bản scan bị nghiêng nhưng không chắc tại sao kết quả lại giống như vô nghĩa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi hình ảnh bị nghiêng, nhiễu, hoặc chỉ đơn giản là độ tương phản thấp. Tin tốt là một vài điều chỉnh cấu hình có thể biến một bức ảnh lộn xộn thành văn bản sạch, có thể tìm kiếm được. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ, từ đầu đến cuối, cho bạn thấy cách improve ocr accuracy, load image ocr, preprocess image ocr, và cuối cùng run OCR scan với Aspose OCR for Python.
@@ -169,8 +165,3 @@ Chúng tôi đã trình bày cách **extract text ocr** bằng Aspose OCR cho Py
 - **Explore batch processing** cho hàng trăm bản scan—đóng gói các bước vào một hàm và cung cấp một thư mục chứa ảnh.
 
 Bạn có thể tự do chỉnh sửa mã, thêm logging của riêng mình, hoặc tích hợp vào một pipeline quản lý tài liệu lớn hơn. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới—chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

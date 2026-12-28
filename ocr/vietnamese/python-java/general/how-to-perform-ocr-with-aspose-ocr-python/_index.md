@@ -57,10 +57,6 @@ title: Cách thực hiện OCR với Aspose OCR Python
 url: /vi/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR với Aspose OCR Python
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên biên lai, hoá đơn, hoặc bất kỳ tài liệu quét nào bằng Python chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, việc trích xuất văn bản từ hình ảnh là bước đầu tiên để tự động hoá, phân tích hoặc lưu trữ.  
@@ -269,14 +265,8 @@ Chạy đoạn này sẽ cho bạn cùng một đầu ra ngắn gọn như trư�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

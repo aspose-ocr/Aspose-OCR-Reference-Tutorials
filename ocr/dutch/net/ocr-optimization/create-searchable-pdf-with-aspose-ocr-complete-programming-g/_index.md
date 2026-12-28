@@ -30,10 +30,6 @@ title: Maak doorzoekbare PDF met Aspose OCR – Complete programmeergids
 url: /nl/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF met Aspose OCR – Complete programmeergids
 
 Heb je ooit moeten **create searchable PDF** maken van een gescand beeld, maar wist je niet waar je moest beginnen? Je bent niet alleen—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst OCR‑projecten aanpakken. Het goede nieuws is dat Aspose OCR de hele pijplijn—het laden van de afbeelding, het verbeteren van de foto voor betere resultaten, en uiteindelijk het opslaan van een doorzoekbare PDF—tamelijk eenvoudig maakt.
@@ -196,8 +192,3 @@ Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter, en hap
 - [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hoe een tabel uit een afbeelding extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Hoe afbeeldingstekst OCR'en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

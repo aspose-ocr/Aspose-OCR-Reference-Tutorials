@@ -64,10 +64,6 @@ title: Dodaj zależność java ocr maven dla automatycznego wykrywania
 url: /pl/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj zależność Maven java ocr do automatycznego wykrywania
 
 Automatyczne wykrywanie języka to przełom, gdy trzeba wyodrębnić tekst z obrazów zawierających więcej niż jeden skrypt — pomyśl o paragonach mieszających angielski i rosyjski lub memach w mediach społecznościowych łączących znaki łacińskie i cyrylicę. W Javie Aspose OCR for Java może automatycznie rozpoznawać język(i) obecne na obrazie, więc nigdy nie musisz ręcznie ustawiać języka. Ten samouczek prezentuje **java ocr example**, który pokazuje, jak dodać **java ocr maven dependency**, włączyć **automatic language detection**, przetworzyć PNG z mieszanym językiem i wydrukować wyodrębniony tekst w konsoli. Po zakończeniu będziesz w stanie **convert png to text** w kilku linijkach kodu.
@@ -284,11 +280,3 @@ Jeśli napotkasz problemy z wykrywaniem, sprawdź, czy obraz jest wyraźny, ma o
 - [Wykrywanie języka na obrazie – samouczek Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Wyodrębnianie tekstu z obrazu w Javie – kompletny przykład OCR](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Batch OCR obrazów w Javie – szybkie wyodrębnianie tekstu z plików PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

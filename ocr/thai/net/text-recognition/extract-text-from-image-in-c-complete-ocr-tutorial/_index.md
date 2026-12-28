@@ -22,10 +22,6 @@ title: สกัดข้อความจากภาพใน C# – คู�
 url: /th/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน C# – การสอน OCR ฉบับสมบูรณ์
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ความเร็ว *และ* ความแม่นยำหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องสร้างสายงานการแปลงเอกสารเป็นดิจิทัล ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถดึงข้อความจากบิตแมปเกือบทุกประเภทได้ และด้วยโค้ดเพียงไม่กี่บรรทัด คุณจะได้การเร่งความเร็วด้วย GPU ทำงานเบื้องหลัง
@@ -201,8 +197,3 @@ namespace ExtractTextFromImageDemo
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองสลับฟล็ก GPU ปิดเพื่อดูความแตกต่างของประสิทธิภาพ หรือทดลองกับรูปแบบภาพอื่น ๆ เช่น PNG หรือ JPEG ไม่มีขีดจำกัด—ขอให้สนุกกับการเขียนโค้ด!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

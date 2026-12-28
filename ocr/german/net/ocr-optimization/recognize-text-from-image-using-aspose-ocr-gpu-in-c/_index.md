@@ -25,10 +25,6 @@ title: Text aus Bild mit Aspose OCR GPU in C# erkennen
 url: /de/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texterkennung aus Bild mit Aspose OCR GPU in C#
 
 Haben Sie jemals **Texte aus einem Bild erkennen** müssen, aber die Datei war riesig und Ihre CPU kam nicht mehr mit? Vielleicht haben Sie eine einfache OCR‑Bibliothek ausprobiert und es dauerte ewig, oder die Ergebnisse waren lückenhaft. Die gute Nachricht? Mit der GPU‑Beschleunigung von Aspose OCR können Sie ein riesiges gescanntes TIFF in sauberer, durchsuchbarer Text in Sekunden verwandeln.
@@ -215,8 +211,3 @@ Bereit, weitere Scans in durchsuchbare Daten zu verwandeln? Versuchen Sie, einen
 Viel Spaß beim Coden! 🚀
 
 ![recognize text from image example](/images/ocr-gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: แยกข้อความจากภาพใน C# – คู่�
 url: /th/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพ – คู่มือเต็ม C# OCR
 
 เคยต้องการจดจำข้อความจากภาพแต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนไหม? คุณไม่ได้อยู่คนเดียว ในแอปพลิเคชันจริงหลาย ๆ ตัว—เช่น ตัวติดตามค่าใช้จ่าย, ตัวสแกนใบเสร็จ, หรือระบบจัดเก็บเอกสาร—การดึงข้อความอย่างแม่นยำเป็นอุปสรรคแรก  
@@ -289,8 +285,3 @@ namespace ReceiptOcrDemo
 มีคำถามเพิ่มเติมเกี่ยวกับ OCR, Aspose, หรือการจัดการ JSON? แสดงความคิดเห็นด้านล่าง, แล้วขอให้สนุกกับการเขียนโค้ด!
 
 ![ตัวอย่างภาพใบเสร็จสำหรับจดจำข้อความจากภาพ](receipt.jpg "ตัวอย่างภาพใบเสร็จสำหรับจดจำข้อความจากภาพ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

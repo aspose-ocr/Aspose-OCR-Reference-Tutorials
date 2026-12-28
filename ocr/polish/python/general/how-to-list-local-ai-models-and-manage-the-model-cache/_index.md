@@ -57,10 +57,6 @@ title: Jak wyświetlić lokalne modele AI i zarządzać pamięcią podręcznej m
 url: /pl/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyświetlić listę lokalnych modeli AI i zarządzać pamięcią podręczną modeli
 
 Jeśli potrzebujesz **wyświetlić listę lokalnych modeli AI**, ten przewodnik pokaże Ci niezawodny sposób na sprawdzenie pamięci podręcznej, zlokalizowanie folderu, w którym przechowywane są modele, oraz potwierdzenie, że silnik AI jest gotowy do uruchomienia. Niezależnie od tego, czy debugujesz środowisko deweloperskie, czy tworzysz narzędzie raportujące dostępność modeli, poniższe kroki obejmują wszystko, co jest potrzebne.
@@ -281,8 +277,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

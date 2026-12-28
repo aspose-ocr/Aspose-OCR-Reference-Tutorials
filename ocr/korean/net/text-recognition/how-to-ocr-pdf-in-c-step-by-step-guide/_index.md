@@ -22,10 +22,6 @@ title: C#에서 PDF OCR 하는 방법 – 단계별 가이드
 url: /ko/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF OCR 하는 방법 – 단계별 가이드
 
 C# 애플리케이션에서 바로 **how to OCR PDF** 파일을 처리하는 것이 궁금하셨나요? 스캔한 청구서가 쌓여 있고 수동으로 복사‑붙여넣기 없이 텍스트를 추출해야 할 수도 있습니다. 특히 PDF가 이미지 기반이고 기존 텍스트 추출이 실패할 때 흔히 겪는 문제입니다.  
@@ -251,8 +247,3 @@ foreach (var region in ocrResult.Regions)
 다음 단계가 준비되셨나요? OCR 결과를 Lucene.NET과 같은 전체 텍스트 검색 엔진에 전달하거나, 인식된 텍스트를 원본 이미지 위에 겹쳐 검색 가능한 PDF를 생성해 보세요. 가능성은 무한하며, 이제 그 도구를 손에 넣었습니다.
 
 ![OCR PDF 예시](image-placeholder.png "PDF 페이지에서 OCR 처리 일러스트")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

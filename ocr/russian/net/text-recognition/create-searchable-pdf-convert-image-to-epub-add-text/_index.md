@@ -26,10 +26,6 @@ title: Создать PDF с поиском – преобразовать и�
 url: /ru/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF – Конвертация изображения в EPUB и добавление текста
 
 Хотите **создать поисковый PDF** из отсканированного чека или любого изображения? В этом руководстве мы покажем, как создать поисковый PDF с помощью Aspose OCR, а также **конвертировать изображение в EPUB** и **добавить слои поискового текста** — всё в одном проекте C#.
@@ -180,8 +176,3 @@ namespace OcrToPdfAndEpub
 ## Часто задаваемые вопросы и особые случаи
 
 **В: Работает ли это с неанглийскими языками?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

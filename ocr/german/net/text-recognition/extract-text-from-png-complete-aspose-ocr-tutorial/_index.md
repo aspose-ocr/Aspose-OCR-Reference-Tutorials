@@ -23,10 +23,6 @@ title: Text aus PNG extrahieren – Vollständiges Aspose OCR‑Tutorial
 url: /de/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus PNG extrahieren – Vollständiges Aspose OCR‑Tutorial
 
 Haben Sie schon einmal **Text aus PNG**‑Dateien extrahieren wollen, aber die Ergebnisse waren voller Kauderwelsch? Sie sind nicht allein. In vielen realen Projekten – Rechnungen, Quittungen oder gescannte Formulare – kann die Qualität der OCR‑Ausgabe über Erfolg oder Misserfolg von Automatisierungspipelines entscheiden.  
@@ -217,8 +213,3 @@ Bereit für den nächsten Schritt? Tauschen Sie das PNG gegen einen gescannten B
 Viel Spaß beim Coden, und möge Ihre OCR immer punktgenau sein! 
 
 ![Text aus PNG extrahieren Beispiel](/images/extract-text-from-png.png "Text aus PNG – Aspose OCR Demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

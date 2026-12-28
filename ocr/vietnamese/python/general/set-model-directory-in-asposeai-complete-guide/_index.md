@@ -46,10 +46,6 @@ title: Đặt Thư Mục Mô Hình trong AsposeAI – Hướng Dẫn Toàn Diệ
 url: /vi/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Thư Mục Mô Hình trong AsposeAI – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi cách **đặt thư mục mô hình** cho AsposeAI mà không phải tìm kiếm file thủ công chưa? Bạn không phải là người duy nhất. Khi bạn bật tải xuống tự động, thư viện có thể kéo các mô hình mới nhất ngay lập tức, nhưng bạn vẫn cần một nơi gọn gàng để lưu trữ chúng. Trong hướng dẫn này, chúng ta sẽ đi qua cách cấu hình AsposeAI để **tự động tải mô hình** và **lưu vào bộ nhớ đệm** ở vị trí bạn muốn.
@@ -250,14 +246,8 @@ Hãy thoải mái thử nghiệm, phá vỡ và sau đó áp dụng các mẹo d
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

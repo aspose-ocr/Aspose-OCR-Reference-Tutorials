@@ -25,10 +25,6 @@ title: Kép konvertálása JSON formátumba – C# OCR útmutató nyugtákhoz
 url: /hu/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép konvertálása JSON-re – C# OCR oktatóanyag számlákhoz
 
 Valaha is szükséged volt **kép konvertálása JSON-re**, de nem tudtad, hol kezdj? Ebben az útmutatóban végigvezetünk egy teljes, vég‑től‑végig C# OCR oktatóanyagon, amely egy számla fényképét veszi, felismeri a szöveget, és egy rendezett JSON adatcsomagot ad vissza.  
@@ -209,8 +205,3 @@ A fő tanulságok:
 Nyugodtan kísérletezz különböző képformátumokkal (PNG, TIFF), vagy próbáld ki a **számla feldolgozása OCR-rel** folyamatot mobilról készített fotókon. A lehetőségek végtelenek, ha már van egy megbízható módod a **kép konvertálására JSON-re**.  
 
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

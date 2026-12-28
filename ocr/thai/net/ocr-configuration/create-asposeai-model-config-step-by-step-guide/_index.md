@@ -52,10 +52,6 @@ title: สร้างการกำหนดค่าโมเดล AsposeAI 
 url: /th/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง AsposeAI Model Config – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **สร้าง AsposeAI model config** อย่างไรโดยไม่ต้องค้นหาเอกสารยาว ๆ? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ OCR ไฟล์โมเดลมักหายไปหรือคุณต้องคัดลอกด้วยตนเอง ซึ่งกลายเป็นปัญหาอย่างรวดเร็ว  
@@ -296,8 +292,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

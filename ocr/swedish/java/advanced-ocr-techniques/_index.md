@@ -7,10 +7,6 @@ weight: 22
 url: /sv/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade OCR-tekniker
 
 ## Introduktion
@@ -137,13 +133,8 @@ Lär dig använda Aspose för OCR på flera språk i Java, med steg‑för‑ste
 ### [OCR för handskrivna anteckningar – Åtgärda fel med Aspose OCR](./ocr-handwritten-notes-fix-errors-with-aspose-ocr/)
 Lär dig hur du korrigerar fel i handskrivna anteckningar med Aspose OCR för Java. Följ vår steg‑för‑steg‑guide för förbättrad noggrannhet.
 
-
-
-
 ### [Hur du känner igen text från bild i Java med Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Lär dig hur du med Aspose OCR extraherar text från bilder i Java för snabb och exakt igenkänning.
-
-
 
 ### [Känn igen text i bild med Aspose OCR GPU – Java](./recognize-text-image-using-aspose-ocr-gpu-java/)
 Utnyttja GPU-acceleration för att känna igen text i bilder med Aspose OCR i Java. Snabb och exakt textextraktion.
@@ -259,10 +250,3 @@ Lär dig hur du förbättrar OCR-resultat genom att öka bildkontrasten i Java m
 Komprimera PDF-bilder och kör batch-OCR till PDF med Java för snabb och exakt textextraktion.
 ### [Känn igen text från bild i Java – komplett OCR-guide](./recognize-text-from-image-in-java-complete-ocr-guide/)
 En komplett guide för att känna igen text i bilder med Aspose.OCR för Java, steg-för-steg och hög noggrannhet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

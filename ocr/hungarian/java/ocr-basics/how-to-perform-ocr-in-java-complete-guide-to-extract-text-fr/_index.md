@@ -47,10 +47,6 @@ title: Hogyan végezzünk OCR-t Java-ban – Teljes útmutató a képekből szö
 url: /hu/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t Java-ban – Teljes útmutató a képekből történő szöveg kinyeréséhez
 
 Gondolkodtál már azon, **how to perform OCR** a telefonoddal készített képen? Nem vagy egyedül. Akár egy nyugták beolvasását végző alkalmazást építesz, akár csak szöveget kell kinyerned egy beolvasott PDF-ből, a **how to perform OCR** Java-ban egy olyan készség, amely gyorsan megtérül. Ebben a tutorialban egy gyakorlati példán keresztül vezetünk, amely **extracts text from image** fájlokból, **converts image to text**, és még azt is megmutatja, hogyan **read text from jpg** csak néhány kódsorral.
@@ -241,8 +237,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR Java-hoz](/ocr/english/java/ocr-basics/)
 - [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Python OCR-handledning – Extrahera text från bild med Aspose
 url: /sv/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR‑tutorial – Extrahera text från bild med Aspose
 
 Har du någonsin undrat hur du kan plocka ut texten från ett suddigt kvitto eller ett skannat formulär utan att spendera timmar på att skriva egna regex‑uttryck? Du är inte ensam. I den här **python ocr tutorial** går vi igenom hur du laddar en bild för OCR, utför OCR i Python och slutligen känner igen text från kvittofiler med hjälp av Aspose OCR‑biblioteket.  
@@ -223,8 +219,3 @@ Vad blir nästa steg? Överväg att kedja Aspose Imaging‑filter för att förb
 Har du frågor om hantering av flersidiga PDF‑filer eller icke‑latinska skript? Lämna en kommentar – hjälper gärna till!  
 
 **Redo att ta ditt dokumentautomatisering till nästa nivå?** Hämta koden, experimentera med olika bilder, och låt OCR‑motorn göra det tunga arbetet. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

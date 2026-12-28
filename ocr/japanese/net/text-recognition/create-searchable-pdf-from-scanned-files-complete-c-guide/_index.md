@@ -60,10 +60,6 @@ title: スキャンしたファイルから検索可能なPDFを作成する –
 url: /ja/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スキャンしたファイルから検索可能な PDF を作成 – 完全な C# ガイド
 
 スキャンした文書の山から **検索可能な PDF** を作成する必要があったが、どこから始めればよいか分からなかったことはありませんか？ あなたは一人ではありません。多くのオフィスワークフローでは、スキャンした PDF を検索可能なものに変換することが、静的な画像を編集可能でインデックス可能なテキストに変える欠けているリンクです。
@@ -257,7 +253,6 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 ![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
 
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
@@ -265,8 +260,3 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 - [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
 - [画像を PDF に変換 C# – マルチページ OCR 結果を保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [PDF テキストの認識 – Aspose.OCR for Java を使用した OCR 操作](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

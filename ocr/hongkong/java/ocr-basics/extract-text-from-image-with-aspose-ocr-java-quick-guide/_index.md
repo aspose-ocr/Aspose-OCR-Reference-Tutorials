@@ -68,10 +68,6 @@ title: 如何在 Java 中使用 Aspose OCR 將圖像轉換為字串
 url: /zh-hant/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 在 Java 中將影像轉換為字串
 
 如果您需要快速且可靠地 **convert image to string**，Aspose OCR for Java 是最準確、即開即用的解決方案之一。無論您是有掃描收據、標籤的 PNG 截圖，或是想要將多頁 PDF 轉換為可搜尋文字的文件，本教學將逐步說明所有步驟——從將函式庫加入專案、載入影像、辨識字元，到最終在應用程式中使用產生的字串。
@@ -280,11 +276,3 @@ A: 不需要。Aspose OCR 為純 Java 函式庫，所有原生元件皆已打包
 - [Aspose Ocr Java 轉換影像為 HTML 完整步驟指南](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Java 批次影像 OCR 快速從 PNG 檔案提取文字](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [使用 Aspose Ocr Java 偵測影像語言教學](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

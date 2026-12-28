@@ -29,10 +29,6 @@ title: Python OCR के साथ हस्तलिखित छवि से 
 url: /hi/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाथ से लिखी छवि से टेक्स्ट निकालें Python OCR – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **हाथ से लिखे टेक्स्ट को पहचानने** के बारे में, जब आप अपने फ़ोन से फोटो लेते हैं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—चाहे वह लेक्चर नोट्स को डिजिटल बनाना हो या साइन किए गए फ़ॉर्म से डेटा निकालना—आपको **हाथ से लिखी छवि से टेक्स्ट निकालना** तेज़ और बिना झंझट के चाहिए।  
@@ -206,8 +202,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR में OCR टेक्स्ट पहचान के लिए पेज आयतों को पहचानने का तरीका](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [OCR का उपयोग कैसे करें - टेक्स्ट एरिया डिटेक्शन के बिना इमेज को पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

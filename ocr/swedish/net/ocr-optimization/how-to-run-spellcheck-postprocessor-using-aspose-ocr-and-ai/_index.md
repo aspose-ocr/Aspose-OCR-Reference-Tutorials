@@ -50,10 +50,6 @@ title: Hur man kör stavningskontroll‑postprocessor med Aspose OCR och AI
 url: /sv/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör stavningskontroll‑postprocessor med Aspose OCR och AI
 
 Om du behöver **run spellcheck postprocessor** på OCR‑utdata, visar den här guiden en komplett, färdig‑att‑köra lösning. Oavsett om du rensar skannade fakturor, bearbetar formulär eller förbättrar text som extraherats från foton, låter stegen nedan dig bifoga Asposes AI‑drivna stavningskontroll‑processor till vilket `OcrResult`‑objekt som helst.
@@ -295,8 +291,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa stavningskontrollprocessor med Aspose OCR AI – Fullständig guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Hur man kör OCR med Aspose – Komplett guide för att lägga till en postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [hur man kör OCR med Aspose AI – Steg‑för‑steg‑guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

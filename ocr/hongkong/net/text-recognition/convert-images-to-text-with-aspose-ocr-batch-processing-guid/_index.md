@@ -50,10 +50,6 @@ title: 使用 Aspose OCR 將圖像轉換為文字 – 批次處理指南
 url: /zh-hant/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 將影像轉換為文字 – 完整指南
 
 有沒有想過 **在不需要手動開啟每個檔案** 的情況下將影像轉換成文字？你並不孤單。許多開發者在需要 **大規模使用 OCR 處理影像** 時會卡關，尤其當最終需求只要每份文件的第一行文字時更是如此。
@@ -202,8 +198,3 @@ Meeting Minutes – 2024
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

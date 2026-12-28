@@ -31,10 +31,6 @@ title: OCR de Análise de Recibos em Python – Guia Completo Passo a Passo
 url: /pt/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsing de Recibos com OCR em Python – Guia Completo Passo a Passo
 
 Já se perguntou como transformar um recibo de supermercado borrado em um JSON limpo e pesquisável? **Receipt parsing OCR** é a resposta, e você não precisa de um PhD em visão computacional para fazê-lo funcionar. Neste tutorial vamos percorrer um **python ocr example** prático que carrega uma imagem, executa reconhecimento de texto estruturado e gera uma string JSON bem formatada — perfeito para alimentar softwares de contabilidade ou pipelines de análise.
@@ -206,8 +202,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

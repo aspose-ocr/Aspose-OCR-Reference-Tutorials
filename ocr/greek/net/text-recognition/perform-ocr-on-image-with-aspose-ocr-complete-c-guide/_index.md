@@ -32,10 +32,6 @@ title: Εκτέλεση OCR σε εικόνα με το Aspose.OCR – Πλήρ�
 url: /el/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με Aspose.OCR – Πλήρης οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **perform OCR on image** αρχεία χωρίς να ξοδεύετε ώρες ψάχνοντας τη σωστή βιβλιοθήκη; Κατά την εμπειρία μου, το Aspose.OCR κάνει όλη τη διαδικασία να φαίνεται σαν μια βόλτα στο πάρκο, ειδικά όταν χρειάζεται να **extract text from png** αρχεία γραμμένα σε κυριλλικά.  
@@ -191,8 +187,3 @@ license.SetLicense(@"C:\Licenses\Aspose.OCR.lic");
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

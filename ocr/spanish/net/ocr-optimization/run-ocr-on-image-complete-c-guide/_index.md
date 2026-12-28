@@ -52,10 +52,6 @@ title: Ejecutar OCR en una imagen – Guía completa de C#
 url: /es/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejecutar OCR en Imagen – Guía Completa en C#
 
 ¿Alguna vez necesitaste **ejecutar OCR en imagen** en archivos pero no sabías por dónde empezar? No estás solo; muchos desarrolladores se topan con esa barrera cuando intentan leer texto a partir de datos de imagen por primera vez. La buena noticia es que con unas pocas líneas de C# puedes extraer texto de escaneos de recibos, PDFs o cualquier foto que le lances. En esta guía recorreremos un ejemplo completo, listo‑para‑ejecutar, que también muestra cómo **cargar imagen para OCR**, aprovechar la aceleración GPU y limitar el uso de memoria de forma segura.
@@ -226,8 +222,3 @@ Pruébalo con diferentes diseños de recibos, ajusta la configuración y verás 
 - [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Cómo Extraer Texto de Imagen Preparando Rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

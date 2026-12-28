@@ -70,10 +70,6 @@ url: /id/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan konversi gambar ke teks dari aliran dengan Aspose OCR
 
 Dalam tutorial ini Anda akan belajar cara mengubah aliran gambar mentah menjadi teks yang dapat dicari dan diedit menggunakan **Aspose.OCR for .NET**. Baik Anda sedang membangun pipeline pemrosesan dokumen, mengotomatisasi entri data, atau sekadar bereksperimen dengan OCR, langkah‑langkah di bawah ini memandu Anda dari aliran PNG ke string bersih hanya dengan beberapa baris kode C#.
@@ -190,14 +186,8 @@ Anda kini telah menguasai **konversi gambar ke teks** dari aliran menggunakan As
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

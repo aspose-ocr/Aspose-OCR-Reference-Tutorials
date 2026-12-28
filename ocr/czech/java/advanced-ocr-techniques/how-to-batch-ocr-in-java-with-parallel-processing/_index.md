@@ -25,10 +25,6 @@ title: Jak provádět dávkové OCR v Javě s paralelním zpracováním
 url: /cs/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v Javě – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak provádět hromadné OCR**, když máte desítky PNG screenshotů, které na vás hledí? Nejste sami. Většina vývojářů narazí na problém, jakmile jednosnímková ukázka funguje a skutečné zatížení – stovky souborů – začne dusit CPU.  
@@ -218,8 +214,3 @@ Pokračujte v experimentování – vyměňte JPEGy, upravte DPI nebo dokonce p�
 Šťastné programování a ať vaše OCR pipeline běží tak rychle jako vaše kávovar! 🚀
 
 ![Diagram zobrazující paralelní OCR workflow – jak provádět hromadné OCR napříč více jádry CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

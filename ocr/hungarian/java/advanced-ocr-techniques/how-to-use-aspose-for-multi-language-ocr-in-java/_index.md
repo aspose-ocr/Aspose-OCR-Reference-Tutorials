@@ -50,10 +50,6 @@ title: Hogyan nyerjünk ki szöveget képből az Aspose OCR segítségével Java
 url: /hu/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni képből az Aspose OCR segítségével Java-ban
 
 Ha **szöveget kell kinyerni képfájlokból**, amelyek angol, ukrán és arab karaktereket is tartalmaznak, az Aspose OCR egyszerű megoldást kínál. Ebben az útmutatóban egy teljes, azonnal futtatható példát látsz, amely bemutatja, hogyan **load image for OCR**, hogyan engedélyezhető a *multi‑language OCR*, és végül hogyan **run OCR on image** a tiszta, olvasható szöveg visszanyeréséhez. A lépéseket egyszerű nyelven magyarázzuk el, hogy megértsd, *mit* kell tenni és *miért* fontos.
@@ -296,11 +292,3 @@ Kísérletezz, hibázz, majd javíts—így sajátíthatod el igazán az OCR-t a
 - [Load Image For Ocr In Java Step By Step Guide](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Automatic Language Detection In Java Ocr Step By Step Guide](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [How To Enable Gpu For Ocr In Java Extract Text From Image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

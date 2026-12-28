@@ -28,10 +28,6 @@ title: 使用 Aspose.OCR 於影像執行 OCR – 完整 C# 指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR 在圖像上執行 OCR – 完整 C# 指南
 
 有沒有想過如何 **在圖像上執行 OCR** 而不需要花上數小時去尋找合適的函式庫？依我的經驗，Aspose.OCR 讓整個過程如同散步般輕鬆，特別是當你需要 **從 png 檔案中提取文字**（且文字為西里爾字母）時。
@@ -185,8 +181,3 @@ OCR 品質在低於 72 dpi 時會下降。若你的螢幕截圖模糊，建議
 - [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 辨識多語言圖像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

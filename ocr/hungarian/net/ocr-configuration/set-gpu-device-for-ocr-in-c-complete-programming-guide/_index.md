@@ -25,10 +25,6 @@ title: GPU eszköz beállítása OCR-hez C#-ban – Teljes programozási útmuta
 url: /hu/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU-eszköz beállítása OCR-hez C#‑ban – Teljes programozási útmutató
 
 Szükséged van **GPU-eszköz beállítására** a gyorsabb OCR feldolgozáshoz? Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan állítsd be a GPU‑t az Aspose OCR‑nal, majd néhány sor kóddal nyerd ki a szöveget egy nyugta képből.  
@@ -236,8 +232,3 @@ Készen állsz a következő lépésre? Próbáld ki a következőket:
 Nyugodtan hagyj megjegyzést, ha elakadsz, és jó kódolást!
 
 ![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PNG'de OCR Çalıştır – Görsellerden Metin Çıkarma İçin Tam Pyth
 url: /tr/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG Üzerinde OCR Çalıştırma – Görüntülerden Metin Çıkarma İçin Tam Python Rehberi
 
 Hiç **PNG üzerinde OCR çalıştırma** ihtiyacı duydunuz ama hangi kütüphanenin temiz, yapılandırılmış sonuçlar vereceğinden emin değildiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—fatura otomasyonu veya makbuz tarama gibi—ilk adım **görüntüden metin çıkarma**dır ve PNG, kayıpsız kalitesini koruduğu için yaygın bir formattır.
@@ -276,8 +272,3 @@ Python kullanarak **PNG üzerinde OCR çalıştırma** için ihtiyacınız olan 
 Deneyin, güven eşiğini ayarlayın ve belge‑işleme akışınızın ne kadar kolaylaştığını izleyin. Daha fazla sorunuz veya paylaşmak istediğiniz bir kullanım senaryonuz varsa aşağıya yorum bırakın—iyi OCRlamalar!
 
 ![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

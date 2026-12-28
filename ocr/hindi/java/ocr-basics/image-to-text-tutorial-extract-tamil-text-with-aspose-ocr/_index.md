@@ -52,10 +52,6 @@ title: तमिल टेक्स्ट निकालें – Aspose OCR �
 url: /hi/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टैमिल टेक्स्ट निकालें – इमेज से टेक्स्ट ट्यूटोरियल Aspose OCR के साथ
 
 इस ट्यूटोरियल में आप Aspose OCR for Java का उपयोग करके किसी तस्वीर से **टैमिल टेक्स्ट** निकालेंगे। गाइड के अंत तक आपके पास एक चलाने योग्य प्रोग्राम होगा जो किसी भी स्पष्ट टैमिल साइन इमेज को संपादन योग्य यूनिकोड अक्षरों में बदल देगा, वह भी बाहरी क्लाउड सेवाओं को कॉल किए बिना।  
@@ -261,10 +257,3 @@ A: इंजन **200 MB** तक की इमेज प्रोसेस �
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Get Ocr Text In Java Complete Aspose Ocr Example](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

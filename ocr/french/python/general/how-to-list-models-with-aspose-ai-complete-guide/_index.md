@@ -51,10 +51,6 @@ title: Comment répertorier les modèles avec Aspose AI – Guide complet
 url: /fr/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lister les modèles avec Aspose AI – Guide complet
 
 Comment lister les modèles avec Aspose AI est une question qui apparaît dès que vous commencez à expérimenter avec de grands modèles de langage en Python. Dans ce tutoriel, nous parcourrons l'activation du **téléchargement automatique**, la configuration d'un cache local, et le téléchargement d'un modèle directement depuis Hugging Face—pour que vous puissiez démarrer sans chercher manuellement les fichiers.
@@ -279,8 +275,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment traiter par lots des images OCR avec List dans Aspose.OCR pour .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Comment définir la licence Aspose OCR et la vérifier en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Comment extraire du texte d’une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

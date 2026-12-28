@@ -22,10 +22,6 @@ title: Ler texto de PNG – extrair texto cirílico com Aspose OCR
 url: /pt/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ler texto de png – extrair texto cirílico com Aspose OCR
 
 Precisa **ler texto de png** arquivos e extrair caracteres cirílicos? Neste guia vamos mostrar como ler texto de png usando Aspose OCR, extrair texto cirílico e **converter imagem em texto** em apenas algumas linhas de C#.  
@@ -193,8 +189,3 @@ Agora você sabe como **ler texto de png**, **extrair texto cirílico** e **conv
 Experimente com diferentes imagens, experimente as opções `Settings` e veja suas aplicações se tornarem pesquisáveis, multilíngues e muito mais inteligentes.  
 
 Boa codificação, e sinta‑se à vontade para deixar um comentário se encontrar algum problema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

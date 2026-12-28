@@ -21,16 +21,11 @@ title: 基本 OCR Python – 將 TIFF 轉換為文字
 url: /zh-hant/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – 使用 AI 後處理將 TIFF 轉換為文字
 
 想要在掃描文件上執行 **basic ocr python** 嗎？本教學將示範如何使用 Aspose OCR 與 AI 後處理器，將 TIFF 檔案轉換為乾淨、可搜尋的文字。  
 
 如果你曾因 **convert TIFF to text** 時，原始輸出充斥錯字或奇怪符號而苦惱，別擔心。我們也會說明如何 **load image OCR**、調整引擎以 **set GPU layers**，以及如何 **fix leading zeroes**（常見於發票編號的前置零）。
-
 
 ## What You’ll Learn
 
@@ -194,8 +189,3 @@ ocr_ai.free_resources()
 - 使用 Flask 或 FastAPI 建置 UI，讓非技術使用者能上傳檔案並即時取得清理過的文字。  
 
 祝開發順利，願你的 OCR 結果永遠清晰且零字元全無！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

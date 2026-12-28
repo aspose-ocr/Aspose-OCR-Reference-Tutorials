@@ -50,10 +50,6 @@ title: สกัดข้อความ Tamil – บทแนะนำกา�
 url: /th/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความภาษาทมิฬ – การสอนแปลงภาพเป็นข้อความด้วย Aspose OCR
 
 ในบทเรียนนี้คุณจะ **สกัดข้อความภาษาทมิฬ** จากรูปภาพโดยใช้ Aspose OCR for Java. เมื่อจบคู่มือคุณจะมีโปรแกรมที่สามารถรันได้ซึ่งจะแปลงภาพสัญลักษณ์ภาษาทมิฬที่ชัดเจนใด ๆ ให้เป็นอักขระ Unicode ที่แก้ไขได้ทั้งหมดโดยไม่ต้องเรียกใช้บริการคลาวด์ภายนอก  
@@ -258,11 +254,3 @@ Happy coding, and may your images always turn into perfect searchable text!
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [รับข้อความ OCR ใน Java ตัวอย่าง Aspose OCR ครบถ้วน](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [สกัดข้อความจากภาพโดยใช้ Aspose.OCR – ตัวอักษรที่อนุญาต](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

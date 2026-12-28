@@ -23,10 +23,6 @@ title: วิธีทำ OCR ใน C# – แยกข้อความจา
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – ดึงข้อความจากรูปภาพด้วย Aspose OCR
 
 เคยสงสัย **วิธีทำ OCR** ใน C# โดยไม่ต้องบิดหัวไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนมักติดขัดเมื่อจำเป็นต้องดึงข้อความจากแบบฟอร์มที่สแกน, ใบเสร็จ, หรือโน้ตที่เขียนด้วยมือ ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถ **ดึงข้อความจากไฟล์รูปภาพ** ได้ด้วยไม่กี่บรรทัดของโค้ด
@@ -199,8 +195,3 @@ namespace AsposeOcrDemo
 ขอให้เขียนโค้ดสนุกและผลลัพธ์ OCR ของคุณแม่นยำเสมอ! 
 
 ![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

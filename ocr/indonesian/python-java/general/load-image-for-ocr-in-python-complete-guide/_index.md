@@ -31,10 +31,6 @@ title: Muat Gambar untuk OCR di Python – Panduan Lengkap
 url: /id/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Gambar untuk OCR di Python – Panduan Lengkap
 
 Pernahkah Anda perlu **memuat gambar untuk OCR** di Python tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya; banyak pengembang mengalami kebuntuan saat pertama kali menangani ekstraksi teks dari gambar. Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang menunjukkan **cara menggunakan perpustakaan OCR**, mulai dari menginstal paket hingga mengekstrak setiap karakter bahkan mengukur kinerja.
@@ -252,8 +248,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

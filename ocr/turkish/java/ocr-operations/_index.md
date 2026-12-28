@@ -9,12 +9,6 @@ url: /tr/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Metnini Aspose.OCR for Java ile Tanıma
 
 ## Giriş
@@ -338,10 +332,3 @@ Java kullanarak PNG görüntülerinden metin tanıma adımlarını gösteren ö�
 
 ### [Java OCR ile PNG Görüntülerinden Metin Tanıma](./how-to-recognize-text-png-images-with-java-ocr/)
 Java ve Aspose.OCR kullanarak PNG görüntülerinden metin tanıma adımlarını gösteren öğretici.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

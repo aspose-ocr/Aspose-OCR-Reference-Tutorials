@@ -62,10 +62,6 @@ title: Java를 사용한 이미지 텍스트 인식 – GPU OCR 튜토리얼
 url: /ko/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용한 이미지 텍스트 인식 – GPU OCR 튜토리얼
 
 CPU를 멈추게 하지 않고 Java 애플리케이션에서 **이미지에서 텍스트 인식**을 할 수 있을까 궁금한 적 있나요? 당신만 그런 것이 아닙니다. 멀티‑메가바이트 TIFF 파일을 기존 OCR 라이브러리에 넘기면 UI가 멈추고, 서버가 버벅이며, 지금까지 내린 모든 설계 결정을 의심하게 됩니다.  
@@ -265,8 +261,3 @@ A: Aspose OCR은 깨끗한 300 DPI 스캔에서 95 % 이상의 정확도를 
 - [텍스트 이미지 추출 – Aspose.OCR for Java 기본 OCR](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR 감지 영역 모드로 Java 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

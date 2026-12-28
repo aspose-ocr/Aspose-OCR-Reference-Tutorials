@@ -54,10 +54,6 @@ url: /sv/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar text från bilder med Aspose.OCR för .NET
 
 ## Introduktion
@@ -166,17 +162,8 @@ Unlock the power of Aspose.OCR for .NET with our OCR Settings Tutorials. Learn t
 **Testat med:** Aspose.OCR för .NET 24.11  
 **Författare:** Aspose  
 
-
-
 ## Relaterade handledningar
 
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/net/ocr-optimization/)
 - [Extrahera textbilder – OCR‑inställningar](/ocr/net/ocr-settings/)
 - [Förbehandla bild‑OCR med Aspose.OCR‑filter för .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

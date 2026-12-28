@@ -50,10 +50,6 @@ title: Wykonaj OCR na obrazie w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie w Javie – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **wykonać OCR na obrazie**, ale nie wiedziałeś, którą bibliotekę Java wybrać? Nie jesteś sam. Niezależnie od tego, czy tworzysz skaner paragonów, archiwizator dokumentów, czy po prostu jesteś ciekawy, jak zamienić zdjęcia w przeszukiwalny tekst, nauka **wykonywania OCR na obrazie** w Javie to przydatna umiejętność.
@@ -312,17 +308,10 @@ Następnie możesz zbadać:
 
 ![Diagram przedstawiający przepływ pracy OCR do wykonywania OCR na obrazie](https://example.com/ocr-workflow.png "przykład wykonywania OCR na obrazie")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny, działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

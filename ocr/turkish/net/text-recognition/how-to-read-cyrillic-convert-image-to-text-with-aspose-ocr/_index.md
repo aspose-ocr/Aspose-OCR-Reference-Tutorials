@@ -24,10 +24,6 @@ title: 'Kiril Alfabesini Nasıl Okursunuz: Aspose OCR ile Görüntüyü Metne D�
 url: /tr/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiril Alfabesini Okumak: Aspose OCR ile Görüntüyü Metne Dönüştürme
 
 Hiç **Kiril alfabesini nasıl okuyacağınızı** bir ekran görüntüsü veya taranmış belgeden doğrudan merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak veri girişi, yerelleştirme veya sohbet botu eğitimi için görüntülerden Rusça metin çıkarmak zorunda kalıyor. İyi haber? Birkaç C# satırı ve Aspose OCR ile **görüntüyü metne dönüştürebilirsiniz** anında.
@@ -179,8 +175,3 @@ Artık statik bir PNG'yi düzenlenebilir Kiril karakterlerine dönüştürdünü
 Dil kodunu Ukraynaca için `"uk"` veya Bulgarca için `"bg"` olarak değiştirmekten çekinmeyin—Aspose OCR tüm Kiril ailesini destekler.
 
 Köşe durumları veya performans ayarlamalarıyla ilgili sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

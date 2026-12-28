@@ -62,10 +62,6 @@ title: Extraer texto de imágenes en Python usando aocr OCR por lotes
 url: /es/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de imágenes en Python usando lote OCR aocr
 
 ¿Alguna vez necesitaste **extraer texto de imágenes** pero te sentiste abrumado por docenas de pequeños pasos? No eres el único. Ya sea que estés digitalizando formularios escaneados, extrayendo datos de recibos o construyendo un archivo searchable, obtener resultados de OCR fiables a escala puede sentirse como escalar una colina empinada.
@@ -322,7 +318,6 @@ A: La biblioteca incluye paquetes de idioma. Instala el módulo de idioma desead
 
 Eso es todo—ahora tienes una base sólida
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -330,8 +325,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extraer texto de imágenes usando operación OCR en carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Cómo procesar OCR por lotes de imágenes con lista en Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

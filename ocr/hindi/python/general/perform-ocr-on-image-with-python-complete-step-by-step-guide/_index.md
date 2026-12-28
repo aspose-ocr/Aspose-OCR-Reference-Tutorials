@@ -29,10 +29,6 @@ title: Python के साथ इमेज पर OCR करें – पू�
 url: /hi/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करने के लिए Python – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **इमेज फ़ाइलों पर OCR** कैसे किया जाए बिना उन्हें किसी थर्ड‑पार्टी सर्विस को भेजे? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—पासपोर्ट स्कैनर, रसीद डिजिटाइज़र, या आर्काइव टूल्स—में तस्वीर से कच्चा टेक्स्ट निकालना पहला कदम होता है।  
@@ -239,8 +235,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

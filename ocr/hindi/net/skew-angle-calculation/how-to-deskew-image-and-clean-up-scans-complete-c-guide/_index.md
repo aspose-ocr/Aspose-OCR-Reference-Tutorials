@@ -24,10 +24,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – पूर्ण C# OCR ट्यूटोरियल
 
 क्या आपने कभी सोचा है **इमेज को डेस्क्यू कैसे करें** फ़ाइलों को जो एक हिलते हुए स्कैनर से ली गई लगती हैं? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को यह समस्या तब आती है जब स्रोत TIFF थोड़ा टेढ़ा-मेढ़ा हो, और OCR परिणाम गड़बड़ हो जाते हैं। अच्छी खबर? कुछ ही पंक्तियों के C# कोड से आप चित्र को सीधा कर सकते हैं, धुंधले बैकग्राउंड को हटाकर, और फ़ाइल से साफ़, खोज योग्य टेक्स्ट निकाल सकते हैं।
@@ -204,8 +200,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 अगले चरण के लिए तैयार हैं? यदि आपके दस्तावेज़ उल्टे हैं तो `AutoDeskewFilter` को `AutoRotateFilter` से बदलें, या फीके प्रिंट के लिए `ContrastEnhancementFilter` आज़माएँ। वही पैटर्न—इंजन → फ़िल्टर → लोड → पहचान—सभी Aspose OCR परिदृश्यों के लिए लागू होता है, इसलिए आप इस स्केलेटन को PDFs, PNGs, या कैमरा फ़ोटो के लिए भी पुन: उपयोग कर सकते हैं।
 
 कोडिंग का आनंद लें, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

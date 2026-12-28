@@ -24,10 +24,6 @@ title: Python ile Makine Öğrenmesi Modellerini Listele – Hızlı Rehber
 url: /tr/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # makine öğrenimi modellerini listeleme – Tam Bir Python Öğreticisi
 
 Hiç **makine öğrenimi modellerini** çalışma istasyonunuzda zaten yüklü olarak nasıl listeleyebileceğinizi merak ettiniz mi? Belki bir pipeline'ı hata ayıklıyorsunuz ya da eğitime başlamadan önce doğru model sürümünün mevcut olduğunu doğrulamak istiyorsunuz. İyi haber şu ki, klasörlerde dolaşmanıza ya da komut satırı numaralarına tahmin yürütmenize gerek yok—Python, script'inizden doğrudan neyin mevcut olduğunu size söyleyebilir.
@@ -188,8 +184,3 @@ Daha derin entegrasyon merak ediyorsanız, kütüphanenin `install()`, `remove()
 ---
 
 *Kodlamanın tadını çıkarın! Bu rehber modellerinizi listelemenize yardımcı olduysa, yorumlarda kendi düzenlemelerinizi paylaşın. AI model envanterlerini nasıl yöneteceğimizi ne kadar çok bilirsek, projelerimiz o kadar sorunsuz ilerler.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

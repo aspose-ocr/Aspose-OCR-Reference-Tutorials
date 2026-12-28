@@ -24,10 +24,6 @@ title: Hogyan korrigáljuk a kép ferdeségét – Teljes útmutató OCR-rel
 url: /hu/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését – Teljes útmutató OCR-rel
 
 Gondoltad már, **hogyan korrigáljuk a kép dőlését**, ami egy olcsó szkennerből származik? Nem vagy egyedül. Egy ferde oldal amatőrnek tűnik, és ami még fontosabb, a dőlés megzavarhat bármely OCR motor működését, amikor **szöveget próbál felismerni a képről**.  
@@ -202,8 +198,3 @@ Nyugodtan kísérletezz különböző küszöbökkel, zajszűrési sugarakkal, v
 ---
 
 *Boldog kódolást! Ha problémába ütközöl, hagyj egy megjegyzést alább – szívesen segítek finomhangolni a pipeline‑t.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

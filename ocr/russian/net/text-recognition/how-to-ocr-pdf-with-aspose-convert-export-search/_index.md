@@ -24,10 +24,6 @@ title: 'Как выполнить OCR PDF с помощью Aspose: конвер
 url: /ru/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR PDF с помощью Aspose: конвертация, экспорт и поиск
 
 Вы когда‑нибудь задумывались, **как выполнять OCR PDF** файлов, не тратя состояние на сторонние сервисы? Вы не одиноки. Во многих проектах — подумайте об автоматизации счетов, архивировании устаревших документов или просто о том, чтобы сделать отсканированный контракт доступным для поиска — вам нужен надёжный способ извлечь текст из изображений, скрытых внутри PDF.
@@ -268,8 +264,3 @@ A: Проверьте `ocrEngine.ErrorMessage`. Частые причины — 
 - Скомбинировать OCR с API AI‑резюмирования для быстрой генерации резюме длинных контрактов.
 
 Попробуйте, настройте параметры под ваш конкретный сценарий и позвольте автоматизации выполнить тяжёлую работу. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีทำ OCR ใน C# – คู่มือแบบขั้
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – การสอนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัย **how to perform OCR** บนรูปภาพที่คุณถ่ายด้วยโทรศัพท์ของคุณหรือไม่? บางทีคุณอาจต้องดึงข้อความป้ายถนนจากไฟล์ JPEG สำหรับแอปนำทาง, หรือคุณมีชุดสัญญาที่สแกนแล้วและต้องการแปลงเป็นข้อความที่สามารถค้นหาได้ สรุปคือคุณต้องการ *extract text from image* โดยไม่ต้องส่งข้อมูลใด ๆ ไปยังคลาวด์
@@ -247,8 +243,3 @@ using (Engine ocrEngine = new Engine { ResourceFolder = @"C:\OCRResources" })
 คุณสามารถปรับแต่งการตั้งค่าภาษา, ประมวลผลโฟลเดอร์เป็นชุด, หรือเชื่อมผลลัพธ์เข้ากับเว็บ API ได้ตามต้องการ OCR เป็นบล็อกพื้นฐาน; พลังที่แท้จริงจะมาจากการนำมันไปรวมกับกระบวนการทำงานที่ใหญ่ขึ้น
 
 ขอให้สนุกกับการเขียนโค้ด, และขอให้รูปภาพของคุณใสเหมือนคริสตัลเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

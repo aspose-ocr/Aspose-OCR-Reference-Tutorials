@@ -24,10 +24,6 @@ title: Как вести журнал AI с помощью Aspose OCR – пр�
 url: /ru/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вести журнал AI с Aspose OCR – пример пользовательского логгера
 
 Задумывались ли вы **как вести журнал AI**, когда работаете с Aspose OCR? Возможно, вы пробовали стандартный консольный логгер и подумали: «Неплохо, но можно ли сделать его красивее или отправлять логи в файл?» Вы не одиноки. В этом руководстве мы пройдемся по полному **примеру пользовательского логгера**, покажем точный код, который вам нужен, и объясним *почему* каждый элемент важен.
@@ -232,8 +228,3 @@ def file_logger(message: str):
 ---
 
 ![скриншот как вести журнал AI](image.png "пример как вести журнал AI")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya bagaimana cara **extract text from image C#** tanpa harus berurusan dengan pemrosesan piksel tingkat‑rendah? Anda bukan satu‑satunya. Dalam banyak proyek—pemindaian faktur, digitalisasi kwitansi, atau sekadar mengubah tangkapan layar menjadi teks yang dapat dicari—kemampuan untuk mengambil kata‑kata dari gambar adalah keterampilan yang sangat penting.
@@ -189,8 +185,3 @@ Setiap ekstensi ini dibangun di atas konsep inti yang dibahas di sini, dan semua
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.OCR untuk opsi konfigurasi lanjutan.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

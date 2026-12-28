@@ -22,10 +22,6 @@ title: c# OCR учебник – извлечение текста из JPEG‑�
 url: /ru/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Извлечение текста из JPEG‑изображений
 
 Когда‑нибудь вам нужен был **c# OCR tutorial**, чтобы вытащить текст из отсканированного чека или фотографии документа? Вы не одиноки. Во многих реальных приложениях — трекинг расходов, автоматический ввод данных или даже быстрый инструмент для заметок — вы столкнётесь с необходимостью **extract text from JPEG** «на лету».
@@ -162,8 +158,3 @@ You now have a **c# OCR tutorial** that walks you through every phase of extract
 - **Switch to a different OCR provider** – most commercial SDKs expose similar classes (`Engine`, `Config`, `Result`), so the pattern you learned transfers easily.
 
 Give it a spin, tweak the settings, and you’ll see how quickly OCR can become a reliable part of your C# toolbox. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

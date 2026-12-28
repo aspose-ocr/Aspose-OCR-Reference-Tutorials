@@ -34,10 +34,6 @@ title: Voer OCR uit op afbeelding met Python – stapsgewijze handleiding
 url: /nl/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding met Python – stapsgewijze handleiding
 
 Als je **OCR op afbeelding**‑bestanden wilt uitvoeren in Python, leidt deze gids je door de volledige workflow. Je leert hoe je **tekst uit afbeelding** kunt **extraheren**, **OCR‑tekstreparatie** kunt toepassen en **OCR‑nauwkeurigheid** kunt **verbeteren** met slechts een paar regels code.
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

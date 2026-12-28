@@ -32,10 +32,6 @@ title: Riconoscere il testo scritto a mano in C# – Guida completa passo passo
 url: /it/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riconoscere il testo scritto a mano in C# – Guida completa passo‑passo
 
 Hai mai avuto bisogno di **riconoscere il testo scritto a mano** ma non sapevi quale API scegliere? Non sei solo—gli appunti scritti a mano sono ovunque, dagli scarabocchi delle riunioni alle lavagne delle aule, e trasformarli in stringhe ricercabili può sembrare magia.  
@@ -243,8 +239,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

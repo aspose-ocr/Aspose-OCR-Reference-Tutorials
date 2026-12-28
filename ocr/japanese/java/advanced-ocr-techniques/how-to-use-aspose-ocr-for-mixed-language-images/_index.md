@@ -21,10 +21,6 @@ title: 混在言語画像で Aspose OCR を使用する方法
 url: /ja/java/advanced-ocr-techniques/how-to-use-aspose-ocr-for-mixed-language-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複数言語が混在した画像で Aspose OCR を使用する方法
 
 画像に複数の言語が同時に含まれている場合に、**Aspose の使い方**でテキストを抽出できるか気になったことはありませんか？ あなた一人ではありません—開発者は、画像が英語、ロシア語、ヒンディー語、あるいは他のスクリプトを混在させると壁にぶつかることが頻繁です。 良いニュースは、Aspose OCR がこれをスムーズに処理し、言語セットを絞ることで **recognize text from image** をより高速に実行できることです。
@@ -223,8 +219,3 @@ public class MixedLanguageDemo {
 * Spring Boot の REST エンドポイントに統合し、クライアントが画像をアップロードして即座に抽出テキストを取得できるようにする。
 
 コーディングを楽しんで、OCR パイプラインが高速で正確、かつ多言語対応になることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: OCR motor létrehozása C#-ban – Teljes útmutató
 url: /hu/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR motor létrehozása C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **create OCR engine** objektumokat hozhatsz létre C#‑ban anélkül, hogy végtelen dokumentációt kellene átböngészni? Nem vagy egyedül. Sok fejlesztő akad el, amikor OCR motort kell indítania, ellenőriznie kell, hogy próbaüzemmódban fut-e, és a licenc állapotát kell megjelenítenie a felhasználók számára.  
@@ -261,8 +257,3 @@ Próbáld ki őket, és egy robusztus OCR alapot kapsz, amely bármilyen alkalma
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

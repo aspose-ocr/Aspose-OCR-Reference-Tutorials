@@ -21,10 +21,6 @@ title: 從 TIF 建立可搜尋的 PDF – 將影像轉換為 PDF，加入 PDF �
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 TIF 建立可搜尋的 PDF – 完整 C# 教學
 
 是否曾需要從掃描的發票 **建立可搜尋的 PDF**，卻不確定如何保持文字可搜尋且檔案中繼資料整潔？你並不孤單。在許多自動化專案中，PDF 必須同時具備機器可讀性，並正確標記如標題、作者以及信心門檻等資訊。  
@@ -192,8 +188,3 @@ class Program
 ---
 
 *祝開發順利！若遇到任何問題，歡迎在下方留言，或查閱 Aspose.OCR 文件以取得最新 API 更新。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

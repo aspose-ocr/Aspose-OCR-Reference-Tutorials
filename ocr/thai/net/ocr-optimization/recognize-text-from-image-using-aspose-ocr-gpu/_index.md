@@ -53,10 +53,6 @@ title: จดจำข้อความจากภาพโดยใช้ Asp
 url: /th/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพโดยใช้ Aspose OCR GPU
 
 เคยสงสัยไหมว่า **จดจำข้อความจากภาพ** ได้อย่างไรโดยไม่ต้องเขียนโค้ดหลายพันบรรทัด? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสแกนใบเสร็จสำหรับรายงานค่าใช้จ่ายหรือแปลงโน้ตมือเป็น PDF ที่ค้นหาได้ การได้ข้อความล้วนจากรูปภาพเป็นความต้องการที่พบได้บ่อย
@@ -254,8 +250,3 @@ ocrEngine.Settings.Language = OcrLanguage.French;
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

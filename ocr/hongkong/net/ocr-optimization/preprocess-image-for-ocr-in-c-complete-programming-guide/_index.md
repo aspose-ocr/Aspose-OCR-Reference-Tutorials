@@ -69,10 +69,6 @@ title: 在 C# 中預處理圖像以進行 OCR – 完整程式設計指南
 url: /zh-hant/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中對圖像進行 OCR 前處理 – 完整程式指南
 
 有沒有想過當來源圖片對比度低或雜訊太多時，該如何 **preprocess image for OCR**？您並不是唯一有此困擾的人。在許多實務專案中——例如掃描發票、模糊收據或舊文件——原始圖像往往不足以支援可靠的文字擷取。
@@ -338,8 +334,3 @@ A: `OcrImage.FromFile` 支援大多數常見格式——PNG、JPEG、BMP、TIFF�
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

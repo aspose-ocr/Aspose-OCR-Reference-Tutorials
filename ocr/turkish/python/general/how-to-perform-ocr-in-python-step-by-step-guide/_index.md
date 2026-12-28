@@ -23,10 +23,6 @@ title: Python'da OCR Nasıl Yapılır – Adım Adım Rehber
 url: /tr/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Nasıl Yapılır – Adım‑Adım Kılavuz
 
 Bir ekran görüntüsünde hem Latin hem de Kiril karakterleri içeren **OCR gerçekleştirme** ihtiyacı hiç duydunuz mu? Yalnız değilsiniz. Makbuzları dijitalleştirmek, çok dilli belgeleri indekslemek ya da aranabilir bir arşiv oluşturmak gibi projelerde **Python’da OCR nasıl yapılır** sorusu hızla öncelikli hale gelir.  
@@ -228,8 +224,3 @@ Sırada ne var? Şunları deneyin:
 - OCR adımını bir Flask API’sine entegre edip diğer hizmetlerin kullanımına açın.  
 
 Herhangi bir sorunla karşılaşırsanız, çoğu OCR kütüphanesinin aktif bir topluluğu vardır — “ocr library language pack installation” gibi anahtar kelimelerle arama yapın ya da aşağıya yorum bırakın. Kodlamanın tadını çıkarın, ve resimleri aranabilir metne dönüştürmenin keyfini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 画像からEPUBファイルを作成 – 完全なC# OCRガイド
 url: /ja/net/text-recognition/create-epub-file-from-image-complete-c-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からEPUBファイルを作成 – 完全なC# OCRガイド
 
 スキャンした画像から **create EPUB file** を作成したいと思ったことはありませんか？でも、どこから始めればいいか分からない…という方は多いです。開発者は常に「ページのJPEGを正しい電子書籍に変えるにはどうすればいいのか？」と質問しています。  
@@ -293,8 +289,3 @@ C# を使って単一画像から **create EPUB file** を作成する方法を�
 次のステップに挑戦してみませんか？カバー画像を追加したり、別言語の OCR を試したり、ASP.NET API に組み込んでユーザーが画像をアップロードし即座に EPUB を取得できるようにしたり。**convert image to epub** の可能性はほぼ無限です。ぜひ素晴らしいものを作り上げてください。
 
 Happy coding, and may your e‑books always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

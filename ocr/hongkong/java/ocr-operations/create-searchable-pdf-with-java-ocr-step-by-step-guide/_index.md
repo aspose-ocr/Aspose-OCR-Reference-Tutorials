@@ -20,10 +20,6 @@ title: 使用 Java OCR 建立可搜尋 PDF – 逐步指南
 url: /zh-hant/java/ocr-operations/create-searchable-pdf-with-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java OCR 建立可搜尋 PDF – 步驟指南
 
 有沒有需要 **建立可搜尋 PDF**，卻不知道從哪裡開始的時候？你並不孤單——許多開發者在首次面對紙本檔案數位化時，都會卡在這裡。好消息是，只要寫幾行 Java 程式並搭配 Aspose OCR，就能在幾分鐘內把 **掃描 PDF** 轉換成完整可搜尋的文件。
@@ -213,8 +209,3 @@ System.out.println("Text layer present? " + hasText);
 
 * **批次處理** – 迭代目錄中的多個 PDF，重複使用同一個 `PdfOcrConverter` 實例以減少啟動開銷。  
 * **自訂 OCR 設定** – 調整 DPI、啟用除噪，或
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

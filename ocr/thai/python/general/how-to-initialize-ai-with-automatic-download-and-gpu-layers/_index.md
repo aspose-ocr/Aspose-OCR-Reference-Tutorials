@@ -50,10 +50,6 @@ title: วิธีเริ่มต้น AI ด้วยการดาวน
 url: /th/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเริ่มต้น AI พร้อมการดาวน์โหลดอัตโนมัติและชั้น GPU
 
 การเริ่มต้น AI เป็นขั้นตอนแรกเมื่อคุณต้องการรันโมเดลภาษาใหญ่บนฮาร์ดแวร์ของคุณเอง การเปิดใช้งานการดาวน์โหลดอัตโนมัติทำให้ไฟล์โมเดลที่จำเป็นถูกดึงมาโดยไม่ต้องทำขั้นตอนด้วยตนเอง ซึ่งช่วยเร่งวงจรการพัฒนา tutorial นี้จะแสดงวิธีการตั้งค่า AsposeAI กำหนดเส้นทางโมเดล เปิดการดาวน์โหลดอัตโนมัติ และระบุจำนวนชั้น GPU เพื่อให้การสรุปผลเร็วขึ้น
@@ -251,17 +247,10 @@ Model is ready for inference.
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

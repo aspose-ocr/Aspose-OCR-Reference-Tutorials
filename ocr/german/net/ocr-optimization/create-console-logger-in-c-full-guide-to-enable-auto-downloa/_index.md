@@ -63,10 +63,6 @@ title: Erstelle einen Konsolen‑Logger in C# – Vollständige Anleitung zum Ak
 url: /de/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konsolen‑Logger in C# erstellen – Vollständige Anleitung zum automatischen Download & Korrektur von OCR‑Text
 
 Haben Sie sich jemals gefragt, wie man **einen Konsolen‑Logger** in einer .NET‑Konsolen‑App erstellt und gleichzeitig die Aspose‑AI‑Engine ihr Modell automatisch herunterladen lässt? Wenn Sie mit wackeligen OCR‑Ergebnissen kämpfen, sind Sie nicht allein. In diesem Tutorial verbinden wir einen einfachen Logger, aktivieren **enable auto download** für das KI‑Modell und schließlich **correct OCR text** mit Asposes Rechtschreib‑Check‑Post‑Processor. Am Ende haben Sie ein sofort ausführbares Beispiel, das alle drei Schritte ohne versteckte Tricks ausführt.
@@ -348,17 +344,10 @@ Jetzt, wo Sie die Grundlagen beherrschen, können Sie folgende Erweiterungen in 
 
 1. **Batch‑Verarbeitung**
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

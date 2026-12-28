@@ -25,10 +25,6 @@ title: Vytvořte Excel z obrázku pomocí Aspose OCR – krok za krokem
 url: /cs/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Excel z obrázku pomocí Aspose OCR – Kompletní tutoriál
 
 Už jste někdy potřebovali **vytvořit Excel z obrázku**, ale nebyli jste si jisti, která knihovna dokáže spolehlivě zpracovat tabulky? Nejste v tom sami — mnoho vývojářů narazí na problém, když se snaží převést naskenovaný účtenku nebo graf exportovaný z PDF do úhledné tabulky.  
@@ -241,8 +237,3 @@ Jste připraveni na další výzvu? Zkuste propojit tento workflow s automatick�
 ![Příklad vytvoření Excelu z obrázku](image.png "Vytvoření Excelu z obrázku - výstup Aspose OCR")
 
 *Popisek obrázku: Vygenerovaný Excel soubor zrcadlí původní tabulku zachycenou v PNG.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

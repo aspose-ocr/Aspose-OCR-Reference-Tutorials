@@ -79,10 +79,6 @@ title: Cách chuyển trang quét sang PDF trong C# với OCR
 url: /vi/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển trang quét thành PDF trong C# với OCR
 
 Nếu bạn cần **chuyển một trang quét thành PDF** trong khi giữ cho văn bản có thể tìm kiếm, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose OCR để **tiền xử lý hình ảnh cho OCR**, **nhận dạng hình ảnh văn bản Hàn Quốc**, và cuối cùng **tạo ảnh PDF có thể tìm kiếm** – tất cả từ một ứng dụng console C# đơn giản.
@@ -294,11 +290,3 @@ Có thêm câu hỏi? Để lại bình luận, và chúc bạn lập trình vui
 - [Tạo PDF có thể tìm kiếm từ tệp quét bằng Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [Pipeline tiền xử lý OCR – Cách nhận dạng văn bản từ hình ảnh](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Nhận dạng văn bản từ hình ảnh với Aspose Ocr – Hướng dẫn C đầy đủ](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

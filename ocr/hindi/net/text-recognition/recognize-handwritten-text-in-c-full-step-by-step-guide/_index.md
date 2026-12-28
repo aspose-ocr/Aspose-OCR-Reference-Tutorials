@@ -31,10 +31,6 @@ title: C# में हस्तलिखित पाठ को पहचान
 url: /hi/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में हस्तलेखित पाठ को पहचानें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **हस्तलेखित पाठ को पहचानने** की ज़रूरत पड़ी है लेकिन यह तय नहीं कर पाए कि कौन सा API चुनें? आप अकेले नहीं हैं—हस्तलेखित नोट्स हर जगह हैं, मीटिंग के स्क्रिबल से लेकर कक्षा की व्हाइटबोर्ड तक, और उन्हें खोज योग्य स्ट्रिंग्स में बदलना जादू जैसा महसूस हो सकता है।  
@@ -229,7 +225,6 @@ class Program
 
 ![हस्तलेखित पाठ पहचान उदाहरण](/images/recognize-handwritten-text.png "OCR इंजन द्वारा हस्तलेखित पाठ को पहचानते हुए स्क्रीनशॉट")
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
@@ -237,8 +232,3 @@ class Program
 - [छवि से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR में आयतें तैयार करके छवि से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

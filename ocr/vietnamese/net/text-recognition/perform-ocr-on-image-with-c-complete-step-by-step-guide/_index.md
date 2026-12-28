@@ -51,10 +51,6 @@ title: Thực hiện OCR trên hình ảnh bằng C# – Hướng dẫn chi ti�
 url: /vi/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên Hình ảnh với C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **perform OCR on image** các tệp mà không phải vật lộn với các giao diện nặng? Bạn không phải là người duy nhất. Dù bạn đang số hoá biên lai, trích xuất dữ liệu từ các mẫu quét, hay chỉ cần chuyển một PNG thành văn bản có thể tìm kiếm, chỉ vài dòng C# cũng có thể hoàn thành công việc.
@@ -234,8 +230,3 @@ Có câu hỏi về việc xử lý TIFF đa trang, hoặc muốn biết cách t
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Trích xuất Văn bản từ Hình ảnh – Nhận dạng Dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

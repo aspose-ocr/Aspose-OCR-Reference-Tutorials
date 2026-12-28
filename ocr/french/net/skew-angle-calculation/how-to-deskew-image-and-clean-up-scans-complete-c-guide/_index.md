@@ -24,10 +24,6 @@ title: Comment redresser une image et nettoyer les numérisations – Guide comp
 url: /fr/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Tutoriel complet OCR en C#
 
 Vous vous êtes déjà demandé **comment redresser une image** qui ressemble à une photo prise avec un scanner bancal ? Vous n'êtes pas seul. La plupart des développeurs rencontrent ce problème lorsque le TIFF source est légèrement de travers, et les résultats OCR deviennent un désordre. Bonne nouvelle ? En quelques lignes de C#, vous pouvez redresser l'image, éliminer le fond granuleux et extraire du texte propre et consultable directement du fichier.
@@ -224,8 +220,3 @@ Nous avons couvert **comment redresser une image**, **comment réduire le bruit*
 Prêt pour l'étape suivante ? Essayez de remplacer `AutoDeskewFilter` par `AutoRotateFilter` si vos documents sont à l'envers, ou expérimentez avec `ContrastEnhancementFilter` pour des impressions fanées. Le même schéma—moteur → filtres → chargement → reconnaissance—s'applique à tous les scénarios Aspose OCR, vous pouvez donc réutiliser cette structure de base pour les PDF, PNG ou même les photos prises avec un appareil.
 
 Bon codage, et que votre OCR soit toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# में सर्चेबल PDF बनाएं – इमेज �
 url: /hi/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में खोज योग्य PDF बनाएं – इमेज से PDF OCR
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ से **searchable PDF बनाएं** की ज़रूरत पड़ी लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई कार्यालय कार्यप्रवाहों में एक searchable PDF एक बंद फ़ाइल और एक खोज योग्य अभिलेख के बीच अंतर बनाता है।  
@@ -239,8 +235,3 @@ pdfDoc.Save(outputPdfPath);
 
 * **Convert TIFF to PDF** non‑searchable आर्काइव्स के लिए (सिर्फ OCR स्टेप को स्किप करें)।  
 * **image to searchable pdf** के साथ प्रयोग करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

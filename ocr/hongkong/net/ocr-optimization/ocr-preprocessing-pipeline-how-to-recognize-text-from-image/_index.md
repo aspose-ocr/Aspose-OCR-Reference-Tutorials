@@ -20,10 +20,6 @@ title: OCR 前置處理流程 – 如何在 C# 中辨識圖像文字
 url: /zh-hant/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 前處理流程 – 完整 C# 指南
 
 是否曾經為了 **recognize text from image** 而苦惱，圖像歪斜、雜訊多或根本難以閱讀？你並不孤單。在許多實務專案中，從掃描器或手機相機取得的原始照片在 OCR 引擎運作前都需要稍作處理。  
@@ -215,8 +211,3 @@ class PreprocessExample
 祝程式開發順利，願你的 OCR 結果永遠精準！🚀
 
 ![ocr 前處理流程圖示，顯示步驟：載入影像 → 智慧校正 → 降噪 → OCR → 輸出文字](ocr-preprocessing-pipeline.png "ocr 前處理流程圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

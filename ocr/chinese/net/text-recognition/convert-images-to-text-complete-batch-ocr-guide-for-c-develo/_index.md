@@ -20,10 +20,6 @@ title: 将图像转换为文本 – C# 开发者完整批量 OCR 指南
 url: /zh/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像转换为文本 – C# 开发者完整批量 OCR 指南
 
 是否曾经需要**将图像转换为文本**，却卡在“如何一次性处理整个文件夹？”的问题上？你并不孤单。在许多真实项目中——比如发票数字化、收据归档，甚至扫描手写笔记——开发者必须**批量提取图像中的文本**，而不是一次处理一个文件。
@@ -204,8 +200,3 @@ Console.ReadLine();
 接下来可以尝试将生成的 `.txt` 文件接入 **Lucene.NET** 全文检索引擎，或用于机器学习管道进行情感分析。还可以探索将 **OCR 结果保存为 CSV、JSON** 等其他格式，以更好地匹配下游数据模型。
 
 祝编码愉快，愿你的图像始终转化为干净、可搜索的文本！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

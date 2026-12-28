@@ -22,10 +22,6 @@ title: Åtgärda OCR-fel i Python – Guide för att rensa OCR-text
 url: /sv/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixa OCR-fel i Python – Guide för att rensa OCR-text
 
 Har du någonsin stirrat på en skannad faktura och tänkt, *“Hur fixar jag OCR-fel innan jag matar in det i min databas?”* Du är inte ensam. I dokumentautomatiseringens värld kan ett enda felavläst tecken bryta en hel pipeline, så att lära sig **hur man rensar OCR**‑utdata är avgörande.  
@@ -212,8 +208,3 @@ Redo för nästa steg? Prova att lägga till en regex‑validator för produktko
 ---
 
 *Lycklig kodning, och må dina OCR-pipelines förbli felfria!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

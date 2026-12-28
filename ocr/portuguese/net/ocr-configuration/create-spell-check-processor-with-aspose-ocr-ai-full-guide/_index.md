@@ -66,10 +66,6 @@ title: Crie um Processador de Verificação Ortográfica com Aspose OCR AI – G
 url: /pt/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Processador de Verificação Ortográfica com Aspose OCR AI – Guia Completo
 
 Já precisou **criar processador de verificação ortográfica** para seu pipeline de OCR mas não sabia por onde começar? Você não está sozinho. Em muitos projetos de automação de documentos, a saída bruta do OCR está repleta de erros de digitação, e corrigi‑los manualmente anula o propósito da automação.
@@ -301,8 +297,6 @@ This is an example
 
 Se o modelo precisar ser baixado, você verá uma linha curta de log como:
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -310,8 +304,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

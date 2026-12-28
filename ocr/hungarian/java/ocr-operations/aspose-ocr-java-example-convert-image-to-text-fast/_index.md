@@ -23,10 +23,6 @@ title: aspose OCR Java példa – Kép gyors konvertálása szöveggé
 url: /hu/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java példa – Kép gyors szöveggé konvertálása
 
 Szükséged volt már egy **aspose ocr java példa**‑ra, ami tényleg működik „out of the box”‑ként? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik, *hogyan lehet szöveget kinyerni* képernyőképekből, beolvasott számlákból vagy kézzel írt jegyzetekből anélkül, hogy a hajukat tépnék.
@@ -225,8 +221,3 @@ Mi a következő lépés? Próbáld ki a nyelvkódot `"en"`‑re az angolhoz, k�
 Van kérdésed vagy egy makacs kép, ami nem működik? Írj egy megjegyzést alul – jó kódolást!  
 
 ![aspose ocr java példa kimenet](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

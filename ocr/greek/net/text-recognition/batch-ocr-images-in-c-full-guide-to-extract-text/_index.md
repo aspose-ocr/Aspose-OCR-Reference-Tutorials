@@ -24,10 +24,6 @@ title: Ομαδική OCR Εικόνων σε C# – Πλήρης Οδηγός �
 url: /el/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ομαδική OCR Εικόνων σε C# – Πλήρης Οδηγός για Εξαγωγή Κειμένου
 
 Έχετε ποτέ χρειαστεί να **ομαδική OCR εικόνων** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν για πρώτη φορά να **εξαγωγή κειμένου από εικόνες** μαζικά. Τα καλά νέα είναι ότι με λίγες γραμμές C# και Aspose.OCR μπορείτε να μετατρέψετε έναν φάκελο γεμάτο εικόνες σε τακτικά αρχεία `.txt` σε ελάχιστο χρόνο.
@@ -163,8 +159,3 @@ A: Η ακρίβεια εξαρτάται από την ποιότητα της 
 Καλό κώδικα, και εύχομαι τα OCR batch σας να είναι χωρίς σφάλματα!  
 
 ![Διάγραμμα της διαδικασίας ομαδικής OCR εικόνων](batch-ocr-images-diagram.png "Ροή εργασίας ομαδικής OCR εικόνων")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

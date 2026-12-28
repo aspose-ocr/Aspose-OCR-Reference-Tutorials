@@ -48,10 +48,6 @@ url: /cs/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování OCR obrázků pomocí filtrů Aspose.OCR pro .NET
 
 ## Úvod
@@ -190,11 +186,3 @@ A5: Samozřejmě! Postupujte podle kroků uvedených v tutoriálu a bez problém
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/net/ocr-optimization/)
 - [Vypočítat úhel sklonu pro předzpracování OCR obrázku](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

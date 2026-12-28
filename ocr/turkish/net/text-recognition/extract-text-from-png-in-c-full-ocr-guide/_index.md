@@ -23,10 +23,6 @@ title: C#'ta PNG'den Metin Çıkarma – Tam OCR Rehberi
 url: /tr/net/text-recognition/extract-text-from-png-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Çıkarma C# – Tam OCR Rehberi
 
 Hiç **PNG'den metin çıkarmak** gerekti ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—çoğu geliştirici, taranmış grafikler veya ekran görüntüleriyle ilk karşılaştıklarında bu duvara çarpar ve bunların aranabilir metin haline gelmesi gerekir. İyi haber? Birkaç satır C# ve Aspose OCR ile herhangi bir PNG'yi anında düzenlenebilir string'lere dönüştürebilirsiniz.
@@ -248,8 +244,3 @@ Bir sonraki adıma hazırsanız, aynı işlem hattına JPEG veya TIFF dosyaları
 Köşe durumları, performans ayarı veya lisanslama hakkında sorularınız mı var? Bir yorum bırakın ya da Aspose topluluğuna mesaj gönderin—iyi kodlamalar!
 
 ![PNG'den metin çıkarma örneği](extract-text-png.png "Aspose OCR kullanarak PNG'den metin çıkarma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

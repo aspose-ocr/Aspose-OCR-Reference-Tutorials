@@ -25,10 +25,6 @@ title: كيفية استخدام OCR في C# – استخراج النص الع�
 url: /ar/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في C# – استخراج النص العادي من الصور
 
 هل تساءلت يومًا **كيفية استخدام OCR** في مشروع .NET دون الحاجة للمعركة مع المكتبات الأصلية؟ ربما لديك مجلد يحتوي على إيصالات ممسوحة ضوئيًا، أو مجموعة من لقطات الشاشة ذات التسميات السيريالية، أو فقط تحتاج لاستخراج النص من صورة JPEG للتحليل السريع. الخبر السار هو أن Aspose OCR يجعل هذه العملية سهلة كقطعة من الكعك.
@@ -222,8 +218,3 @@ foreach (var line in ocrResult.Lines)
 لقد غطينا للتو **كيفية استخدام OCR** في C# لـ **استخراج النص العادي** من صورة JPEG، وأظهرنا الخطوات لـ **تحميل الصورة لـ OCR**، وبيّنّا كيفية **التعرف على نص jpg**، وحتى استخراج **النص السيريالي** من الصورة. العينة تعمل بالكامل، وتحتاج فقط إلى حزمة NuGet واحدة، ويمكن توسيعها للتعامل مع مستندات متعددة اللغات، أو وظائف دفعية، أو سيناريوهات المسح في الوقت الحقيقي.
 
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال اللغة السيريالية بالعربية، جرب علم `AutoRotate`، أو دمج الناتج في فهرس بحث. الاحتمالات لا حصر لها
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

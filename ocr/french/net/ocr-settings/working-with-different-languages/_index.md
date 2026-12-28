@@ -63,10 +63,6 @@ url: /fr/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # exemple OCR C# – Reconnaître le texte d'une image avec Aspose OCR en .NET
 
 ## Introduction
@@ -183,15 +179,8 @@ R : Bien qu'Aspose.OCR se concentre sur le texte imprimé, vous pouvez amélio
 **Testé avec :** Aspose.OCR 24.12 for .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Extraire le texte d'image C# avec sélection de langue utilisant Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire le texte des images – Paramètres OCR](/ocr/net/ocr-settings/)
 - [Extraire le texte d'une image avec Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

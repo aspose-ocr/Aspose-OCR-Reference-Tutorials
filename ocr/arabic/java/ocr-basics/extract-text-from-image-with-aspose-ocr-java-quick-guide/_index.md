@@ -69,10 +69,6 @@ title: كيفية تحويل الصورة إلى نص باستخدام Aspose OC
 url: /ar/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الصورة إلى سلسلة باستخدام Aspose OCR في Java
 
 إذا كنت بحاجة إلى **تحويل الصورة إلى سلسلة** بسرعة وموثوقية، فإن Aspose OCR للـ Java هو أحد أكثر الحلول دقة وجاهزية للاستخدام. سواء كان لديك إيصال ممسوح ضوئياً، أو لقطة شاشة PNG لملصق، أو ملف PDF متعدد الصفحات تريد تحويله إلى نص قابل للبحث، فإن هذا الدرس يوجهك خلال كل خطوة — من إضافة المكتبة إلى مشروعك، تحميل الصورة، التعرف على الأحرف، وأخيراً استخدام السلسلة الناتجة في تطبيقك.
@@ -281,11 +277,3 @@ public class OcrTutorial {
 - [Aspose Ocr Java Convert Image To Html Full Step By Step Guid](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Batch Image Ocr In Java Extract Text From Png Files Fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

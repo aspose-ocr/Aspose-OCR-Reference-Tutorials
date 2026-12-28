@@ -53,12 +53,6 @@ url: /ru/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание таблицы в OCR распознавании изображений
 
 ## Введение
@@ -200,10 +194,3 @@ A: После получения `result.RecognitionText` вы можете ра
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Как извлечь текст из изображения, подготавливая прямоугольники в OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Как выполнить OCR изображения – Выполнить OCR на изображении в OCR распознавании изображений](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

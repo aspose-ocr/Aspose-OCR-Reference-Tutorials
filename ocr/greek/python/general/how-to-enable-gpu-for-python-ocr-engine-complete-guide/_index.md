@@ -48,10 +48,6 @@ title: Πώς να ενεργοποιήσετε την GPU για τη μηχα�
 url: /el/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το GPU για τη μηχανή OCR Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το GPU** όταν εργάζεστε με μια μηχανή OCR Python; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν οι εργασίες εξαγωγής κειμένου τρέχουν με ταχύτητα CPU. Τα καλά νέα; Με λίγες μόνο γραμμές κώδικα μπορείτε να ενεργοποιήσετε τη λειτουργία, να εκκινήσετε το OCR με επιτάχυνση GPU και να δείτε τη ροή εργασίας **convert scan to text** να τρέχει γρήγορα.  
@@ -243,8 +239,3 @@ engine.load_image(downscaled_path)
 - [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου από εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

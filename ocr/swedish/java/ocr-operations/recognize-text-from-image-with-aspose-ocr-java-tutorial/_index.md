@@ -22,10 +22,6 @@ title: Känna igen text från bild med Aspose OCR – Java-handledning
 url: /sv/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild med Aspose OCR – Java‑handledning
 
 Har du någonsin behövt **igenkänna text från bild** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. I många verkliga projekt—tänk på att skanna fakturor, digitalisera handskrivna anteckningar eller extrahera bildtexter från skärmdumpar—är det avgörande att få korrekta OCR‑resultat.  
@@ -191,8 +187,3 @@ Du vet nu hur du **igenkänner text från bild** med Aspose OCR för Java, hur
 Redo för nästa steg? Prova att mata in en flersidig PDF, experimentera med en anpassad ordlista för branschspecifik terminologi, eller kedja resultatet till ett översättnings‑API. Möjligheterna är oändliga, och det grundläggande mönstret—licens → motor → språk → stavningskorrigerare → indata → igenkänning → utdata—förblir detsamma.
 
 Lycka till med kodandet, och må dina OCR‑resultat alltid vara prick‑perfekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

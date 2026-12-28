@@ -64,10 +64,6 @@ title: Créer un PDF interrogeable à partir de fichiers numérisés – Guide c
 url: /fr/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir de fichiers numérisés – Guide complet C#
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une pile de documents numérisés mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul. Dans de nombreux flux de travail de bureau, convertir un PDF numérisé en PDF consultable est le maillon manquant qui transforme des images statiques en texte éditable et indexable.  
@@ -261,17 +257,10 @@ N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés o
 
 ![Créer un diagramme de flux PDF consultable](https://example.com/images/searchable-pdf-flow.png "Créer un diagramme de flux PDF consultable")
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

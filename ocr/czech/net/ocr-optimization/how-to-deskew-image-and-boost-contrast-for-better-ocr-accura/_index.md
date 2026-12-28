@@ -22,10 +22,6 @@ title: Jak vyrovnat sklon obrazu a zvýšit kontrast pro lepší přesnost OCR
 url: /cs/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak deskew obrázek a zvýšit kontrast pro lepší přesnost OCR
 
 Už jste se někdy zamysleli nad tím, **jak deskew obrázek** souborů, které pocházejí ze skeneru nebo smartphonu?  
@@ -253,8 +249,3 @@ Vyzkoušejte kód, upravte parametry filtrů podle specifik vašich dokumentů a
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

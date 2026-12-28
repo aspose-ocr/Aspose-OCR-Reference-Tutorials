@@ -52,10 +52,6 @@ title: Hogyan lehet nyelvet felismerni képekből OCR-rel – Teljes Python útm
 url: /hu/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet nyelvet felismerni képekből OCR-rel – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan lehet nyelvet felismerni** egy képen anélkül, hogy manuálisan megnyitnád? Nem vagy egyedül. Sok projektben—gondolj csak a nyugtavizsgáló rendszerekre, a többnyelvű dokumentumarchívumokra vagy egy egyszerű fénykép‑szöveg alkalmazásra—meg kell tudnod, *melyik* nyelvhez tartozik a szöveg, mielőtt tovább feldolgoznád.
@@ -294,8 +290,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozása OCR szűrőkkel .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

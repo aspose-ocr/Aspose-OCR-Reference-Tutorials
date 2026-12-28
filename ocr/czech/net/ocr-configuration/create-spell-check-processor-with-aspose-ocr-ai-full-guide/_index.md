@@ -65,10 +65,6 @@ title: Vytvořte procesor pro kontrolu pravopisu s Aspose OCR AI – kompletní 
 url: /cs/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření procesoru kontroly pravopisu s Aspose OCR AI – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit procesor kontroly pravopisu** pro svůj OCR pipeline, ale nevedeli ste, kde začít? Nejste v tom sami. V mnoha projektech automatizace dokumentů je výstup surového OCR posetý překlepy a ruční oprava ruší smysl automatizace.
@@ -300,8 +296,6 @@ This is an example
 
 Pokud byl model potřeba stáhnout, uvidíte krátkou logovací zprávu jako:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -309,8 +303,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

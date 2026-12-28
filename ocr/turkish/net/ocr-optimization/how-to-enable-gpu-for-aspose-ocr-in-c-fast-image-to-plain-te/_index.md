@@ -25,10 +25,6 @@ title: C#'ta Aspose OCR için GPU'yu Nasıl Etkinleştirirsiniz – Hızlı Gör
 url: /tr/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR için C#'ta GPU Nasıl Etkinleştirilir – Hızlı Görüntüden Düz Metne
 
 Aspose OCR kullanarak bir resmi düzenlenebilir metne dönüştürürken **GPU'nun nasıl etkinleştirileceğini** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici büyük faturalar veya taranmış sözleşmeler işlenirken performans duvarına çarpıyor. İyi haber? Görüntüyü düz metne dönüştürmek, grafik kartınızı kullandığınızda ışık hızında olabilir.
@@ -214,8 +210,3 @@ Denemekten çekinmeyin: farklı görüntü formatlarını deneyin, çoklu GPU si
 <img src="gpu-ocr.png" alt="C# ile Aspose OCR'de GPU'yu nasıl etkinleştiririz – görüntüyü hızlıca düz metne dönüştürme">
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da daha derin incelemeler için Aspose'un resmi forumlarına göz atın.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

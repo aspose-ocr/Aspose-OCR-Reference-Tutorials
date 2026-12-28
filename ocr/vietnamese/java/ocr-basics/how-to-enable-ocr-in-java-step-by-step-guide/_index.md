@@ -50,10 +50,6 @@ title: Cách bật OCR trong Java – Hướng dẫn đầy đủ
 url: /vi/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật OCR trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách bật OCR** trong một dự án Java mà không làm rối bời tóc chưa? Bạn không phải là người duy nhất. Các nhà phát triển xây dựng các pipeline xử lý hoá đơn hoặc ứng dụng quét liên tục gặp cùng một rào cản: engine OCR hoạt động, nhưng văn bản đầy lỗi chính tả, đặc biệt với các ngôn ngữ không phải tiếng Anh.  
@@ -244,11 +240,3 @@ Có câu hỏi hoặc muốn chia sẻ các tinh chỉnh của mình? Để lạ
 - [Nhận dạng Văn bản từ Hình ảnh với Hướng dẫn OCR Java đầy đủ của Aspose Ocr](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Đọc Văn bản từ Hình ảnh trong Java – Hướng dẫn Aspose Ocr đầy đủ](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Cách bật GPU cho OCR trong Java – Nhận dạng Văn bản từ Hình ảnh](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

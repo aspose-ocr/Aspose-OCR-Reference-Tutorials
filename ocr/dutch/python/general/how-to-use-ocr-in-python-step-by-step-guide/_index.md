@@ -50,10 +50,6 @@ title: Hoe OCR in Python te gebruiken – stap‑voor‑stap gids
 url: /nl/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in Python – stapsgewijze handleiding
 
 Als je **hoe OCR te gebruiken** nodig hebt om gescande documenten of screenshots om te zetten naar bewerkbare tekst, laat deze tutorial een complete oplossing zien in Python. Je leert tekst herkennen uit een afbeelding, tekst extraheren uit een afbeelding, afbeelding naar tekst converteren en OCR‑tekst opschonen met een lichtgewicht AI‑post‑processor.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

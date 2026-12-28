@@ -24,10 +24,6 @@ title: Djvu in Text konvertieren in C# mit Aspose OCR – Komplettes Tutorial
 url: /de/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Djvu in Text konvertieren in C# mit Aspose OCR – Komplettes Tutorial
 
 Haben Sie jemals **Djvu in Text konvertieren** müssen, waren sich aber nicht sicher, welche Bibliothek das erledigen kann? Sie sind nicht allein. Viele Entwickler stoßen an diese Grenze, wenn sie versuchen, durchsuchbare Zeichenketten aus gescannten DjVu‑Dokumenten zu extrahieren. Die gute Nachricht? Aspose OCR macht den gesamten Prozess kinderleicht und ermöglicht Ihnen, **recognize text from image**‑Dateien—including DjVu—zu erkennen, ohne sich mit Low‑Level‑Pixelmanipulationen herumzuschlagen.
@@ -195,8 +191,3 @@ Der Himmel ist die Grenze, sobald Sie die Grundlagen von **recognize text from i
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – wir lösen sie gemeinsam.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Rozpoznání textu z PNG pomocí Aspose OCR v Pythonu – Kompletní krok
 url: /cs/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z PNG pomocí Aspose OCR Python – Kompletní průvodce
 
 Už jste někdy potřebovali **rozpoznat text z png**, ale nebyli jste si jisti, která knihovna vám poskytne čisté výsledky bez stovky konfiguračních háčků? Nejste v tom sami. V mnoha automatizačních projektech je první krok *převést obrázek na text*, aby následná logika mohla pracovat se skutečnými slovy místo pixelů.  
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

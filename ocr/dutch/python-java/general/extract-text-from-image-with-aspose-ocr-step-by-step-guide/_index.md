@@ -24,10 +24,6 @@ title: Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleidi
 url: /nl/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids
 
 Moet je snel **tekst uit afbeelding extraheren**? Je bent niet de enige—ontwikkelaars worstelen constant met ruisvolle scans, bonnen en facturen. In deze tutorial lopen we een volledige oplossing door die niet alleen laat zien hoe je *tekst uit afbeelding kunt extraheren*, maar ook demonstreert hoe je **region of interest definieert**, **afbeelding laadt voor OCR**, en de exacte regel die je nodig hebt uit een factuur haalt.
@@ -197,8 +193,3 @@ Klaar voor de volgende stap? Probeer dit script te integreren in een Flask‑API
 Veel plezier met coderen, en moge je geëxtraheerde tekst altijd schoon zijn!  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Workflow om tekst uit afbeelding te extraheren met Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

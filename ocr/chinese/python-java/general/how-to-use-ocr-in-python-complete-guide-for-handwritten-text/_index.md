@@ -52,10 +52,6 @@ title: 如何在 Python 中使用 OCR——手写文本完整指南
 url: /zh/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 OCR – 手写文字完整指南
 
 是否曾好奇 **如何使用 OCR** 将凌乱的手写笔记中的文字提取出来？你并不孤单。在许多真实项目中——比如费用收据、课堂白板或快速的购物清单——把潦草的墨水转换为干净、可搜索的文本简直是个小奇迹。
@@ -249,7 +245,6 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 
 遇到仍然难以处理的图像？在评论区留言或在仓库中打开 issue。祝编码愉快，愿你的笔记永远可读！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步探索 API 功能并尝试替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -257,8 +252,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

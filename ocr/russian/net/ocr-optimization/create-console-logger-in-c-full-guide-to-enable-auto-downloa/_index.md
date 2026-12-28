@@ -63,10 +63,6 @@ title: Создание консольного логгера на C# – По�
 url: /ru/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание консольного логгера в C# – Полное руководство по включению авто‑загрузки и исправлению текста OCR
 
 Когда‑нибудь задумывались, как **создать консольный логгер** в .NET‑консольном приложении и одновременно позволить движку Aspose AI автоматически загрузить свою модель? Если вы боретесь с неточным выводом OCR, вы не одиноки. В этом руководстве мы подключим простой логгер, включим **авто‑загрузку** модели AI и наконец **исправим текст OCR** с помощью пост‑процессора проверки орфографии от Aspose. К концу вы получите готовый к запуску пример, который делает всё это без скрытых шагов.
@@ -333,8 +329,3 @@ This is a test
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

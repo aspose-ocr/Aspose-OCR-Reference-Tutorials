@@ -47,10 +47,6 @@ title: Criar PDF pesquisável a partir de TIFF com Aspose OCR (Java) – Guia co
 url: /pt/java/ocr-operations/create-searchable-pdf-from-tiff-with-aspose-ocr-java-full-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de TIFF com Aspose OCR (Java) – Guia Completo
 
 Já se perguntou como **criar PDF pesquisável** a partir de um TIFF escaneado sem gastar horas mexendo em ferramentas de terceiros? Você não está sozinho — desenvolvedores precisam constantemente de uma forma confiável de transformar arquivos de imagem volumosos em PDFs que realmente possam ser pesquisados.  
@@ -255,8 +251,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

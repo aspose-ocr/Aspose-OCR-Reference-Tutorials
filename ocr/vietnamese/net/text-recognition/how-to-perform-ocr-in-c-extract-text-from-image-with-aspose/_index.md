@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trong C# – Trích xuất văn bản từ hình 
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong C# – Trích Xuất Văn Bản từ Hình Ảnh với Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một hoá đơn đã quét hoặc một bức ảnh biển hiệu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn cần **trích xuất văn bản từ hình ảnh**, dù đó là biên lai, ảnh quét hộ chiếu, hay ghi chú viết tay. Tin tốt là gì? Với Aspose.OCR, bạn có thể làm điều đó chỉ trong vài dòng code C#, và thậm chí còn học cách **nhận dạng văn bản Hindi** trong quá trình.
@@ -200,8 +196,3 @@ Chúng tôi đã trình bày **cách thực hiện OCR** trong C# bằng Aspose.
 Tiếp theo, hãy thử thay `Language.Hindi` bằng một ngôn ngữ khác, hoặc đưa đầu ra OCR vào một pipeline xử lý ngôn ngữ tự nhiên để tự động phân loại hoá đơn. Khả năng là vô hạn, và mẫu cốt lõi vẫn giữ nguyên: **đọc văn bản từ hình ảnh**, rồi thực hiện những gì ứng dụng của bạn cần với văn bản đó.
 
 Có câu hỏi về các trường hợp biên, tối ưu hiệu năng, hay giấy phép? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

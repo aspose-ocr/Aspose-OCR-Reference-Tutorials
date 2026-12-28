@@ -46,10 +46,6 @@ title: تحسين دقة OCR في جافا – دليل شامل
 url: /ar/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين دقة OCR في جافا – دليل شامل
 
 هل تساءلت يومًا كيف **تحسين دقة OCR** عندما تتعامل مع مسحات لكتب قديمة أو إيصالات غير واضحة؟ لست وحدك. في العديد من المشاريع الواقعية يكون الإخراج الخام من محرك OCR عبارة عن فوضى غامضة، وهذا عادةً لأن الصورة لم تُعالج مسبقًا بشكل صحيح قبل **perform OCR image**.  
@@ -258,8 +254,3 @@ public class OcrAccuracyDemo {
 - [كيفية استخراج نص صورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج نص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: How to Deskew Image for OCR – Complete C# Guide
 url: /net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image for OCR – Complete C# Guide
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? You’re not alone—most developers hit the same roadblock when a scanned photo is slightly tilted, noisy, or just plain hard to read. The good news? With Aspose OCR you can straighten, clean, and then pull the text out in a few lines of C#.
@@ -243,8 +239,3 @@ Ready for the next challenge? Try adding a **language detection** step, or exper
 Happy coding, and may your images always be perfectly straight! 
 
 ![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

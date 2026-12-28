@@ -55,10 +55,6 @@ title: 使用 Aspose OCR 從圖像中辨識文字 – Java 平行批次指南
 url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像辨識文字 – Aspose OCR Java 平行批次教學
 
 有沒有想過如何 **從圖像辨識文字**，卻不會卡住使用者介面？也許你有一個資料夾裡堆滿了掃描檔、螢幕截圖，甚至是 PNG 與 JPEG 混合的檔案，且急需取得文字。好消息是，使用 Aspose OCR for Java，你可以啟動多執行緒批次，**從 png 提取文字**（以及其他格式），同時悠閒地喝咖啡。
@@ -318,8 +314,3 @@ public class ParallelBatchDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

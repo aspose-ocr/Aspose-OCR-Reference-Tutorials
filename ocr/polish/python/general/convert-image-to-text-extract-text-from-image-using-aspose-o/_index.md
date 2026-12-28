@@ -26,10 +26,6 @@ title: 'Konwertuj obraz na tekst: wyodrębnij tekst z obrazu przy użyciu Aspose
 url: /pl/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja obrazu na tekst – Kompletny przewodnik w Pythonie
 
 Czy kiedykolwiek potrzebowałeś **przekształcić obraz w tekst**, ale nie wiedziałeś, której biblioteki zaufać? Nie jesteś sam. Wielu programistów zmaga się z wyodrębnianiem tekstu z plików graficznych, szczególnie gdy źródłem jest PNG lub zeskanowany dokument. Dobrą wiadomością jest to, że Aspose OCR czyni cały proces dziecinnie prostym.
@@ -243,8 +239,3 @@ Omówiliśmy wszystko, co potrzebne, aby **convert image to text** przy użyciu 
 Gotowy na kolejny krok? Spróbuj przetworzyć folder ze skanowanymi paragonami przy użyciu tego skryptu, lub zintegrować wynik OCR z przeszukiwalną bazą SQLite. Możliwości są nieograniczone, a z Aspose OCR masz pod maską niezawodny silnik.
 
 Jeśli napotkasz problemy, zostaw komentarz poniżej lub zajrzyj do dokumentacji Aspose OCR po zaawansowane opcje konfiguracji. Szczęśliwego kodowania i miłego zamieniania obrazów w przeszukiwalny tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

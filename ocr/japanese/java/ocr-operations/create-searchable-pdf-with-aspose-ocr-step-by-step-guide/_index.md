@@ -48,10 +48,6 @@ title: Aspose OCR を使用して検索可能な PDF を作成 – ステップ�
 url: /ja/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 検索可能なPDFの作成 – 完全プログラミングチュートリアル
 
 スキャンした画像から **検索可能なPDF** を作成する必要があったが、どこから始めればいいかわからなかったことはありませんか？ あなたは一人ではありません。文書が大量にあるワークフローでは、画像だけのPDFは検索やインデックス作成において行き止まりです。  
@@ -283,10 +279,3 @@ Aspose OCR を使用して **検索可能なPDF** を作成するために必要
 - [PNGから検索可能なPDFを作成する完全なJavaガイド](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Aspose.OCR for JavaでPDF文書をOCRする方法](/ocr/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCRを使用して言語別に画像テキストをOCRする方法](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Hur man kör OCR på PDF-filer – Steg‑för‑steg‑guide med handskr
 url: /sv/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör OCR på PDF‑filer – Komplett handledning
 
 Har du någonsin undrat **hur man kör OCR** på en flerspråkig PDF som innehåller rörig handskrift? Du är inte ensam. I många verkliga projekt—tänk fakturadigitalisering eller arkivering av historiska brev—räcker inte enkel textutvinning. Denna guide visar exakt hur du kör OCR på PDF‑filer, laddar PDF‑OCR, växlar till handskrifts‑OCR‑läge och sedan polerar resultaten med en **Hugging Face OCR‑modell** för stavnings‑ och grammatik‑korrigeringar.
@@ -194,8 +190,3 @@ Prova det med dina egna dokument, experimentera med olika modeller, eller integr
 - Gå djupare in i Hugging Face‑kvantiseringstekniker för att minska modellstorleken ännu mer.  
 
 Lycklig OCR‑hackning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

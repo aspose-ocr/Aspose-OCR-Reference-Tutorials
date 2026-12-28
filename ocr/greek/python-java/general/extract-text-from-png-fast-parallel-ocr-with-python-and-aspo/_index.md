@@ -26,10 +26,6 @@ title: Εξαγωγή κειμένου από PNG – Γρήγορο παράλ�
 url: /el/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PNG – Γρήγορο Παράλληλο OCR με Python
 
 Κάποτε χρειάστηκε να **εξάγετε κείμενο από αρχεία PNG** αλλά το μονονηματικό OCR ήταν εξαιρετικά αργό; Δεν είστε μόνοι. Είτε ψηφιοποιείτε μια στοίβα σαρωμένων αποδείξεων είτε μετατρέπετε διαφάνειες διαλέξεων σε αναζητήσιμα PDF, το στενό σημείο είναι συνήθως το βήμα του OCR.  
@@ -244,8 +240,3 @@ python parallel_ocr.py
 Θυμηθείτε, το κλειδί για υψηλής απόδοσης OCR δεν είναι μόνο μια γρηγορότερη μηχανή—αφορά επίσης το πώς τροφοδοτείτε τη μηχανή με δουλειά ώστε να μεγιστοποιήσετε τη σύγκρουση. Με το μοτίβο που παρουσιάστηκε εδώ, μπορείτε να διαχειριστείτε δεκάδες ή ακόμη και εκατοντάδες PNG σαρώσεις με ελάχιστες αλλαγές κώδικα.
 
 Καλή κωδικοποίηση, και οι PDF σας να είναι πάντα αναζητήσιμοι!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

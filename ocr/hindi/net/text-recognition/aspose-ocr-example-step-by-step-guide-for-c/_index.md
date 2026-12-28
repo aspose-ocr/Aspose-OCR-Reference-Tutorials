@@ -49,10 +49,6 @@ title: Aspose OCR उदाहरण – C# के लिए चरण‑दर�
 url: /hi/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR उदाहरण – पूर्ण C# वॉकथ्रू
 
 क्या आपने कभी सोचा है कि **aspose ocr example** कैसे काम करता है जब आपको स्कैन किए गए इनवॉइस से टेक्स्ट निकालना हो? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, डेवलपर्स को वही समस्या का सामना करना पड़ता है: दस्तावेज़ की तस्वीर को खोज योग्य, संपादन योग्य टेक्स्ट में बदलना बिना कोई कस्टम रिकग्निशन इंजन लिखे।
@@ -259,8 +255,3 @@ namespace AsposeOcrDemo
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल कैसे निकालें](/ocr/english/net/text-recognition/recognize-table/)
 - [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट C# में निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

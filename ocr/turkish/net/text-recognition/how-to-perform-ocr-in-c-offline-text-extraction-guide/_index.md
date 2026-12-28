@@ -25,10 +25,6 @@ title: C#'ta OCR Nasıl Yapılır – Çevrimdışı Metin Çıkarma Rehberi
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Çevrimdışı Metin Çıkarma Kılavuzu
 
 Hiç **how to perform OCR**'ı bir C# uygulamasında, verileri buluta göndermeden merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle hassas belgelerle çalışırken, *extract text from image* dosyalarından güvenilir bir şekilde metin çıkarmanın bir yoluna ihtiyaç duyuyor.
@@ -178,8 +174,3 @@ Artık internete hiç dokunmadan C#'ta **how to perform OCR** için sağlam, uç
 Unutmayın, başarılı OCR'ın anahtarı iyi kaynaklar, uygun ön‑işleme ve çok sayfalı belgeler gibi kenar durumlarını ele almaktır. Diğer dillerle denemeler yapmaktan, motor ayarlarını ince ayarlamaktan veya kodu daha büyük bir iş akışına entegre etmekten çekinmeyin.
 
 Kodlamaktan keyif alın ve metniniz her zaman okunabilir olsun! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

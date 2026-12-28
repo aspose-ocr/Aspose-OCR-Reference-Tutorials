@@ -25,10 +25,6 @@ title: Hur man OCR:ar PDF i C# – Konvertera skannade PDF-filer
 url: /sv/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så gör du OCR på PDF i C# – Konvertera skannade PDF-filer
 
 Har du någonsin behövt **how to OCR PDF** men fastnat på en skannad fil som vägrade samarbeta? Du är inte ensam. I många verkliga projekt—tänk fakturadigitalisering eller arkivering av historiska rapporter—slutar du med en hög av bilder gömda i en PDF, och det enda sättet att göra dem sökbara är att köra OCR på dem.  
@@ -204,8 +200,3 @@ Nästa steg? Försök kedja detta arbetsflöde med ett dokumenthanteringssystem,
 Lycka till med kodningen, och må dina PDF‑filer alltid vara sökbara! 
 
 ![Exempel på hur man OCR‑ar PDF som visar in‑ och utdatafiler](https://example.com/ocr-pdf-demo.png "hur man OCR:ar pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

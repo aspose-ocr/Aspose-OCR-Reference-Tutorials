@@ -22,10 +22,6 @@ title: 'Hur man OCR:ar en bild: öka kontrasten, ta bort brus'
 url: /sv/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man OCR‑ar bild – öka kontrast & ta bort brus i C#
 
 Har du någonsin undrat **hur man OCR‑ar bild**‑filer som är snedvridna, korniga eller helt enkelt svåra att läsa? Du är inte ensam. I många verkliga projekt – tänk på att skanna kvitton eller digitalisera gamla dokument – är den råa bilden sällan perfekt. Den goda nyheten? Med några rader C# och Aspose OCR kan du **ta bort bildbrus**, **öka bildkontrast** och slutligen **extrahera text från bilden** utan att svettas.
@@ -143,8 +139,3 @@ Läs in bilden i lägre upplösning (`Image.Load(path, new LoadOptions { Desired
 
 ### Kan jag köra detta i ett web‑API?  
 Absolut. Packa in samma logik i en ASP.NET Core‑controller, ta emot en `IFormFile` och returnera OCR‑resultatet som JSON. Kom ihåg att disponera `Image`‑objekt för att
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

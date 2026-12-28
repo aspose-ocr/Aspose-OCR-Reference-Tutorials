@@ -44,10 +44,6 @@ title: 在Python中识别手写文本 – 完整OCR指南
 url: /zh/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别手写文本的 Python – 完整 OCR 指南
 
 是否曾经需要从会议草稿的照片中**识别手写文本**，却不知道该使用哪个库？你并非唯一。 在数字化笔记的世界里，将快速草图转换为可搜索的文本似乎像魔法——直到你真正看到代码运行。
@@ -240,8 +236,3 @@ Handwritten text:
 - [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [将图像转换为文本 – 从 URL 执行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [通过在 OCR 中准备矩形来提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Создание поискового PDF с помощью Aspose OCR �
 url: /ru/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с помощью Aspose OCR – Полное руководство на C#
 
 Когда‑нибудь нужно было **создать поисковый PDF** из отсканированного документа, но постоянно появлялся водяной знак? В этом руководстве мы покажем, как **создать поисковый PDF** с помощью Aspose OCR на C# и **удалить оценочный водяной знак** в одном аккуратном процессе.
@@ -211,8 +207,3 @@ Searchable PDF generated without evaluation watermark.
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

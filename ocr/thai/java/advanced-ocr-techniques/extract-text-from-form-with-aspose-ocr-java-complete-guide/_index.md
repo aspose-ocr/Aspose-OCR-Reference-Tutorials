@@ -50,10 +50,6 @@ title: สกัดข้อความจากแบบฟอร์มด้�
 url: /th/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากแบบฟอร์มด้วย Aspose OCR Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **สกัดข้อความจากแบบฟอร์ม** แต่ไม่แน่ใจว่าจะโฟกัสที่ฟิลด์ที่ต้องการอย่างไร? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกันเมื่อแบบฟอร์มสแกนมาพร้อมพื้นหลังที่มีเสียงรบกวนหรือขอบที่ไม่ต้องการ. ข่าวดีคือ? ด้วย Aspose OCR สำหรับ Java คุณสามารถโฟกัสที่สี่เหลี่ยมเฉพาะ, ปรับการหมุนอัตโนมัติ, และดึงข้อความที่สะอาดในไม่กี่บรรทัด.
@@ -249,8 +245,3 @@ John Doe
 - [สกัดข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-basics/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

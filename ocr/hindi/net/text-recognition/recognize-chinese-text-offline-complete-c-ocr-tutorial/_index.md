@@ -23,10 +23,6 @@ title: ऑफ़लाइन चीनी पाठ को पहचानें
 url: /hi/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑफ़लाइन चीनी टेक्स्ट पहचान – पूर्ण C# OCR ट्यूटोरियल
 
 क्या आपको कभी स्कैन किए गए PNG से **चीनी टेक्स्ट पहचान**ने की ज़रूरत पड़ी, लेकिन आपका ऐप इंटरनेट के बिना मशीन पर चलता है? आप अकेले नहीं हैं। कई एंटरप्राइज़ परिदृश्यों में—जैसे एयर‑गैप्ड सर्वर या फ़ील्ड डिवाइस—क्लाउड सेवाओं पर निर्भर रहना संभव नहीं है।  
@@ -199,8 +195,3 @@ class OfflineExample
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

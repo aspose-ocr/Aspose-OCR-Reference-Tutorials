@@ -24,10 +24,6 @@ title: 'c# OCR útmutató: Szöveg kinyerése képből és DJVU fájlokból'
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Szöveg kinyerése képekből és DJVU fájlokból
 
 Valaha is elgondolkodtál, hogyan lehet szöveget kinyerni képfájlokból anélkül, hogy a hajadba nyúlnál? Ebben a **c# OCR tutorial**‑ban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan nyerhetünk ki szöveget egy szokásos képből *és* egy DJVU dokumentumból.
@@ -248,8 +244,3 @@ Ezután érdemes lehet felfedezni, **hogyan nyerjünk ki szöveget** PDF‑ekbő
 Van még kérdésed? Hagyj egy megjegyzést, próbáld ki a kódot a saját dokumentumaidon, és jó kódolást! 
 
 ![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

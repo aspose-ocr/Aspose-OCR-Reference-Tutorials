@@ -25,10 +25,6 @@ title: samouczek OCR w C# – wyodrębnianie tekstu z obrazów i eksport jako wc
 url: /pl/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Wyodrębnianie tekstu z obrazów i eksport jako sformatowany JSON
 
 Kiedykolwiek potrzebowałeś **c# ocr tutorial**, który przechodzi od zdjęcia tekstu prosto do ładnie sformatowanego pliku JSON? Nie jesteś sam. W wielu projektach – myśl o skanowaniu faktur, parsowaniu paragonów czy nawet prostym wyciąganiu tekstu z memów – kończysz z plikiem PNG i zastanawiasz się, jak wyciągnąć słowa bez pisania własnego rozpoznawacza.  
@@ -242,8 +238,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram ilustrujący przepływ OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

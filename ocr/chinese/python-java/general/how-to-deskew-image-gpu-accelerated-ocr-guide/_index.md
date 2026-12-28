@@ -20,10 +20,6 @@ title: 如何对图像进行去倾斜 – GPU 加速的 OCR 指南
 url: /zh/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜 – GPU 加速 OCR 指南
 
 有没有想过在收据倾斜时**如何校正图像倾斜**？你并不孤单；倾斜的照片会把本来清晰的收据变成一团乱麻。好消息是，只需几行 Python 代码，你就可以自动校正倾斜、提升对比度，并提取干净的纯文本——无需手动使用 Photoshop。
@@ -198,8 +194,3 @@ python deskew_and_ocr.py
 使用你自己的几张收据试一试，调整对比度水平，让 OCR 完成繁重的工作。如果遇到问题，回顾上面的边缘情况表——大多数问题只需微调即可解决。
 
 祝编码愉快，愿你的图像永远保持正直且明亮！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

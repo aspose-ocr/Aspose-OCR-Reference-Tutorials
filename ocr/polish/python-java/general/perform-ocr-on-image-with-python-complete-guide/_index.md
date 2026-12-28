@@ -31,10 +31,6 @@ title: Wykonaj OCR na obrazie w Pythonie – Kompletny przewodnik
 url: /pl/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie przy użyciu Pythona – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **perform OCR on image** plików, ale nie wiedziałeś, od czego zacząć w Pythonie? Nie jesteś jedyny. Niezależnie od tego, czy digitalizujesz paragony, wyciągasz dane z zaszumionego formularza ankietowego, czy po prostu zamieniasz zeskanowany PDF na tekst przeszukiwalny, możliwość wyodrębnienia tekstu ze zeskanowanego formularza jest codziennym problemem dla wielu programistów.
@@ -220,8 +216,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak używać AspOCR: Filtry przetwarzania wstępnego obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

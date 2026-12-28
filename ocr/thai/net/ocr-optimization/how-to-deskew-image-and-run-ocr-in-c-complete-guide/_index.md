@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงของภาพแ�
 url: /th/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพและรัน OCR ใน C# – คู่มือฉบับสมบูรณ์
 
 หากคุณเคยสงสัย **how to deskew image** ก่อนรัน OCR, คุณมาถูกที่แล้ว ในบทเรียนนี้เราจะพาคุณผ่านการเพิ่มคอนทราสต์, การโหลดภาพสำหรับ OCR, และสุดท้าย **extracting text from scan** ด้วย Aspose OCR.  
@@ -210,8 +206,3 @@ class Program
 เราเพิ่งแสดงวิธีที่สมบูรณ์และพร้อมใช้งานในผลิตภัณฑ์เพื่อ **how to deskew image** และรัน OCR ใน C#. ด้วยการต่อเชื่อม filter การแก้เอียง, ขั้นตอนการลดนอยส์, การเพิ่มคอนทราสต์, และ binarizer, คุณจะได้อินพุตที่สะอาดซึ่งทำให้ Aspose OCR สามารถ **extract text from scan** ได้อย่างเชื่อถือได้.  
 
 ลองรันโค้ด, ปรับพารามิเตอร์ของ filter ให้เหมาะกับเอกสารของคุณ, แล้วคุณจะเห็นว่าความแม่นยำของการจดจำเพิ่มขึ้นเร็วแค่ไหน. มีคำถาม? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

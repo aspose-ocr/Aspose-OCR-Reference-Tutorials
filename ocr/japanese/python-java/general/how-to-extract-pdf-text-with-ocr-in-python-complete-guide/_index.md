@@ -50,10 +50,6 @@ title: PythonでOCRを使ってPDFテキストを抽出する方法 – 完全�
 url: /ja/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOCRを使用してPDFテキストを抽出する方法 – 完全ガイド
 
 スキャン画像だけのPDFから**PDFを抽出する方法**を考えたことがありますか？ あなただけではありません。実際のプロジェクトでは、契約書、請求書、歴史的アーカイブなど、受け取ったPDFに選択可能なテキストがないことがよくあります。良いニュースは、数行のPythonコードで画像のみのページを検索可能で編集可能なテキストに変換できることです。
@@ -226,7 +222,6 @@ print(full_text)
 
 ![PythonでOCRを使用してPDFを抽出する方法](image.png "PythonでOCRを使用してPDFを抽出する方法")
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -234,8 +229,3 @@ print(full_text)
 - [Aspose OCRで画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [PDFテキストを認識 – Aspose.OCR for JavaによるOCR操作](/ocr/english/java/ocr-operations/)
 - [Aspose.OCRを使用したC#での画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

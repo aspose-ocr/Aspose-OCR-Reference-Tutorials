@@ -49,12 +49,6 @@ url: /hu/net/ocr-configuration/ocr-operation-with-language-selection/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával
 
 ## Bevezetés
@@ -192,10 +186,3 @@ Gratulálunk! Megtanultad, **hogyan nyerjünk ki kép szöveget C#-ban** nyelvv�
 - [szöveg felismerése képen többnyelvű Aspose OCR-rel](/ocr/net/ocr-settings/working-with-different-languages/)
 - [Szöveg kinyerése képekből – OCR beállítások Aspose.OCR-rel](/ocr/net/ocr-settings/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET használatával](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

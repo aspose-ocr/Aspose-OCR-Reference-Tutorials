@@ -46,10 +46,6 @@ title: Reconhecer texto em imagem no C# – Guia completo de OCR
 url: /pt/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto em imagem em C# – Tutorial Completo de OCR
 
 Já se perguntou como **reconhecer texto em imagem** diretamente de uma foto escaneada usando C#? Você não está sozinho. Seja digitalizando recibos antigos, extraindo dados de um cartão de visita ou simplesmente transformando um escaneamento de baixa resolução em texto editável, a capacidade de extrair texto de uma imagem é um truque útil que todo desenvolvedor deveria ter em sua caixa de ferramentas.
@@ -239,8 +235,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Converter imagem em texto – Executar OCR em imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Como extrair texto de imagem preparando retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

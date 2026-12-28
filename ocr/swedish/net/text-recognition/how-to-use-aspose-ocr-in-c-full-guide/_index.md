@@ -49,10 +49,6 @@ title: Hur man använder Aspose OCR i C# – Fullständig guide
 url: /sv/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du Aspose OCR i C# – Fullständig guide
 
 Har du någonsin funderat **hur man använder aspose** för att dra ut text ur en hög med PNG‑skärmbilder? Du är inte ensam. Oavsett om du digitaliserar gamla kvitton, skrapar data från skannade rapporter eller bara omvandlar bilder till sökbara PDF‑filer, så är kunskapen om Aspose OCR i C# en riktig produktivitetsökning.
@@ -282,14 +278,8 @@ Känn dig fri att experimentera: ändra språk, justera förbehandling eller ski
 
 Har du frågor eller stött på problem? Lämna en kommentar nedan, och lycka till med kodandet!
 
-
 ## Relaterade handledningar
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

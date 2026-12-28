@@ -20,10 +20,6 @@ title: 从字节加载图像 – 完整的 Python OCR 指南
 url: /zh/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从字节加载图像 – 完整的 Python OCR 指南
 
 是否曾经需要在 Python 中 **从字节加载图像**，却不确定如何提取其中的文本？你并不孤单。在许多实际项目中，你会收到原始字节流形式的图像——比如 API 响应、消息队列或数据库 BLOB——接下来通常要 **从图像中提取文本**。
@@ -208,8 +204,3 @@ for txt in texts:
 --- 
 
 *祝编码愉快，愿你的字节总能转化为可读文本！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

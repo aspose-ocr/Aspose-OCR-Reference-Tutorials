@@ -38,10 +38,6 @@ title: Hogyan hajtsunk végre OCR-t egy képen az Aspose OCR és AI utófeldolgo
 url: /hu/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t képen az Aspose OCR és AI post‑processzor segítségével Pythonban
 
 Ha Pythonban **OCR-t végezzen képen** fájlokkal kell dolgoznod, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulod, hogyan **töltsön be képet OCR-hez**, futtatod az Aspose OCR motorját, és **szöveg felismerése nyugtából** dokumentumokból opcionális AI‑vezérelt post‑processzort használva.
@@ -227,8 +223,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Kép szöveggé konvertálása: Szöveg kinyerése képből az Aspose OCR (Python) használatával](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hogyan OCR-eljük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan végezzünk OCR-t C#‑ban – Szöveg kinyerése képből az Aspose OCR használatával](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

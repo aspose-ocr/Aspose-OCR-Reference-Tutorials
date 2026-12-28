@@ -53,10 +53,6 @@ title: Afbeelding laden voor OCR, tekst uit regio extraheren – Java
 url: /nl/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # afbeelding laden voor OCR, tekst uit regio extraheren – Java
 
 Heb je ooit **afbeelding laden voor OCR** nodig gehad maar wist je niet hoe je de scan kunt beperken tot alleen het deel dat je nodig hebt? Je bent niet de enige. In veel real‑world projecten—denk aan facturen, formulieren of ID‑kaarten—wil je alleen **tekst uit regio extraheren** die daadwerkelijk de gegevens bevat, niet de hele afbeelding.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeeldingen extraheren – OCR-basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
 - [Tekst uit afbeelding Java extraheren met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

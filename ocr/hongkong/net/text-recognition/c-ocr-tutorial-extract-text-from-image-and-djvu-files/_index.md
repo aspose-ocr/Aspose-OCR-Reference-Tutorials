@@ -20,10 +20,6 @@ title: c# OCR 教學：從圖像與 DJVU 檔案提取文字
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 從圖像與 DJVU 檔案提取文字
 
 有沒有想過如何在不抓狂的情況下從圖像檔案中提取文字？在本 **c# OCR 教學** 中，我們將逐步示範一個完整、可直接執行的範例，從一般圖片 *以及* DJVU 文件中提取文字。  
@@ -244,8 +240,3 @@ Hello World
 還有其他問題嗎？歡迎留言、在自己的文件上測試程式碼，祝開發愉快！ 
 
 ![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

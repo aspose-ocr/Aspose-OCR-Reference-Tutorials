@@ -56,10 +56,6 @@ title: Muat Model GGUF Python – Konfigurasikan Model Hugging Face
 url: /id/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Model GGUF dengan Python – Konfigurasikan Model Hugging Face
 
 Pernah bertanya-tanya bagaimana cara **load GGUF model python** tanpa berjuang dengan alat CLI yang tidak jelas? Anda bukan satu-satunya. Dalam banyak proyek, hambatan terbesar adalah mendapatkan file GGUF yang terkuantisasi untuk dijalankan secara efisien di mesin lokal, terutama ketika Anda juga membutuhkan jendela konteks yang lebih besar untuk prompt panjang.  
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

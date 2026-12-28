@@ -22,10 +22,6 @@ title: Hur man känner igen handskrift i Python – Fullständig handledning
 url: /sv/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man känner igen handskrift i Python – Fullständig handledning
 
 Har du någonsin behövt **hur man känner igen handskrift** i ett Python‑projekt men inte vetat var du ska börja? Du är inte ensam—utvecklare frågar ständigt: “Kan jag dra ut text från en skannad anteckning?” Den goda nyheten är att moderna OCR‑bibliotek gör detta till en barnlek. I den här guiden går vi igenom **hur man känner igen handskrift** med Aspose OCR, och du får även lära dig att **extrahera handskriven text** på ett pålitligt sätt.
@@ -271,8 +267,3 @@ Vi har gått igenom **hur man känner igen handskrift** i Python från början t
 Nästa steg kan vara att utforska **handwritten text recognition python** för flerspråkiga anteckningar, eller kombinera OCR med naturlig språkbehandling för att automatiskt sammanfatta mötesprotokoll. Himlen är gränsen—ge det ett försök och låt din kod ge liv åt klotter.
 
 Lycka till med kodandet, och tveka inte att lämna dina frågor i kommentarerna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

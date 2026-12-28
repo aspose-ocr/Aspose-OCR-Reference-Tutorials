@@ -67,12 +67,6 @@ url: /zh/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OCR 图像识别中设置阈值
 
 欢迎来到 Aspose.OCR for .NET 的精彩世界！在本教程中，您将学习 **如何设置阈值** 在 OCR 图像识别中，深入了解 Aspose.OCR 的功能——这是一款强大的工具，使 .NET 应用程序中的光学字符识别变得轻而易举。无论您是经验丰富的开发者还是刚入门，我们都会一步步指导您，以提升 OCR 准确率并自信地识别图像 OCR 结果。
@@ -212,10 +206,3 @@ A：不一定。阈值过高会抹去淡字符。请针对您的图像集测试�
 - [OCR 图像识别设置 - 指定忽略字符](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [将图像转换为文本 – 从 URL 执行 OCR](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [使用 Aspose OCR 识别多语言文本图像](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

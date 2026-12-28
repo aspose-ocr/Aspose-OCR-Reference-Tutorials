@@ -59,10 +59,6 @@ title: Aspose OCR Java를 사용하여 이미지를 HTML로 변환 – 전체 �
 url: /ko/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java를 사용하여 이미지를 HTML로 변환 – 전체 단계별 가이드
 
 스캔한 사진을 브라우저에서 바로 표시하기 위해 **이미지를 HTML로 변환**해야 했던 적이 있나요? 문서 관리 포털을 구축 중이며 PDF를 먼저 생성하지 않고 브라우저가 추출된 레이아웃을 렌더링하기를 원할 수도 있습니다. 제 경험상 가장 빠른 방법은 Aspose의 OCR 엔진에 무거운 작업을 맡기고 HTML 출력을 요청하는 것입니다.  
@@ -314,10 +310,3 @@ A: `ocrEngine.setExportFormat(ExportFormat.PDF)`로 변경하면 나머지 워�
 - [Aspose Ocr Java로 이미지 텍스트 변환 단계별 가이드](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [Aspose Ocr Java로 이미지에서 텍스트 추출 가이드](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose Ocr Java 예제: 이미지 텍스트 빠르게 변환](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

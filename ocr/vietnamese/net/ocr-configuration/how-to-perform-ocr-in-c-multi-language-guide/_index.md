@@ -23,10 +23,6 @@ title: Cách thực hiện OCR trong C# – Hướng dẫn đa ngôn ngữ
 url: /vi/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trong C# – Hướng dẫn đa ngôn ngữ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên các hình ảnh chứa hơn một ngôn ngữ chưa? Có thể bạn có một biên lai tiếng Nga và một tờ rơi tiếng Hindi đặt cạnh nhau, và bạn cần trích xuất văn bản từ cả hai mà không phải dùng các công cụ riêng biệt. Đó là một vấn đề phổ biến đối với bất kỳ ai làm việc với tài liệu quốc tế.  
@@ -234,8 +230,3 @@ Hãy chạy thử đoạn mã, thay thế các hình ảnh mẫu bằng ảnh c�
 Chúc lập trình vui vẻ, và hy vọng hành trình trích xuất văn bản của bạn sẽ không gặp lỗi!
 
 ![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Create Searchable PDF from TIFF with Aspose OCR – Full C# Guide
 url: /net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from TIFF with Aspose OCR – Full C# Guide
 
 Ever needed to **create searchable PDF** from a scanned TIFF but weren’t sure where to start? You’re not alone—many developers hit that wall when they need a PDF/A‑2b document that can be indexed by search engines. In this tutorial we’ll walk through the exact code you need, explain why each line matters, and show you how to **convert tiff to pdf** without losing any text.
@@ -222,8 +218,3 @@ We’ve just **created searchable PDF** from a multi‑page TIFF using Aspose.OC
 Next steps? Try processing a batch of invoices, experiment with different language settings, or combine this workflow with a document management system. The sky’s the limit once you know how to **create searchable pdf** at scale.
 
 If you ran into any hiccups or have ideas for improvements, feel free to leave a comment. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

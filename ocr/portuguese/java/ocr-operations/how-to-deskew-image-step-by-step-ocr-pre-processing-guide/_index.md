@@ -26,10 +26,6 @@ title: Como Corrigir a Inclinação de Imagem — Guia de Pré‑Processamento O
 url: /pt/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagens — Tutorial Completo de Pré‑Processamento OCR
 
 Já se perguntou **como desinclinar imagens** antes de enviá‑las para um motor OCR? Talvez você tenha escaneado um lote de recibos e as páginas pareçam estar levemente inclinadas, ou o escaneamento esteja salpicado de pontos aleatórios. Esse é um ponto de dor comum—fotos inclinadas e ruidosas dificultam o reconhecimento de texto.  
@@ -167,8 +163,3 @@ Sinta‑se à vontade para experimentar: teste diferentes estratégias de denois
 - **Filtros avançados** – como `setContrastStretch` ou `setBinarization` para escaneamentos de baixo contraste.  
 
 Tem mais dúvidas? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

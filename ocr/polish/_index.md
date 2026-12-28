@@ -49,10 +49,6 @@ tags:
 title: Aspose OCR samouczek – wyodrębnianie tekstu z obrazów z wysoką dokładnością
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Aspose OCR – dokładne wyodrębnianie tekstu z obrazów
 
 Jeśli chcesz szybko i dokładnie wyodrębnić tekst z obrazów lub zeskanowanych dokumentów, **samouczek Aspose OCR** jest Twoją mapą drogową. W tym przewodniku zobaczysz, jak Aspose.OCR umożliwia programistom .NET i Java przekształcanie obrazów w przeszukiwalny, edytowalny tekst — niezależnie od tego, czy tworzysz system zarządzania dokumentami, narzędzie do automatyzacji wprowadzania danych czy aplikację mobilną do skanowania. Odkryjesz, dlaczego biblioteka się wyróżnia, poznasz najprzydatniejsze zasoby i otrzymasz praktyczne wskazówki, jak od razu osiągnąć najlepsze wyniki.
@@ -117,25 +113,23 @@ Aspose.OCR obsługuje **ponad 30 języków**, w tym złożone skrypty takie jak 
 - Pakiet próbny lub licencjonowany Aspose.OCR pobrany ze strony Aspose.  
 
 ## Samouczki Aspose.OCR dla .NET
-{{% alert color="primary" %}}
-Odblokuj pełny potencjał rozpoznawania obrazów OCR z Aspose.OCR dla .NET. Od precyzyjnego obliczania kąta pochylenia po rozpoznawanie i optymalizację tekstu, nasze kompleksowe samouczki zapewniają wskazówki krok po kroku. Zwiększ dokładność i wydajność swoich projektów bez wysiłku, zapewniając płynną integrację najnowocześniejszych możliwości OCR. Zanurz się w świecie Aspose.OCR dla .NET i zrewolucjonizuj proces wyodrębniania tekstu.
-{{% /alert %}}
+> [!NOTE]
+> Odblokuj pełny potencjał rozpoznawania obrazów OCR z Aspose.OCR dla .NET. Od precyzyjnego obliczania kąta pochylenia po rozpoznawanie i optymalizację tekstu, nasze kompleksowe samouczki zapewniają wskazówki krok po kroku. Zwiększ dokładność i wydajność swoich projektów bez wysiłku, zapewniając płynną integrację najnowocześniejszych możliwości OCR. Zanurz się w świecie Aspose.OCR dla .NET i zrewolucjonizuj proces wyodrębniania tekstu.
 
-- [Obliczanie kąta pochylenia]({{< relref "net/skew-angle-calculation" >}})
-- [Rozpoznawanie obrazów i rysunków]({{< relref "net/image-and-drawing-recognition" >}})
-- [Rozpoznawanie tekstu]({{< relref "net/text-recognition" >}})
-- [Konfiguracja OCR]({{< relref "net/ocr-configuration" >}})
-- [Optymalizacja OCR]({{< relref "net/ocr-optimization" >}})
-- [Ustawienia OCR]({{< relref "net/ocr-settings" >}})
+- [Obliczanie kąta pochylenia](net/skew-angle-calculation/)
+- [Rozpoznawanie obrazów i rysunków](net/image-and-drawing-recognition/)
+- [Rozpoznawanie tekstu](net/text-recognition/)
+- [Konfiguracja OCR](net/ocr-configuration/)
+- [Optymalizacja OCR](net/ocr-optimization/)
+- [Ustawienia OCR](net/ocr-settings/)
 
 ## Samouczki Aspose.OCR dla Java
-{{% alert color="primary" %}}
-Uwolnij moc wyodrębniania tekstu w aplikacjach Java dzięki Aspose.OCR! Nasza strona z samouczkami Java to Twoja brama do opanowania możliwości OCR bez wysiłku. Zanurz się w kompleksowych przewodnikach obejmujących rozpoznawanie tekstu, konfigurację i optymalizację. Podnieś jakość swoich projektów Java, odblokowując precyzję i wydajność Aspose.OCR, zapewniając płynną integrację i dokładne wyniki. Przeglądaj samouczki już dziś i wzmocnij swoje aplikacje Java najnowocześniejszą technologią OCR.
-{{% /alert %}}
+> [!NOTE]
+> Uwolnij moc wyodrębniania tekstu w aplikacjach Java dzięki Aspose.OCR! Nasza strona z samouczkami Java to Twoja brama do opanowania możliwości OCR bez wysiłku. Zanurz się w kompleksowych przewodnikach obejmujących rozpoznawanie tekstu, konfigurację i optymalizację. Podnieś jakość swoich projektów Java, odblokowując precyzję i wydajność Aspose.OCR, zapewniając płynną integrację i dokładne wyniki. Przeglądaj samouczki już dziś i wzmocnij swoje aplikacje Java najnowocześniejszą technologią OCR.
 
-- [Podstawy OCR]({{< relref "java/ocr-basics" >}})
-- [Operacje OCR]({{< relref "java/ocr-operations" >}})
-- [Zaawansowane techniki OCR]({{< relref "java/advanced-ocr-techniques" >}})
+- [Podstawy OCR](java/ocr-basics/)
+- [Operacje OCR](java/ocr-operations/)
+- [Zaawansowane techniki OCR](java/advanced-ocr-techniques/)
 
 ## Typowe problemy i rozwiązania
 | Problem | Typowa przyczyna | Szybka naprawa |
@@ -173,10 +167,3 @@ A: Przekonwertuj każdą stronę PDF na obraz (np. przy użyciu Aspose.PDF) i po
 **Ostatnia aktualizacja:** 2026-12-23  
 **Testowano z:** najnowszą wersją Aspose.OCR (stan na 2026)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

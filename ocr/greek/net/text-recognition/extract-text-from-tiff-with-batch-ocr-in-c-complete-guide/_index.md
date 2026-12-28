@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από TIFF με Batch OCR σε C# – Π
 url: /el/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από TIFF – Ολοκληρωμένος οδηγός Batch OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από αρχεία TIFF** αλλά να κολλήσετε στο κομμάτι της επεξεργασίας σε batch; Δεν είστε οι μόνοι. Σε πολλά έργα αυτοματοποίησης εγγράφων, η διαχείριση δεκάδων εικόνων TIF υψηλής ανάλυσης μπορεί γρήγορα να γίνει bottleneck—ιδιαίτερα όταν θέλετε άμεση ανατροφοδότηση για την πρόοδο.  
@@ -247,8 +243,3 @@ class BatchDemo
 Από εδώ μπορείτε να ενσωματώσετε το αποτέλεσμα σε βάσεις δεδομένων, να δημιουργήσετε searchable PDFs, ή να τροφοδοτήσετε το κείμενο σε downstream NLP pipelines. Ο ουρανός είναι το όριο—πειραματιστείτε με ρυθμίσεις γλώσσας, DPI, και παράλληλη εκτέλεση ώστε να ταιριάζει στο workload σας.
 
 Έχετε ερωτήσεις ή θέλετε να μοιραστείτε πώς προσαρμόσατε το batch; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

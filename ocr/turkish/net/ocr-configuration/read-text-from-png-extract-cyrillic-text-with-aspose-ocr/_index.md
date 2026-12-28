@@ -22,10 +22,6 @@ title: png'den metin oku – Aspose OCR ile Kiril metnini çıkar
 url: /tr/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png'den metin oku – Aspose OCR ile Kiril alfabesi metnini çıkar
 
 png dosyalarından **metin okumak** ve Kiril karakterlerini çıkarmak mı istiyorsunuz? Bu rehberde, Aspose OCR kullanarak png'den metin nasıl okunur, Kiril metni nasıl çıkarılır ve **görüntüyü metne dönüştürür** sadece birkaç C# satırıyla gösteriyoruz.  
@@ -195,8 +191,3 @@ Artık **png'den metin okuma**, **Kiril metni çıkarma** ve **görüntüyü met
 Farklı görüntülerle deneyin, `Settings` seçenekleriyle oynayın ve uygulamalarınızın aranabilir, çok dilli ve çok daha akıllı hale geldiğini izleyin.  
 
 İyi kodlamalar, herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

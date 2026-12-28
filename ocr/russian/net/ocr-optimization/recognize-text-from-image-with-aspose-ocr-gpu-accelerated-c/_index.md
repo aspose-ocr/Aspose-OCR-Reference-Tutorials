@@ -24,10 +24,6 @@ title: Распознавание текста с изображения с по
 url: /ru/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения – Полное руководство с ускорением GPU на C#
 
 Когда‑то вам нужно **распознать текст с изображения**, но CPU‑версия работает черепашьей скоростью? Возможно, вы пытаетесь **извлечь текст из чеков**, а задержка портит пользовательский опыт. Хорошая новость: не нужно мириться с медленной работой — пакет GPU от Aspose OCR ускорит процесс, а код занимает всего несколько строк.
@@ -186,8 +182,3 @@ catch (GpuDeviceNotFoundException)
 *Счастливого кодинга, и пусть ваш OCR будет всегда быстрым!*
 
 ![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

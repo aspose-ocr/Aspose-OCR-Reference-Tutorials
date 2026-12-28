@@ -20,10 +20,6 @@ title: 如何使用 Aspose OCR 記錄 AI – 自訂記錄器範例
 url: /zh-hant/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 記錄 AI – 自訂記錄器範例
 
 有沒有想過在玩 Aspose OCR 時 **如何記錄 AI**？也許你已經試過預設的 console logger，然後想說「這樣雖然可以，但能不能讓它更好看或寫入檔案？」你並不孤單。本教學將一步步示範完整的 **自訂記錄器範例**，提供完整程式碼，並說明 *為什麼* 每一段都有其意義。
@@ -226,8 +222,3 @@ def file_logger(message: str):
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

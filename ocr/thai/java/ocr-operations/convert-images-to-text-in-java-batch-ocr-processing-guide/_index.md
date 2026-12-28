@@ -53,10 +53,6 @@ title: วิธีดึงข้อความจากไฟล์ png ใ�
 url: /th/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจาก png ใน Java – คู่มือ OCR แบบแบตช์
 
 หากคุณเคยต้องการ **extract text from png** จากไฟล์ภาพแต่ไม่แน่ใจว่าจะขยายการทำงานให้เกินกว่าจำนวนไม่กี่รูป คุณมาถูกที่แล้ว นักพัฒนาจำนวนมากเริ่มด้วยการเรียก OCR หนึ่งภาพแล้วเจอขีดจำกัดประสิทธิภาพเมื่อโฟลเดอร์ขยายเป็นหลายสิบหรือหลายร้อยไฟล์ ด้วย Aspose OCR for Java คุณสามารถสร้าง pipeline OCR แบบแบตช์ที่แข็งแรงซึ่งเดินผ่านไดเรกทอรี, กรองเฉพาะประเภทภาพที่ต้องการ, ทำการจดจำแบบขนาน, และคืนผลลัพธ์ในลำดับเดียวกับไฟล์ต้นทาง เมื่อจบคู่มือนี้คุณจะได้สคริปต์ Java ที่พร้อมใช้งานซึ่งจัดการ **batch OCR processing** อย่างเชื่อถือได้และมีประสิทธิภาพ
@@ -419,10 +415,3 @@ public class BatchParallelExample {
 - [แปลงภาพเป็นข้อความใน Java คู่มือการประมวลผล OCR แบบแบตช์](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [อ่านข้อความจากภาพใน Java คู่มือ Aspose OCR ฉบับสมบูรณ์](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [ดึงข้อความจากภาพโดยใช้ Aspose.OCR – ตัวอักษรที่อนุญาต](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

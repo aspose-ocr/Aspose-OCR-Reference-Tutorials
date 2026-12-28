@@ -52,10 +52,6 @@ title: Python ile Aspose OCR'de Dil Nasıl Ayarlanır – Tam Rehber
 url: /tr/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'da Python ile Dil Nasıl Ayarlanır – Tam Kılavuz
 
 Aspose OCR'yi Python ile kullanarak dili ayarlamak, doğru sonuçlar elde etmenin genellikle ilk adımıdır. Bu öğreticide, dili nasıl ayarlayacağınızı, OCR'yi nasıl kullanacağınızı ve bir PNG görüntüsünden metin nasıl çıkaracağınızı tek bir çalıştırılabilir betik içinde adım adım göstereceğiz.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

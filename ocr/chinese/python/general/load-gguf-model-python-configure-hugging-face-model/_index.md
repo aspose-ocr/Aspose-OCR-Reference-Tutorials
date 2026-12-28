@@ -53,10 +53,6 @@ title: 加载 GGUF 模型 Python – 配置 Hugging Face 模型
 url: /zh/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 GGUF 模型 Python – 配置 Hugging Face 模型
 
 Ever wondered how to **load GGUF model python** without wrestling with obscure CLI tools? You’re not the only one. In many projects the biggest roadblock is getting a quantized GGUF file to run efficiently on a local machine, especially when you also need a bigger context window for long prompts.  
@@ -215,8 +211,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose OCR 从流中提取图像文字](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

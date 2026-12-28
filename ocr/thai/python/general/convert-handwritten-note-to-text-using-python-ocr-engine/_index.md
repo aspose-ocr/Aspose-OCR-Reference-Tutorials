@@ -61,10 +61,6 @@ title: แปลงโน้ตมือเป็นข้อความด้�
 url: /th/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงบันทึกมือเป็นข้อความด้วย Python OCR Engine
 
 เคยสงสัยไหมว่าจะ **แปลงบันทึกมือเป็นข้อความ** อย่างไรโดยไม่ต้องพิมพ์หลายชั่วโมง? คุณไม่ได้เป็นคนเดียว—นักเรียน, นักวิจัย, และพนักงานออฟฟิศต่างก็ถามคำถามเดียวกัน ข่าวดีคือ? เพียงไม่กี่บรรทัดของโค้ด Python พร้อมกับ OCR engine ที่แข็งแรง สามารถทำงานหนักให้คุณได้
@@ -259,8 +255,3 @@ Happy coding, and may your notes become instantly searchable!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

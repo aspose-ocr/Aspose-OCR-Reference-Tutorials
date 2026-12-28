@@ -41,10 +41,6 @@ title: PythonによるバッチOCR処理 – 完全プログラミングガイ�
 url: /ja/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でのバッチ OCR 処理 – 完全プログラミングガイド
 
 大量のスキャンページを効率的に処理したい **バッチ OCR 処理** が必要だったことはありませんか？ あなただけではありません—開発者は画像バッチからテキストを抽出しようとすると、CPU がボトルネックになる壁にぶつかりがちです。
@@ -250,8 +246,3 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

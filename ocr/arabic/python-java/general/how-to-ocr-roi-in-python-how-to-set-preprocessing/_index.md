@@ -24,10 +24,6 @@ title: كيفية إجراء OCR على ROI في بايثون – كيفية ض�
 url: /ar/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية OCR ROI في بايثون – كيفية ضبط التحضير المسبق
 
 هل تساءلت يومًا **كيفية OCR ROI** في صورة فاتورة مليئة بالضوضاء دون تحميل الصفحة بالكامل في الذاكرة؟ لست وحدك. في العديد من المشاريع الواقعية نحتاج فقط إلى عدد قليل من الحقول — اسم العميل، العنوان، الإجماليات — لذا فإن مسح المستند بالكامل يُعد مبالغة.  
@@ -210,8 +206,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 هل أنت مستعد للخطوة التالية؟ جرّب تعديل إحداثيات ROI لنوع مستند مختلف، أو جرب علامات تحضير مسبق إضافية مثل `sharpen` أو `noise_reduction`. مرونة Aspose OCR تعني أنك تستطيع تخصيص خط الأنابيب لأي جودة صورة تقريبًا.
 
 إذا واجهت مشكلة، تحقق من مخرجات وحدة التحكم للمنطقات الفارغة وأعد النظر في إعدادات التحضير المسبق. برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

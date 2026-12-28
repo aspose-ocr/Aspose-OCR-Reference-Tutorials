@@ -53,10 +53,6 @@ title: Hogyan állítsuk be a nyelvet az Aspose OCR-ben Python segítségével �
 url: /hu/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a nyelvet az Aspose OCR-ben Python‑nal – Teljes útmutató
 
 A nyelv beállítása az Aspose OCR-ben Python‑ban gyakran az első lépés a pontos eredmények eléréséhez. Ebben az útmutatóban végigvezetünk a nyelv beállításán, az OCR használatán és a szöveg kinyerésén egy PNG‑képből – mindezt egyetlen, futtatható szkriptben.
@@ -265,8 +261,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Képszöveg OCR‑je nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose OCR으로 이미지 기울기 보정하는 방법 – 완전 C# �
 url: /ko/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR로 이미지 기울기 보정하는 방법 – 완전한 C# 가이드
 
 OCR 엔진에 넣기 전에 **이미지 기울기 보정**이 궁금하셨나요? 당신만 그런 것이 아닙니다—기울어진 스캔, 각도에서 촬영한 사진, 혹은 약간 비뚤어진 PDF도 텍스트 인식 라이브러리를 방해할 수 있습니다.  
@@ -207,8 +203,3 @@ class DeskewOcrDemo
 특정 파일 형식에 대한 질문이 있거나 `ContrastBoost` 값을 조정하는 데 도움이 필요하신가요? 아래에 댓글을 남기거나 Aspose 포럼에 문의하세요. 즐거운 코딩 되시고, OCR이 언제나 정확하길 바랍니다!  
 
 ![왼쪽에 원본 기울어진 이미지, 오른쪽에 기울기 보정 및 정리된 결과를 보여주는 다이어그램](deskew-diagram.png "원본 기울어진 이미지와 기울기 보정 결과를 보여주는 다이어그램 – how to deskew image 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

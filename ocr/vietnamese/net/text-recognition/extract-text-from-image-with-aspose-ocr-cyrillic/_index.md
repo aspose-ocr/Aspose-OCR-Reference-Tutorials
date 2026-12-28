@@ -53,10 +53,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Cyrillic
 url: /vi/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Cyrillic
 
 Bạn đã bao giờ tự hỏi cách **extract text from image** khi hình ảnh đó chứa các ký tự Cyrillic chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù là quét hộ chiếu, số hoá các tài liệu cũ, hay xây dựng chatbot đa ngôn ngữ—bạn sẽ gặp tình huống cần lấy văn bản Cyrillic ra khỏi một bức ảnh mà không cần sao chép thủ công.  
@@ -252,8 +248,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

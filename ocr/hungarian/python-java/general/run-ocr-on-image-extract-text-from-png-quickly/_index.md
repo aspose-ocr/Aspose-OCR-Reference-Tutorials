@@ -23,10 +23,6 @@ title: Futtass OCR-t a képen – Szöveg gyors kinyerése PNG-ből
 url: /hu/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen – Szöveg kinyerése PNG‑ből gyorsan
 
 Valaha is szükséged volt **OCR futtatására képfájlokon**, de nem tudtad, hol kezdjed? Lehet, hogy van egy beolvasott cikked `article.png` néven, és csak a sima szöveget szeretnéd, vagy kereshető PDF‑re van szükséged archiváláshoz. Bármelyik is legyen, jó helyen vagy. Ebben az útmutatóban végigvezetünk a PNG‑ből történő szövegkinyerésen, a szövegfelismerésen, és még a PNG‑t kereshető PDF‑vé is átalakítjuk – mindezt néhány sor kóddal.
@@ -208,8 +204,3 @@ Ezt kombinálhatod az OCR lépéssel, ha kereshető változatra van szükséged,
 Most már tudod, **hogyan futtass OCR‑t képfájlokon**, **hogyan nyerj ki szöveget PNG‑ből**, **hogyan ismerd fel a szöveges képet** downstream feladatokhoz, **hogyan generálj kereshető PDF‑et**, és **hogyan konvertáld a PNG‑t PDF‑be**, ha egyszerű archiválásra van szükséged. A mellékelt szkript egy komplett, másold‑be‑és‑futtasd megoldás, amely azonnal működik, az opcionális részek pedig lehetővé teszik, hogy a kimenetet pontosan a saját munkafolyamatodhoz igazítsd.
 
 ### Mi a következő lépés?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

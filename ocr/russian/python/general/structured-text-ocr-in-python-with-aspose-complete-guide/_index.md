@@ -47,10 +47,6 @@ title: Оптическое распознавание структуриров�
 url: /ru/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structured Text OCR in Python – Полное руководство
 
 Ever wondered how to **structured text OCR** a handwritten note without spending hours tweaking settings? You're not alone. Many developers hit a wall when they try to **load image OCR** and keep the original layout intact. The good news? Aspose OCR for Python makes it a breeze, and you can even add AI‑driven spell‑checking as a clean **OCR post processing** step.
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как использовать Aspose OCR для получения результата в JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

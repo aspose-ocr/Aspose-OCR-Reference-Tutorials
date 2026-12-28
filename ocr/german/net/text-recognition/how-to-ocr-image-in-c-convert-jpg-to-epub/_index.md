@@ -23,10 +23,6 @@ title: Wie man ein Bild in C# OCRt – JPG in ePub konvertieren
 url: /de/net/text-recognition/how-to-ocr-image-in-c-convert-jpg-to-epub/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in C# OCR‑t – JPG in ePub konvertieren
 
 Haben Sie sich jemals gefragt, **wie man Bilddateien** direkt aus einer C#‑Konsolenanwendung OCR‑t? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie Text aus einem Foto extrahieren und diesen Text dann in ein lesbares ePub‑Buch verpacken müssen.  
@@ -180,8 +176,3 @@ Wenn Sie neugierig auf den nächsten logischen Schritt sind, probieren Sie, die 
 Haben Sie Fragen zu einem bestimmten Bildformat oder möchten Sie ein Mehrseiten‑ePub‑Beispiel sehen? Hinterlassen Sie einen Kommentar, und ich helfe Ihnen gerne weiter. Viel Spaß beim Coden und beim Verwandeln von Bildern in Bücher!  
 
 ![how to OCR image example](/images/ocr-image-to-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

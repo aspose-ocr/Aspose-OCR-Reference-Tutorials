@@ -44,10 +44,6 @@ title: C# में इमेज को डेस्क्यू कैसे �
 url: /hi/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू कैसे करें – पूर्ण OCR प्री‑प्रोसेसिंग गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू कैसे करें** इस बारे में सोचा है, OCR इंजन को फीड करने से पहले? शायद आपने इमेज से टेक्स्ट पहचानने की कोशिश की, लेकिन फोटो कोण पर ली गई होने के कारण गड़बड़ आउटपुट मिला। यह एक आम समस्या है, विशेषकर जब आप स्कैन किए हुए रसीदें, फॉर्म, या कोई भी दस्तावेज़ जो पूरी तरह सपाट नहीं है, से निपट रहे हों।
@@ -229,8 +225,3 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 - [Aspose.OCR फ़िल्टर के साथ .NET के लिए इमेज OCR को प्री‑प्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू सेट करने का तरीका](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

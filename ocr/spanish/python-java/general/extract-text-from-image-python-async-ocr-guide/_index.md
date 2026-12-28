@@ -19,10 +19,6 @@ title: Extraer texto de una imagen con Python – Guía de OCR asíncrono
 url: /es/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen con Python – Guía de OCR asíncrono
 
 ¿Alguna vez necesitaste **extraer texto de una imagen con Python** pero te quedaste atascado en la parte del OCR? No eres el único. Muchos desarrolladores se topan con un muro cuando tienen un documento escaneado y quieren convertirlo en texto buscable sin volverse locos.
@@ -187,8 +183,3 @@ Siéntete libre de adaptar el código a tus propios flujos—ya sea que estés c
 - Integrar con un framework web como FastAPI para ofrecer un servicio OCR RESTful.
 
 ¡Feliz codificación y disfruta convirtiendo esas imágenes escaneadas en texto buscable y editable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'Python OCR 튜토리얼: 이미지에서 표 텍스트 추출'
 url: /ko/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 튜토리얼: 이미지에서 표 텍스트 추출
 
 스캔된 양식에서 표를 추출하는 방법을 실제로 보여주는 **python ocr tutorial**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 대부분의 튜토리얼은 일반 텍스트 추출에서 멈추고, 당신이 원하는 깔끔한 데이터 그리드를 어떻게 분리할지 추측하게 남겨둡니다.  
@@ -230,8 +226,3 @@ Aspose OCR은 각 단어에 경계 상자가 포함된 `region_result.words` 를
 ---
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남겨 주세요—추출을 미세 조정하는 데 기꺼이 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

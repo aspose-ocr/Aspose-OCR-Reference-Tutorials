@@ -62,10 +62,6 @@ title: Aocr로 손글씨 인식 – 완전 파이썬 가이드
 url: /ko/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aocr로 손글씨 텍스트 인식 – 완전 Python 가이드
 
 사진 속 **손글씨 텍스트를 인식**하는 방법을 고민해 본 적 있나요? 머리를 쥐어뜯을 필요 없이 말이죠. 회의 기록을 디지털화하거나, 양식을 처리하거나, 그냥 AI를 가지고 놀고 싶을 때, 낙서를 깨끗하고 검색 가능한 텍스트로 바꾸는 일은 마법처럼 느껴질 수 있습니다.  
@@ -270,8 +266,3 @@ A: `recognize()`는 순수 텍스트만 반환하지만, `recognize_with_boxes()
 - [이미지에서 텍스트 추출 – Aspose OCR 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR에서 사각형 영역을 준비해 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Java에서 Aspose.OCR Detect Areas Mode로 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

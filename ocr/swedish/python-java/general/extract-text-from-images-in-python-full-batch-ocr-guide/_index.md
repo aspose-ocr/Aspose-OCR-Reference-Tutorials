@@ -31,10 +31,6 @@ title: Extrahera text från bilder i Python – Fullständig batch‑OCR‑guide
 url: /sv/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bilder i Python – Fullständig batch‑OCR‑guide
 
 Har du någonsin behövt **extrahera text från bilder** men inte vetat var du ska börja? Du är inte ensam—utvecklare ställs ständigt inför utmaningen att omvandla skannade PDF‑filer, fotograferade kvitton eller skärmdumpar till sökbar text. I den här handledningen går vi igenom ett komplett, färdigt exempel som visar hur man **konverterar skannade bilder till text**, känner igen text i bilder och till och med **listar bildfiler python**‑stil. När du är klar har du ett återanvändbart skript som bearbetar en hel mapp på en gång.
@@ -283,8 +279,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger på tek
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

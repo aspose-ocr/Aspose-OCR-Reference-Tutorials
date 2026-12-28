@@ -24,10 +24,6 @@ title: Hoe een afbeelding OCR’en met Aspose OCR – GPU-versnelde C#‑gids
 url: /nl/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding OCR‑en met Aspose OCR – GPU‑versnelde C#‑gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding OCR‑t** wanneer het bestand een enorme scan van 300 DPI is en je resultaten in seconden nodig hebt? Je bent niet de enige—ontwikkelaars worstelen voortdurend met trage alleen‑CPU OCR‑engines, vooral bij hoge‑resolutie afbeeldingen. Het goede nieuws? Aspose OCR laat je je GPU benutten, waardoor de verwerkingstijd drastisch wordt verkort terwijl de nauwkeurigheid hoog blijft.
@@ -187,8 +183,3 @@ Probeer de code op verschillende bestanden—een wazige bon, een glanzende flyer
 Vervolgens kun je **batchverwerking** verkennen (door een map met scans itereren) of de OCR‑resultaten integreren in een **zoekindex** voor snelle document‑opvraging. Beide onderwerpen bouwen logisch voort op de hier behandelde concepten en zijn perfecte vervolgsprojecten.
 
 Happy coding, en moge je OCR‑pipelines snel en foutloos zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

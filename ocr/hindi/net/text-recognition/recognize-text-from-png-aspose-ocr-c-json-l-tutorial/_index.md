@@ -24,10 +24,6 @@ title: png से टेक्स्ट पहचानें – Aspose OCR C# 
 url: /hi/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG से टेक्स्ट पहचानें – पूर्ण Aspose OCR C# गाइड
 
 क्या आपको कभी **png से टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी आपको साफ़, लाइन‑बाय‑लाइन परिणाम देगी? आप अकेले नहीं हैं। कई छोटे‑व्यवसाय ऐप्स में रसीद PNG इमेज के रूप में रहती है, और राशि, तारीख, या व्यापारी का नाम निकालना रोज़ का दर्द बिंदु है।  
@@ -245,8 +241,3 @@ class JsonLExample
 कुछ सैंपल रसीदों के साथ इसे आज़माएँ, confidence थ्रेशोल्ड को ट्यून करें, और आप देखेंगे कि कैसे एक गंदा इमेज स्टैक जल्दी ही स्ट्रक्चर्ड डेटा में बदल जाता है जो analytics के लिए तैयार है। जब आप सहज हो जाएँ, तो बैच प्रोसेसिंग जोड़ें या खर्च वर्गीकरण के लिए छोटा ML मॉडल इंटीग्रेट करें।
 
 कोई सवाल है या कोई चतुर ट्रिक मिली? नीचे कमेंट करें—हैप्पी कोडिंग!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

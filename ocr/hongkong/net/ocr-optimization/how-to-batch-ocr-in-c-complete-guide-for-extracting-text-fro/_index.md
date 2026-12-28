@@ -20,10 +20,6 @@ title: 如何在 C# 中批次執行 OCR – 從圖像提取文字的完整指南
 url: /zh-hant/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批次 OCR – 從圖片提取文字的完整指南
 
 有沒有想過 **如何批次 OCR** 數十頁掃描文件，而不必為每個檔案寫一個單獨的呼叫？你並不孤單。在許多專案中——發票自動化、檔案數位化，或只是從螢幕截圖中提取資料——開發人員需要一種可靠的方式來 **大量提取圖片中的文字**。
@@ -240,8 +236,3 @@ class Program
 我們剛剛已經破解了使用 Aspose.OCR 在 C# 中 **批次 OCR** 的方法。教學示範了如何 **從圖片提取文字**，特別是 **從 PNG 檔案辨識文字**，以及如何為 **批次 OCR 處理** 調校速度與可靠性。透過完整程式碼、每個設定的說明與實用小技巧，你現在可以把這套流程直接套用到自己的專案——不論是數位化收據、保存舊手冊，或建置可搜尋的圖片資料庫。
 
 快試試看，調整平行度、切換語言，讓你的文字提取管線活起來。若遇到問題或有進一步優化的想法，歡迎在下方留言。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

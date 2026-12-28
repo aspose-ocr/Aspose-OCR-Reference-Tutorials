@@ -22,10 +22,6 @@ title: การเตรียมภาพ OCR ใน C# – เพิ่มค
 url: /th/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image OCR ใน C# – เพิ่มความแม่นยำด้วย Aspose OCR
 
 เคยสงสัยไหมว่า **preprocess image OCR** อย่างไรให้เครื่องอ่านเนื้อหาในหน้าได้จริง? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคเมื่อสแกนที่มีเสียงรบกวนและเอียงไม่ยอมทำงาน ข่าวดีคือขั้นตอนการเตรียมภาพอัจฉริยะไม่กี่ขั้นตอนสามารถเปลี่ยนภาพที่เป็นโซนภัยพิบัติให้เป็นข้อความที่สะอาดและอ่านได้
@@ -260,8 +256,3 @@ A: ใช่—เพียงตั้งค่า `ocrEngine.Settings.Language
 
 **Q: ฉันจะจัดการกับ PDF หลายหน้าอย่างไร?**  
 A: แปลงแต่ละหน้เป็นภาพ (Aspose.PDF สามารถทำได้) แล้วป้อนทีละหน้าไปยังอินสแตนซ์ `OcrEngine` เดียวกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

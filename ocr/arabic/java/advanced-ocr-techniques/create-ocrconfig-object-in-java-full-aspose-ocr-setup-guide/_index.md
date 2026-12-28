@@ -29,10 +29,6 @@ title: إنشاء كائن OCRConfig في جافا – دليل إعداد كا�
 url: /ar/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن OCRConfig في Java – دليل إعداد كامل لـ Aspose OCR
 
 هل احتجت يومًا إلى **إنشاء كائن OCRConfig** في Java لكن لم تكن متأكدًا من الخصائص التي يجب تعديلها أولاً؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون تمكين وضع التقييم في Aspose OCR مع الحفاظ على ميزانية المعالجة تحت السيطرة.
@@ -205,8 +201,3 @@ Hello
 - [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [التعرف على مستندات PDF باستخدام Aspose.OCR لـ Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

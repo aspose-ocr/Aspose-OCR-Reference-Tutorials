@@ -25,10 +25,6 @@ title: Πώς να κάνετε ασύγχρονη OCR σε C# – Πλήρης 
 url: /el/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε async OCR σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε async OCR σε C#** χωρίς να μπλοκάρετε το νήμα UI; Δεν είστε οι μόνοι. Όταν χρειάζεται να εξάγετε κείμενο από σαρωμένα έγγραφα διατηρώντας μια ανταποκρινόμενη εφαρμογή, το ασύγχρονο OCR είναι το μυστικό συστατικό. Σε αυτό το tutorial θα περάσουμε από τα ακριβή βήματα για την εκτέλεση async OCR με το Aspose OCR, θα εξηγήσουμε γιατί κάθε μέρος είναι σημαντικό και θα σας δώσουμε ένα έτοιμο δείγμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε .NET project.
@@ -184,8 +180,3 @@ Total elapsed time: 842 ms
 Έχετε ερωτήσεις σχετικά με το **Aspose OCR async** ή χρειάζεστε βοήθεια για να προσαρμόσετε τον κώδικα στο συγκεκριμένο σας case; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

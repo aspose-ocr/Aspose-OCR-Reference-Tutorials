@@ -26,10 +26,6 @@ title: Запуск OCR на изображении с использовани�
 url: /ru/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на изображении с GPU в C# – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **run OCR on image** файлы, но версия для CPU оказалась ужасно медленной? Вы не одиноки. Во многих реальных приложениях — например, сканерах счетов или больших архивах документов — узким местом является сам OCR‑движок.  
@@ -276,8 +272,3 @@ class GpuExample
 ## Заключение
 
 You now have a **complete, end‑to‑end solution** to **run OCR on image
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Java OCRで画像からテキストを認識する – 並列処理ガイ
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識する Java OCR – 並列処理ガイド
 
 画像からテキストを認識する必要があっても、パフォーマンスのボトルネックで行き詰まったことはありませんか？ あなただけではありません。シングルスレッドの OCR エンジンがマルチページ TIFF を処理する際に壁にぶつかり、短時間で終わるはずの作業がマラソンのようになってしまう開発者は多いです。
@@ -181,8 +177,3 @@ OcrResult part1 = engine.recognize();
 - REST エンドポイント背後のマイクロサービスとしてソリューションをデプロイし、オンデマンド OCR を提供する。
 
 実際に試してスレッド数を調整し、パイプラインがどれだけ高速になるか確認してください。問題があれば下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

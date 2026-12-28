@@ -19,10 +19,6 @@ title: C#で検索可能なPDFを作成 – 画像を縦に結合
 url: /ja/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で検索可能な PDF を作成 – 画像を縦に結合する
 
 数枚のスキャンした PNG から **検索可能な PDF** を作成したいけど、どこから手を付ければいいか分からないことはありませんか？ 多くの文書自動化プロジェクトで最大の課題は、画像ファイルの山をきれいに整理された検索可能な PDF に変換し、インデックス付けや共有ができるようにすることです。
@@ -217,8 +213,3 @@ C# でスキャン画像のコレクションから **create searchable PDF** �
 ぜひ実装してみて、フィルタを変えてみたり、パフォーマンスを測定したりして、文書自動化パイプラインをよりスムーズにしましょう。疑問や問題があればコメントで教えてください。Happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

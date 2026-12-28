@@ -30,10 +30,6 @@ title: OCR Karakter Seti – Python’da OCR Motorunu Al ve Kullan
 url: /tr/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Karakter Seti – Python'da OCR Motorunu Al ve Kullan
 
 Kütüphanenizin desteklediği **ocr character set**'i öğrenmek ister misiniz? Bu öğreticide, farklı betikler için desteklenen karakterleri sorgulamak ve bunun gerçek dünya projelerinde neden önemli olduğunu göstermek için **use OCR engine**'i nasıl kullanacağınızı göstereceğiz.
@@ -228,7 +224,6 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -236,8 +231,3 @@ Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili ko
 - [Aspose OCR Öğreticisi – Optik Karakter Tanıma](/ocr/english/)
 - [OCR Son İşleme – Karakter Seçeneklerini Al](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

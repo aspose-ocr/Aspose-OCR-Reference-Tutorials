@@ -32,10 +32,6 @@ title: Jak włączyć GPU w silniku OCR w C# – Kompletny przewodnik programist
 url: /pl/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć GPU w silniku OCR C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak włączyć GPU**, gdy uruchamiasz zadanie OCR w C#? Nie jesteś sam — programiści ciągle napotykają na problem wolnego przetwarzania wyłącznie na CPU, szczególnie przy skanach wysokiej rozdzielczości.  
@@ -218,17 +214,10 @@ Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz — 
 
 ---
 
-
 ## Co warto się nauczyć dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

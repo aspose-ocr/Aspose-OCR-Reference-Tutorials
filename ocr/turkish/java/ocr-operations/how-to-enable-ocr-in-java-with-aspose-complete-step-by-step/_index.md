@@ -24,10 +24,6 @@ title: Aspose ile Java’da OCR’yi Etkinleştirme – Tam Adım Adım Rehber
 url: /tr/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR'ı Etkinleştirme – Tam Adım‑Adım Kılavuz
 
 Java uygulamanızda **OCR'ı nasıl etkinleştireceğinizi** API belgelerinde günlerce araştırmadan merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, özellikle büyük PNG dosyalarında **görüntüden metin tanıma** ihtiyacıyla karşılaştığında performansı kabul edilebilir seviyede tutmakta zorlanıyor.  
@@ -212,8 +208,3 @@ Bir sonraki adıma hazır mısınız? Tüm bir PNG klasörünü işlemeyi deneyi
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Yorum bırakın, birlikte çözümleyelim. Kodlamanın tadını çıkarın!  
 
 ![OCR'ı etkinleştirme görseli](https://example.com/placeholder-image.png "Java'da Aspose ile OCR'ı nasıl etkinleştireceğiniz")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 이미지에서 텍스트 변환 C# – Aspose OCR을 활용한 완전 �
 url: /ko/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 C# – Aspose OCR 완전 가이드
 
 저수준 픽셀 분석에 얽매이지 않고 **image to text C#** 변환을 할 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스캔된 PNG나 PDF에서 텍스트를 추출해야 하는데, 일반적인 “신경망을 직접 구현” 방식은 과도합니다. 이 튜토리얼에서는 Aspose.OCR을 사용해 텍스트 PNG 파일을 추출하고, OCR 언어를 설정하며, 스캔된 페이지를 읽는 깔끔하고 프로덕션 준비된 방법을 보여드립니다.
@@ -266,8 +262,3 @@ class Program
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 사용해 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

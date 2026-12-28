@@ -33,10 +33,6 @@ title: กำหนดค่าเส้นทางโมเดล OCR ด้�
 url: /th/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดเส้นทางโมเดล OCR ด้วย Aspose AI – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **กำหนดเส้นทางโมเดล OCR** แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการตำแหน่งของโมเดลเป็นแหล่งที่มาของบั๊กที่ซ่อนอยู่ โดยเฉพาะเมื่อคุณต้องการการดาวน์โหลดอัตโนมัติและการประมวลผลหลังการทำงานแบบกำหนดเอง บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนโดยละเอียดว่าอย่างไรตั้งค่าไดเรกทอรีโมเดล, เปิดใช้งานการดาวน์โหลดตามความต้องการ, และเชื่อมต่อ post‑processor แบบตรวจสอบการสะกดโดยใช้ **Aspose AI OCR** helper.
@@ -202,8 +198,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

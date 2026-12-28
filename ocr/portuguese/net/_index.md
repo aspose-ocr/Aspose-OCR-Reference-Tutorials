@@ -54,10 +54,6 @@ url: /pt/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como extrair texto de imagens com Aspose.OCR para .NET
 
 ## Introdução
@@ -165,17 +161,8 @@ Desbloqueie o poder do Aspose.OCR para .NET com nossos tutoriais de Configuraç�
 **Testado com:** Aspose.OCR for .NET 24.11  
 **Autor:** Aspose  
 
-
-
 ## Tutoriais relacionados
 
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/net/ocr-optimization/)
 - [Extrair Imagens de Texto – Configurações OCR](/ocr/net/ocr-settings/)
 - [Pré‑processar Imagem OCR com Filtros Aspose.OCR para .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

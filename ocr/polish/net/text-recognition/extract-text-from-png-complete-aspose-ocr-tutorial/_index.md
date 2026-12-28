@@ -24,10 +24,6 @@ title: Wyodrębnij tekst z PNG – Kompletny samouczek Aspose OCR
 url: /pl/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PNG – Kompletny samouczek Aspose OCR
 
 Czy kiedykolwiek musiałeś **wyodrębnić tekst z plików PNG**, a wyniki były pełne bełkotu? Nie jesteś sam. W wielu rzeczywistych projektach – fakturach, paragonach czy zeskanowanych formularzach – jakość wyniku OCR może decydować o powodzeniu lub niepowodzeniu automatyzacji.  
@@ -218,8 +214,3 @@ Gotowy na kolejny krok? Spróbuj zamienić PNG na zeskanowany paragon, dodaj wi�
 Miłego kodowania i niech Twój OCR zawsze będzie precyzyjny! 
 
 ![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

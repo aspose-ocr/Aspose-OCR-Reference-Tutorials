@@ -19,10 +19,6 @@ title: TIFF에서 텍스트 추출 – 완전한 파이썬 가이드
 url: /ko/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF에서 텍스트 추출 – 완전한 Python 가이드
 
 Python 프로젝트에서 **TIFF에서 텍스트를 추출**해야 하나요? 이 가이드는 Aspose OCR 라이브러리를 사용하여 **TIFF를 텍스트로 변환**하는 방법을 보여주며, 초보자도 따라 할 수 있도록 설명합니다.  
@@ -257,8 +253,3 @@ Python과 Aspose OCR을 사용하여 **TIFF 파일에서 텍스트를 추출**�
 ![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "Python을 사용한 TIFF 텍스트 추출")
 
 *이미지 대체 텍스트: Python을 사용한 TIFF 텍스트 추출*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

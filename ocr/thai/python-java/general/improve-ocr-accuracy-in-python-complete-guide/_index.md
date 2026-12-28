@@ -60,10 +60,6 @@ title: ปรับปรุงความแม่นยำของ OCR ใ�
 url: /th/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ใน Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **ปรับปรุงความแม่นยำของ OCR** อย่างไรเมื่อข้อความที่คุณสแกนมีสัญลักษณ์แปลก ๆ รหัสสินค้า หรือชื่อแบรนด์? คุณไม่ได้อยู่คนเดียว ในหลายโครงการเอนจินเริ่มต้นมักให้ผลลัพธ์เป็นตัวอักษรไร้สาระ ซึ่งเป็นสาเหตุสำคัญที่ทำให้ประสิทธิภาพการทำงานลดลง
@@ -300,17 +296,10 @@ python improve_ocr_accuracy.py
 
 ![improve OCR accuracy
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

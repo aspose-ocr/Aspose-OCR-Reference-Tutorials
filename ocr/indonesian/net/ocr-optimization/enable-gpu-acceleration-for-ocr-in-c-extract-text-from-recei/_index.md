@@ -24,10 +24,6 @@ title: Aktifkan Akselerasi GPU untuk OCR di C# – Ekstrak Teks dari Struk
 url: /id/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan Akselerasi GPU untuk OCR di C# – Ekstrak Teks dari Struk
 
 Pernah bertanya-tanya bagaimana cara **enable GPU acceleration** saat menjalankan OCR pada gambar struk? Anda bukan satu-satunya. Banyak pengembang menemui hambatan ketika pipeline OCR yang bergantung pada CPU melambat, terutama dengan pemindaian resolusi tinggi.  
@@ -226,8 +222,3 @@ Kami telah menelusuri aplikasi konsol C# lengkap yang **enables GPU acceleration
 Cobalah dengan struk Anda sendiri, sesuaikan pengaturan bahasa, dan saksikan lonjakan performa. Jika Anda menemui kendala, silakan tinggalkan komentar—selamat coding! 
 
 ![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

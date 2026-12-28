@@ -55,10 +55,6 @@ title: Java OCR'de GPU'yu Nasıl Etkinleştirirsiniz – Tam Adım Adım Kılavu
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR'da GPU'yu Etkinleştirme – Tam Adım‑Adım Kılavuz
 
 Java'da optik karakter tanıma (OCR) için **GPU'yu nasıl etkinleştireceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak “Her şeyi yeniden yazmadan OCR'ı daha hızlı yapabilir miyim?” sorusunu soruyor. Kısa cevap evet, uzun cevap ise burada. Bu öğreticide **java ocr example** üzerinden **JPEG** dosyalarından **metin çıkaran**, **görüntüyü metne dönüştüren** ve **GPU accelerated OCR** kullanarak çok hızlı sonuçlar elde eden bir örnek üzerinden ilerleyeceğiz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştür](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR ile Dil Kullanarak Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

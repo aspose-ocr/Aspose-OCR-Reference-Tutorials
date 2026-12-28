@@ -24,10 +24,6 @@ title: 'Hogyan olvassuk a cirill írást: Kép szöveggé konvertálása az Aspo
 url: /hu/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk el a cirill írásjegyeket: Kép szöveggé konvertálása Aspose OCR-rel
 
 Valaha is elgondolkodtál azon, hogy **hogyan olvassuk el a cirill írásjegyeket** közvetlenül egy képernyőképről vagy beolvasott dokumentumból? Nem vagy egyedül – a fejlesztők folyamatosan orosz szöveget akarnak kinyerni képekből adatbevitel, lokalizáció vagy chatbot tréning céljából. A jó hír? Néhány C# sorral és az Aspose OCR-rel **képet szöveggé konvertálhatsz** pillanatok alatt.
@@ -179,8 +175,3 @@ Most bármely kliens **OCR futtatása képen** payload‑okkal azonnal megkapja 
 Nyugodtan módosítsd a nyelvkódot `"uk"`‑ra ukrán vagy `"bg"`‑ra bolgár esetén – az Aspose OCR kezeli az egész cirill családot.  
 
 Van kérdésed a szélsőséges esetekkel vagy a teljesítményhangolással kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

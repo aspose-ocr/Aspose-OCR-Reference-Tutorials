@@ -66,10 +66,6 @@ url: /zh-hant/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將圖像轉換為文字：使用 Aspose.OCR 於 BufferedImage 的 OCR
 
 ## 簡介
@@ -211,18 +207,11 @@ A：在建立 `AsposeOCR` 實例前，先載入授權檔案，例如 `License li
 **測試環境：** Aspose.OCR for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [提取文字圖像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/java/ocr-basics/)
 - [使用 Aspose.OCR 偵測區域模式的 Java 圖像文字提取](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar – Panduan Lengkap OCR C# dengan Pengurangan No
 url: /id/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar – Panduan Lengkap OCR C#
 
 Pernahkah Anda perlu **mengekstrak teks dari gambar** tetapi hasilnya penuh dengan kesalahan? Mungkin gambar agak goyang, latar belakang berisik, atau teks sedikit miring. Menurut pengalaman saya, ketidaksempurnaan kecil itu adalah penyebab utama hasil OCR yang buruk. Kabar baik? Dengan beberapa langkah pra‑pemrosesan—seperti menerapkan pengurangan noise dan deskew—Anda dapat secara dramatis **meningkatkan akurasi OCR** tanpa mengubah satu baris kode pengenalan.
@@ -250,8 +246,3 @@ Siap untuk langkah berikutnya? Coba ganti dengan bahasa lain, bereksperimen deng
 Ada pertanyaan, atau menemukan kasus tepi yang aneh? Tinggalkan komentar di bawah; saya senang membantu Anda menyempurnakan alur kerja. Selamat coding, dan semoga OCR Anda selalu jernih!
 
 ![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

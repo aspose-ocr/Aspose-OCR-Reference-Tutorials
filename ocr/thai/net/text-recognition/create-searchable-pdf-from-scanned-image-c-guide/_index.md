@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จากภาพ�
 url: /th/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้จากภาพสแกน – คำแนะนำ C#
 
 เคยต้อง **สร้าง PDF ที่ค้นหาได้** จากสัญญากระดาษ, ใบเสร็จ, หรือเอกสารเก่า ๆ ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่มักเจออุปสรรคนี้เมื่อลูกค้าส่งกองไฟล์สแกน TIFF มาและต้องการ PDF ที่ค้นหาได้เป็นผลลัพธ์สุดท้าย  
@@ -183,8 +179,3 @@ namespace SearchablePdfDemo
 ### TL;DR
 
 คุณได้เรียนรู้วิธี **สร้าง PDF ที่ค้นหาได้** จากภาพสแกนด้วย Aspose OCR ใน C#. ขั้นตอนคือ: เริ่มต้นเอนจิน, โหลดภาพ, รัน OCR, และบันทึกด้วย `PdfSearchable`. ปรับตั้งค่าภาษา, DPI, และการบีบอัดเพื่อจัดการกรณีพิเศษ, แล้วคุณก็พร้อม **แปลงภาพสแกน**, **ดึงข้อความจากภาพ**, และแม้กระทั่ง **แปลง TIFF เป็น PDF** ในระดับใหญ่แล้ว. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

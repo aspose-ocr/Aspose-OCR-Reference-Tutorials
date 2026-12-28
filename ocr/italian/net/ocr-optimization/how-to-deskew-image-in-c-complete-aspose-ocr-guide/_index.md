@@ -55,10 +55,6 @@ title: Come raddrizzare un'immagine in C# – Guida completa a Aspose.OCR
 url: /it/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come deskeware un'immagine in C# – Guida completa ad Aspose.OCR
 
 Ti sei mai chiesto **come deskeware un'immagine** prima di inviarla a un motore OCR? Non sei il solo. I documenti scansionati arrivano spesso inclinati, e quella piccola rotazione può compromettere i risultati del riconoscimento. La buona notizia? Con Aspose.OCR puoi raddrizzare (deskew) e pulire le immagini con poche righe di C#.
@@ -282,8 +278,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [Come usare AspOCR: filtri di preprocessing immagine per OCR in .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Come fare OCR su immagine – Eseguire OCR su immagine in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Come impostare il valore di soglia in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

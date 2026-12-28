@@ -53,10 +53,6 @@ title: OCR ile Otomatik Dil Tespiti – Tam Python Rehberi
 url: /tr/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatik Dil Algılama ile OCR – Tam Python Rehberi
 
 Hiç bir OCR motorunun taranmış bir belgenin dilini size ne aradığını söylemeden *tahmin* etmesini düşündünüz mü? İşte **otomatik dil algılama** tam da bunu yapar ve çok dilli PDF'lerle, sokak işareti fotoğraflarıyla veya farklı yazı sistemlerini karıştıran herhangi bir görüntüyle çalışırken tamamen oyunu değiştirir.  
@@ -243,8 +239,3 @@ Farklı görüntü formatları (`.jpg`, `.tif`) ile deney yapın ve algılama do
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle C# Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile Çoklu Diller İçin Görüntü Metni Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: जावा में छवि से पाठ पहचानें �
 url: /hi/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में इमेज से टेक्स्ट पहचानें – पूर्ण OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी Java लाइब्रेरी यह काम करेगी? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब वे स्कैन किए गए इनवॉइस या रसीदों से डेटा निकालने की कोशिश करते हैं।  
@@ -232,8 +228,3 @@ for (OcrWord word : ocrResult.getWords()) {
 What’s next? Try expanding the solution:
 
 - Parse the recognized text into structured fields (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

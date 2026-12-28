@@ -20,10 +20,6 @@ title: 在 Python 中辨識手寫文字 – OCR 引擎教學
 url: /zh-hant/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中辨識手寫文字 – OCR 引擎教學
 
 曾經需要 **辨識手寫文字**，卻卡在「從哪裡開始？」的問題上嗎？你並不孤單。無論是將會議筆記數位化，或是從掃描表單中抽取資料，取得可靠的 OCR 結果常常感覺像在追逐獨角獸。  
@@ -195,8 +191,3 @@ python handwriting_ocr.py
 - **UI 整合：** 結合 Flask 或 FastAPI，提供網頁上傳服務。
 
 對特定影像格式有疑問或需要模型調校協助？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

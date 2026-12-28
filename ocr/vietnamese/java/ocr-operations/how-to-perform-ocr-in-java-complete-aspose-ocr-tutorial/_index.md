@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trong Java – Hướng dẫn toàn diện Aspose
 url: /vi/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong Java – Hướng Dẫn Toàn Diện Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một tệp PNG mà không phải vật lộn với xử lý ảnh mức thấp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—quét hoá đơn, số hoá biên lai, hoặc chỉ đơn giản là lấy văn bản từ ảnh chụp màn hình—các nhà phát triển cần một cách đáng tin cậy để **nhận dạng văn bản từ hình ảnh**. Tin tốt? Với Aspose OCR cho Java, bạn có thể **chuyển đổi hình ảnh thành văn bản** chỉ trong vài dòng code.
@@ -227,8 +223,3 @@ Chúng ta đã đi qua **cách thực hiện OCR** trong Java bằng Aspose OCR,
 Hãy thử nghiệm với các ngôn ngữ khác nhau, cài đặt DPI và xử lý hàng loạt—những tinh chỉnh này thường tạo ra sự khác biệt giữa một prototype lỏng lẻo và một giải pháp production‑grade. Nếu bạn thích hướng dẫn này, hãy xem các tutorial của chúng tôi về **tiền xử lý ảnh cho OCR** và **tích hợp kết quả OCR với Elasticsearch** để tạo kho lưu trữ tài liệu có thể tìm kiếm.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

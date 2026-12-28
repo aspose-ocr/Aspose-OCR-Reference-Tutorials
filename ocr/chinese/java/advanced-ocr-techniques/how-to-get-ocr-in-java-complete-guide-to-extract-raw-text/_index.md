@@ -40,10 +40,6 @@ title: 如何在 Java 中实现 OCR – 提取原始文本的完整指南
 url: /zh/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中获取 OCR – 提取原始文本的完整指南
 
 是否曾经想过 **如何获取 OCR** 结果而不使用库的自动清理？也许你正在处理手写笔记，需要引擎看到的精确字符，而不是“美化”后的版本。在本教程中，我们将通过一个动手示例，准确展示 **如何获取 OCR** 输出、如何 **提取原始文本**，以及在识别手写文本时为何可能需要 **关闭拼写校正**。最后，你还将了解 **如何加载图像** 文件到 Aspose OCR 引擎而不出错。
@@ -278,8 +274,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 - [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 检测区域模式从图像提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

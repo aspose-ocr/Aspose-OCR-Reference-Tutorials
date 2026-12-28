@@ -23,10 +23,6 @@ title: كيفية تصحيح ميل الصورة – دليل كامل مع OCR
 url: /ar/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تُصحّح انحراف الصورة – دليل كامل مع OCR
 
 هل تساءلت يومًا **كيف تُصحّح انحراف الصورة** التي خرجت من ماسح ضوئي رخيص؟ لست وحدك. الصفحة المائلة تبدو غير احترافية، والأهم من ذلك أن الميل يمكن أن يربك أي محرك OCR يحاول **التعرف على النص من الصورة**.  
@@ -201,8 +197,3 @@ print(recognized_text)
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشكلة، اترك تعليقًا أدناه—سأكون سعيدًا بمساعدتك على تحسين الخط.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

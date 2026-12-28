@@ -27,10 +27,6 @@ title: Python 中加载 OCR 图像 – 完整指南
 url: /zh/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中加载图像进行 OCR – 完整指南
 
 是否曾经需要在 Python 中 **加载图像进行 OCR**，却不知从何入手？你并不是唯一的遇到这种困惑的开发者；很多人在第一次处理图片文字提取时都会卡在这一步。在本教程中，我们将通过一个完整、可直接运行的示例，展示 **如何使用 OCR 库**，从安装包到提取每个字符，甚至测量性能。
@@ -264,8 +260,3 @@ python ocr_demo.py
 - [使用 Aspose OCR 提取图像文字 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR for .NET 优化图像文字提取](/ocr/english/net/ocr-optimization/)
 - [如何对图像进行 OCR – 在 OCR 图像识别中执行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

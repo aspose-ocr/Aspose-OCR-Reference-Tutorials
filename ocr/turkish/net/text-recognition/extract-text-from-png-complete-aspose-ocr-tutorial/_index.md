@@ -22,10 +22,6 @@ title: PNG'den Metin Çıkar – Tam Aspose OCR Öğreticisi
 url: /tr/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Çıkarma – Tam Aspose OCR Öğreticisi
 
 Hiç **PNG'den metin çıkar** gerekti ve sonuçlar anlamsız karakterlerle doluydu mu? Yalnız değilsiniz. Birçok gerçek dünya projesinde – faturalar, makbuzlar veya taranmış formlar – OCR çıktısının kalitesi otomasyon hatlarını belirleyebilir.  
@@ -216,8 +212,3 @@ Bir sonraki adıma hazır mısınız? PNG'yi taranmış bir makbuzla değiştiri
 Kodlamaktan keyif alın ve OCR'niz her zaman kusursuz olsun! 
 
 ![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

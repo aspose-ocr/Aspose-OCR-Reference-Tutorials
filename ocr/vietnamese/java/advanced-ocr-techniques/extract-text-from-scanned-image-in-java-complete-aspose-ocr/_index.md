@@ -62,10 +62,6 @@ title: Trích xuất văn bản từ hình ảnh đã quét trong Java – Hư�
 url: /vi/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh đã quét – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh đã quét** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang số hoá các tài liệu lưu trữ cũ, lấy dữ liệu từ hoá đơn, hay xây dựng một thư viện PDF có thể tìm kiếm, việc lấy được văn bản đáng tin cậy từ một tệp TIFF quét luôn là một thách thức.  
@@ -266,8 +262,3 @@ Các tutorial sau đây liên quan chặt chẽ đến các kỹ thuật đã tr
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

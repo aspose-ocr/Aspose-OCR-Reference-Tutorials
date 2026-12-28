@@ -22,10 +22,6 @@ title: Python으로 이미지에서 텍스트 추출 – 완전한 Aspose OCR �
 url: /ko/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 Python – 완전한 Aspose OCR 가이드
 
 다양한 라틴 문자와 키릴 문자가 섞인 이미지를 **extract text from image python** 해야 할 때, 어떤 라이브러리를 사용해야 할지 고민한 적 있나요? 여러분만 그런 것이 아닙니다—개발자들은 다국어 스크린샷을 OCR 처리할 때 이 문제에 자주 부딪힙니다.  
@@ -216,8 +212,3 @@ Aspose OCR은 내장된 디스키유와 노이즈 감소 기능을 제공하지�
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

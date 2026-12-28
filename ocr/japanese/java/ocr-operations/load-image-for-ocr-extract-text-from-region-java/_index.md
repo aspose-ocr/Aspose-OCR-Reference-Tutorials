@@ -50,10 +50,6 @@ title: OCR用に画像をロードし、領域からテキストを抽出する 
 url: /ja/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR用画像の読み込み、領域からテキスト抽出 – Java
 
 Ever needed to **load image for OCR** but weren’t sure how to limit the scan to just the part you care about? You’re not alone. In many real‑world projects—think invoices, forms, or ID cards—you only want to **extract text from region** that actually contains the data, not the whole picture.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
 - [画像 Java で領域検出モードを使用した OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [言語選択で画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

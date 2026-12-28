@@ -42,10 +42,6 @@ title: OCR Wilayah Minat – Ekstrak Teks dari Persegi Panjang di Python
 url: /id/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – Ekstrak Teks dari Persegi Panjang di Python
 
 Pernah bertanya-tanya bagaimana cara **ocr region of interest** pada bagian tertentu dari faktur yang dipindai tanpa harus memberi seluruh halaman ke mesin? Anda bukan orang pertama yang menatap struk buram dan berpikir, “Bagaimana cara mengekstrak jumlah yang berada di pojok kanan bawah?” Kabar baiknya, Anda dapat memberi tahu perpustakaan OCR tepat di mana harus mencari, sehingga kecepatan dan akurasi meningkat secara signifikan.
@@ -226,14 +222,8 @@ Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat OCRing!
 
 ![ocr region of interest example](https://example.com/ocr_roi_example.png "contoh ocr region of interest")
 
-
 ## What Should You Learn Next?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

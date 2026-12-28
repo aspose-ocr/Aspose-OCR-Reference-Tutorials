@@ -22,10 +22,6 @@ title: Πώς να αναγνωρίζετε το χειρόγραφο στην P
 url: /el/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναγνωρίσετε Χειρόγραφια σε Python – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί **πώς να αναγνωρίσετε χειρόγραφια** σε ένα έργο Python αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς, «Μπορώ να εξάγω κείμενο από μια σαρωμένη σημείωση;» Τα καλά νέα είναι ότι οι σύγχρονες βιβλιοθήκες OCR το κάνουν παιχνιδάκι. Σε αυτόν τον οδηγό θα περάσουμε από **πώς να αναγνωρίσετε χειρόγραφια** χρησιμοποιώντας το Aspose OCR, και θα μάθετε επίσης να **εξάγετε χειρόγραφο κείμενο** αξιόπιστα.
@@ -271,8 +267,3 @@ result = ocr_engine.recognize("deskewed.jpg")
 Στο επόμενο βήμα, μπορείτε να εξερευνήσετε **handwritten text recognition python** για πολυγλωσσικές σημειώσεις, ή να συνδυάσετε OCR με επεξεργασία φυσικής γλώσσας για αυτόματη σύνοψη πρακτικών συναντήσεων. Ο ουρανός είναι το όριο—δοκιμάστε το και αφήστε τον κώδικά σας να δώσει ζωή στις γραφίδες.
 
 Καλό κώδικα, και μη διστάσετε να αφήσετε τις ερωτήσεις σας στα σχόλια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

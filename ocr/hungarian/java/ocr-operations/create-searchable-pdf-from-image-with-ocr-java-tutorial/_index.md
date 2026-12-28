@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása képből OCR-rel – Java útmutató
 url: /hu/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása képből OCR‑rel – Java oktatóanyag
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy beolvasott képből, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebben a problémában, amikor először próbálja meg egy JPEG‑et olyan PDF‑vé alakítani, amelyben tényleg kereshetsz.  
@@ -193,8 +189,3 @@ Most már **konvertálhatsz képet PDF‑be**, **felismerheted a szöveget a ké
 Van kérdésed a szélsőséges esetekkel, licenceléssel vagy teljesítményhangolással kapcsolatban? Írj kommentet alább, és jó kódolást kívánunk! 
 
 ![OCR folyamatot ábrázoló diagram – kereshető pdf létrehozása](/images/ocr-pipeline.png "Kereshető PDF diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

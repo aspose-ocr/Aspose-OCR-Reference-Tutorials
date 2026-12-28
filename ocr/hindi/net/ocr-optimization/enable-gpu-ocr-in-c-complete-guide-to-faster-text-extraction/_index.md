@@ -64,10 +64,6 @@ title: C# में GPU OCR सक्षम करें – तेज़ टे
 url: /hi/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में GPU OCR सक्षम करें – तेज़ टेक्स्ट एक्सट्रैक्शन के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि कैसे **enable GPU OCR** एक C# प्रोजेक्ट में बिना लो‑लेवल CUDA कोड के झंझट के? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे इनवॉइस स्कैनर या बड़े पैमाने पर अभिलेखों का डिजिटलीकरण—में केवल CPU‑आधारित OCR पर्याप्त नहीं रहता। सौभाग्य से, Aspose.OCR आपको GPU एक्सेलेरेशन को चालू करने का एक साफ़, मैनेज्ड तरीका देता है, और आप **recognize text from image C#** शैली में कुछ ही लाइनों के साथ।
@@ -307,7 +303,6 @@ Total: $1,250.00
 
 ---
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
@@ -315,8 +310,3 @@ Total: $1,250.00
 - [छवि से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [C# में इमेज टेक्स्ट निकालें भाषा चयन के साथ Aspose.OCR का उपयोग करके](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR .NET का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

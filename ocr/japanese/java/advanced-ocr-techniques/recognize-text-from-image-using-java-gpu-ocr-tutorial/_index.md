@@ -61,10 +61,6 @@ title: Javaで画像からテキストを認識する – GPU OCRチュートリ
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用した画像からテキストを認識 – GPU OCR チュートリアル
 
 CPU をフル稼働させずに、Java アプリケーションで画像からテキストを **recognize text from image** したいと思ったことはありませんか？ あなただけではありません。マルチメガバイトの TIFF を従来の OCR ライブラリに投げ込むと、UI がフリーズし、サーバーが詰まり、これまでの設計判断すべてに疑問を抱くことになるでしょう。  
@@ -271,8 +267,3 @@ A: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy imag
 - [画像からテキストを抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
 - [Java で画像テキスト抽出 – Aspose.OCR の検出領域モード](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [言語別 OCR 画像テキスト抽出 – Aspose.OCR の使用方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

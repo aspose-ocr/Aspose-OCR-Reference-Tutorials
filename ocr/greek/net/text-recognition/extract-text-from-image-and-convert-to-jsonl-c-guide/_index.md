@@ -20,10 +20,6 @@ title: Εξαγωγή κειμένου από εικόνα και μετατρο
 url: /el/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από εικόνα και μετατροπή σε JSONL – Πλήρες C# Tutorial
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει καθαρό, δομημένο αποτέλεσμα; Δεν είστε μόνοι. Σε πολλά έργα επεξεργασίας αποδείξεων ή ψηφιοποίησης εγγράφων το στενό λαιμό είναι η μετατροπή ενός bitmap σε αναζητήσιμο κείμενο *και* σε μορφή που μπορεί να διαβαστεί από μηχανή.
@@ -251,8 +247,3 @@ namespace OcrToJsonlDemo
 Δοκιμάστε το με τις δικές σας αποδείξεις, τιμολόγια ή σαρωμένες φόρμες—παρακολουθήστε το OCR engine να μετατρέπει pixel σε αναζητήσιμο, δομημένο κατά γραμμή δεδομένο σε δευτερόλεπτα. Αν αντιμετωπίσετε edge cases (π.χ., παραμορφωμένες σκαναρίσματα ή πολυγλωσσικό κείμενο), επιστρέψτε στην ενότητα *RecognitionOptions* και ρυθμίστε τη γλώσσα ή τα βήματα προεπεξεργασίας.
 
 Καλή προγραμματιστική, και οι pipelines δεδομένων σας να είναι πάντα καθαροί!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

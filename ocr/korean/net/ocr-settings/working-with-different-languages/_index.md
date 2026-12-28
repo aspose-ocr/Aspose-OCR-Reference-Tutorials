@@ -62,10 +62,6 @@ url: /ko/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# example – Aspose OCR을 사용하여 .NET에서 텍스트 이미지 인식
 
 ## 소개
@@ -180,14 +176,8 @@ A: Aspose.OCR은 인쇄된 텍스트에 중점을 두지만, `RecognizeImage` �
 **테스트 환경:** Aspose.OCR 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.OCR을 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [텍스트 이미지 추출 – OCR 설정](/ocr/net/ocr-settings/)
 - [Aspose.OCR .NET을 사용하여 이미지에서 텍스트 추출](/ocr/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

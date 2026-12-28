@@ -53,10 +53,6 @@ title: Tạo Luồng Bộ Nhớ Trong BytesIO Python – Hướng Dẫn Đầy �
 url: /vi/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Luồng Bộ Nhớ Trong Bộ Nhớ BytesIO Python – Hướng Dẫn Toàn Diện cho Việc Cấp Phép Aspose OCR
 
 Bạn đã bao giờ cần **tạo luồng bộ nhớ trong BytesIO Python** để có thể cung cấp giấy phép trực tiếp cho một thư viện mà không cần chạm tới hệ thống tệp? Bạn không phải là người duy nhất. Khi làm việc với Aspose OCR Python SDK, nhiều nhà phát triển gặp lỗi “license file not found” vì họ cố gắng tải giấy phép từ đĩa thay vì từ nguồn trong bộ nhớ.
@@ -231,8 +227,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Thực Hiện Trích Xuất Văn Bản Từ Hình Ảnh Từ Luồng Sử Dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

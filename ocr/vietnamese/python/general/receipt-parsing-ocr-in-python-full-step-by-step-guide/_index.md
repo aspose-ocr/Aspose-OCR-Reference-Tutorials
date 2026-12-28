@@ -30,10 +30,6 @@ title: Phân tích biên lai OCR bằng Python – Hướng dẫn chi tiết t�
 url: /vi/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích Biên nhận OCR trong Python – Hướng dẫn Chi tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để biến một biên nhận siêu thị mờ thành JSON sạch sẽ, có thể tìm kiếm được? **Receipt parsing OCR** là câu trả lời, và bạn không cần bằng tiến sĩ về thị giác máy tính để làm cho nó hoạt động. Trong hướng dẫn này, chúng tôi sẽ đi qua một **python ocr example** thực tế, tải một hình ảnh, thực hiện nhận dạng văn bản có cấu trúc, và xuất ra một chuỗi JSON được định dạng đẹp—hoàn hảo để đưa vào phần mềm kế toán hoặc các pipeline phân tích.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách OCR Hình ảnh – Thực hiện OCR trên Hình ảnh trong Nhận dạng Hình ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Cách Sử dụng AspOCR: Tiền xử lý Bộ lọc OCR cho Hình ảnh cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

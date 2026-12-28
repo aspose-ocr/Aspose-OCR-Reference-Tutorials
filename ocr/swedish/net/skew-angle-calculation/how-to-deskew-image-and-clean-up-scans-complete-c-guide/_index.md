@@ -23,10 +23,6 @@ title: Hur man räta upp en bild och rensa skanningar – Komplett C#‑guide
 url: /sv/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så räta upp bild – Fullständig C# OCR‑handledning
 
 Har du någonsin undrat **hur man räta upp bild**‑filer som ser ut som om de tagits med en vinglig skanner? Du är inte ensam. De flesta utvecklare stöter på detta problem när käll‑TIFF‑filen är lite sned, och OCR‑resultaten blir en röra. Den goda nyheten? Med ett par rader C# kan du räta upp bilden, kväva den korniga bakgrunden och hämta ren, sökbar text direkt ur filen.
@@ -219,8 +215,3 @@ Vi har gått igenom **hur man räta upp bild**‑filer, **hur man reducerar brus
 Redo för nästa steg? Prova att byta ut `AutoDeskewFilter` mot `AutoRotateFilter` om dina dokument är upp och ner, eller experimentera med `ContrastEnhancementFilter` för blekta utskrifter. Samma mönster – motor → filter → laddning → igenkänning – gäller för alla Aspose OCR‑scenarier, så du kan återanvända detta skelett för PDF‑filer, PNG‑bilder eller till och med kamerafoton.
 
 Lycka till med kodandet, och må din OCR alltid vara exakt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

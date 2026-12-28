@@ -47,10 +47,6 @@ title: Улучшение точности OCR в Java – Полное ру
 url: /ru/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшение точности OCR в Java – Полное руководство
 
 Задумывались ли вы когда‑нибудь, как **улучшить точность OCR**, когда работаете со сканами старых книг или размытыми чеками? Вы не одиноки. Во многих реальных проектах необработанный вывод OCR‑движка выглядит как непонятный набор символов, и обычно это происходит потому, что изображение не было правильно предобработано перед тем, как вы **выполнить OCR изображения**.  
@@ -241,8 +237,3 @@ A: Преобразуйте каждую страницу в изображен�
 - [Как распознать текст на изображении с языком, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Распознавание текста на изображении с Aspose OCR — Полный Java OCR‑урок](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

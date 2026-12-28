@@ -31,10 +31,6 @@ title: Aspose OCR 및 LLM으로 이미지 OCR 수행 – 완전 가이드
 url: /ko/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에 대한 OCR 수행 – Aspose OCR & LLM 완전 가이드
 
 이미지 파일에 **OCR을 수행**하고 싶지만 “어디서 시작해야 할까?” 라는 질문에 막혔던 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 문서 자동화를 처음 다룰 때 이 장벽에 부딪힙니다. 좋은 소식은 Aspose OCR과 Hugging Face의 가벼운 LLM을 사용하면 청구서 스캔을 몇 줄의 Python 코드만으로 깨끗하고 검색 가능한 텍스트로 변환할 수 있다는 것입니다.
@@ -247,8 +243,3 @@ engine.dispose()
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 활용한 이미지 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [URL에서 이미지 OCR 수행 – 이미지에서 텍스트 변환](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

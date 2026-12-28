@@ -24,10 +24,6 @@ title: OCR futtatása képen Aspose-szal C#-ban – Teljes lépésről‑lépés
 url: /hu/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen Aspose-szal C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **OCR futtatására képfájlokon**, de nem tudtad, melyik könyvtár ad azonnali eredményt? Nem vagy egyedül – a fejlesztők állandóan a kép előfeldolgozással, nyelvi csomagokkal és a néha hiányzó erőforrásokkal küzdenek.  
@@ -207,8 +203,3 @@ A: Teljesen – csak győződj meg róla, hogy a `libgdiplus` csomag telepítve 
 ---
 
 **Készen állsz, hogy új OCR‑tudásodat kamatoztasd?** Gyűjts össze néhány többnyelvű táblát, módosítsd a `Language` tulajdonságot, és nézd meg, ahogy az Aspose másodpercek alatt képeket alakít kereshető szöveggé. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

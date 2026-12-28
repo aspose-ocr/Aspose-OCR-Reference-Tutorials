@@ -25,10 +25,6 @@ title: Δημιουργία Αναζητήσιμου PDF σε C# – Εικόν�
 url: /el/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF σε C# – Εικόνα σε PDF OCR
 
 Ποτέ χρειάστηκε να **δημιουργήσετε αναζητήσιμο PDF** από ένα σαρωμένο έγγραφο αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Σε πολλές ροές εργασίας γραφείου, ένα αναζητήσιμο PDF είναι η διαφορά μεταξύ ενός αδύνατου αρχείου και ενός αναζητήσιμου αρχείου.
@@ -241,8 +237,3 @@ pdfDoc.Save(outputPdfPath);
 
 * **Convert TIFF to PDF** για μη‑αναζητήσιμα αρχεία (απλώς παραλείψτε το βήμα OCR).  
 * Πειραματιστείτε με **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

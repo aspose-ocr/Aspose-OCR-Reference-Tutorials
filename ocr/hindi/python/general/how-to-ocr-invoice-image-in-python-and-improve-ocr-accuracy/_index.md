@@ -32,10 +32,6 @@ title: Python में इनवॉइस इमेज को OCR कैसे 
 url: /hi/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में इनवॉइस इमेज को OCR कैसे करें और OCR सटीकता सुधारें
 
 यदि आपको Python प्रोजेक्ट में **ocr invoice image** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान दिखाता है। एक हल्के AI पोस्ट‑प्रोसेसर को जोड़कर आप **improve OCR accuracy** को क्लाउड सेवाओं के लिए भुगतान किए बिना सुधार सकते हैं, **free AI resources** की बदौलत।  
@@ -237,8 +233,3 @@ Total Amount: $1,250.00
 - [Aspose OCR के साथ Python में इमेज से टेक्स्ट कैसे पहचानें](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [इमेज को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: OCR इंजन के साथ इमेज से टेक्स्ट कैसे निकालें](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

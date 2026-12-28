@@ -32,10 +32,6 @@ title: Nhận dạng văn bản trong hình ảnh bằng Java sử dụng Aspose
 url: /vi/java/advanced-ocr-techniques/recognize-text-image-in-java-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản trong hình ảnh bằng Java sử dụng Aspose OCR + GPU
 
 Bạn đã bao giờ tự hỏi làm sao để nhận dạng văn bản trong hình ảnh Java mà không làm chậm máy tính? Bạn không cô đơn—các nhà phát triển luôn tìm kiếm các pipeline OCR nhanh hơn, đáng tin cậy hơn. Trong tutorial này, chúng ta sẽ đi qua một giải pháp đầy đủ, tăng tốc bằng GPU, cho phép bạn trích xuất văn bản từ ảnh JPG trong chớp mắt.
@@ -188,8 +184,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

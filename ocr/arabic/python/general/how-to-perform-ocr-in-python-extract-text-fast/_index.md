@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR في بايثون – استخراج النص �
 url: /ar/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في بايثون – استخراج النص بسرعة
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على إيصال ممسوح أو ملف PDF غير واضح؟ أنت لست وحدك. في العديد من المشاريع تظهر الحاجة إلى **استخراج النص من صورة** في وقت مبكر، والطريقة التقليدية “الكتابة يدويًا كل شيء” ليست قابلة للتوسع.  
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 ما الخطوة التالية؟ جرّب معالجة مجموعة من الملفات داخل حلقة، جرب لغات مختلفة، أو اربط الناتج بمكتبة إنشاء PDF لإنشاء ملفات PDF قابلة للبحث. السماء هي الحد، والكود الذي رأيته للتو هو منصة انطلاق قوية.
 
 هل لديك أسئلة حول صيغة ملف معينة أو تحتاج مساعدة في ضبط عتبات الثقة؟ اترك تعليقًا أدناه — سعيد بمساعدتك على تحسين خط أنابيب OCR الخاص بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

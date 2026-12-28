@@ -57,10 +57,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Python OCR – Как выполнить OCR изображения
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не знали, какая библиотека справится с необычными символами, такими как “Ł”, “Ž” или “ß”? Вы не одиноки. Во многих реальных проектах — подумайте о сканированных чеках, многоязычных вывесках или исторических документах — возможность **распознавать специальные символы** может стать разницей между полезным набором данных и тупиковой ситуацией.
@@ -294,8 +290,3 @@ Next, consider exploring these related topics:
 - [Извлечение текста из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображения на C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

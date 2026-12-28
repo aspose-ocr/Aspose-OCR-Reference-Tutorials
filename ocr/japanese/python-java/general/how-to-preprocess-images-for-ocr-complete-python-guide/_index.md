@@ -49,10 +49,6 @@ title: OCRのための画像前処理方法 – 完全Pythonガイド
 url: /ja/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 用画像前処理の完全ガイド（Python）
 
 画像を OCR 用に **前処理する方法** を知りたくありませんか？テキストがくっきりと抽出できるようにしたいですよね。特にノイズが多いドイツ語のスキャンページは、どの OCR エンジンにとっても悪夢です。朗報です！数ステップの賢い前処理で、ぼやけた斑点だらけのスキャンを、機械が読み取りやすいクリーンな画像に変えることができます。
@@ -224,8 +220,3 @@ Happy coding, and may your OCR be ever accurate!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

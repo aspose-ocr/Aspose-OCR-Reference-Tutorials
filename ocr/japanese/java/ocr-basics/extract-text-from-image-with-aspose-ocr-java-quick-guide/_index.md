@@ -66,10 +66,6 @@ title: JavaでAspose OCRを使用して画像を文字列に変換する方法
 url: /ja/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR for Javaで画像を文字列に変換する方法
 
 画像を文字列に**convert image to string**する必要がある場合、Aspose OCR for Java は最も正確で、すぐに使えるソリューションの一つです。スキャンしたレシート、ラベルの PNG スクリーンショット、または検索可能なテキストに変換したいマルチページ PDF がある場合でも、このチュートリアルでは、ライブラリをプロジェクトに追加することから、画像の読み込み、文字の認識、そして最終的に得られた文字列をアプリケーションで使用するまでのすべての手順を案内します。
@@ -276,10 +272,3 @@ A: いいえ。Aspose OCR は純粋な Java ライブラリで、すべてのネ
 - [Aspose Ocr Java 画像を HTML に変換する完全ステップバイステップガイド](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Java でバッチ画像 OCR - PNG ファイルからテキストを高速抽出](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Aspose Ocr Java チュートリアルで画像の言語を検出](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

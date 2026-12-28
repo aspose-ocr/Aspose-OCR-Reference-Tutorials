@@ -24,10 +24,6 @@ title: Cómo corregir la inclinación de una imagen en C# – Guía completa de 
 url: /es/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo corregir la inclinación de una imagen en C# – Guía completa de OCR
 
 ¿Alguna vez necesitaste **how to deskew image** antes de ejecutar OCR, pero no estabas seguro de qué filtros aplicar? No estás solo—muchos desarrolladores se encuentran con el mismo problema cuando la foto original está un poco torcida o ruidosa. ¿La buena noticia? Con unas pocas líneas de C# y Aspose.OCR puedes enderezar, limpiar y finalmente extraer texto de la imagen con una precisión impresionante.
@@ -237,8 +233,3 @@ Acabamos de cubrir **how to deskew image**, **how to denoise image**, y el flujo
 --- 
 
 ![ejemplo de corrección de inclinación de imagen](/images/deskew-example.png "ejemplo de corrección de inclinación de imagen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

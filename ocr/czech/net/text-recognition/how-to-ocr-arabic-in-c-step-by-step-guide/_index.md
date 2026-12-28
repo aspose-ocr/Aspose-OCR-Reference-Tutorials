@@ -24,10 +24,6 @@ title: Jak provést OCR arabštiny v C# – krok za krokem průvodce
 url: /cs/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR arabštiny v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli **jak provést OCR arabštiny** v aplikaci .NET? V tomto tutoriálu projdeme přesně kroky, jak **extrahovat arabský text** z obrázku pomocí Aspose OCR. Ať už budujete vícejazyčný skener nebo jen potřebujete načíst arabské nápisy do databáze, proces je poměrně jednoduchý, jakmile máte správné komponenty.
@@ -218,8 +214,3 @@ Všechny tyto témata staví na stejných základních konceptech **načíst obr
 ---
 
 *Šťastné programování! Pokud narazíte na problém, zanechte komentář níže nebo si prohlédněte dokumentaci Aspose.OCR pro podrobnější možnosti konfigurace.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

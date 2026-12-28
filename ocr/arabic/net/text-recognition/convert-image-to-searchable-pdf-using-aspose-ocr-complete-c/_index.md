@@ -48,10 +48,6 @@ title: تحويل الصورة إلى PDF قابل للبحث باستخدام A
 url: /ar/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة إلى PDF قابل للبحث باستخدام Aspose OCR – دليل كامل بلغة C#
 
 هل احتجت يوماً إلى **تحويل صورة إلى PDF قابل للبحث** لكن لم تكن متأكدًا من المكتبة التي يمكنها التعامل مع كل من OCR ومعايير PDF/A‑2b؟ لست وحدك. في العديد من سير عمل المؤسسات—مثل أرشفة العقود أو رقمنة الفواتير—تُعد القدرة على تحويل صورة ممسوحة ضوئياً إلى PDF نصي قابل للبحث مع الحفاظ على الامتثال عاملاً محوريًا.
@@ -283,8 +279,3 @@ PdfAStandard = PdfAStandard.PdfA1b
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

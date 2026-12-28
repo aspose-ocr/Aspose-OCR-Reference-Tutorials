@@ -31,10 +31,6 @@ title: OCR szöveg tisztítása egy egyedi OCR utófeldolgozóval – Teljes Pyt
 url: /hu/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiszta OCR szöveg egy egyedi OCR utófeldolgozóval – Teljes Python útmutató
 
 Volt már szükséged **clean OCR text** tisztítására, de a nyers kimenet sorvégeken, felesleges szóközökön és alacsony biztonságú karaktereken akadt? Nem vagy egyedül. Sok valós környezetben az OCR motor egy szövegtömböt és egy biztonsági pontszámot ad, és neked kell kitalálni, hogyan alakítsd azt hasznossá.  
@@ -262,8 +258,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan OCR‑ozzunk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan ismerjük fel az oldal téglalapokat OCR szövegfelismeréshez az Aspose.OCR-ben](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

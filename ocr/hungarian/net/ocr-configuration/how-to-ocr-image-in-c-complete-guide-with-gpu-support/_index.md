@@ -25,10 +25,6 @@ title: Hogyan OCR-eljünk képet C#-ban – Teljes útmutató GPU támogatással
 url: /hu/net/ocr-configuration/how-to-ocr-image-in-c-complete-guide-with-gpu-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk képet C#-ban – Teljes útmutató GPU támogatással
 
 Gondoltad már valaha, hogyan **OCR-eljünk képfájlokat** közvetlenül a .NET alkalmazásodból? Nem vagy egyedül – a fejlesztőknek folyamatosan szöveget kell kinyerniük PDF‑ekből, TIFF‑ekből és fényképekből, különösen nagy beolvasott dokumentumok esetén. A jó hír? Az Aspose.OCR-rel **kivonhatod a képen lévő szöveget** néhány sor kóddal, és még **GPU** gyorsítást is engedélyezhetsz a gyorsabb feldolgozáshoz.
@@ -198,8 +194,3 @@ Mindezek a kiterjesztések ugyanarra az alapelvre épülnek, amit bemutattunk: i
 Próbáld ki néhány saját beolvasott anyagoddal – kísérletezz különböző képtípusokkal, kapcsolgass a GPU jelzőn, és figyeld meg, hogyan változik a teljesítmény. Amikor készen állsz, fedezd fel a haladó funkciókat, mint a nyelvi szótárak vagy a bounding‑box kinyerés, hogy még intelligensebbé tedd a megoldást.
 
 Boldog kódolást, és legyenek az OCR folyamatok gyorsak, pontosak és gondtalanok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

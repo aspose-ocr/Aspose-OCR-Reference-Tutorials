@@ -54,10 +54,6 @@ url: /cs/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z obrázků pomocí Aspose.OCR pro .NET
 
 ## Úvod
@@ -167,17 +163,8 @@ Odemkněte sílu Aspose.OCR pro .NET pomocí našich tutoriálů Nastavení OCR.
 **Testováno s:** Aspose.OCR for .NET 24.11  
 **Autor:** Aspose  
 
-
-
 ## Související tutoriály
 
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/net/ocr-optimization/)
 - [Extrahovat textové obrázky – OCR nastavení](/ocr/net/ocr-settings/)
 - [Předzpracování obrázku OCR s filtry Aspose.OCR pro .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

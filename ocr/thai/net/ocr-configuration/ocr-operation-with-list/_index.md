@@ -71,12 +71,6 @@ url: /th/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพเป็นชุดด้วย Aspose.OCR สำหรับ .NET
 
 ## บทนำ
@@ -215,10 +209,3 @@ A: อย่าลังเลที่จะขอความช่วยเ�
 - [วิธีดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [ดึงข้อความจากรูปภาพ – การตั้งค่า OCR ด้วย Aspose.OCR](/ocr/net/ocr-settings/)
 - [วิธีใช้ AspOCR: การเตรียมตัวกรอง OCR สำหรับรูปภาพใน .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

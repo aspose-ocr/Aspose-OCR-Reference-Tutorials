@@ -62,10 +62,6 @@ title: Dapatkan Koordinat Bounding Box dari OCR di Python – Panduan Lengkap
 url: /id/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Koordinat Bounding Box dari OCR di Python – Panduan Lengkap
 
 Pernah perlu **mendapatkan koordinat bounding box** untuk setiap kata dalam faktur yang dipindai, tapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek otomasi, Anda harus menemukan teks pada gambar untuk menyorot, menyensor, atau memasukkannya ke dalam analitik lanjutan. Kabar baik? Dengan beberapa baris Python dan Aspose.OCR Anda dapat mengambil **teks dan posisi tepatnya** dalam satu proses.
@@ -316,17 +312,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

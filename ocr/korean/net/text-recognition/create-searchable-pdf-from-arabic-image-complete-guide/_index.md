@@ -24,10 +24,6 @@ title: 아랍어 이미지에서 검색 가능한 PDF 만들기 – 완전 가�
 url: /ko/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 아라비아어 이미지에서 검색 가능한 PDF 만들기 – 완전 가이드
 
 스캔한 아라비아어 인보이스에서 **검색 가능한 PDF**를 만들어야 했지만 원본 모양을 유지하면서 텍스트를 선택 가능하게 만드는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 문서 자동화 프로젝트에서 문제는 이미지를 PDF로 변환하는 것뿐만 아니라 시각적 레이아웃을 보존하고 검색 엔진이 색인할 수 있는 숨겨진 텍스트 레이어를 추가하는 것입니다.
@@ -253,8 +249,3 @@ class Program
 - **Azure Blob Storage와 통합** – 생성된 PDF를 클라우드에 직접 저장하여 후속 워크플로에 활용합니다.
 
 이러한 주제들은 자연스럽게 부수 키워드인 **convert image to pdf**, **extract**를 포함합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

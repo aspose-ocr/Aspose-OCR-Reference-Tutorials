@@ -19,10 +19,6 @@ title: TIFF से टेक्स्ट निकालें – पूर्�
 url: /hi/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF से टेक्स्ट निकालें – पूर्ण Python गाइड
 
 क्या आपको अपने Python प्रोजेक्ट में **TIFF से टेक्स्ट निकालना** है? यह गाइड आपको Aspose OCR लाइब्रेरी का उपयोग करके **TIFF को टेक्स्ट में बदलना** दिखाता है, और यह ऐसा तरीके से करता है जिसे एक शुरुआती भी आसानी से समझ सके।  
@@ -237,8 +233,3 @@ python extract_tiff_text.py /path/to/your/input.tif
 ![TIFF फ़ाइल से निकाले गए टेक्स्ट तक OCR फ्लो दिखाता डायग्राम](https://example.com/placeholder-image.png "Python का उपयोग करके TIFF से टेक्स्ट निकालें")
 
 *Image alt text: TIFF फ़ाइल से निकाले गए टेक्स्ट तक OCR फ्लो दिखाता डायग्राम*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

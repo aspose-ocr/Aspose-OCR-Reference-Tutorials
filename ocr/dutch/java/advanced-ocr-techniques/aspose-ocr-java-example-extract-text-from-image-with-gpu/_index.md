@@ -30,10 +30,6 @@ title: Aspose OCR Java-voorbeeld – Tekst extraheren uit afbeelding met GPU
 url: /nl/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java-voorbeeld – Tekst extraheren uit afbeelding met GPU
 
 Heb je je ooit afgevraagd hoe je **tekst uit afbeelding Java** applicaties kunt extraheren zonder je CPU tot stilstand te laten komen? Je bent niet de enige. In veel real‑world scenario's—denk aan kassabon‑scanning, ID‑verificatie, of bulk documentarchivering—ligt de bottleneck bij de OCR‑engine zelf.  
@@ -225,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een licentie instellen en Aspose.OCR‑licentie verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

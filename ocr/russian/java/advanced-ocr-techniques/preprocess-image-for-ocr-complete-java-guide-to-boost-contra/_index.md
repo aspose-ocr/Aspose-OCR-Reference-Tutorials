@@ -63,10 +63,6 @@ title: Как улучшить OCR – предобработка изображ
 url: /ru/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображения для OCR – полное руководство на Java
 
 Когда‑нибудь вам нужно было **предобработать изображение для OCR**, но вы не были уверены, какие настройки действительно имеют значение? Вы не одиноки. Большинство разработчиков бросают изображение в OCR‑движок и надеются на волшебство, получая лишь искажённый вывод. В этом руководстве мы пройдём практический пример от начала до конца, который **повышает контраст изображения**, настраивает **уровень контраста** и, наконец, **распознаёт текст с изображения** с помощью Aspose OCR для Java.
@@ -268,11 +264,3 @@ Hello World!
 - [Извлечение текста из изображения с руководством Aspose OCR Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Распознавание текста на изображении с использованием Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Создание OCR‑движка Java для распознавания текста с больших изображений](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

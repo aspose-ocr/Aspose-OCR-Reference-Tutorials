@@ -75,10 +75,6 @@ url: /ko/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 이미지 인식에서 영역 감지 모드로 OCR 정확도 향상
 
 ## 소개
@@ -217,8 +213,6 @@ A: 예, [무료 체험 라이선스](https://releases.aspose.com/)를 통해 기
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -255,8 +249,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하기](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Aspose.OCR for .NET을 사용해 이미지에서 표 추출하기](/ocr/net/text-recognition/recognize-table/)
 - [이미지에서 맞춤법 검사를 통해 OCR 정확도 향상](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

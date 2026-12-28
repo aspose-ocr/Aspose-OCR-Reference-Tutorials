@@ -46,10 +46,6 @@ title: Nhận dạng văn bản viết tay trong Python – Hướng dẫn OCR t
 url: /vi/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản viết tay trong Python – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **nhận dạng văn bản viết tay** từ một bức ảnh các ghi chú trong cuộc họp nhưng không biết nên dùng thư viện nào không? Bạn không phải là người duy nhất. Trong thế giới số hoá ghi chú, việc biến một bản phác thảo nhanh thành văn bản có thể tìm kiếm được có thể cảm giác như phép thuật—cho đến khi bạn thực sự chạy mã.
@@ -242,8 +238,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come raddrizzare l'immagine per OCR – Guida passo‑passo C#
 url: /it/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine – Tutorial completo OCR in C#
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** affinché il tuo motore OCR legga realmente il testo? Non sei l'unico. In molti progetti reali—ricevute scannerizzate, contratti fotografati o ricevute sfocate scattate con la fotocamera del telefono—l'immagine non è perfettamente verticale. Una pagina inclinata confonde il riconoscitore di caratteri e il risultato è un mucchio di nonsense.
@@ -251,8 +247,3 @@ Ognuno di questi può essere inserito nella stessa catena `FilterBuilder`, offre
 ## Conclusione
 
 Abbiamo coperto tutto ciò che devi sapere su **come correggere l'inclinazione di un'immagine** per l'OCR, perché regolare il contrasto è un modo economico ma potente per **migliorare l'accuratezza OCR**, e come **riconoscere il testo da un'immagine** usando una pipeline pulita e riutilizzabile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

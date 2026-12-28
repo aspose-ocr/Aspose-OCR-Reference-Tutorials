@@ -75,10 +75,6 @@ title: Hogyan detektáljunk nyelveket képeken Java-val – Teljes Aspose OCR ú
 url: /hu/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet nyelveket felismerni képeken Java-val – Teljes Aspose OCR útmutató
 
 Valaha is elgondolkodtál **hogyan lehet nyelveket felismerni** egy képen anélkül, hogy manuálisan megadnád őket? Nem vagy egyedül. Sok valós alkalmazásban—gondolj csak a nyugtavételi szkennerekre, a többnyelvű táblákat olvasó rendszerekre vagy a közösségi média képelemzésére—az, hogy automatikusan felismerjük a nyelvet (nyelveket) és kinyerjük a szöveget, igazi áttörés.
@@ -311,8 +307,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR‑elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Képszöveg kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/english/java/ocr-basics/)
 - [Hogyan használjuk az OCR‑t – Haladó technikák Aspose.OCR for Java‑val](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

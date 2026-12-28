@@ -32,10 +32,6 @@ title: Thực hiện OCR trên hình ảnh với Aspose.OCR – Hướng dẫn C
 url: /vi/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh với Aspose.OCR – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ tự hỏi làm thế nào để **perform OCR on image** các tệp hình ảnh mà không phải mất hàng giờ tìm kiếm thư viện phù hợp? Theo kinh nghiệm của tôi, Aspose.OCR khiến toàn bộ quá trình trở nên dễ dàng như đi dạo trong công viên, đặc biệt khi bạn cần **extract text from png** các tệp viết bằng chữ Cyrillic.  
@@ -191,8 +187,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

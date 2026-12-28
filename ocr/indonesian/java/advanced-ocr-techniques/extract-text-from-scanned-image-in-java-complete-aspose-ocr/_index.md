@@ -61,10 +61,6 @@ title: Ekstrak Teks dari Gambar Pindai di Java – Panduan Lengkap Aspose OCR
 url: /id/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar yang Dipindai – Panduan Lengkap Aspose OCR
 
 Pernah membutuhkan untuk **mengekstrak teks dari gambar yang dipindai** tetapi merasa terhambat pada “bagaimana?”? Anda tidak sendirian. Baik Anda sedang mendigitalkan arsip lama, mengambil data dari faktur, atau membangun perpustakaan PDF yang dapat dicari, mendapatkan teks yang dapat diandalkan dari pemindaian TIFF dapat menjadi titik masalah.  
@@ -259,8 +255,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

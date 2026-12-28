@@ -23,10 +23,6 @@ title: Create searchable PDF from scanned files – Step‑by‑step C# guide
 url: /net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create searchable PDF – Complete C# Tutorial
 
 Ever needed to **create searchable PDF** from a pile of scanned pages? Maybe you’re digitizing old contracts, or you just want your PDFs to be searchable in Windows Explorer. Either way, you’re probably wondering how to **convert scanned pdf** into something you can actually search.  
@@ -252,8 +248,3 @@ All of these build on the core concept of **how to run OCR** efficiently while *
 You now have a complete, production‑ready recipe for turning any scanned document into a **create searchable pdf** masterpiece. By configuring the OCR engine, loading the source, running recognition, and saving the result, you’ve covered the entire pipeline—from raw image to searchable, text‑extractable PDF.  
 
 Give it a try with your own files, tweak the DPI or language settings, and you’ll
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

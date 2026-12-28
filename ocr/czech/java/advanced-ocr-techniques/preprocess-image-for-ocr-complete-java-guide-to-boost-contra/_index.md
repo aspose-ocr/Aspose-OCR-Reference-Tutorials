@@ -63,10 +63,6 @@ title: Jak zlepšit OCR – předzpracování obrázku pro OCR v Java s Aspose
 url: /cs/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR – kompletní průvodce v Javě
 
 Už jste někdy potřebovali **preprocess image for OCR**, ale nebyli jste si jisti, které nastavení skutečně dělá rozdíl? Nejste v tom sami. Většina vývojářů hodí obrázek do OCR enginu a doufá, že se stane kouzlo, jen aby dostali nečitelný výstup. V tomto tutoriálu projdeme praktickým, end‑to‑end příkladem, který **zvyšuje kontrast obrázku**, upravuje **úroveň kontrastu** a nakonec **rozpoznává text z obrázku** pomocí Aspose OCR pro Java.
@@ -268,11 +264,3 @@ Vyzkoušejte kód, upravte **úroveň kontrastu** a sledujte, jak přesnost stou
 - [Extrahovat text z obrázku pomocí Aspose OCR Java průvodce](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Rozpoznat textový obrázek pomocí Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Vytvořit OCR engine Java rozpoznat text z velkých obrázků](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

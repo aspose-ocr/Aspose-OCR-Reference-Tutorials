@@ -23,10 +23,6 @@ title: 'Πώς να διαβάσετε κυριλλικά: Μετατροπή ε
 url: /el/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε Κυριλλικά: Μετατροπή εικόνας σε κείμενο με Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαβάσετε Κυριλλικά** απευθείας από ένα στιγμιότυπο οθόνης ή σαρωμένο έγγραφο; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς να εξάγουν ρωσικό κείμενο από εικόνες για εισαγωγή δεδομένων, τοπικοποίηση ή εκπαίδευση chatbot. Τα καλά νέα; Με λίγες γραμμές C# και Aspose OCR μπορείτε **να μετατρέψετε εικόνα σε κείμενο** σε μια στιγμή.
@@ -178,8 +174,3 @@ public async Task<IActionResult> Upload(IFormFile image)
 Μη διστάσετε να αλλάξετε τον κωδικό γλώσσας σε `"uk"` για ουκρανικά ή `"bg"` για βουλγαρικά—το Aspose OCR υποστηρίζει ολόκληρη την οικογένεια των Κυριλλικών.
 
 Έχετε ερωτήσεις σχετικά με ακραίες περιπτώσεις ή βελτιστοποίηση απόδοσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

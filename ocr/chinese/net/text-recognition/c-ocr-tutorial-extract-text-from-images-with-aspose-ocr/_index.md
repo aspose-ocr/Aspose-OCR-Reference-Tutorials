@@ -21,10 +21,6 @@ title: C# OCR 教程 – 使用 Aspose OCR 从图像中提取文本
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 教程 – 使用 Aspose OCR 从图像中提取文本
 
 是否曾经需要一个 **c# ocr 教程** 能够在真实的 PNG 文件上工作？也许你在构建收据扫描器、多语言表单处理器，或仅仅好奇如何把文字图片转换为可搜索的字符串。无论何种情况，你来对地方了。
@@ -218,8 +214,3 @@ Text saved to: C:\Images\mixed-script.txt
 祝编码愉快，别忘了尝试不同的图像质量——你的 OCR 引擎会感谢你的！ 
 
 ![c# ocr tutorial – example of OCR output on a mixed‑script PNG](placeholder-image.png "c# ocr tutorial – OCR result screenshot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

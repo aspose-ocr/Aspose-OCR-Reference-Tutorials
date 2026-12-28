@@ -31,10 +31,6 @@ title: Извлечение текста из изображения в Python 
 url: /ru/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в Python – Быстрое распознавание текста
 
 Когда‑нибудь вам нужно было **extract text from image**, но вы не знали, какую библиотеку выбрать? Если вы когда‑либо задавались вопросом *how to recognize text from image* без использования внешних инструментов, вы попали в нужное место. В этом руководстве мы запустим небольшой OCR‑движок, направим его на картинку и вытащим текст — ничего лишнего, ничего недостающего.
@@ -202,8 +198,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

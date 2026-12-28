@@ -48,10 +48,6 @@ title: Como fazer OCR de PDF em Python – Criar PDF pesquisável a partir de im
 url: /pt/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em PDF – Transforme Imagens Escaneadas em PDFs Pesquisáveis
 
 Já se perguntou **como fazer OCR em PDF** quando tudo o que você tem é uma imagem escaneada de uma nota fiscal ou recibo? Você não está sozinho. Em muitos escritórios a documentação recebida chega como PNGs ou JPEGs simples, e o próximo passo — tornar esse conteúdo pesquisável — parece uma caixa‑preta.  
@@ -286,8 +282,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como fazer OCR em PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Reconhecer Texto em PDF – Operações de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [Converter Imagens para PDF C# – Salvar Resultado OCR de Múltiplas Páginas](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

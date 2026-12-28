@@ -54,10 +54,6 @@ title: Java에서 이미지에 OCR 수행 – JPG에서 텍스트 추출
 url: /ko/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지 OCR 수행 – JPG에서 텍스트 추출
 
 Java를 사용하여 **이미지에 대한 OCR을 수행**하려면? 올바른 곳에 오셨습니다. 다음 몇 분 안에 **OCR용 이미지 로드**, 최신 엔진 구성, 그리고 마지막으로 **이미지에서 텍스트 추출**을 몇 줄의 코드만으로 수행하는 방법을 확인하게 됩니다. 복잡한 라이브러리도 없고, 무거운 설정도 없습니다—그냥 깔끔하고 실행 가능한 코드만 있습니다.
@@ -240,8 +236,6 @@ if (m.find()) {
 
 `OcrDemo.java`에 복사‑붙여넣기 할 수 있는 전체 프로그램입니다. OCR SDK가 클래스패스에 포함되어 있다면 그대로 컴파일하고 실행할 수 있습니다.
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -249,8 +243,3 @@ if (m.find()) {
 - [Aspose OCR을 사용한 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR 감지 영역 모드로 Java에서 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

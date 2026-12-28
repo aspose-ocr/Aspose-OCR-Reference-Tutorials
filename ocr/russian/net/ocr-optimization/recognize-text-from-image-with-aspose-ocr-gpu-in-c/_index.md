@@ -21,10 +21,6 @@ title: Распознавание текста с изображения с по
 url: /ru/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения с помощью Aspose OCR GPU – Полное руководство
 
 Когда‑то вам нужно было **распознать текст с изображения**, но файл оказался массивным высокоразрешённым TIFF? Вы не одиноки. Во многих реальных проектах сканирование архивов или обработка счетов оставляет огромные .tif‑файлы, с которыми обычные OCR‑библиотеки не справляются.  
@@ -205,8 +201,3 @@ foreach (var pageResult in pages)
 Есть вопросы по выбору GPU, языковым пакетам или масштабированию до сотен страниц в день? Оставляйте комментарий ниже, и удачной разработки!  
 
 ![Диаграмма, иллюстрирующая конвейер OCR, где высокоразрешённый TIFF подаётся в GPU‑движок, который выдаёт распознанный текст – распознавание текста с изображения](https://example.com/ocr-pipeline.png "распознавание текста с изображения с помощью Aspose OCR GPU engine")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

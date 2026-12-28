@@ -24,10 +24,6 @@ title: Hoe OCR te verbeteren – Tekst uit afbeeldingen extraheren met Aspose
 url: /nl/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te Verbeteren – Tekst Extracten uit Afbeeldingen met Aspose
 
 Heb je je ooit afgevraagd **hoe je OCR**‑resultaten kunt verbeteren wanneer de bronfoto korrelig, scheef of gewoon ruisig is? Je bent niet de enige. In veel real‑world projecten kan een wazige bon of een scheef ID‑kaart een standaard OCR‑engine volledig uit het lood halen.  
@@ -197,8 +193,3 @@ Laat gerust een reactie achter als je ergens vastloopt, of deel je eigen tips om
 ---  
 
 ![hoe OCR te verbeteren voorbeeld](/images/aspose-ocr-example.png "hoe OCR – voor en na filtertoepassing")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python’da El Yazısını Tanıma – Tam Kılavuz
 url: /tr/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da El Yazısını Tanıma – Tam Kılavuz
 
 Bir Python projesinde **el yazısını tanıma** ihtiyacınız oldu mu ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—geliştiriciler sürekli “Taran bir nottan metin çıkarabilir miyim?” diye soruyor. İyi haber şu ki, modern OCR kütüphaneleri bunu çocuk oyuncağı haline getiriyor. Bu rehberde **el yazısını tanıma** yöntemini Aspose OCR kullanarak adım adım göstereceğiz ve **el yazısı metnini çıkarma** konusunda güvenilir sonuçlar almayı öğreneceksiniz.
@@ -271,8 +267,3 @@ Python’da **el yazısını tanıma** sürecini baştan sona ele aldık, **el y
 İleride çok dilli notlar için **el yazısı tanıma python** keşfedebilir ya da OCR’ı doğal dil işleme ile birleştirerek toplantı tutanaklarını otomatik özetleyebilirsiniz. Hayal gücünüzün sınırı yok—deneyin ve kodunuzun karalamaları hayata geçirmesine izin verin.
 
 İyi kodlamalar, sorularınızı yorumlarda bekliyoruz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Hur man förbehandlar bilder för OCR – Komplett Python‑guide
 url: /sv/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så förbehandlar du bilder för OCR – Komplett Python‑guide
 
 Har du någonsin undrat **hur man förbehandlar bilder för OCR** så att texten blir kristallklar? Du är inte ensam. Skannade dokument—särskilt brusiga tyska sidor—kan vara en mardröm för vilken OCR‑motor som helst. Den goda nyheten? Några smarta förbehandlingssteg kan förvandla en suddig, prickig skanning till en ren, maskinläsbar bild.
@@ -227,8 +223,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Hur man OCR:ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

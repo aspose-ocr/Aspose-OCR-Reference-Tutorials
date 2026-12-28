@@ -20,10 +20,6 @@ title: 如何在 C# 中批量进行 OCR – 从 PNG 提取文本
 url: /zh/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR – 从 PNG 提取文本
 
 是否曾经想过 **如何批量 OCR** 一堆截图而不必为每个文件单独编写程序？你并不孤单。在许多项目中，我们会得到数十个需要提取文字的 PNG，逐个处理非常麻烦。  
@@ -219,8 +215,3 @@ lic.SetLicense("Aspose.OCR.lic");
 随意调整并行度、替换为自己的图像来源，或将结果接入搜索索引。掌握了 **how to batch OCR** 在 C# 中后，想象空间无限。
 
 祝编码愉快，愿你的 OCR 运行快速且无错误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

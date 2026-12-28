@@ -25,10 +25,6 @@ title: Как повернуть изображение и выполнить OC
 url: /ru/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как повернуть изображение и выполнить OCR с помощью Aspose на Python
 
 Когда‑нибудь задумывались **как повернуть изображение**, чтобы OCR‑движок действительно смог прочитать текст? Может быть, вы отсканировали форму, которая получилась боковой, или снимок с камеры повернулся на 90° по часовой стрелке. В таком случае текст выглядит нормально для человеческого глаза, но OCR‑движок видит лишь беспорядок. Хорошая новость? Исправить ориентацию, обрезать нужный регион и извлечь текст можно легко, используя несколько строк кода на Python и библиотеки Aspose.
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - **Интеграцией** с downstream‑системами (например, загрузкой извлечённых данных в базу)
 
 Не стесняйтесь адаптировать код под свои задачи, и приятного кодинга! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 'Bezplatné AI zdroje: Jak extrahovat text z obrázku pomocí OCR enginu 
 url: /cs/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezplatné AI zdroje: Extrahování textu z obrázku pomocí OCR enginu v Pythonu
 
 Už jste se někdy ptali, jak **extrahovat text z obrázku** soubory bez placení drahých SaaS platforem? Nejste v tom sami. V mnoha projektech—účtenky, občanské průkazy, ručně psané poznámky—potřebujete spolehlivý způsob, jak číst text z obrázků, a chcete, aby byl pipeline úsporný.  
@@ -292,8 +288,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

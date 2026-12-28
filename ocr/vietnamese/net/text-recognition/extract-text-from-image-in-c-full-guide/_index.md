@@ -19,10 +19,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn đ�
 url: /vi/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong C# – Hướng dẫn đầy đủ
 
 Cần **trích xuất văn bản từ hình ảnh** một cách nhanh chóng và đáng tin cậy? Với Aspose OCR, bạn có thể làm điều đó chỉ trong vài dòng C#.  
@@ -289,8 +285,3 @@ public class ConsoleLogger : ILogger
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

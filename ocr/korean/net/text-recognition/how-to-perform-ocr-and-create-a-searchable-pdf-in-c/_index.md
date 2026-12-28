@@ -23,10 +23,6 @@ title: C#에서 OCR을 수행하고 검색 가능한 PDF 만들기
 url: /ko/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR을 수행하고 검색 가능한 PDF 만들기
 
 스캔한 문서에 **OCR 수행**이 필요했지만 결과를 검색 가능한 PDF로 바꾸는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 레거시 TIFF 아카이브나 이미지 전용 PDF를 다룰 때 같은 난관에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.OCR 라이브러리만 있으면 TIFF 혹은 어떤 이미지든 몇 초 만에 완전한 검색 가능한 PDF로 변환할 수 있다는 것입니다.
@@ -195,8 +191,3 @@ Console.WriteLine("First page text snippet: " + extracted.Substring(0, 100));
 이후 언어 설정, 대용량 배치 처리, 다른 PDF 조작 작업과 결합하는 등 다양한 실험을 할 수 있습니다. 동일한 패턴은 **tiff to searchable pdf**, **searchable pdf from image**, 스캔된 PDF에도 적용됩니다.
 
 다음 도전 과제는? OCR을 웹 API에 통합해 사용자가 스캔을 업로드하면 즉시 검색 가능한 PDF를 반환하도록 하거나, `OcrEngine`의 고급 설정을 이용해 손글씨 인식을 시도해 보세요. 가능성은 무한합니다—코딩을 즐기세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

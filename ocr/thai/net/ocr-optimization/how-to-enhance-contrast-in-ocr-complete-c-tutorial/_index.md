@@ -22,10 +22,6 @@ title: วิธีเพิ่มคอนทราสต์ใน OCR – บ�
 url: /th/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มคอนทราสต์ใน OCR – คำแนะนำเต็มรูปแบบด้วย C#
 
 เคยสงสัย **วิธีเพิ่มคอนทราสต์** ใน OCR เพื่อให้สแกนที่เบลอกลายเป็นคมชัดทันทีหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง การเพิ่มคอนทราสต์เล็กน้อยอาจเป็นความแตกต่างระหว่างข้อความที่อ่านไม่ออกกับข้อความที่อ่านได้อย่างสมบูรณ์  
@@ -233,8 +229,3 @@ ocrEngine.LoadImage("temp.png");
 อย่ากลัวจะทดลอง—ปรับค่าพารามิเตอร์ของฟิลเตอร์, สลับฟิลเตอร์ Aspose อื่น ๆ, หรือผสานโค้ดนี้เข้ากับบริการ ingestion เอกสารขนาดใหญ่ แนวคิดที่คุณเรียนรู้ที่นี่สามารถนำไปใช้กับสถานการณ์ OCR บน .NET ใด ๆ ไม่ว่าจะสแกนใบเสร็จ, ประมวลผลพาสปอร์ต, หรือสร้างคลังข้อมูลที่ค้นหาได้
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็น, ลองบทเรียนต่อไป “Batch OCR with Aspose”, หรือสำรวจเอกสารอย่างเป็นทางการของ Aspose.OCR สำหรับฟีเจอร์ขั้นสูงเช่น language packs และ custom dictionaries. Happy coding, และขอให้คุณเพลิดเพลินกับความคมชัดใหม่ในผลลัพธ์ OCR ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

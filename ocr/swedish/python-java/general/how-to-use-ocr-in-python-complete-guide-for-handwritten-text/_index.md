@@ -56,10 +56,6 @@ title: Hur man använder OCR i Python – Komplett guide för handskriven text
 url: /sv/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR i Python – Komplett guide för handskriven text
 
 Har du någonsin funderat **how to use OCR** på att dra ut text från en rörig handskriven anteckning? Du är inte ensam. I många verkliga projekt—tänk kostnadsrecepter, klassrumsvita tavlor eller en snabb inköpslista—är det en liten mirakel att få den klottrade bläcket till ren, sökbar text.
@@ -244,8 +240,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Získání absolutní cesty v Javě – kompletní průvodce
 url: /cs/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání absolutní cesty v Javě – kompletní průvodce
 
 Pokud potřebujete **get absolute path java** pro složku, která ukládá OCR zdroje, tento průvodce vám ukáže přesný kód pro nastavení a načtení umístění. Na konci prvních dvou vět uvidíte, jak Resources API převádí cestu na absolutní umístění v souborovém systému.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci Aspose OCR a ověřit ji v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Jak provést OCR PDF dokumentů pomocí Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

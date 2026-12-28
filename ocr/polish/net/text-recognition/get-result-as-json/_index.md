@@ -11,10 +11,6 @@ url: /pl/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj wynik jako JSON w rozpoznawaniu obrazu OCR
 
 ## Wprowadzenie
@@ -126,10 +122,3 @@ Postępując zgodnie z tymi krokami, teraz wiesz **how to use Aspose** OCR, aby 
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

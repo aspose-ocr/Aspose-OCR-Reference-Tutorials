@@ -23,10 +23,6 @@ title: GPU Hızlandırmasıyla Görüntüde OCR Gerçekleştirme – Tam C# Kıl
 url: /tr/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU Hızlandırmalı Görüntü Üzerinde OCR Gerçekleştirme – Tam C# Kılavuzu
 
 Büyük TIFF dosyalarıyla CPU'nuz boğuluyordu ve **görüntü üzerinde OCR gerçekleştirmek** gerektiğinde hiç zorlandınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok projede, büyük belgelerin işlenmesi birkaç saniyeyi dakikaya çevirebilir ve bu yavaşlama hem kullanıcıları hem de bütçeleri etkiler.  
@@ -198,8 +194,3 @@ Aspose'un GPU hızlandırmalı motorunu kullanarak **görüntü üzerinde OCR na
 Denemekten çekinmeyin—`OcrLanguage.English`'i başka bir dil ile değiştirin, farklı görüntü formatlarını deneyin veya motoru bir ASP.NET API'ye entegre edin. **GPU OCR kullan**ırken sınır gökyüzüdür.
 
 Kodlamaktan keyif alın ve OCR işleriniz yıldırım hızıyla çalışsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

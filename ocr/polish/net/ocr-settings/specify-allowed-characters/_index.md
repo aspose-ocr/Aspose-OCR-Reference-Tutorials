@@ -63,10 +63,6 @@ url: /pl/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić OCR – Ustaw dozwolone znaki w Aspose.OCR dla .NET
 
 W tym samouczku dowiesz się, **jak poprawić wyniki OCR** poprzez **określenie dozwolonych znaków** przy użyciu Aspose.OCR dla .NET. Ograniczenie silnika OCR do znanej białej listy — np. tylko cyfr — zwiększa dokładność, skraca czas przetwarzania i eliminuje niechciane symbole. Niezależnie od tego, czy wyodrębniasz numery seryjne, identyfikatory faktur czy odczyty liczników, poniższe kroki pozwolą zastosować tę technikę w kilka minut.
@@ -204,11 +200,3 @@ Postępując zgodnie z tymi krokami, nauczyłeś się **jak poprawić OCR** dok�
 - [Ustawienia rozpoznawania obrazu OCR – Określ ignorowane znaki](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Wstępne przetwarzanie obrazu OCR przy użyciu filtrów Aspose.OCR dla .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

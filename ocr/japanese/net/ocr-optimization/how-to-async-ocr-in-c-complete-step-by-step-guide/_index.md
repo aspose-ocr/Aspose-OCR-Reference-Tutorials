@@ -21,10 +21,6 @@ title: C#で非同期OCRを実装する方法 – 完全ステップバイステ
 url: /ja/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で非同期OCRを行う方法 – 完全ステップバイステップガイド
 
 UIスレッドをブロックせずに **C#で非同期OCRを行う方法** を考えたことがありますか？ あなただけではありません。スキャンした文書からテキストを取得しつつ、アプリを応答性の高い状態に保つ必要があるとき、非同期OCRが秘訣です。このチュートリアルでは、Aspose OCR を使って非同期OCRを実行する正確な手順を解説し、各要素がなぜ重要かを説明し、任意の .NET プロジェクトに組み込める実行可能なサンプルを提供します。
@@ -180,8 +176,3 @@ Total elapsed time: 842 ms
 **Aspose OCR の非同期** に関する質問や、特定のユースケース向けにコードを調整する手助けが必要ですか？ 以下にコメントを残してください。ハッピーコーディング！
 
 ![非同期OCRが完了しテキスト長が表示されたコンソール出力のスクリーンショット](/images/async-ocr-output.png "非同期OCRコンソール結果")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

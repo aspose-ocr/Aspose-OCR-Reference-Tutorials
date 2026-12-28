@@ -24,10 +24,6 @@ title: Извлечение таблиц из изображения – Пол
 url: /ru/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение таблиц из изображения – Полное руководство Aspose OCR для Java
 
 Когда‑нибудь вам нужно было **extract tables from image** файлы, но вы сталкивались с проблемами? Возможно, у вас есть отсканированный чек или сфотографированный счёт, и табличные данные спрятаны в PNG. В этом руководстве вы увидите, как *load image for OCR*, превратить изображение в структурированные строки и **convert image table text** в то, с чем можно работать в Java.  
@@ -245,8 +241,3 @@ public class TableExtractor {
 ![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

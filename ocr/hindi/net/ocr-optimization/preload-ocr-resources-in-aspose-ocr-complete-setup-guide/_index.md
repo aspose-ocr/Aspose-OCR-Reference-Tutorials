@@ -46,10 +46,6 @@ title: Aspose.OCR में OCR संसाधनों को प्रील�
 url: /hi/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR में OCR संसाधनों को प्रीलोड करें – पूर्ण सेटअप गाइड
 
 क्या आपने कभी सोचा है कि **OCR संसाधनों को प्रीलोड** कैसे किया जाए ताकि आपका एप्लिकेशन तुरंत, यहाँ तक कि ऑफ़लाइन भी, टेक्स्ट पहचान सके? आप अकेले नहीं हैं। कई डेवलपर्स को पहली OCR कॉल के दौरान भाषा पैक्स को तुरंत डाउनलोड करने में समस्या आती है, जिससे अनावश्यक विलंबता होती है। इस ट्यूटोरियल में हम Aspose.OCR के साथ **OCR इंजन सेटअप** करने के सटीक चरणों को दिखाएंगे और यह भी बताएंगे कि आवश्यकता पड़ने पर अतिरिक्त भाषाओं के लिए **OCR डेटा डाउनलोड** कैसे किया जाए।
@@ -265,8 +261,3 @@ A: हाँ, इंजन `IDisposable` को लागू करता है
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR करना](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java का उपयोग करके URL से इमेज से टेक्स्ट निकालना](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन करना](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

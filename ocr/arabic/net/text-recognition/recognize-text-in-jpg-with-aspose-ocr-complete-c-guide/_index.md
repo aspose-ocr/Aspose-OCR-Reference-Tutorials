@@ -22,10 +22,6 @@ title: التعرف على النص في ملفات JPG باستخدام Aspose 
 url: /ar/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص في JPG – دليل C# كامل
 
 هل احتجت يومًا إلى **التعرف على النص في ملفات JPG** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحاولون استخراج الكلمات من صورة فوتوغرافية أو مستند ممسوح ضوئيًا للمرة الأولى.  
@@ -231,8 +227,3 @@ namespace ImageToEpubDemo
 ---
 
 ![لقطة شاشة لإخراج التعرف على النص في JPG](placeholder-image.png "مثال على التعرف على النص في JPG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

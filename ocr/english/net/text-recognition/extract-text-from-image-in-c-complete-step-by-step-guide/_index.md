@@ -25,10 +25,6 @@ title: Extract Text from Image in C# – Complete Step‑by‑Step Guide
 url: /net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image – Complete C# Tutorial
 
 Ever needed to **extract text from image** but felt stuck at the “how‑do‑I‑actually‑do‑it?” problem? You’re not the only one. Whether it’s a grocery receipt, a scanned contract, or a screenshot of a Russian sign, turning that visual data into editable text can feel like magic.  
@@ -210,8 +206,3 @@ Each of these builds on the core concepts we covered, so you’re well‑positio
 We’ve walked through the entire workflow for extracting text from an image with C#: creating the OCR engine, downloading the Russian language pack, selecting the language, recognizing text from a receipt image, and finally printing the result. This compact example shows how to **convert image to text**, **read receipt image**, **recognize russian text**, and **recognize text from file** without external services or complex setup.
 
 Give it a try—swap in your own images, play with different languages, and see how quickly OCR can become a powerful part of your .NET toolbox. If you hit a snag, revisit the troubleshooting section or drop a comment below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Phát hiện ngôn ngữ trong hình ảnh bằng C# – Hướng dẫn t
 url: /vi/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # phát hiện ngôn ngữ ảnh trong C# – Hướng dẫn toàn diện về OCR & Trích xuất Văn bản
 
 Bạn đã bao giờ cần phát hiện ngôn ngữ của ảnh trước khi trích xuất văn bản chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét biên lai hay trình đọc biển đa ngôn ngữ—bạn phải biết *ngôn ngữ* nào có trong hình ảnh trước, rồi mới có thể an toàn trích xuất các ký tự.
@@ -242,8 +238,3 @@ Bạn đã có một ví dụ toàn diện, từ đầu đến cuối, để **p
 Tiếp theo, hãy thử thay `Language.Ukrainian` bằng các ngôn ngữ khác được hỗ trợ hoặc đưa đầu ra OCR vào một API dịch thuật. Muốn xử lý PDF hoặc tài liệu quét? Cùng một mẫu áp dụng—chỉ cần cung cấp bitmap được trích xuất từ trang PDF.
 
 Hãy thoải mái thử nghiệm, chia sẻ kết quả, hoặc đặt câu hỏi trong phần bình luận. Chúc lập trình vui vẻ, và chúc các dự án OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

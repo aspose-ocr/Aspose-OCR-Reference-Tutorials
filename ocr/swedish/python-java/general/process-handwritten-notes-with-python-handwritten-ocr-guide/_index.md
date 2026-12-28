@@ -23,10 +23,6 @@ title: Bearbeta handskrivna anteckningar med Python – Guide för handskriven O
 url: /sv/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bearbeta handskrivna anteckningar med Python – Handwritten OCR Guide
 
 Om du behöver **bearbeta handskrivna anteckningar** i Python visar den här guiden exakt hur du gör. Oavsett om anteckningarna finns på ett skannat kvitto, ett foto av en klassrumsvit, eller ett snabbt selfie‑foto av en att‑göra‑lista, kommer du att lära dig **hur du extraherar text** från dessa bilder utan att svettas.
@@ -203,8 +199,3 @@ Du har nu en solid, end‑to‑end‑lösning för **process handwritten notes**
 Från och med nu kan du experimentera med olika bild‑förbehandlingstekniker, höja förtroendegränsen eller skala lösningen för att batch‑processa hundratals anteckningar. Himlen är gränsen, och koden du just lärt dig är din startplatta.
 
 *Happy coding, and may your handwritten notes finally become searchable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 從圖像提取文字 Java – 載入圖像以作 OCR
 url: /zh-hant/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從影像中提取文字（Java） – 完整指南
 
 是否曾經需要 **extract text from image java**，卻不確定該選擇哪個函式庫？你並不孤單。許多開發者在嘗試 **load image for OCR** 時卡住，然後得到難以處理的原始文字格式。  
@@ -220,8 +216,3 @@ public class JsonExportExample {
 ![從影像中提取文字（Java）](placeholder-image.png "從影像中提取文字（Java）")
 
 *圖示：OCR 流程的視覺化表示——從影像檔案到 JSON 輸出。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

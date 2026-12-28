@@ -23,10 +23,6 @@ title: Ukur Waktu Inferensi – Muat Model GGUF & Optimalkan GPU
 url: /id/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukur Waktu Inferensi – Muat Model GGUF & Optimalkan GPU
 
 Pernah perlu **mengukur waktu inferensi** untuk model bahasa besar tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika pertama kali menarik file GGUF dari Hugging Face dan mencoba menjalankannya pada setup CPU/GPU campuran.
@@ -219,8 +215,3 @@ Selanjutnya, Anda mungkin ingin:
 - Menggabungkan model dengan pipeline OCR nyata alih‑alih teks dummy yang kami gunakan di sini.
 
 Selamat coding, semoga angka latensi Anda selalu rendah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

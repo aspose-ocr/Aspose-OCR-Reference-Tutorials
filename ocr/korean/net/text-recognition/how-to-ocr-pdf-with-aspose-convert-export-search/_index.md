@@ -22,10 +22,6 @@ title: 'Aspose로 PDF OCR하기: 변환, 내보내기 및 검색'
 url: /ko/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 PDF OCR 하는 방법: 변환, 내보내기 및 검색
 
 제3자 서비스에 큰 비용을 들이지 않고 **PDF를 OCR하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—예를 들어 청구서 자동화, 오래된 문서 보관, 혹은 단순히 스캔된 계약서를 검색 가능하게 만들기—에서 PDF 안에 숨겨진 이미지에서 텍스트를 추출할 신뢰할 수 있는 방법이 필요합니다.  
@@ -266,8 +262,3 @@ A: `ocrEngine.ErrorMessage`를 확인하세요. 흔한 원인은 PDF 내부에 �
 - OCR 결과를 AI 요약 API와 결합해 긴 계약서의 빠른 요약 생성.
 
 한 번 실행해 보고, 옵션을 상황에 맞게 조정해 자동화의 무게를 맡겨 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

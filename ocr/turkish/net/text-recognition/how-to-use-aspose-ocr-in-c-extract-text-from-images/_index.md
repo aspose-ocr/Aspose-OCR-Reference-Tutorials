@@ -29,10 +29,6 @@ title: C#'de Aspose OCR Nasıl Kullanılır – Görsellerden Metin Çıkarma
 url: /tr/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'ı C#'ta Nasıl Kullanılır – Görüntülerden Metin Çıkarma
 
 Bir belgenin fotoğrafından kelimeleri **Aspose'ı nasıl kullanılır** sorusunu hiç merak ettiniz mi? Bu konuda kafasını kurcalayan ilk kişi siz değilsiniz. Bu öğreticide, görüntülerden metin çıkarma, toplu olarak görüntülerde OCR çalıştırma ve sadece birkaç satır C# koduyla taramalardan metin tanıma işlemlerini adım adım gösteren pratik bir uçtan uca örnek üzerinden ilerleyeceğiz.
@@ -220,17 +216,10 @@ Bu rehberde, **Aspose'ı nasıl kullanılır** sorusuna yanıt veren, üretim‑
 
 Deneyin, yapılandırma bayraklarını ayarlayın ve kısa sürede yığınlarca kağıdı aranabilir hâle getirin.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri sunar.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Rozpoznat text z obrázku v ASP.NET Core – nahrát pro OCR
 url: /cs/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z obrázku v ASP.NET Core – kompletní tutoriál
 
 Už jste někdy potřebovali **rozpoznat text z obrázku** uvnitř webového API a nevedeli jste, kde začít? Nejste v tom sami. V mnoha projektech – například skenery faktur, sledovače účtenek nebo i jednoduchá funkce „přečti‑mě“ – získání spolehlivých výsledků OCR je nezbytná dovednost.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést extrakci textu z obrázku ze streamu pomocí Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

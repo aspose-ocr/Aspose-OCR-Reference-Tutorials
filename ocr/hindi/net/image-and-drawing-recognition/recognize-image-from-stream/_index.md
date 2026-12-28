@@ -68,10 +68,6 @@ url: /hi/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रीम से इमेज को टेक्स्ट में बदलने के लिए Aspose OCR के साथ कैसे करें
 
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे एक रॉ इमेज स्ट्रीम को खोज योग्य, संपादन योग्य टेक्स्ट में बदला जाए **Aspose.OCR for .NET** का उपयोग करके। चाहे आप एक दस्तावेज़‑प्रोसेसिंग पाइपलाइन बना रहे हों, डेटा एंट्री को स्वचालित कर रहे हों, या सिर्फ OCR के साथ प्रयोग कर रहे हों, नीचे दिए गए चरण आपको PNG स्ट्रीम से कुछ ही C# लाइनों में साफ़ स्ट्रिंग तक ले जाएंगे।
@@ -188,15 +184,8 @@ Console.WriteLine("RecognizeImageFromStream executed successfully");
 **परीक्षण किया गया:** Aspose.OCR 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [इमेज को OCR कैसे करें – OCR इमेज रेकग्निशन में इमेज पर OCR करें](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/net/ocr-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

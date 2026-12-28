@@ -55,10 +55,6 @@ title: AsposeAI‑Modellkonfiguration erstellen – Schritt‑für‑Schritt‑A
 url: /de/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI‑Modellkonfiguration erstellen – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, wie man **eine AsposeAI‑Modellkonfiguration** erstellt, ohne endlose Dokumentationen zu wälzen? Sie sind nicht allein. In vielen OCR‑Projekten fehlen die Modelldateien oder sie müssen manuell kopiert werden – ein echter Schmerzpunkt.  
@@ -294,14 +290,8 @@ Probieren Sie es aus, passen Sie die Pfade an, und Sie werden sehen, wie mühelo
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

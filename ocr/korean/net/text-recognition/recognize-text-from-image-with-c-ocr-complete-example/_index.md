@@ -52,10 +52,6 @@ title: C# OCR로 이미지에서 텍스트 인식 – 완전 예제
 url: /ko/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식하기 C# OCR – 완전 예제
 
 이미지에서 텍스트를 **인식**해야 했지만 어떤 C# 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 계속해서 “표지판 사진을 편집 가능한 텍스트로 어떻게 바꾸나요?”라고 묻습니다. 좋은 소식은 몇 줄의 코드만으로 완전한 **c# OCR 예제**를 실행할 수 있다는 것입니다.
@@ -270,8 +266,3 @@ class Program
 - [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR을 사용한 스트림에서 이미지 텍스트 추출 방법](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

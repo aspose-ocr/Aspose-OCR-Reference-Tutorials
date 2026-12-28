@@ -41,10 +41,6 @@ title: خطوات ما قبل المعالجة للـ OCR في C# – تعزيز
 url: /ar/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خطوات ما قبل معالجة OCR في C# – تحسين الدقة باستخدام Aspose.OCR
 
 هل تساءلت يومًا كيف تحصل على **خطوات ما قبل معالجة OCR** بشكل صحيح من المرة الأولى؟ إذا سبق لك أن حدقت في نص مشوش بعد إدخال صورة مائلة إلى محرك OCR، فأنت تعرف الألم. الخبر السار؟ مجموعة قليلة من حيل ما قبل المعالجة يمكنها **تحسين دقة OCR** بشكل كبير، ويمكنك تنفيذها ببضع أسطر فقط من C#.
@@ -231,8 +227,3 @@ class PreprocessDemo
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [تحديد عدد الخيوط لتحسين دقة OCR في .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [حساب زاوية الميل لمعالجة صورة OCR مسبقًا](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

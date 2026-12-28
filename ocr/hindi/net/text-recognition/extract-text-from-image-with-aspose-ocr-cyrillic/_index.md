@@ -53,10 +53,6 @@ title: Aspose OCR के साथ छवि से पाठ निकाले
 url: /hi/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज से टेक्स्ट निकालें – Cyrillic
 
 क्या आप कभी सोचते रहे हैं कि जब इमेज में Cyrillic अक्षर हों तो **extract text from image** कैसे निकाला जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—चाहे वह पासपोर्ट स्कैन करना हो, पुराने अभिलेखों को डिजिटल बनाना हो, या मल्टी‑लिंगुअल चैटबॉट बनाना हो—आपको उस बिंदु पर पहुँचना पड़ेगा जहाँ आपको मैन्युअल कॉपी‑पेस्टिंग के बिना चित्र से Cyrillic टेक्स्ट निकालना होगा।  
@@ -254,8 +250,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [कई भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज को पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

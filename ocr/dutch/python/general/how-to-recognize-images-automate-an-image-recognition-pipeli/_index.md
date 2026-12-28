@@ -22,10 +22,6 @@ title: Hoe afbeeldingen te herkennen – Automatiseer een beeldherkenningspipeli
 url: /nl/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen te herkennen – Automatiseer een afbeeldingherkenningspipeline
 
 Heb je je ooit afgevraagd **hoe je afbeeldingen kunt herkennen** zonder duizenden regels code te schrijven? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst tientallen of honderden foto's moeten verwerken. Het goede nieuws? Met een paar nette stappen kun je een volledige afbeeldingherkenningspipeline opzetten die batcht, uitvoert en zelf alles opruimt.
@@ -238,8 +234,3 @@ Wil je verder gaan? Probeer de volgende stappen:
 - Koppel de CSV‑writer aan een cloud‑storage bucket om **automate image recognition** over gedistribueerde workers uit te voeren.  
 
 Voel je vrij om te experimenteren, dingen kapot te maken en ze vervolgens te repareren—that’s how you truly master image recognition pipelines. Als je ergens vastloopt of ideeën hebt voor verbeteringen, laat dan een reactie achter. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

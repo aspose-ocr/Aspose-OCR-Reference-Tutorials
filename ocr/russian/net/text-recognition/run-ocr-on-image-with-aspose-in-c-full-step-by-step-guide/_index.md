@@ -24,10 +24,6 @@ title: Запуск OCR на изображении с Aspose в C# – Пол
 url: /ru/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на изображении с Aspose в C# – Полный учебник
 
 Когда‑то вам нужно было **выполнить OCR на изображении**, но вы не знали, какая библиотека даст мгновенный результат? Вы не одиноки — разработчики постоянно сталкиваются с предобработкой изображений, языковыми пакетами и иногда отсутствующими ресурсами.  
@@ -207,8 +203,3 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 ---
 
 **Готовы применить новые навыки OCR?** Возьмите несколько многоязычных вывесок, измените свойство `Language` и наблюдайте, как Aspose превращает картинки в индексируемый текст за секунды. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

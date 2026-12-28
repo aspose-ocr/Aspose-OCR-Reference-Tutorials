@@ -26,10 +26,6 @@ title: Mascarar números de cartão de crédito na saída de OCR – Guia comple
 url: /pt/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mascarar Números de Cartão de Crédito – Guia Completo em Python
 
 Já precisou **mascarar números de cartão de crédito** em texto que vem direto de um motor OCR? Você não está sozinho. Em indústrias regulamentadas, expor um PAN completo (Primary Account Number) pode causar problemas com auditores de conformidade PCI. A boa notícia? Com algumas linhas de Python e o hook de pós‑processamento da AsposeAI, você pode ocultar automaticamente os oito dígitos centrais e ficar seguro.
@@ -249,8 +245,3 @@ Pronto para o próximo passo? Experimente combinar esse mascaramento com uma rot
 Tem dúvidas sobre casos extremos, desempenho ou como adaptar o código para outra biblioteca OCR? Deixe um comentário abaixo e vamos continuar a conversa. Feliz codificação e mantenha‑se seguro!  
 
 ![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

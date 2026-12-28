@@ -86,10 +86,6 @@ title: Zkontrolujte podporu jazyků OCR v C# – Průvodce krok za krokem
 url: /cs/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte podporu jazyka OCR v C# – Kompletní průvodce
 
 V mnoha reálných projektech OCR engine běží v pozadí a převádí naskenované obrázky na prohledávatelný text. Než nasadíte řešení, potřebujete spolehlivý způsob, jak **zkontrolovat OCR jazyk** modulů, aby funkce nikdy nezkolabovala za běhu. Tento průvodce vám krok za krokem ukáže, jak zkontrolovat podporu jazyka OCR v C# s Aspose.OCR, proč je ověření důležité a jak reagovat, když chybí požadovaný jazykový balíček.
@@ -274,11 +270,6 @@ Integrací těchto kontrol včas můžete nasadit OCR‑povolené aplikace s jis
 **Testováno s:** Aspose.OCR 24.10 pro .NET  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```csharp
 // FullDemo.cs – complete, runnable example
 using System;
@@ -342,11 +333,3 @@ Press any key to exit...
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak aplikovat licenci v Aspose OCR krok za krokem v C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Jak povolit GPU pro Aspose OCR krok za krokem](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tiền xử lý ảnh cho OCR – Tăng độ chính xác với Aspose OC
 url: /vi/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **preprocess image for OCR** nhưng không chắc những bộ lọc nào thực sự tạo ra sự khác biệt? Bạn không phải là người duy nhất—các trang quét thường bị lệch, có đốm, hoặc chỉ đơn giản là nhiễu, và điều đó làm rối bất kỳ engine OCR nào.  
@@ -172,8 +168,3 @@ Bây giờ bạn đã có một ví dụ hoàn chỉnh, sẵn sàng chạy mà *
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa đầu ra vào trình ghi CSV, đẩy nó vào chỉ mục tìm kiếm, hoặc thử nghiệm các bộ lọc Aspose khác như `ContrastFilter` hoặc `SharpenFilter`. Không gì là không thể khi bạn kết hợp tiền xử lý vững chắc với một engine OCR mạnh mẽ.
 
 Chúc lập trình vui vẻ, và mong các bản quét của bạn luôn sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

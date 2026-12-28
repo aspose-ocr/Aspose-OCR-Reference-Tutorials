@@ -34,10 +34,6 @@ title: Извлечение текста из PDF‑изображений – �
 url: /ru/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PDF‑изображений – Руководство Python по конвертации отсканированных документов в текст
 
 Когда‑нибудь вам нужно было **извлечь текст из PDF‑изображений** без траты часов на переписывание? В этом руководстве мы покажем, как **конвертировать отсканированные документы в текст** с помощью простого асинхронного OCR‑рабочего процесса на Python.  
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - [Извлечение текста из изображения с Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображений с помощью OCR‑операции по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Извлечение текста из изображений с Aspose.OCR – Разрешённые символы](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

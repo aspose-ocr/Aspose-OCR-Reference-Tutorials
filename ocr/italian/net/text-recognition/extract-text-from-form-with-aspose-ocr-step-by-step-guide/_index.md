@@ -24,10 +24,6 @@ title: Estrai il testo dal modulo con Aspose OCR – Guida passo passo
 url: /it/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da modulo con Aspose OCR – Guida passo‑passo
 
 Hai mai avuto bisogno di **estrarre testo da un modulo** ma l'intera pagina era un caos rumoroso? Non sei l'unico: gli sviluppatori lottano costantemente con PDF, fatture scannerizzate o sondaggi scritti a mano dove conta solo un singolo campo. La buona notizia? Puoi dire ad Aspose OCR di guardare solo la parte che ti interessa, ignorando il resto.  
@@ -255,8 +251,3 @@ Se prevedi di eseguire questo come servizio in background, avvolgi la logica in 
 ## Conclusione
 
 Ora disponi di un metodo solido e pronto per la produzione per **estrarre testo da immagini di moduli** usando Aspose OCR. Concentrandoti su un rettangolo specifico
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /nl/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# voorbeeld – Tekstafbeelding herkennen met Aspose OCR in .NET
 
 ## Introductie
@@ -183,15 +179,8 @@ A: While Aspose.OCR focuses on printed text, you can boost results by pre‑proc
 **Getest met:** Aspose.OCR 24.12 voor .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Afbeeldingstekst extraheren C# met taalselectie met behulp van Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Tekstafbeeldingen extraheren – OCR‑instellingen](/ocr/net/ocr-settings/)
 - [Tekst uit afbeelding halen met Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

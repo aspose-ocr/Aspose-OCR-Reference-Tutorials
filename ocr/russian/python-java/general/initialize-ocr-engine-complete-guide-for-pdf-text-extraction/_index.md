@@ -45,10 +45,6 @@ title: Инициализация OCR‑движка – Полное руко�
 url: /ru/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Инициализация OCR‑движка – Полное руководство по извлечению текста из PDF
 
 Когда‑то вам нужно было **инициализировать OCR‑движок** для партии вьетнамских счетов‑фактур, но вы не знали, с чего начать? Вы не одиноки. Во многих реальных проектах первая преграда – заставить OCR‑библиотеку работать с вашими PDF, особенно когда требуется настроить язык, предобработку или пользовательский словарь.  
@@ -288,8 +284,3 @@ for page_index, page in enumerate(pages, start=1):
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

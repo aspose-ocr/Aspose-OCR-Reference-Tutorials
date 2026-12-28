@@ -28,10 +28,6 @@ title: วิธีแก้การเอียงของภาพ – ค�
 url: /th/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพ – คู่มือการเตรียมภาพล่วงหน้าสำหรับ OCR
 
 เคยสงสัยไหมว่า **how to deskew image** อย่างไรเพื่อให้เครื่อง OCR ของคุณอ่านข้อความได้จริง? คุณไม่ได้เป็นคนเดียว การสแกนที่เอียงสามารถทำให้เอกสารที่สมบูรณ์กลายเป็นความยุ่งเหยิง และนักพัฒนาส่วนใหญ่ก็เจอปัญหานี้อย่างน้อยหนึ่งครั้ง
@@ -220,8 +216,3 @@ Please remit payment within 30 days.
 - [วิธีใช้ AspOCR: ตัวกรองการเตรียมภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [คำนวณมุมเอียงสำหรับการเตรียมภาพ OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

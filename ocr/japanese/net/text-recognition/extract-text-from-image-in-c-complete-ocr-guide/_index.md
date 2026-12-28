@@ -23,10 +23,6 @@ title: C#で画像からテキストを抽出する – 完全OCRガイド
 url: /ja/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像からテキストを抽出 – 完全OCRガイド
 
 画像から**テキストを抽出**したいことはありますが、巨大なTIFFを処理できるライブラリが分からずに困ったことはありませんか？ あなたは一人ではありません。実務のプロジェクト、たとえば請求書のデジタル化やスキャンした書籍のアーカイブなどでは、OCR 用に画像を読み込み、TIFF からテキストを認識できるかどうかが、成功を左右する重要な機能となります。
@@ -174,8 +170,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 これで、Aspose OCR を使用して C# で **画像からテキストを抽出** する完全なエンドツーエンドのサンプルが完成しました。画像を OCR 用に読み込み、TIFF からテキストを認識し、GPU と CPU のシナリオを適切にハンドリングする方法を学び、請求書、パスポート、スキャン文書などあらゆる用途に応用できる基盤が手に入りました。
 
 次のステップは？ TIFF をマルチページ PDF に置き換えてみる、カスタム言語パックで精度を上げる、あるいは出力を自然言語処理パイプラインに流し込んで自動データ抽出を実装する、などです。可能性は無限です—楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

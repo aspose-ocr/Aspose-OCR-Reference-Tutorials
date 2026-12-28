@@ -20,10 +20,6 @@ title: 如何在 C# 中去除圖像傾斜 – 使用 Aspose OCR 的完整指南
 url: /zh-hant/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正圖像傾斜 – 使用 Aspose OCR 的完整指南
 
 有沒有想過 **how to deskew image** 檔案在掃描器掃出時會傾斜？你並不孤單——許多開發者在嘗試從收據、發票或手寫筆記中提取文字時，都會遇到這個問題。好消息是，使用 Aspose OCR，你可以校正圖像旋轉，並只用幾行程式碼就取得乾淨、可搜尋的文字。
@@ -210,8 +206,3 @@ namespace DeskewDemo
 - 嘗試不同的 OCR 設定，如 `ocrEngine.Settings.Language` 或 `ocrEngine.Settings.RecognitionMode`，以提升非英語文件的準確度。  
 
 試試看，微調設定，讓引擎幫你完成繁重的工作。和往常一樣，若遇到問題或有巧妙的優化想分享，歡迎在下方留言。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

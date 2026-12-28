@@ -47,10 +47,6 @@ title: Realizar OCR em Imagem em C# com Aspose – Guia Completo de Programaçã
 url: /pt/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR em Imagem em C# – Guia de Programação Completo
 
 Já precisou **perform OCR on image** em arquivos de imagem, mas não sabia como transformar os pixels brutos em texto utilizável? Você não está sozinho. Seja escaneando recibos, extraindo dados de passaportes ou digitalizando documentos antigos, a capacidade de **perform OCR on image** em dados programaticamente é um divisor de águas para qualquer desenvolvedor .NET.
@@ -253,8 +249,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Como Usar Aspose OCR para Resultado JSON no Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Como Extrair Texto de Imagem Usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Converter Imagem em Texto – Realizar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

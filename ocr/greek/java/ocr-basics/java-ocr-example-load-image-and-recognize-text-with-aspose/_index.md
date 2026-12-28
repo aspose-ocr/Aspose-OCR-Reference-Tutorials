@@ -43,10 +43,6 @@ title: Παράδειγμα OCR σε Java – Φόρτωση εικόνας κα
 url: /el/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR Example – Load Image and Recognize Text with Aspose
 
 Έχετε αναρωτηθεί ποτέ πώς να **java ocr example** έναν γρήγορο τρόπο για να εξάγετε κείμενο από μια εικόνα; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς να μετατρέπουν σαρωμένες αποδείξεις, ταυτότητες ή ακόμη και στιγμιότυπα οθόνης σε επεξεργάσιμες συμβολοσειρές. Το καλό νέο; Με το Aspose.OCR για Java μπορείτε να φορτώσετε μια εικόνα, να εκτελέσετε OCR και να λάβετε καθαρό κείμενο σε λίγες μόνο γραμμές.
@@ -232,8 +228,3 @@ A: Ναι. `result.getWords()` επιστρέφει μια συλλογή όπο
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

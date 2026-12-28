@@ -24,10 +24,6 @@ title: Habilitar Aceleração por GPU para OCR em C# – Extrair Texto de Recibo
 url: /pt/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ativar Aceleração por GPU para OCR em C# – Extrair Texto de Recibos
 
 Já se perguntou como **ativar a aceleração por GPU** ao executar OCR em uma imagem de recibo? Você não está sozinho. Muitos desenvolvedores esbarram em um gargalo quando seus pipelines de OCR dependentes de CPU ficam lentos, especialmente com digitalizações de alta resolução.  
@@ -226,8 +222,3 @@ Percorremos um aplicativo console C# completo que **ativa a aceleração por GPU
 Experimente com seus próprios recibos, ajuste as configurações de idioma e observe o salto de desempenho. Se encontrar algum obstáculo, deixe um comentário — feliz codificação! 
 
 ![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

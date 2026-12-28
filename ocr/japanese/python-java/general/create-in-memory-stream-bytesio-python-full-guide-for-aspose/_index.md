@@ -51,10 +51,6 @@ title: PythonでインメモリストリームBytesIOを作成 – Aspose OCRラ
 url: /ja/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In‑Memory ストリーム BytesIO Python の作成 – Aspose OCR ライセンス完全ガイド
 
 ライセンスを直接ライブラリに渡すために **create in‑memory stream BytesIO Python** が必要だったことはありませんか？ ファイルシステムに触れずに済む方法です。あなただけではありません。Aspose OCR Python SDK を使用する際、多くの開発者がディスクからライセンスを読み込もうとして “license file not found” エラーに躓きます。
@@ -229,8 +225,3 @@ Base64 エンコードされたライセンス文字列から始め、デコー�
 - [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Aspose OCR で画像からテキストを抽出する – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

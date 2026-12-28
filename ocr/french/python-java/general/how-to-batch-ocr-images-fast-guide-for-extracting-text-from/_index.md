@@ -22,10 +22,6 @@ title: Comment faire de l'OCR par lots d'images – Guide rapide pour extraire l
 url: /fr/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer la reconnaissance optique de caractères (OCR) par lots – Guide rapide pour extraire du texte de fichiers JPEG
 
 Vous êtes-vous déjà demandé **comment effectuer la reconnaissance optique de caractères (OCR) par lots** sans écrire un script distinct pour chaque fichier ? Vous n'êtes pas seul. Dans de nombreux projets—numérisation de factures, archivage, modération de contenu—nous devons extraire du texte de dizaines ou de centaines de fichiers JPEG en une seule fois. La bonne nouvelle, c’est que cela ne nécessite que quelques lignes de Python, et vous disposerez d’un moteur réutilisable que vous pourrez intégrer à n’importe quel pipeline.
@@ -210,8 +206,3 @@ Vous savez maintenant **comment effectuer la reconnaissance optique de caractèr
 Prêt pour l’étape suivante ? Essayez de remplacer la bibliothèque `ocr` par Tesseract, expérimentez différents pré‑traitements d’image (seuillage, redimensionnement), ou alimentez le texte extrait dans un modèle de traitement du langage naturel pour une catégorisation automatique. Le ciel est la limite, et vous disposez d’une base solide pour construire.
 
 Bon codage, et que vos lots OCR restent toujours sans erreur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan lehet táblázatokat kinyerni képekből az Aspose OCR-rel (C#)
 url: /hu/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki táblázatokat képekből az Aspose OCR (C#) segítségével
 
 Valaha is elgondolkodtál **hogyan vonjunk ki táblázatokat** egy beolvasott számláról vagy egy táblázat képernyőképről? Nem vagy egyedül. Sok valós projektben át kell alakítanunk egy táblázat képet olyanná, amit lekérdezhetünk — általában CSV vagy DataTable formátumba. A jó hír? Az Aspose OCR ezt gyerekjátékká teszi, és néhány C# sorral megoldható.
@@ -259,8 +255,3 @@ Kísérletezz különböző fájlformátumokkal, finomítsd az OCR beállításo
 ---
 
 *Boldog kódolást! Ha elakadtál, vagy van ötleted a fejlesztésre, hagyj egy megjegyzést alább. Közösen megoldjuk.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

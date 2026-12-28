@@ -25,10 +25,6 @@ title: Görüntüden EPUB Dosyası Oluştur – Tam C# OCR Rehberi
 url: /tr/net/text-recognition/create-epub-file-from-image-complete-c-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden EPUB Dosyası Oluşturma – Tam C# OCR Rehberi
 
 Hiç **EPUB dosyası oluşturmak** istediğiniz bir taranmış fotoğrafla ne yapacağınızı bilemediğiniz oldu mu? Tek başınıza değilsiniz; geliştiriciler sürekli “Bir sayfanın JPEG'ini düzgün bir e‑kitaba nasıl dönüştürürüm?” diye soruyor.  
@@ -297,8 +293,3 @@ Tek bir görüntüden C# kullanarak **EPUB dosyası oluşturmayı** gösterdik. 
 Bir sonraki meydan okumaya hazır mısınız? Bir kapak resmi ekleyin, farklı OCR dilleriyle deney yapın veya bu mantığı bir ASP.NET API'ye entegre ederek kullanıcıların fotoğraf yükleyip anında EPUB almasını sağlayın. **convert image to epub** olasılıkları neredeyse sınırsız—harika bir şeyler inşa edin.
 
 İyi kodlamalar, ve e‑kitaplarınız her zaman kusursuz render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

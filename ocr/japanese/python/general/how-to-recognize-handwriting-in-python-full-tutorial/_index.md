@@ -19,10 +19,6 @@ title: Pythonで手書き文字を認識する方法 – 完全チュートリ�
 url: /ja/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで手書き文字を認識する方法 – 完全チュートリアル
 
 Pythonプロジェクトで **手書き文字を認識する方法** が必要だったけど、どこから始めればいいかわからないことはありませんか？ あなたは一人ではありません—開発者は常に「スキャンしたメモからテキストを抽出できるか？」と質問します。朗報は、最新のOCRライブラリのおかげでこれがとても簡単になることです。このガイドでは Aspose OCR を使って **手書き文字を認識する方法** を解説し、**手書きテキストを抽出** する方法も確実に学べます。
@@ -268,8 +264,3 @@ Python における **手書き文字を認識する方法** を最初から最�
 次のステップとして、マルチリンガルなメモ向けに **handwritten text recognition python** を探求したり、OCR と自然言語処理を組み合わせて会議議事録を自動要約したりすることが考えられます。可能性は無限です—ぜひ試してみて、コードで落書きに命を吹き込みましょう。
 
 Happy coding, and feel free to drop your questions in the comments!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

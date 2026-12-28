@@ -25,10 +25,6 @@ title: OCR di immagini in batch in C# – OCR parallelo di scansioni JPG
 url: /it/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR Images in C# – Parallel OCR of JPG Scans
 
 Ti è mai capitato di dover **batch OCR images** ma non sapevi come scalare il lavoro su più file? Non sei solo: gli sviluppatori spesso si trovano bloccati quando cercano di leggere il testo da scansioni una alla volta. La buona notizia è che con Aspose OCR puoi **extract text from jpg**, **read text from scans** e **process image list** in parallelo con poche righe di C#.
@@ -216,8 +212,3 @@ Pronto per il passo successivo? Prova a cambiare la lingua in francese, aggiungi
 Hai domande o vuoi condividere le tue modifiche? Lascia un commento qui sotto, e buona programmazione! 
 
 ![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

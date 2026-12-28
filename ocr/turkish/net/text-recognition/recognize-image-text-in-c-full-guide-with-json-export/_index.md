@@ -23,10 +23,6 @@ title: C#'da görüntü metnini tanıma – JSON Dışa Aktarımlı Tam Kılavuz
 url: /tr/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta görüntü metnini tanıma – Tam Adım‑Adım Kılavuz
 
 Hiç taranmış bir makbuzdan **görüntü metnini tanıma** ihtiyacı duydunuz mu ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—gider takipçileri, fatura işleyicileri, hatta erişilebilirlik araçları—bir resimden kelimeleri çıkarmak ilk engeldir.  
@@ -248,8 +244,3 @@ Sırada ne var? Aspose yerine başka bir motor (Tesseract, Microsoft OCR) deneyi
 ---
 
 ![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

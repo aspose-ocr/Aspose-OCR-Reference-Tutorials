@@ -22,10 +22,6 @@ title: Jak rozpoznat rukopis v Pythonu – kompletní tutoriál
 url: /cs/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznat ruční psaní v Pythonu – kompletní tutoriál
 
 Už jste někdy potřebovali **jak rozpoznat ruční psaní** v Python projektu, ale nebyli jste si jisti, kde začít? Nejste sami — vývojáři se často ptají: „Mohu získat text ze skenované poznámky?“ Dobrou zprávou je, že moderní OCR knihovny to dělají hračkou. V tomto průvodci si projdeme **jak rozpoznat ruční psaní** pomocí Aspose OCR a také se naučíte **spolehlivě extrahovat ručně psaný text**.
@@ -274,8 +270,3 @@ Přehledně jsme pokryli **jak rozpoznat ruční psaní** v Pythonu od začátku
 Dále můžete prozkoumat **handwritten text recognition python** pro vícejazykové poznámky, nebo kombinovat OCR s analýzou přirozeného jazyka pro automatické shrnutí zápisů ze schůzek. Možnosti jsou neomezené — vyzkoušejte to a nechte svůj kód oživit skici.
 
 Šťastné kódování a neváhejte položit své otázky v komentářích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose OCR के साथ छवि पर OCR कैसे चला�
 url: /hi/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR चलाना और Aspose OCR के साथ सटीकता बढ़ाना
 
 यदि आपको Python में **इमेज पर OCR चलाने** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, प्रोडक्शन‑रेडी वर्कफ़्लो दिखाता है। आप देखेंगे कि OCR मॉडल को कैसे कॉन्फ़िगर करें, इनवॉइस चित्रों से टेक्स्ट निकालें, और Aspose के AI पोस्ट‑प्रोसेसर के साथ OCR सटीकता को कैसे सुधारें।
@@ -234,7 +230,6 @@ python process_invoice.py
 
 *अब आप जानते हैं कि Aspose OCR के साथ इमेज फ़ाइलों पर OCR कैसे चलाएँ, इष्टतम प्रदर्शन के लिए OCR मॉडल कैसे कॉन्फ़िगर करें, और AI पोस्ट‑प्रोसेसर का उपयोग करके OCR सटीकता कैसे सुधारें। इन स्टेप्स को अपने इनवॉइस‑प्रोसेसिंग वर्कफ़्लो में लागू करें और साफ़, अधिक भरोसेमंद टेक्स्ट एक्सट्रैक्शन का आनंद लें।*
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -242,8 +237,3 @@ python process_invoice.py
 - [इवॉइस पर OCR चलाने का तरीका – Python के साथ इमेज से टेक्स्ट निकालना](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालना – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

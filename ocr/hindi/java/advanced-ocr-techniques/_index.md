@@ -7,10 +7,6 @@ weight: 22
 url: /hi/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उन्नत ओसीआर तकनीकें
 
 ## परिचय
@@ -125,12 +121,6 @@ Aspose.OCR के साथ जावा में GPU सक्षम करक
 जावा में Aspose.OCR का उपयोग करके हस्तलेख नोट्स पर OCR करें और स्पेल चेक के साथ सटीक पाठ निकालें।
 ### [जावा में Aspose OCR का उपयोग करके छवि से टेक्स्ट पहचानें](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Aspose OCR के साथ जावा में छवि से सटीक टेक्स्ट निकालने की चरण‑दर‑चरण गाइड।
-
-
-
-
-
-
 
 ### [GPU को सक्षम करके OCR और TIFF से टेक्स्ट निकालना](./how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/)
 GPU का उपयोग करके OCR को तेज़ बनाएं और TIFF फ़ाइलों से सटीक रूप से टेक्स्ट निकालें।
@@ -267,10 +257,3 @@ Aspose OCR जावा के साथ TIFF फ़ाइलों से त�
 जावा में Aspose.OCR का उपयोग करके PDF छवियों को संपीड़ित करें और बैच OCR के साथ PDF बनाएं। तेज़ और सटीक परिणाम प्राप्त करें।
 ### [जावा में छवि से पाठ पहचान – पूर्ण OCR गाइड](./recognize-text-from-image-in-java-complete-ocr-guide/)
 जावा में छवि से पाठ निकालने के लिए पूर्ण OCR मार्गदर्शिका। चरण-दर-चरण निर्देश और सर्वोत्तम प्रथाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

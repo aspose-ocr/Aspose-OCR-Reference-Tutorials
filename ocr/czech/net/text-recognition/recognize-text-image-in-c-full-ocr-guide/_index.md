@@ -45,10 +45,6 @@ title: Rozpoznání textu na obrázku v C# – Kompletní průvodce OCR
 url: /cs/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat textový obrázek v C# – Kompletní OCR tutoriál
 
 Už jste se někdy zamýšleli, jak **recognize text image** přímo ze skenované fotografie pomocí C#? Nejste v tom sami. Ať už digitalizujete staré účtenky, získáváte data z vizitky, nebo jen převádíte nízkokvalitní sken na editovatelný text, schopnost extrahovat text z obrázku je užitečný trik, který by měl mít každý vývojář ve svém arzenálu.
@@ -231,17 +227,10 @@ Jste připraveni na další krok? Zkuste přidat jednoduché UI pomocí WinForms
 
 Šťastné kódování a ať jsou vaše skeny vždy ostré!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak wykonywać OCR wsadowo w C# – Kompletny przewodnik po wyodrębniani
 url: /pl/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR wsadowe w C# – Kompletny przewodnik po wyodrębnianiu tekstu z obrazów
 
 Zastanawiałeś się kiedyś **jak wykonać OCR wsadowe** na tuzinie zeskanowanych paragonów, nie pisząc osobnego programu dla każdego pliku? Nie jesteś sam. W wielu rzeczywistych projektach potrzeba **wyodrębniania tekstu z obrazów** szybko i niezawodnie jest codziennym problemem.  
@@ -192,8 +188,3 @@ Wszystkie te rozszerzenia nadal korzystają z tego samego **silnika OCR w C#**, 
 Właśnie nauczyłeś się **jak wykonać OCR wsadowe** w C# przy użyciu `OcrEngine` od Aspose. Tworząc silnik raz, przygotowując listę plików obrazów i wywołując `RecognizeBatch` z prostym callbackiem podglądu, możesz efektywnie **wyodrębniać tekst z obrazów** w dużej skali. Dostosuj ustawienia silnika dla wyższej dokładności, dodaj obsługę błędów i masz gotowy do produkcji pipeline do **wsadowego wyodrębniania tekstu**.
 
 Miłego kodowania i niech Twoje sesje OCR będą szybkie i wolne od błędów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

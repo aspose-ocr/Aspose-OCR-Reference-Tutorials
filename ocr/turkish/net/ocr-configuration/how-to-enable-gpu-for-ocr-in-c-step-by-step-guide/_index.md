@@ -23,10 +23,6 @@ title: C#'ta OCR için GPU'yu nasıl etkinleştirirsiniz – Adım Adım Rehber
 url: /tr/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR için gpu’yu Nasıl Etkinleştirirsiniz – Tam Kılavuz
 
 Aspose OCR kullanırken **gpu'yu nasıl etkinleştirileceğini** hiç merak ettiniz mi? Belki yüzlerce fişi işlerken bir performans duvarına çarptınız ve CPU yeterli gelmiyor. İyi haber şu ki, GPU hızlandırmasını açmak çok kolay ve bir kez açtığınızda OCR motorunun görüntüler üzerinde nasıl fırtına gibi çalıştığını göreceksiniz.
@@ -200,8 +196,3 @@ Kodlamaktan keyif alın ve GPU hızlandırmasının OCR iş yüklerinize kattı�
 ---
 
 ![how to enable gpu illustration](gpu-ocr-diagram.png "how to enable gpu illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

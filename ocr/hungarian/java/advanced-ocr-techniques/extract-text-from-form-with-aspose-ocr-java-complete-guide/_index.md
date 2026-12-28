@@ -51,10 +51,6 @@ title: Szöveg kinyerése űrlapról az Aspose OCR Java használatával – Telj
 url: /hu/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapról szöveg kinyerése Aspose OCR Java segítségével – Teljes útmutató
 
 Valaha is szükséged volt **űrlapról szöveg kinyerésére**, de nem tudtad, hogyan célozd meg csak azokat a mezőket, amelyek érdekelnek? Nem vagy egyedül – a legtöbb fejlesztő ugyanabba a helyzetbe ütközik, amikor egy beolvasott űrlap zajos háttérrel vagy nem kívánt margókkal rendelkezik. A jó hír? Az Aspose OCR for Java segítségével egy adott téglalapra fókuszálhatsz, automatikusan korrigálhatod a forgatást, és néhány sorban tiszta szöveget nyerhetsz ki.
@@ -232,8 +228,3 @@ Mi a következő? Próbáld meg kibővíteni az ROI-t, hogy több mezőt is lefe
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
 - [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR-ozzunk képszöveget nyelv kiválasztásával az Aspose.OCR segítségével](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

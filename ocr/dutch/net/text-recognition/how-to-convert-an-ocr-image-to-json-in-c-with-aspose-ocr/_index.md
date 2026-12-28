@@ -61,10 +61,6 @@ title: Hoe een OCR-afbeelding om te zetten naar JSON in C# met Aspose.OCR
 url: /nl/net/text-recognition/how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een OCR‑afbeelding naar JSON te converteren in C# met Aspose.OCR
 
 Als je **ocr image to json** nodig hebt in een .NET‑applicatie, laat deze gids je zien hoe je dat doet met Aspose.OCR. We lopen door het laden van een afbeelding voor OCR, het herkennen van tekst van een foto, en het omzetten van het resultaat naar JSON zodat je de gegevens kunt gebruiken in API’s of databases.
@@ -273,7 +269,6 @@ Vanaf hier kun je verder gaan met:
 
 Voel je vrij om te experimenteren met verschillende talen, afbeeldingsformaten en output‑opties om aan de behoeften van je project te voldoen. Veel plezier met coderen!
 
-
 ## What Should You Learn Next?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -281,8 +276,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [recognize text from image in C# – Complete Guide to OCR and JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

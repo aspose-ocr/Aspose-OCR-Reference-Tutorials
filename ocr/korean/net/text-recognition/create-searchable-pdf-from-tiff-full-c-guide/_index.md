@@ -23,10 +23,6 @@ title: TIFF에서 검색 가능한 PDF 만들기 – 전체 C# 가이드
 url: /ko/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF에서 검색 가능한 PDF 만들기 – 전체 C# 가이드
 
 스캔한 TIFF에서 **create searchable PDF** 를 만들어야 할 때, 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—검색 엔진이 색인할 수 있는 PDF/A‑2b 문서가 필요할 때 많은 개발자들이 같은 장벽에 부딪히곤 합니다. 이 튜토리얼에서는 필요한 정확한 코드를 단계별로 살펴보고, 각 라인이 왜 중요한지 설명하며, **convert tiff to pdf** 를 텍스트 손실 없이 수행하는 방법을 보여드립니다.
@@ -222,8 +218,3 @@ DPI 가 높을수록 정확도가 향상되지만 처리 시간이 늘어납니�
 다음 단계는 무엇인가요? 청구서 배치를 처리해 보거나, 다양한 언어 설정을 실험하거나, 문서 관리 시스템과 연동해 보세요. **create searchable pdf** 를 대규모로 구현할 수 있게 되면 가능성은 무한합니다.
 
 문제에 봉착했거나 개선 아이디어가 있다면 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

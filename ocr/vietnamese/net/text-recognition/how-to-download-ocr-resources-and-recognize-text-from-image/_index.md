@@ -25,10 +25,6 @@ title: Cách tải xuống tài nguyên OCR và nhận dạng văn bản từ h�
 url: /vi/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tải Tài Nguyên OCR và Nhận Dạng Văn Bản Từ Hình Ảnh trong C#
 
 Bạn có bao giờ tự hỏi **cách tải các mô-đun OCR** để có thể chạy OCR mà không cần kết nối internet không? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi cần xử lý ảnh trên laptop ở địa điểm xa. Tin tốt là Aspose OCR giúp bạn dễ dàng lấy các gói ngôn ngữ cần thiết, chỉ định engine tới thư mục cục bộ, và sau đó **nhận dạng văn bản từ các tệp hình ảnh**.  
@@ -194,8 +190,3 @@ Chúng ta đã trình bày **cách tải các gói ngôn ngữ OCR**, cấu hìn
 Tiếp theo, bạn có thể khám phá **trích xuất ảnh văn bản Hindi** ra PDF, hoặc tích hợp đầu ra OCR với API dịch thuật. Dù chọn gì, các tài nguyên offline vừa tải sẽ giữ cho ứng dụng của bạn nhanh và đáng tin cậy, ngay cả khi không có internet.
 
 Có câu hỏi hoặc gặp khó khăn? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

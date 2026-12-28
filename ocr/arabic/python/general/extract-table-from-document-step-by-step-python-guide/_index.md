@@ -22,10 +22,6 @@ title: استخراج جدول من المستند – دليل بايثون خ�
 url: /ar/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج جدول من المستند – دليل بايثون كامل
 
 هل احتجت يوماً إلى **استخراج جدول من المستند** لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عند التعامل مع ملفات PDF التي تخفي البيانات داخل الجداول. في هذا الدرس سنستعرض حلاً عمليًا من البداية إلى النهاية يُظهر ليس فقط **كيفية قراءة الجداول من pdf**، بل يوضح أيضًا **كيفية تكرار صفوف الجدول** حتى تتمكن من توجيه البيانات إلى أي مكان تحتاجه.
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - استخدام نفس خط الأنابيب **للكتابة عكسًا** وإضافة جداول إلى PDF جديد (تدفق عكسي).  
 
 جرّب السكربت على بعض ملفات PDF الخاصة بك وشاهد مدى السرعة التي يمكنك بها تحويل الجداول الثابتة إلى بيانات قابلة للتنفيذ. استخراج سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

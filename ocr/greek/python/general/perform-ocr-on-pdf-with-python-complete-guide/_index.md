@@ -52,10 +52,6 @@ title: Διενέργεια OCR σε PDF με Python – Πλήρης Οδηγό
 url: /el/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτελέστε OCR σε PDF με Python – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **εκτελέσετε OCR σε PDF** αρχεία αλλά δεν ήξερες από πού να ξεκινήσεις; Ίσως έχεις ένα βουνό σαρωμένων συμβάσεων, ή ένα μόνο τεράστιο εγχειρίδιο που αρνείται να συνεργαστεί με τον συνηθισμένο εξαγωγέα κειμένου. Συνοπτικά, θέλεις να **φορτώσεις PDF για OCR**, να εξάγεις το κείμενο και να πάρεις μια γρήγορη προεπισκόπηση—όλα χωρίς να εξαντλήσεις τη μνήμη του υπολογιστή σου.
@@ -304,8 +300,3 @@ Recitals: Whereas, the parties desire to ...
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Πώς να Εκτελέσετε Εξαγωγή Κειμένου από Εικόνα από Stream Χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

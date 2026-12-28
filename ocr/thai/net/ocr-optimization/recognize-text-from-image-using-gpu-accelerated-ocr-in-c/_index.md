@@ -22,10 +22,6 @@ title: แยกข้อความจากภาพโดยใช้ OCR �
 url: /th/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย OCR ที่เร่งด้วย GPU ใน C#
 
 เคยต้องการ **จดจำข้อความจากภาพ** แต่ CPU ของคุณทำงานช้าเมื่อสแกนความละเอียดสูงหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการแปลงใบแจ้งหนี้เป็นดิจิทัลหรือการเก็บถาวรของหนังสือพิมพ์เก่า—ไฟล์ TIFF เพียงไฟล์เดียวอาจทำให้กระบวนการของคุณหยุดชั่วคราวเป็นหลายนาที ข่าวดีคือ Aspose.OCR ให้คุณสลับโหมดและมอบงานหนักให้ GPU ของคุณ ทำให้การดำเนินการที่ช้าแปรเป็นเกือบทันที
@@ -220,8 +216,3 @@ Total Amount: $1,235.00
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้การทำ OCR ของคุณเร็วเหมือนสายฟ้า! 
 
 ![จดจำข้อความจากภาพ ตัวอย่าง](https://example.com/ocr-demo.png "จดจำข้อความจากภาพด้วย OCR ที่เร่งด้วย GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट एरिया डिटेक्शन के बिना OCR का उपयोग करके PNG से टेक्स्ट निकालने का तरीका
 
 ## परिचय
@@ -175,10 +171,3 @@ A: हाँ, आप `AsposeOcr` इंस्टेंस पर `Language` औ�
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

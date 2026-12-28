@@ -23,10 +23,6 @@ title: C# में इमेज भाषा का पता लगाएँ �
 url: /hi/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज भाषा का पता लगाएँ – OCR और टेक्स्ट एक्सट्रैक्शन की पूरी गाइड
 
 क्या आपको कभी टेक्स्ट निकालने से पहले इमेज की भाषा का पता लगाना पड़ा है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे रसीद स्कैनर या बहुभाषी संकेत रीडर—में पहले यह जानना आवश्यक है कि *कौन सी* भाषा चित्र में है, फिर आप सुरक्षित रूप से अक्षरों को निकाल सकते हैं।  
@@ -240,8 +236,3 @@ All done! You've successfully detected image language and extracted text.
 अगला कदम: `Language.Ukrainian` को अन्य समर्थित भाषाओं से बदलें या OCR आउटपुट को एक ट्रांसलेशन API में फीड करें। PDFs या स्कैन किए गए दस्तावेज़ों को प्रोसेस करना चाहते हैं? वही पैटर्न लागू होता है—बस PDF पेज से निकाली गई बिटमैप को फीड करें।
 
 बिना झिझक प्रयोग करें, अपने निष्कर्ष साझा करें, या कमेंट्स में प्रश्न पूछें। कोडिंग का आनंद लें, और आपके OCR प्रोजेक्ट हमेशा सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

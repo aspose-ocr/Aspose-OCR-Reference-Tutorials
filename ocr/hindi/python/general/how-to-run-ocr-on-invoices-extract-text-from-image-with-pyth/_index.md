@@ -23,10 +23,6 @@ title: इनवॉइस पर OCR कैसे चलाएँ – पाय�
 url: /hi/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इनवॉइस पर OCR चलाने का तरीका – Python के साथ इमेज से टेक्स्ट निकालें
 
 क्या आप कभी सोचे हैं **how to run OCR** स्कैन किए गए इनवॉइस पर और साफ़, खोज योग्य टेक्स्ट प्राप्त करने के बारे में? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या होती है जब कच्चा OCR आउटपुट वर्तनी त्रुटियों, टूटे हुए लाइन ब्रेक और अनुपस्थित विराम चिह्नों से भर जाता है। इस ट्यूटोरियल में हम एक फुल‑स्टैक समाधान दिखाएंगे जो न केवल **extracts text from image** करता है बल्कि **improves OCR accuracy** भी Aspose AI मॉडल के पोस्ट‑प्रोसेसिंग से करता है।
@@ -303,8 +299,3 @@ ai.set_post_processor([simple_spell_check, extract_totals], None)
 इसे कुछ विभिन्न इनवॉइस लेआउट्स के साथ चलाएँ—शायद एक हस्तलेखित रसीद या स्कैन किया हुआ कॉन्ट्रैक्ट। वही पाइपलाइन न्यूनतम बदलावों के साथ अनुकूलित होती है, यह साबित करता है कि एक अच्छी‑संरचित OCR + AI कॉम्बो किसी भी दस्तावेज़‑ऑटोमेशन प्रोजेक्ट के लिए एक बहुमुखी टूल है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे अपने टीममेट्स के साथ शेयर करने या Aspose पैकेजों को होस्ट करने वाले रिपॉज़िटरी को स्टार करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

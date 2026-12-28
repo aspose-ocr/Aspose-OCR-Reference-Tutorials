@@ -48,10 +48,6 @@ title: 使用 Java OCR 從圖像讀取文字 – 完整 Aspose OCR 指南
 url: /zh-hant/java/ocr-basics/read-text-from-image-with-java-ocr-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從影像讀取文字（Java OCR） – 完整 Aspose OCR 教學指南
 
 有沒有想過在 Java 應用程式中 **從影像讀取文字**，卻不想與低階影像處理糾纏？你並不孤單。大多數開發者在需要從圖片中擷取印刷或手寫文字時，尤其是文字跨多種語言時，常會卡關。
@@ -265,8 +261,3 @@ Amharic:
 - [使用 Aspose.OCR 依語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 偵測區域模式擷取影像文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR BufferedImage 於 Java 轉換影像為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

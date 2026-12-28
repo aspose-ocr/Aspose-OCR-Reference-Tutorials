@@ -49,10 +49,6 @@ title: Hugging Face modell letöltése OCR fejlesztéshez az Aspose OCR használ
 url: /hu/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hugging Face modell letöltése OCR fejlesztéshez Aspose OCR használatával
 
 Gondolkodtál már azon, hogyan **download hugging face model**-t lehet letölteni, és egy remegő OCR‑szkennelt szöveget tiszta, olvasható szöveggé alakítani? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor a nyers OCR‑kimenet tele van elírásokkal és rossz helyen lévő írásjelekkel.  
@@ -264,8 +260,3 @@ Van kérdésed vagy egy menő felhasználási eset? Írj egy megjegyzést, és t
 - [Képről szöveg kinyerése Aspose OCR – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan kapjunk OCR eredményeket Aspose.OCR‑rel .NET‑hez](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Hogyan OCR‑elj PDF‑et .NET‑ben Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Batch-OCR-behandling i C# – Komplett guide för att extrahera text frå
 url: /sv/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR-behandling i C# – Komplett guide för att extrahera text från bilder
 
 Har du någonsin undrat hur man **batch OCR processing** i C# utan att skriva en separat loop för varje bild? Du är inte ensam. När du har dussintals—eller till och med hundratals—av skannade kvitton, fakturor eller handskrivna anteckningar, blir det snabbt en mardröm att manuellt mata in varje fil i en OCR-motor.  
@@ -269,8 +265,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hur man batch‑OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Hur man extraherar text från ZIP‑arkiv med Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

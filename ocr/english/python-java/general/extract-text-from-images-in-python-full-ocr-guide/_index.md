@@ -43,10 +43,6 @@ title: extract text from images in Python – Full OCR Guide
 url: /python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from images in Python – Full OCR Guide
 
 Ever wondered how to **extract text from images** without manually typing every word? You’re not the only one. Whether you’re digitizing old receipts, building a searchable document archive, or just playing with cool AI tricks, the ability to pull text from pictures is a must‑have skill for any Python developer today.
@@ -262,17 +258,10 @@ Each of these topics builds on the **Python OCR library** foundation you just se
 
 *Happy coding! If you hit any snags, drop a comment below—I'm always up for troubleshooting OCR quirks.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

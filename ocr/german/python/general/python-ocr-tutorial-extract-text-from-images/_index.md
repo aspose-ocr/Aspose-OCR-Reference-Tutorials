@@ -24,10 +24,6 @@ title: Python OCR‑Tutorial – Text aus Bildern extrahieren
 url: /de/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Text aus Bildern extrahieren
 
 Haben Sie sich jemals gefragt, wie man ein unordentliches Belegfoto in sauberen, durchsuchbaren Text verwandelt? Sie sind nicht allein. Nach meiner Erfahrung ist das größte Hindernis nicht die OCR‑Engine selbst, sondern das Bild in das richtige Format zu bringen und den Klartext problemlos herauszuholen.  
@@ -226,8 +222,3 @@ Jetzt, da Sie das **python ocr tutorial** gemeistert haben, sollten Sie Folgende
 Fühlen Sie sich frei zu experimentieren: probieren Sie verschiedene Bildformate, passen Sie den Kontrast an oder wechseln Sie die Sprache. Die OCR‑Landschaft ist breit, und die Fähigkeiten, die Sie gerade erworben haben, bilden eine solide Grundlage für jedes Dokument‑Automatisierungsprojekt.
 
 Viel Spaß beim Coden, und möge Ihr Text stets lesbar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

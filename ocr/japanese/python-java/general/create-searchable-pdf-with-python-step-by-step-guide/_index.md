@@ -48,10 +48,6 @@ title: Pythonで検索可能なPDFを作成する – ステップバイステ�
 url: /ja/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで検索可能なPDFを作成 – ステップバイステップガイド
 
 スキャンしたページから **検索可能なPDFを作成** する方法を、たくさんのツールを使い分けずに知りたくなったことはありませんか？ あなただけではありません。多くのオフィスワークフローでは、スキャンしたTIFFやJPEGが共有ドライブに置かれ、次の担当者が手作業でテキストをコピー＆ペーストしなければならず、面倒でエラーが起きやすく、時間が無駄になります。
@@ -226,14 +222,8 @@ pdf_save_options.compression = "None"
 
 ![スキャン画像 → OCRエンジン → 検索可能なPDF（create searchable pdf）のフローを示す図](searchable-pdf-flow.png "検索可能なPDFフローダイアグラム")
 
-
 ## 次に学ぶべきことは？
 
 - [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
 - [C# で画像を PDF に変換 – マルチページ OCR 結果の保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR 方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

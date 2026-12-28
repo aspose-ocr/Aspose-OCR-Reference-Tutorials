@@ -24,10 +24,6 @@ title: Durchsuchbares PDF aus TIF erstellen – Bild in PDF konvertieren, PDF‑
 url: /de/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF aus TIF erstellen – Vollständige C#‑Anleitung
 
 Haben Sie jemals **ein durchsuchbares PDF** aus einer gescannten Rechnung erstellen müssen, waren sich aber nicht sicher, wie Sie den Text durchsuchbar und die Dateimetadaten ordentlich halten können? Sie sind nicht allein. In vielen Automatisierungsprojekten muss das PDF sowohl maschinenlesbar als auch korrekt mit Informationen wie Titel, Autor und Vertrauensschwellen versehen sein.  
@@ -195,8 +191,3 @@ All diese Erweiterungen bauen auf dem Kernmuster auf, das wir gerade behandelt h
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder schauen Sie in die Aspose.OCR‑Dokumentation für die neuesten API‑Updates.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

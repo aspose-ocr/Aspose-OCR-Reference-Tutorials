@@ -25,10 +25,6 @@ title: Nhúng phông chữ vào PDF – Tạo PDF có thể tìm kiếm từ JPE
 url: /vi/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng phông chữ vào PDF – Tạo PDF có thể tìm kiếm từ JPEG
 
 Bạn đã bao giờ cần **nhúng phông chữ vào PDF** các tệp được tạo từ hình ảnh đã quét chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp phải vấn đề khi PDF kết quả trông ổn trên máy của họ nhưng lại hiển thị thiếu văn bản khi mở ở nơi khác vì phông chữ không được nhúng.  
@@ -237,8 +233,3 @@ Chúng tôi đã bao quát toàn bộ quy trình để **nhúng phông chữ và
 5. Lưu với các tùy chọn đã cấu hình.
 
 Bây giờ bạn có thể tích hợp quy trình này vào dịch vụ web, tiện ích desktop, hoặc công việc batch cần **chuyển đổi hình ảnh thành PDF có thể tìm kiếm** ngay lập tức. Tiếp theo, bạn có thể khám phá **cách tạo PDF có thể tìm kiếm** từ các PDF đa trang hoặc PDF được tạo
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

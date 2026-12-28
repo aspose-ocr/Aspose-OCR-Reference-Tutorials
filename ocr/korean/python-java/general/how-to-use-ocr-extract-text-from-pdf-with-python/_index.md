@@ -23,10 +23,6 @@ title: OCR 사용 방법 – Python으로 PDF에서 텍스트 추출
 url: /ko/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 사용 방법 – Python으로 PDF에서 텍스트 추출
 
 스캔한 계약서, 영수증, 전자책에서 텍스트를 추출하기 위해 **OCR 사용 방법**을 궁금해 본 적이 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 받는 PDF는 종종 이미지일 뿐이며, OCR 없이는 내용을 검색하거나 색인화하거나 분석할 수 없습니다.  
@@ -224,8 +220,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![OCR 사용 예시](/images/ocr_workflow.png "OCR 사용 방법")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

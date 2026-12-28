@@ -23,10 +23,6 @@ title: 'دورة OCR مباشرة: اكتشاف النص في الفيديو ب�
 url: /ar/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR الحي: اكتشاف النص في الفيديو باستخدام C#
 
 هل احتجت يومًا إلى **دليل OCR حي** يعمل فعليًا على تدفق الفيديو؟ ربما تكون تبني تطبيق كاميرا ذكي أو طبقة ترجمة في الوقت الحقيقي وتواجه صعوبة في “كيف أحصل على النص من كل إطار؟”. الخبر السار هو أنك لست بحاجة إلى إعادة اختراع العجلة. في هذا الدليل سنستعرض مثالًا كاملًا قابلًا للتنفيذ ي **يضبط لغة OCR**، يلتقط إطارات من الكاميرا، و **يكشف عن نص الفيديو** مباشرة.
@@ -265,8 +261,3 @@ Live OCR session ended.
 - البرنامج الكامل أعلاه جاهز للتنفيذ ويشكل قاعدة صلبة لأي مشروع كشف نص في الوقت الحقيقي.
 
 جرّبه، عدّل خط أنابيب ما قبل المعالجة، وشاهد تطبيقك يبدأ بقراءة العالم إطارًا تلو الآخر. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

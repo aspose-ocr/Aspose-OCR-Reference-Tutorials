@@ -74,10 +74,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση της εικόνας και να βελτιώσετε την ακρίβεια του OCR – Πλήρης Οδηγός Aspose OCR
 
 Η διόρθωση κλίσης της εικόνας είναι συχνά το πρώτο εμπόδιο όταν χρειάζεστε αξιόπιστα αποτελέσματα OCR. Σε αυτόν τον οδηγό θα σας καθοδηγήσουμε πώς να προεπεξεργαστείτε την εικόνα για OCR χρησιμοποιώντας τη βιβλιοθήκη Aspose.OCR, καλύπτοντας τα πάντα από τη φόρτωση της εικόνας για OCR μέχρι την αναγνώριση κειμένου από την εικόνα και τελικά πώς να βελτιώσετε την ακρίβεια του OCR με μια έξυπνη αλυσίδα φίλτρων.
@@ -287,8 +283,3 @@ A: Απόλυτα. Τοποθετήστε τη δημιουργία της αλ�
 - [Προεπεξεργασία OCR εικόνας με φίλτρα Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Πώς να ορίσετε την τιμή κατωφλίου στην αναγνώριση OCR εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Πώς να κάνετε OCR σε εικόνα – Εκτέλεση OCR σε εικόνα στην αναγνώριση OCR εικόνας](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

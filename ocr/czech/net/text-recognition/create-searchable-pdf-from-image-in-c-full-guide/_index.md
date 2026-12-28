@@ -25,10 +25,6 @@ title: Vytvořte prohledávatelný PDF z obrázku v C# – Kompletní průvodce
 url: /cs/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z obrázku v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** soubory z několika naskenovaných obrázků? Nejste sami – právní týmy, účetní a vývojáři všichni narazí na tento problém, když se snaží převést papírové smlouvy na něco, co můžete vyhledávat pomocí Ctrl‑F.  
@@ -249,8 +245,3 @@ Probrali jsme vše, co potřebujete k **vytvoření prohledávatelných PDF** so
 Vyzkoušejte to na svých vlastních smlouvách, fakturách nebo jakémkoli skenovaném dokumentu. Jakmile si tento postup osvojíte, bude pro vás snadné **převádět dávky skenovaných dokumentů**, **extrahovat text ze skenu** a **provádět OCR na obrázku** pro jakýkoli následný úkol zpracování dat.  
 
 Pokud narazíte na problém nebo máte nápady na další automatizaci, zanechte komentář níže. Šťastné programování a užívejte si převod těchto papírových hromad do prohledávatelných digitálních aktiv!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

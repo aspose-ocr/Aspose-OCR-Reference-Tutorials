@@ -25,10 +25,6 @@ title: Criar PDF pesquisável a partir de imagem em C# – Guia completo
 url: /pt/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de imagem em C# – Guia completo
 
 Já precisou **criar PDFs pesquisáveis** a partir de algumas imagens escaneadas? Você não está sozinho—equipes jurídicas, contadores e desenvolvedores enfrentam esse obstáculo quando tentam transformar contratos em papel em algo que você pode usar Ctrl‑F.  
@@ -247,8 +243,3 @@ Cobremos tudo o que você precisa para **criar PDFs pesquisáveis** a partir de 
 Experimente com seus próprios contratos, faturas ou qualquer documento escaneado. Depois de dominar esse fluxo, será fácil **converter lotes de documentos escaneados**, **extrair texto de escaneamento**, e **executar OCR em imagem** para qualquer tarefa de processamento de dados subsequente.  
 
 Se encontrar algum problema ou tiver ideias para mais automação, deixe um comentário abaixo. Boa codificação, e aproveite transformar essas pilhas de papel em ativos digitais pesquisáveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

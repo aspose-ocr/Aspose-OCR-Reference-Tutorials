@@ -24,10 +24,6 @@ title: Aspose OCR'de Lisansı Nasıl Ayarlarsınız – Tam C# Kılavuzu
 url: /tr/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR’da Lisans Nasıl Ayarlanır – Tam C# Kılavuzu
 
 Aspose OCR’da lisans ayarlama, geliştiriciler için sık karşılaşılan bir engeldir. Bu öğreticide lisansı ayarlama adımlarını, kaynağa gömmeyi ve akıştan yüklemeyi adım adım göstereceğiz—böylece rahatsız edici deneme‑modu filigranını görmeden OCR yapabilirsiniz.
@@ -227,8 +223,3 @@ Bu konular, burada ele aldığınız temeller üzerine inşa edilir ve lisans st
 Aspose OCR’da **lisans nasıl ayarlanır** sorusunu üç güvenilir teknikle gösterdik: dosyadan yükleme, `.lic` dosyasını kaynak olarak gömme ve akış üzerinden uygulama. Kodu izleyin, tuzaklara dikkat edin ve OCR motorunuz tam hızda çalışsın—deneme filigranı, sürpriz yok.
 
 İyi kodlamalar, OCR sonuçlarınız kristal gibi olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

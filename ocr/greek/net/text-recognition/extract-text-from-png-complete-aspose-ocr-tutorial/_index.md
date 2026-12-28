@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από PNG – Πλήρες σεμινά�
 url: /el/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PNG – Πλήρης Εκμάθηση Aspose OCR
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από PNG** αρχεία, αλλά τα αποτελέσματα ήταν γεμάτα ακατανόητο κείμενο; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα – τιμολόγια, αποδείξεις ή σαρωμένες φόρμες – η ποιότητα της εξόδου OCR μπορεί να κάνει ή να σπάσει τις γραμμές αυτοματισμού.
@@ -218,8 +214,3 @@ Thank you for your business!
 Καλό προγραμματισμό, και εύχομαι το OCR σας να είναι πάντα ακριβές! 
 
 ![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

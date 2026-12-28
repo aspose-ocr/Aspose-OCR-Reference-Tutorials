@@ -59,10 +59,6 @@ title: 在 Java 中从扫描图像提取文本 – 完整的 Aspose OCR 指南
 url: /zh/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从扫描图像中提取文本 – 完整 Aspose OCR 指南
 
 是否曾经需要**从扫描图像中提取文本**却不知道该怎么做？你并不孤单。无论是数字化旧档案、从发票中提取数据，还是构建可搜索的 PDF 库，从 TIFF 扫描件中获取可靠的文本都是一个痛点。
@@ -263,8 +259,3 @@ System.out.println("Text saved to output.txt");
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: छवियों से हिंदी पाठ को पहचा�
 url: /hi/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हिंदी टेक्स्ट को पहचानें – इमेज से ePub तक C# में
 
 क्या आपको कभी स्कैन किए गए पेज में **हिंदी टेक्स्ट को पहचानने** की ज़रूरत पड़ी है लेकिन मैन्युअल टाइपिंग में घंटों खर्च नहीं करना चाहते थे? आप अकेले नहीं हैं। कई लोकलाइज़ेशन प्रोजेक्ट्स में, डेवलपर्स को बिल्कुल यही स्थिति का सामना करना पड़ता है: देवनागरी अक्षरों से भरा एक बिटमैप जिसे सर्चेबल टेक्स्ट या पोर्टेबल ई‑बुक बनाना होता है।  
@@ -227,8 +223,3 @@ class Demo
 अगले कदम? उसी पाइपलाइन में मल्टी‑पेज PDF फीड करें, विभिन्न एक्सपोर्ट फ़ॉर्मैट (PDF, DOCX) के साथ प्रयोग करें, या OCR स्टेप को वेब API में इंटीग्रेट करें ताकि उपयोगकर्ता रियल‑टाइम में इमेज अपलोड कर सकें। संभावनाएँ अनंत हैं, और मूल पैटर्न—लोड → पहचान → एक्सपोर्ट—वैसा ही रहता है।
 
 कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

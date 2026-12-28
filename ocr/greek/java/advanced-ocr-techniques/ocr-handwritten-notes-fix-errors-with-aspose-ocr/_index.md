@@ -50,10 +50,6 @@ title: Μετατροπή σημειώσεων σε κείμενο – διόρ�
 url: /el/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σημειώσεων σε κείμενο – διόρθωση σφαλμάτων με το Aspose OCR
 
 Αν χρειάζεστε **μετατροπή σημειώσεων σε κείμενο** και είστε κουρασμένοι από τη χειροκίνητη διόρθωση σφαλμάτων OCR, βρίσκεστε στο σωστό μέρος. Οι αλγόριθμοι μετατροπής χειρόγραφου σε κείμενο συχνά εσφαλμένα ερμηνεύουν γράμματα, παραλείπουν χαρακτήρες ή ανταλλάσσουν παρόμοια σύμβολα, αφήνοντάς σας με θορυβώδη έξοδο που απαιτεί επίπονη καθαριότητα. Η ενσωματωμένη μηχανή ελέγχου ορθογραφίας του Aspose OCR εξάγει αυτόματα **καθαρό κείμενο** και μπορεί να επεκταθεί με ένα **προσαρμοσμένο λεξικό** για λεξιλόγια ειδικών τομέων. Σε αυτό το **Java OCR tutorial** θα περάσουμε από ένα πλήρες, εκτελέσιμο παράδειγμα που φορτώνει μια σαρωμένη εικόνα των σημειώσεών σας, εκτελεί OCR και επιστρέφει επεξεργασμένο, αναζητήσιμο κείμενο.
@@ -269,10 +265,3 @@ public class SpellCheckDemo {
 - [Πώς να κάνετε OCR εικόνας σε Java χειρόγραφες σημειώσεις με έλεγχο ορθογραφίας](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Ανίχνευση γλώσσας εικόνας με το Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Εξαγωγή κειμένου από εικόνα Java πλήρης οδηγός OCR με έλεγχο ορθογραφίας](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

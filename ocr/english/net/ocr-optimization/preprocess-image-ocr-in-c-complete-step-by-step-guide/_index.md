@@ -22,10 +22,6 @@ title: Preprocess Image OCR in C# – Complete Step‑by‑Step Guide
 url: /net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image OCR in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **preprocess image OCR** because your scanned photos keep returning garbled text? You're not alone. In many real‑world projects—think receipts, ID cards, or handwritten notes—the raw image is rarely ready for straight‑away recognition. The good news? A few simple preprocessing steps can boost accuracy dramatically, and you can do all of it in C# with Aspose.OCR.
@@ -243,8 +239,3 @@ Give it a spin with a few different photos, play with the filter radius, and wat
 Happy coding, and may your OCR always read clean! 
 
 ![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

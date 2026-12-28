@@ -47,10 +47,6 @@ title: التعرف على النص من الصورة باستخدام بايث�
 url: /ar/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام Python OCR – دليل كامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** لكن النتائج كانت غير مفهومة؟ لست وحدك. في العديد من سيناريوهات الأعمال الصغيرة—مثل مسح الفواتير، تحويل الفواتير إلى رقمية، أو استخراج البيانات من بطاقات الهوية—الحصول على مخرجات نظيفة وموثوقة هو الفارق بين سير عمل سلس وصداع رأس.
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

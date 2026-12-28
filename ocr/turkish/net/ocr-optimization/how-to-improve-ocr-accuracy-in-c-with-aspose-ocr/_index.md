@@ -24,10 +24,6 @@ title: C#'da Aspose OCR ile OCR Doğruluğunu Nasıl İyileştirirsiniz
 url: /tr/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose OCR'da OCR Doğruluğunu Nasıl Artırabilirsiniz
 
 Tarama sonuçlarınız karışık bir karmaşa gibi göründüğünde **how to improve OCR** hakkında hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli eğimli sayfalar, gürültülü arka planlar ve düşük kontrastlı metinlerle mücadele ediyor. İyi haber? Birkaç stratejik ayarlama ile metin çıkarma başarısını önemli ölçüde artırabilirsiniz.
@@ -205,8 +201,3 @@ Programı `dotnet run` ile çalıştırın. Konsolda temizlenmiş metni görmeli
 Bir sonraki meydan okumaya hazır mısınız? OCR çıktısını bir yazım denetleyicisine besleyin ya da aynı pipeline'ı `Parallel.ForEach` ile bir toplu PDF setine uygulayarak hızı artırın. Daha büyük ölçekli işlem gereksinimleriniz varsa Aspose'un OCR Cloud API'sını da keşfedebilirsiniz.
 
 Belirli bir dosya türü hakkında sorularınız mı var ya da çok sayfalı TIFF'lerle nasıl çalıştığını görmek mi istiyorsunuz? Aşağıya yorum bırakın—OCR doğruluğunuzu daha da yükseltmenize yardımcı olmaktan memnuniyet duyarız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

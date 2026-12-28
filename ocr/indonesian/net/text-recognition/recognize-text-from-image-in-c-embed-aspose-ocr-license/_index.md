@@ -20,10 +20,6 @@ title: Mengenali teks dari gambar di C# – menyematkan lisensi Aspose OCR
 url: /id/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar di C# – menyematkan lisensi Aspose OCR
 
 Pernah butuh **mengenali teks dari gambar** dalam aplikasi C#? Mengenali teks dari gambar menggunakan Aspose OCR menjadi sangat mudah setelah Anda menyematkan lisensi dengan benar. Pada panduan ini kami juga akan menunjukkan cara **mengekstrak teks menggunakan OCR** dan menjawab pertanyaan yang sering muncul **bagaimana cara menyematkan lisensi** tanpa harus menyentuh sistem file.
@@ -226,8 +222,3 @@ Sekarang Anda tahu cara **mengenali teks dari gambar** di C# menggunakan Aspose 
 Apa selanjutnya? Cobalah memberi mesin sekumpulan file, bereksperimen dengan paket bahasa, atau mengalirkan output OCR ke indeks pencarian. Pola yang sama—embed‑license → inisialisasi mesin → muat gambar → kenali—bekerja untuk PDF, TIFF multi‑halaman, bahkan aliran kamera langsung.
 
 Punya pertanyaan tentang kasus tepi atau butuh bantuan debugging gambar yang sulit? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

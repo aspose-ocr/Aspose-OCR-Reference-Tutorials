@@ -32,10 +32,6 @@ title: Boîte englobante OCR en Java – Extraire le texte d’une image
 url: /fr/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boîte englobante OCR en Java – Extraire du texte à partir d'une image
 
 Vous vous êtes déjà demandé comment obtenir la **ocr bounding box** pour chaque morceau de texte dans une image Java ? Dans ce tutoriel, nous vous montrerons comment **extract text from image** des fichiers, **read text from image**, et même voir le **ocr confidence score** pendant que vous **recognize text from jpg**. La réponse courte ? Quelques lignes de code utilisant une bibliothèque OCR moderne, plus une petite explication sur pourquoi chaque appel est important.
@@ -185,7 +181,6 @@ public class OcrBoundingBoxDemo {
         File imageFile = new File("YOUR_DIRECTORY
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -193,8 +188,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte à partir d'une image Java avec Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extraire du texte des images – Bases de l'OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
 - [Comment OCR du texte d'image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

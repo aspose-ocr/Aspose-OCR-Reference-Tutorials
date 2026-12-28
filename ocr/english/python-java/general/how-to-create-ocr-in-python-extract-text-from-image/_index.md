@@ -22,10 +22,6 @@ title: How to Create OCR in Python – Extract Text from Image
 url: /python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create OCR in Python – Step‑by‑Step Guide
 
 Ever wondered **how to create OCR** that can read your scanned PDFs, screenshots, or handwritten notes? You're not alone. In many real‑world projects we need to *extract text from image* files, but the out‑of‑the‑box engines often stumble on domain‑specific words.  
@@ -235,8 +231,3 @@ Give the script a spin, tweak the dictionary to match your own jargon, and you�
 If you ran into any hiccups, drop a comment below—happy to help. And don’t forget to share your success stories; the community learns best from real‑world examples.  
 
 **Ready to automate your paperwork?** Grab the code, adapt it, and start turning pixels into searchable text today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

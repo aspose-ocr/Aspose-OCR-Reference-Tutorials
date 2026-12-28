@@ -22,10 +22,6 @@ title: วิธีตั้งค่า GPU สำหรับ OCR – แย�
 url: /th/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกำหนดค่า GPU สำหรับ OCR – การจดจำข้อความจากภาพ
 
 เคยสงสัยไหมว่า **วิธีกำหนดค่า GPU** อย่างไรให้ OCR ของคุณทำงานเร็วเหมือนสายฟ้า? คุณไม่ได้เป็นคนเดียวที่มีความสงสัยนี้. นักพัฒนา Java จำนวนมากเจออุปสรรคเมื่อพยายามเพิ่มประสิทธิภาพให้กับสายงานแปลงภาพเป็นข้อความของพวกเขา, โดยเฉพาะเมื่อภาระงานพุ่งสูงขึ้น.  
@@ -191,8 +187,3 @@ public class BatchGpuOcr {
 ขั้นตอนต่อไป? ลองทดลองเปลี่ยนค่า `deviceId` บนเวิร์กสเตชันที่มีหลาย GPU, หรือผสานผลลัพธ์ OCR กับ post‑processor โมเดลภาษาเพื่อแก้ไขข้อผิดพลาด. คุณอาจอยากสำรวจเมธอด `OcrEngine.setLanguage` เพื่อเพิ่มความแม่นยำบนสคริปต์ที่ไม่ใช่ละติน.
 
 ขอให้เขียนโค้ดสนุกและ GPU ของคุณเย็นสบายในขณะที่ OCR ทำงานเร็ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

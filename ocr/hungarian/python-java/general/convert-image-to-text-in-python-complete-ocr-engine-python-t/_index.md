@@ -32,10 +32,6 @@ title: Kép szöveggé konvertálása Pythonban – Teljes OCR motor Python okta
 url: /hu/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szöveggé konvertálása Pythonban – Teljes OCR motor Python oktatóanyag
 
 Valaha is szükséged volt **képet szöveggé konvertálni**, de nem tudtad, melyik könyvtárra bízhatsz? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor először próbál karaktereket kinyerni egy beolvasott nyugtából vagy egy táblára készült fényképből. A jó hír? A Python OCR ökoszisztémája szinte fájdalommentessé teszi a feladatot.
@@ -176,8 +172,6 @@ Ezek a finomhangolások gyakran egy közepes **python ocr example**‑t produkci
 
 Az alábbiakban a kész, futtatható szkriptet találod, amely egyesíti az összes lépést. Mentsd `convert_image_to_text.py` néven, majd futtasd a `python convert_image_to_text.py` paranccsal.
 
-
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -185,8 +179,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

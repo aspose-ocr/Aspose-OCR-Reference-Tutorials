@@ -22,10 +22,6 @@ title: C# में GPU‑त्वरित OCR का उपयोग कर�
 url: /hi/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑त्वरित OCR के साथ C# में इमेज से टेक्स्ट पहचानें
 
 क्या आपको **इमेज से टेक्स्ट पहचानने** की ज़रूरत रही है लेकिन आपका CPU हाई‑रिज़ॉल्यूशन स्कैन पर थक गया था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे इनवॉइस डिजिटाइज़ेशन या पुराने समाचारपत्रों का आर्काइव—एक ही TIFF फ़ाइल आपके पाइपलाइन को मिनटों तक रोक सकती है। अच्छी ख़बर? Aspose.OCR आपको एक स्विच फ़्लिप करने देता है और भारी काम आपके GPU को सौंप देता है, जिससे धीमी प्रक्रिया लगभग तुरंत हो जाती है।
@@ -222,8 +218,3 @@ Total Amount: $1,235.00
 हैप्पी कोडिंग, और आपका OCR तेज़‑तर्रार रहे! 
 
 ![इमेज से टेक्स्ट पहचानने का उदाहरण](https://example.com/ocr-demo.png "GPU‑त्वरित OCR के साथ इमेज से टेक्स्ट पहचानें")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

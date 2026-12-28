@@ -19,10 +19,6 @@ title: Extract Text from TIFF – Complete Python Guide
 url: /python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from TIFF – Complete Python Guide
 
 Need to **extract text from TIFF** images in your Python project? This guide shows you how to **convert TIFF to text** using the Aspose OCR library, and it does it in a way that even a beginner can follow.  
@@ -259,8 +255,3 @@ Got questions about scaling, licensing, or integrating with cloud storage? Drop 
 ![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "Extract text from TIFF using Python")
 
 *Image alt text: Extract text from TIFF using Python*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

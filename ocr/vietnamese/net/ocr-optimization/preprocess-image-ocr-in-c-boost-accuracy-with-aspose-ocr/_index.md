@@ -24,10 +24,6 @@ title: Tiền xử lý OCR hình ảnh trong C# – Tăng độ chính xác vớ
 url: /vi/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – Tăng Độ Chính Xác với Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **preprocess image ocr** sao cho engine thực sự đọc được nội dung trên trang? Bạn không đơn độc—hầu hết các nhà phát triển gặp khó khăn khi một bản quét nhiễu, lệch không hợp tác. Tin tốt là một vài bước tiền xử lý thông minh có thể biến hình ảnh hỗn loạn thành văn bản sạch sẽ, dễ đọc.
@@ -262,8 +258,3 @@ Nếu bạn chạy chương trình với tệp khác, văn bản và độ tin c
 
 **Hỏi: Làm sao tôi xử lý PDF đa trang?**  
 **Đáp:** Chuyển đổi mỗi trang thành một hình ảnh (Aspose.PDF có thể làm điều này) và đưa chúng từng cái một vào cùng một thể hiện `OcrEngine`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

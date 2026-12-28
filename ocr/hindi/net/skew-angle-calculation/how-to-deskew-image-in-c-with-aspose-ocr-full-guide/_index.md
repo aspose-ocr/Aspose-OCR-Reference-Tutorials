@@ -23,10 +23,6 @@ title: C# में Aspose OCR के साथ इमेज को डेस्
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू कैसे करें – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आप कभी सोचते थे कि स्कैनर से आए हुए थोड़े झुके हुए **how to deskew image** फ़ाइलों को कैसे ठीक किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में स्रोत चित्र कुछ डिग्री झुका होता है, नमक‑और‑काली मिर्च शोर से भरा होता है, और फिर भी इसे साधारण टेक्स्ट के रूप में पढ़ना पड़ता है।  
@@ -227,8 +223,3 @@ class Preprocess
 - बहुभाषी दस्तावेज़ों के लिए भाषा पहचान को एकीकृत करना।
 
 इन विचारों को आज़माएँ, और अपने विशिष्ट स्कैन के अनुसार फ़िल्टर पैरामीटर को बदलने में संकोच न करें। कोडिंग का आनंद लें, और आपकी इमेज हमेशा पूरी तरह सीधी रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

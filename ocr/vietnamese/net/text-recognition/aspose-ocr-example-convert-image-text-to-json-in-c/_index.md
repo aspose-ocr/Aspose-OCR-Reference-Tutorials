@@ -24,10 +24,6 @@ title: Ví dụ Aspose OCR – Chuyển đổi văn bản hình ảnh sang JSON 
 url: /vi/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ví dụ aspose ocr – Chuyển đổi văn bản hình ảnh sang JSON trong C#
 
 Bạn đã bao giờ cần một **aspose ocr example** không chỉ đọc được hình ảnh mà còn xuất ra JSON gọn gàng để xử lý tiếp không? Bạn không phải là người duy nhất. Trong nhiều dự án—tự động hoá hoá đơn, quét biên lai, hoặc thậm chí lưu trữ tài liệu đơn giản—các nhà phát triển đều gặp cùng một rào cản: “Làm sao để lấy kết quả OCR vào định dạng mà API của tôi yêu thích?”  
@@ -229,8 +225,3 @@ Chúng ta đã đi qua một **aspose ocr example** hoàn chỉnh, đọc một 
 Nếu bạn đang tìm bước tiếp theo, hãy thử nối tutorial này với một **C# OCR tutorial** tải JSON lên Azure Cognitive Search, hoặc thử nghiệm trích xuất bảng từ hoá đơn. Khi đã có JSON trong tay, mọi khả năng đều mở ra.
 
 Có ý tưởng nào muốn chia sẻ? Để lại bình luận, fork repo, hoặc nhắn tôi trên GitHub. Chúc lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

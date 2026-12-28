@@ -84,10 +84,6 @@ title: Cara melakukan OCR pada gambar dengan Aspose OCR di Java
 url: /id/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada gambar – tutorial Java lengkap
 
 Jika Anda mencari cara yang andal untuk **how to perform OCR** pada file gambar menggunakan Java, Anda berada di tempat yang tepat. Dengan Aspose OCR untuk Java Anda dapat mengekstrak teks dari aset gambar dalam beberapa baris kode, meningkatkan akurasi dengan kamus khusus, dan mengaktifkan koreksi ejaan untuk membersihkan pemindaian yang berisik. Tutorial ini memandu Anda melalui setiap langkah—dari memuat gambar untuk OCR hingga mencetak teks yang telah dikoreksi—sehingga Anda dapat mengintegrasikan konversi gambar‑ke‑teks ke dalam aplikasi Anda hari ini.
@@ -308,11 +304,3 @@ public class SpellCorrectDemo {
 - [Lakukan OCR pada Gambar dengan Panduan Langkah demi Langkah Aspose OCR Java](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [Pra‑proses Gambar OCR di Java untuk Meningkatkan Akurasi Ekstrak Teks](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Cara Mengaktifkan GPU untuk OCR di Java Mengenali Teks dari Gambar](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

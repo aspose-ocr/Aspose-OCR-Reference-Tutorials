@@ -22,10 +22,6 @@ title: C#에서 중국어 텍스트 인식 – 완전 OCR 가이드
 url: /ko/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 중국어 텍스트 인식 – 완전 OCR 가이드
 
 스캔한 문서에서 **중국어 텍스트 인식**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—다국어 이미지를 다룰 때 개발자들은 이 문제에 자주 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose.OCR만 있으면 JPG를 텍스트로 변환하고, 이미지에서 텍스트를 추출하며, JPG에서 텍스트를 즉시 읽을 수 있다는 것입니다.
@@ -223,8 +219,3 @@ dotnet run
 다음 도전 과제가 준비되셨나요? 이미지 폴더를 일괄 처리하거나, 다른 언어 팩을 실험하거나, OCR 결과를 번역 API와 연결해 보세요. Aspose.OCR과 .NET 라이브러리를 결합하면 가능성은 무한합니다.
 
 이 가이드가 도움이 되었다면 공유하고, 댓글을 남기며, 이미지 처리와 문서 자동화에 관한 다른 튜토리얼도 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

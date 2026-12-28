@@ -22,10 +22,6 @@ title: Jak extrahovat text z PDF pomocí OCR – Kompletní krok za krokem prův
 url: /cs/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z PDF pomocí OCR – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak extrahovat PDF** soubory, které jsou ve skutečnosti jen naskenované obrázky? Nejste sami – mnoho vývojářů narazí na tuto překážku, když potřebují prohledávat obsah, ale mají jen PDF obsahující obrázky. Dobrá zpráva? Několik řádků kódu a solidní OCR knihovna dokážou proměnit tyto obrázkové PDF na čistý text během chvilky.  
@@ -218,8 +214,3 @@ Další kroky? Vyzkoušejte přepnutí výchozího režimu enginu na nastavení 
 ![how to extract pdf example](images/ocr_flowchart.png){alt="diagram pracovního postupu jak extrahovat PDF"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

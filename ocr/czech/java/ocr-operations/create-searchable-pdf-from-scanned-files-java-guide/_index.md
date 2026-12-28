@@ -23,10 +23,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaných souborů – Java průvod
 url: /cs/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF ze skenovaných souborů – průvodce v Javě
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze zásoby skenovaných obrázků, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když jejich workflow dokumentů vyžaduje možnost vyhledávat text. Dobrá zpráva? Několika řádky Java a Aspose OCR můžete obyčejný skenovaný PDF převést na plně prohledávatelný dokument během několika sekund.
@@ -190,8 +186,3 @@ Začali jsme s problémem převodu obyčejného skenovaného dokumentu na něco,
 * **Kombinace s textovou analytikou** — nasajte extrahovaný text do NLP pipeline pro automatickou klasifikaci nebo redakci.
 
 Klidně experimentujte s různými jazyky, dolaďte nastavení GPU nebo zapojte kód do existujícího dokumentového pipeline. Pokud narazíte na jakékoli potíže, zanechte komentář níže — šťastné OCRování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

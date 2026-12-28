@@ -23,10 +23,6 @@ title: C# में OCR कैसे करें – Aspose OCR का उप�
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – Aspose OCR का उपयोग करके इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **how to perform OCR** C# में बिना सिर दर्द हुए? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन किए गए फ़ॉर्म, रसीदें, या हाथ से लिखे नोट्स से टेक्स्ट निकालने में दिक्कत होती है। अच्छी खबर? Aspose OCR के साथ आप **extract text from image** फ़ाइलों को केवल कुछ लाइनों के कोड से निकाल सकते हैं।
@@ -197,8 +193,3 @@ namespace AsposeOcrDemo
 हैप्पी कोडिंग, और आपकी OCR परिणाम हमेशा सटीक रहें! 
 
 ![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

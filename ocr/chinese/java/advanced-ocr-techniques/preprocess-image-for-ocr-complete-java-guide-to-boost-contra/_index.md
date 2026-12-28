@@ -61,10 +61,6 @@ title: 如何提升 OCR – 使用 Aspose 在 Java 中进行图像预处理
 url: /zh/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 预处理图像用于 OCR – 完整 Java 指南
 
 是否曾经需要 **预处理图像用于 OCR**，却不确定哪些设置真的会产生差异？你并不孤单。大多数开发者会把图像直接扔给 OCR 引擎并期待奇迹发生，结果却得到乱码输出。在本教程中，我们将通过一个实用的端到端示例，**提升图像对比度**、调整 **对比度水平**，并最终使用 Aspose OCR for Java **从图像中识别文本**。
@@ -268,11 +264,3 @@ Hello World!
 - [Extract Text From Image With Aspose Ocr Java Guide](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Recognize Text Image Using Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Create Ocr Engine Java Recognize Text From Large Images](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

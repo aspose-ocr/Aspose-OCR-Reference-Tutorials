@@ -51,10 +51,6 @@ title: Lakukan OCR pada PDF dengan Python – Panduan Lengkap
 url: /id/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada PDF dengan Python – Panduan Lengkap
 
 Pernah perlu **melakukan OCR pada PDF** tetapi tidak yakin harus mulai dari mana? Mungkin Anda memiliki tumpukan kontrak yang dipindai, atau satu buku panduan tebal yang menolak bekerja dengan pengekstrak teks biasa Anda. Singkatnya, Anda ingin **memuat PDF untuk OCR**, mengambil teksnya, dan mendapatkan pratinjau cepat—semua tanpa menghabiskan memori mesin Anda.
@@ -298,14 +294,8 @@ J: Tentu saja. Ganti pemanggilan `aocr` dengan `pytesseract.image_to
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cara Mengekstrak Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Cara mengekstrak teks dari gambar dari URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

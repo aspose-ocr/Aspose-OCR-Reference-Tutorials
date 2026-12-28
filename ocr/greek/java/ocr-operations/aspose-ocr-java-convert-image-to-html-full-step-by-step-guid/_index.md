@@ -61,10 +61,6 @@ title: Μετατροπή εικόνας σε HTML με Aspose OCR Java – πλ
 url: /el/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή εικόνας σε HTML με Aspose OCR Java – πλήρης οδηγός βήμα‑βήμα
 
 Ever needed to **convert image to HTML** so a scanned picture can be displayed directly in a browser? Maybe you’re building a document‑management portal and you want the browser to render the extracted layout without first generating a PDF. In my experience, the fastest way to get there is to let Aspose’s OCR engine do the heavy lifting and ask it for HTML output.  
@@ -316,10 +312,3 @@ If you hit any snags—maybe a language pack missing or a bizarre layout—feel 
 - [Μετατροπή εικόνας σε κείμενο με Aspose Ocr Java Βήμα προς βήμα](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [Εξαγωγή κειμένου από εικόνα με Aspose Ocr Java Οδηγός](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Παράδειγμα Aspose Ocr Java: Γρήγορη μετατροπή εικόνας σε κείμενο](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

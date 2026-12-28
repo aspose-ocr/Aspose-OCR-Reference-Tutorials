@@ -22,10 +22,6 @@ title: 'دروس بايثون للتعرف الضوئي على الأحرف: ا�
 url: /ar/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج Python OCR – تحويل الصور إلى نص قابل للتحرير
 
 هل تبحث عن **python ocr tutorial** يعمل فعلاً؟ في هذا الدليل سنرشدك إلى استخراج النص من صورة باستخدام Aspose OCR، بحيث يمكنك **convert image to text python** ببضع أسطر فقط. سواء كان المصدر JPEG أو BMP أو PNG معقد يحتوي على أحرف سيريليكية، فإن الخطوات تبقى نفسها.
@@ -189,8 +185,3 @@ if __name__ == "__main__":
 ما التالي؟ جرّب استبدال Aspose ببديل مفتوح المصدر مثل Tesseract لمقارنة الدقة، أو ربط خطوة OCR بمعالجة اللغة الطبيعية (NLTK، spaCy) لاستخراج الكيانات من المستندات الممسوحة. السماء هي الحد، ومع هذا الدرس تحت حزامك أنت جاهز للاستكشاف.
 
 هل لديك أسئلة أو صادفت صورة غريبة؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

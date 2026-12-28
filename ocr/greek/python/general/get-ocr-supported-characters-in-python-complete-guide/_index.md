@@ -61,10 +61,6 @@ title: Αποκτήστε τους χαρακτήρες που υποστηρί�
 url: /el/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση χαρακτήρων OCR που υποστηρίζονται σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **get OCR supported characters** για μια συγκεκριμένη γλώσσα όταν πειραματίζεστε με μια μηχανή OCR; Δεν είστε μόνοι. Είτε δημιουργείτε έναν σαρωτή αποδείξεων είτε έναν πολυγλωσσικό αναλυτή εγγράφων, η γνώση των ακριβών γλυφών που μπορεί να αναγνωρίσει η μηχανή σας είναι εξαιρετικά χρήσιμη. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — εγκατάσταση της βιβλιοθήκης, ρύθμιση της γλώσσας και τελικά εμφάνιση των χαρακτήρων — ώστε να μπορείτε να εντοπίσετε σφάλματα και να βελτιστοποιήσετε τη γραμμή OCR σε λίγα λεπτά.
@@ -286,8 +282,3 @@ code_points = [hex(ord(ch)) for ch in supported_chars]
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

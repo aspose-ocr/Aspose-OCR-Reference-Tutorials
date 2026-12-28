@@ -52,10 +52,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือ Aspose OCR Java – คำแนะนำและตัวอย่างครบถ้วน
 
 ## บทนำ
@@ -146,11 +142,3 @@ A: ทำการประมวลผลภาพล่วงหน้า (ไ
 - [รับรู้ข้อความจากภาพด้วย Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธีตั้งค่าใบอนุญาตและตรวจสอบใบอนุญาต Aspose.OCR ใน Java](/ocr/java/ocr-basics/set-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

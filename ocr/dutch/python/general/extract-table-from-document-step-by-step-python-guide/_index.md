@@ -22,10 +22,6 @@ title: Tabel extraheren uit document – Stapsgewijze Python‑gids
 url: /nl/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel extraheren uit document – Complete Python Tutorial
 
 Ever needed to **extract table from document** but weren't sure where to start? You're not the only one—many developers hit the same wall when dealing with PDFs that hide data inside tables. In this tutorial we’ll walk through a practical, end‑to‑end solution that not only shows **how to read tables from pdf** files, but also demonstrates **how to iterate table rows** so you can pipe the data wherever you need.
@@ -212,8 +208,3 @@ Next steps you might explore:
 - Using the same pipeline to **write tables back** into a new PDF (reverse flow).  
 
 Give the script a spin with a few of your own PDFs and see how quickly you can turn static tables into actionable data. Happy extracting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Python OCR로 이미지에서 텍스트 추출 – 완전 가이드
 url: /ko/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 (Python OCR) – 완전 가이드
 
 이미지를 **텍스트로 추출**해야 하는데 여러 언어를 자동으로 처리할 수 있는 라이브러리를 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—개발자들은 국제 문서, 영수증, 스캔한 전단지를 다룰 때 *OCR 텍스트를 어떻게 추출하나요* 라는 질문을 자주 합니다. 이번 튜토리얼에서는 이미지에서 텍스트를 추출할 뿐만 아니라 **언어를 자동으로 감지**하는 실용적인 Python 예제를 단계별로 살펴보겠습니다. 다국어 이미지 OCR을 손쉽게 구현할 수 있습니다.
@@ -209,8 +205,3 @@ Welcome to our multilingual brochure.
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

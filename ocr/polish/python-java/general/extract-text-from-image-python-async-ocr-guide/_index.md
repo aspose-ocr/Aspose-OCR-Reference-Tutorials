@@ -20,10 +20,6 @@ title: Wyodrębnianie tekstu z obrazu w Pythonie – Asynchroniczny przewodnik O
 url: /pl/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Pythonie – Przewodnik po asynchronicznym OCR
 
 Czy kiedykolwiek potrzebowałeś **extract text from image Python** w skryptach, ale utknąłeś przy części OCR? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy mają zeskanowany dokument i chcą zamienić go w tekst przeszukiwalny, nie wyrywając sobie włosów.
@@ -186,8 +182,3 @@ Masz teraz solidne rozwiązanie **extract text from image Python**, które wykor
 - Integrację z frameworkiem webowym, takim jak FastAPI, w celu stworzenia usługi OCR typu REST.  
 
 Miłego kodowania i ciesz się przekształcaniem zeskanowanych obrazów w przeszukiwalny, edytowalny tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Text aus Bild extrahieren Java – Bild für OCR laden
 url: /de/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild mit Java extrahieren – Vollständiger Leitfaden
 
 Haben Sie jemals **extract text from image java** benötigt, wussten aber nicht, welche Bibliothek Sie wählen sollten? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie versuchen, ein Bild für OCR zu laden und dann den Rohtext in einem schwer zu verarbeitenden Format erhalten.  
@@ -223,8 +219,3 @@ Probieren Sie es aus, passen Sie die Einstellungen an Ihre spezifischen Dokument
 ![extract text from image java](placeholder-image.png "extract text from image java")
 
 *Abbildung: Visuelle Darstellung der OCR‑Pipeline – vom Bilddatei zum JSON‑Ausgabe.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

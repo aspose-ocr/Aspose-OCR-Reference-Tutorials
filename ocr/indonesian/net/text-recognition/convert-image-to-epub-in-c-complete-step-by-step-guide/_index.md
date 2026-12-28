@@ -44,10 +44,6 @@ title: Mengonversi Gambar ke ePub dengan C# – Panduan Lengkap Langkah demi Lan
 url: /id/net/text-recognition/convert-image-to-epub-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke ePub dengan C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **mengonversi gambar ke ePub** tetapi tidak yakin pustaka mana yang memungkinkan Anda melakukannya tanpa tutorial ribuan baris? Anda tidak sendirian. Kebanyakan pengembang menemui kebuntuan saat mencoba mengubah halaman yang dipindai menjadi ePub yang terformat rapi, terutama ketika sumbernya hanya PNG atau JPEG.  
@@ -307,14 +303,8 @@ Selamat coding, semoga konversi ePub Anda cepat dan bersih!
 
 ![Diagram yang menunjukkan alur dari file gambar → mesin OCR → output ePub (teks alternatif: alur kerja mengonversi gambar ke epub)](https://example.com/convert-image-to-epub-diagram.png)
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

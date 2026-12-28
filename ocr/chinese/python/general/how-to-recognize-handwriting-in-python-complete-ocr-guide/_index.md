@@ -40,10 +40,6 @@ title: 如何在 Python 中识别手写文字 – 完整 OCR 指南
 url: /zh/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中识别手写文字 – 完整 OCR 指南
 
 有没有想过 **如何识别手写文字**，比如你手机拍摄的照片？你并不孤单。许多开发者在需要提取手写笔记、签名或涂鸦进行数据录入时都会遇到同样的难题。好消息是，只需几行 Python 代码，你就能把凌乱的扫描件转化为整洁、可搜索的文本。
@@ -203,7 +199,6 @@ if __name__ == "__main__":
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言，我们一起排查。*
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术之上进一步扩展。每篇资源都提供完整可运行的代码示例以及逐步解释，助你掌握更多 API 功能并探索替代实现方式。
@@ -211,8 +206,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose OCR 从流中执行图像文本提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

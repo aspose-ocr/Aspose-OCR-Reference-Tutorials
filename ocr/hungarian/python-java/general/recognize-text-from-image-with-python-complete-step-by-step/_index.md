@@ -45,10 +45,6 @@ title: Képről szöveg felismerése Python‑nal – Teljes lépésről‑lép�
 url: /hu/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Teljes Python OCR útmutató
 
 Valaha is elgondolkodtál, hogyan **szöveget lehet felismerni képről** anélkül, hogy felhőszolgáltatásért fizetnél? Nem vagy egyedül. Akár régi nyugtákat digitalizálsz, akár képernyőképek feliratait szeretnéd kinyerni, egy kép szerkeszthető szöveggé alakítása hasznos képesség.
@@ -260,8 +256,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

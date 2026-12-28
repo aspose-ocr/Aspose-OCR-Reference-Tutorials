@@ -50,10 +50,6 @@ title: Como inicializar IA com download automático e camadas de GPU
 url: /pt/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como inicializar IA com download automático e camadas GPU
 
 Como inicializar IA é o primeiro passo quando você deseja executar grandes modelos de linguagem em seu próprio hardware. Habilitar o download automático garante que os arquivos de modelo necessários sejam obtidos sem etapas manuais, o que acelera os ciclos de desenvolvimento. Este tutorial mostra como configurar o AsposeAI, definir o caminho do modelo, habilitar o download automático e especificar camadas GPU para inferência mais rápida.
@@ -251,17 +247,10 @@ Cada um desses tópicos se baseia nos conceitos de configuração abordados aqui
 
 ---
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Lista de modelos de aprendizado de máquina com Python – Guia rápido](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Como corrigir a inclinação de imagem – Guia de OCR acelerado por GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Como definir a contagem de threads para melhorar a precisão do OCR em .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

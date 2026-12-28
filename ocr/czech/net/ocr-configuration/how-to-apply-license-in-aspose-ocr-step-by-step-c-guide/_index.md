@@ -55,10 +55,6 @@ title: Jak nastavit licenci Aspose v C# – kompletní průvodce
 url: /cs/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit licenci Aspose v C# – kompletní průvodce
 
 Pokud potřebujete **nastavit licenci Aspose C#** pro knihovnu OCR a vyhnout se výchozím omezením zkušební verze, jste na správném místě. Tento tutoriál vás provede každým krokem – od načtení souboru `.lic` jako surových bajtů až po předání těchto bajtů do `MemoryStream` a nakonec volání `License.SetLicense`. Na konci budete mít znovupoužitelný úryvek, který funguje v konzolových aplikacích, webových službách, Azure Functions nebo jakémkoli projektu .NET 6+.
@@ -274,11 +270,3 @@ class LicenseDemo
 - [Jak zkontrolovat podporu jazyků OCR v C# – kompletní průvodce](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Jak povolit GPU pro Aspose OCR – krok za krokem](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku pomocí Aspose OCR – kompletní C# průvodce](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

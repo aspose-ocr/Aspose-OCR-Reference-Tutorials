@@ -25,10 +25,6 @@ title: Hogyan használjunk OCR-t C#-ban – Egyszerű szöveg kinyerése képekb
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#-ban – Egyszerű szöveg kinyerése képekből
 
 Gondolkodtál már azon, **hogyan használjunk OCR-t** egy .NET projektben anélkül, hogy natív könyvtárakkal küzdenél? Lehet, hogy van egy mappád beolvasott nyugtákkal, néhány képernyőképed cirill feliratokkal, vagy egyszerűen csak egy JPEG‑ből szeretnéd kinyerni a szöveget gyors elemzés céljából. A jó hír, hogy az Aspose OCR-val ez a folyamat gyerekjáték.
@@ -224,8 +220,3 @@ foreach (var line in ocrResult.Lines)
 Most már tudod, **hogyan használjunk OCR-t** C#‑ban **egyszerű szöveg** kinyerésére JPEG‑ből, megmutattuk a **load image for OCR** lépéseket, a **recognize text jpg** folyamatot, és még a **cirill szöveg** kinyerését is. A minta teljesen működőképes, csak egyetlen NuGet csomagra van szüksége, és könnyen bővíthető többnyelvű dokumentumok, kötegelt feladatok vagy valós‑időben történő beolvasás kezelésére.
 
 Készen állsz a következő kihívásra? Próbáld ki az arab nyelvet a cirill helyett, kísérletezz az `AutoRotate` kapcsolóval, vagy integráld a kimenetet egy keresőindexbe. A lehetőségek végtelenek
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

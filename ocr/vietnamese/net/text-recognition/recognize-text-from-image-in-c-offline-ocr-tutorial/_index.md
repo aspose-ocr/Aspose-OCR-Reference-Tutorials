@@ -24,10 +24,6 @@ title: Nhận dạng văn bản từ hình ảnh trong C# – Hướng dẫn OCR
 url: /vi/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn OCR Offline hoàn chỉnh
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** khi ứng dụng của mình chạy trên máy không có kết nối internet chưa? Có thể bạn đang xây dựng một máy quét thiết bị hiện trường, một kiosk bảo mật, hoặc chỉ muốn tránh độ trễ của các dịch vụ đám mây. Trong tutorial này, chúng ta sẽ đi qua một chương trình C# độc lập **nhận dạng văn bản từ hình ảnh** bằng Aspose OCR, và cũng sẽ chỉ cho bạn cách **trích xuất văn bản từ png** và **tải hình ảnh cho ocr** một cách đúng đắn khi các tài nguyên nằm trên đĩa.
@@ -238,8 +234,3 @@ Nếu bạn muốn biết cách xử lý PDF, hãy xem hướng dẫn “nhận 
 ---
 
 *Chúc lập trình vui! Nếu gặp khó khăn, hãy để lại bình luận bên dưới—tôi sẽ cố gắng giúp bạn lấy được văn bản từ bất kỳ hình ảnh nào, dù nó có khó khăn đến đâu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

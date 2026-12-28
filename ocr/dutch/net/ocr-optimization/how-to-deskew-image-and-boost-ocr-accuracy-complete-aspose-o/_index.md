@@ -73,10 +73,6 @@ title: Hoe een afbeelding rechtzetten en de OCR‑nauwkeurigheid verbeteren – 
 url: /nl/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeelding kantelen en OCR‑nauwkeurigheid verbeteren – Complete Aspose OCR‑gids
 
 Hoe je een afbeelding kantelt is vaak de eerste hindernis wanneer je betrouwbare OCR‑resultaten nodig hebt. In deze gids lopen we stap voor stap door hoe je een afbeelding voor OCR kunt voorbewerken met de Aspose.OCR‑bibliotheek, van het laden van de afbeelding voor OCR tot het herkennen van tekst uit de afbeelding en uiteindelijk hoe je OCR‑nauwkeurigheid verbetert met een slimme filter‑pipeline.
@@ -300,8 +296,3 @@ Probeer het, experimenteer met extra filters, en zie hoe je OCR‑resultaten spr
 - [Afbeelding voor OCR voorbewerken met Aspose.OCR‑filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Hoe OCR‑afbeelding – OCR uitvoeren op afbeelding in OCR‑afbeeldingsherkenning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

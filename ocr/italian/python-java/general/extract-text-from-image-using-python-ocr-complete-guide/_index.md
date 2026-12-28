@@ -51,10 +51,6 @@ title: Estrai il testo da un'immagine usando OCR Python – Guida completa
 url: /it/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da immagine usando Python OCR – Guida completa
 
 Ti è mai capitato di dover **estrarre testo da un'immagine** ma non eri sicuro quale libreria potesse gestire più lingue automaticamente? Non sei solo: gli sviluppatori chiedono continuamente *come estrarre testo OCR* quando si tratta di documenti internazionali, ricevute o volantini scansionati. In questo tutorial percorreremo un esempio pratico in Python che non solo estrae testo da un'immagine ma **rileva anche la lingua** al volo, rendendo l'OCR multilingue un gioco da ragazzi.
@@ -211,8 +207,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

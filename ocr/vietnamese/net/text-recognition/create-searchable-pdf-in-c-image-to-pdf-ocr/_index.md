@@ -24,10 +24,6 @@ title: Tạo PDF có thể tìm kiếm bằng C# – Chuyển ảnh sang PDF b�
 url: /vi/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong C# – Chuyển ảnh sang PDF OCR
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một tài liệu đã quét nhưng không chắc bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình văn phòng, một PDF có thể tìm kiếm là sự khác biệt giữa một tệp vô ích và một kho lưu trữ có thể tìm kiếm.  
@@ -240,8 +236,3 @@ Nếu bạn đã sẵn sàng tiến xa hơn, hãy thử:
 
 * **Convert TIFF to PDF** cho các kho lưu trữ không thể tìm kiếm (chỉ cần bỏ qua bước OCR).  
 * Thử nghiệm với **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

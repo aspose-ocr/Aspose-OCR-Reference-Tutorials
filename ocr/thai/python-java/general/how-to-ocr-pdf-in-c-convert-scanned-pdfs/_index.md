@@ -23,10 +23,6 @@ title: วิธีทำ OCR PDF ด้วย C# – แปลง PDF ที่
 url: /th/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR PDF ใน C# – แปลง PDF ที่สแกน
 
 เคยต้องการ **how to OCR PDF** แต่ติดอยู่กับไฟล์สแกนที่ไม่ยอมทำงาน? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการแปลงใบแจ้งหนี้เป็นดิจิทัลหรือการเก็บบันทึกประวัติ—คุณจะเจอกับกองรูปภาพที่ฝังอยู่ใน PDF และวิธีเดียวที่จะทำให้สามารถค้นหาได้คือการทำ OCR กับมัน.  
@@ -202,8 +198,3 @@ namespace OcrPdfDemo
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ PDF ของคุณสามารถค้นหาได้เสมอ! 
 
 ![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

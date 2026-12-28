@@ -56,10 +56,6 @@ title: Java에서 혼합 언어 OCR – 완전한 단계별 가이드
 url: /ko/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 혼합 언어 OCR – 완전 단계별 가이드
 
 Java에서 **mixed language OCR**이 필요했지만 어떻게 구현해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 영어와 말라얄람어가 번갈아 나타나는 오래된 문서를 디지털화하든, 여러 스크립트를 지원하는 스캐너 앱을 만들든, 도전은 현실적입니다. 이 튜토리얼에서는 두 언어가 포함된 비트맵에서 **OCR 텍스트를 얻는** 방법을, 간결한 **image to text Java** 워크플로우를 사용해 정확히 보여드립니다.
@@ -262,8 +258,3 @@ Java에서 **mixed language OCR** 파이프라인을 처음부터 끝까지 다�
 - [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

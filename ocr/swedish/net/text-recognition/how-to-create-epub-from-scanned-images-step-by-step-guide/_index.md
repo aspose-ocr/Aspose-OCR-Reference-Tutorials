@@ -25,10 +25,6 @@ title: Hur man skapar ePub från skannade bilder – Steg‑för‑steg‑guide
 url: /sv/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du ePub från skannade bilder – Komplett C#‑handledning
 
 Har du någonsin undrat **hur man skapar ePub** från ett foto av en boksida? Du är inte ensam. Många utvecklare behöver omvandla äldre pappersböcker till digitala ePub‑filer, men processen känns ofta som att lägga ihop ett pussel utan bild.  
@@ -286,8 +282,3 @@ Nästa steg, försök utöka handledningen: lägg till en innehållsförteckning
 
 *Bild som illustrerar arbetsflödet (alt‑text: “hur man skapar epub från skannad bild med Aspose OCR och ePub‑bibliotek”)*
 ![hur man skapar epub från skannad bild med Aspose OCR och ePub‑bibliotek](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

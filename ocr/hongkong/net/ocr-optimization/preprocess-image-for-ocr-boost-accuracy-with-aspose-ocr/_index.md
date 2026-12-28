@@ -20,10 +20,6 @@ title: 為 OCR 預處理圖像 – 使用 Aspose OCR 提升準確度
 url: /zh-hant/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 預處理影像以進行 OCR – 完整的 C# 教學
 
 是否曾需要 **preprocess image for OCR** 但不確定哪些濾鏡真的有效？你並不孤單——掃描的頁面常常歪斜、斑點或雜訊過多，這會干擾任何 OCR 引擎。  
@@ -167,8 +163,3 @@ Thank you for your business!
 準備好進一步了嗎？試著將輸出寫入 CSV、推送至搜尋索引，或嘗試其他 Aspose 濾鏡，如 `ContrastFilter` 或 `SharpenFilter`。只要結合穩健的前處理與強大的 OCR 引擎，可能性無限。
 
 祝程式開發順利，願你的掃描檔永遠清晰！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

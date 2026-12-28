@@ -46,10 +46,6 @@ title: Přednačtení OCR zdrojů v Aspose.OCR – Kompletní průvodce nastaven
 url: /cs/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přednačtení OCR zdrojů v Aspose.OCR – Kompletní průvodce nastavením
 
 Už jste se někdy zamysleli, jak **přednačíst OCR zdroje**, aby vaše aplikace mohla rozpoznávat text okamžitě, i offline? Nejste v tom sami. Mnoho vývojářů narazí na problém, když první volání OCR se pokouší načíst jazykové balíčky za běhu, což způsobuje zbytečnou latenci. V tomto tutoriálu projdeme přesně kroky k **setup OCR engine** s Aspose.OCR a také vám ukážeme, jak **download OCR data** pro další jazyky podle potřeby.
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

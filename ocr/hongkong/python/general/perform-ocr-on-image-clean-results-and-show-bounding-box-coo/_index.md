@@ -21,10 +21,6 @@ title: 對圖像執行 OCR – 清理結果並顯示邊框座標
 url: /zh-hant/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 清理結果並顯示邊界框座標
 
 有沒有過想 **在圖像上執行 OCR** 卻得到一堆雜亂文字，且不清楚每個字在圖片中的位置？你並不孤單。無論是發票數位化、收據掃描，或是簡單的文字擷取，取得原始 OCR 輸出只是第一道關卡。好消息是，你可以清理這些輸出，並立即看到每個區域的邊界框座標，且不需要寫大量樣板程式碼。
@@ -176,8 +172,3 @@ python perform_ocr.py sample_invoice.jpg
 若在實作過程中遇到怪異情況，請記得：最關鍵的勝利往往來自穩固的後處理步驟；乾淨的字串遠比一堆原始字符更易於操作。
 
 祝程式開發順利，願你的 OCR 流程永遠保持整潔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

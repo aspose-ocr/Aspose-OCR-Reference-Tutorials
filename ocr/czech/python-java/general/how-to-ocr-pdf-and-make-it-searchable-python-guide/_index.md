@@ -24,10 +24,6 @@ title: Jak provést OCR PDF a učinit jej prohledávatelným – Průvodce v Pyt
 url: /cs/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR PDF a učinit jej prohledávatelným – Průvodce v Pythonu
 
 Už jste se někdy zamysleli nad tím, **jak OCR PDF** soubory, aniž byste utráceli majlant za komerční software? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést naskenovanou smlouvu, fakturu nebo jakýkoli PDF založený na obrázcích na prohledávatelný dokument. Dobrá zpráva? S několika řádky Pythonu a Aspose OCR můžete převést naskenovaný PDF, extrahovat text z PDF a nakonec učinit PDF prohledávatelným během minut.
@@ -206,8 +202,3 @@ Máte další otázky ohledně **ocr scanned pdf python** nebo potřebujete pomo
 --- 
 
 ![how to ocr pdf example](image-placeholder.png){alt="příklad, jak OCR PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

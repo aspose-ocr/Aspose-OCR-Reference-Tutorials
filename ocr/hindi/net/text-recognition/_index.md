@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पाठ पहचान
 
 ## परिचय
@@ -31,7 +27,6 @@ url: /hi/net/text-recognition/
 
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [C# में Aspose.OCR के साथ OCR छवि को JSON में बदलें](./how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/)
 Aspose.OCR का उपयोग करके C# में OCR छवि को JSON फ़ॉर्मेट में परिवर्तित करने की चरण‑दर‑स्टेप गाइड।
@@ -211,12 +206,6 @@ Aspose OCR का उपयोग करके C# में छवियों �
 ### [C# में बैच OCR छवियां – टेक्स्ट निकालने के लिए पूर्ण गाइड](./batch-ocr-images-in-c-full-guide-to-extract-text/)
 C# में कई छवियों को एक साथ OCR करके टेक्स्ट निकालने की पूरी प्रक्रिया सीखें।
 
-
-
-
-
-
-
 ### [C# में छवि को टेक्स्ट में परिवर्तित करें – पूर्ण OCR गाइड](./convert-image-to-text-in-c-complete-ocr-guide/)
 C# में इमेज को टेक्स्ट में बदलने के लिए Aspose.OCR के साथ चरण‑दर‑स्तर पूर्ण गाइड।
 ### [C# में OCR कैसे करें – Aspose OCR के साथ इमेज से टेक्स्ट निकालें](./how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
@@ -303,9 +292,6 @@ C# में Aspose OCR के साथ सिरिलिक भाषा क�
 C# में Aspose.OCR मॉडल डाउनलोड करके PNG छवियों से तेज़ी से टेक्स्ट निकालें।
 ### [C# में Aspose.OCR का उपयोग करके इमेज से टेक्स्ट निकालें](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
 Aspose.OCR के साथ C# में इमेज से टेक्स्ट निकालने की चरण‑दर‑स्टेप गाइड।
-
-
-
 
 ### [C# में Aspose OCR के साथ छवि से टेक्स्ट पहचानें](./how-to-recognize-text-from-image-with-aspose-ocr-in-c/)
 Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालने की चरण‑दर‑स्टेप मार्गदर्शिका।
@@ -757,9 +743,3 @@ C# में Aspose.OCR का उपयोग करके इमेज पर 
 Aspose OCR का उपयोग करके C# में JPG छवि को टेक्स्ट में बदलने की चरण‑दर‑स्टेप गाइड।
 
 ### [C# में Aspose OCR के साथ इमेज पर OCR कैसे करें](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

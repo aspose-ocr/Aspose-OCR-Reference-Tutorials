@@ -23,10 +23,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar di C# – Panduan Langkah demi Lan
 url: /id/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar di C# – Panduan Lengkap
 
 Pernah perlu **membuat PDF yang dapat dicari** dari faktur yang dipindai tetapi tidak ingin mengetik semuanya secara manual? Anda bukan satu-satunya. Dalam banyak alur kerja kantor, mengubah pemindaian bitmap menjadi PDF yang sebenarnya dapat dicari adalah masalah harian. Kabar baik? Dengan beberapa baris C# dan pustaka OCR & PDF dari Aspose, Anda dapat mengotomatisasi seluruh proses—tanpa perlu menyalin‑tempel manual.
@@ -281,8 +277,3 @@ Kami baru saja menunjukkan cara **membuat PDF yang dapat dicari** dari gambar bi
 Siap untuk langkah selanjutnya? Cobalah memperluas kode untuk memproses batch folder kwitansi, atau mengintegrasikannya ke dalam API web yang mengembalikan PDF yang dapat dicari secara langsung. Anda juga dapat bereksperimen dengan font berbeda, menambahkan metadata, atau bahkan menyematkan skor kepercayaan OCR sebagai anotasi PDF untuk jejak audit.
 
 Jika Anda menemukan panduan ini berguna, beri bintang, bagikan kepada rekan tim, atau tinggalkan komentar dengan modifikasi Anda sendiri. Selamat coding, dan semoga PDF Anda selalu dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

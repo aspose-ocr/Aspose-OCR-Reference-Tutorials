@@ -22,10 +22,6 @@ title: Jak rozpoznávat obrázky – Automatizujte pipeline pro rozpoznávání 
 url: /cs/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznávat obrázky – Automatizace pipeline pro rozpoznávání obrázků
 
 Už jste se někdy ptali, **jak rozpoznávat obrázky** bez psaní tisíc řádků kódu? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když poprvé potřebují zpracovat desítky nebo stovky fotografií. Dobrá zpráva? S několika úhlednými kroky můžete spustit plnohodnotnou pipeline pro rozpoznávání obrázků, která dávkuje, spouští a uklízí vše sama.
@@ -238,8 +234,3 @@ Chcete jít dál? Vyzkoušejte následující kroky:
 - Připojte CSV zapisovač k úložišti v cloudu, abyste **automatizovali rozpoznávání obrázků** napříč distribuovanými pracovníky.  
 
 Klidně experimentujte, rozbíjejte věci a pak je opravujte — tak se opravdu zvládnou pipeline pro rozpoznávání obrázků. Pokud narazíte na problémy nebo máte nápady na vylepšení, zanechte komentář níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Rozpoznawanie tekstu z obrazu w Pythonie – Kompletny przewodnik konfigu
 url: /pl/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu w Python – Kompletny przewodnik konfiguracji
 
 Zastanawiałeś się kiedyś, jak **rozpoznaj tekst z obrazu** przy użyciu zaledwie kilku linijek Pythona? Nie jesteś sam. Niezależnie od tego, czy tworzysz skaner paragonów, cyfrowy dokumentator, czy prosty projekt hobbystyczny, możliwość **wyodrębnij tekst z obrazu** to umiejętność, która szybko się opłaca.  
@@ -262,8 +258,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazu – Rozpoznawanie linii z Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Jak wyodrębnić tekst z obrazu poprzez przygotowanie prostokątów w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: แปลง PDF เป็นข้อความด้วย Python OCR
 url: /th/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PDF เป็นข้อความด้วย Python OCR – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะ **แปลง PDF เป็นข้อความ** อย่างไรโดยไม่ต้องเหนื่อย? บางทีคุณอาจมีเอกสารสแกนหลายฉบับ เช่น สัญญา ใบแจ้งหนี้ หรืองานวิจัย และต้องการเวอร์ชันข้อความธรรมดาเพื่อทำการจัดทำดัชนีหรือวิเคราะห์ ข่าวดีคือเพียงไม่กี่บรรทัดของ Python ก็ทำงานหนักให้คุณได้
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Känn igen text från bild i C# – Fullständig OCR-motorhandledning
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känn igen text från bild i C# – Fullständig OCR‑motorhandledning
 
 Har du någonsin behövt **recognize text from image** men varit osäker på vilket C#‑bibliotek du ska välja? Du är inte ensam—utvecklare kämpar ständigt med att omvandla skannade kvitton, skärmdumpar eller handskrivna anteckningar till sökbar text. Den goda nyheten? Med en modern **OCR engine C#** kan du göra det på bara några rader, och sedan **convert image to JSON** eller **convert image to XML** för vidare bearbetning.
@@ -255,8 +251,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

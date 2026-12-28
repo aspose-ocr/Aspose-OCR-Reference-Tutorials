@@ -73,10 +73,6 @@ title: Spusťte OCR na obrázku pomocí Pythonu – Kompletní krok‑za‑kroke
 url: /cs/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku pomocí Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **spustit OCR na obrázku** soubory, ale nebyli jste si jisti, jak z nich získat spolehlivý text? Nejste sami – mnoho vývojářů narazilo na stejný problém, když extrahovaná slova vypadají nejistě a skóre důvěry je záhadou.  
@@ -332,8 +328,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit hodnotu prahu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

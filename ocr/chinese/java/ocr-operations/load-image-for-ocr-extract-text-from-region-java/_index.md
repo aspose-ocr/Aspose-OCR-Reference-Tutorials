@@ -50,10 +50,6 @@ title: 加载图像进行 OCR，从区域提取文本 – Java
 url: /zh/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载图像进行 OCR，从区域提取文本 – Java
 
 是否曾经需要**load image for OCR**，但不确定如何将扫描范围限制在你关心的部分？你并不孤单。在许多实际项目中——比如发票、表单或身份证——你只想**extract text from region**那些实际包含数据的区域，而不是整张图片。
@@ -230,8 +226,3 @@ public class RoiOcr {
 - [提取图像文本 – Aspose.OCR for Java 基础](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR 检测区域模式从图像提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR 按语言进行图像文本 OCR 的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

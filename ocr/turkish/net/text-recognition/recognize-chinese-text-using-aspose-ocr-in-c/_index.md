@@ -23,10 +23,6 @@ title: C#'da Aspose OCR kullanarak Çince metni tanıma
 url: /tr/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile C#'ta Çince Metin Tanıma
 
 Bir fotoğraftan **çince metin tanıma** ihtiyacınız oldu mu ama hangi kütüphaneyi seçeceğinizi bilemediniz? Yalnız değilsiniz—birçok geliştirici, Mandarin tabelaları, makbuzlar veya taranmış belgelerle ilk karşılaştıklarında bu engelle karşılaşıyor. İyi haber? Aspose OCR ile **çince metin tanıma** tamamen çevrim dışı yapabilirsiniz ve tüm süreç birkaç C# satırıyla rahatça sığar.
@@ -254,8 +250,3 @@ Sonraki adımda, **görüntüden metin çıkarma** PDF'leri, çoklu dil algılam
 Kodlamaktan keyif alın, ve bir sorunla karşılaşırsanız, Çince dil paketinin gerçekten yüklü olduğunu iki kez kontrol etmeyi unutmayın. Çevrim dışı **çince metin tanıma**'ya ilk denemenizde en yaygın sorun budur.
 
 ![OCR akışını gösteren diyagram (çince metin tanıma)](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Como habilitar GPU para Java OCR – Reconhecer texto a partir de imagem
 url: /pt/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar GPU para OCR em Java – reconhecer texto de imagem
 
 Já se perguntou **como habilitar GPU** ao fazer OCR em Java? Você não está sozinho—muitos desenvolvedores encontram um gargalo de desempenho ao processar documentos grandes e de alta resolução, como notas fiscais. A boa notícia? Com o Aspose OCR você pode mudar um único interruptor e deixar a placa gráfica fazer o trabalho pesado. Neste tutorial, vamos percorrer um **exemplo de java ocr** que carrega uma imagem, habilita o processamento GPU e extrai o texto de uma nota fiscal em um instante.
@@ -280,10 +276,3 @@ A: Não há um limite rígido, mas processar lotes extremamente grandes pode exi
 - [Extrair Texto de Imagem Java Guia Completo de OCR](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [Extrair Texto de Imagem com Aspose OCR Guia Rápido Java](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Como extrair texto de imagem a partir de URL usando Aspose.OCR para Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

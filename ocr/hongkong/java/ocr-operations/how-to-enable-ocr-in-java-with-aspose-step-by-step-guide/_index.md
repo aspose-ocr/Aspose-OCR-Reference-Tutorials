@@ -21,10 +21,6 @@ title: 如何在 Java 中啟用 Aspose OCR – 逐步指南
 url: /zh-hant/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose 啟用 OCR – 完整教學
 
 有沒有想過 **如何在 Java 專案中啟用 OCR** 而不必引入大量相依性？你並不孤單。許多開發者在需要掃描雜訊較多的影像、擷取文字，且仍想得到不錯的拼寫時，常會卡住。在本指南中，我們將逐步說明如何使用 Aspose OCR 函式庫 **啟用 OCR**、載入影像以進行 OCR，並讓內建的拼寫校正器發揮魔力。
@@ -216,8 +212,3 @@ System.out.println(fullText);
 盡情嘗試吧——切換語言、輸入手寫筆記，或與語言翻譯 API 結合。只要你正確掌握 **如何啟用 OCR**，就沒有什麼做不到的。
 
 *祝程式開發順利！若遇到問題，請在下方留言，我們會一起排除故障。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

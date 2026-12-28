@@ -24,10 +24,6 @@ title: πώς να κάνετε OCR με Python – Βασικό παράδει�
 url: /el/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR με Python – Βασικό Παράδειγμα OCR για Εξαγωγή Κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR με Python** όταν έχετε ένα σαρωμένο αρχείο TIFF στο γραφείο σας; Δεν είστε ο μόνος που κοιτάζει μια σειρά από αρχεία εικόνας και αναρωτιέται: «Πώς θα βγάλω τις λέξεις από αυτό;». Τα καλά νέα είναι ότι η μετατροπή μιας εικόνας σε απλό κείμενο είναι παιχνιδάκι με τη σωστή βιβλιοθήκη και μερικά σαφή βήματα.
@@ -188,8 +184,3 @@ Your scanned document’s text appears here, line by line.
 Έχετε ερωτήσεις για ειδικές περιπτώσεις, πακέτα γλωσσών ή βελτιστοποίηση απόδοσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
 ![πώς να κάνετε OCR με Python παράδειγμα](/images/ocr-python-example.png "Στιγμιότυπο οθόνης του αποτελέσματος του script OCR με Python")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

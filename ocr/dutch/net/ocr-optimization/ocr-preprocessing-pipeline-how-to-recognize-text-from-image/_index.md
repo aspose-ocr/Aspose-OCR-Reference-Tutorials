@@ -25,10 +25,6 @@ title: ocr-voorverwerkingspipeline – Hoe tekst uit een afbeelding te herkennen
 url: /nl/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – Complete C# Gids
 
 Heb je ooit moeite gehad om **tekst uit afbeelding** te herkennen die scheef, ruisachtig of gewoonweg moeilijk leesbaar is? Je bent niet de enige. In veel real‑world projecten heeft de ruwe foto die je van een scanner of telefooncamera krijgt wat extra zorg nodig voordat de OCR‑engine zijn werk kan doen.  
@@ -222,8 +218,3 @@ Veel programmeerplezier, en moge je OCR‑resultaten altijd accuraat zijn! 🚀
 ---
 
 ![Diagram van een ocr preprocessing pipeline die stappen toont: afbeelding laden → slimme deskew → ruisreductie → OCR → tekst output](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

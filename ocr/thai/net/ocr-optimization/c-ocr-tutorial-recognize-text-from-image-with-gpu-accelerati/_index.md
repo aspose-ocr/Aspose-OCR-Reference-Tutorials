@@ -23,10 +23,6 @@ title: บทเรียน OCR ด้วย C# – การจดจำข้
 url: /th/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – จดจำข้อความจากรูปภาพด้วยการเร่งความเร็ว GPU
 
 เคยต้องการ **c# ocr tutorial** ที่ทำงานได้จริงโดยไม่ต้องลองผิดลองถูกไม่มีที่สิ้นสุดหรือไม่? บางทีคุณอาจกำลังมองดูใบแจ้งหนี้ความละเอียดสูงและสงสัยว่าจะ **extract text from invoice** ไฟล์ได้ภายในไม่กี่วินาทีอย่างไร ข่าวดีคือคุณไม่ต้องสร้างล้อใหม่—Aspose.OCR ให้ API ที่สะอาดและเร่งด้วย GPU ที่ทำงานหนักให้คุณ
@@ -277,8 +273,3 @@ namespace GpuOcrDemo
 ```
 
 **Run it** (`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

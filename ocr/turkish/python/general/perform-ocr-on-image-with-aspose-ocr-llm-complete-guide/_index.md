@@ -33,10 +33,6 @@ title: Aspose OCR ve LLM ile Görüntüde OCR Yapma – Tam Kılavuz
 url: /tr/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR & LLM ile Görüntü Üzerinde OCR Gerçekleştirme – Tam Kılavuz
 
 Hiç **perform OCR on image** dosyalarıyla çalışmak isteyip “nereden başlamalıyım?” sorusunda takıldıysanız? Yalnız değilsiniz—birçok geliştirici belge otomasyonuna ilk kez başladığında bu duvara çarpar. İyi haber, Aspose OCR ve Hugging Face'ten hafif bir LLM ile bir faturanın ham taramasını sadece birkaç Python satırıyla temiz, aranabilir metne dönüştürebilirsiniz.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

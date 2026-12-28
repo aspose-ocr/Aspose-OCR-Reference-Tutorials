@@ -21,10 +21,6 @@ title: Cara OCR TIFF – Streaming TIFF Besar dan Mengekstrak Tile Teks di Java
 url: /id/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara ocr tiff – Streaming TIFF Besar dan Mengekstrak Tile Teks di Java
 
 Pernah bertanya‑tanya **how to ocr tiff** file yang terlalu besar untuk dimuat ke memori sekaligus? Anda bukan satu‑satunya. Banyak pengembang mengalami kendala ketika gambar TIFF mereka terbagi menjadi puluhan tile, dan pemanggilan `ocrEngine.recognize()` biasa justru gagal.  
@@ -227,8 +223,3 @@ Anda kini memiliki pemahaman yang kuat tentang **how to ocr tiff** menggunakan k
 Langkah selanjutnya? Coba ganti `"en"` dengan bahasa lain, atau bereksperimen dengan format gambar berbeda (`.png`, `.jpg`). Anda juga dapat mengalirkan hasil OCR langsung ke indeks pencarian atau generator PDF. Polanya tetap sama: streaming, menyatukan, mengenali.
 
 Punya pertanyaan tentang skala ratusan tile, atau butuh bantuan dengan penanganan error? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

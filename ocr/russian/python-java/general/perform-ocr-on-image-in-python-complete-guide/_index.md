@@ -30,10 +30,6 @@ title: Выполнить OCR на изображении в Python – Пол�
 url: /ru/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении в Python – Полное руководство
 
 Когда‑нибудь вам нужно было **perform OCR on image** файлы, но вы застряли уже на первой строке кода? Вы не одиноки. В этом руководстве мы покажем, как **load image for OCR**, настроить лёгкий **OCR engine**, и наконец **recognize text from PNG** всего несколькими командами.
@@ -193,7 +189,6 @@ Recognized text: SN12345
 
 ![Диаграмма, иллюстрирующая шаги выполнения OCR на изображении с помощью Python](https://example.com/ocr-flow.png "Диаграмма, показывающая, как выполнить OCR на изображении с помощью Python OCR engine")
 
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -201,8 +196,3 @@ Recognized text: SN12345
 - [Конвертировать изображение в текст – Выполнить OCR на изображении из URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Как использовать AspOCR: Предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

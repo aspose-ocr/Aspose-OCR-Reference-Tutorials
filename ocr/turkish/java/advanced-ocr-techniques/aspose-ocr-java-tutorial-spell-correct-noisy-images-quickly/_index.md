@@ -31,10 +31,6 @@ title: aspose ocr java öğreticisi – Gürültülü Görüntülerde Yazım Hat
 url: /tr/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Gürültülü Görüntüleri Hızlıca Yazım Düzeltme
 
 Bulanık, lekeli bir taramayı Java kullanarak net, okunabilir metne nasıl dönüştürebileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Bu **aspose ocr java tutorial** içinde lisansınızı nasıl yükleyeceğinizi, yazım düzeltmeyi nasıl etkinleştireceğinizi ve gürültülü bir resimden temiz dizgileri nasıl alacağınızı adım adım göstereceğiz.  
@@ -199,7 +195,6 @@ Kodu çalıştırın, farklı görüntülerle denemeler yapın ve yazım‑düze
 
 ![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -207,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java'da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
 - [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Java'da Görüntüden Metin Çıkarma – Aspose.OCR Detect Areas Modu ile](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

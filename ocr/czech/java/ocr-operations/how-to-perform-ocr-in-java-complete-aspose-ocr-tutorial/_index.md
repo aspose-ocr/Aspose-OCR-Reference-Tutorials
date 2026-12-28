@@ -23,10 +23,6 @@ title: Jak provést OCR v Javě – Kompletní tutoriál Aspose OCR
 url: /cs/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v Javě – Kompletní tutoriál Aspose OCR
 
 Už jste se někdy zamýšleli **jak provést OCR** na souboru PNG, aniž byste se museli zabývat nízkoúrovňovým zpracováním obrazu? Nejste v tom sami. V mnoha projektech – skenování faktur, digitalizace účtenek nebo jen získávání textu ze screenshotů – vývojáři potřebují spolehlivý způsob, jak **rozpoznat text z obrázku**. Dobrá zpráva? S Aspose OCR pro Javu můžete **převést obrázek na text** během několika řádků kódu.
@@ -226,8 +222,3 @@ Probrali jsme **jak provést OCR** v Javě pomocí Aspose OCR, od licencování 
 Neváhejte experimentovat s různými jazyky, DPI nastaveními a dávkovým zpracováním – tyto úpravy často rozhodují mezi nejistým prototypem a produkčním řešením. Pokud se vám tento průvodce líbil, podívejte se na naše tutoriály o **předzpracování obrazu pro OCR** a **integraci OCR výsledků s Elasticsearch** pro prohledávatelné archivy dokumentů.
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

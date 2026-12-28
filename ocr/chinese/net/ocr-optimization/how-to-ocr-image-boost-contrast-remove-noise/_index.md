@@ -20,10 +20,6 @@ title: 如何对图像进行 OCR：提升对比度，去除噪声
 url: /zh/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何进行图像 OCR – 提升对比度并去除噪声（C#）
 
 有没有想过 **如何进行图像 OCR**，但图片倾斜、颗粒感强或难以辨认？你并不孤单。在许多真实项目中——比如扫描收据或数字化旧文档——原始图片很少是完美的。好消息是，只需几行 C# 代码和 Aspose OCR，你就可以 **去除图像噪声**、**提升图像对比度**，并最终 **提取图像文字**，轻松搞定。
@@ -141,8 +137,3 @@ Thank you for your business!
 
 ### 能在 Web API 中运行吗？  
 完全可以。把相同的逻辑封装到 ASP.NET Core 控制器中，接受 `IFormFile`，并将 OCR 结果以 JSON 形式返回。记得在结束时释放 `Image` 对象以
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Exécuter la reconnaissance optique de caractères sur une image – Guid
 url: /fr/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter OCR sur image – Guide complet de l'extraction de texte structuré
 
 Vous avez déjà eu besoin de **run OCR on image** fichiers mais vous n'étiez pas sûr de comment conserver les positions exactes de chaque mot ? Vous n'êtes pas seul. Dans de nombreux projets—numérisation de reçus, digitalisation de formulaires ou tests d'interface utilisateur—vous avez besoin non seulement du texte brut mais aussi des boîtes englobantes qui indiquent où chaque ligne se trouve sur l'image.  
@@ -251,8 +247,3 @@ Vous disposez maintenant d'une solution solide et autonome pour **run OCR on ima
 Et ensuite ? Essayez de remplacer le moteur `aocr` par une autre bibliothèque (Tesseract, EasyOCR) et voyez comment leurs sorties structurées diffèrent. Expérimentez différentes stratégies de post‑processing, comme la correction orthographique ou des filtres regex personnalisés, pour améliorer la précision dans votre domaine. Et si vous construisez un pipeline plus large, envisagez de stocker les paires `(text, bounds)` dans une base de données pour des analyses ultérieures.
 
 Bon codage, et que vos projets OCR soient toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

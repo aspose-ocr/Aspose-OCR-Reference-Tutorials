@@ -24,10 +24,6 @@ title: Jak zlepšit OCR v C# – narovnání, odstranění šumu a otáčení ob
 url: /cs/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit OCR v C# – narovnání, odstranění šumu a otočení obrázků
 
 Už jste se někdy zamysleli nad **jak zlepšit OCR** výsledky při práci s roztřepenými, zrnitými skeny? Nejste v tom sami. Většina vývojářů narazí na problém, když OCR engine vrátí nesmysly, protože zdrojový obrázek je nakloněný nebo posetý špičkami. Dobrá zpráva? Pouhých pár řádků C# vám umožní automaticky narovnat stránku, odstranit šum a zvýšit přesnost rozpoznávání.
@@ -210,8 +206,3 @@ Pokud máte zájem o techniky **c# deskew image** mimo Aspose, podívejte se na 
 ---
 
 A to je vše! Nyní máte solidní, připravený přístup pro **how to improve OCR** v C#. Pohrávejte si s nastavením, přidejte další obrázky a sledujte, jak se kvalita rozpoznávání zvyšuje. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

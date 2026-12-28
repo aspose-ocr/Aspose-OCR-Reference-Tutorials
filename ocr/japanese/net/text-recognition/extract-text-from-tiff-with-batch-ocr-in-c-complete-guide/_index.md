@@ -21,10 +21,6 @@ title: C#でバッチOCRを使用してTIFFからテキストを抽出する完�
 url: /ja/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF からテキストを抽出 – バッチ OCR 完全ガイド
 
 TIFF ファイルから **テキストを抽出** したいと思ったことはありますか、しかしバッチ処理の部分で行き詰まってしまったことはありませんか？ あなただけではありません。多くのドキュメント自動化プロジェクトでは、数十枚の高解像度 TIF 画像を扱うことがすぐにボトルネックになり得ます—特に進捗のリアルタイムフィードバックが欲しい場合はなおさらです。  
@@ -243,8 +239,3 @@ class BatchDemo
 ここからは、出力をデータベースに統合したり、検索可能な PDF を生成したり、テキストを下流の NLP パイプラインに渡したりできます。可能性は無限です—言語設定や DPI の調整、並列実行を試して、特定のワークロードに合わせて最適化してください。  
 
 質問がある、またはバッチのカスタマイズ方法を共有したい方は、下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

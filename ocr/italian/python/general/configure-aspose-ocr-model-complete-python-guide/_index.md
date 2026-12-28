@@ -55,10 +55,6 @@ title: Configura il modello OCR di Aspose – Guida completa a Python
 url: /it/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configura il modello Aspose OCR – Guida completa Python
 
 Ti sei mai chiesto come **configurare il modello Aspose OCR** in modo che funzioni subito? Forse hai fissato la documentazione, ti sei grattato la testa e hai pensato: “C’è un modo più semplice per ottenere un modello sulla mia macchina senza download manuali?” Non sei solo. In questo tutorial percorreremo l’intera configurazione e mostreremo anche **come abilitare il download automatico del modello** così non dovrai più cercare file.
@@ -230,8 +226,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

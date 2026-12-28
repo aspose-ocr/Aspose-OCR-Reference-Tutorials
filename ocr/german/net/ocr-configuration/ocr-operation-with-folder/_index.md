@@ -69,12 +69,6 @@ url: /de/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bildern mit OCR-Operation in Ordnern extrahieren
 
 ## Einführung
@@ -231,10 +225,3 @@ A: Besuchen Sie das [Aspose.OCR‑Forum](https://forum.aspose.com/c/ocr/16) für
 - [Wie man Bilder stapelweise mit einer Liste in Aspose.OCR für .NET OCR‑verarbeitet](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Wie man Text aus ZIP‑Archiven mit Aspose.OCR für .NET extrahiert](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [Text aus Bildern extrahieren – OCR‑Einstellungen mit Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Εξαγωγή κειμένου από εικόνα με Python – Οδ�
 url: /el/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με Python – Οδηγός Async OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από εικόνα Python** σε σενάρια αλλά να κολλήσετε στο μέρος του OCR; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν έχουν ένα σαρωμένο έγγραφο και θέλουν να το μετατρέψουν σε αναζητήσιμο κείμενο χωρίς να τρελαίνονται.
@@ -188,8 +184,3 @@ if __name__ == "__main__":
 - Ενσωμάτωση με web framework όπως FastAPI για υπηρεσία OCR τύπου REST.
 
 Καλή προγραμματιστική και απολαύστε τη μετατροπή των σαρωμένων εικόνων σε αναζητήσιμο, επεξεργάσιμο κείμενο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية التعرف على صورة نصية باستخدام OCR وG
 url: /ar/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف على نص الصورة باستخدام OCR وGPU في Java
 
 هل تساءلت يومًا **كيف تستخدم OCR** لاستخراج النص من صورة دون كتابة مليون سطر من الشيفرة؟ لست وحدك. في العديد من المشاريع—مسح الفواتير، معالجة الإيصالات، أو مجرد رقمنة المستندات القديمة—يحتاج المطورون إلى طريقة موثوقة **لتعرف على نص الصورة**، خاصة ملفات PNG التي غالبًا ما تحتوي على رسومات نظيفة وعالية الدقة.  
@@ -244,11 +240,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [معالجة مسبقة لصورة OCR في Java لتعزيز الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

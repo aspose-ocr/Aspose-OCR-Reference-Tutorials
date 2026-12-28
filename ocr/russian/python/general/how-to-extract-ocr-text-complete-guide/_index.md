@@ -22,10 +22,6 @@ title: Как извлечь текст OCR – Полное руководст�
 url: /ru/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь OCR‑текст – Полный программный учебник
 
 Когда‑нибудь задавались вопросом **как извлечь OCR** из отсканированного документа, не получив кучу опечаток и разорванных строк? Вы не одиноки. Во многих реальных проектах необработанный вывод OCR‑движка выглядит как спутанный абзац, а его очистка ощущается как рутинная работа.  
@@ -273,8 +269,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

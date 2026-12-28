@@ -38,10 +38,6 @@ url: /nl/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF OCR'en in .NET met Aspose.OCR (hoe pdf ocr'en)
 
 ## Introductie
@@ -175,15 +171,8 @@ A: Je kunt een nieuwe doorzoekbare PDF maken door de OCR‑tekst over de origine
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Afbeeldingstekst extraheren C# met taalkeuze met behulp van Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding vanaf URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

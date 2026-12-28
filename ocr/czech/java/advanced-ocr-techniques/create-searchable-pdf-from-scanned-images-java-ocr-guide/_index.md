@@ -53,10 +53,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaných obrázků – Java OCR pr
 url: /cs/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF ze skenovaných obrázků – Java OCR průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit prohledávatelné PDF** ze zásobníku skenovaných stránek, aniž byste utráceli jmění za služby třetích stran? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém, když potřebují **převést skenované PDF** soubory na něco, co jejich uživatelé skutečně mohou prohledávat.  
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

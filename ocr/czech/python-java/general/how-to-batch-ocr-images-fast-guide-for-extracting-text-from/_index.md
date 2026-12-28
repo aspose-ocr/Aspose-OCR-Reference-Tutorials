@@ -20,10 +20,6 @@ title: Jak hromadně OCR obrázky – Rychlý průvodce pro extrakci textu z JPE
 url: /cs/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak hromadně OCR obrázky – Rychlý průvodce pro extrakci textu z JPEG souborů
 
 Už jste se někdy zamýšleli **jak hromadně OCR obrázky** bez psaní samostatného skriptu pro každý soubor? Nejste v tom sami. V mnoha projektech—skenování faktur, digitalizace archivů nebo moderování obsahu—potřebujeme získat text z desítek či stovek JPEG souborů najednou. Dobrou zprávou je, že to můžete udělat pomocí několika řádků Pythonu a získáte znovupoužitelný engine, který můžete vložit do jakéhokoli pipeline.
@@ -208,8 +204,3 @@ Nyní víte **jak hromadně OCR obrázky** a spolehlivě **extrahovat text z JPE
 Připraveni na další krok? Zkuste nahradit knihovnu `ocr` za Tesseract, experimentujte s různým předzpracováním obrázků (práh, změna velikosti) nebo vložte extrahovaný text do modelu zpracování přirozeného jazyka pro automatické kategorizování. Možnosti jsou neomezené a máte pevný základ, na kterém můžete stavět.
 
 Šťastné kódování a ať jsou vaše OCR dávky vždy bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Aspose OCR Java példa – Szöveg kinyerése TIFF-fájlból párhuzamos 
 url: /hu/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java példa – Szöveg kinyerése TIFF-ből párhuzamos feldolgozással
 
 Valaha is elgondolkodtál **hogyan nyerj ki szöveget** hatalmas beolvasott dokumentumokból anélkül, hogy az alkalmazásod leállna? Nem vagy egyedül. Ebben a **Aspose OCR Java példában** végigvezetünk az OCR motor konfigurálásán, a párhuzamos feldolgozás elindításán, és egy több megabájtos TIFF fájlból tiszta Unicode szöveg kinyerésén – mindezt néhány sor kóddal.
@@ -239,8 +235,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
 - [Hogyan ismerjünk fel TIFF‑et Aspose.OCR for Java-val](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Hogyan használjuk az OCR‑t – Haladó technikák Aspose.OCR for Java-val](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

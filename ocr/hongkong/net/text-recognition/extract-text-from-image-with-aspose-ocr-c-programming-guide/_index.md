@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖像提取文字 – C# 程式設計指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從圖像提取文字 – C# 程式設計指南
 
 是否曾需要**從圖像提取文字**，卻不確定哪個函式庫能順利處理西里爾字元？你並不孤單。在許多專案中——發票掃描、護照驗證或快速筆記——從圖片中取得可靠的文字是必須的。  
@@ -188,8 +184,3 @@ namespace ExtractCyrillicDemo
 試著在自己的截圖上執行，或將語言套件換成阿拉伯語或中文，看看相同的模式如何在全球範圍內運作。祝編程愉快，願你的 OCR 結果永遠清晰可辨！ 
 
 ![從圖像提取文字範例](extract-text-from-image.png "從圖像提取文字範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

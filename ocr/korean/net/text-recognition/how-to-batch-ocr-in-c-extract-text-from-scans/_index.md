@@ -22,10 +22,6 @@ title: C#에서 배치 OCR 수행 방법 – 스캔에서 텍스트 추출
 url: /ko/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 수행하기 – 스캔에서 텍스트 추출
 
 스캔된 PDF나 JPEG 파일이 가득한 폴더가 있을 때 **배치 OCR을 어떻게 할까** 고민해 본 적 있나요? 이미지가 산처럼 쌓여 있는 상황에서 “텍스트를 더 빠르게 추출할 방법이 있어야 해”라고 생각하는 사람은 당신뿐만이 아닙니다. 이 튜토리얼에서는 **스캔에서 텍스트를 추출**할 수 있을 뿐만 아니라 GPU 가속 및 병렬 처리를 통해 속도를 높이는 실용적인 솔루션을 단계별로 안내합니다.
@@ -236,8 +232,3 @@ Batch completed.
 - **콘솔 앱을 Windows 서비스로 감싸** 드롭 폴더를 지속적으로 모니터링하기.
 
 병렬 처리 수준을 조정하거나 언어 모델을 교체하는 등 자유롭게 실험해 보세요. 문제가 발생하면 아래에 댓글을 남겨 주세요—즐거운 OCR 작업 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Создание поискового PDF из изображения в 
 url: /ru/net/text-recognition/create-searchable-pdf-from-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из изображения в C# – Полное руководство
 
 Когда‑нибудь вам нужно было **create searchable PDF** из отсканированного контракта, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой, когда впервые работают с OCR‑ориентированными процессами. Хорошая новость в том, что с несколькими строками C# и Aspose OCR вы можете за секунды превратить любой растровый файл (TIFF, JPEG, PNG…) в поисковый PDF.  
@@ -241,8 +237,3 @@ A: Да. Записыватель PDF автоматически внедряе�
 
 * Попробуйте конвертировать всю папку сканов в один объединённый поисковый PDF.  
 * Поэкспериментируйте с функциями шифрования Aspose PDF, чтобы
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

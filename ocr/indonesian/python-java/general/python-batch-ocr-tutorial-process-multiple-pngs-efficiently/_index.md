@@ -48,10 +48,6 @@ title: 'Tutorial OCR batch Python: Memproses Banyak PNG Secara Efisien'
 url: /id/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – OCR Multithreaded Cepat untuk Gambar PNG
 
 Pernah bertanya-tanya bagaimana cara **python batch ocr tutorial** melalui ratusan screenshot PNG tanpa membuat CPU Anda meleleh? Anda bukan satu-satunya. Baik Anda mendigitalkan formulir yang dipindai, mengekstrak teks dari kwitansi, atau membangun arsip yang dapat dicari, pipeline batch OCR yang solid menghemat waktu berjam‑jam.
@@ -238,17 +234,10 @@ Ada pertanyaan? Silakan beri komentar di bawah, dan selamat coding!
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
 - [Cara Batch OCR Gambar dengan List di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Kézírásos jegyzet konvertálása szöveggé Python OCR motor segítsé
 url: /hu/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kézírásos jegyzet szöveggé konvertálása Python OCR motorral
 
 Gondolkodtál már azon, hogyan **konvertálhatod a kézírásos jegyzetet szöveggé** anélkül, hogy órákat töltenél gépeléssel? Nem vagy egyedül – a diákok, kutatók és irodai dolgozók is gyakran felteszik ezt a kérdést. A jó hír? Néhány sor Python kód, egy megbízható OCR motorral kombinálva, elvégzi a nehéz munkát helyetted.
@@ -259,8 +255,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑Lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

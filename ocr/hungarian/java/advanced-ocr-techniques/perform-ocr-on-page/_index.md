@@ -38,12 +38,6 @@ url: /hu/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR specifikus oldal Java – Java optikai karakterfelismerés útmutató
 
 Ha **szöveget kell kinyerni egy képből Java-ban**, különösen ha csak egyetlen oldal érdekel, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.OCR segítségével. Végigvezetünk a környezet beállításán, a megfelelő csomagok importálásán, és a Java kód írásán, amely **ocr specific page java** azonnal végrehajtja. A végére megérted, miért javíthat **az OCR teljesítményét**, ha egyetlen oldalra célozunk, és lesz egy újrahasználható kódrészleted minden projekthez, amely pontos szövegkinyerést igényel.
@@ -170,10 +164,3 @@ Most már elsajátítottad, **hogyan hajtsunk végre OCR specifikus oldal Java-v
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan ismerjünk fel oldal téglalapokat OCR szövegfelismeréshez az Aspose.OCR-ben](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java példa – sorok felismerése képeken](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

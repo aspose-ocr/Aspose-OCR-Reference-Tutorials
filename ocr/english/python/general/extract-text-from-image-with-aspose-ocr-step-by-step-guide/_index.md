@@ -21,10 +21,6 @@ title: How to Correct OCR Errors – Extract Text from Image with Aspose OCR –
 url: /python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide
 
 If you’ve ever needed to **extract text from image** in a Python project and ended up wrestling with messy OCR output, you’re in the right place. In many automation scenarios—invoice processing, receipt scanning, or digitising historic documents—the first challenge is turning a picture into clean, searchable text. This tutorial shows **how to correct OCR errors** using Aspose’s AI‑powered spell‑check, while also covering the essential steps to **load image for OCR** and get reliable results.
@@ -199,20 +195,8 @@ A: Yes. Use `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])`
 
 ![Extract text from image example](extract_text_image.png "Extract text from image with Aspose OCR")
 
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-02-27  
 **Tested With:** Aspose OCR 23.12, Aspose OCR AI 23.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

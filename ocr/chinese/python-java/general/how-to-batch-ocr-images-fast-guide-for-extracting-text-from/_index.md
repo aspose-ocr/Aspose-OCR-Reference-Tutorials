@@ -17,10 +17,6 @@ title: 如何批量 OCR 图像 – JPEG 文件文字提取快速指南
 url: /zh/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何批量 OCR 图像 – 快速提取 JPEG 文件文本指南
 
 是否曾想过 **如何批量 OCR 图像** 而不必为每个文件单独编写脚本？你并不孤单。在许多项目中——发票扫描、档案数字化或内容审核——我们需要一次性从数十甚至数百个 JPEG 文件中提取文本。好消息是，只需几行 Python 代码，你就能拥有一个可复用的引擎，随时嵌入任何流水线。
@@ -205,8 +201,3 @@ for path, res in zip(jpeg_paths, results):
 准备好下一步了吗？尝试将 `ocr` 库换成 Tesseract，实验不同的图像预处理（阈值化、缩放），或将提取的文本喂入自然语言处理模型进行自动分类。天地无限，而你已经拥有坚实的基础。
 
 祝编码愉快，愿你的 OCR 批次永远无错误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

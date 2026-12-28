@@ -24,10 +24,6 @@ title: Aspose OCRでアラビア語テキストを認識する – 多言語ガ�
 url: /ja/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR でアラビア文字を認識する – 完全マルチランゲージチュートリアル
 
 写真から **アラビア文字を認識** したいと思ったことはありませんか？ しかし、手間のかかるセットアップなしで対応できるライブラリが分からない…そんな方は多いです。レシートスキャナや看板翻訳、マルチリンガルチャットボットなど、実際のアプリでは画像から正確なアラビア文字を取得することが最初で、しばしば最も難しいステップです。
@@ -230,8 +226,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 
 *Image illustration (optional)*  
 ![アラビア文字認識例](https://example.com/arabic-ocr.png "アラビア OCR の実行例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

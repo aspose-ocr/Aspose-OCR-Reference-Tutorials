@@ -45,10 +45,6 @@ title: JavaでバッチOCRを使用して画像からテキストを抽出する
 url: /ja/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでバッチOCRを使用して画像からテキストを抽出する方法
 
 **画像からテキストを抽出**する必要があり、各ファイルごとにループを書くことなく迅速に行いたい場合、バッチOCRが解決策です。多くの実務プロジェクトでは、PNGのレシート、JPGのスクリーンショット、またはマルチページTIFFなど、スキャンされたフォルダーが渡され、これらを検索可能なテキストに変換する必要があります。Aspose OCRは、PNG、JPG、TIFFファイルを一括で処理する単一のメソッド呼び出しでこれを実現し、開発時間とCPUサイクルの両方を節約します。
@@ -305,10 +301,3 @@ A: 個々の画像ファイルは最大 200 MB までサポートされます�
 - [画像からテキストを抽出 – Java 用 OCR 基礎](/ocr/java/ocr-basics/)
 - [Java でバッチOCRする完全ガイド – テキスト抽出](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Java で画像 OCR を前処理して精度向上 – テキスト抽出](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

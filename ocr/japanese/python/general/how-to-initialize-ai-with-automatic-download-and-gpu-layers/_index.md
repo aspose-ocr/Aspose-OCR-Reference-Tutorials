@@ -49,10 +49,6 @@ title: 自動ダウンロードとGPUレイヤーでAIを初期化する方法
 url: /ja/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自動ダウンロードとGPUレイヤーでAIを初期化する方法
 
 AI を初期化することは、独自のハードウェア上で大規模言語モデルを実行したいときの最初のステップです。自動ダウンロードを有効にすると、必要なモデルファイルが手動操作なしで取得され、開発サイクルが高速化されます。このチュートリアルでは、AsposeAI の設定方法、モデルパスの指定、自動ダウンロードの有効化、そして高速推論のための GPU レイヤーの指定方法を示します。
@@ -250,7 +246,6 @@ Model is ready for inference.
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -258,8 +253,3 @@ Model is ready for inference.
 - [Pythonによる機械学習モデル一覧 – クイックガイド](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [画像のデスクュー方法 – GPUアクセラレートOCRガイド](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [.NETでOCR精度を向上させるスレッド数の設定方法](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

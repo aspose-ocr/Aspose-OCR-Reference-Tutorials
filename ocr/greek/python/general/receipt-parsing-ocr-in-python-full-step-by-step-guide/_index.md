@@ -31,10 +31,6 @@ title: Ανάλυση Απόδειξης OCR σε Python – Πλήρης Οδη
 url: /el/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση Απόδειξης OCR σε Python – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε μια θολή απόδειξη σούπερ μάρκετ σε καθαρό, αναζητήσιμο JSON; **Receipt parsing OCR** είναι η λύση, και δεν χρειάζεστε διδακτορικό στην υπολογιστική όραση για να το κάνετε να λειτουργήσει. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό **python ocr example** που φορτώνει μια εικόνα, εκτελεί αναγνώριση δομημένου κειμένου και εξάγει μια ωραία μορφοποιημένη συμβολοσειρά JSON—ιδανική για ενσωμάτωση σε λογισμικό λογιστικής ή pipelines ανάλυσης.
@@ -190,8 +186,3 @@ print(json_str)
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να OCR Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

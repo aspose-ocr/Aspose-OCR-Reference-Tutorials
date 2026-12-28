@@ -60,10 +60,6 @@ title: ดึงข้อความจากภาพใน Python ด้ว�
 url: /th/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากภาพใน Python ด้วย aocr OCR Batch
 
 เคยต้องการ **สกัดข้อความจากภาพ** แต่รู้สึกท่วมท้นกับขั้นตอนเล็ก ๆ หลายสิบขั้นตอนหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์แบบฟอร์มที่สแกน, ดึงข้อมูลจากใบเสร็จ, หรือสร้างคลังข้อมูลที่ค้นหาได้ การได้ผลลัพธ์ OCR ที่เชื่อถือได้ในปริมาณมากอาจรู้สึกเหมือนการปีนเขาที่ชัน
@@ -320,7 +316,6 @@ A: ไลบรารีมาพร้อม language pack ติดตั้�
 
 นั่นแหละ—คุณมีพื้นฐานที่มั่นคงแล้ว
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
@@ -328,8 +323,3 @@ A: ไลบรารีมาพร้อม language pack ติดตั้�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

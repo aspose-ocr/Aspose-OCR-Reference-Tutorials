@@ -66,10 +66,6 @@ title: Phát hiện ngôn ngữ từ hình ảnh bằng C# – Hướng dẫn l�
 url: /vi/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện ngôn ngữ từ hình ảnh trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **detect language from image** mà không cần gửi tệp tới dịch vụ bên ngoài? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần trích xuất văn bản đa ngôn ngữ trực tiếp từ một bức ảnh, sau đó thực hiện hành động dựa trên ngôn ngữ mà engine phát hiện.
@@ -308,8 +304,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,13 +23,6 @@ title: 캐시된 모델 목록 – 캐시 폴더 보기 및 캐시 디렉터리 
 url: /ko/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 캐시된 모델 목록 – 캐시 디렉터리 보기 빠른 가이드
 
 작업 환경에서 **캐시된 모델을 나열**하는 방법을 고민해 본 적 있나요? 폴더를 뒤져야 하는 불편함을 겪는 개발자는 많습니다. 특히 디스크 용량이 부족할 때, 로컬에 어떤 AI 모델이 저장돼 있는지 확인해야 할 필요가 있습니다. 좋은 소식은, 몇 줄의 코드만으로 **캐시된 모델을 나열**하고 **캐시 디렉터리를 표시**할 수 있어, 캐시 폴더를 완전히 파악할 수 있다는 점입니다.
@@ -214,8 +207,3 @@ if __name__ == "__main__":
 다음 단계로는 **프로그래밍적으로 캐시를 정리하는 방법**을 탐색하거나, 모델 가용성을 검증한 뒤 추론 작업을 시작하는 배포 파이프라인에 이 호출들을 통합해 볼 수 있습니다. 어느 쪽이든 이제 로컬 AI 모델 저장소를 자신 있게 관리할 기반을 갖추었습니다.
 
 특정 AI SDK에 대한 질문이 있나요? 아래 댓글로 남겨 주세요. 즐거운 캐싱 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Skapa sökbar PDF med Python – Steg‑för‑steg‑guide
 url: /sv/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF med Python – Steg‑för‑steg guide
 
 Har du någonsin undrat hur man **skapar sökbar PDF** från en skannad sida utan att jonglera med dussintals verktyg? Du är inte ensam. I många kontorsarbetsflöden hamnar en skannad TIFF eller JPEG på en gemensam enhet, och nästa person måste kopiera‑klistra text manuellt—smärtsamt, felbenäget och tidskrävande.  
@@ -228,14 +224,8 @@ Har du fler frågor om **how to run OCR** i andra språk eller ramverk? Lämna e
 
 ![Diagram som visar flödet från skannad bild → OCR‑motor → sökbar PDF (create searchable pdf)](searchable-pdf-flow.png "Diagram för skapa sökbar pdf flöde")
 
-
 ## Vad bör du lära dig härnäst?
 
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konvertera bilder till PDF C# – Spara flersidigt OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

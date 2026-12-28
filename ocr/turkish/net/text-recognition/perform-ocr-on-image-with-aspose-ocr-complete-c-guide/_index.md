@@ -31,10 +31,6 @@ title: Aspose.OCR ile Görüntüde OCR Yapın – Tam C# Rehberi
 url: /tr/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR ile Resim Üzerinde OCR Yapma – Tam C# Kılavuzu
 
 Doğru kütüphaneyi bulmak için saatler harcamadan **perform OCR on image** dosyalarıyla nasıl çalışılacağını hiç merak ettiniz mi? Benim deneyimime göre, Aspose.OCR tüm süreci bir parkta yürümek gibi hissettiriyor, özellikle Kiril alfabesiyle yazılmış **extract text from png** dosyalarına ihtiyaç duyduğunuzda.  
@@ -190,8 +186,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.OCR kullanarak dil seçimiyle Resim Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile çoklu diller için metin tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Resmi Metne Dönüştür – URL'den Resim Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: การเตรียมภาพสำหรับ OCR ด้วย C
 url: /th/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพสำหรับ OCR ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัยไหมว่า **preprocess image for OCR** ทำอย่างไรเมื่อภาพต้นฉบับมีคอนทราสต์ต่ำหรือมีสัญญาณรบกวน? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น ใบแจ้งหนี้ที่สแกน, ใบเสร็จที่เบลอ, หรือเอกสารเก่า—ภาพดิบก็ไม่เพียงพอสำหรับการสกัดข้อความที่เชื่อถือได้
@@ -340,8 +336,3 @@ A: `OcrImage.FromFile` รองรับรูปแบบทั่วไป—
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

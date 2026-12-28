@@ -58,10 +58,6 @@ title: 如何為 Aspose OCR 啟用 GPU – 完整教學
 url: /zh-hant/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何啟用 GPU 於 Aspose OCR – 完整教學
 
 有沒有想過在使用 Aspose OCR 時 **如何啟用 GPU**？你並非唯一的開發者——在處理大量文件時常會因為 OCR 引擎被卡在 CPU 上而遇到效能瓶頸。好消息是？開啟 GPU 加速相當簡單，且能為每頁節省數秒鐘。在本指南中，我們將逐步說明 **如何啟用 GPU**、執行 **批次 OCR 處理**、擷取辨識出的文字，甚至挑選適合的 GPU 裝置。最後，你將了解 **如何使用 Aspose** 進行閃電般快速的 OCR 文字擷取。
@@ -318,8 +314,3 @@ A: 引擎會串流影像資料，因此可處理最高至 10,000 × 10,000 �
 - [如何在 C 中使用 OCR 透過 GPU 加速擷取影像文字](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [使用 Aspose OCR GPU C 指南從影像擷取文字](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [使用 Aspose OCR 完整 GPU 指南移除背景 OCR](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Tambahkan dependensi java ocr maven untuk deteksi otomatis
 url: /id/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan dependensi maven java ocr untuk deteksi otomatis
 
 Deteksi bahasa otomatis adalah pengubah permainan ketika Anda perlu mengekstrak teks dari gambar yang berisi lebih dari satu skrip—misalnya kwitansi yang mencampur Bahasa Inggris dan Rusia, atau meme media sosial yang menggabungkan karakter Latin dan Cyrillic. Di Java, Aspose OCR for Java dapat secara otomatis mengenali bahasa yang ada dalam gambar, sehingga Anda tidak perlu mengatur bahasa secara manual. Tutorial ini menunjukkan **java ocr example** yang mendemonstrasikan cara menambahkan **java ocr maven dependency**, mengaktifkan **automatic language detection**, memproses PNG berbahasa campuran, dan mencetak teks yang diekstrak ke konsol. Pada akhir tutorial Anda akan dapat **convert png to text** dalam beberapa baris kode.
@@ -277,11 +273,3 @@ Jika Anda mengalami masalah deteksi, pastikan gambar jelas, memiliki kontras yan
 - [Deteksi Bahasa Gambar dengan Tutorial Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Ekstrak Teks dari Gambar di Java Contoh Ocr Lengkap](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [OCR Gambar Batch di Java Ekstrak Teks dari File Png dengan Cepat](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

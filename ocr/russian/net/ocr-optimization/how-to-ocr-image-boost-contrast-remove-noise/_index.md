@@ -23,10 +23,6 @@ title: 'как распознать изображение: увеличить �
 url: /ru/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как распознать текст на изображении – увеличить контраст и удалить шум в C#
 
 Когда‑нибудь задумывались **как распознать текст на изображении**, которое искажено, зернистое или просто трудно читаемое? Вы не одиноки. Во многих реальных проектах — например, сканирование чеков или оцифровка старых документов — исходное изображение редко бывает идеальным. Хорошая новость? С несколькими строками кода на C# и Aspose OCR вы можете **удалить шум с изображения**, **повысить контраст изображения** и наконец **извлечь текст с изображения** без лишних усилий.
@@ -144,8 +140,3 @@ Thank you for your business!
 
 ### Можно ли запустить это в веб‑API?  
 Конечно. Оберните ту же логику в контроллер ASP.NET Core, принимайте `IFormFile` и возвращайте результат OCR в виде JSON. Не забудьте освобождать объекты `Image` после использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

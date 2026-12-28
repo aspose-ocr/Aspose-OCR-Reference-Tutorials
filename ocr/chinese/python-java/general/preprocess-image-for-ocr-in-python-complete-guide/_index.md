@@ -63,10 +63,6 @@ title: Python 中的 OCR 图像预处理——完整指南
 url: /zh/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中对 OCR 进行图像预处理 – 完整指南
 
 是否曾想过如何 **preprocess image for OCR**，让文字输出干净可靠？你并不孤单——大多数开发者在扫描页倾斜或对比度混乱时都会遇到同样的问题。好消息是，只需几行 Python 代码就能把这堆乱七八糟的图像矫正、二值化，并返回清晰、可搜索的文本。
@@ -262,8 +258,3 @@ Acme Corp.
 - [使用 Aspose OCR 从图像提取文本 – 步骤详解指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR for .NET 优化图像 OCR](/ocr/english/net/ocr-optimization/)
 - [如何使用 AspOCR：.NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

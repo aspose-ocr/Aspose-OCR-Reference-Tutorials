@@ -22,10 +22,6 @@ title: Extraer tabla de documento – Guía paso a paso de Python
 url: /es/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer tabla de documento – Tutorial completo de Python
 
 ¿Alguna vez necesitaste **extraer tabla de documento** pero no sabías por dónde empezar? No eres el único—muchos desarrolladores se topan con el mismo obstáculo al trabajar con PDFs que ocultan datos dentro de tablas. En este tutorial recorreremos una solución práctica, de extremo a extremo, que no solo muestra **cómo leer tablas de pdf** archivos, sino que también demuestra **cómo iterar filas de tabla** para que puedas canalizar los datos donde los necesites.
@@ -212,8 +208,3 @@ Próximos pasos que podrías explorar:
 - Usar la misma canalización para **escribir tablas de vuelta** en un nuevo PDF (flujo inverso).  
 
 Prueba el script con algunos de tus propios PDFs y verás lo rápido que puedes transformar tablas estáticas en datos accionables. ¡Feliz extracción!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

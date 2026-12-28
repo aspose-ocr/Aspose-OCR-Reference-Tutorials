@@ -45,10 +45,6 @@ title: Kötegelt OCR feldolgozás Pythonban – Teljes programozási útmutató
 url: /hu/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kötegelt OCR feldolgozás Pythonban – Teljes programozási útmutató
 
 Valaha szükséged volt **kötegelt OCR feldolgozásra**, de nem tudtad, hogyan futtathatod hatékonyan tucatnyi beolvasott oldalon? Nem vagy egyedül – a fejlesztők gyakran akadnak el, amikor megpróbálnak szöveget kinyerni egy képkötegből anélkül, hogy leterhelnék a CPU-t.  
@@ -254,8 +250,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan kötegeld az OCR képeket listával az Aspose.OCR .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR .NET-ben](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

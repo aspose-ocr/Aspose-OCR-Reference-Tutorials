@@ -24,10 +24,6 @@ title: Распознавание текста на изображении в C#
 url: /ru/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста на изображении в C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **распознавать текст на изображении** со сканированного чека, но вы не знали, какую библиотеку выбрать? Вы не одиноки. Во многих реальных приложениях — трекерах расходов, обработчиках счетов, даже инструментах доступности — извлечение слов из картинки является первой преградой.  
@@ -233,8 +229,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 Есть вопросы о масштабировании, обработке ошибок или интеграции с Azure Functions? Оставьте комментарий или напишите мне на GitHub. Счастливого кодинга, и пусть ваш OCR всегда будет чётким! 
 
 ![Скриншот вывода OCR в JSON – пример распознавания текста на изображении](https://example.com/ocr-example.png "пример распознавания текста на изображении")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

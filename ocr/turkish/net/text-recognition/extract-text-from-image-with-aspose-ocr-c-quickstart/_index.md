@@ -23,10 +23,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – C# Hızlı Başlangıç
 url: /tr/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma Aspose OCR – C# Hızlı Başlangıç
 
 Hiç **görüntüden metin çıkarma** yapmanız gerektiğinde hangi kütüphaneyi seçeceğinizden emin olmadınız mı? Yalnız değilsiniz—geliştiriciler jpg dosyalarından metin okumakla sürekli mücadele ediyor, özellikle içerik Latin olmayan bir alfabede olduğunda. İyi haber? Aspose OCR ile sadece birkaç C# satırıyla görüntü dosyalarında OCR çalıştırabilir ve kütüphane dil paketlerini ihtiyaç duyulduğunda indirir.
@@ -249,8 +245,3 @@ Bir sonraki adıma hazır mısınız? Şunları deneyin:
 * OCR akışını bir ASP.NET Core API'ye entegre ederek diğer servislerin talep üzerine metin çıkarımını yapmasını sağlamak.
 
 Kodlamaktan keyif alın, ve görüntüleriniz her zaman mükemmel OCR için yeterince net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

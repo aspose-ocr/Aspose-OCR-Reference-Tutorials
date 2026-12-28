@@ -19,10 +19,6 @@ title: 如何在 Python 中釋放 OCR 資源 – 步驟教學
 url: /zh-hant/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中釋放 OCR 資源 – 完整指南
 
 有沒有想過在處理完圖片後 **how to free ocr** 資源該如何釋放？你並不孤單；許多開發者在 OCR 引擎在工作完成後仍保持記憶體或檔案句柄開啟而卡住。於本教學中，我們會立即回答這個問題，並示範 **how to list ai** 磁碟上存在的模型，以及快速提示 **how to get ocr** 模型路徑與 **list ocr models** 的維護方法。
@@ -255,8 +251,3 @@ if __name__ == "__main__":
 有任何問題或自己的小技巧嗎？歡迎留言、分享經驗，讓 OCR 社群持續活躍。祝程式開發愉快！
 
 ![示意圖：處理完畢後如何釋放 OCR 資源](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

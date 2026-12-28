@@ -53,10 +53,6 @@ title: 在 Java 中從圖像識別文字 – 完整的 Aspose OCR 拼字檢查�
 url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從圖像識別文字 – 完整 Aspose OCR 拼寫檢查指南
 
 是否曾需要**從圖像識別文字**，但擔心輸出充斥著錯別字？你並不孤單。在許多收據掃描或文件數位化專案中，原始 OCR 文字看起來彷彿是由一隻打瞌睡的貓打出的。好消息是？使用 Aspose OCR，你可以把這些雜訊轉換成乾淨、經過拼寫檢查的文字——直接在 Java 中完成。
@@ -271,8 +267,3 @@ Total: $12.99
 - [使用 Aspose OCR 識別圖像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [如何使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

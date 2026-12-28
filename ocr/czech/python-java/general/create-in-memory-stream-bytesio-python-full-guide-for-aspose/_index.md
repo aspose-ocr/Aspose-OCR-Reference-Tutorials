@@ -55,10 +55,6 @@ title: Vytvoření paměťového proudu BytesIO v Pythonu – Kompletní průvod
 url: /cs/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření In‑Memory Stream BytesIO v Pythonu – Kompletní průvodce licencováním Aspose OCR
 
 Už jste někdy potřebovali **vytvořit in‑memory stream BytesIO v Pythonu**, abyste mohli předat licenci přímo knihovně, aniž byste se dotýkali souborového systému? Nejste v tom sami. Při práci s Aspose OCR Python SDK mnoho vývojářů narazí na chybu „license file not found“, protože se snaží načíst licenci z disku místo z paměti.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

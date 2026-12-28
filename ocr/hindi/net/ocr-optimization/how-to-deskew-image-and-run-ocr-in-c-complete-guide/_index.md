@@ -23,10 +23,6 @@ title: C# में इमेज को डेस्क्यू कैसे �
 url: /hi/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image and Run OCR in C# – Complete Guide
 
 यदि आप कभी यह सोचते रहे हैं **छवि को कैसे डेस्क्यू (deskew) करें** OCR चलाने से पहले, तो आप सही जगह पर हैं। इस ट्यूटोरियल में हम कंट्रास्ट बढ़ाने, OCR के लिए छवि लोड करने, और अंत में **स्कैन से टेक्स्ट निकालने** के लिए Aspose OCR का उपयोग करके चरण-दर-चरण दिखाएंगे।  
@@ -213,8 +209,3 @@ class Program
 हमने अभी-अभी C# में **छवि को कैसे डेस्क्यू करें** और OCR चलाने का एक पूर्ण, प्रोडक्शन‑रेडी तरीका दिखाया। एक डेस्क्यू फ़िल्टर, डीनॉइज़ स्टेप, कंट्रास्ट बूस्ट, और बाइनराइज़र को चेन करके, आप एक साफ़ इनपुट प्राप्त करते हैं जो Aspose OCR को भरोसेमंद रूप से **स्कैन से टेक्स्ट निकालने** में सक्षम बनाता है।  
 
 कोड को चलाएँ, अपने दस्तावेज़ों के लिए फ़िल्टर पैरामीटर समायोजित करें, और आप देखेंगे कि पहचान की सटीकता कितनी जल्दी सुधरती है। कोई प्रश्न? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

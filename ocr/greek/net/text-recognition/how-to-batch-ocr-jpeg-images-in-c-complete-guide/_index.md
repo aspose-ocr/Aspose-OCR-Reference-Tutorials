@@ -25,10 +25,6 @@ title: Πώς να κάνετε ομαδική OCR εικόνων JPEG σε C# �
 url: /el/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Παρτίδες σε Εικόνες JPEG σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR σε παρτίδες** έναν φάκελο γεμάτο εικόνες χωρίς να γράψετε ξεχωριστό πρόγραμμα για κάθε αρχείο; Σε αυτόν τον οδηγό θα σας δείξουμε ακριβώς **πώς να εκτελέσετε OCR σε παρτίδες** αρχεία JPEG χρησιμοποιώντας το Aspose.OCR, ώστε να μπορείτε **να εξάγετε κείμενο από jpg** και **να μετατρέψετε jpg σε txt** με λίγες μόνο γραμμές κώδικα.  
@@ -256,8 +252,3 @@ class Program
 Νιώστε ελεύθεροι να πειραματιστείτε—αλλάξτε τη γλώσσα, απενεργοποιήστε το GPU, ή διοχετεύστε το κείμενο σε μια βάση δεδομένων. Το βασικό μοτίβο παραμένει το ίδιο, και τώρα έχετε μια σταθερή βάση για να χτίσετε πάνω της.
 
 Καλή κωδικοποίηση, και εύχομαι οι OCR αγωγοί σας να είναι πάντα γρήγοροι και ακριβείς!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

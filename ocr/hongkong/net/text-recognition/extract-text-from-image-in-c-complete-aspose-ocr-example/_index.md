@@ -20,10 +20,6 @@ title: 在 C# 中從圖像提取文字 – 完整的 Aspose OCR 範例
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖片中擷取文字（C#） – 完整 Aspose OCR 範例
 
 是否曾需要 **從圖片中擷取文字**，卻不確定哪個函式庫能讓 UI 保持回應？你並不孤單。在許多桌面或 Web 應用程式中，一旦呼叫沉重的 OCR 程式，整個執行緒就會凍結——直到你發現 Aspose OCR 的非同步功能。
@@ -244,8 +240,3 @@ class AsyncOcrExample
 ---
 
 *開心寫程式！如果在嘗試從圖片中擷取文字時遇到任何問題，歡迎在下方留言，我們一起除錯。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

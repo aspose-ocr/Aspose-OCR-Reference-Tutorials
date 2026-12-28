@@ -24,10 +24,6 @@ title: Extraction du texte d’en-tête OCR avec Python Aspose OCR – Guide ét
 url: /fr/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction de texte d’en‑tête OCR – Tutoriel complet Python Aspose OCR
 
 Vous avez déjà eu besoin d'**extraire du texte d’en‑tête OCR** à partir d’une facture numérisée sans vouloir traiter toute la page ? Vous n'êtes pas le seul. Dans de nombreuses pipelines réelles, l’en‑tête contient les informations les plus critiques — numéro de facture, date, nom du fournisseur — donc le récupérer rapidement peut économiser beaucoup de travail en aval.
@@ -242,8 +238,3 @@ Vous disposez maintenant d’un guide **complet et digne d’être cité** pour 
 Ensuite, vous pourriez explorer **l’extraction de texte d’une zone spécifique** pour d’autres parties comme les pieds de page ou les lignes d’articles, ou combiner cette approche avec un convertisseur PDF‑vers‑image pour automatiser des pipelines de documents complets. Les possibilités sont infinies — veillez simplement à garder vos coordonnées de ROI précises et vos images à haute résolution.
 
 Vous avez une mise en page difficile ? Partagez‑la dans les commentaires et nous ajusterons la ROI ensemble. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

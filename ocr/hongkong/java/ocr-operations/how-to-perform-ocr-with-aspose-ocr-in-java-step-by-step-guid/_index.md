@@ -68,10 +68,6 @@ title: 如何在 Java 中使用 Aspose OCR 進行光學字符辨識 – 步驟�
 url: /zh-hant/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose OCR 執行 OCR – 完整指南
 
 有沒有想過 **如何對剛用手機拍下的圖片進行 OCR**？或許你需要從掃描的收據中抽取印地語句子，或是將手寫筆記數位化。好消息是，你不需要從頭寫神經網路。使用 Aspose OCR for Java，你只需幾行程式碼即可 **從影像檔案中提取文字**。
@@ -278,8 +274,3 @@ public class OcrDemo {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

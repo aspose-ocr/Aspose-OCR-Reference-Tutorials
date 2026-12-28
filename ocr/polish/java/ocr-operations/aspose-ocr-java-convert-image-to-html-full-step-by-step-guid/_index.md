@@ -62,10 +62,6 @@ title: Konwertuj obraz na HTML przy użyciu Aspose OCR Java – pełny przewodni
 url: /pl/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj obraz na HTML przy użyciu Aspose OCR Java – pełny przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **konwertować obraz na HTML**, aby zeskanowane zdjęcie mogło być wyświetlane bezpośrednio w przeglądarce? Może tworzysz portal zarządzania dokumentami i chcesz, aby przeglądarka renderowała wyodrębniony układ bez najpierw generowania PDF. Z mojego doświadczenia najszybszą drogą jest pozwolić silnikowi OCR Aspose wykonać ciężką pracę i poprosić go o wyjście w formacie HTML.  
@@ -337,11 +333,3 @@ Jeśli napotkasz problemy — np. brak pakietu językowego lub dziwny układ —
 - [Convert Image To Text With Aspose Ocr Java Step By Step Guid](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [Extract Text From Image With Aspose Ocr Java Guide](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose Ocr Java Example Convert Image To Text Fast](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

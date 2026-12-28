@@ -24,10 +24,6 @@ title: Jak provést OCR obrázku v Pythonu – Převést ručně psanou poznámk
 url: /cs/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR obrázku v Pythonu – Převod ručně psané poznámky na text
 
 Už jste se někdy ptali, **jak provést OCR obrázku**, který obsahuje nečitelné rukopisné poznámky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést naskenovanou poznámku na editovatelný text, zejména pokud je poznámka spíše nasčítaná než napsaná. Dobrá zpráva? Několika řádky Pythonu můžete extrahovat text z obrázkových souborů, převést poznámku na text a dokonce jemně doladit engine pro ručně psané znaky.
@@ -286,8 +282,3 @@ A: Zkuste předzpracování obrázku: zvýšte kontrast, aplikujte median filtr 
 ## Závěr
 
 Odpověděli jsme na hlavní otázku **jak provést OCR obrázku** v Pythonu, ukázali, jak **extrahovat text z obrázku**, a představili praktický způsob, jak **převést poznámku na text** pomocí stručného **python OCR příkladu**. Přepnutím enginu do
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

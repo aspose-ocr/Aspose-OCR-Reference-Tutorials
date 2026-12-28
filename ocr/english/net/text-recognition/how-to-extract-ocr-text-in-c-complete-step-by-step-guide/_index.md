@@ -22,10 +22,6 @@ title: How to Extract OCR Text in C# – Complete Step‑by‑Step Guide
 url: /net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract OCR Text in C# – Complete Step‑by‑Step Guide
 
 Ever wondered **how to extract OCR** from a scanned form without spending hours writing custom parsers? You're not the only one. In many real‑world projects—think invoice processing, passport scanning, or digitizing old archives—you need a reliable way to pull text out of an image file. The good news? With Aspose.OCR you can do it in just a handful of lines of C#.
@@ -251,8 +247,3 @@ Ready for the next step? Try feeding a batch of scanned invoices into the same p
 If you found this guide helpful, feel free to share it with teammates, star the repo, or drop a comment with your own OCR success stories. Happy coding! 
 
 ![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

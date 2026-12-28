@@ -64,10 +64,6 @@ title: Kereshető PDF létrehozása beolvasott fájlokból – Teljes C# útmuta
 url: /hu/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása beolvasott fájlokból – Teljes C# útmutató
 
 Szükséged volt már **kereshető PDF** létrehozására egy halom beolvasott dokumentumból, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok irodai munkafolyamatban a beolvasott PDF kereshetővé alakítása az a hiányzó kapocs, amely a statikus képeket szerkeszthető, indexelhető szöveggé változtatja.  
@@ -261,17 +257,10 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, vagy meg szeretnéd osztani a saját 
 
 ![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Rusça için OCR Dil Paketi Nasıl İndirilir – Tam Rehber
 url: /tr/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Russian için OCR Dil Paketi Nasıl İndirilir – Tam Kılavuz
 
 Uygulamanızın Kiril alfabesini okuyabilmesi için **OCR dil verilerini nasıl indireceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede ilk engel, özellikle **Rusça** karakterleri her seferinde internet bağlantısı olmadan tanımanız gerektiğinde, doğru dil paketini temin etmektir.  
@@ -183,8 +179,3 @@ Artık yeniden kullanılabilir bir deseniniz var: paketi bir kez indirin, önbel
 Büyük ölçekli dağıtımlar için **dil paketi indirme** stratejileri merak ediyorsanız, CI boru hattınız sırasında tüm gerekli paketleri önceden yüklemeyi düşünün. Böylece üretim konteynerleri kaynakları zaten içinde başlar ve tek seferlik indirme yükü tamamen ortadan kalkar.
 
 *İyi kodlamalar! **OCR** dil paketlerini indirirken herhangi bir sorunla karşılaşırsanız veya belirli bir resimle ilgili yardıma ihtiyacınız olursa, aşağıya yorum bırakın. Size bir sinir ağının etiket tahmininden daha hızlı geri döneceğim.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

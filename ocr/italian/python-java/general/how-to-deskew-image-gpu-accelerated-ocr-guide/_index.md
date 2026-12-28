@@ -24,10 +24,6 @@ title: Come raddrizzare l'immagine – Guida OCR accelerata da GPU
 url: /it/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine – Guida OCR accelerata da GPU
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** quando le tue ricevute arrivano con un angolo strano? Non sei solo; una foto inclinata può trasformare una ricevuta perfettamente leggibile in un caos confuso. La buona notizia è che, con poche righe di Python, puoi auto‑correggere l'inclinazione, aumentare il contrasto e ottenere testo pulito—niente Photoshop manuale.
@@ -202,8 +198,3 @@ Abbiamo percorso **come correggere l'inclinazione di un'immagine** usando un mot
 Provalo con alcune delle tue ricevute, regola il livello di contrasto e lascia che l'OCR faccia il lavoro pesante. Se incontri stranezze, torna alla tabella dei casi limite sopra—la maggior parte dei problemi si risolve con una piccola regolazione.
 
 Buona programmazione, e che le tue immagini siano sempre dritte e luminose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

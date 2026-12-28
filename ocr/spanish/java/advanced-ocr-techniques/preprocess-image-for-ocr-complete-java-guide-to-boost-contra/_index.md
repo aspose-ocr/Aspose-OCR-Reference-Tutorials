@@ -63,10 +63,6 @@ title: Cómo mejorar OCR – preprocesar imagen para OCR en Java con Aspose
 url: /es/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocesar imagen para OCR – guía completa en Java
 
 ¿Alguna vez necesitaste **preprocess image for OCR** pero no estabas seguro de qué configuraciones realmente hacen una diferencia? No estás solo. La mayoría de los desarrolladores lanzan una imagen a un motor OCR y esperan que la magia ocurra, solo para obtener una salida confusa. En este tutorial recorreremos un ejemplo práctico, de extremo a extremo, que **boosts image contrast**, ajusta el **contrast level**, y finalmente **recognizes text from image** usando Aspose OCR for Java.
@@ -269,10 +265,3 @@ Ejecuta el código, ajusta el **contrast level**, y observa cómo aumenta la pre
 - [Extraer texto de imagen con la guía Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Reconocer texto en imagen usando Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Crear motor Ocr Java reconocer texto de imágenes grandes](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

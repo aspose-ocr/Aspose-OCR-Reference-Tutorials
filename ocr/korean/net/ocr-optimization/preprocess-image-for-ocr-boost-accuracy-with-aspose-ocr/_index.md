@@ -22,10 +22,6 @@ title: OCR을 위한 이미지 전처리 – Aspose OCR로 정확도 향상
 url: /ko/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 전처리 – 완전한 C# 튜토리얼
 
 스캔한 페이지가 흔히 기울어 있거나, 점이 많거나, 단순히 잡음이 많아 OCR 엔진이 제대로 작동하지 않을 때가 있습니다.  
@@ -172,8 +168,3 @@ Thank you for your business!
 다음 단계가 궁금하신가요? 출력 결과를 CSV 작성기로 보내거나 검색 인덱스로 푸시하고, `ContrastFilter`나 `SharpenFilter` 같은 다른 Aspose 필터를 실험해 보세요. 견고한 전처리와 강력한 OCR 엔진을 결합하면 가능성은 무한합니다.
 
 코딩 즐겁게, 그리고 스캔이 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

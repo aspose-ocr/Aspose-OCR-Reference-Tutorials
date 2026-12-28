@@ -41,10 +41,6 @@ title: C#와 Aspose OCR을 이용한 이미지 텍스트 추출 – 완전 가�
 url: /ko/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR을 사용해 이미지에서 텍스트 추출 – 완전 가이드
 
 이미지를 **텍스트로 추출**하려고 커스텀 신경망을 직접 만들 필요가 없다고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 스캔한 청구서, 스크린샷, 혹은 흐릿한 화이트보드 사진 등 어떤 이미지든 편집 가능한 텍스트로 변환하는 것은 흔한 요구사항입니다. 이 튜토리얼에서는 Aspose OCR의 async API를 사용해 **bmp 파일에서 텍스트를 읽는 방법**과 **사진 파일에서 OCR을 실행하는 방법**을 정확히 보여드립니다.
@@ -265,7 +261,6 @@ Extract Text from Image
 
 ![이미지에서 텍스트를 추출하는 Aspose OCR in C# 예시](https://example.com/placeholder-image.png "이미지에서 텍스트를 추출하는 Aspose OCR in C#")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -273,8 +268,3 @@ Extract Text from Image
 - [Aspose.OCR을 사용한 언어 선택 기반 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 활용한 이미지 텍스트 추출 최적화](/ocr/english/net/ocr-optimization/)
 - [스트림을 이용한 Aspose OCR 이미지 텍스트 추출 방법](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

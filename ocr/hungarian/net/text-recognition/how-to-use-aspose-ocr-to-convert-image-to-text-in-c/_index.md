@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose OCR-t a kép szöveggé konvertálásához C
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t képről szöveg konvertálásához C#-ban
 
 Valaha is elgondolkodtál már **how to use aspose**-on, hogy szöveget nyerj ki egy képből anélkül, hogy saját neurális hálózatot írnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor *convert image to text*-et kell végrehajtania valós időben—különösen, ha a forrásnyelv cirill karaktereket használ. A jó hír? Az Aspose OCR szinte triviálissá teszi ezt a problémát.
@@ -238,8 +234,3 @@ Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt az O
 Boldog kódolást, és legyenek a képeid mindig kristálytisztek! 
 
 ![Aspose OCR használati példa](/images/aspose-ocr-demo.png "how to use aspose OCR képernyőkép a konzol kimenettel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

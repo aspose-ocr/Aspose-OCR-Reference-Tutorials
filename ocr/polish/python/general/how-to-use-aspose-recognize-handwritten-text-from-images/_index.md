@@ -24,10 +24,6 @@ title: 'Jak używać Aspose: rozpoznawanie odręcznego tekstu z obrazów'
 url: /pl/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose: Rozpoznawanie odręcznego tekstu ze zdjęć
 
 Czy kiedykolwiek potrzebowałeś **odczytać odręczne notatki**, które znajdują się na zdjęciu, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — programiści nieustannie zmagają się z przekształcaniem rozmytego szkicu ze spotkania w przeszukiwalny tekst. Dobra wiadomość? **Jak używać Aspose** do tego zadania jest dość prosta, szczególnie z biblioteką Aspose OCR dla Pythona.
@@ -180,8 +176,3 @@ Gotowy na kolejne wyzwanie? Spróbuj wprowadzić wynik OCR do przeszukiwalnej ba
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

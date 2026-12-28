@@ -50,10 +50,6 @@ title: Aspose OCR ve AI kullanarak yazım denetimi sonrası işlemcisini nasıl 
 url: /tr/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ve AI kullanarak imla denetimi postprocessörünü nasıl çalıştırılır
 
 If you need to **run spellcheck postprocessor** on OCR output, this guide shows you a complete, ready‑to‑run solution. Whether you are cleaning scanned invoices, processing forms, or improving text extracted from photos, the steps below let you attach Aspose’s AI‑powered spell‑check processor to any `OcrResult` object.
@@ -299,8 +295,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose OCR AI ile Spell Check Processor Oluşturma – Tam Kılavuz](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Aspose ile OCR Nasıl Çalıştırılır – Postprocessor Ekleme Tam Kılavuzu](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [Aspose AI ile OCR Nasıl Çalıştırılır – Adım Adım Kılavuz](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

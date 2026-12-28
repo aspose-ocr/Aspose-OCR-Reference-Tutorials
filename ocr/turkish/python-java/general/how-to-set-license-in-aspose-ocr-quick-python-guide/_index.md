@@ -23,10 +23,6 @@ title: Aspose OCR'de Lisans Nasıl Ayarlanır – Hızlı Python Rehberi
 url: /tr/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'de Lisans Nasıl Ayarlanır – Hızlı Python Rehberi
 
 Aspose OCR için **lisansı nasıl ayarlayacağınızı** hiç merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz. Çoğu geliştirici, kütüphanenin tam gücünü açmaya çalıştığında ilk kez bir sorunla karşılaşır ve “Deneme sürümü” filigranı tarafından rahatsız edilir. İyi haber şu ki, çözüm oldukça basit ve hemen doğrulayabilirsiniz.
@@ -189,8 +185,3 @@ Bu konuların her biri başarılı bir şekilde lisanslanmış bir motor üzerin
 Aspose OCR için **lisansı nasıl ayarlayacağınızı** tüm süreç boyunca ele aldık, **lisansı nasıl doğrulayacağınızı** gösterdik ve “License OK” yazdıran eksiksiz, çalıştırılabilir bir betik sağladık. Hataları önceden ele alarak ve ortam değişkenlerini kullanarak uygulamanızı hem güvenli hem de sağlam tutarsınız.
 
 OCR, lisanslama veya Aspose'u daha büyük bir pipeline'a entegre etme hakkında daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

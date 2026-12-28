@@ -53,10 +53,6 @@ title: 如何在 Java 中從 png 提取文字 – batch OCR 指南
 url: /zh-hant/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 png 提取文字 – 批次 OCR 指南
 
 如果你曾經需要 **從 png 提取文字** 檔案，但不確定如何將操作規模擴展到多於少量圖片，你來對地方了。許多開發者從單張圖片的 OCR 呼叫開始，當資料夾增至數十或數百個檔案時，便會迅速碰到效能瓶頸。使用 Aspose OCR for Java，你可以建立一個強大的批次 OCR 流程，遍歷目錄、僅篩選你關心的影像類型、平行執行辨識，並以與來源檔案相同的順序返回結果。閱讀完本指南後，你將擁有一段可直接使用的 Java 程式碼，可靠且高效地處理 **批次 OCR 處理**。
@@ -275,11 +271,6 @@ A: 有。建立 `ParallelRecognizer` 時，將想要的最大執行緒數作為�
 **測試環境：** Aspose OCR for Java 24.10  
 **作者：** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -436,11 +427,3 @@ public class BatchParallelExample {
 - [在 Java 中批次 OCR 處理的影像轉文字指南](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [在 Java 中讀取影像文字的完整 Aspose OCR 指南](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [使用 Aspose.OCR 從影像提取文字 – 允許的字符](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

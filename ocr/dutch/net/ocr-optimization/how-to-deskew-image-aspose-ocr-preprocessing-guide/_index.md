@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten – Aspose OCR-preprocessengids
 url: /nl/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe afbeelding rechtzetten – Complete Aspose OCR-gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** voordat je deze aan een OCR‑engine voert? Je bent niet de enige. Een scheve scan of een foto die onder een hoek is genomen, kan de teksterkenning verstoren, waardoor je een onsamenhangende output krijgt.  
@@ -218,8 +214,3 @@ Klaar voor de volgende uitdaging? Probeer een multi‑page PDF in dezelfde pipel
 Heb je vragen of een vreemd randgeval? Laat een reactie achter, en laten we samen problemen oplossen. Veel programmeerplezier!  
 
 ![voorbeeld van hoe afbeelding rechtzetten](deskew-example.png "voorbeeld van hoe afbeelding rechtzetten")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

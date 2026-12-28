@@ -31,10 +31,6 @@ title: Zdefiniuj obszar zainteresowania w OCR – Kompletny samouczek Pythona
 url: /pl/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiowanie regionu zainteresowania w OCR – Kompletny samouczek Pythona
 
 Zastanawiałeś się kiedyś, jak **zdefiniować region zainteresowania w OCR**, aby odczytywać tylko tę część obrazu, której naprawdę potrzebujesz? W tym samouczku przeprowadzimy Cię krok po kroku przez to, a także pokażemy, jak **załadować obraz do OCR** i wyodrębnić hiszpański tekst z dowodu tożsamości w kilku linijkach Pythona.  
@@ -209,8 +205,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

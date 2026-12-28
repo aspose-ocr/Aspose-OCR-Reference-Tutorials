@@ -29,10 +29,6 @@ title: Nhận dạng văn bản trong ROI bằng Aspose OCR – Hướng dẫn J
 url: /vi/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản trong ROI với Aspose OCR – Hướng dẫn Java
 
 Bạn đã bao giờ cần **recognize text in ROI** nhưng không chắc làm sao để cô lập chỉ phần bạn quan tâm? Bạn không phải là người duy nhất. Cho dù bạn đang lấy trường “Name” từ một mẫu quét hoặc lấy số sê-ri từ nhãn, việc tập trung OCR vào một khu vực cụ thể giúp tiết kiệm thời gian và tăng độ chính xác.
@@ -202,14 +198,8 @@ Hãy thử với các mẫu của riêng bạn, điều chỉnh tọa độ, và
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
 
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text – Recognize Text from Image and Retrieve Text Area Rectangles](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

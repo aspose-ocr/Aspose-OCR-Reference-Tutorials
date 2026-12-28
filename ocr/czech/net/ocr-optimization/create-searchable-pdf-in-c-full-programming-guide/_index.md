@@ -24,10 +24,6 @@ title: Vytvořte prohledávatelný PDF v C# – Kompletní programovací průvod
 url: /cs/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **create searchable PDF** z naskenovaného obrázku, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když poprvé zkusí převést špinavý PNG na prohledávatelné, archivovatelné PDF. Dobrá zpráva? S Aspose OCR to můžete udělat během několika řádků a zároveň se naučíte, jak **convert image to PDF**, **set PDF metadata** a **improve OCR accuracy**.
@@ -212,8 +208,3 @@ Další kroky, které můžete zvážit:
 Neváhejte experimentovat, rozbíjet věci a pak je opravovat — tak se rodí nejlepší kód. Pokud narazíte na problém, zanechte komentář níže nebo se podívejte na fóra komunity Aspose; komunita je poměrně rychlá.
 
 Šťastné kódování a užívejte si převod statických skenů na prohledávatelné, prohledávatelné PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

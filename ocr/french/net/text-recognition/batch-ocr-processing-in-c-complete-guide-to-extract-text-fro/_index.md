@@ -54,10 +54,6 @@ title: Traitement OCR par lots en C# – Guide complet pour extraire du texte à
 url: /fr/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement OCR par lots en C# – Guide complet pour extraire du texte à partir d'images
 
 Vous êtes-vous déjà demandé comment **traiter l'OCR par lots** en C# sans écrire une boucle séparée pour chaque image ? Vous n'êtes pas le seul. Lorsque vous avez des dizaines – voire des centaines – de reçus, factures ou notes manuscrites numérisées, alimenter manuellement chaque fichier dans un moteur OCR devient rapidement un cauchemar.  
@@ -266,17 +262,10 @@ Chacune de ces thématiques s’appuie sur les concepts de base que nous avons c
 
 **Bon codage !** Si vous rencontrez un problème ou avez des idées d’amélioration, laissez un commentaire ci‑dessous. Continuons la discussion et rendons l’automatisation OCR encore plus fluide.
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

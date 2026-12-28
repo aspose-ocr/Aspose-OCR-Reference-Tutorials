@@ -67,10 +67,6 @@ title: Képből történő nyelvfelismerés C#-ban – Teljes programozási útm
 url: /hu/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép nyelvének felismerése C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **detektálhatod a nyelvet egy képről** anélkül, hogy a fájlt egy külső szolgáltatásnak küldenéd? Nem vagy egyedül. Számos fejlesztőnek kell többnyelvű szöveget kinyernie egy fényképről, majd a motor által felismert nyelven cselekednie.
@@ -307,8 +303,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

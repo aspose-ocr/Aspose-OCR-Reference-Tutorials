@@ -22,10 +22,6 @@ title: 'c# OCR 튜토리얼: PNG 이미지에서 텍스트 인식'
 url: /ko/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – PNG 이미지에서 텍스트 인식
 
 스캔한 청구서를 몇 줄의 코드만으로 편집 가능한 텍스트로 변환할 수 있는 **c# ocr tutorial**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 청구 자동화 도구를 만들든, 스크린샷에서 데이터를 추출하든, PNG 이미지에서 텍스트를 인식하는 것은 흔한 문제입니다. 이 가이드에서는 *이미지에서 텍스트를 추출하는 방법*을 보여주는 완전하고 바로 실행 가능한 예제를 단계별로 살펴보겠습니다. 또한 키릴 문자 언어 모듈을 자동으로 로드하고 결과를 콘솔에 출력합니다.
@@ -209,8 +205,3 @@ dotnet run
 DLL이 누락되었거나, 키릴 모듈을 가져오는 중 네트워크 타임아웃이 발생하거나, 예상치 못한 문자가 나타 문제가 발생하면 “일반적인 변형 및 엣지 케이스” 표를 다시 참고하세요. 또한 코드 주석에 링크된 Aspose 문서는 보다 깊은 커스터마이징을 위한 좋은 다음 단계입니다.
 
 코딩 즐겁게 하시고, OCR 결과가 언제나 깨끗하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

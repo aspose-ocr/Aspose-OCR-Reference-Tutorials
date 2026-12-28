@@ -25,10 +25,6 @@ title: كيفية تمكين وحدة معالجة الرسومات (GPU) للت
 url: /ar/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين وحدة معالجة الرسومات لـ OCR في C# – دليل شامل
 
 هل تساءلت يومًا **كيف يتم تمكين وحدة معالجة الرسومات** عند استخدام Aspose OCR؟ ربما واجهت عائقًا في الأداء أثناء معالجة مئات الإيصالات، ولا يستطيع المعالج المركزي مواكبة السرعة. الخبر السار هو أن تشغيل تسريع GPU سهل للغاية، وبمجرد تشغيله ستلاحظ أن محرك OCR يمر عبر الصور بسرعة فائقة.
@@ -202,8 +198,3 @@ ocrEngine.Image = ImageHelper.Resize(
 ---
 
 ![كيفية تمكين وحدة معالجة الرسومات](gpu-ocr-diagram.png "كيفية تمكين وحدة معالجة الرسومات")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

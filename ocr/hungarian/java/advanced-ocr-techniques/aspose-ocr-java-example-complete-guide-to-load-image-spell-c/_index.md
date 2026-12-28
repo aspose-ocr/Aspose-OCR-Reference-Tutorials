@@ -33,10 +33,6 @@ title: Aspose OCR Java példa – Teljes útmutató a kép betöltéséhez, hely
 url: /hu/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java példa – Teljes útmutató a kép betöltéséhez, helyesírási javításhoz és OCR feldolgozáshoz
 
 Valaha szükséged volt egy **Aspose OCR Java példára**, amely tényleg működik azonnal? Nem vagy egyedül – a fejlesztők gyakran egy homályos képernyőképre bámulnak, és azon tűnődnek, miért olyan rendetlen a kinyert szöveg. A jó hír, hogy az Aspose OCR motor már beépített helyesírási javítással érkezik, és akár saját szószedetet is csatlakoztathatsz. Ebben az útmutatóban végigvezetünk a kép OCR betöltésén, a javítási funkció engedélyezésén, opcionálisan egy egyéni szótár beállításán, és végül a kép OCR feldolgozásán, hogy tiszta, olvasható szöveget kapj.  
@@ -170,8 +166,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java példa – Sorok felismerése képeken](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

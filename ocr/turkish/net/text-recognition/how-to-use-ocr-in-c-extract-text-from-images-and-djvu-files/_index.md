@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görüntülerden ve DJVU Dosyalarından
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görüntülerden ve DJVU Dosyalarından Metin Çıkarma
 
 Hiç **OCR nasıl kullanılır** sorusunu, taranmış bir sayfadan kelimeleri manuel olarak yazmadan çıkarmak için merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—eski kitapları dijitalleştiriyor ya da makbuzlardan veri çekiyor olun—görüntüden metin elde etmek günlük bir sıkıntıdır. İyi haber? Aspose.OCR ile bunu sadece birkaç satırda yapabilirsiniz, hatta kaynak bir DJVU dosyası olsa bile.
@@ -199,8 +195,3 @@ Tüm bu adımlar, az önce kurduğunuz temelin üzerine inşa edilir ve her adı
 **OCR nasıl kullanılır** sorusunu C# ve Aspose ile derinlemesine inceledik; görüntü yüklemeden **görüntüden metin çıkarma**, **DJVU** dosyalarını işleme ve yaygın sorunları giderme konularını kapsadık. Yukarıdaki tam, çalıştırılabilir örnek size sağlam bir başlangıç noktası sunar ve metin içinde dağıtılan ipuçları, çözümü gerçek dünya projelerine uyarlamanıza yardımcı olur.
 
 Deneyin, ayarları kendi belgelerinize göre ince ayarlayın ve taranmış sayfaları kısa sürede aranabilir metne dönüştürün. Sorularınız veya işbirliği etmeyen zor bir dosyanız varsa yorum bırakın—mutlu kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

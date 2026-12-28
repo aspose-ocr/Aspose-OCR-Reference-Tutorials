@@ -33,10 +33,6 @@ title: Szöveg kinyerése képek PDF-ből – Python útmutató a beolvasott dok
 url: /hu/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek PDF-ből szöveg kinyerése – Python útmutató a beolvasott dokumentumok szöveggé konvertálásához
 
 Valaha is szükséged volt **szöveg kinyerésére képek PDF-ből** anélkül, hogy órákat töltenél a gépeléssel? Ebben az útmutatóban megmutatjuk, hogyan **konvertálhatod a beolvasott dokumentumokat szöveggé** egy egyszerű aszinkron OCR munkafolyamat segítségével Pythonban.  
@@ -211,8 +207,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Szöveg kinyerése képekből Aspose.OCR-rel – Engedélyezett karakterek](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

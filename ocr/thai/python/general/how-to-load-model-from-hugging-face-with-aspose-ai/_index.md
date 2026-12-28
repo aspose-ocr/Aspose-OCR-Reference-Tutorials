@@ -51,10 +51,6 @@ title: วิธีโหลดโมเดลจาก Hugging Face ด้ว�
 url: /th/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดโมเดลจาก Hugging Face ด้วย Aspose AI
 
 เคยสงสัย **how to load model from Hugging Face** เมื่อคุณทำงานกับ Aspose AI หรือไม่? คุณไม่ได้เป็นคนเดียวในเรื่องนี้ ในหลายโครงการ จุดที่ทำให้เกิดความยุ่งยากที่สุดคือการนำโมเดลจากระยะไกลไปยัง GPU ในเครื่องของคุณโดยไม่ต้องบิดหัว  
@@ -254,8 +250,3 @@ Aspose AI ปัจจุบันรองรับฟอร์แมต GGUF �
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
 - [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

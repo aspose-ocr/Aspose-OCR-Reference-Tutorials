@@ -64,10 +64,6 @@ title: Obtenez les coordonnées de la boîte englobante à partir de l'OCR en Py
 url: /fr/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les coordonnées de la boîte englobante à partir de l'OCR en Python – Guide complet
 
 Avez‑vous déjà eu besoin d’**obtenir les coordonnées de la boîte englobante** pour chaque mot d’une facture numérisée, mais vous ne saviez pas par où commencer ? Vous n’êtes pas le seul. Dans de nombreux projets d’automatisation, il faut localiser le texte sur une image pour le mettre en évidence, le masquer ou le transmettre à des analyses en aval. La bonne nouvelle ? En quelques lignes de Python et Aspose.OCR, vous pouvez extraire à la fois le texte **et** sa position exacte en une seule passe.
@@ -298,17 +294,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Comment utiliser Aspose OCR pour obtenir le résultat JSON en reconnaissance d’image](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Comment extraire du texte d’une image en préparant des rectangles dans l’OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

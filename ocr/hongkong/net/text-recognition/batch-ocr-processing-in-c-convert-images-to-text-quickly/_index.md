@@ -45,10 +45,6 @@ title: C# 批次 OCR 處理 – 快速將圖像轉換為文字
 url: /zh-hant/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 批次 OCR 處理 – 快速將圖像轉換為文字
 
 有沒有想過如何在不為每個檔案寫個別迴圈的情況下，對整個資料夾的掃描檔案進行 **batch OCR processing**？你並不是唯一有此需求的人。在許多專案中——例如發票自動化、舊文件歸檔，甚至是簡單的個人相片轉文字工具——都需要大量 **convert images to text**。
@@ -290,8 +286,3 @@ connection.Execute(
 - [從資料夾使用 OCR 操作提取影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [如何在 Aspose.OCR for .NET 中使用清單批次 OCR 影像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [如何使用 Aspose.OCR for .NET 從 ZIP 壓縮檔提取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

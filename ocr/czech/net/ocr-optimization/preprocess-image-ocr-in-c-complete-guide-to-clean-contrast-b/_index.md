@@ -24,10 +24,6 @@ title: Předzpracování OCR obrázku v C# – Kompletní průvodce čistým, ko
 url: /cs/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování OCR obrázku – Čistý, kontrastně zesílený výstup textu v C#
 
 Už jste někdy potřebovali **preprocess image OCR**, protože zdrojový obrázek je nakřivený, šumivý nebo prostě těžko čitelný? Nejste v tom sami. V mnoha reálných projektech—například skenování účtenek, digitalizace starých dokumentů nebo předávání dat do pipeline strojového učení—surový obrázek zřídka vyjde dokonale upravený.  
@@ -204,8 +200,3 @@ Další kroky? Zkuste vyměnit `DenoiseFilter` za `GaussianBlurFilter`, pokud js
 
 *Image illustrating the preprocessing pipeline*  
 ![workflow předzpracování OCR obrázku](https://example.com/ocr-workflow.png "workflow předzpracování OCR obrázku")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

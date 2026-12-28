@@ -20,10 +20,6 @@ title: 画像でOCRを実行 – 手書き画像をテキストに変換
 url: /ja/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像でOCRを実行 – フルスタック手書きテキスト抽出
 
 画像ファイルで **perform OCR on image** を実行したいが、エンジンが乱れた手書き文字を読めるかどうか不安だったことはありませんか？ あなただけではありません。実際のアプリケーションでは、例えば領収書スキャナーやメモ取りツールなどで、手書きの落書きの写真に出くわし、それをプレーンテキストに変換する必要があります。  
@@ -217,8 +213,3 @@ Meeting notes:
 ここでは、**perform OCR on image** ファイル、特に手書きノートを対象とした具体的な例を紹介しました。`ocr` パッケージをインストールし、エンジンを `HANDWRITTEN` モードに設定し、写真をロードして `recognize()` を呼び出すことで、**convert handwritten image** データをクリーンで検索可能なテキストに変換できます。  
 ここからは、**extract text from jpg** ファイルを大量に処理したり、出力をメモアプリに渡したり、アクセシビリティのために音声合成と組み合わせたりできます。可能性は無限で、上記のコードは実験するための堅実な基盤を提供します。  
 何か独自の工夫（別のファイル形式やユニークな前処理など）を共有したいですか？ コメントを残して会話を続けましょう。コーディングを楽しんで、手書きの落書きをデジタルの金に変えてください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

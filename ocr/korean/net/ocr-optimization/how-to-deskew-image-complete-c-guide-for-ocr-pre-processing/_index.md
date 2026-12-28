@@ -22,10 +22,6 @@ title: 이미지 기울기 보정 방법 – OCR 전처리를 위한 완전한 C
 url: /ko/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – OCR 전처리를 위한 완전한 C# 가이드
 
 스캐너에서 나온 이미지가 이상한 각도로 기울어져 있을 때 **how to deskew image** 방법이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 사진을 OCR 엔진에 넣으려 할 때 이 문제에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose OCR만 있으면 사진을 바로잡고, 노이즈를 제거하며, 대비를 높이는 깔끔한 파이프라인을 만들 수 있다는 것입니다—포토샵이 필요 없습니다.
@@ -214,8 +210,3 @@ Hello World!
 궁금한 점이나 아직도 처리되지 않는 까다로운 이미지가 있나요? 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 드리겠습니다. 코딩 즐겁게!
 
 ![이미지 기울기 보정 예시](/images/deskew-example.png "Aspose OCR을 사용한 이미지 기울기 보정 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

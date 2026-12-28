@@ -56,10 +56,6 @@ title: Python में OCR का उपयोग कैसे करें –
 url: /hi/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR का उपयोग कैसे करें – हस्तलिखित पाठ के लिए पूर्ण गाइड
 
 क्या आप कभी सोचते थे **how to use OCR** को एक गंदे हस्तलिखित नोट से टेक्स्ट निकालने के लिए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे खर्च रसीदें, कक्षा की व्हाइटबोर्ड, या एक त्वरित किराना सूची—उस लिखी हुई स्याही को साफ, खोज योग्य टेक्स्ट में बदलना एक छोटा चमत्कार है।
@@ -260,8 +256,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

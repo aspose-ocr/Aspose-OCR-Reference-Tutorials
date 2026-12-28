@@ -22,10 +22,6 @@ title: วิธีทำ OCR แบบกลุ่ม – ดึงข้อค
 url: /th/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR – แยกข้อความจากการสแกนอย่างมีประสิทธิภาพ
 
 เคยสงสัย **how to batch OCR** กอง PDF ที่สแกนไว้จำนวนมหาศาลโดยไม่ทำให้คุณบ้าหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามบ่อยว่า *“จะดึงข้อความจากการสแกนทั้งหมดในครั้งเดียวได้อย่างไร?”* ข่าวดีคือเพียงไม่กี่บรรทัดของ Python ก็สามารถเปลี่ยนงานที่น่าเบื่อให้เป็นกระบวนการอัตโนมัติที่ราบรื่นได้
@@ -226,8 +222,3 @@ print(data["text"])
 เราได้อธิบาย **how to batch OCR** โฟลเดอร์เต็มของภาพสแกนและ **extract text from scans** ไปเป็นไฟล์ JSON ที่อ่านได้โดยเครื่องจักร วิธีการนี้ออกแบบให้เรียบง่าย: ตั้งค่าเอนจินครั้งเดียว, ชี้ไปที่โฟลเดอร์, แล้วให้ไลบรารีทำงานหนักจากนั้นคุณสามารถ:
 
 - เชื่อมต่อ JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

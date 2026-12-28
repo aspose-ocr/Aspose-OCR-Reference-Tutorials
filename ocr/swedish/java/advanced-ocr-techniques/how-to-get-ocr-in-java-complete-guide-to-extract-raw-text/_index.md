@@ -44,10 +44,6 @@ title: Hur man får OCR i Java – Komplett guide för att extrahera råtext
 url: /sv/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så får du OCR i Java – Komplett guide för att extrahera råtext
 
 Har du någonsin undrat **hur man får OCR**‑resultat utan bibliotekets automatiska rensning? Kanske arbetar du med en handskriven anteckning och du behöver exakt de tecken som motorn såg, inte en “vackert formaterad” version. I den här handledningen går vi igenom ett praktiskt exempel som visar exakt **hur man får OCR**‑utdata, hur du **extraherar råtext**, och varför du kanske vill **stänga av stavningskorrigering** när du känner igen handskriven text. I slutet kommer du också att veta **hur man laddar bild**‑filer i Aspose OCR‑motorn utan problem.
@@ -284,8 +280,3 @@ Prova dem, och känn dig fri att lämna dina frågor i kommentarerna. Lycka till
 - [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahera text från bild Java med Aspose.OCR Detektera områden‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [känna igen textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

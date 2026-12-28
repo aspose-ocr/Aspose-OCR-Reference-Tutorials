@@ -61,10 +61,6 @@ title: Jak vyrovnat sklon obrázku pro OCR – kompletní průvodce předzpracov
 url: /cs/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak deskewovat obrázek pro OCR – kompletní průvodce předzpracováním v Javě
 
 Už jste se někdy ptali, **jak deskewovat obrázek** před tím, než jej předáte OCR enginu? Nejste sami. V mnoha reálných projektech—například skenované faktury, ručně psané formuláře nebo staré novinové archivy—šikmý sken může zničit přesnost rozpoznávání. Dobrá zpráva? Pouhých pár řádků Javy a knihovny Aspose OCR vám umožní narovnat, vyčistit a binarizovat vaše obrázky, aby je OCR engine četl jako profesionál.
@@ -237,11 +233,6 @@ Pokud jste narazili na nějaké potíže nebo máte nápady na další vylepšen
 **Testováno s:** Aspose.OCR 23.12 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -255,11 +246,3 @@ Pokud jste narazili na nějaké potíže nebo máte nápady na další vylepšen
 - [Předzpracování obrázku OCR v Javě – zvýšení přesnosti a extrakce textu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Redukce šumu obrázku v OCR s Aspose – kompletní průvodce pro Javu](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Výpočet úhlu sklonu s Aspose OCR Java – kompletní průvodce](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

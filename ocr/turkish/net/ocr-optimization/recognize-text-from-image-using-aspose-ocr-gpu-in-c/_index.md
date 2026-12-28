@@ -24,10 +24,6 @@ title: C#'ta Aspose OCR GPU kullanarak görüntüden metin tanıma
 url: /tr/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU kullanarak C#'ta görselden metin tanıma
 
 Görselden **metin tanıma** ihtiyacınız hiç oldu mu ama dosya çok büyüktü ve CPU'nuz zorlandı? Belki eski bir OCR kütüphanesini denediniz ve sonsuza kadar sürdü ya da sonuçlar eksikti. İyi haber? Aspose OCR'nun GPU hızlandırmasıyla devasa bir taranmış TIFF'i saniyeler içinde temiz, aranabilir metne dönüştürebilirsiniz.
@@ -214,8 +210,3 @@ Daha fazla taramayı aranabilir veri haline getirmeye hazır mısınız? Tüm bi
 Kodlamanın tadını çıkarın! 🚀
 
 ![recognize text from image example](/images/ocr-gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Thêm java ocr maven dependency để phát hiện tự động
 url: /vi/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phụ thuộc Maven java ocr cho phát hiện tự động
 
 Phát hiện ngôn ngữ tự động là một bước đột phá khi bạn cần trích xuất văn bản từ hình ảnh chứa hơn một bảng chữ viết—ví dụ như biên lai kết hợp tiếng Anh và tiếng Nga, hoặc meme trên mạng xã hội pha trộn ký tự Latin và Cyrillic. Trong Java, Aspose OCR for Java có thể tự động nhận diện ngôn ngữ (các ngôn ngữ) có trong hình ảnh, vì vậy bạn không bao giờ phải mã hóa cố định cài đặt ngôn ngữ. Hướng dẫn này trình bày một **java ocr example** cho thấy cách thêm **java ocr maven dependency**, bật **automatic language detection**, xử lý một PNG đa ngôn ngữ, và in văn bản đã trích xuất ra console. Khi kết thúc, bạn sẽ có thể **convert png to text** chỉ trong vài dòng mã.
@@ -274,11 +270,3 @@ Nếu gặp vấn đề phát hiện, hãy kiểm tra ảnh có đủ rõ nét, 
 - [Phát hiện ngôn ngữ trong hình ảnh với hướng dẫn Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Trích xuất văn bản từ hình ảnh trong Java - Ví dụ OCR đầy đủ](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [OCR ảnh hàng loạt trong Java - Trích xuất văn bản từ tệp PNG nhanh](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

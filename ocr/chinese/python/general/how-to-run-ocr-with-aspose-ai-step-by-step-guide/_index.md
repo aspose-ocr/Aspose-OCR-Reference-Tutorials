@@ -23,10 +23,6 @@ title: 如何使用 Aspose AI 进行 OCR – 步骤指南
 url: /zh/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose AI 运行 OCR – 完整指南
 
 Ever wondered **how to run OCR** on a scanned invoice and get perfectly clean numbers without spending hours fixing typos? You're not alone. In many real‑world projects the raw text that comes out of a classic OCR engine still contains stray characters, broken currency symbols, or garbled digits—especially when the source image is noisy.  
@@ -231,8 +227,3 @@ ai.free_resources()
 我们已经完整演示了 **how to run OCR** 与 Aspose 的结合方式，如何按需下载 Hugging Face 模型，如何编写 Prompt 以 **correct OCR errors**，以及如何 **free gpu memory** 让工作站保持响应。整个工作流仅需一个独立的 Python 文件——无需额外脚本、无需手动模型管理，也不会留下残留的 GPU 分配。
 
 下一步？尝试将 `financial_prompt` 替换为一个
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

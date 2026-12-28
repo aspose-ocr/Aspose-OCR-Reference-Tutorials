@@ -23,10 +23,6 @@ title: Wie man OCR nachbearbeitet – Text mit Koordinaten in Python extrahieren
 url: /de/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR nachbearbeitet – Text mit Koordinaten in Python extrahiert
 
 Hast du jemals **wie man OCR nachbearbeitet** Ergebnisse benötigt, weil die Rohausgabe verrauscht oder fehlerhaft ausgerichtet war? Du bist nicht allein. In vielen realen Projekten — Rechnungs‑Scanning, Beleg‑Digitalisierung oder sogar die Erweiterung von AR‑Erlebnissen — liefert die OCR‑Engine rohe Wörter, aber du musst sie trotzdem bereinigen und verfolgen, wo jedes Wort auf der Seite liegt. Genau hier glänzt ein strukturierter Ausgabemodus kombiniert mit einem KI‑gesteuerten Nachbearbeiter.
@@ -263,8 +259,3 @@ Wenn du die echten Bibliotheken installiert hast, verarbeitet das Skript dein `i
 Du hast jetzt ein solides, End‑zu‑End‑Rezept, um **wie man OCR nachbearbeitet** und zuverlässig **Text mit Koordinaten extrahiert**. Durch das Aktivieren der strukturierten Ausgabe, das Durchlaufen des Ergebnisses über eine KI‑Korrekturschicht und das Beibehalten der ursprünglichen Begrenzungs‑Boxen kannst du verrauschte OCR‑Scans in sauberen, räumlich‑bewussten Text verwandeln, der für nachgelagerte Aufgaben wie PDF‑Erstellung, Daten‑Entry‑Automatisierung oder Augmented‑Reality‑Overlays bereitsteht.
 
 Bereit für den nächsten Schritt? Versuche, die Stub‑KI durch einen OpenAI `gpt‑4o‑mini` Aufruf zu ersetzen oder integriere die Pipeline in ein FastAPI‑Projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

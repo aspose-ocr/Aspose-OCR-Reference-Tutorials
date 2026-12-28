@@ -42,10 +42,6 @@ title: OCRで言語を変更する方法 – アラビア語をステップバ�
 url: /ja/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRで言語を変更する方法 – 完全プログラミングガイド
 
 OCRエンジンで言語を変更することは、多言語ドキュメントを扱い始めたときに頻繁に直面するハードルです。このチュートリアルでは、OCRの言語をアラビア語に設定する手順を、実行可能なコードサンプルと各行の解説とともに詳しく解説します。*「パイプラインを壊さずに別のスクリプトにOCRを設定するにはどうすればいいのか」* と疑問に思ったことがあるなら、ここが最適な場所です。
@@ -277,8 +273,3 @@ Current OCR language: ar
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

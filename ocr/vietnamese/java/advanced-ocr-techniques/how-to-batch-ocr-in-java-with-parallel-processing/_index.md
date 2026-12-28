@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt trong Java với xử lý song song
 url: /vi/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt trong Java – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** khi bạn có hàng chục ảnh chụp màn hình PNG đang chờ bạn không? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi bản demo một ảnh hoạt động và khối lượng công việc thực tế—hàng trăm tệp—bắt đầu làm nghẽn CPU.  
@@ -236,8 +232,3 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn chạy nhan
 ---
 
 ![Sơ đồ minh họa quy trình OCR song song – cách thực hiện OCR hàng loạt trên nhiều nhân CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

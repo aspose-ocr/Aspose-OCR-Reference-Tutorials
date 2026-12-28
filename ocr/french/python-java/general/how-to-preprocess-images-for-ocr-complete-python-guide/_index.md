@@ -52,10 +52,6 @@ title: Comment prétraiter les images pour l'OCR – Guide complet en Python
 url: /fr/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment prétraiter les images pour l'OCR – Guide complet Python
 
 Vous vous êtes déjà demandé **comment prétraiter les images pour l'OCR** afin que le texte soit parfaitement lisible ? Vous n'êtes pas le seul. Les documents numérisés—en particulier les pages allemandes bruyantes—peuvent être un cauchemar pour n'importe quel moteur OCR. Bonne nouvelle ? Quelques étapes de prétraitement intelligentes peuvent transformer un scan flou et granuleux en une image propre et lisible par machine.
@@ -227,8 +223,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire le texte d'image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment définir la valeur de seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Comment OCR une image – Effectuer l'OCR sur une image dans la reconnaissance d'image OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

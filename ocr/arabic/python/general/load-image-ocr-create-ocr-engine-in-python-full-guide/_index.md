@@ -22,10 +22,6 @@ title: تحميل صورة OCR – إنشاء محرك OCR في بايثون –
 url: /ar/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة OCR – إنشاء محرك OCR في بايثون
 
 هل احتجت يومًا إلى **load image OCR** لكنك لم تكن متأكدًا من أين تبدأ؟ ربما جربت مكتبة، حصلت على استثناء غامض، وفكرت، “ماذا الآن؟” أنت لست وحدك. في هذا الدرس سنستعرض إنشاء محرك OCR من الصفر، تحميل الصور بأمان، ومعالجة المشكلات التي تظهر عندما يكون الملف مفقودًا أو تالفًا.
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - دمج مخرجات OCR في قاعدة بيانات أو فهرس بحث لحالات استخدام استرجاع المستندات.  
 
 هل لديك أسئلة أو حالة طرفية غريبة واجهتها؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

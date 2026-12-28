@@ -24,10 +24,6 @@ title: c# OCR tutorial – wyodrębnianie tekstu z obrazów z przyspieszeniem GP
 url: /pl/net/ocr-optimization/c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Wyodrębnianie tekstu z obrazów przy użyciu przyspieszenia GPU
 
 Kiedykolwiek potrzebowałeś **c# ocr tutorial**, który naprawdę przeniesie Cię od rozmytego skanu do edytowalnego tekstu bez wyrywania sobie włosów? Nie jesteś sam. W wielu projektach rzeczywistych znajdziesz się patrząc na ogromny plik TIFF, zastanawiając się, jak **recognize text from image** szybko i dokładnie.  
@@ -229,8 +225,3 @@ Miłego kodowania i niech Twoje potoki OCR będą zawsze szybkie!
 ---
 
 ![Diagram przedstawiający przepływ c# ocr tutorial, który ładuje TIFF, przetwarza obraz przy użyciu GPU, wykonuje OCR i wypisuje tekst](csharp-ocr-tutorial-diagram.png "diagram c# ocr tutorial – przetwarzanie obrazu przy użyciu GPU w celu wyodrębnienia tekstu z tiff")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

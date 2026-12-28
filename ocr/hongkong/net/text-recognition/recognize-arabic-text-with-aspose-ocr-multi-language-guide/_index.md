@@ -22,10 +22,6 @@ title: 使用 Aspose OCR 識別阿拉伯文字 – 多語言指南
 url: /zh-hant/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 識別阿拉伯文字 – 完整多語言教學
 
 是否曾需要從相片中 **識別阿拉伯文字**，卻不確定哪個函式庫能在不需要大量設定的情況下完成？你並不孤單。在許多實務應用中——例如收據掃描器、標示翻譯器或多語言聊天機器人——從影像中取得乾淨的阿拉伯字元往往是第一步，也是最困難的一步。
@@ -228,8 +224,3 @@ class MultiLanguageOcrDemo
 
 *Image illustration (optional)*  
 ![識別阿拉伯文字範例](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

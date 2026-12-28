@@ -23,10 +23,6 @@ title: Jak wyprostować obraz w C# – Kompletny przewodnik OCR
 url: /pl/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak deskew image w C# – Kompletny przewodnik OCR
 
 Czy kiedykolwiek potrzebowałeś **how to deskew image** przed uruchomieniem OCR, ale nie byłeś pewien, które filtry zastosować? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy źródłowe zdjęcie jest nieco krzywe lub zaszumione. Dobra wiadomość? Kilka linijek C# i Aspose.OCR pozwala wyprostować, wyczyścić i w końcu wyodrębnić tekst z obrazu z imponującą dokładnością.
@@ -236,8 +232,3 @@ Miłego kodowania i niech wyniki OCR będą krystalicznie czyste!
 --- 
 
 ![how to deskew image example](/images/deskew-example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

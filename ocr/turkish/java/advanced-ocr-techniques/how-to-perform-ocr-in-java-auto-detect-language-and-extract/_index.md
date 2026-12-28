@@ -24,10 +24,6 @@ title: Java’da OCR Nasıl Yapılır – Dili Otomatik Algıla ve Metni Çıkar
 url: /tr/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR Nasıl Yapılır – Otomatik Dil Algılama ve Metin Çıkarma
 
 Bir fotoğrafta İngilizce, İspanyolca ve belki biraz Japonca karakterlerin karıştığını **OCR nasıl yapılır** diye merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, uygulamalarının taranmış belgeler, makbuzlar veya çok dilli işaretlerden metin okuması gerektiğinde bu engelle sık sık karşılaşıyor.  
@@ -242,8 +238,3 @@ Unutmayın, sorunsuz **otomatik dil algılamalı OCR** için motorun her blokta 
 Burada ele alınmayan bir senaryonuz mu var? Yorum bırakın, birlikte sorun giderelim. Mutlu kodlamalar!  
 
 ![how to perform OCR example](/images/ocr-demo.png "Aspose OCR ile Java’da OCR nasıl yapılır gösteren ekran görüntüsü")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: hogyan OCR Python – Alap OCR példa a szöveg kinyeréséhez
 url: /hu/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr python – Alap OCR példa szöveg kinyeréséhez
 
 Valaha is elgondolkodtál **how to ocr python**-on, amikor egy beolvasott TIFF-ot találsz az asztalodon? Nem vagy egyedül, aki egy csomó képfájlra bámul és azt kérdezi: „Hogyan tudom kinyerni a szavakat ebből?” A jó hír, hogy egy képet egyszerű szöveggé alakítani egy könnyű feladat a megfelelő könyvtárral és néhány egyszerű lépéssel.
@@ -185,8 +181,3 @@ Nyugodtan kísérletezz – cseréld le az OCR backendet, finomítsd az előfeld
 Van kérdésed a szélsőséges esetekről, nyelvi csomagokról vagy a teljesítményhangolásról? Hagyj egy megjegyzést alább, és jó kódolást!
 
 ![hogyan OCR Python példája](/images/ocr-python-example.png "Képernyőkép a how to ocr python szkript kimenetéről")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

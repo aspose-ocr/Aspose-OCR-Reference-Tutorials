@@ -23,10 +23,6 @@ title: Comment redresser une image avec Aspose OCR – Guide complet C#
 url: /fr/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image avec Aspose OCR – Guide complet C#  
 
 Comment redresser une image est un obstacle courant lorsque vous essayez d'extraire du texte d'une photo inclinée. Si vous avez déjà eu du mal à **preprocess image for OCR**, vous apprécierez un fichier propre et redressé qui **reduces noise** avant de **recognize text from image**.  
@@ -217,8 +213,3 @@ Voici une illustration de substitution montrant l'image originale inclinée à g
 Nous avons couvert **how to deskew image** avec Aspose OCR, parcouru **preprocess image for OCR** avec réduction du bruit, et démontré une méthode propre pour **recognize text from image** en C#. En chaînant `AdaptiveDeskewFilter`, `NoiseReductionFilter` et un `ColorChannelFilter` optionnel, vous obtenez un pipeline robuste qui fonctionne sur la plupart des photos du monde réel.
 
 Et après ? Essayez de remplacer le filtre de canal rouge par
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Převod obrázku na text v Pythonu – Kompletní tutoriál OCR enginu v 
 url: /cs/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na text v Pythonu – Kompletní tutoriál OCR enginu v Pythonu
 
 Už jste někdy potřebovali **převést obrázek na text**, ale nebyli jste si jisti, kterou knihovnu použít? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé zkusí získat znaky ze skenované účtenky nebo fotografie cedule. Dobrá zpráva? Ekosystém OCR v Pythonu dělá tuto práci téměř bezbolestnou.
@@ -173,8 +169,6 @@ Tyto úpravy často promění průměrný **python ocr example** na kód připra
 
 Níže je kompletní, připravený ke spuštění skript, který spojuje všechny části. Uložte jej jako `convert_image_to_text.py` a spusťte `python convert_image_to_text.py`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
@@ -182,8 +176,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

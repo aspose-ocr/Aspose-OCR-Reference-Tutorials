@@ -24,10 +24,6 @@ title: Учебник по OCR в Python – извлечение текста �
 url: /ru/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Извлечение текста из изображений
 
 Когда‑нибудь задумывались, как превратить неаккуратную фотографию чека в чистый, пригодный для поиска текст? Вы не одиноки. По моему опыту, самая большая преграда — это не сам движок OCR, а подготовка изображения в правильный формат и извлечение чистого текста без проблем.
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 Экспериментируйте: пробуйте разные форматы изображений, меняйте контраст или переключайте языки. Область OCR широка, а полученные навыки станут надёжным фундаментом для любого проекта автоматизации документов.
 
 Счастливого кодинга, и пусть ваш текст всегда остаётся читаемым!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

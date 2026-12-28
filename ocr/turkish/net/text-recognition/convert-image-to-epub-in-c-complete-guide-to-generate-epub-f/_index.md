@@ -23,10 +23,6 @@ title: C# ile Görüntüyü ePub'a Dönüştür – ePub Dosyası Oluşturma İ�
 url: /tr/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü ePub'a Dönüştürme – ePub Dosyası Oluşturma İçin Tam Kılavuz
 
 Hiç **convert image to ePub** yapmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici taranmış kitap sayfalarına (çoğu zaman TIF dosyaları) sahip olduğunda ve bir e‑okuyucu için düzenli bir ePub istediğinde bu engelle karşılaşıyor.  
@@ -207,8 +203,3 @@ Artık Aspose OCR kullanarak C#'ta **convert image to ePub** yapmak için sağ
 Sonraki adımda **kapak görselleri eklemeyi**, **ePub'u CSS ile stil vermeyi** veya **tüm taranmış kitabı toplu işleme** keşfetmek isteyebilirsiniz. Bu uzantıların tümü, az önce ele aldığımız aynı temel adımlara dayanır.
 
 Belirli bir köşe durumu hakkında sorularınız mı var? Yorum bırakın, iyi e‑yayıncılıklar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

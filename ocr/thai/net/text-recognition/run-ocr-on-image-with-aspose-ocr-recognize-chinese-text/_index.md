@@ -22,10 +22,6 @@ title: ทำ OCR บนภาพด้วย Aspose OCR – แยกข้อ�
 url: /th/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รัน OCR บนรูปภาพ – คู่มือ C# ฉบับสมบูรณ์สำหรับข้อความจีน
 
 เคยต้องการ **run OCR on image** ไฟล์แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการกับภาษาจีนแบบ Simplified ได้โดยไม่มีปัญหาหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายาม **recognize Chinese text** และต้องเจอกับปัญหาเรื่องการเข้ารหัสจนทำให้หัวเสีย  
@@ -212,8 +208,3 @@ class Program
 มีคำถามเกี่ยวกับการปรับตั้งค่า OCR หรือการจัดการสคริปต์อื่น ๆ หรือไม่? แสดงความคิดเห็นได้เลย และขอให้เขียนโค้ดสนุก! 
 
 ![Run OCR on image example](image.png "Run OCR on image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

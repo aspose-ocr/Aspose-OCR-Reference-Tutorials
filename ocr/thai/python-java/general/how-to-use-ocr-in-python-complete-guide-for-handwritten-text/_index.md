@@ -54,10 +54,6 @@ title: วิธีใช้ OCR ใน Python – คู่มือฉบั�
 url: /th/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Python – คู่มือฉบับสมบูรณ์สำหรับข้อความลายมือ
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อดึงข้อความจากโน้ตลายมือที่รกๆ ไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น ใบเสร็จค่าใช้จ่าย, กระดานไวท์บอร์ดในห้องเรียน, หรือรายการของช้อปปิ้งสั้นๆ—การแปลงหมึกที่เขียนเป็นข้อความที่สะอาดและค้นหาได้ถือเป็นปาฏิหาริย์เล็กๆ
@@ -258,8 +254,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [วิธีใช้ AspOCR: ตัวกรองการพรี‑โปรเซสภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [วิธีดึงข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [ดึงข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

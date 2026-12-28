@@ -54,10 +54,6 @@ title: Tiền xử lý hình ảnh cho OCR với Aspose trong Java – hướng 
 url: /vi/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR với Aspose trong Java – hướng dẫn
 
 Nếu bạn từng cố gắng trích xuất văn bản từ một bản quét nhiễu, bạn sẽ biết độ chính xác của OCR có thể giảm nhanh như thế nào. **Image preprocessing for OCR** là tập hợp các bước làm sạch hình ảnh trước khi công cụ nhận dạng chạy – loại bỏ các điểm nhiễu, chỉnh thẳng các trang nghiêng, và tăng độ tương phản. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ Java đầy đủ, có thể chạy được, cho thấy cách áp dụng các bộ lọc đó với Aspose OCR, lý do mỗi bộ lọc quan trọng, và kết quả bạn có thể mong đợi.
@@ -218,8 +214,3 @@ Chúng tôi đã trình bày một giải pháp toàn diện, đầu‑đến‑
 - [Nhận dạng Văn bản Hình ảnh với Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Giảm Nhiễu Ảnh trong OCR với Aspose Full Java Guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ title: 使用 Aspose OCR C# 從 TIFF 提取文字 – 完整教學
 url: /zh-hant/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 TIFF 提取文字 – 完整 Aspose OCR C# 教程
 
 是否曾經需要 **從 TIFF 提取文字** 圖片，但不確定該信任哪個函式庫？你並不孤單。許多開發者在嘗試從多頁 TIFF 中提取可搜尋文字時會卡住，尤其在性能很重要的情況下。
@@ -252,8 +248,3 @@ A: 當然可以。將 `Console.WriteLine` 改成 `StreamWriter`，寫入 `fileNa
 *祝程式開發順利！若遇到任何問題，歡迎在下方留言，我會盡力協助你微調 OCR 流程。*
 
 ![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

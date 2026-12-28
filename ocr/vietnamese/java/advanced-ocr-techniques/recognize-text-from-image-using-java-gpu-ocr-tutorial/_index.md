@@ -64,10 +64,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Java – Hướng dẫn 
 url: /vi/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh bằng Java – Hướng dẫn OCR GPU
 
 Bạn đã bao giờ tự hỏi làm thế nào để **recognize text from image** trong một ứng dụng Java mà không làm CPU ngừng hoạt động? Bạn không phải là người duy nhất. Khi bạn đưa một tệp TIFF đa megabyte vào một thư viện OCR cổ điển, giao diện người dùng bị treo, máy chủ bị nghẽn, và bạn bắt đầu đặt câu hỏi về mọi quyết định thiết kế mà bạn từng thực hiện.  
@@ -271,8 +267,3 @@ Nếu engine OCR không tìm thấy GPU, bạn sẽ thấy cảnh báo trong con
 - [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Trích xuất văn bản từ hình ảnh Java với chế độ Detect Areas của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

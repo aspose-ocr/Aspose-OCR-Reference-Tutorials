@@ -31,10 +31,6 @@ title: Lakukan OCR pada Gambar dan Deteksi Kata yang Salah Eja di C#
 url: /id/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dan Deteksi Kata Salah Eja dalam C#
 
 Pernah bertanya-tanya bagaimana cara **perform OCR on image** tanpa membuat kepala Anda pusing? Anda tidak sendirian. Baik Anda sedang mendigitalkan surat lama, memindai kwitansi, atau membangun alur kerja dokumen cerdas, mengekstrak teks bersih dari gambar adalah rintangan pertama. Kabar baiknya? Dengan Aspose.OCR Anda dapat membuat solusi dalam hitungan menit, dan bonusnya Anda juga dapat **detect misspelled words** dan **get spelling suggestions** dalam satu proses.
@@ -235,8 +231,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment utiliser l'OCR – Extraire du texte d'un PDF avec Python
 url: /fr/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment utiliser l'OCR – Extraire du texte d'un PDF avec Python
 
 Vous vous êtes déjà demandé **comment utiliser l'OCR** pour extraire du texte d'un contrat, d'un reçu ou d'un ebook numérisé ? Vous n'êtes pas seul. Dans de nombreux projets réels, le PDF que vous recevez n'est qu'une image, et sans OCR vous ne pouvez pas rechercher, indexer ou analyser son contenu.  
@@ -226,8 +222,3 @@ Bon codage, et que vos PDFs soient toujours recherchables !
 ![exemple d'utilisation de l'OCR](/images/ocr_workflow.png "comment utiliser l'OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

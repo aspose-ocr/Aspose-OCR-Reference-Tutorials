@@ -21,10 +21,6 @@ title: जावा में इमेज OCR को प्रीप्रो�
 url: /hi/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में इमेज OCR का प्रीप्रोसेस – पूर्ण गाइड
 
 क्या आप **preprocess image OCR** से जूझते रहे हैं क्योंकि आपके स्कैन धब्बों और तिरछे टेक्स्ट के झंझट जैसा दिखते हैं? आप अकेले नहीं हैं। अधिकांश डेवलपर्स तब रुक जाते हैं जब कच्ची इमेज शोरयुक्त, तिरछी या सिर्फ कम‑कॉन्ट्रास्ट वाली होती है, और OCR इंजन अपेक्षित वाक्यों के बजाय बकवास आउटपुट करता है।  
@@ -201,8 +197,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 आगे क्या? बाइनरी इमेज के लिए `setBinarizationThreshold` जैसी अन्य प्रीप्रोसेसिंग फीचर आज़माएँ, या कई इमेज को एक बैच जॉब में जोड़ें। आप परिणाम को Apache Tika के साथ इंडेक्सिंग के लिए इंटीग्रेट कर सकते हैं, या सेंटिमेंट एनालिसिस के लिए लैंग्वेज‑मॉडल में फीड कर सकते हैं। एक बार जब आप **how to preprocess OCR** की बुनियादें समझ लेते हैं, तो संभावनाएँ अनंत हैं।
 
 किसी विशेष फ़ाइल प्रकार या भाषा के बारे में प्रश्न हैं? नीचे कमेंट छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

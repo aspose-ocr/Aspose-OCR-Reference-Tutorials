@@ -24,10 +24,6 @@ title: Mengenali Teks dari JPG di C# – Tutorial OCR Lengkap
 url: /id/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks dari JPG dalam C# – Tutorial OCR Lengkap
 
 Pernah membutuhkan untuk **mengenali teks dari JPG** tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika pertama kali mencoba mengekstrak teks dari file gambar, terutama ketika sumbernya adalah JPEG.  
@@ -175,8 +171,3 @@ Salin kode ke proyek Console App baru, sesuaikan `imagePath`, dan tekan **F5**. 
 Anda kini memiliki **contoh OCR C#** yang **mengenali teks dari JPG**, **mengekstrak teks dari gambar**, dan **mengonversi gambar ke teks** dengan hanya beberapa baris kode. Dengan menguasai langkah‑langkah **memuat gambar untuk OCR**, Anda dapat menyesuaikan pola ini ke format gambar apa pun atau mengintegrasikannya ke dalam pipeline pemrosesan dokumen yang lebih besar.
 
 Siap untuk tantangan berikutnya? Coba tambahkan pra‑pemrosesan gambar untuk meningkatkan akurasi, atau jelajahi kemampuan OCR multibahasa Aspose. Jika Anda menemui kendala, periksa dokumentasi resmi Aspose.OCR atau tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

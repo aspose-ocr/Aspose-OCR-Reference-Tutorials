@@ -25,10 +25,6 @@ title: Trích xuất văn bản tiêu đề bằng OCR với Python Aspose OCR �
 url: /vi/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản Đầu đề OCR – Hướng dẫn đầy đủ Python Aspose OCR
 
 Bạn đã bao giờ cần **extract header text OCR** từ một hoá đơn đã quét nhưng không muốn xử lý toàn bộ trang chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình thực tế, phần đầu đề chứa thông tin quan trọng nhất—số hoá đơn, ngày, tên nhà cung cấp—vì vậy việc trích xuất nhanh chóng có thể tiết kiệm rất nhiều công việc ở các bước sau.
@@ -243,8 +239,3 @@ Bạn đã có một hướng dẫn **đầy đủ, đáng trích dẫn** cho vi
 Tiếp theo, bạn có thể khám phá **extract specific area text** cho các khu vực khác như chân trang hoặc các mục dòng, hoặc kết hợp cách này với bộ chuyển đổi PDF‑to‑image để tự động hoá toàn bộ quy trình tài liệu. Các khả năng là vô hạn—chỉ cần nhớ giữ tọa độ ROI chính xác và ảnh có độ phân giải cao.
 
 Có bố cục khó khăn? Hãy chia sẻ trong phần bình luận và chúng tôi sẽ điều chỉnh ROI cùng bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

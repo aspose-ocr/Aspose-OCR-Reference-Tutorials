@@ -20,10 +20,6 @@ title: 如何提升 OCR 效能 – 使用 Aspose 從圖片提取文字
 url: /zh-hant/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提升 OCR – 使用 Aspose 從圖像中提取文字
 
 有沒有想過 **如何提升 OCR** 的結果，當來源圖片顆粒感、傾斜或是相當雜訊時？你並不是唯一遇到這種情況的人。在許多實務專案中，模糊的收據或傾斜的身分證會讓一般的 OCR 引擎完全失效。  
@@ -193,8 +189,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![如何提升 OCR 範例](/images/aspose-ocr-example.png "如何提升 OCR – 濾鏡前後比較")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

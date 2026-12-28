@@ -22,10 +22,6 @@ title: แยกข้อความจากรูปภาพใน C# – OC
 url: /th/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความในภาพด้วย C# – OCR ภาษาอาหรับด้วย Aspose
 
 เคยต้องการ **จดจำข้อความในภาพ** จากใบเสร็จที่เขียนเป็นภาษาอาหรับแต่ไม่รู้จะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อทำงานกับสคริปต์จากขวาไปซ้าย ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่าง OCR ด้วย C# ที่พร้อมรันเต็มรูปแบบ ซึ่งจะดึงข้อความภาษาอาหรับ ดาวน์โหลดโมเดลภาษาอัตโนมัติที่จำเป็น และพิมพ์ผลลัพธ์ลงคอนโซล
@@ -215,8 +211,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - ขยายโซลูชันไปยังภาษาขวา‑ซ้ายอื่น ๆ เช่น ฮีบรูหรือเปอร์เซีย  
 
 ลองใช้งาน ปรับแต่งตัวเลือกการเตรียมภาพ แล้วปล่อยให้ OCR ทำงานหนักให้คุณ โชคดีในการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

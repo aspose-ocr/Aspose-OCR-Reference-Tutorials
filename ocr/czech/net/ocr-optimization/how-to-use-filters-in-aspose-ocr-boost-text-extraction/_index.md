@@ -22,10 +22,6 @@ title: Jak používat filtry v Aspose OCR – Zrychlete extrakci textu
 url: /cs/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat filtry v Aspose OCR – Zvýšení extrakce textu
 
 Už jste se někdy zamysleli **jak používat filtry**, abyste získali čistší výsledky při čtení textu z obrázku? Nejste sami — mnoho vývojářů narazí na problém, když špinavé účtenky nebo nakloněné skeny naruší výstup OCR. Dobrou zprávou je, že Aspose OCR vám poskytuje několik předzpracovatelských filtrů, které mohou dramaticky **zlepšit přesnost OCR** bez psaní jakéhokoli vlastního kódu pro zpracování obrazu.
@@ -213,8 +209,3 @@ Nyní, když ovládáte základy, můžete zkusit:
 Všechny tyto témata staví na stejném základu: **jak používat filtry** a **předzpracovat OCR**, aby byl váš datový kanál čistý a spolehlivý.
 
 *Šťastné programování! Pokud narazíte na problém nebo máte chytrou kombinaci filtrů, podělte se o ni v komentáři níže. Pokračujme v konverzaci.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

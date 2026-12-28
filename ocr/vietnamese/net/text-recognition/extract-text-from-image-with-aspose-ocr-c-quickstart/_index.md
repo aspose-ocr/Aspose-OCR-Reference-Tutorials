@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Quickstar
 url: /vi/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn nhanh C#
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào nên chọn? Bạn không đơn độc—các nhà phát triển luôn phải đấu tranh với việc đọc văn bản từ các tệp jpg, đặc biệt khi nội dung ở một bảng chữ viết không phải Latin. Tin tốt? Với Aspose OCR bạn có thể chạy OCR trên các tệp hình ảnh chỉ với vài dòng mã C#, và thư viện sẽ tự động tải xuống các gói ngôn ngữ khi cần.
@@ -250,8 +246,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử:
 * Tích hợp luồng OCR vào một API ASP.NET Core để các dịch vụ khác có thể yêu cầu trích xuất văn bản khi cần.
 
 Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn đủ sắc nét để OCR hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

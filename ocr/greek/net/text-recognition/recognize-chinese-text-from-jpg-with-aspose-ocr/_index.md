@@ -24,10 +24,6 @@ title: Αναγνώριση κινεζικού κειμένου από JPG με 
 url: /el/net/text-recognition/recognize-chinese-text-from-jpg-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κινεζικού κειμένου από JPG με Aspose OCR
 
 Κάποτε χρειάστηκε να **αναγνωρίσετε κινεζικό κείμενο** από ένα αρχείο JPG αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν δημιουργούν εφαρμογές σάρωσης πολυγλωσσικού περιεχομένου. Τα καλά νέα είναι ότι το Aspose OCR το κάνει παιχνιδάκι, ακόμη και όταν πρέπει να λειτουργήσετε εκτός σύνδεσης.
@@ -225,8 +221,3 @@ Console.WriteLine($"Match with expected? {matches}");
 Τι ακολουθεί; Δοκιμάστε να τροφοδοτήσετε μια δέσμη εικόνων στην ίδια μηχανή, πειραματιστείτε με διαφορετικά πακέτα γλώσσας, ή ενσωματώστε το βήμα OCR σε ένα ASP .NET Web API ώστε οι χρήστες να μπορούν να ανεβάζουν εικόνες και να λαμβάνουν μεταφρασμένο κείμενο άμεσα. Ο ουρανός είναι το όριο όταν συνδυάζετε αξιόπιστο OCR με σύγχρονα εργαλεία .NET.
 
 Καλή προγραμματιστική, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε δυσκολίες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

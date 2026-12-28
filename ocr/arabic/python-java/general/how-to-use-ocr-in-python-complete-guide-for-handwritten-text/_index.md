@@ -56,10 +56,6 @@ title: كيفية استخدام OCR في بايثون – دليل كامل ل�
 url: /ar/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في بايثون – دليل كامل للنص المكتوب بخط اليد
 
 هل تساءلت يومًا **كيف تستخدم OCR** لاستخراج النص من ملاحظة مكتوبة بخط يد فوضوي؟ لست وحدك. في العديد من المشاريع الواقعية—مثل إيصالات النفقات، الألواح البيضاء في الفصول، أو قائمة البقالة السريعة—تحويل تلك الحبر المتشابك إلى نص نظيف وقابل للبحث هو معجزة صغيرة.
@@ -260,8 +256,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [كيفية استخدام AspOCR: فلاتر تحسين صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [كيفية استخراج النص من صورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

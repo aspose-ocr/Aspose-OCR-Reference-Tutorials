@@ -24,10 +24,6 @@ title: Как улучшить OCR с помощью Aspose OCR – Полное
 url: /ru/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить OCR с помощью Aspose OCR – Полное руководство на C#
 
 Когда‑то задумывались **how to improve OCR** результаты, когда движок постоянно неправильно читает медицинскую терминологию или коды продуктов? Вы не одиноки. Во многих реальных проектах модель «из коробки» пропускает специфические для домена слова, что приводит к раздражающему падению **improve OCR accuracy**.  
@@ -249,8 +245,3 @@ class CustomDictionaryExample
 Теперь у вас есть конкретный ответ на **how to improve OCR** с помощью функции пользовательского словаря Aspose OCR. Добавив в движок недостающий словарный запас, вы **improve OCR accuracy** без замены движка или оплаты облачных сервисов.  
 
 Попробуйте на своих наборах данных — замените медицинские термины на юридический жаргон, артикулы товаров или любой другой нишевый лексикон. Та же схема работает, и вы увидите мгновенный
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

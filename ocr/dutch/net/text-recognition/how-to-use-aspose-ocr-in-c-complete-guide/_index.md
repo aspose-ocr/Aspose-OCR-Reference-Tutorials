@@ -25,10 +25,6 @@ title: Hoe gebruik je Aspose OCR in C# – Complete gids
 url: /nl/net/text-recognition/how-to-use-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose OCR in C# te gebruiken – Complete gids
 
 Heb je ooit tekst uit een afbeelding moeten halen, maar wist je niet welke bibliotheek het daadwerkelijk *doet*? Je bent niet de enige. **Hoe Aspose te gebruiken** voor optische tekenherkenning (OCR) is een vraag die opduikt in forums, Stack Overflow‑threads en zelfs tijdens late‑night‑debugging‑sessies. Het goede nieuws? Aspose maakt het verrassend eenvoudig, vooral wanneer je het combineert met een paar regels C#.
@@ -196,8 +192,3 @@ Voel je vrij om te experimenteren: verwissel het taalpakket, voer een PDF‑pagi
 Heb je vragen over het verwerken van andere scripts of het opschalen naar honderden afbeeldingen? Laat een reactie achter, en happy coding!  
 
 ![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

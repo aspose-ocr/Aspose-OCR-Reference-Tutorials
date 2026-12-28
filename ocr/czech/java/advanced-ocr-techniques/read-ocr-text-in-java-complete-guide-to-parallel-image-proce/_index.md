@@ -54,10 +54,6 @@ title: Čtení OCR textu v Javě – Kompletní průvodce paralelním zpracován
 url: /cs/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení OCR textu v Javě – Kompletní průvodce paralelním zpracováním obrázků
 
 Už jste někdy potřebovali **číst OCR text** ze složky plné fotografií, ale měli pocit, že proces bude trvat věčnost? Nejste první, kdo se ptá, zda Java dokáže najednou zpracovat desítky obrázků. Dobrá zpráva? S Aspose OCR můžete **extrahovat text z obrázků**, **převést obrázky na text** a dokonce spustit **paralelní OCR zpracování** pomocí několika řádků kódu.  
@@ -313,8 +309,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: تحويل الملاحظات إلى نص – إصلاح الأخطاء �
 url: /ar/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الملاحظات إلى نص – إصلاح الأخطاء باستخدام Aspose OCR
 
 إذا كنت بحاجة إلى **convert notes to text** وتعبت من تصحيح أخطاء OCR يدويًا، فأنت في المكان الصحيح. غالبًا ما تُخطئ خطوط تحويل الخط اليدوي إلى نص في تفسير الحروف، أو تحذف أحرفًا، أو تستبدل رموزًا مشابهة، مما يترك لك مخرجات صاخبة تتطلب تنظيفًا مرهقًا. محرك التدقيق الإملائي المدمج في Aspose OCR يُستخرج تلقائيًا **extract clean text** ويمكن توسيعه باستخدام **custom dictionary** للمفردات الخاصة بالمجال. في هذا **Java OCR tutorial** سنستعرض مثالًا كاملًا وقابلًا للتنفيذ يقوم بتحميل صورة ممسوحة لملاحظاتك، تشغيل OCR، وإرجاع نص مُصقول وقابل للبحث.
@@ -267,10 +263,3 @@ public class SpellCheckDemo {
 - [كيفية التعرف على صورة في Java للملاحظات المكتوبة يدويًا مع التدقيق الإملائي](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [اكتشاف لغة الصورة باستخدام Aspose Ocr دليل Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [استخراج النص من صورة Java دليل OCR كامل مع التدقيق الإملائي](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 如何在 Python 中使用 OCR – 手寫文字完整指南
 url: /zh-hant/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 OCR – 手寫文字完整指南
 
 有沒有想過 **如何使用 OCR** 從雜亂的手寫筆記中抽取文字？你並不孤單。在許多實務專案中——例如費用收據、教室白板，或是快速的雜貨清單——把那隻手寫的墨跡轉成乾淨、可搜尋的文字，簡直是小小的奇蹟。
@@ -256,8 +252,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [如何使用 AspOCR：.NET 的影像 OCR 前處理濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [如何透過準備矩形區域在 OCR 中抽取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [使用 Aspose.OCR 以語言選擇抽取 C# 影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

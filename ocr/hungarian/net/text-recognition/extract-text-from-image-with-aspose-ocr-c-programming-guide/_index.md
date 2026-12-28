@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből az Aspose OCR segítségével – C# programo
 url: /hu/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből az Aspose OCR-rel – C# programozási útmutató
 
 Valaha szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár kezeli hibamentesen a cirill karaktereket? Nem vagy egyedül. Sok projektben – számla beolvasás, útlevél ellenőrzés vagy gyors jegyzetkészítés – megbízható szöveg kinyerése a képből elengedhetetlen.  
@@ -190,8 +186,3 @@ Most bemutattuk, hogyan **extract text from image** az Aspose OCR-rel, lefedve
 Próbáld ki a saját képernyőképeiden, cseréld ki a nyelvi csomagot arabra vagy kínaira, és lásd, hogyan működik ugyanaz a minta világszerte. Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta! 
 
 ![Extract text from image example](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

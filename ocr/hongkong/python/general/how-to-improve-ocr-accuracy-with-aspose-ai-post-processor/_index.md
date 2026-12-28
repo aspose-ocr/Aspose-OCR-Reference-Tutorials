@@ -43,10 +43,6 @@ title: 如何利用 Aspose AI 後處理器提升 OCR 準確度
 url: /zh-hant/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose AI 後處理器提升 OCR 準確度
 
 如果您需要**提升 OCR 準確度**，本指南將示範如何使用 Aspose AI 後處理器將原始 OCR 結果轉換為乾淨的純文字以及**結構化 OCR 輸出**。您將看到完整可執行的 Python 範例，了解每個步驟的重要性，並獲得處理特殊情況的技巧。
@@ -298,8 +294,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 與 AI 後處理器提升 OCR 準確度](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [如何使用 Aspose OCR 與 AI 提升 OCR – 步驟指南](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [使用 Aspose OCR 提升 OCR 準確度 – 完整 Python 指南](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Crear PDF buscable a partir de imágenes escaneadas con Aspose OCR
 url: /es/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable a partir de imágenes escaneadas con Aspose OCR
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de una factura solo en papel y no sabías por dónde empezar? Con Aspose OCR puedes **crear PDF buscable** en solo unas pocas líneas de C#—sin servicios externos, sin copiar‑pegar manualmente.  
@@ -202,8 +198,3 @@ R: La prueba gratuita está limitada a 20 páginas por documento. Una licencia c
 ## Conclusión
 
 Ahora sabes cómo **crear PDF buscable**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

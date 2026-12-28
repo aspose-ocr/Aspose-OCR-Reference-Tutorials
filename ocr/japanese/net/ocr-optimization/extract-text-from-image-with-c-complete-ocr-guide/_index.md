@@ -20,10 +20,6 @@ title: C#で画像からテキストを抽出 – 完全OCRガイド
 url: /ja/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – 完全OCRガイド
 
 画像からテキストを**extract text from image**したいと思ったことはありませんか？しかし結果がミスだらけだった…という経験はありませんか？あなたは一人ではありません。ノイズが多く、傾いた写真は、最高のOCRエンジンさえも推測ゲームに変えてしまいます。良いニュースは？いくつかの前処理ステップを行うだけで、精度を劇的に向上させ、最終的にクリーンで検索可能なテキストを取得できることです。
@@ -222,8 +218,3 @@ C# を使用して**extract text from image**するために必要なすべて�
 次の課題に挑戦したいですか？抽出したテキストを全文検索インデックスに投入したり、手書きメモでデノイズ強度を調整してみたりしてください。OCR 前処理の基本をマスターすれば、可能性は無限です。
 
 このチュートリアルが役に立ったと思ったら、GitHub でスターを付けたり、同僚と共有したり、下にコメントを残したりしてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,12 +36,6 @@ url: /zh-hant/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 特定頁面 Java – Java 光學字符識別教學
 
 如果您需要在 Java 中**從圖像提取文字**，尤其是只關注單一頁面，本教學將向您展示如何使用 Aspose.OCR 完成此操作。我們會一步步說明環境設定、匯入正確的套件，並編寫執行**ocr specific page java**的 Java 程式碼。完成後，您將了解為何針對單一頁面可以**提升 OCR 效能**，並擁有可在任何需要精準文字提取的專案中重複使用的程式片段。
@@ -168,10 +162,3 @@ try {
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

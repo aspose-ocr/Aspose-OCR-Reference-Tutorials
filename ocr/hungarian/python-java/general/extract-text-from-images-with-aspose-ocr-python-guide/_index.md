@@ -25,10 +25,6 @@ title: Szöveg kinyerése képekből az Aspose OCR segítségével – Python ú
 url: /hu/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szövegének kinyerése Aspose OCR-rel – Python útmutató
 
 Valaha szükséged volt **képek szövegének kinyerésére**, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők folyamatosan szembesülnek azzal a problémával, hogy beolvasott PDF-eket, zajos képernyőképeket vagy lefotózott nyugtákat kereshető, szerkeszthető sztringgé alakítsák.  
@@ -261,8 +257,3 @@ Ebben az útmutatóban bemutattuk, hogyan **kínálhatók ki a képek szövegei*
 Készen állsz a következő lépésre? Gondold meg, hogy ezt az OCR csővezetéket egy PDF egyesítővel párosítod, hogy kereshető PDF-eket hozz létre, vagy egy felhő tároló triggerhez kapcsolod, így minden feltöltött beolvasás azonnal feldolgozásra kerül. A lehetőségek határtalanok, és most már egy szilárd alapod van a további fejlesztéshez.
 
 Van kérdésed vagy ötleted a fejlesztéshez? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: OCR प्रीप्रोसेसिंग पाइपलाइन �
 url: /hi/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR प्री‑प्रोसेसिंग पाइपलाइन – पूर्ण C# गाइड
 
 क्या आप कभी **छवि से टेक्स्ट पहचानने** में कठिनाई महसूस कर चुके हैं, जब फ़ाइलें टेढ़ी‑मेढ़ी, शोरयुक्त, या बस पढ़ने में कठिन हों? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में स्कैनर या फ़ोन कैमरा से मिली कच्ची फोटो को OCR इंजन के काम करने से पहले थोड़ा देख‑भाल (TLC) की जरूरत होती है।  
@@ -221,8 +217,3 @@ Happy coding, and may your OCR results be ever accurate! 🚀
 ---
 
 ![OCR प्री‑प्रोसेसिंग पाइपलाइन का आरेख, जिसमें चरण दिखाए गए हैं: इमेज लोड → स्मार्ट डेस्क्यू → शोर हटाना → OCR → आउटपुट टेक्स्ट](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

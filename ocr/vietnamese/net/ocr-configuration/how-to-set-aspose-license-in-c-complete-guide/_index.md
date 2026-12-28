@@ -62,10 +62,6 @@ title: Cách thiết lập giấy phép Aspose trong C# – hướng dẫn từn
 url: /vi/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép Aspose trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **thiết lập giấy phép Aspose trong C#** mà không để lại một tệp `.lic` rời rạc bên cạnh tệp thực thi của mình, bạn đang ở đúng nơi. Nhúng giấy phép vào trong assembly của bạn giúp việc triển khai gọn gàng, bảo vệ giấy phép khỏi mất mát vô tình, và đảm bảo engine OCR chạy ở chế độ có giấy phép đầy đủ mỗi lần. Trong hướng dẫn này, bạn sẽ học cách nhúng tệp giấy phép, lấy luồng tài nguyên manifest, và áp dụng giấy phép cho `OcrEngine` – tất cả bằng C# thuần.
@@ -296,9 +292,3 @@ License active: True
 - [Đọc tài nguyên đã nhúng trong .NET – Hướng dẫn đầy đủ để thiết lập Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Cách áp dụng giấy phép trong Aspose OCR – Hướng dẫn từng bước C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Cách batch OCR trong C với Aspose OCR Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

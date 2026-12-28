@@ -70,10 +70,6 @@ title: 이미지 기울기 보정 및 OCR 정확도 향상 방법 – 완벽한 
 url: /ko/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 및 OCR 정확도 향상 방법 – 완전한 Aspose OCR 가이드
 
 이미지 기울기 보정은 신뢰할 수 있는 OCR 결과가 필요할 때 가장 먼저 마주치는 장애물입니다. 이 가이드에서는 Aspose.OCR 라이브러리를 사용하여 OCR용 이미지 전처리 방법을 단계별로 안내합니다. 이미지 로드부터 텍스트 인식, 그리고 스마트 필터 파이프라인을 통한 OCR 정확도 향상까지 모두 다룹니다.
@@ -295,8 +291,3 @@ A: 물론입니다. 파이프라인 생성을 메서드로 감싸고 각 파일 
 - [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [이미지 OCR 수행 – OCR 이미지 인식에서 이미지에 OCR 적용](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

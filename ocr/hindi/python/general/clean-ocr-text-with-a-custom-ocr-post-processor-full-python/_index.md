@@ -30,10 +30,6 @@ title: कस्टम OCR पोस्ट प्रोसेसर के स�
 url: /hi/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम OCR पोस्ट‑प्रोसेसर के साथ OCR टेक्स्ट को साफ़ करें – पूर्ण Python गाइड
 
 क्या आपको कभी **OCR टेक्स्ट को साफ़** करने की ज़रूरत पड़ी है, लेकिन कच्चा आउटपुट लाइन‑ब्रेक, अनावश्यक स्पेस और कम‑विश्वास वाले अक्षरों के कारण परेशान कर रहा था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया पाइपलाइन में OCR इंजन आपको टेक्स्ट के साथ एक कॉन्फिडेंस स्कोर देता है, और आपको इसे उपयोगी रूप में बदलना पड़ता है।  
@@ -263,8 +259,3 @@ print("Structured JSON:", structured_result.text)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

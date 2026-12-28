@@ -24,10 +24,6 @@ title: Djvu átalakítása szöveggé C#-ban az Aspose OCR segítségével – T
 url: /hu/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Djvu konvertálása szöveggé C#-ban az Aspose OCR-rel – Teljes útmutató
 
 Valaha is szükséged volt **Djvu konvertálásra szöveggé**, de nem tudtad, melyik könyvtár képes ezt kezelni? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor beolvasott DjVu dokumentumokból kereshető karakterláncokat próbál kinyerni. A jó hír? Az Aspose OCR a teljes folyamatot gyerekjátékká teszi, lehetővé téve, hogy **recognize text from image** fájlokból – beleértve a DjVu-t – anélkül, hogy alacsony szintű pixelmanipulációval kellene küzdened.
@@ -192,8 +188,3 @@ A lehetőségek határtalanok, miután elsajátítottad a **recognize text from 
 ---
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl, hagyj megjegyzést alább – oldjuk meg együtt.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

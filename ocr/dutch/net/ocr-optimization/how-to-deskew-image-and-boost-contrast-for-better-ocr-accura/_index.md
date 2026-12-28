@@ -23,10 +23,6 @@ title: Hoe een afbeelding rechtzetten en het contrast verhogen voor betere OCR-n
 url: /nl/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten en het contrast verhogen voor betere OCR-nauwkeurigheid
 
 Heb je je ooit afgevraagd **hoe je een afbeelding kunt rechtzetten** die afkomstig is van een scanner of een smartphone?  
@@ -254,8 +250,3 @@ Veel programmeerplezier, en moge je OCR‑resultaten altijd kristalhelder zijn!
 ---
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

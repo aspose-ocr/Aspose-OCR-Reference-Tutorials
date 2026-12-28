@@ -63,10 +63,6 @@ title: Habilite OCR com GPU em C# – Guia completo para extração de texto mai
 url: /pt/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar OCR com GPU em C# – Guia Completo para Extração de Texto Mais Rápida
 
 Já se perguntou como **habilitar OCR com GPU** em um projeto C# sem precisar lidar com código CUDA de baixo nível? Você não está sozinho. Em muitas aplicações reais — pense em scanners de notas fiscais ou digitalização massiva de arquivos — OCR apenas com CPU simplesmente não acompanha. Felizmente, o Aspose.OCR oferece uma maneira limpa e gerenciada de ativar a aceleração por GPU, e você pode **reconhecer texto de imagem C#** com apenas algumas linhas.
@@ -313,8 +309,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrair Texto de Imagem Usando Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

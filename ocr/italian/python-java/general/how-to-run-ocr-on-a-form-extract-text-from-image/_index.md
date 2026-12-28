@@ -23,10 +23,6 @@ title: come eseguire OCR su un modulo – estrarre testo dall'immagine
 url: /it/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come eseguire OCR su un modulo – estrarre testo da immagine
 
 Ti sei mai chiesto **come eseguire OCR** su un documento scansionato senza passare ore a armeggiare con librerie oscure? Non sei solo. In molti progetti—che si tratti di digitalizzare fatture, archiviare contratti o estrarre dati da moduli scritti a mano—essere in grado di **estrarre testo da immagine** è un problema quotidiano.
@@ -152,8 +148,3 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **come eseguire OCR** su un mo
 Prossimi passi? Prova a sostituire il JPEG con un TIFF multi‑pagina, sperimenta diverse soglie di confidenza o integra l'output in un database per l'inserimento dati automatizzato. Le possibilità sono ampie quanto i documenti che devi elaborare.
 
 Hai altre domande su OCR, pre‑processing delle immagini o licenze? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

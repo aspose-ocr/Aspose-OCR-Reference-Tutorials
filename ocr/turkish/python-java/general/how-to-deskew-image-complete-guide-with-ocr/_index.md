@@ -24,10 +24,6 @@ title: Görüntüyü Düzeltme – OCR ile Tam Rehber
 url: /tr/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Eğikliği Giderme – OCR ile Tam Kılavuz
 
 Uçuk bir tarayıcıdan çıkan **how to deskew image** hakkında hiç merak ettiniz mi? Yalnız değilsiniz. Eğri bir sayfa profesyonel görünmez ve daha da önemlisi, eğim, **recognize text from image** yapmaya çalışan herhangi bir OCR motorunu yanıltabilir.  
@@ -202,8 +198,3 @@ Farklı eşik değerleri, gürültü azaltma yarıçaplarıyla denemeler yapmakt
 ---
 
 *Kodlamaktan keyif alın! Sorun yaşarsanız, aşağıya yorum bırakın—pipeline'ı ince ayar yapmanızda memnuniyetle yardımcı olurum.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

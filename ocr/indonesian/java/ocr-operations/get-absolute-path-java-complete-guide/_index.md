@@ -72,10 +72,6 @@ title: Mendapatkan Path Absolut Java – Panduan Lengkap
 url: /id/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan jalur absolut java – panduan lengkap
 
 Jika Anda perlu **get absolute path java** untuk folder yang menyimpan sumber daya OCR, panduan ini menunjukkan kode tepat untuk mengkonfigurasi dan membaca lokasinya. Pada akhir dua kalimat pertama Anda akan melihat bagaimana Resources API menyelesaikan jalur menjadi lokasi sistem file absolut.
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cara OCR Dokumen PDF dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Cara mengekstrak teks dari gambar dari URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

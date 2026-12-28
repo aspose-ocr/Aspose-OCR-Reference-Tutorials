@@ -25,10 +25,6 @@ title: Chạy OCR trên hình ảnh bằng Java – Trích xuất văn bản Th�
 url: /vi/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh với Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào **chạy OCR trên hình ảnh** trực tiếp từ mã Java chưa? Có thể bạn có một bộ sưu tập biên lai tiếng Thái, tài liệu đã quét, hoặc ảnh chụp màn hình và cần lấy văn bản mà không phải gõ lại thủ công. Đó là một vấn đề phổ biến, đặc biệt khi nguồn là PNG và ngôn ngữ không phải Latin.  
@@ -215,8 +211,3 @@ Từ đây bạn có thể:
 Hãy thử với những hình ảnh của bạn—tinh chỉnh cài đặt tiền xử lý, thử nghiệm các định dạng tệp khác nhau, và cảm nhận độ bền vững của giải pháp trong quy trình thực tế của bạn.
 
 Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

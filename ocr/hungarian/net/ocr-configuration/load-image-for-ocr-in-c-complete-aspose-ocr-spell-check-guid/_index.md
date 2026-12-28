@@ -24,10 +24,6 @@ title: Kép betöltése OCR-hez C#-ban – Teljes Aspose OCR és helyesírás-el
 url: /hu/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load image for ocr in C# – Full Aspose OCR & Spell‑Check Tutorial
 
 Valaha is elgondolkodtál, hogyan **load image for ocr**‑t végezz egy C# konzolalkalmazásban anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor a nyers OCR kimenetet intelligens helyesírás-ellenőrzéssel akarja kombinálni, különösen harmadik féltől származó könyvtárak, például az **Aspose OCR** használatakor.
@@ -242,8 +238,3 @@ Amikor a programot egy tipikus nyugta képen futtatod, egy rendezett szövegrés
 |----------|--------|
 | **What if the image is in a stream instead of a file?** | Use `OcrImage.FromStream(yourStream)` – the rest of the pipeline stays identical. |
 | **Can I process multiple images in a loop?** | Absolutely. Create one `OcrEngine` and one `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Python으로 이미지에서 텍스트 변환 – 완전한 OCR 엔진 �
 url: /ko/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 이미지 텍스트 변환 – 완전한 OCR 엔진 파이썬 튜토리얼
 
 이미지를 텍스트로 변환해야 할 때, 어느 라이브러리를 신뢰해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 스캔한 영수증이나 표지판 사진에서 문자를 추출하려고 할 때 이 장벽에 부딪히곤 합니다. 좋은 소식은? 파이썬의 OCR 생태계 덕분에 작업이 거의 수월합니다.
@@ -227,17 +223,10 @@ print(result.text)
 image
 ```
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

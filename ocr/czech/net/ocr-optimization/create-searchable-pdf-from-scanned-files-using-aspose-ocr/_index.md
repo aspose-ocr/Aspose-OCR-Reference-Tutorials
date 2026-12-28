@@ -24,10 +24,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaných souborů pomocí Aspose O
 url: /cs/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF ze skenovaných souborů pomocí Aspose OCR
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze zásoby skenovaných dokumentů, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku při budování pipeline pro správu dokumentů. Dobrá zpráva? S Aspose OCR můžete **převést skenované PDF**, přidat OCR a doladit kvalitu obrazu během několika řádků C#.
@@ -231,8 +227,3 @@ Co dál? Vyzkoušejte:
 Neváhejte zanechat komentář, pokud narazíte na problém nebo objevíte chytrý tip. Šťastné kódování a užívejte si okamžitě prohledávatelná PDF! 
 
 ![Vytvoření prohledávatelného PDF diagram ukazující OCR engine → jazyková konfigurace → možnosti uložení PDF → výstup prohledávatelného PDF](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

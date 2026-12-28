@@ -57,10 +57,6 @@ title: 'Jak používat Aspose: převést obrázek na HTML s OCR'
 url: /cs/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose: Převod obrázku na HTML s OCR
 
 Už jste se někdy zamýšleli **jak používat Aspose** k převodu naskenovaného obrázku na úhledné HTML? Možná máte stránku z časopisu, účtenku nebo ručně psanou poznámku a potřebujete zachovat text a rozvržení pro publikaci na webu. Dobrou zprávou je, že nemusíte psát vlastní parser ani se zabývat nízkoúrovňovým zpracováním obrazu — Aspose.OCR za vás udělá těžkou práci.
@@ -268,8 +264,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [rozpoznat textový obrázek pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να κατεβάσετε το πακέτο γλώσσας OCR γ�
 url: /el/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Κατεβάσετε το Πακέτο Γλώσσας OCR για Ρωσικά – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να κατεβάσετε δεδομένα γλώσσας OCR** ώστε η εφαρμογή σας να μπορεί να διαβάσει κυριλλικό κείμενο; Δεν είστε οι μόνοι. Σε πολλά έργα το πρώτο εμπόδιο είναι η απόκτηση του σωστού πακέτου γλώσσας, ειδικά όταν χρειάζεται να **αναγνωρίσετε ρωσικούς** χαρακτήρες χωρίς σύνδεση στο διαδίκτυο κάθε φορά.  
@@ -187,8 +183,3 @@ class Program
 ---
 
 *Καλό προγραμματισμό! Αν αντιμετωπίσετε προβλήματα κατά την **λήψη πακέτων OCR** ή χρειάζεστε βοήθεια με κάποια συγκεκριμένη εικόνα, αφήστε ένα σχόλιο παρακάτω. Θα σας απαντήσω πιο γρήγορα από ό,τι ένα νευρωνικό δίκτυο μπορεί να προβλέψει μια ετικέτα.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

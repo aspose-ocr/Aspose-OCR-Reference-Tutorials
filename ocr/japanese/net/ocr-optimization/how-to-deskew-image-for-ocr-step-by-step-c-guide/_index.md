@@ -20,10 +20,6 @@ title: OCR用画像の傾き補正方法 – ステップバイステップ C# �
 url: /ja/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正（Deskew）方法 – 完全な C# OCR チュートリアル
 
 OCR エンジンが実際にテキストを読み取れるように **画像の傾き補正（deskew）** をしたことがありますか？ あなただけではありません。実際のプロジェクト—スキャンした領収書、撮影した契約書、スマートフォンで撮ったぼやけたレシート—では、画像が完全に水平でないことが多いです。ページが傾いていると文字認識器が混乱し、結果は意味不明な文字列になってしまいます。
@@ -247,8 +243,3 @@ Meeting Minutes
 ## 結論
 
 本稿では **画像の傾き補正（how to deskew image）** の重要性、コントラスト調整が **OCR 精度向上（improve OCR accuracy）** に与える効果、そして **画像からテキストを認識（recognize text from image）** するためのクリーンで再利用可能なパイプライン構築方法を網羅的に解説しました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C#'de OCR Nasıl Kullanılır – Aspose OCR ile PNG Görüntülerini Top
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Aspose OCR ile PNG Görüntülerini Toplu İşleme
 
 Hiç **OCR nasıl kullanılır** sorusunu, her bir PNG dosyası için ayrı bir rutin yazmadan metin çıkarmak için düşündünüz mü? Yalnız değilsiniz. Birçok geliştirici, özellikle görüntüler bir klasörde durduğunda ve her dosya için OCR motorunu çalıştırmanız gerektiğinde, **PNG'den metin çıkarma** işlemini ölçekli bir şekilde yaparken zorlanıyor.
@@ -218,8 +214,3 @@ Artık **C#'ta OCR nasıl kullanılır** ve **PNG dosyalarından metin çıkarma
 Bir sonraki adıma hazır mısınız? Konsol çıktısını bir CSV raporuna dönüştürmeyi deneyin, GPU hızlandırmayı test edin ya da OCR metnini bir arama indeksine besleyin. Olasılıklar sınırsızdır ve temel desen—bir kez başlat, paralel çalış, hataları nazikçe yönet—her türlü görüntü‑işleme hattında size hizmet edecektir.
 
 İyi kodlamalar, OCR işleriniz hızlı ve hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

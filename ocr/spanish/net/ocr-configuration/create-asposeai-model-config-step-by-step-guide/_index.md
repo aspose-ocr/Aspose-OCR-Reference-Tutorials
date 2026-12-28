@@ -55,10 +55,6 @@ title: Crear configuración de modelo AsposeAI – Guía paso a paso
 url: /es/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Configuración de Modelo AsposeAI – Guía Completa
 
 ¿Alguna vez te has preguntado cómo **crear la configuración del modelo AsposeAI** sin tener que hurgar en interminables documentos? No eres el único. En muchos proyectos de OCR los archivos del modelo están ausentes o tienes que copiarlos manualmente, lo que rápidamente se convierte en un punto problemático.  
@@ -299,8 +295,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

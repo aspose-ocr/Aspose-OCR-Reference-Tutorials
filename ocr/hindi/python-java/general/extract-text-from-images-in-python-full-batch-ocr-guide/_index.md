@@ -32,10 +32,6 @@ title: Python में छवियों से टेक्स्ट नि�
 url: /hi/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में इमेज से टेक्स्ट निकालें – पूर्ण बैच OCR गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—डेवलपर्स अक्सर स्कैन किए गए PDF, फ़ोटो में रसीदें, या स्क्रीनशॉट को सर्चेबल टेक्स्ट में बदलने की चुनौती का सामना करते हैं। इस ट्यूटोरियल में हम एक पूरी, तैयार‑चलाने‑योग्य उदाहरण के माध्यम से दिखाएंगे कि **स्कैन की गई इमेज को टेक्स्ट में कैसे बदलें**, तस्वीरों से टेक्स्ट कैसे पहचानें, और यहाँ तक कि **list image files python**‑स्टाइल में फ़ाइलों की सूची बनाएं। अंत तक आपके पास एक पुन: उपयोग योग्य स्क्रिप्ट होगी जो एक ही बार में पूरे फ़ोल्डर को प्रोसेस कर सके।
@@ -284,8 +280,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Cách deskew ảnh cho OCR – hướng dẫn tiền xử lý Java đầy
 url: /vi/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh nghiêng ảnh cho OCR – hướng dẫn tiền xử lý Java hoàn chỉnh
 
 Bạn có bao giờ tự hỏi **cách chỉnh nghiêng ảnh** trước khi đưa chúng vào công cụ OCR không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như hoá đơn đã quét, mẫu viết tay, hoặc lưu trữ báo chí cũ—một bản quét lệch có thể làm giảm đáng kể độ chính xác nhận dạng. Tin tốt là gì? Chỉ với vài dòng Java và thư viện Aspose OCR, bạn có thể làm thẳng, làm sạch và nhị phân hoá hình ảnh để công cụ OCR đọc chúng như một chuyên gia.
@@ -232,11 +228,6 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến
 **Đã kiểm tra với:** Aspose.OCR 23.12 cho Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -250,11 +241,3 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến
 - [Tiền xử lý ảnh OCR trong Java tăng độ chính xác và trích xuất văn bản](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Giảm nhiễu ảnh trong OCR với Aspose – Hướng dẫn Java đầy đủ](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Tính góc nghiêng với Aspose OCR Java – Hướng dẫn đầy đủ](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

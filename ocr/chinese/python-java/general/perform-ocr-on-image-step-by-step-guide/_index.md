@@ -21,10 +21,6 @@ title: 对图像进行 OCR – 步骤指南
 url: /zh/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图像上执行 OCR – 完整编程教程
 
 是否曾经需要**在图像上执行 OCR**，但不确定该选哪个库或如何获得可靠的结果？你并不孤单。在本指南中，我们将逐步讲解**从图像中提取文本**所需的一切，从加载图片到调整语言选项，让你在每一步都**提升 OCR 准确率**。
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 | **语言错误** | 默认语言可能设置为非英文 | 在 `recognize()` 之前调用 `engine.setLanguage("eng")` |
 | **缺少词典条目** | 特定领域的词汇会变成乱码 | 如步骤 3 所示，通过 `setDictionary` 添加它们 |
 | **黑名单字符导致** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Aszinkron OCR bemutató – Python asyncio az Aspose OCR-rel
 url: /hu/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Async OCR Bemutató – Python asyncio az Aspose OCR-rel
 
 Valaha is elgondolkodtál, hogyan lehet optikai karakterfelismerést futtatni anélkül, hogy blokkolná az alkalmazásodat? Egy **async OCR tutorial** során pont ezt láthatod – nem blokkoló szövegkinyerést a Python `asyncio` és az Aspose OCR könyvtár segítségével.  
@@ -233,8 +229,3 @@ Boldog kódolást, és legyen a szövegkinyerésed mindig gyors!
 - [Szöveg kinyerése képből az Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Bemutató – Optikai karakterfelismerés](/ocr/english/)
 - [Hogyan OCR-öljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

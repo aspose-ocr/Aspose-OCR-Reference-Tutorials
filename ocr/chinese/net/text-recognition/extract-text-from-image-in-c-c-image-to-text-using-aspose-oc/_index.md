@@ -21,10 +21,6 @@ title: 在 C# 中从图像提取文本 – 使用 Aspose OCR 将图像转换为�
 url: /zh/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本（C#）– 完整的 Aspose OCR 指南
 
 是否曾经需要**从图像中提取文本**但不确定该选哪个库？你并不孤单。许多开发者在面对 PNG 截图、扫描的发票或多语言标识时，都希望将像素转换为可搜索的文本。  
@@ -219,8 +215,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Cyrillic;
 准备好迎接下一个挑战了吗？可以将提取的字符串写入搜索索引，使用 Azure Cognitive Services 进行翻译，或生成带有同层文本的可搜索 PDF。可能性无限，而你已经为任何 **c# image to text** 项目奠定了坚实基础。
 
 欢迎随意实验，调整语言设置，或将此代码片段集成到更大的应用中。如果遇到任何问题，请在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

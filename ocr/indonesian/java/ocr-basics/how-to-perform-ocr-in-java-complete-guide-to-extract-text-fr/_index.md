@@ -46,10 +46,6 @@ title: Cara Melakukan OCR di Java – Panduan Lengkap untuk Mengekstrak Teks dar
 url: /id/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di Java – Panduan Lengkap untuk Mengekstrak Teks dari Gambar
 
 Pernah bertanya-tanya **bagaimana melakukan OCR** pada gambar yang Anda ambil dengan ponsel? Anda tidak sendirian. Baik Anda sedang membuat aplikasi pemindaian struk atau hanya perlu mengekstrak teks dari PDF yang dipindai, **bagaimana melakukan OCR** di Java adalah keterampilan yang cepat memberi hasil. Dalam tutorial ini kami akan membahas contoh praktis yang **mengekstrak teks dari gambar** file, **mengubah gambar menjadi teks**, dan bahkan menunjukkan cara **membaca teks dari jpg** dengan hanya beberapa baris kode.
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

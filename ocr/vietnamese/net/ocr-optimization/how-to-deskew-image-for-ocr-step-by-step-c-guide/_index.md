@@ -24,10 +24,6 @@ title: Cách làm thẳng ảnh cho OCR – Hướng dẫn C# từng bước
 url: /vi/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xử Lý Độ Nghiêng Ảnh – Hướng Dẫn OCR C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách xử lý độ nghiêng ảnh** để công cụ OCR thực sự đọc được văn bản chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—biên lai đã quét, hợp đồng chụp ảnh, hoặc biên lai mờ từ camera điện thoại—hình ảnh không hoàn toàn thẳng đứng. Một trang nghiêng sẽ làm cho bộ nhận dạng ký tự sai lệch, và kết quả là một dãy ký tự vô nghĩa.
@@ -251,8 +247,3 @@ Mỗi mục trên đều có thể được chèn vào chuỗi `FilterBuilder` t
 ## Kết Luận
 
 Chúng ta đã bao quát mọi thứ bạn cần biết về **cách xử lý độ nghiêng ảnh** cho OCR, tại sao việc điều chỉnh độ tương phản là cách rẻ nhưng mạnh mẽ để **cải thiện độ chính xác OCR**, và cách **nhận dạng văn bản từ ảnh** bằng một pipeline sạch sẽ, có thể tái sử dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

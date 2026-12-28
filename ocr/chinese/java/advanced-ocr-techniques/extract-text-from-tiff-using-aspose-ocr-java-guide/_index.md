@@ -29,10 +29,6 @@ title: 使用 Aspose OCR Java 从 TIFF 提取文本 – 指南
 url: /zh/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR Java 从 tiff 提取文本 – 指南
 
 是否曾需要 **从 tiff 提取文本** 文件，却发现过程慢得像蜗牛爬行？你并非唯一。当你将多页 TIFF 交给单线程 OCR 引擎时，等待时间会显得无穷无尽——尤其在批处理场景下。
@@ -157,8 +153,6 @@ ocrEngine.setEnableStreaming(true);
 
 单文件演示非常适合学习，但实际生产常常需要批处理。下面是一个轻量级扩展，它遍历目录，创建线程池，并并发地对每个文件运行 OCR 引擎。这在应用层面展示了 **并行 OCR 处理**。
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -166,8 +160,3 @@ ocrEngine.setEnableStreaming(true);
 - [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR 检测区域模式从图像提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

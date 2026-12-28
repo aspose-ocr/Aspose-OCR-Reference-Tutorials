@@ -46,10 +46,6 @@ title: Aspose OCR ile Aranabilir PDF Oluşturma – Tam C# Rehberi
 url: /tr/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arama Yapılabilir PDF Oluşturma Aspose OCR ile – Tam C# Kılavuzu
 
 Hiç taranmış bir belgeden **arama yapılabilir PDF** oluşturmanız gerekti, ancak sürekli bir filigranla mı karşılaştınız? Bu öğreticide, Aspose OCR ile C#'ta **arama yapılabilir PDF** nasıl oluşturacağınızı ve **değerlendirme filigranını kaldırmayı** tek bir düzenli iş akışında göstereceğiz.  
@@ -211,8 +207,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Görüntüleri PDF'e Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

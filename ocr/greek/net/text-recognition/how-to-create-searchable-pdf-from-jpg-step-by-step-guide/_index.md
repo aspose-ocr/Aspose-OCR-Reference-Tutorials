@@ -25,10 +25,6 @@ title: Πώς να δημιουργήσετε αναζητήσιμο PDF από 
 url: /el/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF με δυνατότητα αναζήτησης από JPG – Πλήρης C# Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **how to create searchable pdf** από μια φωτογραφία ενός εγγράφου; Δεν είστε μόνοι—οι προγραμματιστές χρειάζεται συνεχώς να μετατρέπουν σαρωμένες εικόνες σε PDF με δυνατότητα αναζήτησης κειμένου χωρίς κόπο. Σε αυτόν τον οδηγό θα σας δείξουμε ακριβώς αυτό, καθώς και τα επιπλέον οφέλη της εκμάθησης **convert jpg to pdf with ocr**, **create pdf from scanned image**, και **generate pdf from ocr** χρησιμοποιώντας το Aspose.OCR.
@@ -175,8 +171,3 @@ new OcrEngine().RecognizeImage("input.jpg").SaveAsPdf("output.pdf");
 ---
 
 *Καλό κώδικα! Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω και θα σας βοηθήσω να τα επιλύσετε.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

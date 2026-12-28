@@ -29,10 +29,6 @@ title: Nhận dạng hình ảnh văn bản bằng Python OCR – Hướng dẫn
 url: /vi/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản trong hình ảnh bằng Python OCR – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **recognize text image** trong một script Python mà không cần kéo vào một framework nặng? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách nhanh chóng để *load image OCR* một ảnh chụp màn hình, một biên lai đã quét, hoặc một file PNG đơn giản và lấy lại văn bản.
@@ -242,7 +238,6 @@ Hãy thử với các screenshot của bạn, chơi với tiền xử lý ảnh,
 
 ![ví dụ nhận dạng văn bản trong hình ảnh](placeholder.png)
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -250,8 +245,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách thực hiện Trích xuất Văn bản từ Hình ảnh từ Stream bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Chuyển Đổi Hình ảnh sang Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

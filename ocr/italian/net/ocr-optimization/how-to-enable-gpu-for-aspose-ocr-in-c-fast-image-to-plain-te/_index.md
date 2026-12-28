@@ -25,10 +25,6 @@ title: Come abilitare la GPU per Aspose OCR in C# – Conversione rapida da imma
 url: /it/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare la GPU per Aspose OCR in C# – Conversione rapida da immagine a testo semplice
 
 Ti sei mai chiesto **come abilitare la GPU** quando usi Aspose OCR per trasformare un'immagine in testo modificabile? Non sei solo—molti sviluppatori incontrano il collo di bottiglia delle prestazioni quando elaborano grandi fatture o contratti scansionati. La buona notizia? Convertire un'immagine in testo semplice può essere fulmineo una volta sfruttata la tua scheda grafica.
@@ -232,8 +228,3 @@ Sentiti libero di sperimentare: prova diversi formati immagine, regola `GpuDevic
 <img src="gpu-ocr.png" alt="come abilitare la gpu con Aspose OCR in C# – converti rapidamente immagine in testo semplice">
 
 *Buon coding! Se incontri problemi, lascia un commento qui sotto o visita i forum ufficiali di Aspose per approfondimenti.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Arapça OCR Nasıl Yapılır – Arapça Metin Çıkarma için C# Rehberi
 url: /tr/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arabic OCR Nasıl Yapılır – Tam C# Kılavuzu
 
 Hiç **Arabic OCR nasıl yapılır** metnini taranmış bir sözleşmeden ya da ekran görüntüsünden doğrudan çıkarmayı merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak, “Bir PNG'den yönlülüğü kaybetmeden gerçekten Arapça karakterleri çıkarabilir miyim?” sorusunu soruyor. Kısa cevap evet ve bu kılavuz, görüntüyü yüklemeden sonuca yazdırmaya kadar tüm süreci adım adım gösterecek.
@@ -196,8 +192,3 @@ Bir sonraki meydan okumaya hazır mısınız? Bunu çok dilli belgeler için **P
 Eğer bir sorunla karşılaşırsanız veya paylaşacak akıllı bir optimizasyonunuz varsa, aşağıya yorum bırakın. Kodlamanın tadını çıkarın!  
 
 ![Arabic OCR örneği](arabic-ocr-example.png){alt="Arabic OCR örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

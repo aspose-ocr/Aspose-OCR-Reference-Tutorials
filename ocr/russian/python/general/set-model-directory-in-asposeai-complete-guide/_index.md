@@ -46,10 +46,6 @@ title: Установка каталога модели в AsposeAI – Пол�
 url: /ru/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка каталога моделей в AsposeAI – Полное руководство
 
 Задумывались ли вы когда‑нибудь, как **set model directory** для AsposeAI без ручного поиска файлов? Вы не одиноки. Когда вы включаете автоматическую загрузку, библиотека может загружать последние модели «на лету», но вам всё равно нужно удобное место для их хранения. В этом руководстве мы пройдем настройку AsposeAI, чтобы она **downloads models automatically** и **caches them** там, где вам нужно.
@@ -253,8 +249,3 @@ except Exception as e:
 - [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/english/java/ocr-basics/set-license/)
 - [Установить количество потоков для повышения точности OCR в .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Как установить пороговое значение в распознавании изображений OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

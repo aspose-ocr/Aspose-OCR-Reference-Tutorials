@@ -26,10 +26,6 @@ title: Prétraiter l'OCR d'image en C# – Guide complet pour une extraction de 
 url: /fr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraitement d'image OCR – Extraction de texte propre et à contraste renforcé en C#
 
 Vous avez déjà eu besoin de **prétraiter l'OCR d'image** parce que l'image source est inclinée, bruitée ou tout simplement difficile à lire ? Vous n'êtes pas seul. Dans de nombreux projets réels — pensez à la numérisation de reçus, à la digitalisation d'anciens documents ou à l'alimentation de données dans un pipeline d'apprentissage automatique — l'image brute n'est rarement parfaitement polie.  
@@ -218,8 +214,3 @@ Bon codage, et que vos résultats OCR soient d'une clarté cristalline !
 
 *Image illustrant le pipeline de prétraitement*  
 ![flux de travail du prétraitement OCR d'image](https://example.com/ocr-workflow.png "flux de travail du prétraitement OCR d'image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

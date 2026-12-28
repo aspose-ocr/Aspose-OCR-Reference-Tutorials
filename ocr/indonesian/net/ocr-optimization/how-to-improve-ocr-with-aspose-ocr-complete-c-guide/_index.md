@@ -23,10 +23,6 @@ title: Cara Meningkatkan OCR dengan Aspose OCR – Panduan Lengkap C#
 url: /id/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan OCR dengan Aspose OCR – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara meningkatkan OCR** ketika mesin terus salah membaca istilah medis atau kode produk? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata model bawaan tidak mengenali kata‑kata khusus domain, yang menyebabkan penurunan yang membuat frustrasi dalam **meningkatkan akurasi OCR**.  
@@ -252,8 +248,3 @@ Menjalankan ini pada gambar yang dipersiapkan dengan baik akan menghasilkan teks
 Anda kini memiliki jawaban konkret untuk **bagaimana cara meningkatkan OCR** menggunakan fitur kamus khusus Aspose OCR. Dengan memberi mesin kosakata yang kurang, Anda **meningkatkan akurasi OCR** tanpa mengganti mesin atau membayar layanan cloud.  
 
 Cobalah pada dataset Anda sendiri—ganti istilah medis dengan jargon hukum, SKU produk, atau leksikon niche apa pun yang Anda butuhkan. Pola yang sama berlaku, dan Anda akan melihat hasil segera
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

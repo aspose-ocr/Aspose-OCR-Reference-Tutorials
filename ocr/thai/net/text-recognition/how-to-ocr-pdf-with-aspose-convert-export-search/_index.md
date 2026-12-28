@@ -22,10 +22,6 @@ title: 'วิธีทำ OCR PDF ด้วย Aspose: แปลง, ส่ง�
 url: /th/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR PDF ด้วย Aspose: แปลง, ส่งออก & ค้นหา
 
 เคยสงสัย **วิธีทำ OCR PDF** โดยไม่ต้องจ่ายเงินจำนวนมากให้บริการของบุคคลที่สามหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น การทำอัตโนมัติใบแจ้งหนี้, การจัดเก็บเอกสารเก่า, หรือเพียงแค่ทำให้สัญญาที่สแกนได้สามารถค้นหาได้—คุณต้องการวิธีที่เชื่อถือได้ในการดึงข้อความจากรูปภาพที่ซ่อนอยู่ใน PDF  
@@ -270,8 +266,3 @@ namespace AsposeOcrDemo
 - รวม OCR กับ API สรุป AI เพื่อสร้างสรุปสั้น ๆ ของสัญญายาว
 
 ลองใช้งาน ปรับแต่งตัวเลือกให้ตรงกับความต้องการของคุณ แล้วปล่อยให้ระบบอัตโนมัติทำงานหนักให้คุณเอง. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

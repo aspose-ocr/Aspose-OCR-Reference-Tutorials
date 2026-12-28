@@ -25,10 +25,6 @@ title: Извлечение текста из изображения C# – п�
 url: /ru/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения C# – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом, как **извлечь текст из изображения C#** без борьбы с низкоуровневой обработкой пикселей? Вы не одиноки. Во многих проектах — сканирование счетов, оцифровка чеков или просто преобразование скриншотов в поисковый текст — умение вытаскивать слова из картинки является обязательным навыком.
@@ -190,8 +186,3 @@ Preview:
 ---
 
 *Приятного кодинга! Если возникнут проблемы, оставляйте комментарий ниже или обратитесь к документации Aspose.OCR для продвинутых настроек.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

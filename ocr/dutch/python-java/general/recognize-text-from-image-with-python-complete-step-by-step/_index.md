@@ -45,10 +45,6 @@ title: tekst herkennen uit afbeelding met Python – Complete stapsgewijze gids
 url: /nl/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen uit afbeelding – volledige Python OCR-tutorial
 
 Heb je je ooit afgevraagd hoe je **tekst uit een afbeelding kunt herkennen** zonder te betalen voor een cloudservice? Je bent niet de enige. Of je nu oude bonnen digitaliseert of bijschriften uit screenshots haalt, een foto omzetten naar bewerkbare tekst is een handige vaardigheid om te hebben.
@@ -260,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleiding](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)  
 - [Hoe drempelwaarde instellen in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)  
 - [Afbeelding naar tekst – OCR uitvoeren op afbeelding vanuit URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

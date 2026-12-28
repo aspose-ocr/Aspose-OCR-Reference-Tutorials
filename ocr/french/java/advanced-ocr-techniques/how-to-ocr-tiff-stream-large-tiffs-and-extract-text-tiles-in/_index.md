@@ -22,10 +22,6 @@ title: Comment faire de l’OCR d’un TIFF – Diffuser de gros fichiers TIFF e
 url: /fr/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment faire de l'ocr tiff – Diffuser de grands TIFF et extraire les tuiles de texte en Java
 
 Vous vous êtes déjà demandé **how to ocr tiff** pour des fichiers trop volumineux pour être chargés en mémoire d’un seul coup ? Vous n’êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque leurs images TIFF sont découpées en dizaines de tuiles, et l’appel habituel `ocrEngine.recognize()` échoue lamentablement.  
@@ -228,8 +224,3 @@ Vous maîtrisez désormais **how to ocr tiff** grâce aux capacités de streamin
 Prochaines étapes ? Remplacez `"en"` par une autre langue, ou expérimentez avec d’autres formats d’image (`.png`, `.jpg`). Vous pouvez également acheminer le résultat OCR directement vers un index de recherche ou un générateur de PDF. Le schéma reste le même : stream, stitch, recognize.
 
 Des questions sur le traitement de centaines de tuiles, ou besoin d’aide pour la gestion des erreurs ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

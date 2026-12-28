@@ -70,10 +70,6 @@ title: 画像の傾き補正とOCR精度向上の方法 – 完全なAspose OCR�
 url: /ja/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像のデスクューと OCR 精度向上 – 完全 Aspose OCR ガイド
 
 画像のデスクューは、信頼できる OCR 結果を得るための最初のハードルになることが多いです。このガイドでは、Aspose.OCR ライブラリを使用して OCR 用に画像を前処理する方法を、画像の読み込みからテキスト認識、そしてスマートなフィルターパイプラインで OCR 精度を向上させる手順まで詳しく解説します。
@@ -297,8 +293,3 @@ A: もちろんです。パイプライン作成をメソッド化し、各フ�
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

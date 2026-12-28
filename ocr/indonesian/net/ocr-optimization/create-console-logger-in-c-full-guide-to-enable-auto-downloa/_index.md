@@ -62,10 +62,6 @@ title: Buat Logger Konsol di C# – Panduan Lengkap untuk Mengaktifkan Unduhan O
 url: /id/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Logger Konsol di C# – Panduan Lengkap untuk Mengaktifkan Unduhan Otomatis & Memperbaiki Teks OCR
 
 Pernah bertanya-tanya bagaimana cara **create console logger** dalam aplikasi konsol .NET sambil membiarkan mesin AI Aspose mengunduh modelnya secara otomatis? Jika Anda berjuang dengan output OCR yang tidak stabil, Anda tidak sendirian. Dalam tutorial ini kami akan menyiapkan logger sederhana, mengaktifkan **enable auto download** untuk model AI, dan akhirnya **correct OCR text** dengan post‑processor pemeriksa ejaan Aspose. Pada akhir tutorial Anda akan memiliki contoh siap‑jalankan yang melakukan ketiganya tanpa langkah misterius.
@@ -332,8 +328,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak teks dari gambar – Pengaturan OCR dengan Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

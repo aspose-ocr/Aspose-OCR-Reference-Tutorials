@@ -25,10 +25,6 @@ title: Crear PDF buscable con Aspose.OCR – Guía de Java
 url: /es/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable con Aspose.OCR – Guía para Java
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de un documento escaneado pero no sabías por dónde empezar? No estás solo—muchos desarrolladores se topan con ese obstáculo cuando abordan OCR en Java por primera vez. La buena noticia es que Aspose.OCR hace que toda la cadena—desde cargar una imagen hasta establecer el idioma principal y finalmente guardar un PDF con OCR—sea bastante sencilla. En este tutorial recorreremos un ejemplo completo y ejecutable que **extrae texto de la imagen**, te permite **establecer el idioma principal**, y termina con un **guardar PDF OCR** que puedes abrir en cualquier lector.
@@ -270,8 +266,3 @@ Sí. Después del reconocimiento, usa `ocrEngine.getPdfSaveOptions().setTitle("M
 ## Conclusión
 
 Acabamos de recorrer un flujo completo de **crear PDF buscable** usando Aspose.OCR para Java. Partiendo de **cargar imagen OCR**, nosotros
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

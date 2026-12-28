@@ -28,10 +28,6 @@ title: C# 中的 OCR 置信度分数 – 完整指南
 url: /zh/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的 OCR 置信度分数 – 完整指南
 
 有没有想过在需要*从图像中提取文本*时，如何获取 **OCR 置信度分数**？也许你正在尝试读取用于费用跟踪的 **收据图像** 文件，并想了解引擎对哪些字符不确定。好消息是？使用 Aspose.OCR，你可以在几行 C# 代码中从 JPG 中提取置信度百分比、边界框和纯文本。
@@ -256,8 +252,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 - [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [获取图像识别中已识别字符的 OCR 选项](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

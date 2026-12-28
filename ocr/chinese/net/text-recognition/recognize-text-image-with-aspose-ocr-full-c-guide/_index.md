@@ -30,10 +30,6 @@ title: 使用 Aspose OCR 识别文本图像 – 完整 C# 指南
 url: /zh/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 识别文本图像 – 完整 C# 教程
 
 是否曾经需要 **识别文本图像**，却不确定哪个库能够在不繁琐配置的情况下给出干净的结果？你并不孤单。在许多项目中——发票处理、扫描书籍归档或快速数据录入——从图片中提取文字是日常痛点。
@@ -202,7 +198,6 @@ class ExportDemo
 
 欢迎尝试：更换图像格式、调节语言设置，或将输出链式调用（例如将 TXT 送入翻译 API）。祝编码愉快，愿你的 OCR 结果始终清晰如镜！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -210,8 +205,3 @@ class ExportDemo
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak provést OCR ROI v Pythonu – Jak nastavit předzpracování
 url: /cs/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR ROI v Pythonu – Jak nastavit předzpracování
 
 Už jste se někdy zamýšleli **jak provést OCR ROI** v špinavém obrázku faktury, aniž byste načítali celou stránku do paměti? Nejste v tom sami. V mnoha reálných projektech potřebujeme jen několik polí – jméno zákazníka, adresu, součty – takže skenování celého dokumentu je zbytečné.  
@@ -208,8 +204,3 @@ Nyní máte kompletní, spustitelný příklad, který ukazuje **jak provést OC
 Jste připraveni na další krok? Zkuste upravit souřadnice ROI pro jiný typ dokumentu nebo experimentujte s dalšími příznaky předzpracování, jako jsou `sharpen` nebo `noise_reduction`. Flexibilita Aspose OCR vám umožní přizpůsobit pipeline prakticky jakékoli kvalitě obrázku.
 
 Pokud narazíte na problém, podívejte se na výstup v konzoli pro prázdné oblasti a vraťte se k nastavením předzpracování. Šťastné kódování a ať je vaše OCR vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

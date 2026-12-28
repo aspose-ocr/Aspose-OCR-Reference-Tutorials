@@ -44,10 +44,6 @@ title: كيفية تنفيذ التعرف الضوئي على الحروف (OCR)
 url: /ar/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في بايثون – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعي** لمجموعة من الصفحات الممسوحة ضوئيًا دون كتابة حلقة تحجب واجهة المستخدم؟ لست وحدك. معالجة عشرات ملفات PNG واحدةً تلو الأخرى قد تشبه مشاهدة جفاف الطلاء، خاصةً عندما تستغرق كل صورة ثانية أو اثنتين لتُفكّ شيفرتها.  
@@ -298,8 +294,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

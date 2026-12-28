@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงของภาพแ�
 url: /th/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแก้ไขการเอียงของภาพและเพิ่มความแม่นยำของ OCR ใน C#
 
 **How to deskew image** เป็นอุปสรรคทั่วไปเมื่อคุณต้องดึงข้อความจากภาพถ่ายที่ไม่ได้จัดเรียงอย่างสมบูรณ์แบบ ในคู่มือนี้เราจะอธิบายขั้นตอนการโหลดภาพ, การทำพรีโพรเซส, และสุดท้าย **recognize text image** โดยใช้ฟิลเตอร์เชนที่ทรงพลังของ Aspose.OCR
@@ -189,8 +185,3 @@ A: แน่นอน. ห่อโค้ดด้วยลูป `foreach (var 
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองนำพายป์ไลน์นี้ไปผสานกับ Web API, หรือทดลองจดจำโน้ตมือเขียนโดยเพิ่ม `new BinarizationFilter()` ก่อน Deskew ความเป็นไปได้ไม่มีที่สิ้นสุด — Happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

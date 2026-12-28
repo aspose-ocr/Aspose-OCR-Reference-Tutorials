@@ -48,10 +48,6 @@ title: 如何使用 Java PDF OCR library 來建立可搜尋的 PDF
 url: /zh-hant/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java PDF OCR 函式庫建立可搜尋的 PDF
 
 如果您需要將僅含影像的 PDF 轉換為可文字搜尋的文件，**Java PDF OCR library** 是最可靠的方式。使用 Aspose OCR，您可以載入掃描的 PDF，設定最佳解析度，並僅用幾行 Java 程式碼產生可搜尋的 PDF。本教學將逐步說明安裝、設定與轉換的每個步驟，讓您能提供使用者即時可索引、複製與搜尋的 PDF。
@@ -248,8 +244,3 @@ A: 您可在使用 `PdfLoadOptions` 類別開啟文件時提供密碼，然後�
 - [從掃描檔案建立可搜尋 PDF Java 指南](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [在高解析度影像上執行 OCR 完整 Java 指南](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Java 混合語言 OCR 完整步驟指南](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

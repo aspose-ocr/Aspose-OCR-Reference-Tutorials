@@ -36,10 +36,6 @@ title: كيفية استخدام AsposeAI لمعالجة ما بعد OCR في ب
 url: /ar/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام AsposeAI لمعالجة ما بعد OCR في بايثون
 
 إذا كنت بحاجة إلى **كيفية استخدام AsposeAI** لتنظيف مخرجات OCR، يوضح هذا الدليل سير العمل الكامل. سترى كيف تُفعّل التنزيل التلقائي للنموذج، وتُسجّل معالجًا مخصصًا بعد‑المعالجة، وتُشغّله على نتيجة OCR، وتُحرّر الموارد بأمان.
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [كيفية تشغيل OCR باستخدام Aspose AI – دليل خطوة بخطوة](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [كيفية تصحيح نتائج OCR باستخدام Aspose OCR و Hugging Face – خطوة بخطوة](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [كيفية تحرير موارد OCR في بايثون – دليل خطوة بخطوة](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: 在 C# 中从图像检测语言 – 完整编程指南
 url: /zh/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中检测语言（C#）– 完整编程指南
 
 是否曾想过如何在不将文件发送到外部服务的情况下 **detect language from image**？你并不孤单。许多开发者需要直接从照片中提取多语言文本，然后根据引擎识别出的语言进行处理。  
@@ -302,8 +298,3 @@ class AutoLangDemo
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 进行多语言图像文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

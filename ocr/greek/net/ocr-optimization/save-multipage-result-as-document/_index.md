@@ -16,10 +16,6 @@ url: /el/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελίδας Αποτελέσματος OCR
 
 ## Εισαγωγή
@@ -161,10 +157,3 @@ A: Ναι, η βιβλιοθήκη λειτουργεί σε οποιοδήπο�
 **Τελευταία Ενημέρωση:** 2026-04-29  
 **Δοκιμή με:** Aspose.OCR 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

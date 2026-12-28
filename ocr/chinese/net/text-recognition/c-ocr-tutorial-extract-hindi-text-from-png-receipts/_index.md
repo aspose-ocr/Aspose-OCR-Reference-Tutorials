@@ -21,10 +21,6 @@ title: C# OCR 教程 – 从 PNG 收据中提取印地语文本
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 教程 – 从 PNG 收据中提取印地语文本
 
 有没有想过如何在 C# 应用程序中 **读取 PNG** 文件中的文本？也许你有一堆印地语收据，需要自动提取金额。这正是本 c# ocr 教程要解决的——只需几行代码即可将图像转换为可搜索的文本。
@@ -206,8 +202,3 @@ if (amountMatch.Success)
 ### 祝编码愉快！
 
 如果遇到任何问题，欢迎留言，或分享你在项目中如何扩展此 **c# ocr tutorial**。记住，OCR 只是第一步——干净的数据才是实现真正价值的关键。🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

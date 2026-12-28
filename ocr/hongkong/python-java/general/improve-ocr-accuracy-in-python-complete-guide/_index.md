@@ -58,10 +58,6 @@ title: 提升 Python 中的 OCR 準確度 – 完整指南
 url: /zh-hant/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中提升 OCR 準確度 – 完整指南
 
 有沒有想過在掃描的文字中夾雜奇怪符號、產品代碼或品牌名稱時，**提升 OCR 準確度**？你並不孤單。許多專案中，預設引擎只會輸出亂碼，這真的是生產力的大殺手。
@@ -298,7 +294,6 @@ python improve_ocr_accuracy.py
 
 ![improve OCR accuracy
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在專案中探索其他實作方式。
@@ -306,8 +301,3 @@ python improve_ocr_accuracy.py
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

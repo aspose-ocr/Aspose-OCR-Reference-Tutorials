@@ -23,10 +23,6 @@ title: Skapa sökbar PDF i C# – Bild till PDF OCR
 url: /sv/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF i C# – Bild till PDF OCR
 
 Har du någonsin behövt **skapa sökbar PDF** från ett skannat dokument men varit osäker på var du ska börja? Du är inte ensam. I många kontorsarbetsflöden är en sökbar PDF skillnaden mellan en död fil och ett sökbart arkiv.  
@@ -239,8 +235,3 @@ Om du är redo att gå vidare, prova:
 
 * **Konvertera TIFF till PDF** för icke‑sökbara arkiv (hoppa bara över OCR‑steget).  
 * Experimentera med **bild till sökbar pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

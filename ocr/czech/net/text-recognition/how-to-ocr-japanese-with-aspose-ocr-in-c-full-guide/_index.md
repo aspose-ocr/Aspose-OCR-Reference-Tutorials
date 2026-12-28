@@ -24,10 +24,6 @@ title: Jak provést OCR japonštiny pomocí Aspose OCR v C# – Kompletní prův
 url: /cs/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak provést OCR japonštiny pomocí Aspose OCR v C# – Kompletní tutoriál
 
 Už jste se někdy zamysleli nad tím, **jak provést OCR japonštiny**, když na vašem stole skončí cedule, účtenka nebo snímek obrazovky? Nejste v tom sami; mnoho vývojářů narazí na tento problém při tvorbě vícejazyčných aplikací. V tomto průvodci vám přesně ukážeme **jak provést OCR japonštiny**, extrahovat japonský text z obrázku a převést tento obrázek na prohledávatelné řetězce – vše pomocí několika řádků C#.
@@ -164,8 +160,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 Nyní máte kompletní, připravené pro produkci řešení na **jak provést OCR japonštiny** pomocí Aspose OCR v C#. Dodržením pěti kroků — vytvoření enginu, povolení japonštiny, načtení obrázku, spuštění OCR a zobrazení textu — můžete **extrahovat japonský text**, **převést obrázek na text** a **číst japonské znaky** pomocí několika řádků kódu. Neváhejte experimentovat s dávkovým zpracováním, předzpracováním nebo vícejazyčnou podporou, abyste řešení přizpůsobili svému konkrétnímu projektu.
 
 Šťastné kódování a ať vaše další aplikace bezchybně rozpozná každou japonskou značku, kterou na ni nasadíte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

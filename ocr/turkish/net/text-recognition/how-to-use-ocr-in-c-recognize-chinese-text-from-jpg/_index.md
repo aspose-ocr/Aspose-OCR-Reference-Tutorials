@@ -52,10 +52,6 @@ title: C#'ta OCR Nasıl Kullanılır – JPG'den Çince Metni Tanıma
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-recognize-chinese-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – JPG'den Çince Metin Tanıma
 
 Ever wondered **how to use OCR** to pull words out of a picture you snapped on your phone? You’re not alone. In many real‑world projects—think receipt scanners, translation apps, or automated data entry—you’ll need to **extract text from image** files quickly and reliably.
@@ -292,8 +288,3 @@ Performans ayarı, lisanslama veya OCR'yi bir web servisine entegre etme hakkın
 - [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile çoklu dillerde metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [OCR'de Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: जावा OCR के साथ छवि से टेक्स्ट 
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें Java OCR – पैरलल प्रोसेसिंग गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की ज़रूरत पड़ी लेकिन परफ़ॉर्मेंस बॉटलनेक पर अटक गए? आप अकेले नहीं हैं। कई डेवलपर्स एक सिंगल‑थ्रेडेड OCR इंजन के कारण मल्टी‑पेज TIFF फ़ाइलों को प्रोसेस करते‑समय दीवार से टकराते हैं, जिससे एक तेज़ काम मैराथन बन जाता है।  
@@ -199,8 +195,3 @@ OcrResult part1 = engine.recognize();
 - समाधान को एक माइक्रोसर्विस के रूप में डिप्लॉय करें और ऑन‑डिमांड OCR के लिए REST एन्डपॉइंट प्रदान करें।
 
 इसे आज़माएँ, थ्रेड काउंट को ट्यून करें, और देखें आपका पाइपलाइन कितना तेज़ हो जाता है। यदि कोई समस्या आती है, तो नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

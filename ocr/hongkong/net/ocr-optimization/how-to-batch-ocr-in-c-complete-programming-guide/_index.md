@@ -21,10 +21,6 @@ title: 如何在 C# 中批次 OCR – 完整程式設計指南
 url: /zh-hant/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批次 OCR – 完整程式指南
 
 有沒有想過 **如何批次 OCR** 大量掃描的發票，而不必為每個檔案寫一個單獨的腳本？你並不是唯一有此需求的人。在許多實務專案中，痛點不是 OCR 的準確度，而是需要轉換成可搜尋文字的影像數量——通常是 TIFF——之龐大規模。  
@@ -289,8 +285,3 @@ dotnet run
 - 為損毀的 TIFF 或權限問題加入 **error handling**。
 
 試試看吧，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

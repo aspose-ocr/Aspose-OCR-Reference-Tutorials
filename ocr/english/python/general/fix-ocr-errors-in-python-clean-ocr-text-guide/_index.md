@@ -22,10 +22,6 @@ title: Fix OCR Errors in Python – Clean OCR Text Guide
 url: /python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fix OCR Errors in Python – Clean OCR Text Guide
 
 Ever stared at a scanned invoice and thought, *“How do I fix OCR errors before I feed this into my database?”* You’re not alone. In the world of document automation, a single mis‑read character can break an entire pipeline, so learning **how to clean OCR** output is essential.  
@@ -214,8 +210,3 @@ Ready for the next step? Try adding a regex validator for product codes, experim
 ---
 
 *Happy coding, and may your OCR pipelines stay error‑free!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

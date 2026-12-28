@@ -24,10 +24,6 @@ title: Извлечение текста из изображения в C# – 
 url: /ru/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в C# – Офлайн OCR с Aspose
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы беспокоитесь о сетевой задержке или ограничениях лицензирования? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются запустить OCR на сервере без доступа к интернету, особенно если источник содержит как английские, так и арабские символы.  
@@ -247,8 +243,3 @@ class Program
 - Объедините вывод OCR с **Entity Framework** для сохранения извлечённых данных в базе.
 
 Счастливого кодинга, и помните: лучшие результаты OCR начинаются с чистых изображений и правильных языковых ресурсов. Если столкнётесь с проблемой, оставьте комментарий ниже — я с радостью помогу!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

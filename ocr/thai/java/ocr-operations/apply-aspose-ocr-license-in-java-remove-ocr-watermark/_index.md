@@ -52,10 +52,6 @@ title: ใช้ไลเซนส์ Aspose OCR ใน Java – ลบลาย
 url: /th/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ลิขสิทธิ์ Aspose OCR ใน Java – ลบลายน้ำ OCR
 
 เคยสงสัยไหมว่า **apply Aspose OCR license** ในโครงการ Java อย่างไรโดยไม่เจอแถบลายน้ำการประเมินที่น่ากลัว? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้. ทันทีที่คุณลองใช้รุ่นทดลองฟรี ทุกภาพที่สแกนจะถูกปิดด้วยแถบสีเทา “Aspose Evaluation” ซึ่งทำให้เอกสารที่ดูเรียบร้อยที่สุดดูไม่เป็นมืออาชีพ.  
@@ -254,8 +250,3 @@ public class LicenseIntegrationTest {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

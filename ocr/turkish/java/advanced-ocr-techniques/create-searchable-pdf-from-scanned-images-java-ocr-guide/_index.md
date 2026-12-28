@@ -54,10 +54,6 @@ title: Tarama Görüntülerinden Aranabilir PDF Oluşturma – Java OCR Rehberi
 url: /tr/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarama Görüntülerinden Aranabilir PDF Oluşturma – Java OCR Rehberi
 
 Hiç bir yığın taranmış sayfadan **aranabilir PDF** oluşturmanın üçüncü‑taraf hizmetlerine para harcamadan nasıl yapılacağını merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, **tarama PDF** dosyalarını kullanıcıların gerçekten arayabileceği bir şeye dönüştürmeleri gerektiğinde aynı duvara çarpıyor.  
@@ -243,14 +239,8 @@ Java’da **belgeyi OCR ile nasıl tarayacağınız** hakkında daha fazla sorun
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

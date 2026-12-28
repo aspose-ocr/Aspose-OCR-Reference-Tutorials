@@ -51,10 +51,6 @@ title: Создание PDF с возможностью поиска с помо
 url: /ru/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с помощью Python – пошаговое руководство
 
 Задумывались ли вы когда‑нибудь, как **создать поисковый PDF** из отсканированной страницы без использования десятков инструментов? Вы не одиноки. Во многих офисных процессах отсканированный TIFF или JPEG попадает на общий диск, и следующий человек вынужден копировать‑вставлять текст вручную — болезненно, подвержено ошибкам и отнимает время.  
@@ -234,8 +230,3 @@ pdf_save_options.compression = "None"
 - [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Конвертировать изображения в PDF C# – Сохранить многостраничный результат OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

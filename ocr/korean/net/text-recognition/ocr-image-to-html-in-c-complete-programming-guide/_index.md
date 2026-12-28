@@ -53,10 +53,6 @@ title: C#에서 OCR 이미지 → HTML 변환 – 완전 프로그래밍 가이�
 url: /ko/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 이미지 to HTML – 완전 프로그래밍 가이드
 
 머리카락을 뽑지 않고 **OCR 이미지 to HTML**을 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **PNG에서 텍스트 추출**을 하고 그 텍스트를 웹 표시나 후속 처리용으로 깔끔하게 구조화된 HTML로 변환해야 합니다.  
@@ -293,7 +289,6 @@ OcrToHtmlDemo/
 
 행복한 코딩 되시고, OCR 변환이 언제나 정확하길 바랍니다! 🚀
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방식을 탐구하는 데 도움이 됩니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함합니다.
@@ -301,8 +296,3 @@ OcrToHtmlDemo/
 - [Aspose.OCR for .NET을 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR을 이용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR에서 사각형을 준비해 이미지 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

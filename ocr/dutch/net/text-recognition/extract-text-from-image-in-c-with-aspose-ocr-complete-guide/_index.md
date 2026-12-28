@@ -42,10 +42,6 @@ title: Tekst uit afbeelding extraheren in C# met Aspose OCR – Complete gids
 url: /nl/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren in C# met Aspose OCR – Complete gids
 
 Heb je je ooit afgevraagd hoe je **tekst uit een afbeelding** kunt **extraheren** zonder een eigen neuraal netwerk te schrijven? Je bent niet de enige. Of het nu een gescande factuur, een screenshot of die vage foto van een whiteboard is, het omzetten naar bewerkbare tekst is een veelvoorkomende behoefte. In deze tutorial laten we je precies zien hoe je **tekst uit bmp**‑bestanden kunt **lezen** en **OCR op foto**‑bestanden kunt uitvoeren met de async‑API van Aspose OCR.
@@ -266,17 +262,10 @@ Als je ergens tegenaan loopt of ideeën hebt voor verbeteringen, laat dan gerust
 
 ![Tekst uit afbeelding extraheren met Aspose OCR in C#](https://example.com/placeholder-image.png "Tekst uit afbeelding extraheren met Aspose OCR in C#")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

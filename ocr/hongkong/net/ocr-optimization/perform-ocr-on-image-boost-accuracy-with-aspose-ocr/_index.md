@@ -19,10 +19,6 @@ title: 對圖片執行 OCR – 提升 Aspose OCR 的準確度
 url: /zh-hant/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 使用 Aspose OCR 提升準確度
 
 曾經需要 **perform OCR on image** 檔案卻一直得到亂碼輸出嗎？你並不孤單。在許多實務專案中，噪點多、傾斜的掃描件甚至會讓最好的 OCR 引擎失靈，導致文字看起來像是貓在鍵盤上走過所打出的。
@@ -234,8 +230,3 @@ class Program
 歡迎自行調整濾鏡強度、嘗試不同影像格式，或將此程式碼整合至更大型的文件處理服務。只要 OCR 管線穩固，未來的可能性無限。
 
 有任何問題或酷炫的使用案例嗎？在下方留言，我們一起討論，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

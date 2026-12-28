@@ -25,10 +25,6 @@ title: Hogyan használjunk OCR-t Java-ban – Szöveg kinyerése többoldalas PD
 url: /hu/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t Java-ban – Szöveg kinyerése többoldalas PDF-ekből
 
 **Hogyan használjunk OCR-t** egy Java projektben? Ha valaha is szöveget kellett kinyerned PDF fájlokból anélkül, hogy a PDF belső szövegrétegére támaszkodnál, jó helyen vagy. Ez a tutorial egy teljes, futtatható megoldáson vezet végig, amely **felismeri a szöveget PDF-ből**, PDF-et szöveggé konvertál, és még egy **OCR többoldalas PDF**-et is kezel egyetlen hívással.
@@ -213,8 +209,3 @@ Most már van egy komplett, production‑kész kódrészlet, amelyet bármely Ja
 Ha bármilyen akadályba ütközöl, az Aspose fórumok remek helyek a segítségkérésre, és az API referencia kimerítő részleteket nyújt minden itt használt metódusról.
 
 Boldog kódolást, és élvezd a makacs beolvasott dokumentumok kereshető szöveggé alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

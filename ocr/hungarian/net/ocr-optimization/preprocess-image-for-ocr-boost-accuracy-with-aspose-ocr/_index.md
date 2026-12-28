@@ -24,10 +24,6 @@ title: Kép előfeldolgozása OCR-hez – Növeld a pontosságot az Aspose OCR-r
 url: /hu/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép előfeldolgozása OCR-hez – Teljes C# útmutató
 
 Valaha szükséged volt **preprocess image for OCR**-ra, de nem tudtad, mely szűrők hoznak valódi javulást? Nem vagy egyedül – a beolvasott oldalak gyakran ferdeek, foltosak vagy egyszerűen zajosak, ami megzavar minden OCR motor működését.  
@@ -171,8 +167,3 @@ Most már van egy teljes, azonnal futtatható példád, amely **preprocess image
 Készen állsz a következő lépésre? Próbáld meg a kimenetet CSV íróba betáplálni, egy kereső indexbe küldeni, vagy kísérletezni más Aspose szűrőkkel, mint a `ContrastFilter` vagy a `SharpenFilter`. A lehetőségek végtelenek, ha a szilárd előfeldolgozást egy erőteljes OCR motorral kombinálod.
 
 Boldog kódolást, és legyenek a beolvasott képeid mindig élesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Java projesini Maven ile derle ve komut satırından çalıştır
 url: /tr/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven ile Java projesi derleme ve komut satırından çalıştırma
 
 Eğer **compile java project maven** yapmanız ve ortaya çıkan sınıfı doğrudan bir terminalden başlatmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Eğitim sonunda eski artefaktları temizleyebilecek, kaynak kodunu derleyebilecek ve tek bir Maven komut zinciri kullanarak **execute java class command line** yapabileceksiniz.
@@ -204,8 +200,3 @@ Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve yakınd
 - [Java'da OCR Kullanımı – Tam Adım Adım Kılavuz](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Java ile Görüntüde OCR Çalıştırma – Tam Aspose OCR Kılavuzu](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Java'da Aspose OCR ile OCR Gerçekleştirme – Adım Adım Kılavuz](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

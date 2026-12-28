@@ -63,10 +63,6 @@ title: Aspose OCR ve AI ile Metin Görüntüsü Çıkarma – Tam Adım Adım K�
 url: /tr/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR & AI ile Metin Görüntüsü Çıkarma – Tam Adım‑Adım Kılavuz
 
 Hiç **metin görüntüsü** içeriğini bulut hizmetlerine çok para harcamadan çıkarmayı düşündünüz mü? Tek başınıza değilsiniz. Birçok geliştirici, ham OCR çıktısının özellikle gürültülü taramalarda karışık bir karmaşa gibi göründüğünde bir duvara çarpar.  
@@ -284,8 +280,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın 
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile OCR Optimizasyonu (.NET)](/ocr/english/net/ocr-optimization/)
 - [C# ile Görüntü Metni Çıkarma – Dil Seçimiyle Aspose.OCR Kullanımı](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüyü Metne Dönüştür – URL’den Görüntü Üzerinde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Ladda bild OCR – Skapa OCR-motor i Python – Fullständig guide
 url: /sv/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs in bild‑OCR – Skapa OCR‑motor i Python
 
 Har du någonsin behövt **load image OCR** men inte vetat hur du ska börja? Kanske har du provat ett bibliotek, fått ett kryptiskt undantag och tänkt “Vad nu?” Du är inte ensam. I den här handledningen går vi igenom hur du skapar en OCR‑motor från grunden, laddar bilder på ett säkert sätt och hanterar de oundvikliga problemen som uppstår när en fil saknas eller är korrupt.
@@ -245,8 +241,3 @@ Kom ihåg: robust OCR handlar inte bara om vilket bibliotek du väljer; det hand
 - Integrera OCR‑resultatet i en databas eller ett sökindex för dokument‑återvinning.
 
 Har du frågor eller ett udda edge‑case du stött på? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

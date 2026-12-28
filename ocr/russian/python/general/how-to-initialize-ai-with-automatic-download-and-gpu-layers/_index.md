@@ -51,10 +51,6 @@ title: Как инициализировать ИИ с автоматическ�
 url: /ru/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как инициализировать AI с автоматической загрузкой и GPU‑слоями
 
 Инициализация AI — первый шаг, когда вы хотите запускать большие языковые модели на собственном оборудовании. Включение автоматической загрузки гарантирует, что необходимые файлы модели будут получены без ручных действий, что ускоряет цикл разработки. В этом руководстве показано, как настроить AsposeAI, задать путь к модели, включить автоматическую загрузку и указать количество GPU‑слоёв для более быстрой инференции.
@@ -252,17 +248,10 @@ Model is ready for inference.
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [How to Deskew Image – GPU‑Accelerated OCR Guide](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

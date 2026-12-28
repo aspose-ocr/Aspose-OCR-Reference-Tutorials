@@ -23,10 +23,6 @@ title: Aspose OCR GPU के साथ छवि से टेक्स्ट �
 url: /hi/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU के साथ इमेज से टेक्स्ट निकालें – पूर्ण C# गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है और प्रदर्शन की समस्या के कारण अटक गए हैं? आप अकेले नहीं हैं—कई डेवलपर्स को OCR को बॉटलनेक बनते देखना पड़ता है। इस ट्यूटोरियल में हम आपको दिखाएंगे कि Aspose OCR के GPU रनटाइम का उपयोग करके इमेज से टेक्स्ट कैसे निकाला जाए, फ़ाइल से इमेज कैसे लोड की जाए, और अधिक सटीक संसाधन नियंत्रण के लिए GPU मेमोरी लिमिट कैसे सेट की जाए।
@@ -261,8 +257,3 @@ image you supplied.
 कोड को अपनी स्थिति के अनुसार अनुकूलित करने में संकोच न करें—चाहे आप डॉक्यूमेंट‑डिजिटाइज़ेशन पाइपलाइन बना रहे हों, रियल‑टाइम ट्रांसलेशन ऐप, या रसीद‑स्कैनिंग सर्विस। मूलभूत बातें वही रहती हैं: GPU इंजन को इनिशियलाइज़ करें, मेमोरी को समझदारी से मैनेज करें, और हमेशा confidence की जाँच करें।
 
 कोई सवाल है या समस्या आती है? नीचे कमेंट करें, और मिलकर ट्रबलशूट करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

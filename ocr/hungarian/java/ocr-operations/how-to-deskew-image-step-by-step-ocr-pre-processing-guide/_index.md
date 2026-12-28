@@ -24,10 +24,6 @@ title: Hogyan egyenesítsük a képet — Lépésről lépésre OCR előfeldolgo
 url: /hu/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését — Teljes OCR előfeldolgozási útmutató
 
 Gondolkodtál már azon, **hogyan korrigáljuk a kép dőlését** a fájloknál, mielőtt egy OCR motorba táplálnád őket? Lehet, hogy egy csomó nyugtát szkenneltél, és az oldalak kissé ferdenek tűnnek, vagy a szkennelés véletlenszerű pontokkal van tele. Ez egy gyakori probléma – a ferde, zajos képek megnehezítik a szövegfelismerést.  
@@ -165,8 +161,3 @@ Nyugodtan kísérletezz: próbálj ki különböző zajszűrési stratégiákat,
 - **Haladó szűrők** – például `setContrastStretch` vagy `setBinarization` alacsony kontrasztú szkennek.  
 
 Van még kérdésed? Hagyj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

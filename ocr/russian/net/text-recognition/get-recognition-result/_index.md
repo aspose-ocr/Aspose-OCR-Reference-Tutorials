@@ -49,10 +49,6 @@ url: /ru/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из изображения с помощью Aspose.OCR для .NET
 
 ## Введение
@@ -197,10 +193,3 @@ A5: Да, вы можете оформить временную лицензию
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/net/ocr-optimization/)
 - [Извлечение текста из изображений — настройки OCR с Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

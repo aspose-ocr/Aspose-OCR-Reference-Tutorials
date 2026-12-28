@@ -49,10 +49,6 @@ title: วิธีเปิดใช้งาน OCR ใน Java – คู่�
 url: /th/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน OCR ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งาน OCR** ในโครงการ Java โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น นักพัฒนาที่สร้างระบบประมวลผลใบแจ้งหนี้หรือแอปสแกนมักเจออุปสรรคเดียวกัน: เครื่องมือ OCR ทำงานได้ แต่ข้อความเต็มไปด้วยข้อผิดพลาด โดยเฉพาะสำหรับภาษาที่ไม่ใช่ภาษาอังกฤษ  
@@ -243,10 +239,3 @@ A: เครื่องมือสามารถจัดการรูป�
 - [จดจำข้อความจากรูปภาพด้วย Aspose OCR เต็มรูปแบบ Java OCR Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [อ่านข้อความจากรูปภาพใน Java คู่มือ Aspose OCR ฉบับสมบูรณ์](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [วิธีเปิดใช้งาน GPU สำหรับ OCR ใน Java จดจำข้อความจากรูปภาพ](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: распознавание рукописного текста в C# с �
 url: /ru/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание рукописного текста в C# с использованием Aspose OCR
 
 Когда‑нибудь вам нужно было **распознать рукописный текст** с фотографии списка покупок, но результат выглядел как набор бессмыслицы? Вы не одиноки — рукописные заметки известны своей неаккуратностью, и большинство обычных OCR‑инструментов спотыкаются о курсивные петли.  
@@ -211,8 +207,3 @@ else
 **Итог:** Всего лишь несколькими строками C# вы можете надёжно **recognize handwritten text** из JPEG или отсканированного документа, превращая неаккуратные каракули в чистые, индексируемые строки. Попробуйте, настройте флаги предобработки и наблюдайте, как ваши заметки мгновенно становятся доступными для поиска.  
 
 Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

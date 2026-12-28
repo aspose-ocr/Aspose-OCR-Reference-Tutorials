@@ -49,10 +49,6 @@ url: /tr/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR sonrası işleme – karakter seçeneklerini al
 
 ## Giriş
@@ -207,15 +203,8 @@ Bu **Aspose OCR öğreticisinde**, Aspose.OCR for .NET kullanarak **OCR karakter
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.OCR for .NET kullanarak Görüntüden Metin Çıkarma Nasıl Yapılır](/ocr/net/text-recognition/get-recognition-result/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/net/ocr-optimization/)
 - [İzin Verilen Karakterleri Belirleme OCR – Aspose.OCR for .NET Kullanarak](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

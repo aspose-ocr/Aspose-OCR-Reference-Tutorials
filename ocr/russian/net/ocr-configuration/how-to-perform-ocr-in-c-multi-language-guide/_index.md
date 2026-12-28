@@ -22,10 +22,6 @@ title: Как выполнить OCR в C# — многоязычное рук�
 url: /ru/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR в C# – Руководство по нескольким языкам
 
 Когда‑нибудь задумывались **как выполнять OCR** на изображениях, содержащих более одного языка? Возможно, у вас есть российский чек и индийский листок, расположенные рядом, и вам нужен текст из обоих без использования отдельных инструментов. Это распространённая проблема для тех, кто работает с международными документами.  
@@ -233,8 +229,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 Happy coding, and may your text‑extraction adventures be error‑free! 
 
 ![пример выполнения OCR](/images/ocr-demo.png "пример выполнения OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

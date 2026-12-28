@@ -25,10 +25,6 @@ title: Come raddrizzare l'immagine – Guida completa in C# per la pre‑elabora
 url: /it/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine – Guida completa C# per il pre‑processing OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** quando il file proviene da uno scanner con un angolo strano? Non sei l’unico; molti sviluppatori incontrano questo ostacolo quando cercano di alimentare una foto a un motore OCR. La buona notizia è che, con poche righe di C# e Aspose OCR, puoi raddrizzare, ridurre il rumore e aumentare il contrasto in una pipeline ordinata—niente Photoshop necessario.
@@ -217,8 +213,3 @@ Pronto per la prossima sfida? Prova a estendere la pipeline per gestire PDF mult
 Hai domande o un’immagine difficile che ancora non collabora? Lascia un commento qui sotto, e risolveremo il problema insieme. Buon coding! 
 
 ![esempio di come correggere l'inclinazione dell'immagine](/images/deskew-example.png "Illustrazione di come correggere l'inclinazione dell'immagine usando Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

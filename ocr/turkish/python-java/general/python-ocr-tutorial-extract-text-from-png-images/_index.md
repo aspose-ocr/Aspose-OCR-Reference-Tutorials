@@ -52,10 +52,6 @@ title: 'Python OCR Öğretici: PNG Görsellerinden Metin Çıkarma'
 url: /tr/python-java/general/python-ocr-tutorial-extract-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Eğitimi – PNG Görsellerinden Metin Çıkarma
 
 Hiç **python ocr tutorial** bir fişin ekran görüntüsünü düzenlenebilir metne nasıl dönüştürebileceğini merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede *read text image* dosyalarını hızlıca **okumamız** gerekir ve bunu kendiniz yapmak, her seferinde bir GUI'den kopyala‑yapıştır yapmaktan daha iyidir.  
@@ -272,14 +268,8 @@ Sorularınız veya çözemediğiniz bir görüntünüz varsa, aşağıya yorum b
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

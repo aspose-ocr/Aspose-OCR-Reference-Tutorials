@@ -30,10 +30,6 @@ title: How to Get Resources Path in Java with Aspose OCR API and Configure Downl
 url: /java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to get resources path java and set download folder
 
 If you need to **get resources path java** for a project that downloads files, this guide shows you a complete, ready‑to‑run solution. You’ll learn how to configure download folder and store downloaded files location without leaving any loose ends.
@@ -176,12 +172,6 @@ public class Downloader {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Set Aspose OCR License and Verify It in Java]({{< relref "ocr/english/java/ocr-basics/set-license" >}})
-- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide]({{< relref "ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide" >}})
-- [How to Enable OCR in Java – Step‑by‑Step Guide]({{< relref "ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to Set Aspose OCR License and Verify It in Java](../set-license/)
+- [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](../read-text-from-image-in-java-complete-aspose-ocr-guide/)
+- [How to Enable OCR in Java – Step‑by‑Step Guide](../how-to-enable-ocr-in-java-step-by-step-guide/)

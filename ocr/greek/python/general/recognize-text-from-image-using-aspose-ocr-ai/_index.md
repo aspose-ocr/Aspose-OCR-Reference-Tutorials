@@ -72,10 +72,6 @@ title: Αναγνώριση κειμένου από εικόνα χρησιμο�
 url: /el/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα χρησιμοποιώντας Aspose OCR & AI
 
 Ποτέ χρειάστηκε να αναγνωρίσετε κείμενο από εικόνα αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει ταυτόχρονα ταχύτητα και ακρίβεια; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε από ένα πλήρες, end‑to‑end παράδειγμα που δείχνει **πώς να φορτώσετε εικόνα για OCR**, **πώς να εκτελέσετε OCR σε εικόνα**, και στη συνέχεια θα τελειοποιήσουμε το αποτέλεσμα με τον AI post‑processor της Aspose. Στο τέλος θα έχετε ένα έτοιμο script που μετατρέπει ένα PNG σε καθαρό, αναζητήσιμο κείμενο.
@@ -277,8 +273,3 @@ Thank you for your business!
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

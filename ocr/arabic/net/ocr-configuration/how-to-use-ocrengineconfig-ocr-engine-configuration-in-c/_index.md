@@ -55,10 +55,6 @@ title: كيفية استخدام OcrEngineConfig – تكوين محرك OCR ف�
 url: /ar/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OcrEngineConfig – تكوين محرك OCR في C#
 
 استخدام OcrEngineConfig هو سؤال شائع بين المطورين الذين يحتاجون إلى تحكم دقيق في خطوط معالجة OCR الخاصة بهم. سواء كنت تعالج فواتير ممسوحة ضوئياً، أو تقوم برقمنة مخطوطات عربية تاريخية، أو تبني ماسحًا متعدد اللغات، فإن إتقان تكوين محرك OCR يمكن أن يوفر لك الوقت والجهد.
@@ -225,8 +221,3 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

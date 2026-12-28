@@ -23,10 +23,6 @@ title: Πώς να εκτελέσετε OCR με το Aspose & το Hugging Face
 url: /el/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR με Aspose & Hugging Face – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια στοίβα σαρωμένων εγγράφων χωρίς να ξοδεύετε ώρες ρυθμίζοντας παραμέτρους; Δεν είστε μόνοι. Σε πολλά έργα, οι προγραμματιστές χρειάζονται **να αναγνωρίσουν κείμενο από σαρώσεις** γρήγορα, αλλά συναντούν δυσκολίες με τη λήψη μοντέλων και την επεξεργασία των αποτελεσμάτων.  
@@ -174,8 +170,3 @@ ocr_engine.dispose()
 ---
 
 *Καλή προγραμματιστική! Αν συναντήσετε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα έγγραφα Aspose OCR για πιο προχωρημένες επιλογές διαμόρφωσης.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

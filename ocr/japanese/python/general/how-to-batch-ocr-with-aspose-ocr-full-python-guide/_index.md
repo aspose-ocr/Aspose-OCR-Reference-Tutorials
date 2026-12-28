@@ -23,10 +23,6 @@ title: Aspose OCRでバッチOCRを行う方法 – 完全Pythonガイド
 url: /ja/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCRでバッチOCRを行う方法 – 完全Pythonガイド
 
 スキャンしたPDFや写真のフォルダ全体を、ファイルごとに別々のスクリプトを書かずに **how to batch OCR** できるか、考えたことはありませんか？ あなただけではありません。実際のパイプラインでは **画像からテキストを抽出** し、スペルミスを修正し、最後に割り当てたAIリソースを解放する必要があります。このチュートリアルでは、Aspose OCR（軽量AIポストプロセッサ）と数行のPythonでそれを実現する方法を正確に示します。
@@ -206,8 +202,3 @@ ai_processor.free_resources()
 バッチOCRは面倒な作業である必要はありません。Aspose OCR と軽量AIモデルを組み合わせることで、**画像からテキストを抽出**、**スペルチェックを適用**、**OCRエラーを修正**、そして **AIリソースをきれいに解放** するワンストップソリューションが手に入ります。テストフォルダでスクリプトを試し、ハードウェアに合わせて GPU レイヤー数を調整すれば、数分で本番レベルのパイプラインが完成します。
 
 モデルの調整や PDF の取り扱い、Web サービスへの統合について質問がありますか？ コメントを残すか、GitHub で ping してください。コーディングを楽しんで、正確な OCR を手に入れましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

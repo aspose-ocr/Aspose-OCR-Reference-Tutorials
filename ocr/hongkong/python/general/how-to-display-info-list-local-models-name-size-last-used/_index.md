@@ -20,10 +20,6 @@ title: 如何顯示資訊 – 列出本地模型、名稱、大小、最後使�
 url: /zh-hant/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何顯示資訊 – 列出本機模型、名稱、大小、最後使用時間
 
 有沒有想過 **如何顯示資訊** 從你的 AsposeAI 安裝中，而不必翻閱日誌或使用者介面？你並不是唯一有此疑問的人。在許多資料科學工作流程中，你首先需要的是快速瀏覽機器上有哪些模型、它們的名稱、大小以及最後一次使用的時間。
@@ -176,8 +172,3 @@ if __name__ == "__main__":
 請記住，清晰掌握模型清單可節省時間、減少儲存空間浪費，並讓 AI 服務順暢運作。試跑此腳本，依需求調整格式，讓它成為你工具箱中的必備利器。
 
 祝程式開發順利，願你的模型永遠保持最新！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

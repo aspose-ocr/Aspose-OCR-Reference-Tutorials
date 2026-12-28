@@ -22,10 +22,6 @@ title: วิธีตรวจสอบความพร้อมของโ�
 url: /th/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบความพร้อมของโมเดล OCR ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to check OCR** ว่ามีโมเดลพร้อมใช้งานหรือไม่ก่อนที่คุณจะทำการสแกนหรือไม่? บางทีคุณอาจกำลังสร้างแอปหลายภาษาและไม่ต้องการให้ผู้ใช้ต้องรอการดาวน์โหลดขนาดใหญ่ในขณะทำงาน ข่าวดีคือ Aspose.OCR ทำให้การตรวจสอบแคชในเครื่องเป็นเรื่องง่ายและหากจำเป็นก็สามารถเรียกดาวน์โหลดโดยอัตโนมัติได้.  
@@ -199,8 +195,3 @@ Downloading Hindi OCR model…
 คุณสามารถทดลองใช้ภาษาอื่น ๆ ได้—เพียงเปลี่ยน `Language.Hindi` เป็น `Language.ChineseSimplified`, `Language.Arabic` เป็นต้น และรูปแบบเดียวกันจะใช้ได้.
 
 *ขอให้สนุกกับการเขียนโค้ด! หากมีส่วนใดไม่ชัดเจน ฝากคอมเมนต์ด้านล่างและเราจะช่วยกันแก้ไข.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 비동기 OCR 튜토리얼 – Python asyncio와 Aspose OCR
 url: /ko/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 비동기 OCR 튜토리얼 – Python asyncio와 Aspose OCR
 
 앱을 차단하지 않고 광학 문자 인식을 실행하는 방법이 궁금하셨나요? **비동기 OCR 튜토리얼**에서는 바로 그 방법을 확인할 수 있습니다—Python의 `asyncio`와 Aspose OCR 라이브러리를 사용한 비차단 텍스트 추출.
@@ -233,8 +229,3 @@ async def safe_async_ocr(image_path):
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/english/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

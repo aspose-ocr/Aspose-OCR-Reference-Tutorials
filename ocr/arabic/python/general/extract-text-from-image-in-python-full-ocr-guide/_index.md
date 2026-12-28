@@ -54,10 +54,6 @@ title: استخراج النص من الصورة في بايثون – دليل 
 url: /ar/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام بايثون – دليل OCR كامل
 
 هل احتجت يوماً إلى **استخراج النص من صورة** لكن لم تعرف من أين تبدأ؟ في هذا الدرس سنرشدك خطوة بخطوة إلى كيفية **تحميل الصورة للـ OCR**، **إجراء OCR في بايثون**، و**تحويل الفاتورة إلى JSON**—كل ذلك ببضع أسطر من الشيفرة فقط.
@@ -255,8 +251,3 @@ python receipt_ocr.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

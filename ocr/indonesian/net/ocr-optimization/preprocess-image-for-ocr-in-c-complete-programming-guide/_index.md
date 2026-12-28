@@ -73,10 +73,6 @@ title: Pra‑pemrosesan Gambar untuk OCR di C# – Panduan Pemrograman Lengkap
 url: /id/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra‑pemrosesan Gambar untuk OCR di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya‑tanya bagaimana cara **preprocess image for OCR** ketika gambar sumber memiliki kontras rendah atau berisik? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti faktur yang dipindai, kwitansi yang buram, atau dokumen lama—gambar mentah tidak cukup baik untuk ekstraksi teks yang dapat diandalkan.
@@ -342,8 +338,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan AspOCR: Filter OCR Pra‑pemrosesan Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cara Mengatur Nilai Ambang pada Pengakuan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

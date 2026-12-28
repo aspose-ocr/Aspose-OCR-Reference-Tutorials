@@ -72,10 +72,6 @@ url: /ru/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить точность OCR – вычислить угол наклона из URI
 
 ## Введение
@@ -204,14 +200,8 @@ A: Обратитесь к [документации](https://reference.aspose.c
 **Тестировано с:** Aspose.OCR for .NET 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Вычисление угла наклона для предобработки изображений OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [Повышение точности OCR с проверкой орфографии в изображениях](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

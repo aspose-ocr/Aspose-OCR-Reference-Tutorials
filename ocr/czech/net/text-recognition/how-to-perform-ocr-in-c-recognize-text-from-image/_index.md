@@ -22,10 +22,6 @@ title: Jak provést OCR v C# – Rozpoznat text z obrázku
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v C# – Rozpoznat text z obrázku
 
 Chtěli jste někdy vědět **jak provést OCR** na obrázku, který jste získali ze skeneru nebo telefonu? V mnoha projektech budete potřebovat **rozpoznat text z obrázku** souborů – ať už jde o účtenku, ručně psanou poznámku nebo stránku PDF převedenou na JPEG. Dobrou zprávou je, že s Aspose.OCR můžete **extrahovat text z jpg** souborů a **převést obrázek na text** pomocí několika řádků C#.
@@ -227,8 +223,3 @@ Nyní máte pevné pochopení **jak provést OCR** v C# pomocí Aspose.OCR a mů
 Co dál? Zkuste nahradit JPEG PNG, experimentujte s `OcrLanguage.Multilingual` nebo přeneste extrahovaný text do pipeline pro zpracování přirozeného jazyka. Možnosti jsou neomezené, když můžete převést obrázky na prohledávatelné, editovatelné řetězce.
 
 Máte otázky nebo jste narazili na problém? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

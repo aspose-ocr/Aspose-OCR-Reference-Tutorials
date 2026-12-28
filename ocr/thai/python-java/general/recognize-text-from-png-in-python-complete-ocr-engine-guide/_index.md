@@ -49,10 +49,6 @@ title: จดจำข้อความจาก PNG ด้วย Python – �
 url: /th/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก PNG ใน Python – คู่มือเครื่องมือ OCR ฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจาก PNG** แต่ไม่แน่ใจว่าจะเลือกไลบรารี Python ตัวไหนใช่ไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์คู่มือสแกน, ดึงหมายเลขซีเรียลจากป้ายสินค้า, หรือสกัดข้อมูลจากภาพเอกสารเทคนิค, ระบบ OCR ที่เชื่อถือได้สามารถประหยัดเวลาการคัดลอก‑วางด้วยมือหลายชั่วโมง
@@ -212,8 +208,6 @@ engine.language = ocr.Language.German
 
 ด้านล่างเป็นสคริปต์ที่สมบูรณ์พร้อมรันที่เชื่อมทุกอย่างเข้าด้วยกัน. บันทึกเป็น `ocr_technical_doc.py` และแทนที่ `YOUR_DIRECTORY/technical_doc.png` ด้วยพาธไปยังไฟล์ PNG ของคุณ.
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
@@ -221,8 +215,3 @@ engine.language = ocr.Language.German
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีสกัดข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

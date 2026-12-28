@@ -48,10 +48,6 @@ title: แยกข้อความจากภาพใน C# – ตัว�
 url: /th/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากรูปภาพใน C# – ตัวอย่าง OCR เต็มรูปแบบ
 
 เคยสงสัยไหมว่า **จดจำข้อความจากรูปภาพ** ในแอปพลิเคชัน C# อย่างไรโดยไม่ต้องบิดหัวกับสแกนที่เบลอ? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์ใบเสร็จ, ดึงข้อมูลจากแบบฟอร์ม, หรือแค่เล่นกับเทคนิคภาพที่ขับเคลื่อนด้วย AI, การได้ผลลัพธ์ OCR ที่สะอาดต้องอาศัยการเตรียมข้อมูลล่วงหน้าอย่างเหมาะสม—เช่น auto deskew image และการลดสัญญาณรบกวน
@@ -274,8 +270,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

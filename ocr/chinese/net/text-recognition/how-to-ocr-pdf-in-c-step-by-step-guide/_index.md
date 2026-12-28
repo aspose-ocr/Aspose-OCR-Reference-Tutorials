@@ -21,10 +21,6 @@ title: 如何在 C# 中对 PDF 进行 OCR – 步骤指南
 url: /zh/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR PDF – 步骤指南
 
 有没有想过 **如何 OCR PDF** 文件直接在你的 C# 应用中实现？也许你手头有一堆扫描的发票，需要在不手动复制粘贴的情况下提取文本。这是一个常见的痛点，尤其是当 PDF 是基于图像而传统的文本提取失效时。
@@ -247,8 +243,3 @@ foreach (var region in ocrResult.Regions)
 ---
 
 ![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

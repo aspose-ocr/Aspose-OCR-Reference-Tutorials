@@ -24,10 +24,6 @@ title: Lưu bảng dưới dạng CSV trong C# – Hướng dẫn đầy đủ v
 url: /vi/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Bảng dưới dạng CSV trong C# – Hướng Dẫn Toàn Diện Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu bảng dưới dạng CSV** khi bạn chỉ có một hoá đơn đã quét hoặc một ảnh chụp màn hình của bảng tính? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, dữ liệu nguồn tồn tại dưới dạng hình ảnh, và việc chuyển dữ liệu đó sang định dạng có thể đọc được bởi máy tính cảm giác như việc nhổ răng.  
@@ -261,8 +257,3 @@ Chúng tôi vừa minh họa **cách trích xuất bảng** từ hình ảnh, th
 Bạn có thể thoải mái thử nghiệm—thay đổi dấu phân cách, thêm logging, hoặc tích hợp với API web nhận hình ảnh ngay lập tức. Không gì là không thể, và giờ bạn đã có nền tảng vững chắc cho bất kỳ quy trình **lưu bảng dưới dạng CSV** nào.
 
 Chúc lập trình vui vẻ, và hy vọng các file CSV của bạn luôn được căn chỉnh hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

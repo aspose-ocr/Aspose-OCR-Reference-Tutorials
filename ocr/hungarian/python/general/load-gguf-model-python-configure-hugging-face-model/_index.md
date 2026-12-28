@@ -56,10 +56,6 @@ title: GGUF modell betöltése Pythonban – Hugging Face modell konfigurálása
 url: /hu/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GGUF modell betöltése Pythonban – Hugging Face modell konfigurálása
 
 Gondolkodtál már azon, hogyan **load GGUF model python** anélkül, hogy bonyolult CLI eszközökkel kellene küzdened? Nem vagy egyedül. Sok projektben a legnagyobb akadály egy kvantált GGUF fájl hatékony futtatása egy helyi gépen, különösen ha nagyobb kontextusablakra is szükséged van hosszú promptokhoz.  
@@ -218,8 +214,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java‑ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan végezz OCR‑t képen nyelv kiválasztásával az Aspose.OCR segítségével](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan olvass ki képszöveget stream‑ből az Aspose OCR‑rel](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 Java 中从图像提取文本 – 完整 OCR 示例
 url: /zh/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从图像提取文本 – 完整 OCR 示例
 
 有没有想过如何在不抓狂的情况下**从图像中提取文本**？也许你手头有一堆扫描的发票，需要快速获取数字。根据我的经验，最简单的方法是让专用的 OCR 库来完成繁重的工作。本教程展示了如何使用 Aspose OCR for Java 从典型的发票图像中*提取文本*，并且演示了一个**java ocr example**，输出的 OCR 文本可以直接传入下游系统。
@@ -236,8 +232,3 @@ engine.setLanguage(OcrLanguage.Spanish); // or OcrLanguage.English, etc.
 下一步？尝试将 ROI 扩展到包含明细表格，尝试不同的语言设置，或将提取的字符串输入 PDF 生成库以创建可搜索的文档。将 OCR 与现代 Java 工具相结合，可能性无限。
 
 对其他文档类型的**如何提取文本**还有疑问，或需要帮助调整异常布局的 ROI？在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

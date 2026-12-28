@@ -21,10 +21,6 @@ title: C#でOCRをバッチ処理する方法 – 完全プログラミングガ
 url: /ja/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバッチ OCR を実行する方法 – 完全プログラミングガイド
 
 膨大なスキャン済み請求書を、ファイルごとに別々のスクリプトを書かずに **バッチ OCR** したいと思ったことはありませんか？ あなただけではありません。実務プロジェクトの多くで問題になるのは OCR の精度そのものではなく、検索可能なテキストに変換しなければならない画像（主に TIFF）の量です。
@@ -291,8 +287,3 @@ C# で **バッチ OCR** を最初から最後まで実装する方法を解説�
 - 破損した TIFF や権限エラーに対する **エラーハンドリング** を追加する。
 
 ぜひ試してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

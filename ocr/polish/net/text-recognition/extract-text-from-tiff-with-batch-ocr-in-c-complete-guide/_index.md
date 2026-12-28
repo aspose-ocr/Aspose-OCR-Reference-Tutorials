@@ -26,10 +26,6 @@ title: Wyodrębnianie tekstu z TIFF przy użyciu wsadowego OCR w C# – Kompletn
 url: /pl/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z plików TIFF – Kompletny przewodnik po przetwarzaniu wsadowym OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z plików TIFF**, ale utknąłeś przy części przetwarzania wsadowego? Nie jesteś jedyny. W wielu projektach automatyzacji dokumentów obsługa dziesiątek wysokiej rozdzielczości obrazów TIF może szybko stać się wąskim gardłem — szczególnie gdy potrzebujesz bieżącej informacji zwrotnej o postępie.  
@@ -248,8 +244,3 @@ Właśnie pokazaliśmy, jak **wyodrębnić tekst z plików TIFF** efektywnie, wy
 Od tego momentu możesz integrować wynik z bazami danych, generować przeszukiwalne PDF‑y lub przekazywać tekst do kolejnych potoków NLP. Nie ma granic — eksperymentuj z ustawieniami języka, DPI i równoległym wykonywaniem, aby dopasować rozwiązanie do własnych potrzeb.
 
 Masz pytania lub chcesz podzielić się własnymi modyfikacjami wsadu? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

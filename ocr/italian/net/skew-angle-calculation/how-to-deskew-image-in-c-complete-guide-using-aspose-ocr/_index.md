@@ -25,10 +25,6 @@ title: Come rimuovere l'inclinazione di un'immagine in C# – Guida completa all
 url: /it/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine in C# – Guida completa con Aspose OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** quando i file scannerizzati risultano inclinati di un angolo strano? Non sei l'unico: molti sviluppatori incontrano questo problema quando cercano di estrarre testo da ricevute, fatture o appunti scritti a mano. La buona notizia è che con Aspose OCR puoi correggere la rotazione dell'immagine e ottenere testo pulito e ricercabile in poche righe di codice.
@@ -215,8 +211,3 @@ Prossimi passi da esplorare:
 - Sperimentare con diverse impostazioni OCR come `ocrEngine.Settings.Language` o `ocrEngine.Settings.RecognitionMode` per migliorare l'accuratezza su documenti non inglesi.  
 
 Provalo, modifica le impostazioni e lascia che il motore faccia il lavoro pesante. Come sempre, se incontri difficoltà o vuoi condividere un'ottimizzazione intelligente, lascia un commento qui sotto. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

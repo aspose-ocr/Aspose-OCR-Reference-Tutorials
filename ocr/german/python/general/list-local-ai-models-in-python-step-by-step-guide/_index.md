@@ -37,10 +37,6 @@ title: Lokale KI-Modelle in Python auflisten – Schritt‑für‑Schritt‑Anle
 url: /de/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lokale AI-Modelle in Python auflisten – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **lokale AI-Modelle** auf einem Entwicklungsrechner auflisten müssen, zeigt Ihnen dieses Tutorial genau, wie das geht. Sie sehen, wie Sie überprüfen können, ob das AI‑Modell initialisiert wurde, einen automatischen Download auslösen, wenn das Modell fehlt, und schließlich das Verzeichnis anzeigen, in dem die Modelle gespeichert werden.
@@ -253,8 +249,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Machine‑Learning‑Modelle mit Python auflisten – Schnell‑Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

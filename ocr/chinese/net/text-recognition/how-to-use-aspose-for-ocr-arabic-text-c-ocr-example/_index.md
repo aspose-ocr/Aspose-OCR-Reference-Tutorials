@@ -21,10 +21,6 @@ title: 如何使用 Aspose 对阿拉伯文进行 OCR – C# OCR 示例
 url: /zh/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 进行阿拉伯文 OCR – C# OCR 示例
 
 如何使用 Aspose 进行阿拉伯文 OCR 是在需要从标志、收据或任何从右到左的图形中提取可读字符时的常见问题。如果你曾经盯着一张模糊的店面照片，疑惑为什么字母看起来像乱码，你并不孤单。在本教程中，我们将演示一个 **c# ocr example**，从图像文件中提取文本，并使用 Aspose OCR 库可靠地识别阿拉伯文。
@@ -219,8 +215,3 @@ Aspose OCR 可对从 PDF 提取的位图进行识别。先使用 Aspose.PDF 将�
 
 **问：如果我的图像是灰度的怎么办？**  
 答：...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

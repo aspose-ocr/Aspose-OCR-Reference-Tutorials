@@ -28,10 +28,6 @@ title: C#でアラビア文字を認識する – 完全なAspose.OCRガイド
 url: /ja/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でアラビア文字を認識する – 完全な Aspose.OCR ガイド
 
 写真の中のアラビア文字を手動で入力せずに **認識** できるか、考えたことはありませんか？ あなただけではありません—請求書スキャナーや多言語チャットボット、アーカイブツールを構築する開発者は常にこの壁に直面しています。 良いニュースは、Aspose.OCR を使えば数行のコードで **画像からテキストを抽出** でき、ライブラリは右から左 (RTL) の特殊処理も自動で行ってくれます。
@@ -205,8 +201,3 @@ System.Console.WriteLine($"Text saved to {outputPath}");
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [複数言語対応の Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET を使用した画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

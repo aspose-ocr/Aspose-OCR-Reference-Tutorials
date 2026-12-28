@@ -24,10 +24,6 @@ title: reconhecer texto a partir de imagem – Guia de OCR Offline para Desenvol
 url: /pt/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto a partir de imagem – Tutorial Completo de OCR Offline
 
 Já precisou **reconhecer texto a partir de imagem** mas seu aplicativo não pode depender de uma conexão com a internet? Talvez você esteja construindo uma ferramenta de serviço de campo que roda em tablets robustos, ou em um ambiente seguro onde os dados nunca podem deixar o dispositivo. Nesses casos, um motor de OCR offline é a solução.  
@@ -192,8 +188,3 @@ Agora você sabe como **reconhecer texto a partir de imagem** em um ambiente C# 
 Pronto para o próximo desafio? Experimente trocar o idioma polonês pelo inglês, adicione um passo simples de pré‑processamento com `System.Drawing`, ou integre a saída em um PDF pesquisável. O céu é o limite, e você já tem os blocos de construção essenciais para chegar lá.
 
 Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

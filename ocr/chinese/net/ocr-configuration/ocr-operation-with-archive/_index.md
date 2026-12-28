@@ -45,10 +45,6 @@ url: /zh/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.OCR for .NET 从 ZIP 存档中提取文本（OCR）
 
 在本教程中，您将了解 **如何使用 OCR 从 ZIP 存档中提取文本**，使用 Aspose.OCR for .NET。无论您需要将扫描图片转换为可搜索的字符串、构建批量图像摄取管道，还是创建可搜索的文档存储，下面的步骤涵盖了一切——从安装库到打印 ZIP 文件中每个图像的识别文本。
@@ -237,11 +233,3 @@ for (int i = 0; i < result.Length; i++)
 - [在文件夹上使用 OCR 操作提取图像文本](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [如何在 Aspose.OCR for .NET 中使用列表批量 OCR 图像](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [提取图像文本 – 使用 Aspose.OCR 的 OCR 设置](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

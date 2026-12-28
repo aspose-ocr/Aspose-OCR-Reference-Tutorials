@@ -22,10 +22,6 @@ title: OCR कैसे चलाएँ – पायथन में छवि 
 url: /hi/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR कैसे चलाएँ – Python में इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी **OCR कैसे चलाएँ** इस बारे में सोचा है, जैसे स्कैन की गई इनवॉइस या स्क्रीनशॉट पर और साफ़, खोजने योग्य टेक्स्ट प्राप्त करें? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में बाधा सिर्फ इमेज को OCR के लिए लोड करना और फिर इंजन को डोमेन‑स्पेसिफिक शब्दों को समझाने में होती है।  
@@ -251,8 +247,3 @@ python run_ocr.py
 `invoice_terms.txt` को मेडिकल टर्मिनोलॉजी की सूची से बदलें, ग्रीक अक्षर जोड़ें, या इंजन को लो‑रेज़ोल्यूशन फोटो दें और देखें कि सटीकता कितनी दूर तक पहुँचती है। जितना अधिक आप टिंकर करेंगे, उतना ही आप प्री‑प्रोसेसिंग, कस्टम शब्दावली, और इंजन सेटिंग्स के बीच के ट्रेड‑ऑफ़ को समझ पाएँगे।
 
 हैप्पी कोडिंग, और आपके OCR परिणाम हमेशा स्पष्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Helyesírás-ellenőrző hozzáadása egy AI folyamatlánchoz – lépés
 url: /hu/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spell checker hozzáadása egy AI pipeline-hoz – lépésről‑lépésre útmutató
 
 Ha **spell checker**-t kell hozzáadnod egy AI pipeline-hoz, ez a tutorial pontosan megmutatja, hogyan teheted meg. Látni fogod, hogyan állíts be egy post‑processzort, hogyan adj hozzá post‑processzálást, és hogyan alkalmazz helyesírás‑ellenőrzést minimális kóddal.
@@ -209,8 +205,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [OCR pontosságának javítása helyesírás‑ellenőrzéssel képeken](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR post‑processzálás – karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Hogyan használjuk az AspOCR‑t: kép‑OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

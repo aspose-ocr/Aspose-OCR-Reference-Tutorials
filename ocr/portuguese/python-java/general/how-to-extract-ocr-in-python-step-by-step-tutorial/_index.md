@@ -22,10 +22,6 @@ title: como extrair OCR em Python – tutorial passo a passo
 url: /pt/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como extrair ocr em Python – Guia Completo
 
 Já se perguntou **como extrair OCR** de um recibo borrado ou de uma fatura escaneada? Você não está sozinho — desenvolvedores frequentemente esbarram em dificuldades quando precisam de texto limpo e legível por máquina a partir de imagens. A boa notícia? Com apenas algumas linhas de Python você pode transformar uma foto de um recibo em texto de alta confiança e pesquisável.
@@ -203,8 +199,3 @@ Cada um desses tópicos incorpora naturalmente nossas palavras‑chave secundár
 Acabamos de percorrer um **exemplo de OCR em Python** completo que mostra **como extrair OCR** de texto a partir de uma imagem de recibo, filtrar símbolos de baixa confiança e gerar resultados limpos. As etapas são simples, o código é autocontido e a abordagem é flexível o suficiente para se adaptar a projetos maiores.
 
 Experimente com seus próprios recibos, ajuste o limite de confiança e então escale para processamento em lote. Se encontrar peculiaridades — como um logotipo fraco ou uma fonte incomum — lembre‑se das dicas de casos de borda acima. Boa codificação, e que seus pipelines de OCR sejam sempre precisos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

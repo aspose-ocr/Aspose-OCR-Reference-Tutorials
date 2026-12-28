@@ -45,10 +45,6 @@ title: ดึงตารางจากรูปภาพ – แปลงร�
 url: /th/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงตารางจากรูปภาพ – แปลงรูปภาพเป็น TSV ด้วย Python
 
 เคยสงสัยไหมว่าจะแยกตารางจากรูปภาพโดยไม่ต้องบีบหัวของคุณ? ในบทแนะนำนี้เราจะอธิบายขั้นตอน **how to extract table** จากรูปภาพโดยใช้ไลบรารี `aocr` แล้วแปลงข้อมูลนั้นเป็นไฟล์ TSV ที่เรียบร้อย ไม่ต้องใช้เวทมนตร์ เพียงไม่กี่บรรทัดของ Python และการประมวลผลหลังจาก AI‑powered
@@ -261,7 +257,6 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
         writer = csv.writer(tsv_file, delimiter="\
 ```
 
-
 ## What Should You Learn Next?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -269,8 +264,3 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีดึงตารางจากรูปภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

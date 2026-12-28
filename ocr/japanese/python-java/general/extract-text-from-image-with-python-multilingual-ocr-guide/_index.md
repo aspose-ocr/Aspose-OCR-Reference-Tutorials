@@ -21,10 +21,6 @@ title: Pythonで画像からテキストを抽出 – 多言語OCRガイド
 url: /ja/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで画像からテキストを抽出 – 多言語 OCR ガイド
 
 画像からテキストを**抽出**したいと思ったことはありますか、しかし混合言語のページを扱えるライブラリが分からなかったことはありませんか？ あなたは一人ではありません。実際のアプリケーションでは、請求書処理、ソーシャルメディアモニタリング、または多言語文書のアーカイブなどを考えると、ラテン文字とキリル文字の両方を含む画像に出くわすことがあります。  
@@ -221,8 +217,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ---  
 
 ![抽出された多言語テキストのスクリーンショット – 画像からテキストを抽出する例](image-placeholder.png "画像からテキストを抽出する例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

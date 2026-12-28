@@ -22,10 +22,6 @@ title: วิธีทำ OCR ใน C# – แยกข้อความจา
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – จดจำข้อความจากรูปภาพ
 
 เคยสงสัยไหมว่า **how to perform OCR** บนรูปที่คุณสแกนหรือถ่ายจากโทรศัพท์? ในหลายโครงการคุณจะต้อง **recognize text from image** ไฟล์—ไม่ว่าจะเป็นใบเสร็จ, โน้ตมือเขียน, หรือหน้า PDF ที่แปลงเป็น JPEG. ข่าวดีคือด้วย Aspose.OCR คุณสามารถ **extract text from jpg** ไฟล์และ **convert image to text** ด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -231,8 +227,3 @@ foreach (var file in Directory.GetFiles(@"images", "*.jpg"))
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยน JPEG เป็น PNG, ทดลองกับ `OcrLanguage.Multilingual`, หรือส่งข้อความที่ดึงออกไปยัง pipeline การประมวลผลภาษาธรรมชาติ. ไม่มีขีดจำกัดเมื่อคุณสามารถแปลงรูปภาพเป็นสตริงที่ค้นหาและแก้ไขได้.
 
 มีคำถามหรือเจอปัญหา? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

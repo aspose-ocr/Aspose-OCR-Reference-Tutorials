@@ -22,10 +22,6 @@ title: استخراج نص العنوان باستخدام OCR في بايثون
 url: /ar/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج نص العنوان باستخدام OCR – دليل كامل بلغة Python Aspose OCR
 
 هل احتجت يوماً إلى **استخراج نص العنوان باستخدام OCR** من فاتورة ممسوحة ضوئياً دون الحاجة لمعالجة الصفحة بأكملها؟ لست وحدك. في العديد من خطوط الأنابيب الواقعية يحتوي العنوان على أهم المعلومات—رقم الفاتورة، التاريخ، اسم المورد—واستخرجها بسرعة يمكن أن يوفر الكثير من العمل اللاحق.
@@ -240,8 +236,3 @@ if __name__ == "__main__":
 بعد ذلك، قد تستكشف **استخراج نص مناطق محددة** لأجزاء أخرى مثل التذييل أو بنود الفاتورة، أو تجمع هذا النهج مع محول PDF‑إلى‑صورة لأتمتة خطوط الأنابيب الكاملة. الاحتمالات لا حصر لها—فقط تأكد من دقة إحداثيات الـ ROI وصورك ذات دقة عالية.
 
 هل لديك تخطيط صعب؟ شاركه في التعليقات وسنقوم بضبط الـ ROI معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

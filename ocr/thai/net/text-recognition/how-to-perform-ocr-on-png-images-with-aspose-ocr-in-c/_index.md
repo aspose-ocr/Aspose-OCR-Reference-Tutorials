@@ -52,10 +52,6 @@ title: วิธีทำ OCR บนภาพ PNG ด้วย Aspose.OCR ใน
 url: /th/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนภาพ PNG ด้วย Aspose.OCR ใน C#
 
 หากคุณต้องการ **how to perform OCR** บนไฟล์ PNG คู่มือนี้จะแสดงขั้นตอนที่แม่นยำในการแปลง PNG เป็นข้อความโดยใช้ Aspose.OCR ไม่ว่าคุณจะกำลังดึงข้อความ Cyrillic จากเอกสารสแกนหรือเพียงแค่จดจำข้อความจากภาพหน้าจอ PNG โซลูชันนี้พร้อมใช้งานทันทีและต้องการเพียงไม่กี่บรรทัดของโค้ด C#
@@ -313,8 +309,3 @@ namespace OcrDemo
 - [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [How to Batch OCR in C# – Fast Way to Extract Text PNG Files](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

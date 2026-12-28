@@ -45,10 +45,6 @@ title: Bild für OCR laden – Vollständige Anleitung zur Durchführung von OCR
 url: /de/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild für OCR laden – Vollständige Anleitung zum Durchführen von OCR auf PNG-Dateien
 
 Haben Sie jemals **load image for OCR** aber wussten nicht, wie man richtiges Debugging einrichtet? Sie sind nicht allein. In vielen Projekten besteht die erste Hürde darin, das PNG in die Engine zu bekommen und gleichzeitig zu sehen, was im Hintergrund passiert.  
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bild­erkennung durchführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: OCR előfeldolgozási csővezeték – Hogyan ismerjünk fel szöveget k�
 url: /hu/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr előfeldolgozó csővezeték – Teljes C# útmutató
 
 Valaha is nehézséget okozott **szöveg felismerése képfájlokból**, amelyek ferde, zajos vagy egyszerűen nehezen olvashatóak? Nem vagy egyedül. Sok valós projektben a szkenner vagy a telefonkamera által készített nyers fényképnek egy kis gondozásra van szüksége, mielőtt az OCR motor elvégezheti a munkáját.  
@@ -221,8 +217,3 @@ Boldog kódolást, és legyen az OCR eredményed mindig pontos! 🚀
 ---
 
 ![Diagram of an ocr preprocessing pipeline showing steps: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "ocr előfeldolgozó csővezeték diagramja")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

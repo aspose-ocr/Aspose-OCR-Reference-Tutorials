@@ -24,10 +24,6 @@ title: Maak doorzoekbare PDF van TIF – Converteer afbeelding naar PDF, voeg PD
 url: /nl/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken van TIF – Volledige C# Walkthrough
 
 Heb je ooit een **zoekbare PDF** moeten maken van een gescande factuur, maar wist je niet hoe je de tekst doorzoekbaar houdt en de bestandsmetadata netjes? Je bent niet de enige. In veel automatiseringsprojecten moet de PDF zowel machine‑leesbaar als correct getagd zijn met informatie zoals titel, auteur en betrouwbaarheidsdrempels.  
@@ -195,8 +191,3 @@ Al deze uitbreidingen bouwen voort op het kernpatroon dat we net hebben behandel
 ---
 
 *Veel programmeerplezier! Als je ergens vastloopt, laat dan een reactie achter of raadpleeg de Aspose.OCR‑documentatie voor de nieuwste API‑updates.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

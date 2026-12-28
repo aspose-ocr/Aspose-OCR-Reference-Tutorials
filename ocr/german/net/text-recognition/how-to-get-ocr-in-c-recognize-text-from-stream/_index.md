@@ -24,10 +24,6 @@ title: Wie man OCR in C# verwendet – Text aus einem Stream erkennen
 url: /de/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Get OCR in C# – Recognize Text from Stream
 
 Haben Sie sich jemals gefragt, **wie man OCR** in einer .NET‑Anwendung zum Laufen bringt, ohne das gesamte Bild zuerst auf die Festplatte zu speichern? Sie sind nicht allein. Viele Entwickler müssen **Text aus einem Stream erkennen** – zum Beispiel beim Verarbeiten von Bildern, die über ein Netzwerk, einen Kamera‑Feed oder eine Cloud‑Storage‑API ankommen.
@@ -274,8 +270,3 @@ Probieren Sie es aus – ersetzen Sie `sample.jpg` durch einen Live‑Kamera‑F
 - Diese Lösung mit Azure Functions oder AWS Lambda zu einer serverlosen Text‑Extraktions‑Pipeline kombinieren.
 
 Happy coding, and may your streams always be crisp and your OCR results flawless!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

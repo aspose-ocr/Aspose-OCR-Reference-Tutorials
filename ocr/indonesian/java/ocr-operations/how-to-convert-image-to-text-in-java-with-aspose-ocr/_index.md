@@ -36,10 +36,6 @@ title: Cara mengonversi gambar menjadi teks di Java dengan Aspose OCR
 url: /id/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi gambar menjadi teks di Java dengan Aspose OCR
 
 Jika Anda perlu **convert image to text** dengan cepat, tutorial ini menunjukkan kode tepat yang dapat Anda salin‑tempel ke proyek Java mana pun. Anda akan belajar cara **read text from image** file menggunakan library Aspose OCR, mengatur gambar untuk OCR, dan mengambil string yang dikenali—semua dalam kurang dari sepuluh baris kode.
@@ -248,8 +244,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Membaca Teks dari Gambar di Java Menggunakan Aspose OCR – Panduan Lengkap](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [image to text java: Mengonversi Gambar menjadi Teks dengan Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

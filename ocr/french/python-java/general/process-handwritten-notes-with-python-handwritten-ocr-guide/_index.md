@@ -23,10 +23,6 @@ title: Traiter les notes manuscrites avec Python – Guide d'OCR manuscrite
 url: /fr/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traiter les notes manuscrites avec Python – Guide OCR manuscrit
 
 Si vous devez **traiter des notes manuscrites** en Python, ce guide vous montre exactement comment faire. Que les notes soient sur un reçu numérisé, une photo d’un tableau de classe ou un selfie rapide d’une liste de tâches, vous apprendrez **comment extraire du texte** de ces images sans effort.
@@ -203,8 +199,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **pro
 À partir d’ici, expérimentez différentes techniques de pré‑traitement d’image, augmentez le seuil de confiance ou mettez à l’échelle la solution pour traiter des centaines de notes en lot. Le ciel est la limite, et le code que vous venez d’apprendre est votre rampe de lancement.
 
 *Bon codage, et que vos notes manuscrites deviennent enfin du texte recherchable !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

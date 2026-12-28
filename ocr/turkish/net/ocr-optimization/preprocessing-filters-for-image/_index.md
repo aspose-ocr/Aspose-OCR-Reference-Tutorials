@@ -48,10 +48,6 @@ url: /tr/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü OCR'ını Aspose.OCR filtreleriyle .NET için ön işleme
 
 ## Giriş
@@ -190,11 +186,3 @@ C5: Kesinlikle! Öğreticide belirtilen adımları izleyerek, Aspose.OCR'ı .NET
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/net/ocr-optimization/)
 - [OCR Görüntü Ön İşleme için Eğik Açıyı Hesaplama](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [.NET'te OCR Doğruluğunu Artırmak için İş Parçacığı Sayısını Ayarlama](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

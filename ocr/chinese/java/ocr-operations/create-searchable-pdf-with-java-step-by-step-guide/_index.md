@@ -21,10 +21,6 @@ title: 使用 Java 创建可搜索 PDF – 步骤指南
 url: /zh/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建可搜索 PDF – 完整教程
 
 是否曾需要 **创建可搜索的 PDF**，但不知从何入手？你并不孤单；无数开发者在工作流需要文本可搜索的文档而不是静态图像时都会遇到这个难题。好消息是，只需几行 Java 代码和 Aspose OCR，就能将任何扫描的 PDF 转换为完整可搜索的 PDF——无需手动 OCR 工具。
@@ -195,8 +191,3 @@ ocrEngine.getImageProcessingOptions().setResolution(300); // 300 DPI is a good b
 准备好进一步探索了吗？了解 **how to convert pdf** 为其他格式（DOCX、HTML）的方法，或深入研究 **extract text from pdf** 在自然语言处理任务中的应用。今天生成的可搜索 PDF 将成为明日强大搜索引擎、数据挖掘脚本和可访问文档档案的基石。
 
 祝编码愉快，愿你的 PDF 永远可搜索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

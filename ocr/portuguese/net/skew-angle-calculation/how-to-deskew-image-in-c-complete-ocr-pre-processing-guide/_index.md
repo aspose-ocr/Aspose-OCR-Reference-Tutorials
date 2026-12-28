@@ -24,10 +24,6 @@ title: Como Desinclinar Imagem em C# – Guia Completo de Pré‑Processamento d
 url: /pt/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem em C# – Guia Completo de Pré‑Processamento OCR
 
 Já se perguntou **como desinclinar imagem** antes de enviá‑la para um motor OCR? Você não está sozinho. Documentos escaneados costumam estar tortos, ruidosos ou com baixo contraste, e isso atrapalha qualquer tentativa de reconhecimento de texto.  
@@ -258,8 +254,3 @@ Cobremos **como desinclinar imagem** usando Aspose.OCR, demonstramos um pipeline
 Próximos passos? Experimente diferentes intensidades de filtro, adicione um `BinarizationFilter` para saída puramente preto‑e‑branco, ou alimente a imagem limpa em um pipeline NLP subsequente. O mesmo padrão funciona para recibos, passaportes e documentos históricos.  
 
 Tem mais perguntas sobre **como usar OCR** em outras linguagens ou frameworks? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

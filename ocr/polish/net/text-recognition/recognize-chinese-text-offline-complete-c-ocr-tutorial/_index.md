@@ -23,10 +23,6 @@ title: Rozpoznawanie chińskiego tekstu offline – Kompletny samouczek OCR w C#
 url: /pl/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie chińskiego tekstu offline – Kompletny samouczek OCR w C#
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać chiński tekst** ze zeskanowanego PNG, ale Twoja aplikacja działa na maszynie bez dostępu do internetu? Nie jesteś sam. W wielu scenariuszach korporacyjnych — pomyśl o serwerach odizolowanych od sieci lub urządzeniach polowych — poleganie na usługach w chmurze po prostu nie wchodzi w rachubę.  
@@ -199,8 +195,3 @@ Jeśli interesuje Cię wyodrębnianie tekstu z innych formatów obrazów, ten sa
 ![przykład rozpoznawania chińskiego tekstu](/images/recognize-chinese-text.png "Zrzut ekranu pokazujący wynik rozpoznawania chińskiego tekstu w konsoli")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

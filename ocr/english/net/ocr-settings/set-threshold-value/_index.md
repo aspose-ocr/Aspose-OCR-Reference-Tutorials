@@ -66,12 +66,6 @@ schemas:
       values for your specific image set.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Threshold Value in OCR Image Recognition
 
 Welcome to the exciting world of Aspose.OCR for .NET! In this tutorial you’ll learn **how to set threshold** in OCR image recognition, diving deep into the capabilities of Aspose.OCR—a powerful tool that makes optical character recognition a breeze in .NET applications. Whether you're a seasoned developer or just starting, we’ll walk you through every step so you can improve OCR accuracy and recognize image OCR results with confidence.
@@ -231,10 +225,3 @@ Congratulations on completing this comprehensive tutorial on Aspose.OCR for .NET
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

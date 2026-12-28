@@ -20,10 +20,6 @@ title: Aspose OCRで画像のOCRを実行 – 中国語テキストを認識
 url: /ja/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像で OCR を実行する – 中国語テキスト向け完全 C# ガイド
 
 画像で **OCR を実行** する必要があったものの、簡体字中国語に対応できるライブラリがどれか分からず悩んだことはありませんか？ あなたは一人ではありません。多くの開発者が **中国語テキストを認識** しようとして壁にぶつかり、エンコーディングの問題で頭を抱えています。  
@@ -208,8 +204,3 @@ C# で Aspose OCR を使用して **画像で OCR を実行** するために必
 OCR 設定の調整や他のスクリプトの取り扱いについて質問がありますか？ コメントを残してください。ハッピーコーディング！ 
 
 ![画像で OCR を実行する例](image.png "画像で OCR を実行する例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

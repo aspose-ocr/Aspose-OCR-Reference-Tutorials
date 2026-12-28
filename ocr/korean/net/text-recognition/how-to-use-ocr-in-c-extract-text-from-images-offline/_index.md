@@ -22,10 +22,6 @@ title: C#에서 OCR 사용 방법 – 오프라인으로 이미지에서 텍스�
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 이미지에서 오프라인으로 텍스트 추출
 
 클라우드에 데이터를 전송하지 않고 .NET 프로젝트에서 **OCR을 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보안된 워크스테이션에서 *이미지에서 텍스트를 추출*해야 하며, 네트워크 트래픽이 민감한 정보를 노출할 수 있다고 우려합니다.  
@@ -218,8 +214,3 @@ Aspose 웹사이트에서 무료 언어 팩을 다운로드하거나 NuGet 패�
 ---
 
 ![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: C#で画像の傾き補正を行う方法 – 完全な Aspose.OCR ガイ
 url: /ja/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像の傾き補正を行う方法 – 完全な Aspose.OCR ガイド
 
 OCR エンジンに渡す前に画像ファイルの **how to deskew image**（傾き補正）を行う方法を考えたことがありますか？ あなただけではありません。スキャンした文書はしばしば傾いており、そのわずかな回転が認識結果を大きく損なうことがあります。良いニュースは、Aspose.OCR を使えば、C# の数行で画像をまっすぐに（deskew）し、クリーンアップできるということです。
@@ -276,8 +272,3 @@ Aspose.OCR を使用した **how to deskew image** の全て、堅牢なフィ�
 - [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [画像の OCR 方法 – OCR 画像認識で画像に OCR を実行](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [OCR 画像認識でしきい値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

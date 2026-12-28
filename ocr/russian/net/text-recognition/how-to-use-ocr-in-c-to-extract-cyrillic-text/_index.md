@@ -37,10 +37,6 @@ title: Как использовать OCR в C# для извлечения к�
 url: /ru/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать OCR в C# для извлечения кириллического текста
 
 Если вам нужно **как использовать OCR** в C# для извлечения кириллического текста из отсканированных документов, это руководство покажет готовое решение, которое можно сразу запустить. Вы также узнаете, как **предобрабатывать изображение для OCR**, а также как **конвертировать изображение в PDF** или **конвертировать изображение в HTML** после распознавания текста.
@@ -179,8 +175,3 @@ class Program
 - [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Как извлечь текст OCR в C# – Полное пошаговое руководство](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [Как использовать Aspose OCR для получения результата в JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

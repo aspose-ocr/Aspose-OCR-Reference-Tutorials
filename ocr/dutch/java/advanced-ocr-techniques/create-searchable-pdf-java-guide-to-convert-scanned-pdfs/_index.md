@@ -74,10 +74,6 @@ title: Doorzoekbare PDF maken – Java-gids voor het converteren van gescande PD
 url: /nl/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF – Java-gids om gescande PDF's te converteren
 
 Heb je ooit een **create searchable PDF** moeten maken van een stapel gescande documenten? Het is een veelvoorkomend probleem—je PDF's zien er goed uit, maar je kunt *Ctrl + F* niet gebruiken om iets te vinden. Het goede nieuws? Met een paar regels Java en Aspose OCR kun je die alleen‑afbeelding PDF's omzetten in volledig doorzoekbare bestanden, **convert scanned PDF** naar tekst, en zelfs het resultaat verkleinen door **compressing PDF images**.  
@@ -285,10 +281,3 @@ A: Een gratis evaluatielicentie is voldoende voor testen; een commerciële licen
 - [PDF-tekst extraheren en herkennen met Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [PDF-afbeeldingen comprimeren met Java volledige batch OCR naar PDF gids](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [OCR-engine maken Java tekst herkennen van grote afbeeldingen](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

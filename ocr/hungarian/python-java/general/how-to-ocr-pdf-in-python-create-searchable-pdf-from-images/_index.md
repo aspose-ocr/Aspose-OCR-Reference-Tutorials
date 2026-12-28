@@ -49,10 +49,6 @@ title: Hogyan OCR-elj PDF-et Pythonban – Kereshető PDF létrehozása képekb�
 url: /hu/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR PDF – Szkennelt képek átalakítása kereshető PDF‑ekké
 
 Valaha is elgondolkodtál **hogyan OCR PDF-et** készíthetsz, ha csak egy szkennelt számla‑ vagy nyugta‑kép áll rendelkezésedre? Nem vagy egyedül. Sok irodában a beérkező papírok PNG‑ként vagy JPEG‑ként érkeznek, és a következő lépés – a tartalom kereshetővé tétele – gyakran fekete dobozként jelenik meg.  
@@ -287,8 +283,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

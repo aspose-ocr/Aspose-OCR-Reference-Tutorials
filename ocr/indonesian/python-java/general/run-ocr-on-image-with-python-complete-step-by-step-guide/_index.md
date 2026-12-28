@@ -73,10 +73,6 @@ title: Jalankan OCR pada Gambar dengan Python – Panduan Lengkap Langkah demi L
 url: /id/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar dengan Python – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda **menjalankan OCR pada gambar** tetapi tidak yakin bagaimana cara mendapatkan teks yang dapat diandalkan darinya? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika kata‑kata yang diekstrak tampak tidak stabil dan nilai skor kepercayaan menjadi misteri.  
@@ -327,14 +323,8 @@ Kami baru saja **menjalankan OCR pada gambar** menggunakan Python, memeriksa kep
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Menetapkan Nilai Ambang pada Pengakuan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengakuan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

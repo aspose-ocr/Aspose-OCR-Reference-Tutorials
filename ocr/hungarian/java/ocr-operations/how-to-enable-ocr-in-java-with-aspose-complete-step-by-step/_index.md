@@ -25,10 +25,6 @@ title: Hogyan engedélyezzük az OCR-t Java-ban az Aspose segítségével – Te
 url: /hu/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az OCR-t Java-ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan engedélyezzük az OCR-t** a Java‑alkalmazásodban anélkül, hogy napokat töltenél az API dokumentációk átböngészésével? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor **szöveget kell felismerni képfájlokból**, különösen nagy PNG‑kből, miközben a teljesítményt elfogadható szinten tartja.
@@ -213,8 +209,3 @@ Készen állsz a következő lépésre? Próbáld meg feldolgozni egy egész PNG
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést, és együtt megoldjuk. Boldog kódolást!  
 
 ![hogyan engedélyezzük az OCR illusztráció](https://example.com/placeholder-image.png "hogyan engedélyezzük az OCR-t Java-ban az Aspose-szal")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

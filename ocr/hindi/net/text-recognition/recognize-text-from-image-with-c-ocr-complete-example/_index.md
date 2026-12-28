@@ -53,10 +53,6 @@ title: C# OCR के साथ छवि से टेक्स्ट पहच�
 url: /hi/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें C# OCR – पूर्ण उदाहरण
 
 क्या आपको **इमेज से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन सही C# लाइब्रेरी चुनने में दुविधा हुई? आप अकेले नहीं हैं—डेवलपर्स अक्सर पूछते हैं, “साइन की फोटो को संपादन योग्य टेक्स्ट में कैसे बदलूँ?” अच्छी खबर यह है कि कुछ ही लाइनों के कोड से आप एक पूरी‑तरह कार्यशील **c# ocr example** तैयार कर सकते हैं।
@@ -284,17 +280,10 @@ class Program
 
 कोई भी सवाल पूछने में संकोच न करें—चाहे भाषा पैक में अटक रहे हों, इमेज प्री‑प्रोसेसिंग में मदद चाहिए, या सिर्फ अपनी सफलता की कहानी शेयर करना चाहते हों। Happy coding, और तस्वीरों को सर्चेबल टेक्स्ट में बदलने का आनंद लें!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

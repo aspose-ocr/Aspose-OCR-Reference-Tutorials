@@ -31,10 +31,6 @@ title: Java OCR ile görüntüden metin tanıma – Tam Kılavuz
 url: /tr/java/ocr-operations/recognize-text-from-image-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görselden Metin Tanıma Java OCR ile – Tam Kılavuz
 
 Hiç **görselden metin tanıma** ihtiyacı duydunuz mu, ancak hangi Java API'sinin çok‑dilli resimleri işleyebileceğinden emin değildiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak tek bir dil ayarına uymayan çok‑dilli taramalar, makbuzlar veya tabela gibi durumlarla karşılaşıyor.
@@ -216,8 +212,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

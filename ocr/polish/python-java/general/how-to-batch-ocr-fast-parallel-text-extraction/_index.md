@@ -23,10 +23,6 @@ title: 'Jak przetwarzać OCR wsadowo: szybkie równoległe wyodrębnianie tekstu
 url: /pl/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak przetwarzać OCR wsadowo: szybkie równoległe wyodrębnianie tekstu
 
 Zastanawiałeś się kiedyś **jak przetwarzać OCR wsadowo**, gdy masz dziesiątki zeskanowanych stron, zrzutów ekranu i plików PDF leżących wokół? Nie jesteś jedyny — większość programistów napotyka ten sam problem: przetwarzanie każdego pliku pojedynczo staje się bolesnym wąskim gardłem.  
@@ -242,8 +238,3 @@ Od tego momentu możesz:
 * Zastąpić wbudowaną pulę wątków `asyncio`, jeśli twoja biblioteka OCR oferuje asynchroniczne API.  
 
 Kontynuuj eksperymenty — wymień na Tesseract, Azure Cognitive Services lub Google Vision, a zobaczysz, że ten sam wzorzec działa. Szczęśliwego OCR-owania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

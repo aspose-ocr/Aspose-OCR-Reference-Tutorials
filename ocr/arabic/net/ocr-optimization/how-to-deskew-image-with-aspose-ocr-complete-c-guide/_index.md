@@ -23,10 +23,6 @@ title: كيفية تصحيح انحراف الصورة باستخدام Aspose O
 url: /ar/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة باستخدام Aspose OCR – دليل C# الكامل
 
 هل تساءلت يومًا **كيفية تصحيح إمالة الصورة** قبل تمريرها إلى محرك OCR؟ لست وحدك—المسحات المائلة، الصور الملتقطة بزاوية، أو حتى ملفات PDF المائلة قليلاً يمكن أن تفسد أي مكتبة للتعرف على النص.  
@@ -208,8 +204,3 @@ class DeskewOcrDemo
 هل لديك أسئلة حول نوع ملف معين أو تحتاج مساعدة في تعديل قيمة `ContrastBoost`؟ اترك تعليقًا أدناه أو تفاعل في منتديات Aspose. برمجة سعيدة، ولتكن OCR دائمًا دقيقة!  
 
 ![مخطط يوضح الصورة الأصلية المائلة على اليسار والنتيجة المصححة والمُنظفة على اليمين](deskew-diagram.png "مخطط يوضح الصورة الأصلية المائلة والنتيجة المصححة – مثال على كيفية تصحيح إمالة الصورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

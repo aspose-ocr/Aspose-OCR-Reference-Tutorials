@@ -44,10 +44,6 @@ title: تحسين دقة التعرف الضوئي على الأحرف في با
 url: /ar/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين دقة OCR في بايثون – دليل خطوة بخطوة كامل
 
 هل حاولت يومًا **تحسين دقة OCR** ولكنك حصلت على مخرجات مشوشة؟ لست وحدك. يواجه معظم المطورين صعوبة عندما تكون الصورة الأصلية مليئة بالضوضاء، مائلة، أو ذات تباين منخفض ببساطة. الخبر السار؟ مجموعة من حيل ما قبل المعالجة يمكنها تحويل لقطة شاشة غير واضحة إلى نص نظيف يمكن للآلة قراءته.
@@ -251,8 +247,3 @@ if __name__ == "__main__":
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

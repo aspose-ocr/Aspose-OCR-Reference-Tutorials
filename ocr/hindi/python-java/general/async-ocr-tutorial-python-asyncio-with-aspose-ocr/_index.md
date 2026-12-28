@@ -45,10 +45,6 @@ title: असिंक्रोनस OCR ट्यूटोरियल – Asp
 url: /hi/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Async OCR ट्यूटोरियल – Python asyncio with Aspose OCR
 
 क्या आप कभी सोचते थे कि ऑप्टिकल कैरेक्टर रिकग्निशन को बिना आपके ऐप को ब्लॉक किए कैसे चलाया जाए? एक **async OCR ट्यूटोरियल** में आप ठीक यही देखेंगे—Python के `asyncio` और Aspose OCR लाइब्रेरी का उपयोग करके नॉन‑ब्लॉकिंग टेक्स्ट एक्सट्रैक्शन।
@@ -233,8 +229,3 @@ async def safe_async_ocr(image_path):
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR ट्यूटोरियल – ऑप्टिकल कैरेक्टर रिकग्निशन](/ocr/english/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

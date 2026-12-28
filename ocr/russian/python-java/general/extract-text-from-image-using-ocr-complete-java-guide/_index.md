@@ -47,10 +47,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью OCR – Полное руководство по Java
 
 Когда‑нибудь задавались вопросом, как **извлечь текст из изображения с помощью OCR**, не теряя волосы? Вы не одиноки. Будь то оцифровка старых документов, создание поискового архива или просто преобразование скриншота в редактируемый текст, освоение процесса «извлечь текст из изображения с помощью OCR» может сэкономить вам бесчисленное количество часов.
@@ -250,8 +246,3 @@ System.out.println("Text saved to output.txt");
 - [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Преобразовать изображение в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Извлечение текста из изображения Java с режимом обнаружения областей Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

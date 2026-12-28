@@ -23,10 +23,6 @@ title: Jak wykonać OCR obrazu w Pythonie – konwersja odręcznej notatki na te
 url: /pl/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR obrazu w Pythonie – Konwersja odręcznej notatki na tekst
 
 Zastanawiałeś się kiedyś **jak wykonać OCR obrazu**, który zawiera nieczytelny odręczny tekst? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą przekształcić zeskanowaną notatkę w edytowalny tekst, zwłaszcza gdy notatka jest pisana odręcznie, a nie wydrukowana. Dobra wiadomość? Kilka linijek Pythona wystarczy, aby wyodrębnić tekst z plików graficznych, zamienić notatkę na tekst i nawet dopasować silnik do odręcznych znaków.
@@ -285,8 +281,3 @@ O: Spróbuj wstępnie przetworzyć obraz: zwiększ kontrast, zastosuj filtr medi
 ## Zakończenie
 
 Odpowiedzieliśmy na kluczowe pytanie **jak wykonać OCR obrazu** w Pythonie, pokazaliśmy, jak **wyodrębnić tekst z obrazu**, i przedstawiliśmy praktyczny sposób **konwertowania notatki na tekst** przy użyciu zwięzłego **przykładu OCR w Pythonie**. Przełączając silnik na tryb odręczny, uzyskasz lepsze wyniki i będziesz gotowy do integracji w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

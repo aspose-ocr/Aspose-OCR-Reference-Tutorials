@@ -23,10 +23,6 @@ title: บันทึกตารางเป็น CSV ใน C# – คู่
 url: /th/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกตารางเป็น CSV ใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า จะ **บันทึกตารางเป็น CSV** อย่างไรเมื่อคุณมีเพียงใบแจ้งหนี้ที่สแกนหรือภาพหน้าจอของสเปรดชีต? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ข้อมูลต้นทางอยู่ในรูปภาพ และการดึงข้อมูลนั้นเข้าสู่รูปแบบที่เครื่องอ่านได้รู้สึกเหมือนดึงฟัน
@@ -260,8 +256,3 @@ class Program
 ลองทดลองปรับเปลี่ยน delimiter, เพิ่ม logging, หรือรวมกับเว็บ API ที่รับภาพแบบเรียลไทม์ได้เลย ท้องฟ้าเป็นขอบเขตของคุณ และตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับเวิร์กโฟลว์ **บันทึกตารางเป็น CSV** ใด ๆ
 
 Happy coding, and may your CSVs always be perfectly aligned!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

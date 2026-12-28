@@ -40,10 +40,6 @@ title: 如何在 C# 中纠正图像倾斜 – 完整的 OCR 预处理指南
 url: /zh/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正图像倾斜 – 完整的 OCR 预处理指南
 
 有没有想过在将图像文件送入 OCR 引擎之前 **how to deskew image**？也许你已经尝试过从图像中识别文字，却因为照片是斜拍的而得到乱码输出。这是一个常见的痛点，尤其是当你处理扫描的收据、表单或任何不够平整的文档时。
@@ -227,8 +223,3 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 - [使用 Aspose.OCR 过滤器进行 .NET 图像 OCR 预处理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [通过在 OCR 中准备矩形来提取图像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

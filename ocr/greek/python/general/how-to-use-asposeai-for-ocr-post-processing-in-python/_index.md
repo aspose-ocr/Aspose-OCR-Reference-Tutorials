@@ -38,10 +38,6 @@ title: Πώς να χρησιμοποιήσετε το AsposeAI για μετα�
 url: /el/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το AsposeAI για μεταεπεξεργασία OCR σε Python
 
 Αν χρειάζεστε **πώς να χρησιμοποιήσετε το AsposeAI** για καθαρισμό των αποτελεσμάτων OCR, αυτός ο οδηγός παρουσιάζει τη πλήρη ροή εργασίας. Θα δείτε πώς να ενεργοποιήσετε την αυτόματη λήψη μοντέλου, να καταχωρίσετε έναν προσαρμοσμένο μεταεπεξεργαστή, να τον εκτελέσετε σε ένα αποτέλεσμα OCR και να απελευθερώσετε τους πόρους με ασφάλεια.
@@ -213,8 +209,3 @@ if __name__ == "__main__":
 - [πώς να τρέξετε OCR με Aspose AI – Οδηγός βήμα‑βήμα](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [Πώς να διορθώσετε αποτελέσματα OCR με Aspose OCR και Hugging Face – Βήμα‑βήμα](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Πώς να ελευθερώσετε πόρους OCR σε Python – Οδηγός βήμα‑βήμα](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 在 Java 中识别文本图像 – 完整的 Aspose OCR 指南
 url: /zh/java/ocr-basics/recognize-text-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中识别文本图像 – 完整的 Aspose OCR 指南
 
 是否曾经想过如何直接在 Java 应用程序中 **识别文本图像** 文件？也许你手头有一批扫描的收据、一堆 PNG 截图，或是已经转换为图像的 PDF，并且需要获取原始字符而不必手动复制粘贴。这是一个常见的痛点，尤其是在你尝试自动化数据录入或构建可搜索档案时。
@@ -285,8 +281,3 @@ public class SimpleOcr {
 - [使用 Aspose.OCR 检测区域模式的 Java 图像文字提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR 按语言进行图像文字 OCR 的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [image to text java：使用 Aspose.OCR 将图像转换为文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

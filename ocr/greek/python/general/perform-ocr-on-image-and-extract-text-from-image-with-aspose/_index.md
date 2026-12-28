@@ -35,10 +35,6 @@ title: Διενεργήστε OCR σε εικόνα και εξάγετε κεί
 url: /el/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα και εξαγωγή κειμένου από εικόνα με το Aspose
 
 Αν χρειάζεστε να **εκτελέσετε OCR σε εικόνα** αρχεία σε Python, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση από άκρη σε άκρη. Χρησιμοποιώντας το Aspose OCR μαζί με τον επεξεργαστή μετά‑επεξεργασίας Aspose AI, μπορείτε αξιόπιστα **να εξάγετε κείμενο από εικόνα** αρχεία και να βελτιώσετε την ακατέργαστη έξοδο OCR με ένα ελαφρύ μοντέλο γλώσσας.
@@ -251,8 +247,3 @@ ai_processor.free_resources()
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR & AI – Πλήρης Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
 - [Πώς να Διορθώσετε Σφάλματα OCR – Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνα Python – Πλήρης Οδηγός Aspose OCR](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

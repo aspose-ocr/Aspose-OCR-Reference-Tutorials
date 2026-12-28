@@ -23,10 +23,6 @@ title: OCR을 위해 이미지를 로드할 때 스레딩을 사용하는 방법
 url: /ko/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스레딩을 사용하여 OCR용 이미지 로드하는 방법
 
 앱이 멈추지 않게 **스레딩을 사용하여** OCR용 이미지를 로드하는 방법이 궁금하셨나요? 데스크톱 스캐너를 만들든, 웹 서비스를 구축하든, 대용량 사진을 처리하는 간단한 스크립트를 작성하든 언제든 나타나는 상황입니다. 좋은 소식은? 몇 줄의 Python 코드와 올바른 스레딩 패턴만 있으면 OCR 엔진이 작업을 수행하는 동안 UI를 부드럽게 유지할 수 있다는 것입니다.
@@ -204,8 +200,3 @@ def load_image(path: str) -> Image.Image:
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

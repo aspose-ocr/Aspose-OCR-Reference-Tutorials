@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรับรู้ข้อความ
 
 ## การแนะนำ
@@ -30,7 +26,6 @@ url: /th/net/text-recognition/
 ปลดปล่อยศักยภาพสูงสุดของ Aspose.OCR สำหรับ .NET โดยการเรียนรู้วิธีรับผลลัพธ์ OCR ในรูปแบบ JSON ได้อย่างง่ายดาย คำแนะนำทีละขั้นตอนนี้ช่วยให้มั่นใจได้ถึงการเดินทางที่ราบรื่นไปสู่การปรับปรุงความสามารถในการจดจำภาพของคุณ ยกระดับประสิทธิภาพของแอปพลิเคชันของคุณด้วยฟีเจอร์ที่แข็งแกร่งและเทคโนโลยีชั้นนำของอุตสาหกรรมของ Aspose.OCR
 
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [c# OCR tutorial – ดึงข้อความจากรูปภาพและส่งออกเป็น JSON ที่มีการเยื้อง](./c-ocr-tutorial-extract-text-from-images-and-export-as-indent/)
 เรียนรู้วิธีใช้ Aspose.OCR กับ C# เพื่อดึงข้อความจากรูปภาพและแปลงเป็น JSON ที่จัดรูปแบบอย่างเป็นระเบียบ
@@ -121,8 +116,6 @@ url: /th/net/text-recognition/
 เรียนรู้วิธีใช้ Aspose.OCR กับ C# เพื่อจดจำข้อความภาษาฮินดีจากรูปภาพอย่างแม่นยำตามขั้นตอน
 
 ### [วิธีสกัดข้อความจากรูปภาพโดยใช้ Aspose.OCR ใน C#](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
-
-
 
 ### [วิธีใช้ OCR ใน C# เพื่อสกัดข้อความ Cyrillic](./how-to-use-ocr-in-c-to-extract-cyrillic-text/)
 เรียนรู้วิธีใช้ Aspose.OCR ใน C# เพื่อสกัดข้อความ Cyrillic จากภาพอย่างแม่นยำและง่ายดาย
@@ -311,12 +304,6 @@ url: /th/net/text-recognition/
 ### [รับรู้ข้อความจากรูปภาพใน C# ด้วย Aspose OCR](./recognize-text-from-image-in-c-with-aspose-ocr/)
 เรียนรู้วิธีใช้ Aspose OCR กับ C# เพื่อรับรู้ข้อความจากรูปภาพอย่างละเอียดและครบถ้วนในขั้นตอนง่ายๆ
 
-
-
-
-
-
-
 ### [แปลงภาพเป็นข้อความใน C# – คู่มือ OCR ฉบับสมบูรณ์](./convert-image-to-text-in-c-complete-ocr-guide/)
 เรียนรู้วิธีแปลงภาพเป็นข้อความด้วย C# อย่างละเอียด ด้วย Aspose.OCR พร้อมขั้นตอนครบถ้วนเพื่อการจดจำที่แม่นยำ
 ### [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
@@ -385,12 +372,6 @@ url: /th/net/text-recognition/
 ### [วิธีจดจำข้อความใน C# ด้วย Aspose OCR – แสดงจำนวนอักขระและโหลดภาพ](./how-to-recognize-text-in-c-with-aspose-ocr-display-character/)
 เรียนรู้วิธีใช้ Aspose OCR ใน C# เพื่อจดจำข้อความจากภาพ พร้อมแสดงจำนวนอักขระและการโหลดภาพอย่างง่ายดาย
 
-
-
-
-
-
-
 ### [จดจำข้อความ PNG ด้วย Aspose OCR .NET – คู่มือ OCR ภายในเครื่องเต็มรูปแบบ](./recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/)
 เรียนรู้วิธีใช้ Aspose OCR .NET เพื่อจดจำข้อความจากไฟล์ PNG อย่างครบถ้วนในสภาพแวดล้อมแบบออฟไลน์
 ### [วิธีทำ OCR ใน C# – จดจำข้อความ Cyrillic ด้วย Aspose](./how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
@@ -399,12 +380,6 @@ url: /th/net/text-recognition/
 เรียนรู้วิธีแปลงไฟล์ TIFF เป็น PDF ที่สามารถค้นหาได้ด้วย Aspose.OCR ใน C# อย่างละเอียดและครบถ้วน
 ### [วิธีดึงข้อความ OCR ใน C# – คู่มือขั้นตอนเต็ม](./how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 เรียนรู้วิธีดึงข้อความ OCR จากรูปภาพใน C# อย่างละเอียดตามขั้นตอนครบถ้วน
-
-
-
-
-
-
 
 ### [บทแนะนำ c# OCR: ดึงข้อความจากภาพด้วย Aspose OCR](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
 เรียนรู้วิธีใช้ Aspose OCR กับ C# เพื่อดึงข้อความจากภาพอย่างแม่นยำในขั้นตอนง่ายๆ
@@ -682,10 +657,3 @@ url: /th/net/text-recognition/
 เรียนรู้วิธีทำ OCR บนภาพใน C# ด้วย Aspose.OCR อย่างละเอียดและครบถ้วน
 
 ### [วิธีใช้ OCR ใน C# – ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR](./how-to-use-ocr-in-c-with-image-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Αναγνώριση χειρόγραφου κειμένου σε C# χρ
 url: /el/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση χειρόγραφου κειμένου σε C# με χρήση Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε χειρόγραφο κείμενο** από μια φωτογραφία λίστας αγορών, αλλά το αποτέλεσμα φαινόταν ακατανόητο; Δεν είστε μόνοι—τα χειρόγραφα σημειώματα είναι φημισμένα για το ακατάστατό τους, και τα περισσότερα γενικά εργαλεία OCR δυσκολεύονται με τις καμπύλες των γραμμάτων.  
@@ -211,8 +207,3 @@ else
 **Bottom line:** Με λίγες μόνο γραμμές C# μπορείτε αξιόπιστα να **αναγνωρίσετε χειρόγραφο κείμενο** από JPEG ή σκαναρισμένο έγγραφο, μετατρέποντας ακατάστατες σημειώσεις σε καθαρές, αναζητήσιμες συμβολοσειρές. Δοκιμάστε το, προσαρμόστε τις σημαίες προεπεξεργασίας, και δείτε τις σημειώσεις σας να γίνονται αμέσως αναζητήσιμες.  
 
 Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

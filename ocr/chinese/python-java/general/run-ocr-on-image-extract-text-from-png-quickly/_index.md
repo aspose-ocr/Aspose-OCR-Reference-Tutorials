@@ -20,10 +20,6 @@ title: 在图像上运行 OCR – 快速从 PNG 提取文本
 url: /zh/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图像上运行 OCR – 快速从 PNG 提取文本
 
 是否曾需要 **在图像上运行 OCR**，但不知从何入手？也许你手头有一个保存为 `article.png` 的扫描文章，只想得到纯文本，或者需要一个可搜索的 PDF 进行归档。无论哪种情况，你都来对地方了。在本教程中，我们将一步步演示如何从 PNG 提取文本、识别文字图像，甚至将 PNG 转换为可搜索的 PDF——只需几行代码。
@@ -205,8 +201,3 @@ print(f"📄 PNG converted to PDF at {pdf_path}")
 现在你已经掌握了 **如何在图像文件上运行 OCR**、**从 PNG 提取文本**、**识别文字图像** 以供下游任务使用、**生成可搜索 PDF**，以及 **在需要时将 PNG 转为 PDF** 的完整流程。提供的脚本是即插即用的完整解决方案，可根据你的工作流通过可选部分进行灵活定制。
 
 ### 接下来该做什么？
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

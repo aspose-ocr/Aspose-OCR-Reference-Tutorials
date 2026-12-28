@@ -55,10 +55,6 @@ title: Añadir corrector ortográfico a una canalización de IA – guía paso a
 url: /es/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar corrector ortográfico a una canalización de IA – guía paso a paso
 
 Si necesitas **add spell checker** a una canalización de IA, este tutorial te muestra exactamente cómo hacerlo. Verás cómo establecer un post processor, agregar post processing y aplicar spell checking con una cantidad mínima de código.
@@ -210,8 +206,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Mejorar la precisión de OCR con corrección ortográfica en imágenes](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Post procesamiento de OCR – Obtener opciones de caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cómo usar AspOCR: filtros de preprocesamiento de OCR de imágenes para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

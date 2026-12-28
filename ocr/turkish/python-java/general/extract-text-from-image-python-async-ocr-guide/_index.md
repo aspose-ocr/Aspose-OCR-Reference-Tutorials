@@ -20,10 +20,6 @@ title: Python ile Görüntüden Metin Çıkarma – Asenkron OCR Rehberi
 url: /tr/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma Python – Async OCR Rehberi
 
 Hiç **extract text from image Python** betikleriyle çalışırken OCR kısmında takıldıysanız? Tek başınıza değilsiniz. Birçok geliştirici, taranmış bir belgeyi alınca ve bunu saçlarını çekmeden aranabilir metne dönüştürmek istediğinde bir duvara çarpar.
@@ -188,8 +184,3 @@ Kodu kendi veri akışlarınıza uyarlamaktan çekinmeyin— ister bir belge yö
 - FastAPI gibi bir web çerçevesiyle RESTful OCR servisi entegrasyonu.
 
 İyi kodlamalar, taranmış görüntülerinizi aranabilir, düzenlenebilir metne dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

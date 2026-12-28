@@ -23,10 +23,6 @@ title: แปลงภาพใบเสร็จเป็นข้อควา�
 url: /th/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพใบเสร็จเป็นข้อความ – OCR Cyrillic ด้วย Aspose
 
 เคยต้องการแปลง **receipt image to text** แต่ตัวอักษรทั้งหมดเป็น Cyrillic หรือไม่? คุณไม่ได้เป็นคนเดียวที่สับสนกับเรื่องนี้ ในหลายแอปค้าปลีกหรือบัญชี ใบเสร็จมักเป็นสคริปต์รัสเซีย, บัลแกเรีย หรือเซอร์เบีย และคุณยังต้องการสตริงที่สะอาดและสามารถค้นหาได้  
@@ -216,8 +212,3 @@ class CyrillicDemo
 ตอนนี้คุณมีโซลูชันครบวงจรสำหรับการแปลง **receipt image to text**—โดยเฉพาะสคริปต์ Cyrillic—ด้วย Aspose OCR เราได้อธิบายวิธี **create OCR engine**, **load image for OCR**, **extract Cyrillic text**, และ **recognize Cyrillic characters** เพียงไม่กี่บรรทัดของ C#.  
 
 ขั้นตอนต่อไป? ลองประมวลผลโฟลเดอร์ของใบเสร็จ, ทดลองใช้ `ImagePreprocessor` เพื่อเพิ่มความแม่นยำ, หรือรวมผลลัพธ์ OCR กับฐานข้อมูลเพื่อการบันทึกบัญชีอัตโนมัติ. หากคุณต้องการจัดการอักษรอื่น ๆ ให้สลับ `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

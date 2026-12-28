@@ -22,10 +22,6 @@ title: Trích xuất văn bản từ hình ảnh Java – Tải hình ảnh cho 
 url: /vi/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **extract text from image java** nhưng không chắc nên chọn thư viện nào? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi tải ảnh để OCR và nhận được văn bản thô ở định dạng khó sử dụng.  
@@ -222,8 +218,3 @@ Hãy thử, tinh chỉnh các cài đặt cho tài liệu của bạn, và để
 ![extract text from image java](placeholder-image.png "extract text from image java")
 
 *Hình: Minh hoạ quy trình OCR – từ tệp ảnh đến đầu ra JSON.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

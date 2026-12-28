@@ -45,10 +45,6 @@ title: Mengenali teks dari gambar dengan Python – Panduan Lengkap Langkah demi
 url: /id/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar – Tutorial Python OCR Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengenali teks dari gambar** tanpa harus membayar layanan cloud? Anda tidak sendirian. Baik Anda sedang mendigitalkan kwitansi lama atau mengekstrak keterangan dari tangkapan layar, mengubah gambar menjadi teks yang dapat diedit adalah keterampilan yang sangat berguna.
@@ -260,8 +256,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

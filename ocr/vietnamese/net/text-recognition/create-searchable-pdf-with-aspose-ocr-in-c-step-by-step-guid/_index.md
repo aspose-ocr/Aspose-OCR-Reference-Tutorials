@@ -54,10 +54,6 @@ title: Tạo PDF có thể tìm kiếm bằng Aspose OCR trong C# – Hướng d
 url: /vi/net/text-recognition/create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm với Aspose OCR trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo PDF có thể tìm kiếm** từ các hình ảnh đã quét mà không cần mua phần mềm đắt tiền? Bạn không phải là người duy nhất. Trong nhiều quy trình văn phòng, một PDF có thể tìm kiếm là sự khác biệt giữa một bản quét vô dụng và một tài liệu mà bạn thực sự có thể đọc, sao chép hoặc lập chỉ mục.
@@ -256,8 +252,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

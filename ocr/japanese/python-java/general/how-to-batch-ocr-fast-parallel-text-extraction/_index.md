@@ -20,10 +20,6 @@ title: バッチOCRの方法：高速並列テキスト抽出
 url: /ja/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # バッチ OCR の方法：高速並列テキスト抽出
 
 スキャンしたページやスクリーンショット、PDF が何十枚もあるときに、**バッチ OCR のやり方**を考えたことはありませんか？ あなただけではありません—多くの開発者が同じ壁にぶつかります。ファイルを1つずつ処理するのは痛いほどのボトルネックになります。
@@ -239,8 +235,3 @@ if __name__ == "__main__":
 * OCR ライブラリが非同期 API を提供している場合、組み込みのスレッドプールを `asyncio` に置き換える。  
 
 実験を続けてください—Tesseract、Azure Cognitive Services、Google Vision などに入れ替えても同じパターンが適用できるはずです。OCR を楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

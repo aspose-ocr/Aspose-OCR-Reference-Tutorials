@@ -23,10 +23,6 @@ title: Jak použít Aspose pro OCR arabského textu – příklad OCR v C#
 url: /cs/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose pro OCR arabského textu – C# OCR příklad
 
 Jak používat Aspose pro OCR arabského textu je častá otázka, když potřebujete získat čitelné znaky ze značky, účtenky nebo jakékoli grafiky psané zprava doleva. Pokud jste někdy zírali na rozmazanou fotografii obchodu a přemýšleli, proč písmena vypadají jako nesmysl, nejste sami. V tomto tutoriálu projdeme **c# ocr example**, který extrahuje text ze souborů obrázků a spolehlivě rozpozná arabský text pomocí knihovny Aspose OCR.
@@ -219,8 +215,3 @@ Snímek obrazovky výše ukazuje výstup v konzoli po spuštění kompletního p
 A: Ano, Aspose.OCR podporuje .NET Framework 4.5+; stačí odkazovat na příslušné DLL soubory.
 
 **Q: Co když je můj obrázek ve stupních šedi**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

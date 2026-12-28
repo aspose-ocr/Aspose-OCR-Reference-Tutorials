@@ -24,10 +24,6 @@ title: Extraire des tableaux d’une image – Guide complet Aspose OCR Java
 url: /fr/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire des tableaux à partir d’une image – Guide complet Aspose OCR Java
 
 Vous avez déjà eu besoin d’**extraire des tableaux à partir d’une image** mais vous êtes resté bloqué ? Peut‑être avez‑vous un reçu numérisé ou une facture photographiée et les données tabulaires sont enfouies dans un PNG. Dans ce tutoriel, vous verrez exactement comment *charger une image pour l’OCR*, transformer cette photo en lignes structurées, et **convertir le texte du tableau d’image** en quelque chose que vous pouvez exploiter en Java.  
@@ -245,8 +241,3 @@ Des questions sur la gestion de reçus basse résolution ou sur la mise à l’�
 ![Exemple d’extraction de tableaux à partir d’une image](https://example.com/assets/extract-tables-from-image.png "Extraction de tableaux à partir d’une image – sortie d’exemple")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

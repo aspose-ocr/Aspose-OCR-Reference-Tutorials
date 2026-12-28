@@ -55,10 +55,6 @@ title: 如何在 Java 中使用 Aspose OCR 進行圖像文字辨識
 url: /zh-hant/java/ocr-operations/how-to-perform-ocr-on-image-with-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose OCR 執行影像 OCR
 
 如果您需要在 Java 應用程式中 **執行影像 OCR**，本指南提供完整、可直接執行的解決方案。您將會看到如何 **從 JPEG 檔案辨識文字**、**從影像資料擷取文字**，以及使用 Aspose OCR 的現代 API **將影像轉換為文字**。
@@ -229,8 +225,3 @@ Hello World
 - [使用 Aspose OCR 辨識影像文字 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [在 Java 中使用 Aspose OCR 前處理影像 OCR – 提升準確度與擷取文字](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

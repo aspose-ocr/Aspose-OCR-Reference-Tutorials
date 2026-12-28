@@ -37,10 +37,6 @@ title: Seznam lokálních AI modelů v Pythonu – krok za krokem průvodce
 url: /cs/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seznam lokálních AI modelů v Pythonu – krok za krokem
 
 Pokud potřebujete **vypsat lokální AI modely** na vývojovém počítači, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak ověřit, že byl AI model inicializován, spustit automatické stažení, pokud model chybí, a nakonec zobrazit adresář, ve kterém jsou modely uloženy.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [seznam modelů strojového učení v Pythonu – rychlý průvodce](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Seznamování modelů strojového učení v Pythonu – rychlý návod](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Seznam modelů strojového učení v Pythonu – rychlý průvodce](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

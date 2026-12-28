@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 OCR – 從圖像提取純文字
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 從圖像提取純文字
 
 有沒有想過在 .NET 專案中 **如何使用 OCR**，卻不必與原生函式庫糾纏？也許你有一個掃描收據的資料夾、幾張帶有西里爾文字說明的螢幕截圖，或只是想快速從 JPEG 中提取文字進行分析。好消息是 Aspose OCR 讓整個流程變得輕而易舉。
@@ -220,8 +216,3 @@ foreach (var line in ocrResult.Lines)
 我們剛剛示範了 **如何在 C# 中使用 OCR** 來 **從 JPEG 提取純文字**，說明了 **載入圖像以供 OCR** 的步驟，展示了 **辨識 JPEG 文字** 的流程，甚至成功 **提取西里爾文字**。此範例功能完整、僅需一個 NuGet 套件，且可擴充至多語言文件、批次作業或即時掃描情境。
 
 準備好接受下一個挑戰了嗎？試著將語言換成阿拉伯文、實驗 `AutoRotate` 旗標，或把輸出整合至搜尋索引。可能性無限。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

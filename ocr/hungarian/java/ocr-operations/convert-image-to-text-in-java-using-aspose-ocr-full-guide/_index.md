@@ -31,10 +31,6 @@ title: Kép szöveggé konvertálása Java-ban az Aspose OCR használatával –
 url: /hu/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szöveggé konvertálása Java-ban az Aspose OCR használatával – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **convert image to text** anélkül, hogy alacsony szintű képfeldolgozási trükkökkel küzdenél? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor beolvasott fájlokból vagy nagy TIFF dokumentumokból kell szöveget kinyerni, különösen ha a forrás egy stream, nem egyszerű fájlútvonal.  
@@ -223,17 +219,10 @@ Van kérdésed vagy egy nehéz kép, ami nem működik? Hagyj megjegyzést aláb
 
 ![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan nyerjünk ki szöveget TIFF-ből az Aspose.OCR Java-hoz](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Kép szöveggé konvertálása Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

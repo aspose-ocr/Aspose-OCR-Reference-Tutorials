@@ -25,10 +25,6 @@ title: c# OCR-handledning – Extrahera text från bilder med Aspose OCR
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extract Text from Images with Aspose OCR
 
 Har du någonsin behövt en **c# ocr tutorial** som faktiskt fungerar på en riktig PNG‑fil? Kanske bygger du en kvittoscanner, en flerspråkig formulärprocessor, eller är bara nyfiken på hur man omvandlar en bild av text till en sökbar sträng. Oavsett vad, så är du på rätt plats.
@@ -222,8 +218,3 @@ Next steps? Try feeding the OCR output into a search index, feed it to a transla
 Happy coding, and don’t forget to experiment with different image qualities—your OCR engine will thank you! 
 
 ![c# ocr tutorial – exempel på OCR‑utdata på en blandad‑script PNG](placeholder-image.png "c# ocr tutorial – OCR‑resultat‑skärmbild")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

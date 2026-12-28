@@ -24,10 +24,6 @@ title: bonafbeelding naar tekst – Cyrillische OCR met Aspose
 url: /nl/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # receipt image to text – Cyrillische OCR met Aspose
 
 Heb je ooit een **receipt image to text** moeten omzetten, maar zijn de tekens allemaal Cyrillisch? Je bent niet de enige die zich hier zorgen over maakt. In veel detailhandels‑ of boekhoudapps komen bonnen in het Russisch, Bulgaars of Servisch schrift, en wil je toch een schone, doorzoekbare string.  
@@ -217,8 +213,3 @@ Voer het programma uit (`dotnet run` vanuit de projectmap) en je krijgt een `.tx
 Je hebt nu een solide, end‑to‑end‑oplossing voor het omzetten van een **receipt image to text**—specifiek voor Cyrillische scripts—met Aspose OCR. We hebben behandeld hoe je **OCR‑engine maakt**, **afbeelding laadt voor OCR**, **Cyrillische tekst extraheert**, en **Cyrillische tekens herkent** in slechts een paar regels C#.  
 
 Volgende stappen? Probeer een map met bonnen te verwerken, experimenteer met de `ImagePreprocessor` om de nauwkeurigheid te verhogen, of combineer de OCR‑output met een database voor geautomatiseerde boekhouding. Als je andere alfabetten moet verwerken, verwissel dan `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

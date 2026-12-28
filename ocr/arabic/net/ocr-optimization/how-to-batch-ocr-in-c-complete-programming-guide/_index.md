@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR على دفعات في C# – دليل برمج
 url: /ar/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في C# – دليل برمجة كامل
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعي** لجبال من الفواتير الممسوحة ضوئيًا دون كتابة سكريبت منفصل لكل ملف؟ لست وحدك. في العديد من المشاريع الواقعية، ليست مشكلة دقة OCR هي النقطة المؤلمة بل حجم الصور الهائل—غالبًا ما تكون ملفات TIFF—التي تحتاج إلى تحويلها إلى نص قابل للبحث.  
@@ -293,8 +289,3 @@ dotnet run
 - إضافة **معالجة أخطاء** للملفات TIFF التالفة أو مشاكل الأذونات.
 
 جرّبه،
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

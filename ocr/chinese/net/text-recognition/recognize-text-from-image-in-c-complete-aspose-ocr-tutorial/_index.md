@@ -19,10 +19,6 @@ title: 在 C# 中从图像识别文本 – 完整的 Aspose OCR 教程
 url: /zh/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别图像文字 – 完整 Aspose OCR 教程
 
 是否曾需要 **从图像中识别文字**，却不确定哪个库既快又准？你并不孤单——开发者经常问：“如何在不编写自定义神经网络的情况下，从扫描件中提取文字？”好消息是 Aspose OCR 已经帮你完成了繁重的工作，并且通过其 GPU 扩展，你可以让过程加速。
@@ -222,8 +218,3 @@ A: 在大多数基准测试中，Aspose OCR 的准确率与或超过 Tesseract�
 ![recognize text from image](/images/ocr-sample.png "recognize text from image example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

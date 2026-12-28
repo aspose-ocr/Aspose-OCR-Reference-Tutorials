@@ -24,10 +24,6 @@ title: Mengenali teks dari gambar menggunakan OCR berbasis GPU di C#
 url: /id/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar menggunakan OCR yang dipercepat GPU dalam C#
 
 Pernah perlu **mengenali teks dari gambar** tetapi CPU Anda kehabisan tenaga pada pemindaian beresolusi tinggi? Anda tidak sendirian. Dalam banyak proyek dunia nyata—misalnya digitalisasi faktur atau pengarsipan surat kabar lama—sebuah file TIFF tunggal dapat memperlambat alur kerja Anda selama menit. Kabar baiknya? Aspose.OCR memungkinkan Anda mengaktifkan sebuah saklar dan menyerahkan pekerjaan berat ke GPU Anda, mengubah operasi yang lambat menjadi hampir seketika.
@@ -224,8 +220,3 @@ Langkah selanjutnya? Coba rangkaikan kode ini dengan generator PDF untuk membuat
 Selamat coding, semoga proses OCR Anda secepat kilat! 
 
 ![contoh mengenali teks dari gambar](https://example.com/ocr-demo.png "mengenali teks dari gambar menggunakan OCR yang dipercepat GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

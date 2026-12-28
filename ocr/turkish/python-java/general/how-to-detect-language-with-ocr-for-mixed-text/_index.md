@@ -22,10 +22,6 @@ title: Karışık Metinlerde OCR ile Dil Nasıl Tespit Edilir
 url: /tr/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Karışık Metinlerde OCR ile Dili Nasıl Algılayabilirsiniz
 
 Görsellerde Aspose OCR kullanarak dili algılamak, çok dilli belgelerle çalışırken yaygın bir zorluktur. Aynı sayfada hem İngilizce hem de Fransızca içeren bir **görüntüden metin nasıl çıkarılır** diye hiç merak ettiniz mi? Bu öğreticide, OCR'ı dili tanımlamak, metni çekmek ve karışık‑dil senaryolarını sorunsuz bir şekilde ele almak için nasıl kullanacağınızı tam olarak gösteren çalıştırılabilir bir örnek üzerinden adım adım ilerleyeceğiz.
@@ -138,8 +134,3 @@ Artık Aspose OCR kullanarak karışık‑dil bir görüntüde **dili nasıl alg
 - Üç veya daha fazla dil arasında geçiş yapan **karışık dil OCR** gibi daha karmaşık senaryolara dalın.
 
 Kodu istediğiniz gibi değiştirin, kendi görüntülerinizde test edin ve motorun ağır işi yapmasına izin verin. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

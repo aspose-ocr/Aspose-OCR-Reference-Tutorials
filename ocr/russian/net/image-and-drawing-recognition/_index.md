@@ -9,10 +9,6 @@ url: /ru/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose.OCR .NET
 
 ## Введение
@@ -103,10 +99,3 @@ Aspose.OCR предоставляет гибкий API, позволяющий �
 **Последнее обновление:** 2025-12-17  
 **Тестировано с:** Aspose.OCR 24.11 for .NET  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

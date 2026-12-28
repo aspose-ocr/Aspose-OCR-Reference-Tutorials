@@ -68,10 +68,6 @@ title: Εξαγωγή πινάκων από εικόνα με Aspose OCR – Π�
 url: /el/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πινάκων από Εικόνα – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **εξάγετε πίνακες από εικόνα** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν να μετατρέψουν σαρωμένα τιμολόγια ή αποδείξεις σε χρησιμοποιήσιμα δεδομένα. Τα καλά νέα; Με το Aspose OCR μπορείτε να **μετατρέψετε εικόνα σε πίνακα** με λίγες μόνο γραμμές κώδικα C#.
@@ -338,8 +334,3 @@ class Program
 - [Πώς να εξάγετε πίνακα από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

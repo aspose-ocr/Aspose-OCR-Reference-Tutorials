@@ -22,10 +22,6 @@ title: บทเรียน OCR ด้วย C# – แปลงภาพเป
 url: /th/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – แปลงภาพเป็น PDF ที่ค้นหาได้
 
 เคยสงสัยไหมว่า จะ **recognize text image** ไฟล์ในโปรเจค C# อย่างไรโดยไม่ต้องหาเซอร์วิสของบุคคลที่สาม? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลาย ๆ ตัว—เช่น เครื่องสแกนใบแจ้งหนี้, ตัวติดตามใบเสร็จ, หรือคลังเอกสารหลายภาษา—นักพัฒนาต้องการ OCR engine ที่เชื่อถือได้, ทำงานบนเครื่องของตนเองและยังให้คะแนนความมั่นใจด้วย  
@@ -222,8 +218,3 @@ dotnet run
 ทั้งหมดนี้ทำได้ด้วยเพียงไม่กี่บรรทัด, การทดลองใช้ Aspose.OCR ฟรี, และโค้ดข้างต้น. ลองใช้, ปรับรายการภาษา, แล้วคุณจะมี pipeline OCR ที่พร้อมใช้งานในไม่กี่นาที.
 
 ![ตัวอย่างภาพ c# ocr tutorial](https://example.com/placeholder-image.jpg "ตัวอย่างภาพ c# ocr tutorial")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

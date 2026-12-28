@@ -37,10 +37,6 @@ title: Elenca i modelli AI locali in Python – guida passo‑a‑passo
 url: /it/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenca i modelli AI locali in Python – guida passo‑passo
 
 Se hai bisogno di **elencare i modelli AI locali** su una macchina di sviluppo, questo tutorial ti mostra esattamente come farlo. Vedrai come verificare che il modello AI sia stato inizializzato, attivare un download automatico quando il modello è assente e, infine, visualizzare la directory che contiene i modelli.
@@ -251,8 +247,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [elenca i modelli di machine learning con Python – Guida rapida](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Modelli di apprendimento automatico elencati in Python – Guida rapida](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Elenco di modelli di apprendimento automatico con Python – Guida rapida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

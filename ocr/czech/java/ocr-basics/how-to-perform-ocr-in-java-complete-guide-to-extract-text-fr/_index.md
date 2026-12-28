@@ -45,10 +45,6 @@ title: Jak provést OCR v Javě – Kompletní průvodce extrakcí textu z obrá
 url: /cs/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR v Javě – Kompletní průvodce extrahováním textu z obrázků
 
 Už jste se někdy zamysleli nad tím, **jak provádět OCR** na obrázku, který jste pořízili telefonem? Nejste v tom sami. Ať už vytváříte aplikaci pro skenování účtenek, nebo jen potřebujete získat text ze skenovaného PDF, **jak provádět OCR** v Javě je dovednost, která se rychle vyplatí. V tomto tutoriálu projdeme praktickým příkladem, který **extrahuje text z obrázku** souborů, **převádí obrázek na text**, a dokonce vám ukáže, jak **číst text z jpg** pomocí několika řádků kódu.
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Jak provádět OCR textu obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

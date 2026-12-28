@@ -28,10 +28,6 @@ title: Python OCR로 손글씨 이미지에서 텍스트 추출 – 단계별 �
 url: /ko/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손글씨 이미지에서 텍스트 추출하기 (Python OCR) – 단계별 가이드
 
 휴대폰으로 찍은 사진에서 **손글씨 텍스트를 인식하는 방법**이 궁금했나요? 당신만 그런 것이 아닙니다. 강의 노트를 디지털화하거나 서명된 양식에서 데이터를 추출하는 등 많은 프로젝트에서 **손글씨 이미지에서 텍스트를 추출**해야 할 때가 있습니다.  
@@ -207,8 +203,3 @@ if __name__ == "__main__":
 - [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR에서 OCR 텍스트 인식을 위한 페이지 사각형 준비](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [OCR 사용 방법 - 텍스트 영역 감지 없이 이미지 인식](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

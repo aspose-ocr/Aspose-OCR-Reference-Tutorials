@@ -28,10 +28,6 @@ title: Python में बैच OCR कैसे करें – छविय
 url: /hi/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बैच OCR कैसे करें – छवियों से टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 यदि आप सोच रहे हैं **how to batch OCR in Python**, तो आप सही जगह पर हैं। यह ट्यूटोरियल आपको **extract text from images** और **convert scanned pages to text** करने का एक तेज़ तरीका दिखाता है, एक ही OCR इंजन इंस्टेंस का उपयोग करके। अब एक‑एक फ़ाइल को कॉपी‑पेस्ट करने की ज़रूरत नहीं—कोड को ही भारी काम करने दें।
@@ -198,8 +194,3 @@ A: बिल्कुल। प्रत्येक PDF पेज को पह
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

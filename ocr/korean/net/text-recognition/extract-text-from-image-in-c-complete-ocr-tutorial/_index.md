@@ -22,10 +22,6 @@ title: C#로 이미지에서 텍스트 추출 – 완전한 OCR 튜토리얼
 url: /ko/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 (C#) – 완전한 OCR 튜토리얼
 
 이미지에서 **텍스트를 추출**해야 하는데 속도와 정확성을 동시에 제공하는 라이브러리를 찾지 못하셨나요? 혼자가 아닙니다—많은 개발자들이 문서 디지털화 파이프라인을 구축할 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 사실상 모든 비트맵에서 텍스트를 추출할 수 있으며, 몇 줄의 코드만으로 GPU 가속을 백그라운드에서 구동할 수 있습니다.
@@ -203,8 +199,3 @@ A: `ocrEngine.Language = OcrLanguage.Spanish`(또는 지원되는 다른 언어)
 다음 도전 과제는? GPU 플래그를 끄고 성능 차이를 확인하거나 PNG, JPEG 등 다양한 이미지 포맷을 실험해 보세요. 가능성은 무한합니다—코딩을 즐기세요!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

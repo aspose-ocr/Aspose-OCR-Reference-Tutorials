@@ -43,10 +43,6 @@ title: Hogyan engedélyezzük a GPU-t a Java Inference Engine-ben – Teljes út
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t a Java Inference Engine-ben – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan engedélyezzük a GPU-t** a Java inference engine-hez, de elakadtál a konfigurációs lépéseknél? Nem vagy egyedül. Sok gépi tanulási projektben a szűk keresztmetszet a CPU, és a GPU-ra váltás másodperceket – vagy akár perceket – spórolhat meg minden egyes előrejelzésnél.  
@@ -211,8 +207,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

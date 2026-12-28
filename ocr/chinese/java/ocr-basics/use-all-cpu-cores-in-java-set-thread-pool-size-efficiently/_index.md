@@ -55,10 +55,6 @@ title: 在 Java 中利用全部 CPU 核心 – 高效设置线程池大小
 url: /zh/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用所有 CPU 核心 – 线程池配置完整指南
 
 是否曾想过如何在 Java 应用程序中 **使用所有 CPU 核心** 而不进行过度设计？你并非唯一有此疑问的人。当你启动后台工作线程或数据处理管道时，默认的线程数往往会让大量计算能力闲置。
@@ -256,8 +252,3 @@ Fork/Join 池同样默认使用 `availableProcessors()`。如果已经使用自�
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

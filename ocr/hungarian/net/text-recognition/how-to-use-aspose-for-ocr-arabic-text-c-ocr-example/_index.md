@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose-t az arab szöveg OCR-hez – C# OCR példa
 url: /hu/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t OCR arab szöveghez – C# OCR példa
 
 Az Aspose használata arab szöveg OCR-hez gyakori kérdés, amikor olvasható karaktereket kell kinyerni egy jelzésből, egy nyugta, vagy bármely jobbról balra író grafikából. Ha valaha is egy homályos üzletkép előtt állt, és azon tűnődött, miért néznek ki a betűk értelmetlenül, nem egyedül van. Ebben az útmutatóban egy **c# ocr példa**-t mutatunk be, amely képfájlokból nyer ki szöveget, és megbízhatóan felismeri az arab szöveget az Aspose OCR könyvtár segítségével.
@@ -221,8 +217,3 @@ A fenti képernyőkép a teljes példa futtatása után a konzol kimenetét muta
 A: Igen, az Aspose.OCR támogatja a .NET Framework 4.5+ verziókat; csak hivatkozzon a megfelelő DLL-ekre.
 
 **Q: Mi van, ha a képem szürkeárnyalatos**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

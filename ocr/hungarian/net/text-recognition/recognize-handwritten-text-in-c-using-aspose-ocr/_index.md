@@ -24,10 +24,6 @@ title: Kézírásos szöveg felismerése C#-ban az Aspose OCR használatával
 url: /hu/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kézírásos szöveg felismerése C#-ban az Aspose OCR használatával
 
 Valaha szükséged volt **kézírásos szöveg felismerésére** egy bevásárlólista fényképéről, de az eredmény értelmetlennek tűnt? Nem vagy egyedül – a kézírásos jegyzetek híresen rendezetlenek, és a legtöbb általános OCR eszköz elakad a dőlt hurkoknál.  
@@ -211,8 +207,3 @@ Ha kíváncsi vagy más képfájlformátumok kezelésére, nézd meg az Aspose d
 **Összegzés:** Csak néhány C# sorral megbízhatóan **kézírásos szöveget tudsz felismerni** egy JPEG vagy beolvasott dokumentumból, a rendezetlen firkálásokat tiszta, kereshető karakterláncokká alakítva. Próbáld ki, finomítsd az előfeldolgozási beállításokat, és figyeld, ahogy a jegyzeteid azonnal kereshetővé válnak.  
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

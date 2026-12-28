@@ -60,10 +60,6 @@ title: Python을 사용하여 aocr OCR 배치로 이미지에서 텍스트 추�
 url: /ko/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 aocr OCR 배치를 사용해 이미지에서 텍스트 추출하기
 
 이미지에서 **텍스트를 추출**해야 하는데 수십 개의 작은 단계에 압도된 적이 있나요? 당신만 그런 것이 아닙니다. 스캔한 양식을 디지털화하거나 영수증에서 데이터를 추출하거나 검색 가능한 아카이브를 구축할 때, 대규모로 신뢰할 수 있는 OCR 결과를 얻는 일은 가파른 언덕을 오르는 느낌일 수 있습니다.
@@ -320,17 +316,10 @@ A: 라이브러리는 언어 팩을 제공합니다. 원하는 언어 모듈을 
 
 이제 탄탄한 OCR 배치 스크립트를 갖추었습니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 주제로, 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 다양한 구현 방식을 직접 프로젝트에 적용하는 데 도움이 됩니다.
 
 - [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [폴더에 대한 OCR 작업으로 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET에서 리스트를 이용해 이미지 배치 OCR 수행](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

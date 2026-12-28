@@ -26,10 +26,6 @@ title: Effectuer la reconnaissance optique de caractères sur une image – Conv
 url: /fr/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer une OCR sur une image – Extraction de texte manuscrit Full‑Stack
 
 Vous avez déjà eu besoin d'**effectuer une OCR sur une image** mais vous n'étiez pas sûr que le moteur puisse lire une écriture manuscrite désordonnée ? Vous n'êtes pas seul. Dans de nombreuses applications réelles — pensez aux scanners de reçus de dépenses ou aux utilitaires de prise de notes — vous rencontrerez des photos de gribouillis qui doivent être transformées en texte brut.  
@@ -225,8 +221,3 @@ Nous venons de parcourir un exemple concret de comment **effectuer une OCR sur u
 À partir d'ici, vous pourriez **extraire du texte de fichiers jpg** en masse, alimenter la sortie dans une application de prise de notes, ou la combiner avec la synthèse vocale pour l'accessibilité. Le ciel est la limite, et le code ci‑dessus vous fournit une base solide pour expérimenter.
 
 Vous avez une variante à partager — peut‑être un format de fichier différent ou une astuce de prétraitement originale ? Laissez un commentaire, et continuons la discussion. Bon codage, et profitez de transformer ces griffonnages en or numérique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

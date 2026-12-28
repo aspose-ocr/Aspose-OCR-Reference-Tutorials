@@ -48,10 +48,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar – Panduan Langkah demi Langkah L
 url: /id/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Tutorial Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **membuat PDF yang dapat dicari** dari faktur yang dipindai tanpa menghabiskan berjam‑jam dengan alat GUI? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka harus mengubah gambar menjadi PDF yang tampak seperti aslinya dan memungkinkan pengguna menyalin atau mencari teks.  
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

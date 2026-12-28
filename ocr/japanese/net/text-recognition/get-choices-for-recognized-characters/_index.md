@@ -47,10 +47,6 @@ url: /ja/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 後処理 – 文字選択を取得
 
 ## はじめに
@@ -212,15 +208,8 @@ A: 公式の Aspose ドキュメントと GitHub リポジトリに、追加の�
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.OCR for .NET を使用した画像からのテキスト抽出方法](/ocr/net/text-recognition/get-recognition-result/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/net/ocr-optimization/)
 - [許可文字の指定 OCR – Aspose.OCR for .NET の使用](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

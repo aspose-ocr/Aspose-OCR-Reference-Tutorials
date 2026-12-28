@@ -21,10 +21,6 @@ title: 如何在 C# 中实现异步 OCR – 完整的逐步指南
 url: /zh/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中实现异步 OCR – 完整分步指南
 
 是否曾想过 **如何在 C# 中实现异步 OCR** 而不阻塞 UI 线程？你并不是唯一有此需求的人。当你需要从扫描文档中提取文本并保持应用响应时，异步 OCR 就是关键。在本教程中，我们将逐步演示使用 Aspose OCR 执行异步 OCR 的完整步骤，解释每一步的意义，并提供一个可直接运行的示例，您可以将其放入任何 .NET 项目中。
@@ -180,8 +176,3 @@ Total elapsed time: 842 ms
 对 **Aspose OCR 异步** 有疑问或需要针对特定场景的代码调优？欢迎在下方留言，祝编码愉快！
 
 ![异步 OCR 完成并显示文本长度的控制台输出截图](/images/async-ocr-output.png "异步 OCR 控制台结果")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

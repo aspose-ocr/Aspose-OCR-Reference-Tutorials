@@ -21,10 +21,6 @@ title: 在 OCR 輸出中遮蔽信用卡號碼 – 完整 Python 指南
 url: /zh-hant/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 遮蔽信用卡號碼 – 完整 Python 指南
 
 是否曾需要在直接來自 OCR 引擎的文字中**遮蔽信用卡號碼**？你並非唯一遇到此情況的人。在受規管的行業中，暴露完整的 PAN（Primary Account Number）可能會讓你在 PCI 合規審核員面前陷入麻煩。好消息是？只需幾行 Python 以及 AsposeAI 的後處理掛鉤，即可自動隱藏中間八位數，確保安全。
@@ -242,8 +238,3 @@ Date: 2026-04-26
 對於邊緣案例、效能，或如何將程式碼套用至其他 OCR 函式庫有任何疑問嗎？在下方留言，我們一起討論。祝程式開發愉快，保持安全！
 
 ![說明在 OCR 流程中遮蔽信用卡號碼運作方式的圖示](https://example.com/images/ocr-mask-flow.png "OCR 後處理遮蔽流程圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

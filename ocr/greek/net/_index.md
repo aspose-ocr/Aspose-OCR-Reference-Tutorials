@@ -54,10 +54,6 @@ url: /el/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από εικόνες με το Aspose.OCR για .NET
 
 ## Εισαγωγή
@@ -172,10 +168,3 @@ weight: 10
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/net/ocr-optimization/)
 - [Εξαγωγή Εικόνων Κειμένου – Ρυθμίσεις OCR](/ocr/net/ocr-settings/)
 - [Προεπεξεργασία Εικόνας OCR με Φίλτρα Aspose.OCR για .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Kézzel írott jegyzetek feldolgozása Python segítségével – Kézír
 url: /hu/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kézzel írt jegyzetek feldolgozása Pythonban – Kézírási OCR útmutató
 
 Ha **kézzel írt jegyzeteket** szeretnél **feldolgozni** Pythonban, ez az útmutató pontosan megmutatja, hogyan teheted. Legyen szó egy beolvasott nyugtáról, egy osztálytermi táblaképről vagy egy gyors selfie‑ról egy teendőlistáról, megtanulod, **hogyan nyerj ki szöveget** ezekből a képekből anélkül, hogy izzadnál.
@@ -203,8 +199,3 @@ Most már egy szilárd, vég‑től‑végig megoldással rendelkezel a **proces
 Most már kísérletezhetsz különböző képelőfeldolgozási technikákkal, emelheted a biztonsági küszöböt, vagy skálázhatod a megoldást több száz jegyzet egyszerre feldolgozására. A lehetőségek határtalanok, a most tanult kód pedig a kiindulópontod.
 
 *Boldog kódolást, és legyenek a kézírásos jegyzeteid végre kereshető szöveggé!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

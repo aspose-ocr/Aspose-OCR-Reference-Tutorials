@@ -39,10 +39,6 @@ title: Πώς να εκτελέσετε OCR σε εικόνα χρησιμοπο
 url: /el/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε εικόνα χρησιμοποιώντας το Aspose OCR και τον AI post‑processor σε Python
 
 Αν χρειάζεστε να **perform OCR on image** αρχεία σε Python, αυτό το tutorial σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα μάθετε πώς να **load image for OCR**, να εκτελέσετε τη μηχανή Aspose OCR, και να **recognize text from receipt** έγγραφα με προαιρετική AI‑βασισμένη επεξεργασία.
@@ -228,8 +224,3 @@ python ocr_receipt.py
 - [Μετατροπή Εικόνας σε Κείμενο: Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας το Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας το Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να Εκτελέσετε OCR σε C# – Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας το Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

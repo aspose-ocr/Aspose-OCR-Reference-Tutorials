@@ -60,10 +60,6 @@ title: Выполните OCR изображения с помощью Aspose �
 url: /ru/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении с Aspose – Полное руководство на C# 
 
 Ever needed to **perform OCR on image** files but the results were fuzzy, missing characters, or just plain wrong? You're not alone—scanning receipts, invoices, or handwritten notes often turns into a guessing game. In this guide we’ll walk through a practical way to **load image for OCR**, clean it up, and finally **extract text from receipt** with noticeably **improve OCR accuracy**.
@@ -299,8 +295,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Как использовать AspOCR: фильтры предобработки изображения для OCR в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

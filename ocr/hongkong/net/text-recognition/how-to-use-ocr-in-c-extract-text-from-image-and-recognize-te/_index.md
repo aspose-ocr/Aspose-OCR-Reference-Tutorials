@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 從圖像提取文字並從相片辨識文
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-recognize-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 從圖像提取文字並辨識照片文字
 
 有沒有想過 **如何使用 OCR** 從螢幕截圖、掃描收據，或是手機隨手拍的照片中抽取文字？你並不是唯一有這個疑問的人。在許多實務應用中，我們需要把圖片轉換成可搜尋的文字，而在本機端完成（不依賴不穩定的網路連線）常常像解謎一樣。
@@ -268,8 +264,3 @@ Confidence: 92.45%
 我們已從頭到尾走過 **how to use OCR** 在 C# 中的完整流程——設定引擎、載入語言資源，最後 **recognize text from photo** 或 **JPG** 檔案，且全程不需連網。依照上述步驟，你可以 **extract text from image**、**run OCR on image**，並處理新手常碰到的陷阱。
 
 準備好接受下一個挑戰了嗎？試著把 PDF 頁面轉成影像後再送入引擎，或換一套不同語言的模型，觀察 confidence 分數的變化。你可能
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

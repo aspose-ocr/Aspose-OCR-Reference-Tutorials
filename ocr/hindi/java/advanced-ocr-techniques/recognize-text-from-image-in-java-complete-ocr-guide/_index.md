@@ -53,10 +53,6 @@ title: जावा में छवि से टेक्स्ट पहच�
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में इमेज से टेक्स्ट पहचानें – पूर्ण OCR गाइड
 
 यदि आपको एक Java एप्लिकेशन में **इमेज से टेक्स्ट पहचानने** की आवश्यकता है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। गाइड के अंत तक आप इमेज फ़ाइलों से टेक्स्ट निकाल सकेंगे, OCR की सटीकता बढ़ा सकेंगे, और मल्टी‑कोर तथा GPU समर्थन के साथ PNG एसेट्स पर OCR चला सकेंगे।
@@ -218,8 +214,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 सब कुछ मिलाकर, यहाँ एक स्व-समाहित क्लास है जिसे आप IDE में कॉपी‑पेस्ट कर सकते हैं, उचित Maven डिपेंडेंसी जोड़ें, और तुरंत चला सकते हैं:
 
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -227,8 +221,3 @@ try (Stream<Path> files = Files.list(dir)) {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

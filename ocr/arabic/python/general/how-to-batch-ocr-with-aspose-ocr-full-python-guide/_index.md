@@ -25,10 +25,6 @@ title: كيفية تنفيذ OCR دفعيًا باستخدام Aspose OCR – د
 url: /ar/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا باستخدام Aspose OCR – دليل Python كامل
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعيًا** لمجلد كامل من ملفات PDF أو الصور الممسوحة ضوئيًا دون كتابة سكريبت منفصل لكل ملف؟ أنت لست وحدك. في العديد من خطوط الأنابيب الواقعية تحتاج إلى **استخراج النص من الصور**، تصحيح الأخطاء الإملائية، وأخيرًا تحرير أي موارد AI قد خصصتها. يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose OCR، معالج AI خفيف الوزن، وبعض أسطر Python.
@@ -208,8 +204,3 @@ ai_processor.free_resources()
 ليس من الضروري أن تكون معالجة OCR دفعيًا مهمة شاقة. من خلال الاستفادة من Aspose OCR مع نموذج AI خفيف الوزن، تحصل على **حل شامل** يـ **يستخرج النص من الصور**، **يطبق التدقيق الإملائي**، **يصّح أخطاء OCR**، و**يحرّر موارد AI** بنظافة. جرّب السكريبت على مجلد اختبار، اضبط عدد طبقات GPU ليتناسب مع عتادك، وستحصل على خط أنابيب جاهز للإنتاج في دقائق.
 
 هل لديك أسئلة حول تعديل النموذج، معالجة ملفات PDF، أو دمجه في خدمة ويب؟ اترك تعليقًا أدناه أو راسلني على GitHub. برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

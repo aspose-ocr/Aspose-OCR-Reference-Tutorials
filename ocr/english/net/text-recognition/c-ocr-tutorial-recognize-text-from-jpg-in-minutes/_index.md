@@ -21,10 +21,6 @@ title: c# OCR tutorial – Recognize Text from JPG with Aspose.OCR in Minutes
 url: /net/text-recognition/c-ocr-tutorial-recognize-text-from-jpg-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Recognize Text from JPG with Aspose.OCR in Minutes
 
 Ever needed a **c# ocr tutorial** that actually gets you from zero to reading text in a JPEG file? You're not alone. Whether you're building a passport scanner, a receipt logger, or just curious about extracting words from pictures, this guide shows you exactly how to **recognize text from jpg** using Aspose.OCR.  
@@ -232,8 +228,3 @@ From here you might explore:
 - Integrating the OCR step into a web API for on‑the‑fly image processing.
 
 Feel free to experiment with different image qualities, add preprocessing (noise removal, binarization), or combine the output with a database for searchable archives. Happy coding, and may your OCR results always be crystal clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

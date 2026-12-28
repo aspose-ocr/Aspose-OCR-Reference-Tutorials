@@ -21,10 +21,6 @@ title: التعرف على النص من صورة في C# – دليل كامل 
 url: /ar/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة – دليل OCR كامل بلغة C#
 
 هل احتجت يومًا إلى التعرف على النص من صورة لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. في العديد من التطبيقات الواقعية—متتبعات النفقات، ماسحات الفواتير، أو أرشفة المستندات—استخراج النص بشكل موثوق هو العائق الأول.
@@ -287,8 +283,3 @@ namespace ReceiptOcrDemo
 هل لديك أسئلة إضافية حول OCR أو Aspose أو معالجة JSON؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة! 
 
 ![مثال صورة فاتورة للتعرف على النص من الصورة](receipt.jpg "مثال صورة الفاتورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

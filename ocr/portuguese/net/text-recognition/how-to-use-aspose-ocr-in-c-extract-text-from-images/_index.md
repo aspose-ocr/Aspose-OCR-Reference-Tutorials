@@ -29,10 +29,6 @@ title: Como usar o Aspose OCR em C# – Extrair texto de imagens
 url: /pt/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Aspose OCR em C# – Extrair Texto de Imagens
 
 Já se perguntou **como usar Aspose** para extrair palavras de uma foto de um documento? Você não é o primeiro a ficar coçando a cabeça com isso. Neste tutorial vamos percorrer um exemplo prático, de ponta a ponta, que mostra exatamente como extrair texto de imagens, executar OCR em imagens em lote e até reconhecer texto de digitalizações com apenas algumas linhas de C#.
@@ -227,8 +223,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

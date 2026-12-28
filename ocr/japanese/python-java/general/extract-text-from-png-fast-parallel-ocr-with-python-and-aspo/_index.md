@@ -23,10 +23,6 @@ title: PNGからテキストを抽出 – Python と Aspose を使用した高�
 url: /ja/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNGからテキストを抽出 – Pythonで高速並列OCR
 
 PNGファイルから **テキストを抽出** したいけれど、シングルスレッドのOCRが極端に遅く感じたことはありませんか？ あなただけではありません。スキャンした領収書の山をデジタル化したり、講義スライドを検索可能なPDFに変換したりする際、ボトルネックはほとんどの場合OCRステップです。
@@ -241,8 +237,3 @@ Aspose OCR の非同期バッチモードと Python の `ThreadPoolExecutor` を
 高性能 OCR の鍵は、エンジン自体の速さだけでなく、仕事をどれだけ効果的に並列化してエンジンに供給できるかにあります。このパターンを使えば、コード変更は最小限で数十、場合によっては数百の PNG スキャンを処理できます。
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

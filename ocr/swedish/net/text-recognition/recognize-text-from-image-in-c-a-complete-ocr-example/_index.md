@@ -44,10 +44,6 @@ title: igenkänn text från bild i C# – ett komplett OCR‑exempel
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild i C# – Komplett OCR-exempel
 
 Har du någonsin behövt **känna igen text från bild** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. I många projekt—fakturaskanning, ID‑verifiering eller bara hämta bildtexter från foton—är förmågan att läsa text från en bildfil en verklig produktivitetsökning.
@@ -210,17 +206,10 @@ Vad blir nästa steg? Prova att byta `Language.English` mot `Language.French` el
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub, dela den med kollegor, eller lämna en kommentar nedan med dina egna OCR‑äventyr. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

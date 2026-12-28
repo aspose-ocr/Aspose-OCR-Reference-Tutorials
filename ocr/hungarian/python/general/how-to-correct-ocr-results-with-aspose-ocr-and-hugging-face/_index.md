@@ -27,10 +27,6 @@ title: Hogyan javítsuk az OCR eredményeket az Aspose OCR és a Hugging Face se
 url: /hu/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk ki az OCR eredményeket az Aspose OCR és a Hugging Face segítségével – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan javítsuk ki az OCR** kimenetet, ami az első futtatás után is csak egy karcnak tűnik? Nem vagy egyedül. A kézzel írt jegyzetek, alacsony kontrasztú szkennelések vagy olcsó telefonfotók gyakran csak találgatni hagyják az OCR motorját, és a nyers eredmény tele lehet helyesírási hibákkal. Ebben a tutorialban végigvezetünk egy teljes megoldáson, amely **futtatja az OCR‑t egy képen**, az Aspose OCR segítségével kinyeri a nyers szöveget, majd egy **Hugging Face modellt** használ a helyesírás és a nyelvtan tisztítására – ezzel hatékonyan megválaszolva a kérdést, hogy „**hogyan javítsuk ki az OCR‑t**”.
@@ -256,8 +252,3 @@ Ebben az útmutatóban bemutattuk, **hogyan javítsuk ki az OCR** eredményeket 
 Most már magabiztosan tisztíthatod a kézzel írt jegyzeteket, számlákat vagy bármilyen alacsony minőségű szkennt anélkül, hogy manuálisan szerkesztenéd a sorokat. Szeretnél tovább menni? Próbáld ki a Qwen modellt egy nagyobb LLaMA változatra cserélve, vagy integráld a szkriptet egy Flask API‑ba, hogy a webalkalmazásod valós időben javítsa az OCR‑t.  
 
 Van kérdésed a load image for OCR‑ról, a prompt finomhangolásáról vagy a megoldás skálázásáról? Írj egy megjegyzést alább, és jó kódolást kívánok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Extrahera text från PNG – Komplett Aspose OCR-handledning
 url: /sv/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från PNG – Komplett Aspose OCR‑handledning
 
 Har du någonsin behövt **extrahera text från PNG**‑filer men resultaten var fyllda med nonsens? Du är inte ensam. I många verkliga projekt – fakturor, kvitton eller skannade formulär – kan kvaliteten på OCR‑utdata avgöra om automatiseringspipeline lyckas eller misslyckas.  
@@ -216,8 +212,3 @@ Redo för nästa steg? Prova att byta PNG mot ett skannat kvitto, lägg till fle
 Happy coding, and may your OCR always be spot‑on!  
 
 ![Exempel på extraherad text från png](/images/extract-text-from-png.png "extrahera text från png – Aspose OCR‑demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /ru/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Постобработка OCR – получение вариантов символов
 
 ## Введение
@@ -206,15 +202,8 @@ Aspose предлагает несколько моделей лицензиро
 **Тестировано с:** Aspose.OCR 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/net/ocr-optimization/)
 - [Указание разрешённых символов OCR – использование Aspose.OCR для .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

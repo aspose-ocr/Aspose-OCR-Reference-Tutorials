@@ -22,10 +22,6 @@ title: Python에서 이미지 OCR하는 방법 – 손글씨 메모를 텍스트
 url: /ko/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 이미지 OCR하기 – 손글씨 노트를 텍스트로 변환하기
 
 지저분한 손글씨가 포함된 **이미지 OCR** 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 스캔한 메모를 편집 가능한 텍스트로 바꿔야 할 때, 특히 손글씨가 타이핑된 것이 아니라 낙서 형태일 경우 많은 개발자들이 난관에 봉착합니다. 좋은 소식은? 몇 줄의 Python 코드만으로 이미지 파일에서 텍스트를 추출하고, 메모를 텍스트로 변환하며, 손글씨 문자에 맞게 엔진을 미세 조정할 수 있다는 것입니다.
@@ -284,8 +280,3 @@ A: 이미지 전처리를 시도해 보세요: 대비를 높이거나, 중간값
 ## 결론
 
 우리는 **Python에서 이미지 OCR** 하는 핵심 질문에 답하고, **이미지에서 텍스트 추출** 방법을 시연했으며, 간결한 **python OCR example**을 통해 **메모를 텍스트로 변환**하는 실용적인 방식을 보여주었습니다. 엔진을 손글씨 모드로 전환하고, 위에서 소개한 스크립트를 활용하면 바로 적용이 가능합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

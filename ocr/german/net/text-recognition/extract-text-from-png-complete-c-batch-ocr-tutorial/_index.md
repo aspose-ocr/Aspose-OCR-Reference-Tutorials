@@ -24,10 +24,6 @@ title: Text aus PNG extrahieren – Vollständiges C#‑Batch‑OCR‑Tutorial
 url: /de/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus PNG extrahieren – Komplettes C# Batch‑OCR‑Tutorial
 
 Haben Sie schon einmal **Text aus PNG**‑Dateien extrahieren müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Hürde, wenn sie zum ersten Mal OCR auf einem Ordner mit Screenshots anwenden. Die gute Nachricht: Mit ein paar Zeilen C# und Aspose OCR können Sie Bilder in Text umwandeln, PNG‑Dateien lesen, über Bilder iterieren und alles in einem Durchgang stapelweise verarbeiten.  
@@ -274,8 +270,3 @@ Sie haben jetzt eine **komplette, produktionsreife Methode**, um Text aus PNG‑
 Wenn Sie neugierig auf die nächsten Schritte sind, probieren Sie:
 
 - **Bilder in Text umwandeln** für andere Formate (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 'Przykład Aspose OCR w Javie: Wyodrębnianie tekstu z obszaru'
 url: /pl/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład Aspose OCR Java: Wyodrębnianie tekstu z regionu
 
 Szukasz **przykładu Aspose OCR Java**, który pozwala pobrać tylko potrzebną część obrazu? W tym przewodniku przeprowadzimy Cię przez **ładowanie obrazu do OCR** oraz **wyodrębnianie tekstu z regionu**, co jest idealne dla numerów faktur, pól formularzy lub dowolnych danych ukrytych w większym obrazie.
@@ -164,8 +160,3 @@ Teraz, gdy masz solidny **przykład Aspose OCR Java** dla wyodrębniania oparteg
 Każdy z tych kroków naturalnie obejmuje te same podstawowe koncepcje — **ładowanie obrazu do OCR**, **wyodrębnianie tekstu z regionu** oraz obsługę wyników — więc przejście będzie bezproblemowe.
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź fora Aspose, gdzie społeczność dzieli się praktycznymi poprawkami dla trudnych układów.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

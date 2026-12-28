@@ -72,10 +72,6 @@ title: كيفية تصحيح انحراف الصورة وتعزيز دقة OCR �
 url: /ar/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح انحراف الصورة وزيادة دقة OCR – دليل Aspose OCR الكامل
 
 تصحيح انحراف الصورة غالبًا ما يكون العائق الأول عندما تحتاج إلى نتائج OCR موثوقة. في هذا الدليل سنرشدك إلى كيفية تحضير الصورة للـ OCR باستخدام مكتبة Aspose.OCR، مع تغطية كل شيء من تحميل الصورة للـ OCR إلى التعرف على النص من الصورة وأخيرًا كيفية تحسين دقة OCR عبر خط أنابيب فلاتر ذكي.
@@ -299,8 +295,3 @@ class Program
 - [تحضير صورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [كيفية تنفيذ OCR على صورة – أداء OCR على صورة في التعرف على الصور](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

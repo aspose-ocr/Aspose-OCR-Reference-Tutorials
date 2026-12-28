@@ -42,10 +42,6 @@ title: OCR Region of Interest – Wyodrębnij tekst z prostokąta w Pythonie
 url: /pl/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – Wyodrębnianie tekstu z prostokąta w Pythonie
 
 Zastanawiałeś się kiedyś, jak **ocr region of interest** konkretną część zeskanowanej faktury, nie przekazując całej strony do silnika? Nie jesteś pierwszym, który patrzy na rozmazany paragon i myśli: „Jak wyodrębnić kwotę, która znajduje się gdzieś w prawym dolnym rogu?” Dobra wiadomość jest taka, że możesz powiedzieć bibliotece OCR dokładnie, gdzie ma szukać, co znacząco zwiększa zarówno szybkość, jak i dokładność.
@@ -208,14 +204,8 @@ Jeśli napotkasz problem, zostaw komentarz poniżej — powodzenia w OCR!
 
 ![przykład regionu zainteresowania OCR](https://example.com/ocr_roi_example.png "przykład regionu zainteresowania OCR")
 
-
 ## Co powinieneś nauczyć się dalej?
 
 - [Jak wyodrębnić tekst z obrazu, przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Wyodrębnij tekst z obrazu w Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

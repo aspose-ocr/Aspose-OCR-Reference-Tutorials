@@ -22,10 +22,6 @@ title: จดจำข้อความจีนโดยใช้ Aspose OCR �
 url: /th/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจีนด้วย Aspose OCR ใน C#
 
 เคยต้องการ **จดจำข้อความจีน** จากรูปภาพแต่ไม่แน่ใจว่าจะเลือกไลบรารีใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อเจอป้ายภาษาจีน, ใบเสร็จ, หรือเอกสารสแกนครั้งแรก ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถ **จดจำข้อความจีน** ได้แบบออฟไลน์เต็มที่ และกระบวนการทั้งหมดสามารถทำได้ในไม่กี่บรรทัดของ C#.
@@ -255,8 +251,3 @@ Parallel.ForEach(imageFiles, file =>
 --- 
 
 ![แผนภาพแสดงกระบวนการ OCR เพื่อจดจำข้อความจีน](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

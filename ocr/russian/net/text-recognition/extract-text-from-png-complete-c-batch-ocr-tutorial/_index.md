@@ -24,10 +24,6 @@ title: Извлечение текста из PNG – Полное руко�
 url: /ru/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PNG – Полный C# Batch OCR Tutorial
 
 Когда‑нибудь вам нужно было **извлечь текст из PNG** файлов, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые пытаются выполнить OCR в папке со скриншотами. Хорошая новость в том, что с несколькими строками кода на C# и Aspose OCR вы можете преобразовать изображения в текст, читать PNG‑файлы, проходить по изображениям и пакетно обрабатывать всё за один раз.  
@@ -274,8 +270,3 @@ class Program
 Если вам интересны дальнейшие шаги, попробуйте:
 
 - **Convert images to text** for other formats (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak spustit OCR na obrázku a rozpoznat ručně psaný text
 url: /cs/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR na obrázku a rozpoznat ručně psaný text
 
 Už jste někdy potřebovali **rozpoznat ručně psaný text** z fotografie, ale stále jste dostávali nesmysly? Nejste v tom sami. V mnoha projektech—aplikacích pro skenování účtenek, aplikacích pro poznámky nebo archivních nástrojích—může být ruční OCR jako honění se za pohyblivým cílem.  
@@ -291,11 +287,6 @@ A: Pro produkční nasazení je vyžadována komerční licence od dodavatele OC
 **Testováno s:** Example OCR Library 3.2.1 (Java)  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -314,11 +305,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java Příklad Rozpoznání Textu z Obrázku Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Předzpracování Obrázku Ocr v Javě Zvýšení Přesnosti Extrakce Textu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Jak Povolit GPU pro Ocr v Javě Rozpoznat Text z Obrázku](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

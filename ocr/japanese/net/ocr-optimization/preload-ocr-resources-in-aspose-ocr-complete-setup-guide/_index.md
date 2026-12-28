@@ -44,10 +44,6 @@ title: Aspose.OCR における OCR リソースの事前ロード – 完全セ�
 url: /ja/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR で OCR リソースを事前読み込み – 完全セットアップガイド
 
 アプリケーションがオフラインでも即座にテキストを認識できるように **OCR リソースを事前に読み込む** 方法をご存知ですか？同じ悩みを抱える開発者は多いです。最初の OCR 呼び出しで言語パックをその場で取得しようとして、不要な遅延が発生することがあります。このチュートリアルでは、**OCR エンジンのセットアップ** 手順を詳しく解説し、必要に応じて追加言語の **OCR データをダウンロード** する方法も紹介します。
@@ -275,8 +271,3 @@ A: 必要です。エンジンは `IDisposable` を実装しています。実�
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

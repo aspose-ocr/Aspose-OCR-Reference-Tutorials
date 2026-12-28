@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงของภาพด�
 url: /th/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **how to deskew image** ก่อนนำไปใส่ในเครื่อง OCR หรือไม่? คุณไม่ได้เป็นคนเดียว—การสแกนที่เอียง, ภาพถ่ายที่ถ่ายมาที่มุม, หรือแม้แต่ PDF ที่ค่อนข้างเอียงเล็กน้อยก็อาจทำให้ไลบรารีการจดจำข้อความทำงานผิดพลาดได้.  
@@ -207,8 +203,3 @@ class DeskewOcrDemo
 มีคำถามเกี่ยวกับประเภทไฟล์เฉพาะหรือจำเป็นต้องช่วยปรับค่า `ContrastBoost`? แสดงความคิดเห็นด้านล่างหรือเข้าไปที่ฟอรั่มของ Aspose. โค้ดดิ้งสนุก, และขอให้ OCR ของคุณแม่นยำเสมอ!  
 
 ![แผนภาพแสดงภาพที่เอียงต้นฉบับทางซ้ายและผลลัพธ์ที่แก้ไขการเอียงและทำความสะอาดทางขวา](deskew-diagram.png "แผนภาพแสดงภาพที่เอียงต้นฉบับและผลลัพธ์ที่แก้ไขการเอียง – ตัวอย่างวิธีแก้ไขการเอียงของภาพ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

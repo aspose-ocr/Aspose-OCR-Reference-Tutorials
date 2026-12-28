@@ -46,10 +46,6 @@ title: OCR de Texto Estruturado em Python com Aspose – Guia Completo
 url: /pt/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR de Texto Estruturado em Python – Guia Completo
 
 Já se perguntou como fazer **structured text OCR** em uma nota manuscrita sem passar horas ajustando configurações? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando tentam **load image OCR** e manter o layout original intacto. A boa notícia? Aspose OCR for Python torna tudo simples, e você ainda pode adicionar correção ortográfica impulsionada por IA como uma etapa limpa de **OCR post processing**.
@@ -258,8 +254,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Como Usar Aspose OCR para Resultado JSON em Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Como OCR Texto de Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

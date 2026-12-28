@@ -24,10 +24,6 @@ title: Rozpoznání rukopisného textu v Pythonu – tutoriál OCR enginu
 url: /cs/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznávání ručně psaného textu v Pythonu – OCR Engine Tutorial
 
 Už jste někdy potřebovali **rozpoznat ručně psaný text**, ale nevěděli, kde začít? Nejste v tom sami. Ať už digitalizujete poznámky ze schůzek nebo získáváte data ze skenovaného formuláře, získat spolehlivý výsledek OCR může připadat jako honění jednorožce.  
@@ -197,8 +193,3 @@ V jediném, samostatném skriptu můžete přejít od rozmazané fotografie sch�
 - **Integrace UI:** Kombinujte s Flask nebo FastAPI pro nabídku webové služby nahrávání.  
 
 Máte otázky ohledně konkrétního formátu obrázku nebo potřebujete pomoc s laděním modelu? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

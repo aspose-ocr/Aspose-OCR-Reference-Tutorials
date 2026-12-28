@@ -22,10 +22,6 @@ title: 如何從掃描圖像製作 ePub – 步驟教學
 url: /zh-hant/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從掃描圖像建立 ePub – 完整 C# 教學
 
 有沒有想過 **如何從書頁的相片建立 ePub**？你並不是唯一有此疑問的人。許多開發者需要將舊有的紙本書籍轉換成數位 ePub 檔案，但這個過程常常感覺像在沒有圖示的情況下拼拼圖。  
@@ -291,8 +287,3 @@ Next, try extending the tutorial: add a table of contents, embed the original sc
 
 *說明工作流程的圖示（alt text: “如何使用 Aspose OCR 與 ePub 函式庫從掃描圖像建立 epub”）*
 ![如何使用 Aspose OCR 與 ePub 函式庫從掃描圖像建立 epub](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

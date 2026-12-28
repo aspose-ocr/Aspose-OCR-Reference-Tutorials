@@ -51,10 +51,6 @@ title: Cách thực hiện OCR trên hình ảnh PNG trong Java
 url: /vi/java/ocr-basics/how-to-perform-ocr-on-a-png-image-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trên ảnh PNG trong Java
 
 Nếu bạn cần **perform OCR** trên một tệp hình ảnh, việc học **how to perform OCR** trong Java là cần thiết cho nhiều nhiệm vụ tự động hoá. Dù bạn đang số hoá biên lai, lập chỉ mục tài liệu đã quét, hoặc xây dựng một kho ảnh có thể tìm kiếm, khả năng **extract text from image** từ các tệp giúp tiết kiệm vô số giờ làm việc thủ công.
@@ -292,8 +288,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να βελτιώσετε το OCR – Εξαγωγή κειμέν
 url: /el/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε το OCR – Εξαγωγή κειμένου από εικόνες με το Aspose
 
 Έχετε αναρωτηθεί ποτέ **πώς να βελτιώσετε το OCR** όταν η πηγή εικόνας είναι θολή, λοξή ή απλώς πολύ θορυβώδης; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα, μια θολή απόδειξη ή μια κλινισμένη ταυτότητα μπορεί να κάνει έναν τυπικό μηχανισμό OCR να αποτύχει εντελώς.  
@@ -197,8 +193,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![παράδειγμα βελτίωσης OCR](/images/aspose-ocr-example.png "βελτίωση OCR – πριν και μετά την εφαρμογή φίλτρων")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

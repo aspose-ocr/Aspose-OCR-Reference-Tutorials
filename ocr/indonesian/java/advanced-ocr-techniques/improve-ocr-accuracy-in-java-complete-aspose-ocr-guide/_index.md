@@ -25,10 +25,6 @@ title: Tingkatkan Akurasi OCR di Java – Panduan Lengkap Aspose OCR
 url: /id/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Akurasi OCR di Java – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya mengapa hasil OCR Anda terlihat seperti tulisan tangan balita? Jika Anda berjuang dengan huruf yang hilang, kata yang salah, atau sekadar teks yang tidak dapat dibaca, Anda tidak sendirian. **Meningkatkan akurasi OCR** adalah hal pertama yang dicari kebanyakan pengembang ketika ekstraksi teks mereka terasa tidak dapat diandalkan.  
@@ -253,8 +249,3 @@ Anda seharusnya melihat teks multibahasa yang telah dikoreksi tercetak di konsol
 ## Kesimpulan
 
 Kami baru saja **meningkatkan OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

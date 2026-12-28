@@ -33,10 +33,6 @@ title: Képből szöveg kinyerése – Szöveg olvasása a régióból OCR segí
 url: /hu/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése – Szöveg olvasása régióból OCR-rel
 
 Volt már szükséged **kép szövegének kinyerésére**, de csak egy konkrét rész számít — például a számla végösszege? Nem vagy egyedül. Sok valós projektben előfordul, hogy **szöveget kell olvasni egy régióból**, a teljes képet nem kell feldolgozni. Szerencsére néhány Python sorral betölthetsz egy képet OCR-hez, definiálhatsz egy érdeklődési területet (ROI), és pontosan azokat a karaktereket nyerheted ki, amikre szükséged van.
@@ -258,8 +254,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

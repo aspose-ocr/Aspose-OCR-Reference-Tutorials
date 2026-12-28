@@ -22,10 +22,6 @@ title: Cách tạo Engine OCR trong C# – Hướng dẫn cài đặt offline
 url: /vi/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Engine OCR trong C# – Hướng Dẫn Cài Đặt Offline
 
 Bạn đã bao giờ tự hỏi **cách tạo OCR** mà không bao giờ kết nối tới internet chưa? Có thể bạn đang xây dựng một ứng dụng desktop bảo mật, hoặc bạn chỉ đơn giản không thích các cuộc gọi mạng không ổn định. Dù sao, bạn sẽ muốn một engine OCR chạy hoàn toàn trên máy khách.  
@@ -229,8 +225,3 @@ Chúng tôi đã bao quát mọi thứ bạn cần biết về **cách tạo OCR
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay đổi mô hình tiếng Anh bằng một ngôn ngữ khác, hoặc thử nghiệm các bước tiền xử lý ảnh khác nhau (chuyển sang thang xám, chỉnh nghiêng) để tăng độ chính xác. Mẫu tương tự vẫn áp dụng—chỉ cần chỉ engine tới một thư mục tài nguyên khác.
 
 Nếu gặp bất kỳ vấn đề nào, hãy xem lại bảng trường hợp cạnh trên hoặc để lại bình luận; chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

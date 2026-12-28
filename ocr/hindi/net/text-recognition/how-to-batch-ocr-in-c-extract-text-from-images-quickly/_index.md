@@ -23,10 +23,6 @@ title: C# में बैच OCR कैसे करें – छवियो�
 url: /hi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **how to batch OCR** के बारे में सोचा है, जिससे आप प्रत्येक फ़ाइल के लिए अलग प्रोग्राम लिखे बिना पूरी फ़ोल्डर की तस्वीरों को प्रोसेस कर सकें? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें दर्जनों—या यहाँ तक कि हजारों—स्कैन किए गए पेज, रसीदें या स्क्रीनशॉट से टेक्स्ट निकालना होता है। अच्छी खबर? Aspose.OCR के साथ आप पूरी पाइपलाइन को ऑटोमेट कर सकते हैं, **extract text from images**, और **convert images to txt** केवल कुछ ही लाइनों में।
@@ -221,8 +217,3 @@ Aspose.OCR `OcrEngine` कॉन्फ़िगरेशन के माध्�
 ---
 
 **हैप्पी कोडिंग!** समानांतरता को समायोजित करें, अधिक प्री‑प्रोसेसिंग स्टेप्स जोड़ें, या पूरे प्रोसेस को निरंतर मॉनिटरिंग के लिए विंडोज़ सर्विस में रैप करें। Aspose.OCR की बैच क्षमताओं को थोड़ा .NET जीनियस के साथ मिलाकर आप असीम संभावनाओं को खोल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

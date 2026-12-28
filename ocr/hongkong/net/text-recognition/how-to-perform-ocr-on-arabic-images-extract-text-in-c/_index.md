@@ -20,10 +20,6 @@ title: 如何對阿拉伯語圖像執行 OCR – 在 C# 中提取文字
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在阿拉伯語圖像上執行 OCR – 在 C# 中提取文字  
 
 有沒有想過 **如何在阿拉伯語圖像上執行 OCR** 而不抓狂？你並非唯一遇到這種情況的人——開發者在需要讀取右至左書寫的圖像文字時，常常卡住。  
@@ -218,8 +214,3 @@ dotnet run --project ArabicOcrDemo.csproj
 準備好迎接下一個挑戰了嗎？試著將語言切換為英文、輸入 PDF，或將輸出整合至翻譯 API。你也可以使用 `Parallel.ForEach` 並行處理 **提取 JPG 文字** 檔案，以應對大規模資料集。  
 
 對於邊緣情況、效能調校或替代函式庫有任何疑問嗎？在下方留言——祝編程愉快！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

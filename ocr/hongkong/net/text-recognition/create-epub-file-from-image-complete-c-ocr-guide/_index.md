@@ -21,10 +21,6 @@ title: 從圖像建立 EPUB 檔案 – 完整 C# OCR 指南
 url: /zh-hant/net/text-recognition/create-epub-file-from-image-complete-c-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像建立 EPUB 檔案 – 完整 C# OCR 指南
 
 是否曾需要從掃描的圖片 **create EPUB file**，卻不知從何著手？你並非唯一有此需求的開發者；大家常問：「如何將一頁的 JPEG 轉換成正式的電子書？」  
@@ -293,8 +289,3 @@ A: 在辨識前設定 `ocrEngine.Configuration.EpubOptions.IncludeOriginalImages
 準備好接受下一個挑戰了嗎？試著加入封面圖、實驗不同的 OCR 語言，或將此邏輯整合至 ASP.NET API，讓使用者上傳圖片即時取得 EPUB。**convert image to epub** 的可能性幾乎無限——快去打造屬於你的精彩作品吧。
 
 祝程式開發順利，願你的電子書永遠完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Δημιουργία Αναζητήσιμου PDF με Aspose OCR – Ε�
 url: /el/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF με Aspose OCR – Εκτέλεση OCR σε PDF
 
 Ποτέ χρειάστηκε να **δημιουργήσετε αναζητήσιμα PDF** αρχεία από ένα σωρό σαρωμένων εγγράφων; Δεν είστε μόνοι. Σε πολλές εργασιακές ροές το μόνο που εμποδίζει ένα πλήρως αναζητήσιμο αρχείο είναι μερικές γραμμές κώδικα που εκτελούν OCR σε σελίδες PDF.  
@@ -294,8 +290,3 @@ Searchable PDF created at: C:\Docs\handbook_searchable.pdf
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

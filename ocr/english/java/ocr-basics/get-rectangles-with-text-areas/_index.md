@@ -57,10 +57,6 @@ schemas:
       for better performance.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image to Text Java – Convert Image to Text and Retrieve Text Area Rectangles
 
 ## Introduction
@@ -196,17 +192,8 @@ In this **aspose ocr java tutorial** you learned how to **convert image to text*
 **Tested With:** Aspose.OCR 23.10 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

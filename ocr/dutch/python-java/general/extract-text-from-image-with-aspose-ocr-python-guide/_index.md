@@ -25,10 +25,6 @@ title: Tekst uit afbeelding extraheren met Aspose OCR – Python-gids
 url: /nl/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst extraheren uit afbeelding met Aspose OCR – Python gids
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** maar wist je niet welke bibliotheek betrouwbare resultaten zou leveren op een PNG‑scan? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan bij het verwerken van gescande PDF‑bestanden of foto’s van bonnetjes. Het goede nieuws? Met Aspose OCR voor Python kun je tekst herkennen uit PNG‑bestanden, afbeelding naar tekst omzetten in Python‑stijl, en een afbeelding voor OCR laden in slechts een handvol regels.
@@ -217,8 +213,3 @@ Je weet nu hoe je **tekst uit een afbeelding kunt extraheren** met Aspose OCR 
 Volgende stappen? Probeer een batch gescande bonnetjes in het script te verwerken, exporteer de resultaten naar CSV, of integreer de OCR‑stap in een grotere document‑verwerkingsworkflow (bijv. automatisch een database vullen). Je kunt ook de Aspose PDF‑bibliotheek verkennen om gescande PDF‑s om te zetten in doorzoekbare documenten—een logische uitbreiding als je te maken hebt met **tekst lezen uit gescande afbeelding** PDF‑s.
 
 Veel programmeerplezier, en experimenteer gerust met verschillende taalinstellingen, beeld‑pre‑processing trucs, of zelfs een hybride aanpak met Aspose OCR en Tesseract. Als je ergens vastloopt, laat dan een reactie achter—laten we samen de problemen oplossen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

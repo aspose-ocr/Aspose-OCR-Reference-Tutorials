@@ -24,10 +24,6 @@ title: Jak provádět dávkové OCR v C# – Extrahovat text z PNG
 url: /cs/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v C# – Extrahovat text z PNG
 
 Už jste se někdy zamýšleli **jak provádět hromadné OCR** na hromadě snímků obrazovky, aniž byste museli psát samostatný program pro každý soubor? Nejste v tom sami. V mnoha projektech skončíme s desítkami PNG, ze kterých je potřeba získat text, a dělat to po jednom je otravné.  
@@ -223,8 +219,3 @@ Nyní máte kompletní **jak provádět hromadné OCR** řešení v C#, které *
 Klidně upravte paralelismus, zaměňte zdroje obrázků nebo zapojte výsledky do vyhledávacího indexu. Obloha je limit, když ovládnete **jak provádět hromadné OCR** v C#.
 
 Šťastné kódování a ať jsou vaše OCR běhy rychlé a bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Python에서 OCR 지원 문자 가져오기 – 완전 가이드
 url: /ko/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 지원 문자 가져오기 – 완전 가이드
 
 OCR 엔진을 가지고 실험할 때 특정 언어에 대한 **OCR 지원 문자**를 어떻게 가져오는지 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 영수증 스캐너를 만들든 다국어 문서 파서를 만들든, 엔진이 인식할 수 있는 글리프를 정확히 아는 것은 큰 도움이 됩니다. 이 튜토리얼에서는 라이브러리 설치, 언어 설정, 최종적으로 문자 목록을 출력하는 전체 과정을 단계별로 안내하므로 몇 분 안에 OCR 파이프라인을 디버깅하고 미세 조정할 수 있습니다.
@@ -284,8 +280,3 @@ A: aocr에는 `ARABIC` enum이 포함되어 있습니다. 문자 리스트에 �
 - [Aspose.OCR for .NET을 사용한 OCR 허용 문자 지정](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [Aspose.OCR을 이용한 언어별 이미지 텍스트 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR 후처리 – 인식 문자 선택지 가져오기](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

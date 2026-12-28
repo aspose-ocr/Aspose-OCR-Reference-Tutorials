@@ -9,10 +9,6 @@ url: /it/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre Testo da Immagine con Aspose.OCR .NET
 
 ## Introduzione
@@ -103,10 +99,3 @@ Scopri come trasformare tabelle scansionate in file Excel con Aspose.OCR per .NE
 **Ultimo Aggiornamento:** 2025-12-17  
 **Testato Con:** Aspose.OCR 24.11 per .NET  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

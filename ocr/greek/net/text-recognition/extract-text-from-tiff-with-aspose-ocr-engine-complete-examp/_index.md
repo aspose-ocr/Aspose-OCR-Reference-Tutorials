@@ -23,10 +23,6 @@ title: Εξαγωγή κειμένου από TIFF με τη μηχανή OCR τ
 url: /el/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από TIFF – Πλήρες Παράδειγμα Μηχανής OCR σε C#
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από TIFF** εικόνες αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να διαχειριστεί αρχεία πολλαπλών σελίδων χωρίς έναν κύκλο παρακάμψεων; Δεν είστε οι μόνοι. Σε πολλά παλαιά συστήματα, τα έγγραφα φτάνουν ως σάρωση πολλαπλών σελίδων TIFF, και η εξαγωγή του ακατέργαστου κειμένου είναι μια απαραίτητη λειτουργία για αναζήτηση, συμμόρφωση ή αυτοματοποίηση εισαγωγής δεδομένων.
@@ -255,8 +251,3 @@ namespace TiffOcrDemo
 ## Συμπέρασμα
 
 Διασχίσαμε ένα **πλήρες παράδειγμα μηχανής OCR** που σας επιτρέπει να **εξάγετε κείμενο από αρχεία TIFF** με το Aspose OCR, παράγοντας καθαρό JSON και προαιρετικό XML για οποιαδήποτε επόμενη ροή εργασίας. Ο κώδικας είναι αυτόνομος, οι εξηγήσεις καλύπτουν το “γιατί” πίσω από κάθε βήμα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

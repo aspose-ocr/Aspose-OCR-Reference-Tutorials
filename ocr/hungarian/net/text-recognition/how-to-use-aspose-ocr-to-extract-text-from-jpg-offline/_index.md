@@ -49,10 +49,6 @@ title: Hogyan használjuk az Aspose OCR-t JPG offline szövegének kinyeréséhe
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t JPG szövegének offline kinyeréséhez
 
 Gondolkodtál már azon, **hogyan használjuk az aspose** OCR-t, amikor egy vonaton vagy, és csak szakaszos Wi‑Fi áll rendelkezésedre? Nem vagy egyedül. Szöveget kinyerni egy JPG‑ből hálózati hívás nélkül gyakori problémát jelent, különösen a beolvasott dokumentumok kötegelt feldolgozásakor egy biztonságos környezetben.
@@ -238,8 +234,3 @@ Van kérdésed a szélhelyzetekkel, a teljesítményhangolással vagy más Aspos
 - [Hogyan használjuk az Aspose-t kép felismerésére streamből az OCR képfelismerésben](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Hogyan használjuk az Aspose OCR-t JSON eredményhez a képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

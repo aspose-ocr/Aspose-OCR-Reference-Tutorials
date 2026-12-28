@@ -53,10 +53,6 @@ title: Tamil szöveg kinyerése – képről szöveggé útmutató az Aspose OCR
 url: /hu/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tamil szöveg kinyerése – képről szöveg tutorial az Aspose OCR-rel
 
 Ebben a tutorialban **kinyerheted** a tamil szöveget egy képről az Aspose OCR for Java használatával. A útmutató végére egy futtatható programod lesz, amely bármely tiszta tamil felirat képet szerkeszthető Unicode karakterekké alakít, anélkül, hogy külső felhőszolgáltatásokat hívna.
@@ -260,11 +256,3 @@ Boldog kódolást, és legyenek a képeid mindig tökéletesen kereshető szöve
 - [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR szöveg lekérése Java-ban – Teljes Aspose OCR példa](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Szöveg kinyerése képekből az Aspose.OCR használatával – Engedélyezett karakterek](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

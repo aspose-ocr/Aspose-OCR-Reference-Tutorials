@@ -22,10 +22,6 @@ title: C# में Aspose OCR के साथ OCR की सटीकता �
 url: /hi/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR के साथ OCR सटीकता कैसे सुधारें
 
 क्या आपने कभी सोचा है **how to improve OCR** जब आपके स्कैन गड़बड़ दिखते हैं? आप अकेले नहीं हैं—डेवलपर्स लगातार तिरछे पृष्ठों, शोरयुक्त पृष्ठभूमि, और कम कंट्रास्ट वाले टेक्स्ट से जूझते रहते हैं। अच्छी खबर? कुछ रणनीतिक बदलावों से आप टेक्स्ट एक्सट्रैक्शन की सफलता दर को काफी बढ़ा सकते हैं।
@@ -203,8 +199,3 @@ namespace AsposeOcrDemo
 अगली चुनौती के लिए तैयार हैं? OCR आउटपुट को स्पेल‑चेकर में फीड करें, या गति के लिए `Parallel.ForEach` का उपयोग करके समान पाइपलाइन के माध्यम से PDFs का बैच प्रोसेस करें। यदि आपको बड़े पैमाने पर इमेज प्रोसेस करनी हैं तो आप Aspose की OCR Cloud API भी देख सकते हैं।
 
 किसी विशेष फ़ाइल प्रकार के बारे में प्रश्न हैं या मल्टी‑पेज TIFFs के साथ यह कैसे काम करता है देखना चाहते हैं? नीचे टिप्पणी छोड़ें—हम आपको OCR सटीकता को और बढ़ाने में मदद करने के लिए खुश हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

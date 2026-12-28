@@ -44,10 +44,6 @@ title: كيفية تغيير اللغة في OCR – ضبط اللغة العر�
 url: /ar/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير اللغة في OCR – دليل برمجي كامل
 
 تغيير اللغة في محركات OCR هو عائق شائع عندما تبدأ بالتعامل مع مستندات متعددة اللغات. في هذا الدرس سنرشدك إلى الخطوات الدقيقة لتعيين لغة OCR إلى العربية، مع مثال شفرة قابل للتنفيذ وتفسيرات لكل سطر. إذا تساءلت يومًا *"كيف تضبط OCR* إلى نص مختلف دون كسر سير العمل*، فأنت في المكان الصحيح*.
@@ -279,8 +275,3 @@ Current OCR language: ar
 - [كيفية استخراج نص الصورة باستخدام OCR مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج نص الصورة بلغة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية استخراج OCR – إعدادات OCR](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

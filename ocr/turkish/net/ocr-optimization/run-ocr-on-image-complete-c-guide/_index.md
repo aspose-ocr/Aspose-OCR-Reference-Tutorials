@@ -52,10 +52,6 @@ title: Görselde OCR Çalıştır – Tam C# Kılavuzu
 url: /tr/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Çalıştırma – Tam C# Kılavuzu
 
 Hiç **run OCR on image** dosyalarını çalıştırmanız gerekti ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz; birçok geliştirici, görüntü verisinden metin okumaya ilk kez çalıştığında bu engelle karşılaşıyor. İyi haber şu ki, birkaç satır C# ile makbuz taramalarından, PDF'lerden veya attığınız herhangi bir resimden metin çıkarabilirsiniz. Bu kılavuzda, **load image for OCR** nasıl yapılır, GPU hızlandırması nasıl kullanılır ve bellek kullanımı nasıl güvenli bir şekilde sınırlanır gösteren tam, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz.
@@ -223,8 +219,3 @@ Farklı makbuz düzenleriyle denemeler yapın, yapılandırmayı ayarlayın ve b
 - [Aspose.OCR kullanarak dil seçimiyle C# içinde görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

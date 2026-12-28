@@ -20,10 +20,6 @@ title: c# OCR 教學 – 從 JPEG 圖像提取文字
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 從 JPEG 圖片擷取文字
 
 有沒有需要 **c# OCR 教學** 來從掃描收據或文件照片中抽取文字的時候？你並不孤單。在許多實務應用——如費用追蹤、自動化資料輸入，甚至快速筆記工具——都會需要 **從 JPEG 擷取文字**，即時處理。
@@ -161,8 +157,3 @@ Total          $7.57
 - **切換 OCR 供應商** – 大多數商業 SDK 都提供類似的類別（`Engine`、`Config`、`Result`），因此你學到的模式可以輕鬆遷移。
 
 試著跑起來，調整設定，你會發現 OCR 很快就能成為 C# 工具箱中可靠的一環。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

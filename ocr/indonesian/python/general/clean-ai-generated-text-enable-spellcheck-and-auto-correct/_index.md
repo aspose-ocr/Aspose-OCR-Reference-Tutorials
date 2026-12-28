@@ -26,10 +26,6 @@ title: Bersihkan Teks yang Dihasilkan AI – Aktifkan Pemeriksa Ejaan dan Koreks
 url: /id/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teks AI yang Dihasilkan Bersih – Aktifkan Pemeriksaan Ejaan dan Koreksi Otomatis
 
 Pernah mendapatkan paragraf dari LLM yang terlihat bagus pada pandangan pertama tetapi penuh dengan typo tersembunyi? Itu adalah masalah **clean ai generated text** klasik, dan terjadi lebih sering daripada yang Anda kira. Dalam tutorial ini kami akan menjelaskan secara tepat **how to enable spellcheck**, menghubungkan post‑processor bawaan, dan menghasilkan output yang dipoles serta auto‑corrected yang dapat langsung Anda masukkan ke aplikasi Anda.
@@ -196,8 +192,3 @@ Silakan bereksperimen: ganti pemeriksaan ejaan bawaan dengan API eksternal, atau
 ---
 
 *Selamat coding! Jika Anda menemukan keanehan saat **cleaning AI generated text**, tinggalkan komentar di bawah atau hubungi saya di Twitter. Mari kita jaga output tetap bersinar.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

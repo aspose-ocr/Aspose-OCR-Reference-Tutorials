@@ -21,10 +21,6 @@ title: แยกข้อความจากภาพ – บทเรีย�
 url: /th/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพ – Complete Aspose OCR Java Tutorial
 
 Ever needed to **recognize text from image** but felt stuck at the “how‑do‑I‑actually‑do‑it” part? You're not the only one. In many projects—think invoice scanning, ID verification, or just pulling captions from photos—getting reliable text out of a JPEG can feel like chasing a unicorn.  
@@ -194,8 +190,3 @@ If you’re curious about the next steps, consider exploring:
 - **Post‑processing** โดยใช้ regular expressions เพื่อล้างข้อผิดพลาด OCR ที่พบบ่อย (เช่น “0” กับ “O”).
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและผลลัพธ์ OCR ของคุณใสเหมือนคริสตัลเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

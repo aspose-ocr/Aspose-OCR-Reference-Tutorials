@@ -31,10 +31,6 @@ title: Text aus Bild mit Java OCR erkennen – Komplettanleitung
 url: /de/java/ocr-operations/recognize-text-from-image-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild mit Java OCR erkennen – Komplett‑Guide
 
 Haben Sie jemals **Text aus einem Bild erkennen** müssen, waren sich aber nicht sicher, welche Java‑API gemischte Sprachbilder verarbeiten kann? Sie sind nicht allein – Entwickler stoßen ständig auf mehrsprachige Scans, Quittungen oder Schilder, die sich nicht mit einer einzigen Spracheinstellung abdecken lassen.  
@@ -216,8 +212,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Text aus Bild mit Aspose OCR erkennen – Vollständiges Java‑OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Text aus Bild mit Aspose.OCR im Erkennungs‑Bereich‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

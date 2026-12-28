@@ -49,10 +49,6 @@ title: 如何在图像上运行 OCR 并识别手写文本
 url: /zh/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在图像上运行 OCR 并识别手写文本
 
 是否曾经需要从照片中**识别手写文本**，却总是得到乱码？你并非唯一遇到这种情况的人。在许多项目中——收据拍摄应用、笔记应用或归档工具——手写 OCR 可能感觉像在追逐一个移动的目标。  
@@ -307,10 +303,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java 示例 识别图像中的文本 Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [在 Java 中预处理图像 OCR 提升准确率提取文本](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [如何在 Java 中为 OCR 启用 GPU 识别图像文本](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

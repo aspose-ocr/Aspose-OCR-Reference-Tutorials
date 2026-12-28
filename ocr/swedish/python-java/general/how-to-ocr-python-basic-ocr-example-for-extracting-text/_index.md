@@ -23,10 +23,6 @@ title: hur man OCR:ar i Python – Grundläggande OCR-exempel för att extrahera
 url: /sv/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man OCR:ar i Python – Grundläggande OCR‑exempel för att extrahera text
 
 Har du någonsin funderat **hur man OCR:ar i Python** när du har en skannad TIFF liggande på skrivbordet? Du är inte den enda som stirrar på en hög bildfiler och frågar: “Hur får jag orden ur detta?” Den goda nyheten är att förvandla en bild till ren text är en barnlek med rätt bibliotek och några tydliga steg.
@@ -187,8 +183,3 @@ Känn dig fri att experimentera – byt ut OCR‑bakänden, justera förbehandli
 Har du frågor om kantfall, språkpaket eller prestandaoptimering? Lämna en kommentar nedan, och lycka till med kodandet! 
 
 ![hur man OCR:ar i Python‑exempel](/images/ocr-python-example.png "Skärmbild av hur man OCR:ar i Python‑skriptets utskrift")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

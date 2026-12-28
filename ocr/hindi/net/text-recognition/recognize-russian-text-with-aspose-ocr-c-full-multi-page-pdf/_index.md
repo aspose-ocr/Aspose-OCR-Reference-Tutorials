@@ -24,10 +24,6 @@ title: Aspose OCR C# के साथ रूसी टेक्स्ट को 
 url: /hi/net/text-recognition/recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# के साथ रूसी टेक्स्ट पहचानें – पूर्ण मल्टी‑पेज PDF ट्यूटोरियल
 
 क्या आपको कभी **रूसी टेक्स्ट पहचानने** की ज़रूरत पड़ी है किसी ऐसे PDF में जिसमें कई भाषाएँ मिश्रित हों, और आप यह जानना चाहते थे कि हर पेज के लिए अलग टूल निकालने की ज़रूरत बिना कैसे करें? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के प्रोजेक्ट्स में आपको एक ही PDF मिलता है जिसमें अंग्रेज़ी, रूसी, और यहाँ‑तक कि चीनी भी अलग‑अलग पेजों पर हो, और आप फिर भी एक साफ़ टेक्स्ट आउटपुट चाहते हैं।
@@ -218,8 +214,3 @@ ocrEngine.Settings.Language = lang;
 इस पैटर्न को बड़े डॉक्यूमेंट्स, एरर हैंडलिंग जोड़ने, या सर्च इंडेक्स में परिणाम प्लग करने के लिए अनुकूलित करें। मुख्य विचार—पेज‑दर‑पेज भाषा चयन—वही रहता है, और यही मिश्रित‑भाषा PDFs में विश्वसनीय **रूसी टेक्स्ट पहचानने** को संभव बनाता है।
 
 अगर आपका केस अलग है, जैसे PDFs के बजाय इमेज स्कैन करना, तो वही इंजन काम करेगा; बस `OcrImage.FromFile` को `OcrImage.FromStream` या `FromBitmap` से बदलें। Happy coding, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

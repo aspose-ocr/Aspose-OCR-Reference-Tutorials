@@ -53,10 +53,6 @@ title: Kép előfeldolgozása OCR-hez – Teljes Python útmutató
 url: /hu/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – Complete Python Guide
 
 Ever wondered how to **preprocess image for OCR** so that the text comes out crystal‑clear? You’re not alone—many developers hit a wall when the OCR engine spits out garbled characters, especially with skewed or noisy Cyrillic scans. The good news? A well‑crafted image preprocessing pipeline can boost recognition rates dramatically.
@@ -286,8 +282,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ferdeségi szög kiszámítása OCR képelőfeldolgozáshoz](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: rozpoznawanie tekstu z obrazu – Java OCR z przyspieszeniem GPU
 url: /pl/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu – Java OCR z przyspieszeniem GPU
 
 Czy kiedykolwiek próbowałeś rozpoznać tekst z obrazu i otrzymałeś zniekształcony wynik? Nie jesteś sam. W wielu projektach — czy to digitalizujesz paragony, skanujesz paszporty, czy pobierasz dane z etykiet produktów — jakość OCR może decydować o sukcesie całego procesu.  
@@ -204,8 +200,3 @@ Właśnie omówiliśmy wszystko, co potrzebne, aby **recognize text from image**
 Gotowy na kolejne wyzwanie? Spróbuj połączyć ten potok OCR z wstawianiem do bazy danych lub przekazać wyniki do modelu przetwarzania języka naturalnego w celu automatycznej kategoryzacji. Możliwości są nieograniczone, a podstawowy wzorzec — **load image for OCR → enable GPU → recognize → extract** — pozostaje ten sam.
 
 Jeśli napotkasz problemy, sprawdź wersję sterownika CUDA, upewnij się, że JAR Aspose OCR pasuje do Twojego JDK i pamiętaj o zwolnieniu silnika po każdej partii. Szczęśliwego kodowania i niech Twój OCR będzie zawsze precyzyjny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

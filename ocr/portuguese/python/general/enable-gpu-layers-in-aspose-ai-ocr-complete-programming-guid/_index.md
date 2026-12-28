@@ -31,10 +31,6 @@ title: Ativar Camadas GPU no Aspose AI OCR – Guia Completo de Programação
 url: /pt/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar Camadas GPU no Aspose AI OCR – Guia Completo de Programação
 
 Já se perguntou como **habilitar camadas GPU** ao executar OCR aprimorado com Aspose AI? Em resumo, você pode descarregar as primeiras camadas do transformer para a placa gráfica, o que costuma reduzir o tempo de inferência pela metade. Este guia mostra todo o processo — desde puxar o modelo **download model HuggingFace**, até **configure LLM model**, e finalmente **improve OCR accuracy** com um pequeno pós‑processador de correção ortográfica.
@@ -242,8 +238,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

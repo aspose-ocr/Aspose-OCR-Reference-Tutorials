@@ -35,10 +35,6 @@ title: Python에서 로컬 AI 모델 나열 – 단계별 가이드
 url: /ko/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 로컬 AI 모델 목록 보기 – 단계별 가이드
 
 개발 머신에서 **로컬 AI 모델을 목록화**해야 할 경우, 이 튜토리얼은 정확한 방법을 보여줍니다. AI 모델이 초기화되었는지 확인하고, 모델이 없을 때 자동 다운로드를 트리거하며, 마지막으로 모델이 저장된 디렉터리를 표시하는 방법을 배울 수 있습니다.
@@ -244,7 +240,6 @@ Model directory: /home/user/.ai/models
 
 코드를 여러분이 사용하는 특정 SDK에 맞게 자유롭게 수정하고, 로깅, 오류 처리, 다중 모델 선택 로직 등을 추가해 보세요. 즐거운 모델링 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -252,8 +247,3 @@ Model directory: /home/user/.ai/models
 - [Python으로 머신러닝 모델 목록 보기 – 빠른 가이드](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Python에서 기계 학습 모델 목록 – 빠른 가이드](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Python으로 자동 학습 모델 목록 – 빠른 가이드](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

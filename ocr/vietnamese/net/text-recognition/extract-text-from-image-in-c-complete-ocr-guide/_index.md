@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR
 url: /vi/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào có thể xử lý một tệp TIFF khổng lồ mà không bị treo? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như số hoá hoá đơn hoặc lưu trữ sách đã quét—khả năng tải hình ảnh cho OCR và sau đó nhận dạng văn bản từ TIFF nhanh chóng trở thành tính năng quyết định.
@@ -176,8 +172,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Bây giờ bạn đã có một ví dụ hoàn chỉnh, từ đầu đến cuối mà **trích xuất văn bản từ hình ảnh** bằng Aspose OCR trong C#. Bằng cách tải hình ảnh cho OCR, gọi engine để nhận dạng văn bản từ TIFF, và xử lý các kịch bản GPU vs. CPU, tutorial này cung cấp cho bạn nền tảng sẵn sàng cho sản xuất mà bạn có thể điều chỉnh cho hoá đơn, hộ chiếu, hoặc bất kỳ tài liệu quét nào.
 
 Tiếp theo gì? Hãy thử thay thế TIFF bằng PDF đa trang, thử nghiệm các gói ngôn ngữ tùy chỉnh, hoặc đưa đầu ra vào pipeline xử lý ngôn ngữ tự nhiên để trích xuất dữ liệu tự động. Không gì là không thể—chúc bạn lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

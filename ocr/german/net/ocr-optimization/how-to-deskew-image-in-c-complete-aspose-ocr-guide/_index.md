@@ -55,10 +55,6 @@ title: Wie man ein Bild in C# entzerrt – vollständiger Aspose.OCR-Leitfaden
 url: /de/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in C# deskewt – Vollständiger Aspose.OCR‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Bilddateien deskewt**, bevor man sie in eine OCR‑Engine einspeist? Sie sind nicht allein. Gescannte Dokumente kommen häufig schräg an, und diese kleine Drehung kann die Erkennungsergebnisse stark beeinträchtigen. Die gute Nachricht? Mit Aspose.OCR können Sie Bilder (deskew) und bereinigen – und das mit nur wenigen Zeilen C#.
@@ -282,8 +278,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bild‑Erkennung ausführen](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Wie man den Schwellenwert in OCR‑Bild‑Erkennung setzt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

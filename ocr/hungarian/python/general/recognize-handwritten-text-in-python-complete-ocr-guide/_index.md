@@ -46,10 +46,6 @@ title: Kézírásos szöveg felismerése Pythonban – Teljes OCR útmutató
 url: /hu/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kézírásos szöveg felismerése Pythonban – Teljes OCR útmutató
 
 Valaha is szükséged volt **kézírásos szöveg felismerésére** egy fényképről a megbeszélés jegyzeteiből, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. A jegyzetek digitalizálásának világában egy gyors vázlat kereshető szöveggé alakítása varázslatnak tűnhet – amíg ténylegesen nem látod a kódot futni.
@@ -241,8 +237,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képről szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

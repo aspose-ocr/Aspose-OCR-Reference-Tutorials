@@ -52,10 +52,6 @@ title: जावा में टेक्स्ट इमेज को पह�
 url: /hi/java/ocr-basics/recognize-text-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में टेक्स्ट इमेज को पहचानें – पूर्ण Aspose OCR गाइड
 
 क्या आपने कभी सोचा है कि **recognize text image** फ़ाइलों को सीधे अपने Java एप्लिकेशन से कैसे पहचाना जाए? शायद आपके पास स्कैन किए हुए रसीदों का एक बैच, PNG स्क्रीनशॉट्स की एक ढेर, या एक PDF है जिसे इमेज में बदल दिया गया है, और आपको मैन्युअल कॉपी‑पेस्टिंग के बिना कच्चे अक्षर चाहिए। यह एक आम समस्या है, विशेषकर जब आप डेटा एंट्री को ऑटोमेट करना चाहते हैं या एक सर्चेबल आर्काइव बनाना चाहते हैं।
@@ -289,8 +285,3 @@ public class SimpleOcr {
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak použít OCR v Javě – Extrahovat text z obrázku s opravou pravopi
 url: /cs/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Javě – Extrahovat text z obrázku s opravou pravopisu
 
 Už jste se někdy zamysleli **jak používat OCR** k převodu rozmazané fotografie účtenky na čistý, prohledávatelný text? Nejste v tom sami. V mnoha projektech—aplikacích pro sledování výdajů, pipelinech pro digitalizaci faktur nebo dokonce rychlém skriptu pro zapisování poznámek—získání spolehlivého textu z obrázku je první překážkou.  
@@ -210,8 +206,3 @@ Odtud zvažte propojení této logiky s databázovým zápisem, REST endpointem 
 Šťastné programování a ať jsou vaše OCR výsledky vždy čistší než vaše kávou znečištěné účtenky! 
 
 ![how to use ocr diagram showing image → OCR engine → corrected text flow]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

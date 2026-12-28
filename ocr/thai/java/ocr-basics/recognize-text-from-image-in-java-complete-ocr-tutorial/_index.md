@@ -21,10 +21,6 @@ title: การจดจำข้อความจากภาพใน Java �
 url: /th/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพใน Java – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าไลบรารี Java ตัวไหนจะทำงานหนักได้? คุณไม่ได้อยู่คนเดียว. นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องดึงข้อมูลจากใบแจ้งหนี้หรือใบเสร็จที่สแกน  
@@ -230,8 +226,3 @@ for (OcrWord word : ocrResult.getWords()) {
 ต่อไปทำอะไร? ลองขยายโซลูชัน:
 
 - แยกข้อความที่จดจำได้เป็นฟิลด์โครงสร้าง (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Aspose AI के साथ मॉडल कैसे सूचीबद�
 url: /hi/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI के साथ मॉडल सूचीबद्ध कैसे करें – पूर्ण गाइड
 
 Aspose AI के साथ मॉडल सूचीबद्ध करने का प्रश्न तब उठता है जब आप Python में बड़े भाषा मॉडल के साथ प्रयोग करना शुरू करते हैं। इस ट्यूटोरियल में हम **auto download** को सक्षम करने, स्थानीय कैश को कॉन्फ़िगर करने, और Hugging Face से सीधे मॉडल खींचने की प्रक्रिया को देखेंगे—ताकि आप फ़ाइलों को मैन्युअल रूप से खोजे बिना तुरंत शुरू कर सकें।
@@ -279,8 +275,3 @@ if __name__ == "__main__":
 - [Aspose.OCR for .NET में List के साथ OCR इमेजेज को बैच करने का तरीका](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Java में Aspose OCR लाइसेंस सेट करने और सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

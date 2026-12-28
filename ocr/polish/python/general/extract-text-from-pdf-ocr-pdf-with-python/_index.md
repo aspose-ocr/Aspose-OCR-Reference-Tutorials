@@ -23,10 +23,6 @@ title: Wyodrębnij tekst z PDF – OCR PDF w Pythonie
 url: /pl/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PDF – OCR PDF w Pythonie
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z PDF**, a plik był jedynie zeskanowanym obrazem? Nie jesteś sam — wielu programistów napotyka ten problem, próbując przekształcić PDF‑y w dane przeszukiwalne. Dobra wiadomość? Dzięki Aspose OCR for Python możesz konwertować zeskanowany tekst PDF w kilku linijkach kodu, a nawet uruchomić **przetwarzanie wsadowe OCR PDF**, gdy masz dziesiątki plików do obsłużenia.
@@ -212,8 +208,3 @@ engine.dispose()
 ## Pełny przykład od początku do końca
 
 Łącząc wszystkie elementy, oto kompletny skrypt:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

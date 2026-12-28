@@ -44,10 +44,6 @@ title: كيفية استيراد OCR في بايثون – دليل Aspose OCR C
 url: /ar/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استيراد OCR في بايثون – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيفية استيراد OCR** في مشروع بايثون دون أن تفقد أعصابك؟ لست وحدك. يواجه العديد من المطورين عقبة عندما تكون السطر الأول من الكود `import …` ويظهر المترجم خطأ غامض. الخبر السار؟ مع **Aspose OCR Cloud SDK** العملية شبه خالية من الألم، ويمكنك حتى التحقق من النسخة المثبتة بسطر واحد.
@@ -178,8 +174,3 @@ Aspose OCR Cloud SDK version: 23.5.0
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

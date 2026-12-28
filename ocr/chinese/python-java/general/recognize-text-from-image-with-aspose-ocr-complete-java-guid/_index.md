@@ -23,10 +23,6 @@ title: 使用 Aspose OCR 从图像识别文本 – 完整 Java 指南
 url: /zh/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 识别图像文字 – 完整 Java 指南
 
 是否曾需要**识别图像中的文字**，但不确定哪个库能提供可靠的结果？你并不孤单——许多开发者在首次尝试从扫描的 PDF、收据或实验报告中提取数据时都会遇到这个难题。好消息是，Aspose OCR for Java 让整个过程变得轻而易举，你甚至可以仅用几行代码**将图像转换为文字**。
@@ -210,8 +206,3 @@ import java.io.File;
 ![控制台中 OCR 结果的截图 – 识别图像文字](/images/ocr_console_result.png "识别图像文字示例")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

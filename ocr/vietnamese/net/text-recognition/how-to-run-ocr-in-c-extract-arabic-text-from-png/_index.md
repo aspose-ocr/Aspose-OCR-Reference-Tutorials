@@ -24,10 +24,6 @@ title: Cách chạy OCR trong C# – Trích xuất văn bản tiếng Ả Rập 
 url: /vi/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trong C# – Trích xuất văn bản tiếng Ả Rập từ PNG
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một bức ảnh chứa ký tự tiếng Ả Rập chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần **trích xuất văn bản tiếng Ả Rập** từ một tệp PNG nhưng không biết thư viện nào sẽ xử lý các script từ phải sang trái mà không gặp rắc rối.  
@@ -220,8 +216,3 @@ Chúng tôi đã trình bày **cách chạy OCR** trong C# từ đầu đến cu
 Bước tiếp theo? Hãy thử thay `OcrLanguage.Arabic` bằng Korean hoặc Serbian Cyrillic để xem sức mạnh đa ngôn ngữ của thư viện. Thử nghiệm các cờ tiền xử lý để nâng cao độ chính xác trên các bản quét nhiễu, hoặc tích hợp quy trình OCR vào một API web để người dùng có thể tải lên ảnh và nhận kết quả văn bản ngay lập tức.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn rõ ràng như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Загрузка файла изображения и извлечени�
 url: /ru/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка файла изображения и извлечение текста чека с помощью GPU OCR в C#
 
 Когда‑нибудь вам нужно было **load image file** и получить точный текст из чека, но вы застряли на этапе OCR? Вы не одиноки. Во многих реальных приложениях — трекерах расходов, системах учёта запасов или даже простых ботах для сканирования чеков — возможность быстро прочитать изображение чека может стать решающим фактором.  
@@ -231,8 +227,3 @@ gpuEngine.Language = OcrLanguage.French;
 Теперь, когда вы освоили основы, можно исследовать:
 
 * **Fine‑tuning OCR accuracy** — поэкспериментировать с `gpuEngine.RecognitionOptions`, например `EnableDeskew` или `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: استخراج النص من PNG – OCR سريع ومتوازي باست
 url: /ar/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من PNG – OCR متوازي سريع باستخدام بايثون
 
 هل احتجت يوماً إلى **استخراج النص من ملفات PNG** لكن وجدت أن OCR أحادي الخيط بطيء جداً؟ لست وحدك. سواء كنت تقوم برقمنة مجموعة من الإيصالات الممسوحة ضوئياً أو تحويل شرائح المحاضرات إلى ملفات PDF قابلة للبحث، فإن عنق الزجاجة عادةً ما يكون خطوة OCR نفسها.
@@ -244,8 +240,3 @@ python parallel_ocr.py
 تذكر، المفتاح للحصول على OCR عالي الأداء ليس مجرد محرك أسرع—بل أيضًا حول إمداد ذلك المحرك بالعمل بطريقة تعظم التوازي. باستخدام النمط الموضح هنا، يمكنك معالجة العشرات أو حتى مئات من مسحات PNG بأقل تغييرات في الكود.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

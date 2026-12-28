@@ -23,10 +23,6 @@ title: Rozpoznat hindský text v C# pomocí Aspose OCR
 url: /cs/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat hindské texty v C# pomocí Aspose OCR
 
 Už jste někdy potřebovali **rozpoznat hindské texty** ze skenovaného účtenky, ale nebyli jste si jisti, která knihovna zvládne ne‑latinský skript? Nejste v tom sami. V mnoha projektech není největší překážkou samotný OCR engine – jde o to, jak *nastavit OCR jazyk*, aby se stáhl a uložil správný model.
@@ -215,8 +211,3 @@ Klíčové body jsou:
 Odtud můžete experimentovat s dávkovým zpracováním, integrovat překladové API nebo dokonce vytvořit malý desktopový skener, který automaticky získá hindská data z účtenek.
 
 Máte otázky ohledně zpracování nízkokvalitních skenů nebo kombinování více jazykových balíčků? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

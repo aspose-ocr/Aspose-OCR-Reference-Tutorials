@@ -22,10 +22,6 @@ title: Cách chỉnh nghiêng ảnh cho OCR – Hướng dẫn C# đầy đủ
 url: /vi/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Hướng Lại Ảnh cho OCR – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách định hướng lại ảnh** trước khi đưa vào công cụ OCR chưa? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp phải vấn đề khi ảnh quét hơi nghiêng, nhiễu, hoặc khó đọc. Tin tốt là gì? Với Aspose OCR, bạn có thể làm thẳng, làm sạch và sau đó trích xuất văn bản chỉ trong vài dòng C#.
@@ -243,8 +239,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm **bước phát hiệ
 Chúc lập trình vui vẻ, và mong ảnh của bạn luôn thẳng hoàn hảo! 
 
 ![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

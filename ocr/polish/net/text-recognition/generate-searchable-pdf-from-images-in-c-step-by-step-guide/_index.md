@@ -25,10 +25,6 @@ title: Generowanie przeszukiwalnego PDF z obrazów w C# – przewodnik krok po k
 url: /pl/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie przeszukiwalnego PDF z obrazów w C# – Kompletny samouczek
 
 Kiedykolwiek potrzebowałeś **generować przeszukiwalny PDF** z zeskanowanego obrazu, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — większość programistów napotyka tę przeszkodę, gdy po raz pierwszy spotyka OCR. Dobra wiadomość? Z Aspose OCR możesz **wyodrębnić tekst z obrazu**, **wyświetlić zwykły tekst** i **przekształcić obraz do PDF** w zaledwie kilku linijkach C#.
@@ -215,8 +211,3 @@ To wszystko mieści się w kompaktowym, samodzielnym programie, który możesz s
 ---
 
 **Miłego kodowania!** Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej lub sprawdź dokumentację Aspose OCR po głębsze informacje. Twój kolejny projekt — czy to fakturowanie, archiwizacja, czy budowanie przeszukiwalnej bazy wiedzy — stał się znacznie prostszy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

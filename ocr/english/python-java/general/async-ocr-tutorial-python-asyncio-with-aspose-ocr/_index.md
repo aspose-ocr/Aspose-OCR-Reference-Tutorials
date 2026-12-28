@@ -44,10 +44,6 @@ title: Async OCR Tutorial – Python asyncio with Aspose OCR
 url: /python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Async OCR Tutorial – Python asyncio with Aspose OCR
 
 Ever wondered how to run optical character recognition without blocking your app? In an **async OCR tutorial** you’ll see exactly that—non‑blocking text extraction using Python’s `asyncio` and the Aspose OCR library.  
@@ -229,14 +225,8 @@ Feel free to experiment: try feeding PDFs, adjust language settings, or hook the
 
 Happy coding, and may your text extraction be ever swift!
 
-
 ## What Should You Learn Next?
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,12 +40,6 @@ url: /tr/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL'den Metin Çıkarma Aspose.OCR for Java
 
 Bu uygulamalı **Aspose OCR Java tutorial**'da, sadece birkaç satır kodla **URL**'de barındırılan görüntülerden metin çıkarmayı keşfedeceksiniz. Kılavuzun sonunda, bir web adresinden doğrudan bir görüntüyü indiren, Aspose.OCR'un yüksek doğruluklu motorunu çalıştıran ve hem düz metin hem de ayrıntılı JSON meta verilerini döndüren hazır bir Java kod parçacığına sahip olacaksınız. Bu iş akışı, web tarayıcıları, otomatik belge hatları veya çevrimiçi resimleri aranabilir metne dönüştürmesi gereken herhangi bir sistem için idealdir.
@@ -190,10 +184,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Tam OCR Eğitimi
 url: /tr/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# – Tam OCR Öğreticisi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz ama hangi kütüphanenin hız *ve* doğruluk sağlayacağını bilmiyor muydunuz? Yalnız değilsiniz—birçok geliştirici belge‑dijitalleştirme boru hatları oluştururken bu duvara çarpar. İyi haber? Aspose OCR ile neredeyse her bitmap'ten metin çekebilir ve birkaç satır kodla arka planda GPU hızlandırmasının çalıştığını duyabilirsiniz.
@@ -201,8 +197,3 @@ C: `RecognizeImage`i çağırmadan önce `ocrEngine.Language = OcrLanguage.Spani
 Artık **C# OCR öğreticisi** sayesinde bir görüntüden **metin nasıl çıkarılır** gösteren sağlam bir kaynağa sahipsiniz, GPU hızlandırmasını kullanıyor ve çok sayfalı dosyaları sorunsuz bir şekilde işliyor. Yukarıdaki adımları izleyerek Aspose OCR'yi herhangi bir .NET projesine entegre edebilir ve resimleri kısa sürede aranabilir, düzenlenebilir metne dönüştürmeye başlayabilirsiniz.
 
 Bir sonraki meydan okumaya hazır mısınız? Performans farkını görmek için GPU bayrağını kapatın ya da PNG veya JPEG gibi farklı görüntü formatlarıyla deney yapın. Gökyüzü sınır—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

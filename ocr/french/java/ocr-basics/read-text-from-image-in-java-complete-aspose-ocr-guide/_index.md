@@ -68,10 +68,6 @@ title: Guide d'utilisation d'image to text java avec Aspose OCR
 url: /fr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser image to text java avec le guide Aspose OCR
 
 Vous avez déjà eu besoin de **lire le texte d'une image** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — les développeurs demandent constamment « Comment puis‑je convertir image to text sans me tirer les cheveux ? ». La bonne nouvelle, c'est qu'avec Aspose OCR pour Java vous pouvez réaliser **image to text java** en seulement quelques lignes de code. Dans ce **tutoriel java OCR**, nous parcourrons tout le processus, du chargement d'un fichier PNG à l'obtention d'une sortie propre et orthographiée.
@@ -206,11 +202,6 @@ Des questions, des scénarios particuliers ou des astuces à partager ? Laisse
 **Testé avec :** Aspose OCR pour Java 24.11  
 **Auteur :** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 
@@ -313,11 +304,3 @@ public class FullOcrDemo {
 - [Java Ocr Example Load Image And Recognize Text With Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java Convert Image To Html Full Step By Step Guid](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

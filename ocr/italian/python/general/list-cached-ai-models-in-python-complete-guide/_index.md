@@ -73,10 +73,6 @@ title: Elenco dei modelli AI nella cache in Python – Guida completa
 url: /it/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenca i Modelli AI nella Cache in Python – Guida Completa
 
 Ti sei mai chiesto come **elencare i modelli AI nella cache** sul tuo workstation senza dover setacciare cartelle oscure? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono verificare quali modelli sono già memorizzati localmente, soprattutto quando lavorano con larghezza di banda limitata o distribuzioni offline. In questo tutorial vedrai un modo rapido e senza fronzoli per interrogare l'AI SDK, stampare il contenuto della cache e scoprire esattamente dove si trovano quei file.
@@ -302,8 +298,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come elaborare in batch immagini OCR con List in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Come estrarre testo da archivi ZIP usando Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

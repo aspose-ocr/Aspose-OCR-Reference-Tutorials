@@ -22,10 +22,6 @@ title: Aspose के साथ C# में OCR भाषा मॉडल डा
 url: /hi/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR भाषा मॉडल डाउनलोड – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **OCR भाषा मॉडल** फ़ाइलें तुरंत डाउनलोड करने की ज़रूरत पड़ी है लेकिन प्रक्रिया को स्वचालित करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब वे अरबी, हिंदी, रूसी या किसी अन्य लिपि को सपोर्ट करने की कोशिश करते हैं बिना मैन्युअल रूप से रिसोर्स पैक्स खोजे।
@@ -236,8 +232,3 @@ namespace AsposeOcrDemo
 - **Azure Blob Storage के साथ इंटीग्रेशन** ताकि कई सर्वरों में कैश्ड मॉडल्स को साझा किया जा सके।  
 
 बिना हिचकिचाए प्रयोग करें, अपना खुद का एरर हैंडलिंग जोड़ें, या यहां तक कि एक रैपर लाइब्रेरी योगदान दें जो पूरी टीम के लिए डाउनलोड‑एंड‑कैश लॉजिक को एब्स्ट्रैक्ट करे। कोडिंग का आनंद लें, और स्मूद OCR अनुभव का मज़ा उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

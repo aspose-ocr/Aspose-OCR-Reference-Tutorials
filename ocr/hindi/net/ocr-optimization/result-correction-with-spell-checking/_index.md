@@ -15,10 +15,6 @@ url: /hi/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियों में स्पेल चेकिंग के साथ OCR सटीकता में सुधार
 
 जब आप ऑप्टिकल कैरेक्टर रिकग्निशन (OCR) के साथ काम करते हैं, तो अंतिम लक्ष्य **OCR सटीकता में सुधार** करना है ताकि निकाला गया टेक्स्ट मूल छवि से पूरी तरह मेल खाए। गलत वर्तनी वाले शब्द अक्सर त्रुटियों का स्रोत होते हैं, विशेष रूप से जब स्रोत छवि शोरयुक्त हो या असामान्य फ़ॉन्ट्स हों। Aspose.OCR for .NET बिल्ट‑इन स्पेल‑चेकिंग क्षमताएँ प्रदान करता है जो न केवल उन गलतियों को सुधारता है बल्कि आपको कस्टम शब्दकोशों के साथ इंजन को विस्तारित करने की अनुमति भी देता है। इस ट्यूटोरियल में आप सीखेंगे कि स्पेल चेकिंग का उपयोग करके OCR परिणामों को कैसे बढ़ाया जाए, पहले‑और‑बाद का आउटपुट देखें, और अपनी विशिष्ट भाषा आवश्यकताओं के अनुसार सुधार प्रक्रिया को कैसे अनुकूलित किया जाए।
@@ -168,10 +164,3 @@ A5: समुदाय समर्थन और मार्गदर्शन 
 **अंतिम अपडेट:** 2026-04-29  
 **परीक्षित संस्करण:** Aspose.OCR for .NET latest version  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

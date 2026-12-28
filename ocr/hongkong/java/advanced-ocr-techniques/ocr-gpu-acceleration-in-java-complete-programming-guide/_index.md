@@ -52,10 +52,6 @@ title: Java 中的 OCR GPU 加速 – 完整程式設計指南
 url: /zh-hant/java/advanced-ocr-techniques/ocr-gpu-acceleration-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR GPU 加速於 Java – 完整程式指南
 
 有沒有想過 **ocr gpu acceleration** 如何在文字提取流程中節省幾秒鐘？如果你曾經手動捲動掃描 PDF 的頁面，或是為慢速僅 CPU 的 OCR 而苦惱，你並不孤單。只需幾行 Java 程式碼，你就能快速 **recognize text from image** 檔案，即使是大型 JPG 也不例外。
@@ -249,8 +245,3 @@ $ mvn compile exec:java -Dexec.mainClass=GpuExample
 - [使用 Aspose OCR 辨識影像文字 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR 偵測區域模式提取影像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

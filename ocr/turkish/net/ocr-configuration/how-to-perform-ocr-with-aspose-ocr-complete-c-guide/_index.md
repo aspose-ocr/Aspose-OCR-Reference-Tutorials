@@ -52,10 +52,6 @@ title: Aspose.OCR ile OCR Nasıl Yapılır – Tam C# Rehberi
 url: /tr/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR ile OCR Nasıl Yapılır – Tam C# Kılavuzu
 
 Tarayıcıdan alınan bir faturada **OCR nasıl yapılır** diye hiç merak ettiniz mi, çok fazla tekrarlayan kod yazmadan? Tek başınıza değilsiniz. Birçok geliştirici, özellikle çıktının kolay tüketilebilmesi için JSON olması gerektiğinde, görüntülerden metin çıkarmak zorunda kaldıklarında bir duvara çarpar.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Görüntü Tanıma'da JSON Sonucu İçin Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET ile Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

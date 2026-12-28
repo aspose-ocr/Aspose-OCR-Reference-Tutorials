@@ -54,10 +54,6 @@ title: Cấu hình mô hình OCR Aspose – Hướng dẫn Python đầy đủ
 url: /vi/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình mô hình Aspose OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách cấu hình mô hình Aspose OCR** sao cho nó hoạt động ngay lập tức chưa? Có thể bạn đã đọc tài liệu, bối rối và nghĩ: “Có cách nào đơn giản hơn để đưa mô hình lên máy của mình mà không phải tải thủ công không?” Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quá trình thiết lập, và thậm chí sẽ chỉ cho **cách bật tải tự động mô hình** để bạn không còn phải tìm kiếm tệp nữa.
@@ -231,8 +227,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

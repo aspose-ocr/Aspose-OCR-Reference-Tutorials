@@ -31,10 +31,6 @@ title: Εκτέλεση OCR σε εικόνα και ανίχνευση ορθο
 url: /el/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα και ανίχνευση λανθασμένων λέξεων σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **εκτελέσετε OCR σε εικόνα** αρχεία χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Είτε ψηφιοποιείτε παλιά γράμματα, σαρώνετε αποδείξεις, είτε δημιουργείτε μια έξυπνη ροή εργασίας εγγράφων, η εξαγωγή καθαρού κειμένου από εικόνες είναι το πρώτο εμπόδιο. Τα καλά νέα; Με το Aspose.OCR μπορείτε να δημιουργήσετε μια λύση σε λίγα λεπτά, και το επιπλέον είναι ότι μπορείτε επίσης **να ανιχνεύσετε λανθασμένες λέξεις** και **να λάβετε προτάσεις ορθογραφίας** στην ίδια εκτέλεση.
@@ -234,8 +230,3 @@ class SpellCheckDemo
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

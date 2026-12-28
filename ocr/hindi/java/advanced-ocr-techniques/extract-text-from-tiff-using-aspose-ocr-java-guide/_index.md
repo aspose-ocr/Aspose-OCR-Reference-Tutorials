@@ -33,10 +33,6 @@ title: Aspose OCR Java का उपयोग करके TIFF से टेक
 url: /hi/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff से टेक्स्ट निकालें Aspose OCR Java – गाइड
 
 क्या आपको कभी **tiff से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन प्रक्रिया बहुत धीमी लग रही थी? आप अकेले नहीं हैं। जब आप एक मल्टी‑पेज TIFF को सिंगल‑थ्रेडेड OCR इंजन में डालते हैं, तो प्रतीक्षा समय अनंत जैसा महसूस हो सकता है—विशेषकर बैच‑प्रोसेसिंग परिदृश्य में।
@@ -161,8 +157,6 @@ ocrEngine.setEnableStreaming(true);
 
 सिंगल‑फ़ाइल डेमो सीखने के लिए बढ़िया है, लेकिन प्रोडक्शन में अक्सर बैच प्रोसेसिंग की आवश्यकता होती है। नीचे एक हल्का एक्सटेंशन है जो डायरेक्टरी को स्कैन करता है, थ्रेड‑पूल बनाता है, और प्रत्येक फ़ाइल पर OCR इंजन को एक साथ चलाता है। यह एप्लिकेशन स्तर पर **parallel OCR processing** को दर्शाता है।
 
-
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -170,8 +164,3 @@ ocrEngine.setEnableStreaming(true);
 - [छवि से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR मूल बातें](/ocr/english/java/ocr-basics/)
 - [छवि से टेक्स्ट निकालें Java में Aspose.OCR Detect Areas Mode के साथ](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [URL से छवि से टेक्स्ट निकालने का तरीका Aspose.OCR for Java का उपयोग करके](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

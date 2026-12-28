@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trong C# – Hướng dẫn từng bước
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bức ảnh vừa chụp bằng điện thoại chưa? Có thể bạn cần lấy văn bản trên biển chỉ dẫn từ một file JPEG cho ứng dụng định vị, hoặc bạn có một loạt hợp đồng đã quét và muốn chuyển chúng thành văn bản có thể tìm kiếm. Nói ngắn gọn, bạn muốn *trích xuất văn bản từ hình ảnh* mà không cần gửi bất cứ dữ liệu nào lên đám mây.
@@ -248,8 +244,3 @@ Trong hướng dẫn này, chúng ta đã đề cập **cách thực hiện OCR*
 Bạn có thể tùy chỉnh cài đặt ngôn ngữ, xử lý batch thư mục, hoặc kết nối đầu ra vào một web API. OCR là một khối xây dựng; sức mạnh thực sự đến khi bạn dệt nó vào các quy trình lớn hơn.
 
 Chúc lập trình vui vẻ, và hy vọng ảnh của bạn luôn rõ nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

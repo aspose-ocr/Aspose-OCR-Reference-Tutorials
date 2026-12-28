@@ -20,10 +20,6 @@ title: Trích xuất văn bản từ hình ảnh và chuyển sang JSONL – Hư
 url: /vi/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh và Chuyển đổi sang JSONL – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **extract text from image** nhưng không chắc thư viện nào sẽ cho bạn đầu ra sạch sẽ, có cấu trúc? Bạn không phải là người duy nhất. Trong nhiều dự án xử lý biên lai hoặc số hoá tài liệu, nút thắt là chuyển đổi bitmap thành văn bản có thể tìm kiếm *và* định dạng có thể đọc được bởi máy.
@@ -251,8 +247,3 @@ Bạn hiện có một giải pháp toàn diện, đầu‑cuối cho việc **e
 Hãy thử với các biên lai, hoá đơn hoặc mẫu quét của bạn—xem engine OCR biến pixel thành dữ liệu có thể tìm kiếm, cấu trúc theo dòng trong vài giây. Nếu gặp các trường hợp đặc biệt (ví dụ, ảnh quét lệch hoặc văn bản đa ngôn ngữ), hãy xem lại phần *RecognitionOptions* và điều chỉnh ngôn ngữ hoặc các bước tiền xử lý.
 
 Chúc lập trình vui vẻ, và chúc pipeline dữ liệu của bạn luôn sạch sẽ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

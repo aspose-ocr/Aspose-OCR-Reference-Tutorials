@@ -23,10 +23,6 @@ title: Загрузка изображения для OCR в Java – поша�
 url: /ru/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка изображения для OCR в Java – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **load image for OCR**, но вы не знали, какие вызовы использовать? Вы не одиноки — большинство разработчиков сталкиваются с этим, когда приходит первое изображение, а OCR‑движок выглядит озадаченным. Хорошая новость в том, что решение довольно простое, как только вы знаете правильные шаги.
@@ -202,8 +198,3 @@ Total: $1,250.00
 Далее попробуйте поэкспериментировать с различными форматами изображений (TIFF, BMP) или добавить шаг предобработки с OpenCV, чтобы повысить точность на шумных сканах. И если вам интересно обрабатывать несколько страниц, расширьте цикл в `RoiOcrExample`, чтобы перебирать индексы страниц.
 
 Счастливого кодинга, и пусть результаты вашего OCR всегда будут кристально чистыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

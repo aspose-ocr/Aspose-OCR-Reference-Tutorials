@@ -24,10 +24,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Aspose 
 url: /th/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ – บทแนะนำ Aspose OCR อย่างครบถ้วน
 
 เคยต้องการ **สร้าง PDF ที่ค้นหาได้** จากไฟล์ TIFF ที่สแกนแล้วแต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในกระบวนการทำงานของหลายสำนักงาน ความสามารถในการ **recognize text from image** และการฝังฟอนต์ใน PDF เป็นฟีเจอร์ที่สำคัญโดยเฉพาะเมื่อคุณต้องปฏิบัติตามมาตรฐาน PDF/A‑2b สำหรับการเก็บถาวร  
@@ -215,8 +211,3 @@ class Program
 - ตรวจสอบการฝังฟอนต์และการปฏิบัติตามหากจำเป็น.
 
 นี่คือทั้งหมด คุณตอนนี้มีวิธีที่เชื่อถือได้และพร้อมใช้งานในผลิตภัณฑ์เพื่อ **convert scanned image to pdf**, ทำให้ข้อความสามารถค้นหาได้และเอกสารยังคงพร้อมใช้งานในอนาคต. โค้ดดิ้งอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

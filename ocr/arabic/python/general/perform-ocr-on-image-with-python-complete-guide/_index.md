@@ -22,10 +22,6 @@ title: إجراء التعرف الضوئي على الحروف في الصور�
 url: /ar/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على صورة باستخدام Python – دليل كامل
 
 هل احتجت يومًا إلى **perform OCR on image** ملفات ولكن واجهت صعوبة في مرحلة تنزيل النموذج أو تنظيف ذاكرة GPU؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون الجمع بين التعرف الضوئي على الأحرف ونماذج اللغة الكبيرة للمرة الأولى.  
@@ -183,8 +179,3 @@ ocr_engine.dispose()
 ما الخطوات التالية؟ جرّب استبدال نموذج Qwen 2.5 بنسخة أكبر من LLaMA، جرب معالجات لاحقة مختلفة، أو دمج المخرجات المنقحة في فهرس Elasticsearch قابل للبحث. الاحتمالات لا حصر لها، والآن لديك أساس قوي للانطلاق.
 
 برمجة سعيدة، ولتكن خطوط OCR الخاصة بك دائمًا نظيفة وصديقة للذاكرة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

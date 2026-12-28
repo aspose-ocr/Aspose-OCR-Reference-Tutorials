@@ -57,10 +57,6 @@ url: /pl/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR – Wyodrębniaj tekst z obrazów za pomocą Aspose.OCR
 
 W nowoczesnych aplikacjach Java, **jak używać OCR** to częste pytanie, szczególnie gdy trzeba zamienić zeskanowane faktury, paragony lub wydrukowane formularze na przeszukiwalny tekst. Ten samouczek przeprowadzi Cię przez kompletny przykład **Aspose.OCR for Java**: wyodrębnianie tekstu z obrazów, ograniczanie wyniku do własnego zestawu znaków oraz zastosowanie tymczasowej licencji do szybkiej oceny.
@@ -187,15 +183,8 @@ Postępując zgodnie z tym **samouczkiem Aspose OCR Java**, teraz wiesz **jak u�
 **Testowano z:** Aspose.OCR for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/java/ocr-basics/set-license/)
 - [Konwertuj obraz na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Przykład Aspose OCR Java – Rozpoznawanie linii na obrazach](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

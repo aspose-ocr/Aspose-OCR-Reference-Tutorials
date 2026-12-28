@@ -24,10 +24,6 @@ title: Πώς να ορίσετε άδεια στο Aspose OCR – Πλήρης 
 url: /el/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ορίσετε Άδεια στο Aspose OCR – Πλήρης Οδηγός C#
 
 Το πώς να ορίσετε άδεια στο Aspose OCR είναι ένα συχνό εμπόδιο για τους προγραμματιστές. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για να ορίσετε την άδεια, να την ενσωματώσετε ως πόρο και να τη φορτώσετε από ροή — ώστε να ξεκινήσετε το OCR χωρίς το ενοχλητικό υδατογράφημα δοκιμαστικής λειτουργίας.
@@ -227,8 +223,3 @@ Recognized text:
 Σας δείξαμε **πώς να ορίσετε άδεια** στο Aspose OCR χρησιμοποιώντας τρεις αξιόπιστες τεχνικές: φόρτωση από αρχείο, ενσωμάτωση του `.lic` ως πόρο και εφαρμογή μέσω ροής. Ακολουθήστε τον κώδικα, προσέξτε τα πιθανά προβλήματα, και η μηχανή OCR σας θα τρέχει σε πλήρη λειτουργία — χωρίς υδατογράφημα δοκιμής, χωρίς εκπλήξεις.
 
 Καλή προγραμματιστική, και να είναι τα αποτελέσματα OCR σας kristall‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

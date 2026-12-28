@@ -25,10 +25,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Lépésről lépésre útmutató
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre OCR-t C#-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan hajtsunk végre OCR-t** egy képen, amit épp a telefonoddal készítettél? Lehet, hogy egy utcajelzés szövegét kell kinyerned egy JPEG-ből egy navigációs alkalmazáshoz, vagy egy sor beolvasott szerződésed van, és kereshető szöveggé szeretnéd alakítani őket. Röviden, *szöveget szeretnél kinyerni a képből* anélkül, hogy bármit is a felhőbe küldenél.
@@ -250,8 +246,3 @@ Ebben az útmutatóban lefedtük a **how to perform OCR** használatát az Aspos
 Nyugodtan módosítsd a nyelvi beállításokat, kötegelt mappákat dolgozz fel, vagy csatlakoztasd a kimenetet egy web API-hoz. Az OCR egy építőelem; a valódi erő akkor jön, amikor nagyobb munkafolyamatokba szősz bele.
 
 Boldog kódolást, és legyenek a képeid mindig kristálytisztek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

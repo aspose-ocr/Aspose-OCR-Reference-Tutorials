@@ -44,10 +44,6 @@ title: التعرف على النص من الصورة في C# – تحويل ا�
 url: /ar/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في C# – تحويل الصورة إلى نص
 
 هل احتجت يومًا إلى **التعرف على النص من صورة** لكنك لم تكن متأكدًا أي مكتبة ستتيح لك ذلك دون رسوم ترخيص باهظة؟ لست وحدك. في هذا الدرس سنستعرض استخدام وضع المجتمع المجاني لـ Aspose OCR **لتحويل الصورة إلى نص**، استخراج النص من ملفات jpg، وحتى **تعيين لغة OCR** للسيناريوهات متعددة اللغات.
@@ -237,8 +233,3 @@ Hello World!
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

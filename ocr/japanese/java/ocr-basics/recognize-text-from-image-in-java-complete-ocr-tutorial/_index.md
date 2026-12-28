@@ -21,10 +21,6 @@ title: Javaで画像からテキストを認識する – 完全OCRチュート�
 url: /ja/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像からテキストを認識する – 完全OCRチュートリアル
 
 画像からテキストを**認識**したいけれど、どのJavaライブラリがその重い処理を担ってくれるのか分からない…そんな経験はありませんか？同じ壁にぶつかる開発者は多いです。スキャンした請求書や領収書からデータを抽出しようとするときに特に悩みます。
@@ -232,8 +228,3 @@ for (OcrWord word : ocrResult.getWords()) {
 次は何をしますか？解決策を拡張してみましょう：
 
 - 認識したテキストを構造化フィールドにパースする（  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

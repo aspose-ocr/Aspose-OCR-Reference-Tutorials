@@ -51,10 +51,6 @@ title: Aspose OCR read VIN in Java – 快速提取 vehicle ID number
 url: /zh/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 在 Java 中读取 VIN – 快速提取车辆识别号码
 
 如果您需要**从照片中读取车辆识别号码（VIN）**且使用 Java 开发，那么您来对地方了。在本教程中，我们将演示如何使用**Aspose OCR read VIN**从图像中提取 17 位 VIN 字符串，定位包含它的区域，并验证结果。无论您是构建车队管理仪表盘还是一次性 VIN 查询工具，下面的步骤都能为您提供可靠的生产就绪解决方案。
@@ -288,10 +284,3 @@ A: 可以。`OcrResult` 对象提供 `getConfidence()` 方法，返回每个字�
 - [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [在 Java 中预处理图像 OCR 提升文本提取准确度](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [使用 Aspose.OCR 提取图像文本 – 允许的字符](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

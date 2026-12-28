@@ -23,10 +23,6 @@ title: 이미지에서 텍스트로 Java – 완전한 OCR 전처리 가이드
 url: /ko/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – 완전한 OCR 전처리 가이드
 
 흔들리거나 잡음이 많은 스캔을 **image to text java**를 사용해 깨끗하고 검색 가능한 텍스트로 변환해야 했던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 왜곡된 사진, 점묘, 낮은 대비의 인쇄물 때문에 OCR 결과가 망가지는 상황을 끊임없이 겪고 있습니다. 좋은 소식은? 몇 줄의 Aspose OCR Java 코드만으로도 가장 지저분한 이미지에서도 **OCR 정확도**를 크게 **향상**시킬 수 있다는 것입니다.
@@ -189,8 +185,3 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 다음 단계는? 추출한 텍스트를 검색 인덱스에 통합하거나, 언어 모델 요약기에 전달하거나, 대비 강화와 같은 다른 전처리 필터를 실험해 보세요. 가능성은 무궁무진하며, 여기서 다진 기반을 바탕으로 확장하는 일은 식은 죽 먹기일 것입니다.
 
 행복한 코딩 되시고, OCR이 언제나 정확하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

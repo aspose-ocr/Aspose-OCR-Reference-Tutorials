@@ -41,10 +41,6 @@ title: Jak włączyć GPU w silniku wnioskowania Java – Kompletny przewodnik
 url: /pl/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć GPU w silniku wnioskowania Java – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak włączyć GPU** w swoim silniku wnioskowania Java, ale utknąłeś na etapie konfiguracji? Nie jesteś sam. W wielu projektach uczenia maszynowego wąskim gardłem jest CPU, a przełączenie na GPU może zaoszczędzić sekundy — a nawet minuty — na każdej prognozie.  
@@ -209,8 +205,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

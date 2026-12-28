@@ -23,10 +23,6 @@ title: Uruchom OCR na obrazie – Kompletny przewodnik po ekstrakcji tekstu stru
 url: /pl/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom OCR na obrazie – Kompletny przewodnik po wyodrębnianiu tekstu strukturalnego
 
 Czy kiedykolwiek potrzebowałeś **uruchomić OCR na obrazie** i nie byłeś pewien, jak zachować dokładne pozycje każdego słowa? Nie jesteś sam. W wielu projektach — skanowanie paragonów, digitalizacja formularzy czy testowanie UI — potrzebujesz nie tylko surowego tekstu, ale także prostokątów ograniczających (bounding boxes), które mówią, gdzie znajduje się każda linia na obrazie.  
@@ -247,8 +243,3 @@ Masz teraz solidne, samodzielne rozwiązanie do **uruchomienia OCR na obrazie** 
 Co dalej? Spróbuj zamienić silnik `aocr` na inną bibliotekę (Tesseract, EasyOCR) i zobacz, jak różnią się ich wyjścia strukturalne. Eksperymentuj z różnymi strategiami post‑procesingu, takimi jak sprawdzanie pisowni czy własne filtry regex, aby podnieść dokładność w swojej domenie. A jeśli budujesz większy pipeline, rozważ przechowywanie par `(text, bounds)` w bazie danych do późniejszej analizy.
 
 Miłego kodowania i niech Twoje projekty OCR będą zawsze precyzyjne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

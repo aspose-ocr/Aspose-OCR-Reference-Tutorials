@@ -53,10 +53,6 @@ title: Πώς να αρχικοποιήσετε την AI με αυτόματη 
 url: /el/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αρχικοποιήσετε το AI με αυτόματη λήψη και επίπεδα GPU
 
 Η αρχικοποίηση του AI είναι το πρώτο βήμα όταν θέλετε να τρέξετε μεγάλα γλωσσικά μοντέλα στο δικό σας υλικό. Η ενεργοποίηση της αυτόματης λήψης εξασφαλίζει ότι τα απαιτούμενα αρχεία μοντέλου θα ληφθούν χωρίς χειροκίνητα βήματα, επιταχύνοντας τους κύκλους ανάπτυξης. Αυτό το tutorial σας δείχνει πώς να διαμορφώσετε το AsposeAI, να ορίσετε τη διαδρομή του μοντέλου, να ενεργοποιήσετε την αυτόματη λήψη και να καθορίσετε τα επίπεδα GPU για ταχύτερη εκτέλεση.
@@ -254,17 +250,10 @@ Model is ready for inference.
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Λίστα μοντέλων μηχανικής μάθησης με Python – Γρήγορος Οδηγός](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Πώς να διορθώσετε την κλίση εικόνας – Οδηγός OCR με επιτάχυνση GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Πώς να ορίσετε αριθμό νημάτων για βελτίωση ακρίβειας OCR σε .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

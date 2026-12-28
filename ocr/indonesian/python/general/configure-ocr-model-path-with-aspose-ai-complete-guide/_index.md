@@ -35,10 +35,6 @@ title: Konfigurasikan Jalur Model OCR dengan Aspose AI – Panduan Lengkap
 url: /id/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Jalur Model OCR dengan Aspose AI – Panduan Lengkap
 
 Pernah perlu **mengonfigurasi jalur model OCR** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek, lokasi model menjadi sumber bug tersembunyi, terutama ketika Anda menginginkan pengunduhan otomatis dan pasca‑pemrosesan khusus. Tutorial ini menunjukkan, langkah demi langkah, cara menetapkan direktori model, mengaktifkan pengunduhan on‑demand, dan menyambungkan post‑processor bergaya pemeriksa ejaan menggunakan helper **Aspose AI OCR**.
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

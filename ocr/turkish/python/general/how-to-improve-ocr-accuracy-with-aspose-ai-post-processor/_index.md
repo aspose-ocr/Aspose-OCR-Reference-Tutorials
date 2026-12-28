@@ -45,10 +45,6 @@ title: Aspose AI post‑işlemcisi ile OCR doğruluğunu nasıl artırabilirsini
 url: /tr/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI sonrası işlemci ile OCR doğruluğunu nasıl artırabilirsiniz
 
 Eğer **OCR doğruluğunu artırmanız** gerekiyorsa, bu kılavuz ham OCR sonuçlarını temiz düz metne ve **yapılandırılmış OCR çıktısına** dönüştürmek için Aspose AI sonrası işlemcisini nasıl kullanacağınızı gösterir. Tam, çalıştırılabilir bir Python örneği görecek, her adımın neden önemli olduğunu öğrenecek ve kenar durumlarını ele almak için ipuçları alacaksınız.
@@ -299,8 +295,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Improve OCR Accuracy with Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [how to improve ocr with Aspose OCR & AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Boost OCR Accuracy with Aspose OCR – Complete Python Guide](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,16 +24,6 @@ title: 'Come usare Aspose: riconoscere il testo scritto a mano dalle immagini'
 url: /it/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Aspose: Riconoscere il testo scritto a mano dalle immagini
 
 Hai mai dovuto **leggere appunti scritti a mano** contenuti in una foto ma non sapevi da dove cominciare? Non sei solo: gli sviluppatori lottano continuamente per trasformare uno schizzo sfocato di una riunione in testo ricercabile. La buona notizia? **Come usare Aspose** per questo compito è piuttosto semplice, soprattutto con la libreria Aspose OCR per Python.
@@ -188,8 +178,3 @@ Pronto per la prossima sfida? Prova a inserire l’output OCR in un database ric
 ---
 
 ![esempio di come usare aspose OCR](/images/aspose-ocr-handwriting.png "come usare aspose OCR per leggere appunti scritti a mano")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

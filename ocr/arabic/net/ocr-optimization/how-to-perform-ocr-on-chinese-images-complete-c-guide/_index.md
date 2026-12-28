@@ -23,10 +23,6 @@ title: كيفية إجراء التعرف الضوئي على الأحرف في 
 url: /ar/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR على الصور الصينية – دليل C# كامل  
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على صورة تحتوي على أحرف صينية؟ لست وحدك. في العديد من التطبيقات—مسح الفواتير، رقمنة الكتب الدراسية، أو بناء محرك بحث متعدد اللغات—استخراج نص نظيف من صورة يُعد ميزة حاسمة.  
@@ -260,8 +256,3 @@ Contains only Simplified Chinese? True
 ## الخلاصة  
 
 لقد غطينا الآن **كيفية تنفيذ OCR** على الصور الصينية من البداية حتى النهاية، موضحين لك كيفية **استخراج النص الصيني**، **تحويل النتيجة إلى ePub**، وتطبيق مجموعة من النصائح العملية.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

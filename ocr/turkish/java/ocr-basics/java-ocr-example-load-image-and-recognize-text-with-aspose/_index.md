@@ -43,10 +43,6 @@ title: Java OCR Örneği – Görüntüyü Yükle ve Aspose ile Metni Tanı
 url: /tr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR Örneği – Görüntüyü Yükle ve Metni Aspose ile Tanı
 
 Hiç **java ocr example** bir resimden metin çıkarmanın hızlı bir yolunu merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli taranmış makbuzları, kimlik kartlarını veya hatta ekran görüntülerini düzenlenebilir stringlere dönüştürmek zorunda kalıyor. İyi haber? Aspose.OCR for Java ile bir görüntüyü yükleyebilir, OCR çalıştırabilir ve sadece birkaç satırda temiz metin elde edebilirsiniz.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API
 - [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java’da Aspose.OCR BufferedImage Kullanarak Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

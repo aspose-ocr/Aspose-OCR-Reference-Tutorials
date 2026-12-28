@@ -52,10 +52,6 @@ title: Java'da ROI Üzerinde OCR Yapın – Tam Aspose OCR Kılavuzu
 url: /tr/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da ROI Üzerinde OCR Yapma – Tam Aspose OCR Öğreticisi
 
 Java'da **perform OCR on ROI** nasıl yapılır hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak, *“Bir faturanın sadece tablo kısmını, tüm görüntüyü taramadan nasıl çıkarabilirim?”* sorusunu sorar. Bu rehberde Aspose OCR kullanarak **perform OCR on ROI** nasıl yapılacağını adım adım gösterecek ve farklı diller yan yana göründüğünde **recognize text in region** nasıl yapılacağını da göstereceğiz.
@@ -255,8 +251,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Nasıl Tanımlanır](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

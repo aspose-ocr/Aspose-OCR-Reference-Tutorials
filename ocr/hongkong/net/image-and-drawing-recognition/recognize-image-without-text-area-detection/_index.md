@@ -8,10 +8,6 @@ url: /zh-hant/net/image-and-drawing-recognition/recognize-image-without-text-are
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在不使用文字區域偵測的情況下，使用 OCR 從 PNG 提取文字
 
 ## 簡介
@@ -172,10 +168,3 @@ A: 可以，透過設定 `AsposeOcr` 例項的 `Language` 與 `RecognitionOption
 **最後更新：** 2026-02-22  
 **測試環境：** Aspose.OCR for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

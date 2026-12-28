@@ -50,10 +50,6 @@ title: OCR végrehajtása képen Java‑ban – Teljes lépésről‑lépésre �
 url: /hu/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **OCR végrehajtására képen** fájlokon, de nem tudtad, melyik Java‑könyvtárat válaszd? Nem vagy egyedül. Akár egy nyugtavásárló‑szkenner, egy dokumentum‑archíváló, vagy csak kíváncsi vagy arra, hogyan lehet a képeket kereshető szöveggé alakítani, a **OCR végrehajtása képen** Java‑val hasznos képesség.
@@ -312,7 +308,6 @@ Kísérletezz, finomítsd a paramétereket, és oszd meg az eredményeidet. Bold
 
 ![Diagram showing the OCR workflow to perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image example")
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
@@ -320,8 +315,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment redresser une image – Guide complet de prétraitement C# pour l
 url: /fr/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment désengorger une image – Guide complet de pré‑traitement C# pour l’OCR
 
 Vous vous êtes déjà demandé **comment désengorger une image** avant de la soumettre à un moteur OCR ? Vous n’êtes pas seul. Dans de nombreux scénarios réels—contrats numérisés, reçus, ou vieilles photocopies—le texte est légèrement incliné, l’image est granuleuse et le contraste est irrégulier. Bonne nouvelle : quelques lignes de code C# peuvent redresser cet angle, éliminer le bruit de l’image et augmenter le contraste, offrant ainsi une base solide à votre OCR.
@@ -222,8 +218,3 @@ Nous venons de couvrir **comment désengorger une image** en C# tout en **suppri
 Prêt pour l’étape suivante ? Essayez de remplacer le `ContrastFilter` par un `BinarizeFilter` pour voir comment la conversion binaire (noir‑et‑blanc) affecte vos résultats, ou expérimentez avec le `ResizeFilter` pour fournir une image à plus haute résolution au moteur. Le même schéma s’applique quel que soit le filtre choisi, vous offrant ainsi une base flexible pour tous vos futurs projets OCR.
 
 Des questions sur la gestion des PDF, l’OCR multilingue, ou l’intégration dans une API ASP.NET ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

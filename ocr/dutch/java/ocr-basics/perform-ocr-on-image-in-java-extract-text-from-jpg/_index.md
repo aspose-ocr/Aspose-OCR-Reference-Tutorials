@@ -56,10 +56,6 @@ title: Voer OCR uit op afbeelding in Java – Haal tekst uit JPG
 url: /nl/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding in Java – Tekst extraheren uit JPG
 
 Moet je **OCR uitvoeren op een afbeelding** met Java? Je bent op de juiste plek. In de komende paar minuten zie je hoe je **een afbeelding laadt voor OCR**, een moderne engine configureert, en uiteindelijk **tekst uit een afbeelding** extraheert met slechts een handvol regels. Geen mysterieuze bibliotheken, geen zware setup—alleen schone, uitvoerbare code.
@@ -242,8 +238,6 @@ Als je duizenden bestanden verwerkt, kan het inschakelen van `setUseGpu(true)` u
 
 Hier is het volledige programma dat je kunt copy‑pasten in `OcrDemo.java`. Het compileert en draait direct, ervan uitgaande dat de OCR‑SDK op je classpath staat.
 
-
-
 ## Wat je hierna moet leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -251,8 +245,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [tekst afbeelding herkennen met Aspose OCR – Volledige Java OCR tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe OCR afbeeldingstekst met taal gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

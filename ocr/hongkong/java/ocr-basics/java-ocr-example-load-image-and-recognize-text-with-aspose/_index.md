@@ -40,10 +40,6 @@ title: Java OCR 範例 – 載入圖像並使用 Aspose 進行文字辨識
 url: /zh-hant/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR 範例 – 載入影像並辨識文字 (Aspose)
 
 有沒有想過 **java ocr example** 如何快速從圖片中提取文字？你並非唯一有此需求的人——開發者經常需要將掃描的收據、身分證或甚至螢幕截圖轉換成可編輯的字串。好消息是？使用 Aspose.OCR for Java，你可以載入影像、執行 OCR，並在幾行程式碼內取得乾淨的文字。
@@ -229,8 +225,3 @@ A: 有。`result.getWords()` 會回傳集合，其中每個 `OcrWord` 都有 `ge
 - [使用 Aspose OCR 識別影像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR 偵測區域模式從影像提取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

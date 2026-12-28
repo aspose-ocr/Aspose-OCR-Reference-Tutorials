@@ -54,10 +54,6 @@ title: Aspose OCRでテキスト画像を認識する – 完全C#ガイド
 url: /ja/net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCRでテキスト画像を認識する – 完全なC#ガイド
 
 テキスト画像を認識する必要があったことはありませんか？結果がぼやけていたり、極端に遅かったりした経験があるかもしれません。あなただけではありません。高解像度の請求書をスキャンする場合でも、スキャンした契約書からデータを抽出する場合でも、きれいで信頼できる出力が重要です。このチュートリアルでは、高解像度ファイルから**テキスト画像を認識する**、**テキスト画像を抽出する**、さらに**OCR言語を設定する**ことで最高の精度を得る、GPUアクセラレーションを活用したフル実装例をステップバイステップで解説します。
@@ -281,8 +277,3 @@ Amount Due: $2,340.00
 - [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出する](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [.NET 用 Aspose.OCR による画像テキスト抽出 – OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [複数言語対応の Aspose OCR でテキスト画像を認識する](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

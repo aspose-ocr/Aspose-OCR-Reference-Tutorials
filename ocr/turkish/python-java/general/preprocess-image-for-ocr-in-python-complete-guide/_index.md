@@ -65,10 +65,6 @@ title: Python'da OCR için Görüntü Ön İşleme – Tam Kılavuz
 url: /tr/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR için Görüntü Ön İşleme – Tam Kılavuz
 
 Görseli **OCR için ön işleme** nasıl yapacağınızı hiç merak ettiniz mi, böylece metin temiz ve güvenilir çıkıyor? Yalnız değilsiniz—çoğu geliştirici, taranmış sayfa eğri olduğunda ya da kontrast dengesiz olduğunda aynı sorunu yaşıyor. İyi haber şu ki, birkaç satır Python kodu bu karışıklığı düzeltebilir, resmi ikili hâle getirebilir ve size net, aranabilir bir metin sunabilir.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

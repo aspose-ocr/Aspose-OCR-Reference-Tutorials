@@ -61,10 +61,6 @@ title: Extract Text from Scanned Image in Java – Complete Aspose OCR Guide
 url: /java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Scanned Image – Complete Aspose OCR Guide
 
 Ever needed to **extract text from scanned image** but felt stuck at the “how?”? You’re not the only one. Whether you’re digitizing old archives, pulling data from invoices, or building a searchable PDF library, getting reliable text out of a TIFF scan can be a pain point.  
@@ -258,17 +254,10 @@ Experiment with those ideas, and you’ll quickly turn a mountain of scanned pap
 
 Happy coding, and feel free to drop a comment if you hit a snag!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

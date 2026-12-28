@@ -19,10 +19,6 @@ title: 画像をテーブルに変換 – 完全なPythonガイド
 url: /ja/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像をテーブルに変換 – 完全なPythonガイド
 
 印刷されたテーブルの写真を撮ってスクリプトに任せるだけで、データフレームに数値をすばやく取り込めることをご存知ですか？ 多くのデータ駆動型プロジェクトで、**画像をテーブルに変換**したいときに、ぼやけたスクリーンショットを見つめて行き詰まった経験がある方もいるでしょう。朗報です。最新のOCRエンジンと小さなAIポストプロセッサを組み合わせれば、ほぼすべての画像からクリーンで構造化されたテーブルを抽出できます。
@@ -182,8 +178,3 @@ Python だけで **画像をテーブルに変換** する方法を、OCR の生
 次のチャレンジはどうですか？ パイプラインにライブビデオフレームを流し込んだり、欠損列名を推測できる言語モデルベースのポストプロセッサを試したりしてみましょう。可能性は無限大です。しっかりとした基盤ができたので、自由に応用してください。
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

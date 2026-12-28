@@ -73,10 +73,6 @@ title: Liste zwischengespeicherter KI-Modelle in Python – Vollständiger Leitf
 url: /de/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zwischengespeicherte KI‑Modelle in Python auflisten – Komplett‑Anleitung
 
 Haben Sie sich schon einmal gefragt, wie Sie **zwischengespeicherte KI‑Modelle** auf Ihrem Rechner auflisten können, ohne in obskuren Ordnern zu wühlen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie prüfen wollen, welche Modelle bereits lokal gespeichert sind – besonders bei begrenzter Bandbreite oder Offline‑Deployments. In diesem Tutorial zeigen wir Ihnen einen schnellen, unkomplizierten Weg, das AI‑SDK abzufragen, den Cache‑Inhalt auszugeben und genau zu sehen, wo sich die Dateien befinden.
@@ -312,8 +308,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تصحيح أخطاء OCR باستخدام Aspose OCR AI في 
 url: /ar/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح أخطاء OCR باستخدام Aspose OCR AI في بايثون
 
 هل تساءلت يومًا **كيفية تصحيح مخرجات OCR** دون قضاء ساعات في التحرير اليدوي؟ لست وحدك. وفقًا لتجربتي، يواجه معظم المطورين نفس العائق: محرك OCR ينتج نصًا مليئًا بالأخطاء الإملائية، ويتوقف المنطق اللاحق عن العمل.  
@@ -229,8 +225,3 @@ def main():
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

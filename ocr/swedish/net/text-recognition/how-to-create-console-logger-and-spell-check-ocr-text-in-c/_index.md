@@ -33,10 +33,6 @@ title: Hur man skapar en konsolloggare och stavningskontrollerar OCR‑text i C#
 url: /sv/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar konsolloggare och stavningskontrollerar OCR‑text i C#
 
 Om du behöver **create console logger** för diagnostisk utskrift medan du bearbetar skannade dokument, visar den här guiden en komplett lösning. I slutet av handledningen kommer du att kunna **correct OCR text** med en inbyggd stavningskontroll‑postprocessor som använder Aspose AI SDK.
@@ -183,8 +179,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

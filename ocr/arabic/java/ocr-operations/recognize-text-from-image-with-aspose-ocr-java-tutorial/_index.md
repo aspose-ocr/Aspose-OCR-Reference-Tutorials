@@ -22,10 +22,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة باستخدام Aspose OCR – دليل Java
 
 هل احتجت يوماً إلى **التعرف على النص من صورة** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. في العديد من المشاريع الواقعية—مثل مسح الفواتير، رقمنة الملاحظات المكتوبة يدويًا، أو استخراج العناوين من لقطات الشاشة—يكون الحصول على نتائج OCR دقيقة أمرًا حاسمًا.  
@@ -191,8 +187,3 @@ public class SpellCorrectDemo {
 هل أنت مستعد للخطوة التالية؟ جرّب معالجة PDF متعدد الصفحات، جرب قاموسًا مخصصًا لمصطلحات صناعية، أو اربط الناتج بواجهة برمجة تطبيقات ترجمة. الاحتمالات لا حصر لها، والنمط الأساسي—رخصة → محرك → لغة → مصحح إملائي → إدخال → التعرف → إخراج—يبقى هو نفسه.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا دقيقة! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

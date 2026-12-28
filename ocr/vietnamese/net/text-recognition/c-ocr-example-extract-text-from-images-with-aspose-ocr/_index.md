@@ -22,10 +22,6 @@ title: Ví dụ OCR C# – Trích xuất văn bản từ hình ảnh bằng Aspo
 url: /vi/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ví dụ c# ocr – Trích xuất văn bản từ hình ảnh với Aspose OCR
 
 Bạn đã bao giờ tự hỏi cách **extract text from image c#** trong các dự án mà không phải rối bời chưa? Có thể bạn đang có một loạt biên lai đã quét, các tệp PDF đa ngôn ngữ, hoặc một vài ảnh chụp màn hình cần được tìm kiếm. Tin tốt là gì? Chỉ với một **c# ocr example** bạn có thể biến những bức ảnh đó thành các chuỗi có thể chỉnh sửa trong vài giây.
@@ -269,8 +265,3 @@ Nếu bạn muốn khám phá thêm, hãy thử:
 - Thử nghiệm các thuộc tính `Config` để tinh chỉnh độ chính xác cho các bản quét có độ phân giải thấp.
 
 Chúc bạn lập trình vui vẻ, và hy vọng kết quả OCR luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

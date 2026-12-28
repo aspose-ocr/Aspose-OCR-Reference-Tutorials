@@ -23,10 +23,6 @@ title: كيفية استخدام OCR في جافا – استخراج النص �
 url: /ar/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في جافا – استخراج النص من ملفات PDF متعددة الصفحات
 
 **كيفية استخدام OCR** في مشروع جافا؟ إذا احتجت يومًا لاستخراج النص من ملفات PDF دون الاعتماد على طبقة النص الداخلية للملف، فأنت في المكان الصحيح. يشرح هذا الدليل خطوة بخطوة حلًا كاملاً قابلاً للتنفيذ **يتعرف على النص من PDF**، يحول PDF إلى نص، ويتعامل حتى مع **PDF متعدد الصفحات باستخدام OCR** بنداء واحد.
@@ -213,8 +209,3 @@ System.out.println(json);
 إذا واجهت أي صعوبات، فإن منتديات Aspose مكان ممتاز لطرح الأسئلة، ومرجع API يوفر تفاصيل شاملة عن كل طريقة تم استخدامها هنا.
 
 برمجة سعيدة، واستمتع بتحويل تلك المسحات العنيدة إلى نص قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

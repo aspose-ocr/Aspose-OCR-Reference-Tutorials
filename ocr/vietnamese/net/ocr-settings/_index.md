@@ -16,10 +16,6 @@ url: /vi/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Trích xuất văn bản từ hình ảnh – Cài đặt OCR với Aspose.OCR  
 
 ## Giới thiệu  
@@ -99,7 +95,6 @@ Tải gói phù hợp (ví dụ, `ocrEngine.Language = Language.French`) tăng �
 
 ### [c# example ocr cyrillic – perform OCR on Cyrillic text](./c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/)
 
-
 ### [Lưu Kết quả dưới dạng Tài liệu trong Nhận dạng Hình ảnh OCR](./save-result-as-document/)  
 Mở khóa tiềm năng của Aspose.OCR cho .NET. Dễ dàng nhận dạng văn bản trong hình ảnh và lưu kết quả ở nhiều định dạng tài liệu.  
 
@@ -159,9 +154,3 @@ A: Thư viện xử lý thoải mái các hình ảnh lên tới **500 MB**; �
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/net/ocr-optimization/)
 - [Đặt Số lượng Luồng để Cải thiện Độ chính xác OCR trong .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Nhận dạng hình ảnh văn bản với Aspose OCR cho nhiều ngôn ngữ](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

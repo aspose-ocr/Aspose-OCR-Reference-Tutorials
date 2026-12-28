@@ -36,10 +36,6 @@ title: Aspose AI के साथ लापता मॉडल डाउनल�
 url: /hi/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI के साथ लापता मॉडल डाउनलोड करें – पूर्ण गाइड
 
 यदि आपको Aspose AI के लिए **लापता मॉडल डाउनलोड** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको दिखाएगा कि स्वचालित मॉडल पुनर्प्राप्ति को कैसे सक्षम करें और C# में एक पोस्ट‑प्रोसेसर को कैसे संलग्न करें। आप देखेंगे कि SDK कैसे AI मॉडल्स को ऑटो‑डownload कर सकता है, स्पेल‑चेक प्रोसेसर को कॉन्फ़िगर कर सकता है, और इसे किसी भी टेक्स्ट पर चलाता है।
@@ -255,7 +251,6 @@ class Program
 
 ---
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -263,8 +258,3 @@ class Program
 - [OCR पोस्ट प्रोसेसिंग – कैरेक्टर विकल्प प्राप्त करें](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR के साथ .NET में OCR कैसे गणना करें](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

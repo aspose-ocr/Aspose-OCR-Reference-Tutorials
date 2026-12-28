@@ -33,10 +33,6 @@ title: Trích xuất văn bản từ hình ảnh – Đọc văn bản từ vùn
 url: /vi/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh – Đọc Văn bản từ Vùng bằng OCR
 
 Bạn đã bao giờ cần **extract text from image** nhưng chỉ một phần cụ thể mới quan trọng—như tổng số tiền trên hoá đơn? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn sẽ gặp phải việc cần **read text from region** thay vì phân tích toàn bộ hình ảnh. May mắn là, chỉ với vài dòng Python, bạn có thể tải hình ảnh cho OCR, xác định một vùng quan tâm (ROI), và lấy ra chính xác các ký tự bạn cần.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Các Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak rozpoznat hindštinu z obrázků v C# – krok za krokem průvodce
 url: /cs/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznat hindštinu z obrázků v C# – Kompletní tutoriál
 
 Už jste se někdy zamysleli **jak rozpoznat hindštinu** na obrázku pomocí C#? Nejste v tom sami — mnoho vývojářů narazí na stejný problém, když potřebují vytáhnout hindské znaky ze skenovaných dokumentů nebo screenshotů.  
@@ -247,8 +243,3 @@ Pokud vám tento návod přišel užitečný, dejte mu hvězdičku, sdílejte ho
 ---  
 
 ![příklad rozpoznání hindštiny](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

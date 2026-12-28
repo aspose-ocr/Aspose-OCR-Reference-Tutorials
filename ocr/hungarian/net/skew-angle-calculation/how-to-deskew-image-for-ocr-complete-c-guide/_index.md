@@ -24,10 +24,6 @@ title: Hogyan egyenesítsünk képet OCR-hez – Teljes C# útmutató
 url: /hu/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kiegyenesítsük a képet OCR-hez – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan lehet a képet kiegyenesíteni** (deskew) mielőtt OCR motorba táplálnád? Nem vagy egyedül – a legtöbb fejlesztő ugyanazzal a problémával szembesül, amikor egy beolvasott fénykép enyhén ferde, zajos vagy egyszerűen nehezen olvasható. A jó hír? Az Aspose OCR segítségével néhány C# sorban kiegyenesítheted, megtisztíthatod, majd kinyerheted a szöveget.
@@ -245,8 +241,3 @@ Készen állsz a következő kihívásra? Próbáld ki a **nyelvfelismerés** l�
 Boldog kódolást, és legyenek a képeid mindig tökéletesen egyenesek! 
 
 ![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

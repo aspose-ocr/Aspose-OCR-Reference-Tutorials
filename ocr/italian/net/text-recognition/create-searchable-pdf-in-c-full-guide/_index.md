@@ -23,10 +23,6 @@ title: Crea PDF Ricercabile in C# – Guida Completa
 url: /it/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile in C# – Guida Completa
 
 Hai mai avuto bisogno di **creare PDF ricercabili** da un libro scansionato ma non sapevi da dove cominciare? Non sei solo. In molti progetti—archivi legali, biblioteche di ricerca o semplicemente per prendere appunti personali—convertire un PDF raster in uno ricercabile è una competenza indispensabile.  
@@ -204,8 +200,3 @@ Abbiamo appena mostrato come **creare file PDF ricercabili** in C# dall'inizio a
 Prossimi passi? Prova ad aggiungere font personalizzati per migliorare la precisione dell'OCR, o integra il flusso di lavoro in una web API così gli utenti possono caricare scansioni e ricevere PDF ricercabili istantaneamente. Potresti anche esplorare altri componenti Aspose come `Aspose.PDF` per unire, dividere o aggiungere timbri ai PDF dopo l'OCR.
 
 Buon coding, e che i tuoi PDF siano sempre ricercabili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

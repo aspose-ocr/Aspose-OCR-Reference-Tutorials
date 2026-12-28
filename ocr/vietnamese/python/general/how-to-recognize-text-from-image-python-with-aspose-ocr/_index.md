@@ -38,10 +38,6 @@ title: Cách nhận dạng văn bản từ hình ảnh bằng Python và Aspose 
 url: /vi/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhận dạng văn bản từ hình ảnh bằng Python với Aspose OCR
 
 Nếu bạn cần **nhận dạng văn bản từ hình ảnh python**, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sử dụng Aspose OCR kết hợp với bộ xử lý hậu kỳ AI tùy chọn sẽ cho kết quả chất lượng cao hơn mà không rời khỏi môi trường Python. Bạn sẽ thấy cách cấu hình tải xuống mô hình tự động, đặt thư mục cache tùy chỉnh và áp dụng một bộ xử lý hậu kỳ đơn giản để viết hoa.
@@ -257,17 +253,10 @@ Những mở rộng này cho phép bạn xây dựng các pipeline xử lý tài
 
 *Chúc lập trình vui vẻ! Nếu gặp vấn đề, hãy kiểm tra lại đường dẫn hình ảnh và đảm bảo lần chạy đầu có kết nối Internet để tải mô hình.*
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

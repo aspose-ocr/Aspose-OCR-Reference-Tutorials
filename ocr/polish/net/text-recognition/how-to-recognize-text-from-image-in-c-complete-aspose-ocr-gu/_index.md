@@ -26,10 +26,6 @@ title: Jak rozpoznać tekst z obrazu w C# – Kompletny przewodnik po Aspose OCR
 url: /pl/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznawać tekst z obrazu – Kompletny przewodnik Aspose OCR
 
 Zastanawiałeś się kiedyś **jak rozpoznawać tekst z obrazu**, gdy plik jest ogromny, a Twój procesor czuje się jak w korku? Nie jesteś jedyny. W wielu rzeczywistych projektach — myśl o skanowaniu faktur lub archiwizacji dokumentów w partiach — wąskim gardłem jest zazwyczaj krok OCR, a nie reszta potoku.
@@ -224,21 +220,12 @@ Wypróbuj, dostosuj rozmiar partii i obserwuj, jak rośnie przepustowość OCR. 
 
 Masz pytania lub trudny obraz, który nie chce współpracować? zostaw komentarz poniżej, a wspólnie znajdziemy rozwiązanie. Szczęśliwego kodowania!  
 
-
-
 ![jak rozpoznawać tekst z obrazu przy użyciu Aspose OCR GPU](ocr_gpu_example.png)
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyczerpującymi wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

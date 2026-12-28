@@ -48,10 +48,6 @@ title: C#でOCR保護されたPDF – テキスト抽出の完全ガイド
 url: /ja/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCR保護されたPDF – テキスト抽出の完全ガイド
 
 **OCR protected pdf** ファイルが必要だったことはありますか？でも、どこから始めればいいか分からない…という方は多いです。PDF がパスワードでロックされていても、内部のテキストが必要な開発者はたくさん壁にぶつかります。
@@ -282,8 +278,3 @@ C# で **ocr protected pdf** ファイルを扱うために必要な手順はす
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

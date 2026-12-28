@@ -22,10 +22,6 @@ title: ตรวจสอบแฟล็กใบอนุญาตใน Aspose
 url: /th/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบแฟล็กใบอนุญาต – ตรวจสอบการให้ใบอนุญาต Aspose OCR ใน C#
 
 เคยสงสัยไหมว่า **จะตรวจสอบแฟล็กใบอนุญาต** ของ Aspose OCR อย่างไรโดยไม่ต้องค้นหาในเอกสารที่ยาวเหยียด? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการรู้ว่าแอปของพวกเขากำลังทำงานด้วยใบอนุญาตเต็มหรืออยู่ในโหมดประเมินผล ข่าวดีคือ? เพียงบรรทัดเดียวใน C# แล้วคุณจะเห็นผลลัพธ์ทันที
@@ -227,8 +223,3 @@ Press any key to exit...
 หากคุณเจอปัญหาใด ๆ คอมเมนต์ด้านล่างได้เลย ขอให้โค้ดของคุณทำงานได้อย่างเต็มที่และมีใบอนุญาตครบถ้วน!
 
 ![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

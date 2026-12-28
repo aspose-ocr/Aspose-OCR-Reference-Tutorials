@@ -68,10 +68,6 @@ title: Hogyan engedélyezzük a GPU-t a Java OCR-hez – Gyors szövegfelismeré
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az OCR-hez Java-ban – Szöveg felismerése képről gyorsan
 
 A GPU gyorsítás engedélyezése egy Java OCR alkalmazásban drámaian lerövidítheti a feldolgozási időt, különösen nagy képek vagy nagy mennyiségű kötegek esetén. Ebben az útmutatóban megtanulja, hogyan **engedélyezze a GPU-t**, hogyan **ismerje fel a szöveget képről** fájlokban, és a pontos lépéseket a **szöveg kinyeréséhez PNG-ből** az Aspose OCR könyvtár használatával. Emellett áttekintjük a képelőfeldolgozási lehetőségeket, amelyek javítják a pontosságot, és válaszolunk a gyakori „hogyan ismerjünk fel szöveget” kérdésekre.
@@ -296,8 +292,3 @@ Készen áll a következő lépésre? Próbálja megcserélni az alapértelmezet
 - [Szöveg felismerése képről az Aspose OCR teljes Java OCR útmutatóval](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hogyan állítsuk be az Aspose OCR licencet és ellenőrizzük Java-ban](/ocr/java/ocr-basics/set-license/)
 - [Szöveg kinyerése képről Java-val az Aspose.OCR Detektálási terület módjával](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

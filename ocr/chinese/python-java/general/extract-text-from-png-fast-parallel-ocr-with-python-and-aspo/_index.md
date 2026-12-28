@@ -22,10 +22,6 @@ title: 从 PNG 中提取文本 – 使用 Python 和 Aspose 的快速并行 OCR
 url: /zh/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PNG 中提取文本 – 使用 Python 的快速并行 OCR
 
 是否曾经需要**从 PNG 文件中提取文本**，但发现单线程 OCR 速度极慢？你并不孤单。无论是将一堆扫描收据数字化，还是将讲义幻灯片转换为可搜索的 PDF，瓶颈通常都是 OCR 步骤本身。
@@ -240,8 +236,3 @@ python parallel_ocr.py
 请记住，高性能 OCR 的关键不仅是更快的引擎——还在于以最大化并发的方式向引擎提供工作。使用这里展示的模式，你可以用最少的代码改动处理数十甚至数百个 PNG 扫描。
 
 祝编码愉快，愿你的 PDF 永远可搜索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

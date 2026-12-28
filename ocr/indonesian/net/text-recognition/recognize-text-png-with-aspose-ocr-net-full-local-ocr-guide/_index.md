@@ -25,10 +25,6 @@ title: Mengenali teks PNG dengan Aspose OCR .NET – Panduan OCR Lokal Lengkap
 url: /id/net/text-recognition/recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks png – Tutorial Lengkap Aspose OCR .NET
 
 Pernah membutuhkan untuk **mengenali teks png** tetapi terhambat oleh layanan yang hanya berbasis cloud? Anda tidak sendirian. Di banyak lingkungan yang diatur, Anda tidak dapat mengirim gambar ke API eksternal, sehingga menjalankan OCR secara lokal menjadi keterampilan yang wajib dimiliki.  
@@ -235,8 +231,3 @@ Anda kini memiliki solusi lengkap dan mandiri yang dapat **mengenali teks png** 
 Siap untuk langkah selanjutnya? Cobalah mengintegrasikan engine OCR ke dalam API ASP.NET Core sederhana sehingga Anda dapat mengunggah PNG via HTTP dan langsung mendapatkan teks yang diekstrak. Atau bereksperimen dengan pemrosesan batch—loop melalui folder gambar dan tulis setiap hasil ke file CSV. Langit adalah batasnya, dan Anda sudah memiliki dasar untuk melangkah jauh.
 
 Selamat coding, semoga hasil OCR Anda selalu jernih! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

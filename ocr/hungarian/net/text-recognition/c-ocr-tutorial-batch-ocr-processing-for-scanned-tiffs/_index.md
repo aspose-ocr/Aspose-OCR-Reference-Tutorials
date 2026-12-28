@@ -23,10 +23,6 @@ title: c# OCR útmutató – Kézzel szkennelt TIFF-ek kötegelt OCR feldolgozá
 url: /hu/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Bemutató – Kötetes OCR Feldolgozás Szkennelt TIFF-ekhez
 
 Ever wondered how to **extract text from scanned documents** without manually typing everything out? That's exactly what a **c# OCR tutorial** can solve. In this guide we’ll walk through converting a multi‑page TIFF into searchable text using a single, clean call—perfect for batch OCR processing.
@@ -190,8 +186,3 @@ These building blocks let you automate data entry, enable full‑text search on 
 Feel free to experiment—swap in your own image files, adjust the output format, or plug the results into a database. The sky’s the limit when you’ve mastered the fundamentals of OCR in C#.
 
 Happy coding, and may your scans always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

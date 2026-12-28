@@ -22,10 +22,6 @@ title: Aspose OCR을 사용하여 이미지에서 텍스트 추출 – 단계별
 url: /ko/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드
 
 이미지에서 **텍스트를 추출**해야 했지만 어떤 라이브러리를 신뢰해야 할지 몰랐던 적이 있나요? 최근 프로젝트에서 나는 잡음이 많은 JPEG에서 손글씨 메모를 추출할 신뢰할 수 있는 방법이 필요했고, Aspose OCR이 견고한 선택임을 확인했습니다. 이 튜토리얼에서는 **OCR 엔진 생성**, **OCR용 이미지 로드**, **중간값 필터 적용**, 그리고 마지막으로 **OCR 인식 실행**을 통해 깨끗한 텍스트 출력을 얻는 방법을 정확히 보여드립니다.
@@ -192,8 +188,3 @@ The quick brown fox jumps over the lazy dog.
 - Aspose가 특정 폰트에서 어려움을 겪을 때 `Tesseract`와 결합해 하이브리드 접근 방식 사용하기.
 
 필터 파라미터를 자유롭게 실험하고 조정한 뒤, 결과를 댓글에 공유해 주세요. 즐거운 코딩 되시길 바라며, 이미지가 언제나 읽을 수 있기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

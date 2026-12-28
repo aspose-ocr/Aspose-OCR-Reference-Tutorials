@@ -25,10 +25,6 @@ title: Jalankan OCR pada Gambar dengan Aspose OCR Cloud – Panduan Langkah-demi
 url: /id/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar – Tutorial Lengkap Aspose OCR Cloud
 
 Pernahkah Anda perlu menjalankan OCR pada file gambar tetapi output mentahnya terlihat berantakan? Menurut pengalaman saya, titik sakit terbesar bukanlah pengenalan itu sendiri—melainkan pembersihan. Untungnya, Aspose OCR Cloud memungkinkan Anda menambahkan post‑processor LLM yang dapat *membersihkan teks OCR* secara otomatis. Dalam tutorial ini kita akan membahas semua yang Anda perlukan: mulai dari **mengunduh model Hugging Face** hingga mengonfigurasi LLM, menjalankan mesin OCR, dan akhirnya memoles hasilnya.
@@ -215,8 +211,3 @@ Jika Anda sudah nyaman dengan pipeline ini, pertimbangkan untuk bereksperimen de
 Silakan ubah nilai `gpu_layers`, ganti model, atau pasang prompt Anda sendiri. Langit adalah batasnya, dan kode yang Anda miliki sekarang adalah landasan peluncuran.
 
 Selamat coding, semoga output OCR Anda selalu bersih! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

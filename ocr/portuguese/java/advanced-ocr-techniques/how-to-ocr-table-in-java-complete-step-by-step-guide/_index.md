@@ -57,10 +57,6 @@ title: como fazer OCR de tabela em Java – Guia completo passo a passo
 url: /pt/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como fazer OCR de tabela em Java – Guia Completo Passo a Passo
 
 Já se perguntou **como fazer OCR de tabela** a partir de um documento escaneado sem carregar a página inteira na memória? Você não está sozinho. Em muitos projetos do mundo real — pense em processamento de faturas ou migração de dados de PDFs legados — apenas a região tabular importa, e o resto é apenas ruído.  
@@ -238,7 +234,6 @@ Feliz codificação, e sinta‑se à vontade para deixar suas perguntas ou hist�
 
 ![exemplo de como fazer OCR de tabela](ocr-table-diagram.png "exemplo de como fazer OCR de tabela")
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -246,8 +241,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como Reconhecer Retângulos de Página para Reconhecimento de Texto OCR em Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [reconhecer imagem de texto com Aspose OCR – Tutorial Completo de OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

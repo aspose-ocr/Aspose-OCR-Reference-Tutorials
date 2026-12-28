@@ -24,10 +24,6 @@ title: Nhận dạng văn bản hình ảnh trong C# – OCR tiếng Ả Rập v
 url: /vi/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản trong hình ảnh bằng C# – OCR tiếng Ả Rập với Aspose
 
 Bạn đã bao giờ cần **nhận dạng văn bản trong hình ảnh** từ một biên lai viết bằng tiếng Ả Rập nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi làm việc với các script viết từ phải sang trái. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ C# OCR hoàn chỉnh, sẵn sàng chạy, trích xuất văn bản tiếng Ả Rập, tự động tải mô hình ngôn ngữ cần thiết và in kết quả ra console.
@@ -217,8 +213,3 @@ Từ đây bạn có thể khám phá:
 - Mở rộng giải pháp sang các ngôn ngữ viết từ phải sang trái khác như Hebrew hoặc Persian.
 
 Hãy thử nghiệm, tinh chỉnh các tùy chọn tiền xử lý, và để OCR thực hiện phần công việc nặng. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

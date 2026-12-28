@@ -23,10 +23,6 @@ title: Cara Menampilkan Info – Daftar Model Lokal, Nama, Ukuran, Terakhir Digu
 url: /id/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menampilkan Info – Daftar Model Lokal, Nama, Ukuran, Terakhir Digunakan
 
 Pernah bertanya-tanya **bagaimana menampilkan info** dari instalasi AsposeAI Anda tanpa harus menggali log atau UI? Anda bukan satu-satunya. Dalam banyak pipeline data‑science hal pertama yang Anda butuhkan adalah sekilas cepat model mana yang ada di mesin Anda, apa namanya, seberapa besar, dan kapan terakhir Anda menggunakannya.
@@ -179,8 +175,3 @@ Dari sini Anda mungkin:
 Ingat, visibilitas yang jelas terhadap inventaris model Anda menghemat waktu, mengurangi penumpukan penyimpanan, dan menjaga layanan AI Anda berjalan lancar. Cobalah skrip ini, sesuaikan formatnya sesuai selera, dan biarkan menjadi alat penting di kotak peralatan Anda.
 
 Selamat coding, semoga model Anda selalu segar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

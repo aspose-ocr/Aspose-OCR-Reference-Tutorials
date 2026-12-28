@@ -47,10 +47,6 @@ title: Wstępne ładowanie zasobów OCR w Aspose.OCR – Kompletny przewodnik ko
 url: /pl/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstępne ładowanie zasobów OCR w Aspose.OCR – Kompletny przewodnik konfiguracji
 
 Zastanawiałeś się kiedyś, jak **wstępnie ładować zasoby OCR**, aby Twoja aplikacja mogła rozpoznawać tekst natychmiast, nawet offline? Nie jesteś sam. Wielu programistów napotyka problem, gdy pierwsze wywołanie OCR próbuje pobrać pakiety językowe w locie, co powoduje niepotrzebne opóźnienia. W tym samouczku przeprowadzimy Cię przez dokładne kroki, aby **ustawić silnik OCR** z Aspose.OCR oraz pokażemy, jak **pobrać dane OCR** dla dodatkowych języków w razie potrzeby.
@@ -264,8 +260,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Jak wykonać wyodrębnianie tekstu obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

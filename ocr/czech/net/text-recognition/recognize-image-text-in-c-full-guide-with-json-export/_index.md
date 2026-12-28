@@ -23,10 +23,6 @@ title: Rozpoznání textu z obrázku v C# – Kompletní průvodce s exportem do
 url: /cs/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text na obrázku v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **rozpoznat text na obrázku** ze skenovaného účtenky, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. V mnoha reálných aplikacích—sledovačích výdajů, zpracovatelích faktur, dokonce i nástrojích pro přístupnost—je získání slov z obrázku první překážkou.  
@@ -248,8 +244,3 @@ Máte otázky ohledně škálování, zpracování chyb nebo integrace s Azure F
 ---
 
 ![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

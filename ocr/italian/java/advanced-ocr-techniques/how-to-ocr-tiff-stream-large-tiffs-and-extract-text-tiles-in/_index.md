@@ -22,10 +22,6 @@ title: come fare OCR su TIFF – Stream di grandi TIFF ed estrazione di piastrel
 url: /it/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come fare OCR su TIFF – Stream di grandi TIFF e estrarre riquadri di testo in Java
 
 Ti sei mai chiesto **come fare OCR su TIFF** file troppo grandi per essere caricati interamente in memoria? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando le loro immagini TIFF sono suddivise in decine di riquadri, e la consueta chiamata `ocrEngine.recognize()` semplicemente si blocca.  
@@ -228,8 +224,3 @@ Ora hai una solida comprensione di **come fare OCR su TIFF** usando le capacità
 Prossimi passi? Prova a sostituire `"en"` con un'altra lingua, o sperimenta con formati immagine diversi (`.png`, `.jpg`). Potresti anche inviare il risultato OCR direttamente in un indice di ricerca o in un generatore di PDF. Il modello rimane lo stesso: stream, stitch, recognize.
 
 Hai domande su come scalare a centinaia di riquadri, o hai bisogno di aiuto con la gestione degli errori? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

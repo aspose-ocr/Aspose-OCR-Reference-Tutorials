@@ -23,10 +23,6 @@ title: Cara Batch OCR di C# – Mengonversi TIFF Multi‑Halaman ke Teks
 url: /id/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di C# – Mengonversi Multi‑Page TIFF ke Teks
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** sekumpulan halaman yang dipindai tanpa menulis loop untuk setiap gambar? Anda tidak sendirian. Dalam banyak proyek—misalnya pemrosesan faktur atau digitalisasi arsip—kebutuhan untuk **mengonversi TIFF ke teks** muncul setiap hari, dan melakukannya satu halaman pada satu waktu dengan cepat menjadi mimpi buruk.
@@ -254,8 +250,3 @@ Kami telah membahas **cara batch OCR** sebuah TIFF multi‑page menggunakan Aspo
 Siap untuk langkah selanjutnya? Coba gabungkan pendekatan ini dengan pustaka pembuatan PDF untuk menghasilkan PDF yang dapat dicari, atau hubungkan output ke basis data untuk arsip yang dapat dicari. Anda juga dapat bereksperimen dengan format gambar lain (PNG, JPEG) dengan mengganti `Image.FromMultiPageFile` menjadi `Image.FromFile`.
 
 Ada pertanyaan lebih lanjut tentang OCR, lisensi, atau optimasi performa? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

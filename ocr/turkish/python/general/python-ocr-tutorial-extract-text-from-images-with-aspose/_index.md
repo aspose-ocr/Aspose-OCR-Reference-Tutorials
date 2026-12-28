@@ -23,10 +23,6 @@ title: 'Python OCR Eğitimi: Aspose ile Görüntülerden Metin Çıkarma'
 url: /tr/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Eğitimi – Görüntüleri Düzenlenebilir Metne Dönüştürme
 
 Gerçekten işe yarayan bir **python ocr tutorial** mı arıyorsunuz? Bu rehberde, Aspose OCR ile bir görüntüden metin çıkarmayı adım adım göstereceğiz, böylece sadece birkaç satırla **convert image to text python** tarzında yapabilirsiniz. Kaynak JPEG, BMP ya da Kiril alfabesi içeren zor bir PNG olsun, adımlar aynı kalır.
@@ -190,8 +186,3 @@ Başlangıçtan sona bir **python ocr tutorial** ele aldık: Aspose OCR'yi kur
 Sırada ne var? Aspose'yi Tesseract gibi açık kaynaklı bir alternatifle değiştirerek doğruluğu karşılaştırın, ya da OCR adımını doğal dil işleme (NLTK, spaCy) ile zincirleyerek taranmış belgelerden varlıkları çıkarın. Gökyüzü sınırdır ve bu öğreticiyle artık keşfetmeye hazırsınız.
 
 Sorularınız mı var ya da garip bir görüntüyle mi karşılaştınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

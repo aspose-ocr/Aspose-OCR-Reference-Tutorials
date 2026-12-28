@@ -26,10 +26,6 @@ title: Come visualizzare le informazioni – Elenco dei modelli locali, nome, di
 url: /it/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come visualizzare le informazioni – Elencare i modelli locali, nome, dimensione, ultimo utilizzo
 
 Ti sei mai chiesto **come visualizzare le informazioni** dalla tua installazione di AsposeAI senza dover setacciare i log o l'interfaccia? Non sei l'unico. In molte pipeline di data‑science la prima cosa di cui hai bisogno è un rapido sguardo a quali modelli sono presenti sulla tua macchina, come si chiamano, quanto sono grandi e quando li hai usati l'ultima volta.
@@ -182,8 +178,3 @@ Da qui potresti:
 Ricorda, una chiara visibilità sul tuo inventario di modelli fa risparmiare tempo, riduce l'accumulo di spazio e mantiene i tuoi servizi AI in perfetta efficienza. Prova lo script, adatta la formattazione ai tuoi gusti e fallo diventare un punto fermo nel tuo toolbox.
 
 Buon coding, e che i tuoi modelli siano sempre freschi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

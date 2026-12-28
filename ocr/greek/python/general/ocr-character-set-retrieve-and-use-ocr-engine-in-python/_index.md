@@ -31,10 +31,6 @@ title: Σύνολο Χαρακτήρων OCR – Ανάκτηση και Χρή�
 url: /el/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Character Set – Ανάκτηση και Χρήση της Μηχανής OCR σε Python
 
 Θέλετε να γνωρίζετε το **ocr character set** που υποστηρίζει η βιβλιοθήκη σας; Σε αυτό το tutorial θα σας δείξουμε πώς να **use OCR engine** για να ερωτήσετε τους υποστηριζόμενους χαρακτήρες για διαφορετικά scripts, και γιατί αυτό είναι σημαντικό για πραγματικά έργα.
@@ -202,8 +198,6 @@ else:
 
 Συνδυάζοντας όλα, εδώ είναι ένα ενιαίο script που μπορείτε να αντιγράψετε‑επικολλήσετε και να εκτελέσετε:
 
-
-
 ## Τι Να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -211,8 +205,3 @@ else:
 - [Aspose OCR Tutorial – Οπτική Αναγνώριση Χαρακτήρων](/ocr/english/)
 - [OCR Post Processing – Λήψη Επιλογών Χαρακτήρων](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην OCR Αναγνώριση Εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

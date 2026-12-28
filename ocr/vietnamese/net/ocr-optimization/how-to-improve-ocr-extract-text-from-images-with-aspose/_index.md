@@ -23,10 +23,6 @@ title: Cách cải thiện OCR – Trích xuất văn bản từ hình ảnh b�
 url: /vi/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cải thiện OCR – Trích xuất văn bản từ hình ảnh với Aspose
 
 Bạn đã bao giờ tự hỏi **cách cải thiện OCR** khi hình ảnh nguồn bị hạt, lệch góc, hoặc chỉ đơn giản là nhiễu không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một biên lai mờ hoặc thẻ ID nghiêng có thể làm cho một công cụ OCR tiêu chuẩn hoàn toàn mất hiệu suất.  
@@ -196,8 +192,3 @@ Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn, hoặc 
 ---  
 
 ![ví dụ cải thiện OCR](/images/aspose-ocr-example.png "cải thiện OCR – trước và sau khi áp dụng bộ lọc")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

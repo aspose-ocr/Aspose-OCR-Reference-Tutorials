@@ -23,10 +23,6 @@ title: C#에서 표를 CSV로 저장하기 – 완전한 Aspose OCR 가이드
 url: /ko/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Table as CSV in C# – Complete Aspose OCR Guide
 
 스캔한 청구서나 스프레드시트 스크린샷만 가지고 **표를 CSV로 저장**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 원본 데이터가 이미지에 존재하는 경우가 많으며, 그 데이터를 기계가 읽을 수 있는 형식으로 추출하는 일은 마치 이를 뽑아내는 것처럼 어렵습니다.  
@@ -258,8 +254,3 @@ class Program
 - **고급 파싱:** 병합 셀이 있는 경우 `DataTable` 을 후처리해 열 수를 정규화
 
 구현을 자유롭게 확장해 보세요—구분자를 바꾸거나 로깅을 추가하고, 이미지 업로드를 실시간으로 처리하는 웹 API와 연동하는 등 무한한 가능성이 열려 있습니다. 이제 **표를 CSV로 저장**하는 워크플로우에 대한 탄탄한 기반을 갖추셨으니, 코딩을 즐기시고 CSV 파일이 언제나 깔끔히 정렬되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

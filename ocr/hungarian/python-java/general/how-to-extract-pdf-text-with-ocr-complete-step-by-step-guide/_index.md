@@ -24,10 +24,6 @@ title: Hogyan nyerjünk ki PDF‑szöveget OCR‑rel – Teljes lépésről‑l�
 url: /hu/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki PDF szöveget OCR-rel – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál **hogyan vonjunk ki PDF** fájlokból, amelyek valójában csak beolvasott képek? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor kereshető tartalomra van szükségük, de csak képes PDF‑ek állnak rendelkezésre. A jó hír? Néhány kódsor és egy megbízható OCR‑könyvtár pillanatok alatt szöveggé alakíthatja ezeket a kép‑PDF‑eket.  
@@ -220,8 +216,3 @@ Mi a következő lépés? Próbáld ki a motor alapértelmezett módjának cser�
 ![how to extract pdf example](images/ocr_flowchart.png){alt="how to extract pdf workflow diagram"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

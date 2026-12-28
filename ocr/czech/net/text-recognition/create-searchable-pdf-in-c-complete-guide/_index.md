@@ -24,10 +24,6 @@ title: Vytvoření prohledávatelného PDF v C# – Kompletní průvodce
 url: /cs/net/text-recognition/create-searchable-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného dokumentu, ale nevedeli jste, kde začít? Nejste sami; mnoho vývojářů narazí na stejnou překážku při práci s TIFF soubory a OCR. V tomto tutoriálu vás provedeme praktickým řešením, které vám umožní **generovat PDF z obrázku**, vložit původní obrázek pro dokonalou prohledávatelnost a zakončit čistým **OCR do PDF C#** workflow.  
@@ -261,8 +257,3 @@ Neváhejte upravit `PdfExportOptions` (komprese, verze PDF, atd.) nebo spojit v�
 Máte otázky ohledně škálování na tisíce souborů nebo integrace do ASP.NET API? Zanechte komentář níže nebo mě kontaktujte na GitHubu — šťastné kódování!  
 
 ![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

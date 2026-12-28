@@ -23,10 +23,6 @@ title: Jak provést OCR a vytvořit prohledávatelný PDF v C#
 url: /cs/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR a vytvořit prohledávatelný PDF v C#
 
 Už jste někdy potřebovali **provést OCR** na naskenovaném dokumentu, ale nebyli jste si jisti, jak výsledek převést na prohledávatelný PDF? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku při práci se starými archivy TIFF nebo PDF obsahujícími jen obrázky. Dobrá zpráva? S několika řádky C# a knihovnou Aspose.OCR můžete převést TIFF nebo jakýkoli obrázek na plně prohledávatelný PDF během několika sekund.
@@ -195,8 +191,3 @@ Přehledně jsme pokryli **how to perform OCR** na TIFF (nebo jakýkoli obrázek
 Odtud můžete experimentovat s nastavením jazyků, zpracováním velkých dávkách nebo kombinovat výstup s dalšími úkoly manipulace s PDF. Stejný vzor funguje pro **tiff to searchable pdf**, **searchable pdf from image**, a dokonce i skenovaná PDF.
 
 Jste připraveni na další výzvu? Zkuste vložit OCR do webového API, aby uživatelé mohli nahrávat skeny a okamžitě dostávat prohledávatelné PDF, nebo prozkoumejte OCR na ručně psaných poznámkách pomocí pokročilých nastavení `OcrEngine`. Možnosti jsou neomezené — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

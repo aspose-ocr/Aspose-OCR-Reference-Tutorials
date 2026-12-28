@@ -23,10 +23,6 @@ title: Maak doorzoekbare PDF van afbeelding in C# – Stapsgewijze handleiding
 url: /nl/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doorzoekbare PDF maken van afbeelding in C# – Complete gids
 
 Heb je ooit een **doorzoekbare PDF** moeten maken van een gescande factuur, maar wilde je niet alles handmatig intypen? Je bent niet de enige. In veel kantoorprocessen is het omzetten van een bitmap‑scan naar een PDF die je daadwerkelijk kunt doorzoeken een dagelijks pijnpunt. Het goede nieuws? Met een paar regels C# en de OCR‑ en PDF‑bibliotheken van Aspose kun je het hele proces automatiseren—geen handmatig kopiëren‑plakken nodig.
@@ -274,8 +270,3 @@ We hebben je net laten zien hoe je **doorzoekbare PDF**‑bestanden maakt van ge
 Klaar voor de volgende stap? Probeer de code uit te breiden om een map met bonnen batch‑matig te verwerken, of integreer het in een web‑API die on‑the‑fly doorzoekbare PDF’s retourneert. Je kunt ook experimenteren met verschillende lettertypen, metadata toevoegen, of zelfs OCR‑confidence‑scores als PDF‑annotaties embedden voor audit‑trails.
 
 Als je deze gids nuttig vond, geef hem een ster, deel hem met teamgenoten, of laat een reactie achter met je eigen aanpassingen. Veel plezier met coderen, en moge je PDF’s altijd doorzoekbaar zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

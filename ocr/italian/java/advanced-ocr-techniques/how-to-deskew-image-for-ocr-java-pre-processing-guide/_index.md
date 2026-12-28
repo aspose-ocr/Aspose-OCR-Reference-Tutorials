@@ -24,10 +24,6 @@ title: Come raddrizzare l'immagine per OCR – Guida di pre‑elaborazione Java
 url: /it/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine per OCR – Guida di pre‑processing Java
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** che esce dallo scanner con un angolo strano? Non sei l'unico—molti sviluppatori incontrano questo problema quando cercano di estrarre testo da documenti ricchi di immagini. La buona notizia? Con poche righe di Java e Aspose OCR puoi raddrizzare, ridurre il rumore e ottenere testo pulito senza sforzo.
@@ -177,8 +173,3 @@ Cosa fare dopo? Considera queste estensioni:
 Prova queste idee, sperimenta con diverse intensità dei filtri e avrai presto una pipeline solida per qualsiasi progetto di digitalizzazione documentale.
 
 *Buon coding! Se incontri un problema, lascia un commento qui sotto—ti aiuterò a perfezionare i parametri di correzione dell'inclinazione e di riduzione del rumore.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

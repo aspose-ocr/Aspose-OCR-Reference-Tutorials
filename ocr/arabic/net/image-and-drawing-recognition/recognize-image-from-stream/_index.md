@@ -68,10 +68,6 @@ url: /ar/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل صورة إلى نص من تدفق باستخدام Aspose OCR
 
 في هذا الدرس ستتعلم كيفية تحويل تدفق صورة خام إلى نص قابل للبحث والتحرير باستخدام **Aspose.OCR for .NET**. سواءً كنت تبني خط أنابيب لمعالجة المستندات، أو تقوم بأتمتة إدخال البيانات، أو مجرد تجربة OCR، فإن الخطوات أدناه توجهك من تدفق PNG إلى سلسلة نظيفة في بضع أسطر فقط من كود C#.
@@ -188,14 +184,8 @@ Console.WriteLine("RecognizeImageFromStream executed successfully");
 **تم الاختبار مع:** Aspose.OCR 24.12 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل الصورة إلى نص – إجراء OCR على صورة من URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [كيفية إجراء OCR على الصورة – إجراء OCR على صورة في التعرف على صور OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

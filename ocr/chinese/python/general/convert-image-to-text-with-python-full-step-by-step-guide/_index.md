@@ -23,10 +23,6 @@ title: 使用 Python 将图像转换为文本 – 完整逐步指南
 url: /zh/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像转换为文本 – 完整 Python 教程
 
 是否曾经需要**将图像转换为文本**却总是得到一团糟的结果？你并不孤单。许多开发者在 OCR 输出充斥拼写错误、杂散符号或错误的换行时会卡住。好消息是？只需几行 Python 代码和 Aspose OCR，你就可以从任何图像中提取直接的文本**并**自动清理它。
@@ -268,8 +264,3 @@ spell_checker.free_resources()
 * 将结果存储在向量数据库中，以进行语义搜索。
 
 尝试一下，调试模型参数，让 OCR 到文本的管道成为您数据摄取工具箱中的常备利器。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

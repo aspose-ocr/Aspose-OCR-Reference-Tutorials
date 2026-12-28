@@ -19,10 +19,6 @@ title: C#でOCRを使用する方法 – 画像からテキストを非同期に
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを使用する方法 – 画像から非同期にテキストを抽出する
 
 レシート、請求書、またはスキャンしたフォームで **how to use OCR** が必要になり、見つけたコード例が不完全だったり同期的なままだったりするのはなぜかと疑問に思ったことはありませんか？ あなただけではありません。実際のアプリでは、**extract text from image** を UI をフリーズさせずに行いたいし、認識に適した言語を選択できる柔軟性も求められます。  
@@ -214,8 +210,3 @@ In a single, self‑contained script you now have everything you need to start p
 Ready for the next step? Try swapping `OcrLanguage.English` for another language, experiment with different image formats, or hook the output into a simple database. The possibilities are as wide as the documents you need to read.
 
 Got questions or hit a snag? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

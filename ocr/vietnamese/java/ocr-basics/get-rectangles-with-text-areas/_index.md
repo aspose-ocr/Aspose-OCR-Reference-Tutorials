@@ -61,12 +61,6 @@ url: /vi/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image to Text Java – Chuyển Hình Ảnh Thành Văn Bản và Lấy Các Hình Chữ Nhật Vùng Văn Bản
 
 ## Giới thiệu
@@ -208,10 +202,3 @@ Trong **aspose ocr java tutorial** này, bạn đã học cách **convert image 
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/java/ocr-basics/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Chế độ Phát hiện Vùng của Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Chuyển Hình ảnh thành Văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

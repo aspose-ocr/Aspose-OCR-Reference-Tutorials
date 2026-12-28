@@ -25,10 +25,6 @@ title: Szöveg kinyerése TIFF-fájlból kötegelt OCR-rel C#-ban – Teljes út
 url: /hu/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése TIFF‑ből – Teljes útmutató a kötegelt OCR‑hez
 
 Valaha is szükséged volt **extract text from TIFF** fájlok kinyerésére, de elakadtál a kötegelt feldolgozásnál? Nem vagy egyedül. Sok dokumentum‑automatizálási projektben a tucatnyi nagy felbontású TIF kép kezelése gyorsan szűk keresztmetszetté válik – különösen, ha élő visszajelzést szeretnél a haladásról.  
@@ -247,8 +243,3 @@ Megmutattuk, hogyan lehet **extract text from TIFF** fájlokból hatékonyan **p
 Innen már integrálhatod a kimenetet adatbázisokba, kereshető PDF‑ekbe, vagy továbbíthatod downstream NLP pipeline‑okba. A lehetőségek végtelenek – kísérletezz nyelvi beállításokkal, DPI‑tune‑okkal és párhuzamos végrehajtással, hogy a saját munkaterhelésedhez igazodjon.
 
 Van kérdésed, vagy szeretnéd megosztani, hogyan testre szabtad a köteget? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

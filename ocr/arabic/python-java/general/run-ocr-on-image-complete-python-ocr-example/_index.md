@@ -23,10 +23,6 @@ title: تشغيل OCR على الصورة – مثال كامل للـ OCR با�
 url: /ar/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل OCR على الصورة – مثال كامل لـ Python OCR
 
 هل احتجت يوماً إلى **run OCR on image** للملفات لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عندما يبدأون باستخراج النص من المستندات الممسوحة ضوئيًا. في هذا الدرس سنستعرض **Python OCR example** يتيح لك **recognize text from PNG**، **load image for OCR**، و**extract words from image** مع درجات الثقة — كل ذلك في بضع أسطر من الشيفرة فقط.
@@ -233,8 +229,3 @@ print(full_text)
 ### TL;DR
 
 عرضنا مثالًا مختصرًا، **python OCR example** يوضح كيفية **load image for OCR**، **run OCR on image**، و**extract words from image** مع الإبلاغ عن الثقة. السكريبت الكامل جاهز للتنفيذ، والآن لديك المعرفة لتكييفه مع أي مشروع يحتاج إلى **recognize text from PNG** (أو صيغ أخرى). جرّبه، عدّل عتبات الثقة، وشاهد تطبيقاتك تصبح واعية للنص في دقائق. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

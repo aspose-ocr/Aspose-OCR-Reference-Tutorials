@@ -23,10 +23,6 @@ title: Extrahera text från formulär med Aspose OCR – Steg‑för‑steg‑gu
 url: /sv/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från formulär med Aspose OCR – Steg‑för‑steg‑guide
 
 Har du någonsin behövt **extrahera text från formulär** men hela sidan var ett bullrigt kaos? Du är inte ensam—utvecklare kämpar ständigt med PDF‑filer, skannade fakturor eller handskrivna enkäter där bara ett enda fält är viktigt. Den goda nyheten? Du kan instruera Aspose OCR att titta på bara den del du bryr dig om, och ignorera resten.  
@@ -254,8 +250,3 @@ Om du planerar att köra detta som en bakgrundstjänst, omslut logiken i en `asy
 ## Slutsats
 
 Du har nu ett robust, produktionsklart sätt att **extrahera text från formulär**‑bilder med Aspose OCR. Genom att fokusera på en specifik rektangel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

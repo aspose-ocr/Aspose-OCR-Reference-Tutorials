@@ -51,10 +51,6 @@ title: Spusťte OCR na dokumentu v Javě – kompletní průvodce
 url: /cs/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na dokumentu v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **spustit OCR na dokument** souborech, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už digitalizujete staré archivy nebo získáváte data ze skenovaných formulářů, získání spolehlivého textu z obrázků je běžný problém.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Jak rozpoznat TIFF s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Jak provést OCR textu na obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

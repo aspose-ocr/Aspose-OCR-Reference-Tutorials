@@ -26,10 +26,6 @@ title: 如何去倾斜图像 – 图像预处理 OCR 指南
 url: /zh/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜 – OCR 图像预处理指南
 
 是否曾经想过 **如何校正图像倾斜**，让你的 OCR 引擎真正读取文字？你并不是唯一遇到这个问题的人。倾斜的扫描会把完美的文档变成一团乱麻，而大多数开发者至少会遇到一次这种情况。
@@ -218,8 +214,3 @@ Please remit payment within 30 days.
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

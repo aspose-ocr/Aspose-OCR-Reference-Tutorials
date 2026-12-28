@@ -24,10 +24,6 @@ title: Распознавание текста на изображении с п
 url: /ru/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения – Полный C# учебник
 
 Когда‑нибудь вам нужно было **распознавать текст с изображения**, но результаты постоянно пропускали специфические для домена слова? Вы не одиноки. Во многих проектах — сканирование счетов, чтение бейджей или просто извлечение подписей со скриншотов — стандартный OCR‑движок просто не достаточно «умный» относительно вашего словаря.  
@@ -195,8 +191,3 @@ Welcome to Aspose OCR Demo
 ---
 
 *Счастливого кодинга! Если возникнут трудности, оставьте комментарий ниже или обратитесь к документации Aspose.OCR для более глубоких настроек. Помните, хорошо построенный пользовательский словарь часто является тем секретным ингредиентом, который превращает посредственный OCR в острое, точное извлечение текста.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR kullanarak PNG'den Arapça metni tanıma – C# Rehberi
 url: /tr/net/text-recognition/recognize-arabic-text-from-png-using-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Arapça Metin Tanıma – Aspose OCR ile Tam C# Rehberi
 
 Hiç bir ekran görüntüsü ya da taranmış bir formda gizli **arapça metni tanıma** ihtiyacı duydunuz mu? Bu konuda yalnız değilsiniz. Birçok bölgesel uygulamada—fatura, pasaport tarayıcıları ya da sosyal medya görüntü botları gibi—Arapça karakterler PNG dosyalarında ortaya çıkar ve bunları güvenilir bir şekilde çıkarmak bir serap peşinde koşmak gibi hissettirebilir.
@@ -208,8 +204,3 @@ Aspose OCR kullanarak bir PNG dosyasından **arapça metin tanıma** işlemini
 Bir sonraki adıma hazır mısınız? Aynı motorun diğer betikleri nasıl işlediğini görmek için `Language.Arabic` yerine `Language.French` ya da `Language.ChineseSimplified` deneyin. Ya da OCR çağrısını bir ASP.NET Core API'ye entegre edin; böylece istemciler görüntü yükleyebilir ve anında çıkarılan metni alabilir. Olanaklar sonsuzdur ve artık karşılaştığınız herhangi bir **arabic tanıma** projesi için sağlam bir temele sahipsiniz.
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

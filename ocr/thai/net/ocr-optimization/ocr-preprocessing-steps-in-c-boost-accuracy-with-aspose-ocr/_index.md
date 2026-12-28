@@ -41,10 +41,6 @@ title: ขั้นตอนการเตรียมข้อมูล OCR �
 url: /th/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ขั้นตอนการเตรียมภาพ OCR ใน C# – เพิ่มความแม่นยำด้วย Aspose.OCR
 
 เคยสงสัยไหมว่าจะทำ **ocr preprocessing steps** ให้ถูกต้องตั้งแต่ครั้งแรกอย่างไร? หากคุณเคยมองข้อความที่อ่านไม่ออกหลังจากใส่รูปภาพที่เอียงเข้าไปในเครื่องมือ OCR คุณคงรู้ความเจ็บปวดนั้น ข่าวดีคือ? เทคนิคการเตรียมภาพไม่กี่อย่างสามารถ **improve OCR accuracy** ได้อย่างมาก และคุณสามารถนำไปใช้ได้ด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -233,8 +229,3 @@ class PreprocessDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

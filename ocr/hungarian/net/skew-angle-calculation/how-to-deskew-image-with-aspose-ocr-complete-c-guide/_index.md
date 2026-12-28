@@ -25,10 +25,6 @@ title: Hogyan kiegyenesítsünk képet az Aspose OCR-rel – Teljes C# útmutat�
 url: /hu/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését az Aspose OCR-rel – Teljes C# útmutató
 
 A kép dőlésének korrigálása gyakori akadály, amikor egy ferde fényképről próbálsz szöveget kinyerni. Ha valaha is nehézségeid voltak a **preprocess image for OCR**-val, értékelni fogod a tiszta, kiegyenesített fájlt, amely **reduces noise** is, mielőtt **recognize text from image**-t végeznél.  
@@ -217,8 +213,3 @@ Az alábbi helyőrző illusztráció a bal oldalon az eredeti ferde képet, a jo
 Áttekintettük a **how to deskew image** használatát az Aspose OCR-rel, végigvettük a **preprocess image for OCR**-t zajcsökkentéssel, és bemutattuk a tiszta módot a **recognize text from image** C#‑ban. Az `AdaptiveDeskewFilter`, `NoiseReductionFilter` és egy opcionális `ColorChannelFilter` összekapcsolásával egy robusztus csővezetéket kapsz, amely a legtöbb valós fényképen működik.
 
 Mi a következő? Próbáld meg a piros csatorna szűrőt kicserélni erre:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

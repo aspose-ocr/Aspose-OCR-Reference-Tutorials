@@ -57,12 +57,6 @@ url: /it/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java immagine a testo usando Aspose.OCR Modalità Rileva Aree
 
 ## Introduzione
@@ -214,10 +208,3 @@ A: Sì, puoi trovare supporto e interagire con la community sul [Aspose.OCR foru
 - [Riconosci Testo da Immagine con Aspose Ocr Tutorial Java Completo](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Come Eseguire OCR su Testo di Immagine con Lingua Usando Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Converti Immagine in Testo – Riconosci Testo da Immagine e Recupera i Rettangoli delle Aree di Testo](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

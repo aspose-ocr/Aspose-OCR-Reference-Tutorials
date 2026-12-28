@@ -25,10 +25,6 @@ title: إجراء التعرف الضوئي على الأحرف في الصور�
 url: /ar/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة – استخراج النص المكتوب بخط اليد من الطرف إلى الطرف
 
 هل احتجت يوماً إلى **perform OCR on image** ملفات ولكنك لم تكن متأكدًا ما إذا كان المحرك يستطيع قراءة الخط اليدوي الفوضوي؟ لست وحدك. في العديد من التطبيقات الواقعية—فكر في ماسحات فواتير النفقات أو أدوات تدوين الملاحظات—ستصادف صورًا لكتابات عشوائية تحتاج إلى تحويلها إلى نص عادي.  
@@ -224,8 +220,3 @@ Meeting notes:
 من هنا قد ترغب في **extract text from jpg** ملفات بكميات كبيرة، أو إمداد المخرجات لتطبيق تدوين ملاحظات، أو دمجها مع تحويل النص إلى كلام لزيادة إمكانية الوصول. السماء هي الحد، والكود أعلاه يمنحك أساسًا قويًا للتجربة.
 
 هل لديك طريقة مختلفة تريد مشاركتها—ربما صيغة ملف أخرى أو حيلة معالجة مسبقة غريبة؟ اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة، واستمتع بتحويل تلك الخربشات إلى ذهب رقمي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

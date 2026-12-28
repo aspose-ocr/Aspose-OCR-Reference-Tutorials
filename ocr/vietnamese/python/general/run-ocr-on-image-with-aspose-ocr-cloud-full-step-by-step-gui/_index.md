@@ -22,10 +22,6 @@ title: Chạy OCR trên hình ảnh với Aspose OCR Cloud – Hướng dẫn ch
 url: /vi/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh – Hướng dẫn đầy đủ Aspose OCR Cloud
 
 Bạn đã bao giờ cần chạy OCR trên các tệp hình ảnh nhưng kết quả thô trông như một mớ hỗn độn? Theo kinh nghiệm của tôi, vấn đề khó khăn nhất không phải là việc nhận dạng mà là việc làm sạch. May mắn là Aspose OCR Cloud cho phép bạn gắn một bộ xử lý hậu xử lý LLM có thể *tự động làm sạch văn bản OCR*. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn mọi thứ cần thiết: từ **tải xuống mô hình Hugging Face** đến cấu hình LLM, chạy engine OCR, và cuối cùng là tinh chỉnh kết quả.
@@ -212,8 +208,3 @@ Nếu bạn đã quen thuộc với pipeline này, hãy thử:
 Hãy tự do thay đổi giá trị `gpu_layers`, đổi mô hình, hoặc chèn prompt của riêng bạn. Bầu trời là giới hạn, và đoạn code bạn có ngay bây giờ là bệ phóng.
 
 Chúc lập trình vui vẻ, và mong đầu ra OCR của bạn luôn sạch sẽ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

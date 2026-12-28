@@ -51,10 +51,6 @@ title: Διορθώστε κείμενο που δημιουργείται απ�
 url: /el/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διόρθωση κειμένου που δημιουργείται από AI με προσαρμοσμένο επεξεργαστή ελέγχου ορθογραφίας
 
 Αν χρειάζεστε να **διορθώσετε κείμενο που δημιουργείται από AI**, αυτός ο οδηγός σας δείχνει έναν σύντομο τρόπο για να το κάνετε σε Python. Με **εφαρμογή ελέγχου ορθογραφίας κειμένου** ως επεξεργαστή, μπορείτε αυτόματα να καθαρίσετε τυχόν τυπογραφικά ή γραμματικά λάθη που μπορεί να παράγει το μοντέλο γλώσσας.
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 - [Μετατροπή εικόνας σε κείμενο: Εξαγωγή κειμένου από εικόνα με Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

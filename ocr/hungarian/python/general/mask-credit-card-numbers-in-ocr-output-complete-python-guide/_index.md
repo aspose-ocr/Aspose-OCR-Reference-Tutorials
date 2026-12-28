@@ -25,10 +25,6 @@ title: Hitelkártya-számok maszkolása az OCR kimenetben – Teljes Python útm
 url: /hu/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitelkártya-számok maszkolása – Teljes Python útmutató
 
 Volt már szükséged **hitelkártya-számok** maszkolására olyan szövegben, amely közvetlenül egy OCR motorból származik? Nem vagy egyedül. Szabályozott iparágakban a teljes PAN (Primary Account Number) felfedése komoly gondokat okozhat a PCI megfelelőségi auditoroknál. A jó hír? Néhány Python sorral és az AsposeAI post‑processing hook‑jával automatikusan elrejtheted a középső nyolc számjegyet, és biztonságban maradhatsz.
@@ -262,8 +258,3 @@ Készen állsz a következő lépésre? Próbáld meg összekapcsolni ezt a masz
 Van kérdésed a szélső esetekkel, a teljesítménnyel vagy azzal kapcsolatban, hogyan adaptáld a kódot egy másik OCR könyvtárhoz? Írj egy megjegyzést alább, és folytassuk a beszélgetést. Boldog kódolást, és maradj biztonságban!
 
 ![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

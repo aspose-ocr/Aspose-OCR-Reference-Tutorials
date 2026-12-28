@@ -24,10 +24,6 @@ title: Come estrarre tabelle dalle immagini usando Aspose OCR (C#)
 url: /it/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre tabelle da immagini usando Aspose OCR (C#)
 
 Ti sei mai chiesto **come estrarre tabelle** da una fattura scansionata o da uno screenshot di un foglio di calcolo? Non sei l'unico. In molti progetti reali dobbiamo trasformare un'immagine di una tabella in qualcosa su cui poter eseguire query—di solito un CSV o un DataTable. La buona notizia? Aspose OCR lo rende un gioco da ragazzi, e puoi farlo in poche righe di C#.
@@ -259,8 +255,3 @@ Sentiti libero di sperimentare con formati di file diversi, modificare le impost
 ---
 
 *Buona programmazione! Se incontri difficoltà o hai idee per miglioramenti, lascia un commento qui sotto. Troveremo una soluzione insieme.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

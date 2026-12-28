@@ -46,10 +46,6 @@ title: Aspose OCR का उपयोग करके इमेज जावा 
 url: /hi/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR का उपयोग करके जावा में इमेज से टेक्स्ट निकालें – गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन आप पूरे चित्र को पार्स कर रहे थे, CPU साइकिल बर्बाद हो रही थी और शोरयुक्त परिणाम मिल रहे थे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे इनवॉइस स्कैनर, पासपोर्ट रीडर, या डेटा‑एंट्री फॉर्म—में आपको केवल कुछ फ़ील्ड्स की परवाह होती है, पूरी कैनवास की नहीं।  
@@ -297,8 +293,3 @@ A: हाँ। Aspose OCR एक फ्री ट्रायल देता �
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

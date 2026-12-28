@@ -25,10 +25,6 @@ title: Jak vytvořit prohledávatelný PDF z JPG – krok za krokem
 url: /cs/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prohledávatelný PDF z JPG – Kompletní C# tutoriál
 
 Už jste se někdy zamýšleli **how to create searchable pdf** z obrázku dokumentu? Nejste sami – vývojáři neustále potřebují převádět naskenované obrázky na textově prohledávatelná PDF bez námahy. V tomto průvodci vám přesně ukážeme, jak na to, plus další výhody učení se **convert jpg to pdf with ocr**, **create pdf from scanned image**, a **generate pdf from ocr** pomocí Aspose.OCR.
@@ -175,8 +171,3 @@ Neváhejte přizpůsobit kód svému vlastnímu workflow – možná nahradit v�
 ---
 
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže a já vám pomohu s řešením.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /hu/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni PNG-ből OCR-rel szövegterület-észlelés nélkül
 
 ## Introduction
@@ -175,10 +171,3 @@ A lépések követésével most már tudod, **how to use OCR** egy .NET környez
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

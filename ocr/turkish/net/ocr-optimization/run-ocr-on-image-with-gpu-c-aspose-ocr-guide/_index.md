@@ -24,10 +24,6 @@ title: GPU ile Görüntüde OCR Çalıştırma – C# Aspose OCR Rehberi
 url: /tr/net/ocr-optimization/run-ocr-on-image-with-gpu-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Üzerinde OCR Çalıştırma – GPU Hızlandırmalı Tam C# Öğreticisi
 
 Hiç **run OCR on image** dosyalarını çalıştırmanız gerekti ama sürecin çok yavaş ilerlediğini hissettiniz mi? Belki CPU‑only bir kütüphane denediniz ve gecikme dayanılmazdı, özellikle yüksek çözünürlüklü faturalar veya taranmış sözleşmelerle.  
@@ -269,8 +265,3 @@ Artık Aspose.OCR ile GPU hızlandırması kullanarak **run OCR on image** dosya
 Bir sonraki adıma hazır mısınız? OCR çıktısını bir doğal dil işleme hattına besleyin veya çoklu dil desteğiyle deney yapın. Bu kod parçacığını bir ASP.NET Core API'ye entegre ederek OCR hizmeti sunabilirsiniz.
 
 Aspose, GPU kurulumu veya OCR en iyi uygulamaları hakkında daha fazla sorunuz mu var? Aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

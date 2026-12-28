@@ -25,10 +25,6 @@ title: Comment créer un PDF consultable à partir d’un JPG – Guide étape p
 url: /fr/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF consultable à partir d'un JPG – Tutoriel complet C#
 
 Vous vous êtes déjà demandé **comment créer un PDF consultable** à partir d’une photo d’un document ? Vous n’êtes pas seul — les développeurs ont constamment besoin de transformer des images numérisées en PDF recherchables sans effort. Dans ce guide, nous vous montrons exactement cela, ainsi que les avantages supplémentaires d’**convertir jpg en pdf avec ocr**, **créer un pdf à partir d’une image numérisée**, et **générer un pdf à partir d’ocr** en utilisant Aspose.OCR.
@@ -175,8 +171,3 @@ N’hésitez pas à adapter le code à votre propre flux de travail—remplacez 
 ---
 
 *Bon codage ! Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous et je vous aiderai à résoudre le problème.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

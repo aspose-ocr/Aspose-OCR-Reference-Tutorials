@@ -31,10 +31,6 @@ title: Skor Kepercayaan OCR di C# – Panduan Lengkap
 url: /id/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skor kepercayaan OCR dalam C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **OCR confidence scores** ketika Anda perlu *extract text from image*? Mungkin Anda sedang mencoba **read receipt image** untuk pelacakan pengeluaran dan ingin mengetahui karakter mana yang tidak pasti bagi mesin. Kabar baik? Dengan Aspose.OCR Anda dapat mengambil persentase kepercayaan, bounding boxes, dan teks biasa dari JPG hanya dalam beberapa baris C#.
@@ -259,8 +255,3 @@ Selamat coding, dan semoga confidence scores Anda selalu tinggi!
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mendapatkan Pilihan Karakter OCR untuk Karakter yang Diakui dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

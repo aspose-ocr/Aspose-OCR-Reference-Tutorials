@@ -23,10 +23,6 @@ title: Jak wyprostować obraz – przewodnik po OCR przyspieszonym GPU
 url: /pl/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz – przewodnik OCR przyspieszony GPU
 
 Zastanawiałeś się kiedyś **jak prostować obraz**, gdy Twoje paragony pojawiają się pod zabawnym kątem? Nie jesteś sam; przechylone zdjęcie może zamienić idealnie czytelny paragon w nieczytelny bałagan. Dobra wiadomość jest taka, że kilkoma liniami Pythona możesz automatycznie prostować, zwiększyć kontrast i wyciągnąć czysty tekst – bez ręcznego Photoshopa.
@@ -199,8 +195,3 @@ Przeprowadziliśmy Cię przez **jak prostować obraz** przy użyciu silnika OCR 
 Wypróbuj to na kilku własnych paragonach, dostosuj poziom kontrastu i pozwól OCR wykonać ciężką pracę. Jeśli napotkasz problemy, wróć do tabeli przypadków brzegowych – większość problemów rozwiązuje się drobną korektą.
 
 Miłego kodowania i niech Twoje obrazy zawsze będą proste i jasne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

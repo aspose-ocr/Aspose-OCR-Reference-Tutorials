@@ -33,10 +33,6 @@ title: Распознавание текста с изображения в C# �
 url: /ru/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание текста на изображении в C# с помощью Aspose OCR – Полное руководство
 
 Когда‑нибудь вам нужно было **распознавать текст на изображении**, но вы не знали, какой API справится с изображениями, содержащими несколько языков, без проблем? Вы не одиноки. Во многих реальных приложениях — например, сканерах чеков или считывателях многоязычных вывесок — необходимо **читать текст из PNG** файлов, и при этом хочется, чтобы движок сам определял язык.
@@ -205,8 +201,3 @@ class AutoDetectExample
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Как выполнить извлечение текста из изображения из потока с помощью Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

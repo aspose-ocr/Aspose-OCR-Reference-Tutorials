@@ -51,10 +51,6 @@ title: Wie man einen fixed thread pool in Java für parallel OCR erstellt
 url: /de/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erstellen Sie einen festen Thread-Pool in Java für paralleles OCR
 
 ## Schnelle Antworten
@@ -222,11 +218,6 @@ A: Das Beispiel wurde gegen Aspose OCR für Java 23.10 kompiliert und ausgefü
 **Getestet mit:** Aspose OCR für Java 23.10  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 import java.util.*;
@@ -274,11 +265,3 @@ public class ParallelOcrTutorial {
 - [Fester Thread-Pool Java Parallel Ocr für PNG](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Text aus Bild mit Java Ocr Parallelverarbeitung erkennen](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose Ocr Java Beispiel Text aus Tiff mit Parallel extrahieren](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

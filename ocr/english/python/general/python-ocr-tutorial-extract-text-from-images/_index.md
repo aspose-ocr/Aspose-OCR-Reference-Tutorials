@@ -22,10 +22,6 @@ title: Python OCR Tutorial – Extract Text from Images
 url: /python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Extract Text from Images
 
 Ever wondered how to turn a messy receipt photo into clean, searchable text? You're not the only one. In my experience, the biggest hurdle isn’t the OCR engine itself but getting the image into the right format and pulling the plain text out without a hitch.  
@@ -224,8 +220,3 @@ Now that you’ve mastered the **python ocr tutorial**, consider exploring:
 Feel free to experiment: try different image formats, tweak the contrast, or switch languages. The OCR landscape is broad, and the skills you’ve just picked up are a solid foundation for any document‑automation project.
 
 Happy coding, and may your text always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Stáhněte všechny zdroje v C# – průvodce přednačítáním assetů
 url: /cs/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stáhněte všechny zdroje v C# – průvodce přednačítáním aktiv
 
 Pokud potřebujete **stáhnout všechny zdroje** před spuštěním aplikace, tento průvodce vám ukáže kompletní řešení. Přednačítání aktiv snižuje zpoždění při prvním spuštění a zajišťuje, že požadované modely, jako jsou OCR enginy, jsou k dispozici, když uživatel zahájí požadavek.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat OCR – OCR konfigurace](/ocr/english/net/ocr-configuration/)
 - [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Jak dávkovat OCR obrázky pomocí List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

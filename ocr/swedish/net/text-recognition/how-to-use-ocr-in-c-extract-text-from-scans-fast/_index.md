@@ -22,10 +22,6 @@ title: Hur du använder OCR i C# – Extrahera text från skanningar snabbt
 url: /sv/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR i C# – Extrahera text från skanningar snabbt
 
 Har du någonsin undrat **hur man använder OCR** för att hämta läsbar text från en hög med skannade TIFF‑filer? Du är inte ensam. I många verkliga projekt—tänk fakturadigitalisering, arkivering av historiska dokument, eller helt enkelt att göra PDF‑filer sökbara—behöver utvecklare ett pålitligt sätt att **extrahera text från skanningar** utan att anstränga sig.
@@ -258,8 +254,3 @@ class Program
 | **GPU upptäcks inte** men `UseGpu = true` | Motorn faller tyst tillbaka till CPU, men du kan kontrollera `ocrEngine.IsGpuAvailable` efter konstruktion. |
 | **Fel språkpaket** leder till förvrängd output | Sätt alltid `ocrEngine.Language` explicit; standard kan vara `Language.Unknown`. |
 | **Filsökväg innehåller Unicode‑tecken** | Använd `Path.GetFullPath` för att normalisera, eller prefixa med `@"\\?\"` på Windows om sökvägarna överskrider |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でOCRを使用する方法 – 画像からヒンディー語テキス
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – 画像からヒンディー語テキストを抽出する
 
 スキャンした領収書からヒンディー語の文を **OCR で抽出** したいと思ったことはありませんか？ あなたは一人ではありません。 複雑なスクリプトを使用する言語の *画像からテキストへの変換* で壁にぶつかる開発者は多いです。  
@@ -196,8 +192,3 @@ C# で **OCR を使用** し、画像から **ヒンディー語テキストを�
 次のチャレンジに挑戦してみませんか？ `Language.Hindi` を `Language.Arabic` や `Language.ChineseSimplified` に置き換えて、同じコードで他のスクリプトから **テキストを抽出** してみましょう。また、フォルダー内の複数画像をバッチ処理する場合は、ファイル名をループし同じ `OcrEngine` インスタンスを再利用すれば高速化できます。
 
 Happy coding, and may your OCR results always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

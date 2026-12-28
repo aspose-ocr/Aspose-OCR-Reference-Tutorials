@@ -48,10 +48,6 @@ title: Hoe PDF OCR'en in Python – Maak een doorzoekbare PDF van afbeeldingen
 url: /nl/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF OCR'en – Scannen van Afbeeldingen omzetten naar Doorzoekbare PDF's
 
 Heb je je ooit afgevraagd **hoe je PDF's OCR't** wanneer je alleen een gescande afbeelding van een factuur of een bon hebt? Je bent niet de enige. In veel kantoren komt het binnenkomende papierwerk binnen als platte PNG's of JPEG's, en de volgende stap—die inhoud doorzoekbaar maken—voelt als een black‑box.  
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF OCR'en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [PDF-tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
 - [Afbeeldingen naar PDF C# – Meerdere pagina's OCR‑resultaat opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

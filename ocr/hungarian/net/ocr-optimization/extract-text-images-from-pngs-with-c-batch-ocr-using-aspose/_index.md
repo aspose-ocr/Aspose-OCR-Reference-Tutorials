@@ -25,12 +25,6 @@ title: Szöveges képek kinyerése PNG-ekből C#-val – Tömeges OCR az Aspose 
 url: /hu/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szövegképek kinyerése PNG‑ekből C#‑ban – Tömeges OCR az Aspose OCR segítségével
 
 Valaha is szükséged volt **szövegképek kinyerésére** egy mappában lévő beolvasott PNG‑ekből, de elakadtál a „hogyan tudom gyorsan?” kérdésnél? Nem vagy egyedül. Sok valós projektben a fejlesztőknek **maximális párhuzamosságot kell beállítaniuk**, hogy tucatnyi oldal másodpercek alatt, ne perc alatt legyen feldolgozva.  
@@ -218,8 +212,3 @@ Most már van egy szilárd, vég‑től‑végig recepted arra, hogyan **szöveg
 Mi a következő lépés? Próbáld ki a PNG‑lista helyett egy dinamikus `Directory.GetFiles` ciklust, kísérletezz különböző szál számokkal, vagy irányítsd a kimenetet egy kereshető PDF‑be. Ugyanez a minta könnyedén skálázódik több száz oldalra is, alig egy sor extra kóddal.
 
 Van kérdésed vagy egy nehéz szélső eset? Írj egy megjegyzést alul, és jó kódolást kívánok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

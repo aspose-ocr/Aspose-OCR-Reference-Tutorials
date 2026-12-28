@@ -35,10 +35,6 @@ title: Mengenali teks dari gambar menggunakan Aspose OCR – unduhan otomatis
 url: /id/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar dengan Aspose OCR – panduan lengkap
 
 Pernah perlu **mengenali teks dari gambar** tetapi hasil OCRnya terlihat berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata, output mentah kehilangan tanda baca, mencampur angka, atau bahkan gagal total pada pemindaian kualitas rendah.  
@@ -101,8 +97,6 @@ Jika jalur file salah, Anda akan menerima `FileNotFoundError` yang jelas. Itulah
 
 Di sinilah keajaiban terjadi. Dengan mengubah beberapa properti, Anda memberi tahu Aspose untuk mengunduh model Qwen2.5‑3B‑Instruct terbaru dari Hugging Face pada kali pertama dijalankan. Pada eksekusi berikutnya, model yang sudah di‑cache akan dipakai kembali, sehingga tidak ada penalti jaringan setelah unduhan pertama.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -110,8 +104,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara mengekstrak teks dari gambar melalui URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

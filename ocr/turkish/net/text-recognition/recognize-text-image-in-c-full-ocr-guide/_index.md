@@ -45,10 +45,6 @@ title: C#'ta metin görüntüsünü tanıma – Tam OCR Rehberi
 url: /tr/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta metin görüntüsü tanıma – Tam OCR Öğreticisi
 
 C# kullanarak taranmış bir fotoğraftan doğrudan **metin görüntüsü tanıma** hakkında hiç merak ettiniz mi? Tek başınıza değilsiniz. İster eski makbuzları dijitalleştiriyor olun, ister bir kartvizitten veri çekiyor olun, ya da sadece düşük çözünürlüklü bir taramayı düzenlenebilir metne dönüştürüyor olun, bir görüntüden metin çıkarma yeteneği, her geliştiricinin araç kutusunda bulunması gereken kullanışlı bir hiledir.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Dil seçimiyle Aspose.OCR kullanarak C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR'de Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

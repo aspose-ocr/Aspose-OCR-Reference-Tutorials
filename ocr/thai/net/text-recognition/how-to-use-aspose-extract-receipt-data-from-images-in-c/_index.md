@@ -23,10 +23,6 @@ title: วิธีใช้ Aspose – ดึงข้อมูลใบเส�
 url: /th/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose – ดึงข้อมูลใบเสร็จจากรูปภาพใน C#
 
 เคยสงสัย **how to use Aspose** ว่าจะดึงข้อมูลที่มีโครงสร้างออกจากภาพถ่ายของใบเสร็จอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างแอปติดตามค่าใช้จ่ายหรือทำระบบอัตโนมัติสำหรับการบันทึกใบแจ้งหนี้ ปัญหาก็เหมือนกัน: คุณมีไฟล์ PNG หรือ JPEG และต้องการชื่อผู้ขาย, วันที่, และยอดรวมโดยไม่ต้องพิมพ์ด้วยมือ.
@@ -247,8 +243,3 @@ namespace ReceiptExtractor
 ขั้นตอนต่อไป? ลองนำค่าที่สกัดไปบันทึกในฐานข้อมูล, สร้างสรุปใบเสร็จ PDF, หรือแม้กระทั่งป้อนเข้าสู่โมเดล machine‑learning เพื่อการจัดประเภทค่าใช้จ่าย คุณยังสามารถทดลองกับประเภทเอกสารเชิงโครงสร้างอื่น ๆ เช่น ใบแจ้งหนี้หรือป้ายจัดส่ง—`ExtractInvoiceData` ของ Aspose ทำงานในลักษณะคล้ายกัน.
 
 มีคำถามเกี่ยวกับกรณีขอบหรืออยากดูวิธีจัดการกับ PDF หลายหน้า? แสดงความคิดเห็นหรือดูเอกสารอย่างเป็นทางการของ Aspose.OCR สำหรับสถานการณ์ขั้นสูง ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับความง่ายของ **how to use Aspose** สำหรับการอัตโนมัติใบเสร็จ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

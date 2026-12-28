@@ -24,10 +24,6 @@ title: Como Desinclinar Imagem e Aumentar a Precisão do OCR em C# – Guia Pass
 url: /pt/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem e Melhorar a Precisão do OCR em C#
 
 **Como desinclinar imagem** é um obstáculo comum sempre que você precisa extrair texto de uma foto que não está perfeitamente alinhada. Neste guia vamos percorrer o carregamento da imagem, o pré‑processamento e, finalmente, **reconhecer texto da imagem** usando a poderosa cadeia de filtros do Aspose.OCR.
@@ -191,8 +187,3 @@ Mostramos **como desinclinar imagem** programaticamente, percorrendo a etapa de 
 Pronto para o próximo desafio? Experimente integrar este pipeline a uma API web ou teste o reconhecimento de notas manuscritas adicionando o `new BinarizationFilter()` antes da desinclinação. As possibilidades são infinitas — feliz codificação!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

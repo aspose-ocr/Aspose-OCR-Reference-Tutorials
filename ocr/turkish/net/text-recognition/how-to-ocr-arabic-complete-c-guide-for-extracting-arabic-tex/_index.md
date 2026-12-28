@@ -24,10 +24,6 @@ title: Arapça OCR Nasıl Yapılır – Arapça Metin Çıkarma İçin Tam C# Re
 url: /tr/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nasıl OCR Arapça – Arapça Metin Çıkarma için Tam C# Kılavuzu
 
 Hiç **how to OCR Arabic** metnini bir sokak işareti fotoğrafından saatler harcamadan ayarlarla uğraşmadan merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, dil yönü sağdan sola döndüğünde ve karakter seti Latin olmadığında bir duvara çarpar. İyi haber? Aspose.OCR ile sadece birkaç C# satırıyla **load image for OCR**, **convert image arabic text**, ve **recognize arabic characters** yapabilirsiniz.
@@ -213,8 +209,3 @@ Kendi görüntülerinizle deneyin, DPI'yi ayarlayın ve toplu işleme deneyin. K
 *Görsel alt metni: konsolda OCR Arapça çıktı örneği*
 
 Herhangi bir sorunla karşılaşırsanız veya akıllı bir ön‑işlem tekniği keşfederseniz yorum bırakmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

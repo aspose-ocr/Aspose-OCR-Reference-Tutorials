@@ -25,10 +25,6 @@ title: Chuyển đổi hình ảnh sang ePub trong C# – Hướng dẫn từng 
 url: /vi/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Sang ePub trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn muốn **chuyển đổi hình ảnh sang epub** mà không rời khỏi dự án C# của mình? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **chuyển đổi hình ảnh sang epub** bằng cách trích xuất văn bản từ JPG bằng OCR. Nếu bạn từng cần **trích xuất văn bản từ hình ảnh** cho một cuốn e‑book, bạn đang ở đúng nơi.
@@ -155,8 +151,3 @@ Bây giờ bạn đã biết cách **convert image to epub** từ đầu đến 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử xử lý hàng loạt một thư mục các chương đã quét, thêm tiêu đề chương, và tạo một ePub đa chương. Hoặc thử nghiệm các thiết lập OCR khác nhau để nâng cao độ chính xác trên các tài liệu lịch sử. Không gì là không thể, và các công cụ đã sẵn sàng trong tay bạn.
 
 Chúc bạn lập trình vui vẻ, và tận hưởng việc biến những hình ảnh cứng đầu thành những cuốn ePub mượt mà!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

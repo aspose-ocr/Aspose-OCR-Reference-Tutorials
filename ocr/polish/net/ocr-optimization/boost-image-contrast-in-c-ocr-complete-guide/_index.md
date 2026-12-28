@@ -24,10 +24,6 @@ title: Zwiększ kontrast obrazu w OCR C# – Kompletny przewodnik
 url: /pl/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zwiększ kontrast obrazu w OCR C# – Kompletny przewodnik
 
 Czy kiedykolwiek próbowałeś **zwiększyć kontrast obrazu** na rozmazanym skanie, tylko po to, by otrzymać zniekształcony tekst? Nie jesteś sam. W wielu projektach rzeczywistych obraz jest obrócony, zaszumiony i po prostu matowy, co sprawia, że OCR się potyka. Dobra wiadomość? Kilka dobrze dobranych filtrów może zamienić ten bałagan w czysty, czytelny tekst. W tym samouczku przeprowadzimy Cię krok po kroku, jak **zwiększyć kontrast obrazu**, **usunąć szum obrazu** i **poprawić dokładność OCR** przy użyciu Aspose OCR w C#. Po zakończeniu będziesz wiedział, jak **załadować obraz OCR**, uruchomić pipeline i w końcu odpowiedzieć na odwieczne pytanie „**how to OCR C#**?” bez pocenia się.
@@ -246,8 +242,3 @@ Zaczęliśmy od rozmytego, obróconego JPEG i, dzięki zwięzłemu pipeline filt
 Kolejne kroki? Spróbuj zamienić `ContrastBoostFilter` na `GammaCorrectionFilter`, jeśli potrzebujesz precyzyjniejszej kontroli, lub poeksperymentuj z **słownikami specyficznymi dla języka**, aby jeszcze bardziej zwiększyć dokładność. Możesz także rozważyć zapisanie oczyszczonego obrazu na dysk (`inputImage.Save("cleaned.png")`) przed rozpoznawaniem — przydatne do debugowania.
 
 Śmiało dostosuj pipeline do własnych danych i powodzenia w kodowaniu! Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej — rozwiążmy je razem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

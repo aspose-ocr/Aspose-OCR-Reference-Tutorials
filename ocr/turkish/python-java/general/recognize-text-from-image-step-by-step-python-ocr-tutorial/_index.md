@@ -23,10 +23,6 @@ title: Görüntüden metin tanıma – Adım Adım Python OCR Öğreticisi
 url: /tr/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam Python OCR Rehberi
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Belki taranmış bir form, bir fiş ya da bir ekran görüntüsü var ve sadece belirli bir kutunun içindeki kelimeleri istiyorsunuz. İyi haber şu ki, birkaç satır Python kodu ile resmi OCR için yükleyebilir, tek bir bölgeye odaklanabilir ve ihtiyacınız olan tam metni alabilirsiniz—manuel kopyalama gerekmez.
@@ -198,8 +194,3 @@ Sonraki adımlarınız şunlar olabilir:
 - Daha yüksek güvenilirlik ve ölçeklenebilirlik gerektiğinde bir bulut‑tabanlı OCR hizmetine (Google Vision, Azure Computer Vision) geçiş.
 
 Deneyin, dikdörtgen koordinatlarını kendi formlarınıza göre ayarlayın ve otomasyonun devreye girdiğini izleyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

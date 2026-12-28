@@ -23,10 +23,6 @@ title: How to Perform OCR in C# – Extract Text from Image with Aspose OCR
 url: /net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in C# – Extract Text from Image with Aspose OCR
 
 Ever wondered **how to perform OCR** on a scanned invoice or a photo of a sign? You're not the only one. In many real‑world projects you need to **extract text from image** files, whether it's a receipt, a passport scan, or a handwritten note. The good news? With Aspose.OCR you can do it in a few lines of C# code, and you’ll even learn how to **recognize Hindi text** while you’re at it.
@@ -199,8 +195,3 @@ We’ve shown **how to perform OCR** in C# using Aspose.OCR, demonstrated how to
 Next, try swapping `Language.Hindi` for another language, or feed the OCR output into a natural‑language‑processing pipeline to automatically categorize invoices. The possibilities are endless, and the core pattern stays the same: **read text from image**, then do whatever your application needs with that text.
 
 Got questions about edge cases, performance tuning, or licensing? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: OCR Regione di Interesse – Estrai il Testo da un Rettangolo in Python
 url: /it/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – Estrarre Testo da Rettangolo in Python
 
 Ti sei mai chiesto come **ocr region of interest** una parte specifica di una fattura scannerizzata senza fornire l'intera pagina al motore? Non sei il primo a fissare una ricevuta sfocata e a pensare: “Come estraggo l'importo che si trova da qualche parte in basso a destra?” La buona notizia è che puoi indicare alla libreria OCR esattamente dove guardare, aumentando notevolmente sia la velocità sia la precisione.
@@ -231,8 +227,3 @@ Se incontri un problema, lascia un commento qui sotto—buon OCR!
 - [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Estrarre Testo da Immagine Java con Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

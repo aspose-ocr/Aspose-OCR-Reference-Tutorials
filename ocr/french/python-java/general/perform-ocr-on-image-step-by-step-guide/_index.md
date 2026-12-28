@@ -28,10 +28,6 @@ title: Effectuer la reconnaissance optique de caractères sur une image – Guid
 url: /fr/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer une OCR sur une image – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin de **perform OCR on image** mais vous ne saviez pas quelle bibliothèque choisir ou comment obtenir des résultats fiables ? Vous n'êtes pas seul. Dans ce guide, nous passerons en revue tout ce dont vous avez besoin pour **extract text from image**, depuis le chargement de l'image jusqu'à l'ajustement des options de langue afin de **improve OCR accuracy** à chaque étape.
@@ -235,8 +231,3 @@ Exécutez le script et observez la console. Si vous voyez le bloc « OCR Outpu
 | **Langue incorrecte** | La langue par défaut peut être définie sur autre chose que l'anglais | Appelez `engine.setLanguage("eng")` avant `recognize()` |
 | **Termes du dictionnaire manquants** | Les mots spécifiques au domaine deviennent illisibles | Ajoutez‑les via `setDictionary` comme indiqué à l’Étape 3 |
 | **Blacklisted characters cause |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

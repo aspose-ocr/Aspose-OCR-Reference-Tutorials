@@ -23,10 +23,6 @@ title: Hoe OCR in Java te gebruiken – Tekst uit afbeelding halen met spellings
 url: /nl/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in Java – Tekst extraheren uit afbeelding met spellingscorrectie
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** om een wazige bonfoto om te zetten in schone, doorzoekbare tekst? Je bent niet de enige. In veel projecten—uitgaven‑volgapparaten, factuur‑digitaliseringspijplijnen, of zelfs een snel notitiescript—het verkrijgen van betrouwbare tekst uit een afbeelding is de eerste hindernis.  
@@ -211,8 +207,3 @@ Vanaf hier kun je deze logica koppelen aan een database‑schrijfbewerking, een 
 Veel plezier met coderen, en moge je OCR‑resultaten altijd schoner zijn dan je met koffie bevlekte bonnen! 
 
 ![diagram hoe OCR te gebruiken, toont afbeelding → OCR engine → gecorrigeerde tekststroom]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,12 +58,6 @@ url: /el/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το αποτέλεσμα OCR ως έγγραφο
 
 ## Εισαγωγή
@@ -173,10 +167,3 @@ A5: Ενταχθείτε στην κοινότητα Aspose.OCR στο **[Aspose
 - [Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελιδικού Αποτελέσματος OCR](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Εξαγωγή Κειμένου από Εικόνες – Ρυθμίσεις OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

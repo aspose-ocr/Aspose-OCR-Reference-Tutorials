@@ -19,10 +19,6 @@ title: C# OCR 教學：使用 Aspose OCR 從圖像提取文字
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 使用 Aspose OCR 從圖像提取文字
 
 在尋找一個實際可用的 **c# ocr tutorial** 嗎？在本指南中，我們將示範如何使用 Aspose.OCR 函式庫 **從圖像提取文字** 以及 **對 JPG 檔案執行 OCR**。無論你是要建立收據掃描器、文件歸檔系統，或只是對從圖片讀取文字感到好奇，以下步驟都能讓你在幾分鐘內從零開始得到可執行的程式碼。
@@ -193,8 +189,3 @@ foreach (var file in files)
 準備好進一步了嗎？試著將 `OcrLanguage.Russian` 換成 `OcrLanguage.English` 以辨識英文收據，或嘗試 `OcrEngine.Settings` 的各項設定（例如 `PageSegmentationMode`、`ImagePreprocessing`）來微調精度。你也可以將輸出整合至資料庫、產生 PDF，或送入翻譯 API。
 
 如果遇到任何問題，請參考 Aspose.OCR 文件或在下方留言。祝開發愉快，願你的 OCR 結果永遠清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

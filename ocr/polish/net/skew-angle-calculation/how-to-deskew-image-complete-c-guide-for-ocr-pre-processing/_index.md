@@ -24,10 +24,6 @@ title: Jak wyprostować obraz – Kompletny przewodnik C# po przetwarzaniu wstę
 url: /pl/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz – Kompletny przewodnik C# dla wstępnej obróbki OCR
 
 Zastanawiałeś się kiedyś, **jak prostować obraz** pochodzący ze skanera, który wygląda jak krzywy pocztówka? Nie jesteś sam. W wielu rzeczywistych projektach zdjęcia są przechylone, zaszumione lub mają niejednolity tło, co utrudnia działanie OCR.  
@@ -209,8 +205,3 @@ Omówiliśmy **jak prostować obraz** krok po kroku, pokazaliśmy **jak usuwać 
 Gotowy na kolejny wyzwanie? Spróbuj przetworzyć folder ze zeskanowanymi PDF‑ami przy użyciu tego pipeline’u lub eksperymentuj z różnymi ustawieniami odszumiania, aby zobaczyć, jak wpływają na wyniki pewności. Im więcej bawisz się parametrami, tym lepiej zrozumiesz kompromisy między szybkością a dokładnością.
 
 Masz pytania lub trudny obraz, który wciąż nie współpracuje? zostaw komentarz poniżej, a wspólnie znajdziemy rozwiązanie. Szczęśliwego kodowania i niech Twoje wyniki OCR zawsze będą krystalicznie czyste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

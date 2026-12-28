@@ -20,10 +20,6 @@ title: 使用 Aspose OCR C# 識別文字圖像 – 完整前置處理指南
 url: /zh-hant/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR C# 識別文字圖像 – 完整前處理指南
 
 有沒有曾經需要 **recognize text image**（識別文字圖像），但結果看起來像亂碼而非可讀的句子？你並不孤單——噪點掃描、傾斜收據或低對比度的螢幕截圖都會讓 OCR 變成猜測遊戲。好消息是？使用 Aspose OCR C#，你可以在引擎處理之前先清理這些問題圖片，輸出會顯著變得更清晰。
@@ -257,8 +253,3 @@ Thank you for your business!
 將此程式碼套用於自己的掃描檔，調整閾值，即可在發票、收據或手寫筆記上獲得相同的提升。接下來，你可以探索 **aspose ocr c#** 的進階功能，例如自訂字典、區域式 OCR，或與 Azure Blob Storage 結合以建構大規模管線。
 
 祝開發順利，願你的 OCR 結果永遠清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

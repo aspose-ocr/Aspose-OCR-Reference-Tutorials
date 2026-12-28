@@ -57,10 +57,6 @@ title: Extrair texto de imagem com OCR em Python – Como fazer OCR em imagem
 url: /pt/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Imagem com Python OCR – Como Fazer OCR em Imagem
 
 Já precisou **extrair texto de imagem** mas não tinha certeza de qual biblioteca poderia lidar com símbolos incomuns como “Ł”, “Ž” ou “ß”? Você não está sozinho. Em muitos projetos do mundo real—pense em recibos escaneados, sinalização multilíngue ou documentos históricos—a capacidade de **reconhecer caracteres especiais** pode ser a diferença entre um conjunto de dados utilizável e um beco sem saída.
@@ -278,8 +274,3 @@ Experimente, ajuste as configurações de idioma e veja seus dados se tornarem i
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

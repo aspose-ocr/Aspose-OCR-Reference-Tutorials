@@ -23,10 +23,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR
 url: /vi/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh – Hướng dẫn OCR Async C# đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc nên dùng API nào? Bạn không đơn độc. Trong nhiều dự án thực tế—như máy quét hoá đơn, ứng dụng biên lai, hoặc tiện ích xem nhanh—khả năng lấy văn bản ra khỏi một bức ảnh là yêu cầu hàng ngày.  
@@ -221,8 +217,3 @@ Bạn đã có một ví dụ toàn diện, đầu‑đến‑cuối, cho thấy
 Sẵn sàng cho bước tiếp theo? Hãy thử thay PDF, thử nghiệm các ngôn ngữ khác, hoặc đưa đầu ra OCR vào một chỉ mục tìm kiếm. Các khả năng gần như vô hạn, và với mẫu async bạn sẽ không bị chặn luồng chính khi công việc nặng đang diễn ra phía sau.
 
 Chúc lập trình vui vẻ, và hy vọng ảnh của bạn luôn đủ nét để OCR chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

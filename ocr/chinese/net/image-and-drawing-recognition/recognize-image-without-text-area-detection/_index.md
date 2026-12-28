@@ -8,10 +8,6 @@ url: /zh/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在不进行文本区域检测的情况下使用 OCR 从 png 中提取文本
 
 ## 介绍
@@ -172,10 +168,3 @@ A: 可以，通过在 `AsposeOcr` 实例上设置 `Language` 和 `RecognitionOpt
 **最后更新：** 2026-02-22  
 **测试环境：** Aspose.OCR for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

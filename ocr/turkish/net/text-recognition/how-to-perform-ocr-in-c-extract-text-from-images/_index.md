@@ -58,10 +58,6 @@ title: C#'ta OCR Nasıl Yapılır – Görsellerden Metin Çıkarma
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Görüntülerden Metin Çıkarma
 
 Bir .NET uygulamasında **how to perform OCR** yapmanız gerekiyorsa, bu öğretici size eksiksiz, hemen çalıştırılabilir bir çözüm sunar. Aspose.OCR kullanarak **extract text from image** dosyalarından **convert image to text** ve **recognize text from JPEG** sadece birkaç satır kodla gerçekleştirebilirsiniz.
@@ -243,8 +239,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Use OCR in C# – Extract Text from Image Files](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

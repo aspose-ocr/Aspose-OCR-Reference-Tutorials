@@ -47,10 +47,6 @@ title: जावा में OCR की सटीकता सुधारे�
 url: /hi/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR सटीकता सुधारें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि जब आप पुराने किताबों की स्कैन या धुंधली रसीदों से निपट रहे हों तो **OCR सटीकता सुधारें** कैसे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में OCR इंजन का कच्चा आउटपुट एक गुप्त गड़बड़ी जैसा दिखता है, और यह आमतौर पर इसलिए होता है क्योंकि इमेज को सही तरीके से प्री‑प्रोसेस नहीं किया गया था इससे पहले कि आप **perform OCR image** करें।  
@@ -259,8 +255,3 @@ A: प्रत्येक पेज को इमेज में बदले
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR के साथ टेक्स्ट इमेज पहचान – पूर्ण जावा OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

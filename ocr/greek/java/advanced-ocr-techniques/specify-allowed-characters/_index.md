@@ -58,10 +58,6 @@ url: /el/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε OCR – Εξαγωγή κειμένου από εικόνες με Aspose.OCR
 
 Σε σύγχρονες εφαρμογές Java, η **χρήση OCR** είναι συχνή ερώτηση, ειδικά όταν χρειάζεται να μετατρέψετε σαρωμένα τιμολόγια, αποδείξεις ή έντυπες φόρμες σε αναζητήσιμο κείμενο. Αυτό το εκπαιδευτικό υλικό σας καθοδηγεί βήμα‑βήμα σε ένα πλήρες παράδειγμα **Aspose.OCR for Java**: εξαγωγή κειμένου από εικόνες, περιορισμός του αποτελέσματος σε προσαρμοσμένο σύνολο χαρακτήρων και εφαρμογή προσωρινής άδειας για γρήγορη αξιολόγηση.
@@ -188,15 +184,8 @@ try {
 **Δοκιμάστηκε με:** Aspose.OCR for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να ορίσετε άδεια και να επαληθεύσετε την άδεια Aspose.OCR σε Java](/ocr/java/ocr-basics/set-license/)
 - [Μετατροπή εικόνας σε κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Παράδειγμα Aspose OCR Java – Αναγνώριση Γραμμών σε Εικόνες](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

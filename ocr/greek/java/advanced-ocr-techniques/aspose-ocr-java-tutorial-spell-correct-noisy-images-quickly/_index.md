@@ -32,10 +32,6 @@ title: aspose ocr java tutorial – Γρήγορη ορθογραφική διό
 url: /el/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Διορθώστε Γρήγορα Θορυβώδεις Εικόνες με Ορθογραφικό Έλεγχο
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε μια θολή, γεμάτη κηλίδες σάρωση σε καθαρό, αναγνώσιμο κείμενο χρησιμοποιώντας Java; Δεν είστε μόνοι. Σε αυτό το **aspose ocr java tutorial** θα περάσουμε βήμα προς βήμα τις ακριβείς ενέργειες για να φορτώσετε την άδειά σας, να ενεργοποιήσετε τον ορθογραφικό έλεγχο και να εξάγετε καθαρά strings από μια θορυβώδη εικόνα.  
@@ -200,7 +196,6 @@ public class SpellCorrectDemo {
 
 ![Στιγμιότυπο της εξόδου OCR στην κονσόλα – aspose ocr java tutorial](/images/ocr-console-output.png "αποτέλεσμα aspose ocr java tutorial")
 
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -208,8 +203,3 @@ public class SpellCorrectDemo {
 - [Πώς να Ορίσετε Άδεια και να Επαληθεύσετε την Άδεια Aspose.OCR σε Java](/ocr/english/java/ocr-basics/set-license/)
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

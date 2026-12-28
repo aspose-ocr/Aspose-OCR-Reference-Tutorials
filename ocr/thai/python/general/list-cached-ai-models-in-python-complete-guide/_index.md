@@ -71,10 +71,6 @@ title: รายการโมเดล AI ที่แคชใน Python – 
 url: /th/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการโมเดล AI ที่แคชไว้ใน Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **list cached AI models** บนเครื่องของคุณโดยไม่ต้องค้นหาในโฟลเดอร์ที่ซับซ้อน? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องตรวจสอบว่าโมเดลใดบ้างที่ถูกเก็บไว้ในเครื่องแล้ว โดยเฉพาะเมื่อทำงานกับแบนด์วิดท์จำกัดหรือการปรับใช้แบบออฟไลน์ ในบทเรียนนี้คุณจะได้เห็นวิธีที่รวดเร็วและไม่มีส่วนเกินในการเรียกใช้ AI SDK, พิมพ์เนื้อหาแคช, และค้นพบตำแหน่งที่ไฟล์เหล่านั้นอยู่
@@ -310,8 +306,3 @@ A: เปลี่ยนบรรทัด import ให้เป็นชื่
 - [วิธีทำ Batch OCR รูปภาพด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [สกัดข้อความจากรูปภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีสกัดข้อความจากไฟล์ ZIP ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

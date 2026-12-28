@@ -24,10 +24,6 @@ title: C# में इमेज से टेक्स्ट निकाले
 url: /hi/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें – पूरा C# Async OCR गाइड
 
 क्या आपको **इमेज से टेक्स्ट निकालने** की जरूरत पड़ी है लेकिन सही API चुनने में दुविधा हुई? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे इनवॉइस स्कैनर, रसीद ऐप्स, या त्वरित‑देखने वाले टूल—में तस्वीर से टेक्स्ट निकालना रोज़मर्रा की आवश्यकता है।  
@@ -222,8 +218,3 @@ else
 अगला कदम तैयार है? PDF को आज़माएँ, विभिन्न भाषाओं के साथ प्रयोग करें, या OCR आउटपुट को सर्च इंडेक्स में पाइप करें। संभावनाएँ लगभग अनंत हैं, और async पैटर्न के साथ आप मुख्य थ्रेड को ब्लॉक नहीं करेंगे जबकि भारी काम बैकग्राउंड में हो रहा है।
 
 हैप्पी कोडिंग, और आपकी इमेजेस हमेशा स्पष्ट रहें ताकि सटीक OCR मिल सके!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /fr/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer la correction d’inclinaison OCR et la sélection de langue avec Aspose.OCR
 
 ## Introduction
@@ -292,11 +288,3 @@ Vous avez maintenant vu comment **extraire du texte d’une image** en utilisant
 - [Comment calculer l’angle d’inclinaison java avec Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Comment OCR du texte d’image avec sélection de langue en utilisant Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Reconnaissance OCR de documents PDF dans Aspose.OCR pour Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

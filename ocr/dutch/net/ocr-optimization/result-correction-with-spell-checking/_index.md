@@ -15,10 +15,6 @@ url: /nl/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter OCR-nauwkeurigheid met spellingscontrole in afbeeldingen
 
 Wanneer je werkt met Optical Character Recognition (OCR), is het uiteindelijke doel om **improve OCR accuracy** zodat de geëxtraheerde tekst perfect overeenkomt met de originele afbeelding. Fout gespelde woorden zijn een veelvoorkomende bron van fouten, vooral wanneer de bronafbeelding ruis bevat of ongebruikelijke lettertypen heeft. Aspose.OCR for .NET biedt ingebouwde spell‑checking‑functionaliteit die niet alleen die fouten corrigeert, maar je ook de mogelijkheid geeft de engine uit te breiden met aangepaste woordenboeken. In deze tutorial leer je hoe je spellingscontrole gebruikt om OCR‑resultaten te verbeteren, zie je de voor‑en‑na‑output, en ontdek je hoe je het correctieproces kunt afstemmen op jouw specifieke taalbehoeften.
@@ -168,10 +164,3 @@ A5: Bezoek het [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) voor commun
 **Laatst bijgewerkt:** 2026-04-29  
 **Getest met:** Aspose.OCR for .NET latest version  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

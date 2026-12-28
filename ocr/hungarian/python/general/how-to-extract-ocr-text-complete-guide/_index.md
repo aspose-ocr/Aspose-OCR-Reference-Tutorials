@@ -24,10 +24,6 @@ title: Hogyan lehet OCR szöveget kinyerni – Teljes útmutató
 url: /hu/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki OCR szöveget – Teljes programozási útmutató
 
 Gondoltad már valaha, **hogyan vonjunk ki OCR**-t egy beolvasott dokumentumból anélkül, hogy betűhibák és törött sorok káoszába kerülnél? Nem vagy egyedül. Sok valós projektben az OCR motor nyers kimenete egy összegabalyodott bekezdésnek tűnik, és annak tisztítása igazi feladat.
@@ -275,8 +271,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

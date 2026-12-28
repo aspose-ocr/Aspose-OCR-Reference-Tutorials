@@ -53,10 +53,6 @@ title: Tạo Engine OCR trong C# – Hướng dẫn toàn diện
 url: /vi/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Engine OCR trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm sao **tạo đối tượng engine OCR** trong C# mà không phải lục lọi vô số tài liệu? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần khởi tạo một engine OCR, kiểm tra xem nó có đang chạy ở chế độ dùng thử hay không, và hiển thị trạng thái cấp phép cho người dùng.  
@@ -259,8 +255,3 @@ Hãy thử những điều trên, và bạn sẽ có một nền tảng OCR vữ
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

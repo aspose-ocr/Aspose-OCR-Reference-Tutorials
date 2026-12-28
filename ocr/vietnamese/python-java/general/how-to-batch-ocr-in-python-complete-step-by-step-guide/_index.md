@@ -44,10 +44,6 @@ title: Cách thực hiện OCR hàng loạt trong Python – Hướng dẫn chi 
 url: /vi/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Toàn Diện Cách Thực Hiện Batch OCR trong Python – Bước‑đến‑Bước
 
 Bạn đã bao giờ tự hỏi **cách batch OCR** một chồng trang đã quét mà không phải viết vòng lặp làm nghẽn UI chưa? Bạn không phải là người duy nhất. Xử lý hàng chục file PNG từng cái một có thể cảm giác như đang xem sơn khô, đặc biệt khi mỗi ảnh mất một hoặc hai giây để giải mã.  
@@ -298,8 +294,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

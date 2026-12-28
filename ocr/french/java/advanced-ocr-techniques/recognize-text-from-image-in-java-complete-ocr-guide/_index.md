@@ -54,10 +54,6 @@ title: Reconnaître du texte à partir d'une image en Java – guide complet d'O
 url: /fr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'une image en Java – guide complet OCR
 
 Si vous devez **reconnaître du texte à partir d'une image** dans une application Java, ce tutoriel vous montre exactement comment faire. À la fin du guide, vous serez capable d'extraire du texte à partir de fichiers image, d'améliorer la précision de l'OCR et d'exécuter l'OCR sur des ressources PNG avec prise en charge multi‑cœur et GPU.
@@ -219,8 +215,6 @@ Comme le moteur est déjà configuré pour le multi‑cœur et le GPU, cette bou
 
 En rassemblant tous les éléments, voici une classe autonome que vous pouvez copier‑coller dans un IDE, ajouter la dépendance Maven appropriée, et exécuter immédiatement :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -228,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment OCR le texte d'une image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image à texte java : Convertir une image en texte avec Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

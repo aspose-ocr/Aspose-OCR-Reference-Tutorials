@@ -22,10 +22,6 @@ title: Jak používat OCR v Javě – Extrahovat text z PDF pomocí Aspose.OCR
 url: /cs/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Javě – Extrahovat text z PDF pomocí Aspose.OCR
 
 Už jste se někdy zamýšleli **jak používat OCR** k převodu naskenovaného PDF na prohledávatelný text? Nejste v tom jediní. Většina vývojářů narazí na problém, když PDF přijde jako sada obrázků, a běžné extraktory textu prostě nic nevrátí. Dobrá zpráva? S několika řádky Javy a Aspose.OCR můžete **extrahovat text z PDF**, **převést PDF na obrázky** a **rozpoznat naskenované PDF** v jednom, bezbolestném pracovním postupu.
@@ -225,8 +221,3 @@ Každé z těchto témat staví na základních konceptech, které jsme probrali
 ---
 
 *Šťastné kódování! Pokud narazíte na jakékoli potíže – například chyby licence nebo neočekávané null výsledky – zanechte komentář níže. Rád pomohu s laděním.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

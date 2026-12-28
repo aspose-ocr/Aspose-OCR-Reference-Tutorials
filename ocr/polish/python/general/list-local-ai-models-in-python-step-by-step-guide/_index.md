@@ -37,10 +37,6 @@ title: Wymień lokalne modele AI w Pythonie – przewodnik krok po kroku
 url: /pl/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista lokalnych modeli AI w Pythonie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **wyświetlić listę lokalnych modeli AI** na maszynie deweloperskiej, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak zweryfikować, czy model AI został zainicjalizowany, wywołać automatyczne pobranie, gdy model jest nieobecny, oraz w końcu wyświetlić katalog przechowujący modele.
@@ -253,8 +249,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

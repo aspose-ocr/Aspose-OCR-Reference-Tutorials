@@ -62,10 +62,6 @@ title: Aspose.OCR के साथ C# में OCR इमेज को JSON म
 url: /hi/net/text-recognition/how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.OCR के साथ OCR इमेज को JSON में कैसे बदलें
 
 यदि आपको **ocr image to json** .NET एप्लिकेशन में चाहिए, तो यह गाइड Aspose.OCR के साथ इसे करने का तरीका दिखाता है। हम इमेज को OCR के लिए लोड करने, फोटो से टेक्स्ट पहचानने, और परिणाम को JSON में बदलने की प्रक्रिया को चरण‑दर‑चरण समझेंगे ताकि आप डेटा को API या डेटाबेस में उपयोग कर सकें।
@@ -281,8 +277,3 @@ A: `ocrEngine.Language = OcrLanguage.Arabic` सेट करें। JSON म�
 - [recognize text from image in C# – Complete Guide to OCR and JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan OCR-elj PDF-et C#-ban – Teljes útmutató a PDF-ek szövegének 
 url: /hu/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-elj PDF-et C#-ban – Teljes útmutató a PDF-ekből szöveg kinyeréséhez
 
 Gondoltad már, **hogyan OCR-elj PDF-et C#-ban**, amikor egy beolvasott szerződésed van, ami nem engedi a másolást‑beillesztést? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor képalapú PDF-eket kereshető szöveggé szeretne átalakítani. Ebben az útmutatóban végigvezetünk a teljes folyamaton – nincsenek homályos hivatkozások, csak konkrét kód, amit ma beilleszthetsz egy .NET projektbe. Akár **szöveget szeretnél kinyerni pdf‑ből**, **pdf‑t szöveggé konvertálni**, vagy egyszerűen **pdf oldalakat felismerni**, nálunk megtalálod a megoldást.
@@ -211,8 +207,3 @@ Mindezek az ötletek visszakapcsolódnak a fő kulcsszavainkhoz – **extract te
 ### TL;DR
 
 Most már van egy világos, vég‑től‑végig példád arra, **hogyan OCR-elj PDF-et C#-ban** az Aspose OCR használatával. A kód minden oldalt felismer, kinyeri a szöveget, és egy rendezett `.txt` fájlba írja – tökéletes archiváláshoz, indexeléshez vagy keresőmotorba való betápláláshoz. Nyugodtan módosíthatod a nyelvi beállításokat, kezelheted a jelszavakat, vagy skálázhatod a megközelítést tömeges feldolgozáshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

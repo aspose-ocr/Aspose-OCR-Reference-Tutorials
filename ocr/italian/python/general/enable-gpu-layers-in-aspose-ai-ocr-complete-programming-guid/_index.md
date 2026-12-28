@@ -31,10 +31,6 @@ title: Abilita i livelli GPU in Aspose AI OCR – Guida completa alla programmaz
 url: /it/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilita i layer GPU in Aspose AI OCR – Guida completa di programmazione
 
 Ti sei mai chiesto come **enable GPU layers** quando esegui OCR potenziato da Aspose AI? In breve, puoi delegare i primi layer del transformer alla scheda grafica, il che spesso dimezza il tempo di inferenza. Questa guida ti accompagna passo passo attraverso l'intero processo—from pulling the model **download model HuggingFace**, to **configure LLM model**, and finally to **improve OCR accuracy** with a tiny spell‑check post‑processor.
@@ -240,8 +236,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

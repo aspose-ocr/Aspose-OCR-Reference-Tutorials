@@ -47,10 +47,6 @@ title: 如何離線使用 Aspose OCR 從 JPG 提取文字
 url: /zh-hant/net/text-recognition/how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何離線使用 Aspose OCR 從 JPG 提取文字
 
 有沒有想過在火車上 Wi‑Fi 不穩時 **如何使用 aspose** OCR？你並不是唯一遇到這種情況的人。從 JPG 中提取文字而不進行網路呼叫是常見的痛點，尤其是在安全環境中批次處理掃描文件時。
@@ -235,8 +231,3 @@ else
 - [如何使用 Aspose 從串流辨識影像於 OCR 影像辨識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [如何使用 Aspose OCR 取得 JSON 結果於影像辨識](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR 以語言選擇抽取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

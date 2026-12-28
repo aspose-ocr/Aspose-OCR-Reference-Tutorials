@@ -23,10 +23,6 @@ title: Wie man ein Bild in Python OCRt – Handschriftliche Notiz in Text umwand
 url: /de/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in Python OCR‑t – Handschriftliche Notiz in Text umwandeln
 
 Haben Sie sich jemals gefragt, **wie man Bilddateien OCR‑t**, die unordentliche Handschrift enthalten? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie eine gescannte Notiz in editierbaren Text umwandeln müssen, besonders wenn die Notiz gekritzelt statt getippt ist. Die gute Nachricht? Mit ein paar Zeilen Python können Sie Text aus Bilddateien extrahieren, Notizen in Text umwandeln und sogar die Engine für handgeschriebene Zeichen feinabstimmen.
@@ -285,8 +281,3 @@ A: Versuchen Sie, das Bild vorzubereiten: erhöhen Sie den Kontrast, wenden Sie 
 ## Fazit
 
 Wir haben die Kernfrage **how to OCR image** in Python beantwortet, gezeigt, wie man **extract text from image** durchführt, und eine praktische Methode zum **convert note to text** mit einem knappen **python OCR example** vorgestellt. Durch das Umschalten der Engine auf
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

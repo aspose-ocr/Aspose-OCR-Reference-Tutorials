@@ -20,10 +20,6 @@ title: C#で画像からテキストを抽出する – ステップバイステ
 url: /ja/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを抽出 – 完全プログラミングウォークスルー
 
 画像から **テキストを抽出** したいけど、どのライブラリを選べばいいか分からないことはありませんか？開発者はよく「クラウドにデータを送らずに JPG をテキストに変換するにはどうすればいいのか？」と質問します。良いニュースは、Aspose OCR が完全オフラインで動作し、.NET アプリ内でそのまま利用できるソリューションを提供してくれることです。
@@ -224,8 +220,3 @@ class Program
         try
         {
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

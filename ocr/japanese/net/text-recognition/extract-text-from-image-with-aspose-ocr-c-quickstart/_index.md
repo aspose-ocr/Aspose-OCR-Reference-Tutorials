@@ -21,10 +21,6 @@ title: Aspose OCRで画像からテキストを抽出 – C# クイックスタ�
 url: /ja/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像からのテキスト抽出 – C# クイックスタート
 
 画像から **テキストを抽出** したいことはありませんか？どのライブラリを選べばよいか迷うことも多いでしょう。特に非ラテン文字のコンテンツを jpg ファイルから読み取る場合、開発者は常に頭を悩ませています。朗報です！Aspose OCR を使えば、数行の C# コードで画像ファイルに OCR を実行でき、必要に応じて言語パックを自動でダウンロードしてくれます。
@@ -247,8 +243,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 * OCR フローを ASP.NET Core API に統合し、他サービスからテキスト抽出をオンデマンドで呼び出せるようにする。
 
 コーディングを楽しんで、画像が常に鮮明で完璧な OCR が得られるよう願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

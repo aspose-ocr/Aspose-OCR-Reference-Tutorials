@@ -61,10 +61,6 @@ title: Utiliza todos los núcleos de CPU en Java – Configura el tamaño del po
 url: /es/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliza todos los núcleos de CPU en Java – Guía completa para la configuración del pool de hilos
 
 ¿Alguna vez te has preguntado cómo **usar todos los núcleos de CPU** en una aplicación Java sin sobre‑ingenierizar la solución? No eres el único. Cuando inicias un trabajador en segundo plano o una canalización de procesamiento de datos, el recuento de hilos predeterminado a menudo deja mucha potencia sin usar.  
@@ -262,8 +258,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo usar OCR - Técnicas avanzadas con Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Cómo establecer el recuento de hilos para mejorar la precisión de OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Reconocer texto en imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

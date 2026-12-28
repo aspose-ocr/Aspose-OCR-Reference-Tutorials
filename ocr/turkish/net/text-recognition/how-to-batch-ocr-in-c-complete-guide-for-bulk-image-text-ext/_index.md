@@ -25,10 +25,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Büyük Miktarda Görüntü Metni Ç
 url: /tr/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toplu OCR Nasıl Yapılır – Tam Özellikli C# Öğreticisi
 
 Hiç **toplu OCR** işlemini, her dosya için ayrı bir rutin yazmadan bir klasördeki tüm resimler için yapmayı düşündünüz mü? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—fatura işleme, taranmış kitapların arşivlenmesi veya makbuzların toplu dijitalleştirilmesi gibi—geliştiricilerin onlarca hatta binlerce görüntüden metin çıkarmak için hızlı ve güvenilir bir yola ihtiyacı vardır.  
@@ -309,8 +305,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Sonuç
 
 Artık C# kullanarak **toplu OCR nasıl yapılır** konusunda **tam, üretime hazır bir çözüme** sahipsiniz. Bu öğreticide Aspose.OCR’un kurulumu, motorun başlatılması, bir klasörün tamamen işlenmesi ve CSV özetinin dışa aktarılması gibi tüm adımları ele aldık.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

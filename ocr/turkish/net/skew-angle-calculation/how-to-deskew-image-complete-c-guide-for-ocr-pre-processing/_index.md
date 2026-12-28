@@ -24,10 +24,6 @@ title: Görüntüyü Düzeltme – OCR Ön İşleme için Tam C# Rehberi
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Çarpıtmayı Düzeltme – OCR Ön‑işleme için Tam C# Kılavuzu
 
 Bir tarayıcıdan çıkan ve yamuk bir kartpostal gibi görünen **how to deskew image** dosyalarını hiç merak ettiniz mi? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde kaynak resimler eğik, gürültülü veya benekli bir arka planla boğuşur ve bu da OCR'ın zorlanmasına neden olur.  
@@ -213,8 +209,3 @@ Thank you for your business!
 Bir sonraki meydan okumaya hazır mısınız? Tarama PDF'lerinden oluşan bir klasörü bu işlem hattına beslemeyi deneyin ya da farklı gürültü azaltma ayarlarıyla denemeler yaparak güven puanlarını nasıl etkilediklerini görün. Parametrelerle ne kadar çok oynarsanız, hız ve doğruluk arasındaki dengeyi o kadar iyi anlayacaksınız.
 
 Sorularınız veya hâlâ işbirliği yapmayan zor bir görüntünüz var mı? Aşağıya yorum bırakın, birlikte sorun giderelim. İyi kodlamalar, ve OCR sonuçlarınız her zaman kristal‑temiz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: كيفية تصحيح إمالة الصورة لتقنية OCR – دلي
 url: /ar/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة للتعرف الضوئي على الأحرف – دليل كامل للمعالجة المسبقة بجافا
 
 هل تساءلت يومًا **كيفية تصحيح إمالة الصورة** قبل تمريرها إلى محرك التعرف الضوئي على الأحرف؟ لست وحدك. في العديد من المشاريع الواقعية—مثل الفواتير الممسوحة ضوئيًا، النماذج المكتوبة يدويًا، أو أرشيف الصحف القديمة—يمكن أن يؤدي المسح المائل إلى تقليل دقة التعرف. الخبر السار؟ ببضع أسطر من جافا ومكتبة Aspose OCR، يمكنك تعديل الصورة، تنظيفها، وتحويلها إلى ثنائية بحيث يقرأ محرك OCRها كالمحترفين.
@@ -240,10 +236,3 @@ Total                $6.50
 - [معالجة صورة OCR في جافا لزيادة الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [تقليل ضوضاء الصورة في OCR باستخدام Aspose دليل جافا كامل](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [حساب زاوية الإمالة باستخدام Aspose OCR جافا – دليل كامل](/ocr/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

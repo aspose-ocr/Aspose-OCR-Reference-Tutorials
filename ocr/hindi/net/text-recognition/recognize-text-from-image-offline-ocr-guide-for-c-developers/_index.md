@@ -21,10 +21,6 @@ title: छवि से पाठ पहचानें – C# डेवलप�
 url: /hi/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण ऑफ़लाइन OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन आपका ऐप इंटरनेट कनेक्शन पर निर्भर नहीं हो सकता? शायद आप एक फ़ील्ड‑सर्विस टूल बना रहे हैं जो रग्ड टैबलेट्स पर चलता है, या एक सुरक्षित वातावरण जहाँ डेटा कभी डिवाइस से बाहर नहीं जाना चाहिए। ऐसे मामलों में, एक ऑफ़लाइन OCR इंजन ही समाधान है।  
@@ -189,8 +185,3 @@ Data: 01.01.2023
 अगली चुनौती के लिए तैयार हैं? पोलिश भाषा को अंग्रेज़ी से बदलें, `System.Drawing` के साथ एक सरल प्री‑प्रोसेसिंग स्टेप जोड़ें, या आउटपुट को सर्चेबल PDF में इंटीग्रेट करें। संभावनाएँ अनंत हैं, और आपके पास कोर बिल्डिंग ब्लॉक्स हैं उन्हें हासिल करने के लिए।  
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

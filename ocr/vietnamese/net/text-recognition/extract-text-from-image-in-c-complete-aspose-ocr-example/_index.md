@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Ví dụ đầy đ
 url: /vi/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Ví dụ đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào sẽ giữ cho UI của bạn phản hồi? Bạn không phải là người duy nhất. Trong nhiều ứng dụng desktop hoặc web, ngay khi bạn gọi một quy trình OCR nặng, toàn bộ luồng sẽ bị đóng băng—cho đến khi bạn khám phá khả năng async của Aspose OCR.  
@@ -248,8 +244,3 @@ Mỗi chủ đề này dựa trên các khái niệm cốt lõi chúng ta đã �
 ---
 
 *Chúc lập trình vui! Nếu bạn gặp bất kỳ vấn đề nào khi cố gắng trích xuất văn bản từ hình ảnh, hãy để lại bình luận bên dưới—cùng nhau khắc phục nhé.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

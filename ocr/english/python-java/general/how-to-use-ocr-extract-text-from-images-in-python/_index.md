@@ -22,10 +22,6 @@ title: 'How to Use OCR: Extract Text from Images in Python'
 url: /python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR: Extract Text from Images in Python
 
 Ever wondered **how to use OCR** when you have a messy screenshot or a scanned receipt? You're not alone—developers constantly need to pull readable text out of pictures, especially PNGs that come from mobile apps or web uploads. In this tutorial we’ll walk through a complete, runnable example that shows you how to **extract text from image** files, **recognize text from PNG** assets, and even **load image for OCR** with just a few lines of Python.
@@ -268,8 +264,3 @@ From here you might:
 - Add post‑processing (e.g., regex cleaning, spell‑checking) to improve accuracy.
 
 Remember, OCR quality hinges on image clarity, proper language packs, and sometimes a bit of pre‑processing—so experiment
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

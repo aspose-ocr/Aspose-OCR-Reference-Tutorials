@@ -23,10 +23,6 @@ title: OCR ile PDF Metnini Nasıl Çıkarılır – Tam Adım Adım Rehber
 url: /tr/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR ile PDF Metni Nasıl Çıkarılır – Tam Adım‑Adım Kılavuz
 
 Hiç **PDF nasıl çıkarılır** sorusunu, aslında sadece taranmış görüntülerden oluşan dosyalar için sormuş muydunuz? Yalnız değilsiniz—birçok geliştirici, aranabilir içerik ihtiyacı duyduğunda ama sadece görüntü‑PDF’leri olduğunda bu engelle karşılaşıyor. İyi haber? Birkaç satır kod ve sağlam bir OCR kütüphanesi, bu resim‑PDF’leri anında düz metne dönüştürebilir.  
@@ -219,8 +215,3 @@ Sonraki adımlar? Varsayılan motor modunu yüksek‑doğruluk ayarına geçirin
 ![how to extract pdf example](images/ocr_flowchart.png){alt="PDF nasıl çıkarılır iş akışı diyagramı"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

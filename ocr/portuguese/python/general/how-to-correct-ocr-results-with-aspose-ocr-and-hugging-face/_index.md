@@ -27,10 +27,6 @@ title: Como Corrigir Resultados de OCR com Aspose OCR e Hugging Face – Guia Pa
 url: /pt/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Corrigir Resultados de OCR com Aspose OCR e Hugging Face – Guia Passo a Passo
 
 Já se perguntou **como corrigir OCR** quando a saída ainda parece um rabisco após a primeira passagem? Você não está sozinho. Anotações manuscritas, digitalizações de baixo contraste ou fotos baratas de celular costumam deixar o motor de OCR adivinhando, e o resultado bruto pode estar repleto de erros ortográficos. Neste tutorial vamos percorrer uma solução completa que **executa OCR em uma imagem**, usa Aspose OCR para extrair o texto bruto e, em seguida, aproveita um **modelo Hugging Face** para limpar ortografia e gramática – respondendo efetivamente à pergunta “como corrigir OCR”.
@@ -256,8 +252,3 @@ Neste guia demonstramos **como corrigir OCR** ao encadear Aspose OCR com um **
 Agora você pode limpar com confiança anotações manuscritas, recibos ou qualquer digitalização de baixa qualidade sem editar manualmente cada linha. Quer ir além? Experimente trocar o modelo Qwen por uma variante maior de LLaMA, ou integre o script a uma API Flask para que seu aplicativo web corrija OCR em tempo real.  
 
 Tem dúvidas sobre carregar imagem para OCR, ajustar o prompt ou escalar a solução? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

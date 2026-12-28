@@ -23,10 +23,6 @@ title: 'Tutorial C# OCR: Mengenali Teks dari Gambar dengan Pra‑pemrosesan'
 url: /id/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# ocr – Mengenali Teks dari Gambar dengan Pra‑pemrosesan
 
 Pernah bertanya-tanya bagaimana cara **mengenali teks dari gambar** dalam aplikasi C# tanpa menghabiskan minggu-minggu mengutak‑atik filter? Anda tidak sendirian. Dalam **tutorial c# ocr** ini kami akan membahas contoh lengkap yang siap dijalankan yang tidak hanya membaca teks tetapi juga **memproses pra‑gambar untuk OCR** guna meningkatkan akurasi.
@@ -225,8 +221,3 @@ Dalam **tutorial c# ocr** ini kami membahas semua yang Anda perlukan untuk **men
 Jangan ragu untuk bereksperimen—ganti dengan filter lain, ubah level kontras, atau integrasikan hasilnya ke dalam pipeline data yang lebih besar. Konsep di sini berlaku untuk pustaka OCR apa pun: pra‑pemrosesan sering menjadi perbedaan antara faktur yang terbaca setengah dan dokumen yang tertangkap sempurna.
 
 Ada pertanyaan lebih lanjut? Mungkin Anda penasaran tentang penanganan teks tulisan tangan atau pemrosesan batch ribuan file. Tinggalkan komentar, dan kami akan menjelajahi skenario tersebut bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

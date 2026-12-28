@@ -56,10 +56,6 @@ title: Aspose OCR के साथ टेक्स्ट इमेज को प
 url: /hi/net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ टेक्स्ट इमेज को पहचानें – पूर्ण C# गाइड
 
 क्या आपको कभी **recognize text image** करने की ज़रूरत पड़ी, लेकिन परिणाम धुंधले या बहुत धीमे निकले? आप अकेले नहीं हैं। चाहे आप हाई‑रेज़ोल्यूशन इनवॉइस स्कैन कर रहे हों या स्कैन किए गए कॉन्ट्रैक्ट से डेटा निकाल रहे हों, साफ़ और भरोसेमंद आउटपुट होना बहुत ज़रूरी है। इस ट्यूटोरियल में हम एक पूरी, तैयार‑चलाने‑योग्य उदाहरण के माध्यम से **recognize text image** को हाई‑रेज़ोल्यूशन फ़ाइल से, **extract text image** को, और सबसे बेहतर सटीकता के लिए **set OCR language** को कैसे सेट करें—सभी GPU एक्सेलेरेशन का उपयोग करते हुए—दिखाएँगे।
@@ -283,8 +279,3 @@ Amount Due: $2,340.00
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

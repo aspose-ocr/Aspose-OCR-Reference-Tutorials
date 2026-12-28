@@ -7,10 +7,6 @@ weight: 20
 url: /de/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berechnung des Schrägwinkels
 
 ## Einführung
@@ -61,9 +57,3 @@ Erfahren Sie, wie Sie mit Aspose OCR in C# Bilder entschrägen und die OCR-Genau
 Entdecken Sie, wie Sie Bilder mit Aspose OCR in C# mühelos begradigen und die OCR-Genauigkeit steigern.
 ### [OCR-Dokument mit Drehung – Automatische Schrägkorrektur und Rotationsfix in C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Erfahren Sie, wie Sie mit Aspose.OCR für .NET gedrehte Dokumente automatisch begradigen und rotieren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

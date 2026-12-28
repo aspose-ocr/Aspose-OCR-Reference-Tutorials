@@ -25,10 +25,6 @@ title: Jak przetwarzać OCR wsadowo w C# – Kompletny przewodnik programistyczn
 url: /pl/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać batch OCR w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, **jak wykonać batch OCR** na górach zeskanowanych faktur, nie pisząc osobnego skryptu dla każdego pliku? Nie jesteś sam. W wielu rzeczywistych projektach problemem nie jest sama dokładność OCR, lecz ogromna liczba obrazów — często plików TIFF — które trzeba przekształcić w przeszukiwalny tekst.  
@@ -295,8 +291,3 @@ Od tego momentu możesz rozważyć:
 - Dodanie **obsługi błędów** dla uszkodzonych plików TIFF lub problemów z uprawnieniami.
 
 Spróbuj sam,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

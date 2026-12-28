@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengenalan Teks
 
 ## Perkenalan
@@ -44,7 +40,6 @@ Jelajahi kompleksitas pengenalan tabel dalam pengenalan gambar OCR dengan Aspose
 ## Tutorial Pengenalan Teks
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [Dapatkan Pilihan untuk Karakter yang Dikenali dalam Pengenalan Gambar OCR](./get-choices-for-recognized-characters/)
 Tingkatkan aplikasi .NET Anda dengan Aspose.OCR untuk pengenalan karakter yang akurat. Ikuti panduan langkah demi langkah kami untuk mengambil pilihan karakter yang dikenali dalam pengenalan gambar.
@@ -178,13 +173,8 @@ Pelajari cara mengenali teks dari gambar menggunakan Aspose OCR dalam C# dengan 
 ### [Mengenali Teks dari Gambar dengan Aspose OCR](./recognize-text-from-image-in-c-using-aspose-ocr/)
 Pelajari cara mengekstrak teks dari gambar menggunakan Aspose OCR dalam aplikasi C# dengan panduan langkah demi langkah.
 
-
-
-
 ### [Cara mengunduh model OCR dan mengekstrak teks dari PNG menggunakan Aspose.OCR di C#](./how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 Pelajari cara mengunduh model OCR dan mengekstrak teks dari gambar PNG dengan Aspose.OCR di C#.
-
-
 
 ### [Cara OCR PDF di C# – Panduan Langkah‑per‑Langkah](./how-to-ocr-pdf-in-c-step-by-step-guide/)
 Pelajari cara mengonversi PDF menjadi teks menggunakan Aspose.OCR dalam proyek C# Anda dengan panduan langkah demi langkah.
@@ -280,9 +270,6 @@ Pelajari cara mengekstrak teks dari gambar menggunakan Aspose.OCR di C# dan meng
 Pelajari cara mengenali teks di C# menggunakan Aspose OCR, menampilkan jumlah karakter, dan memuat gambar dengan contoh kode lengkap.
 ### [Cara Menggunakan OCR di C# untuk Mengekstrak Teks Sirilik](./how-to-use-ocr-in-c-to-extract-cyrillic-text/)
 Ekstrak teks Sirilik dari gambar menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
-
-
-
 
 ### [Cara mengenali teks dari gambar dengan Aspose.OCR di C#](./how-to-recognize-text-from-image-with-aspose-ocr-in-c/)
 Pelajari cara mengenali teks dari gambar menggunakan Aspose.OCR dalam proyek C# Anda dengan panduan langkah demi langkah.
@@ -708,9 +695,3 @@ Pelajari cara melakukan OCR pada gambar di C# dan mengekstrak teks dengan pandua
 Pelajari cara mengonversi file JPG menjadi teks menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
 
 ### [Cara melakukan OCR pada gambar di C# dengan Aspose.OCR](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

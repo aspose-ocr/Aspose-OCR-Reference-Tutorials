@@ -62,10 +62,6 @@ title: पायथन OCR इंजन का उपयोग करके ह�
 url: /hi/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाथ से लिखे नोट को टेक्स्ट में बदलें Python OCR इंजन का उपयोग करके
 
 क्या आपने कभी सोचा है कि **हाथ से लिखे नोट को टेक्स्ट में कैसे बदलें** बिना घंटों टाइपिंग के? आप अकेले नहीं हैं—छात्र, शोधकर्ता और कार्यालय कर्मचारी भी यही सवाल अक्सर पूछते हैं। अच्छी खबर? कुछ ही पंक्तियों के Python कोड और एक मजबूत OCR इंजन के साथ, यह सब आपके लिए कर सकता है।
@@ -258,8 +254,3 @@ A: `pytesseract` प्रिंटेड टेक्स्ट में उत
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

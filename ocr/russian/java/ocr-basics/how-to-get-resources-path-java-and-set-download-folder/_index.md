@@ -32,10 +32,6 @@ title: Как получить путь к ресурсам в Java и уста�
 url: /ru/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить путь к ресурсам java и установить папку загрузки
 
 Если вам нужно **получить путь к ресурсам java** для проекта, который загружает файлы, это руководство покажет вам полное, готовое к запуску решение. Вы узнаете, как настроить папку загрузки и сохранить расположение загруженных файлов без лишних проблем.
@@ -181,8 +177,3 @@ public class Downloader {
 - [Как установить лицензию Aspose OCR и проверить её в Java](/ocr/english/java/ocr-basics/set-license/)
 - [Как прочитать текст с изображения в Java с помощью Aspose OCR – Полное руководство](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Как включить OCR в Java – Пошаговое руководство](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

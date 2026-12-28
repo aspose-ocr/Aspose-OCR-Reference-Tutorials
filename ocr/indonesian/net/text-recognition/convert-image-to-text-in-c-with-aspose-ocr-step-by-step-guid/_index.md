@@ -25,10 +25,6 @@ title: Mengonversi Gambar ke Teks di C# dengan Aspose OCR – Panduan Langkah de
 url: /id/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks dalam C# – Tutorial Lengkap Aspose OCR
 
 Pernah membutuhkan **convert image to text** tetapi tidak yakin perpustakaan mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan saat pertama kali mencoba mengekstrak teks dari file gambar, terutama JPEG yang berisi campuran font dan noise.  
@@ -197,8 +193,3 @@ Jika Anda penasaran dengan langkah selanjutnya, coba:
 Cobalah, sesuaikan pengaturannya, dan biarkan OCR melakukan pekerjaan berat untuk Anda. Selamat coding!  
 
 ![convert image to text example](placeholder-image.png){alt="convert image to text example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

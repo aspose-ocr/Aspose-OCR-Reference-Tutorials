@@ -22,10 +22,6 @@ title: Utför OCR på bild med Python – Komplett guide
 url: /sv/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild med Python – Komplett guide
 
 Har du någonsin behövt **perform OCR on image** filer men fastnat vid modellnedladdning eller GPU‑minnesrensning? Du är inte ensam—många utvecklare stöter på den muren när de först försöker kombinera optisk teckenigenkänning med stora språkmodeller.  
@@ -201,8 +197,3 @@ Vi har just visat dig hur du **perform OCR on image** filer i Python, automatisk
 Nästa steg? Prova att byta ut Qwen 2.5‑modellen mot en större LLaMA‑variant, experimentera med olika post‑processorer, eller integrera den rensade utdata i ett sökbart Elasticsearch‑index. Möjligheterna är oändliga, och du har nu en solid grund att bygga vidare på.
 
 Lycka till med kodandet, och må dina OCR‑pipeline:n alltid vara rena och minnesvänliga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

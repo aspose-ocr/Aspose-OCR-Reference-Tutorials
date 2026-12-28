@@ -61,10 +61,6 @@ title: Как deskew изображение для OCR – полное руко
 url: /ru/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения для OCR – полное руководство по предобработке на Java
 
 Когда‑нибудь задумывались **how to deskew image** файлы перед тем как передать их OCR‑движку? Вы не одиноки. Во многих реальных проектах — сканированные счета, рукописные формы или архивы старых газет — кривой скан может сильно ухудшить точность распознавания. Хорошая новость? Всего несколькими строками Java и библиотекой Aspose OCR вы можете выпрямить, очистить и бинаризовать изображения, чтобы OCR‑движок читал их как профессионал.
@@ -239,11 +235,6 @@ Total                $6.50
 **Тестировано с:** Aspose.OCR 23.12 for Java  
 **Автор:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -257,11 +248,3 @@ Total                $6.50
 - [Предобработка изображения OCR в Java: повышение точности и извлечение текста](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Уменьшение шума изображения в OCR с Aspose: полное руководство по Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Вычисление угла наклона с Aspose OCR Java – полное руководство](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

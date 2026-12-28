@@ -55,10 +55,6 @@ title: تنفيذ التعرف الضوئي على الأحرف في الصور�
 url: /ar/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة باستخدام Aspose OCR – دليل اللغة الهندية
 
 هل احتجت يومًا إلى **perform OCR on image** للملفات لكن واجهت صعوبة في استخراج الأحرف الهندية منها؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون قراءة النصوص غير اللاتينية لأول مرة. الخبر السار هو أن Aspose OCR يجعل العملية سهلة إلى حد كبير، ويمكنك حتى تنفيذها بالكامل دون اتصال.
@@ -264,8 +260,3 @@ Recognized text:
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

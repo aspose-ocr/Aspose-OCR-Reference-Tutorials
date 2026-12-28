@@ -22,10 +22,6 @@ title: 'c# ocr öğretici: Görüntüden Metin Tanıma ve Ön İşleme'
 url: /tr/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Görüntüden Metin Tanıma ve Ön İşleme
 
 Hiç **görüntüden metin tanıma** işlemini bir C# uygulamasında haftalarca filtre ayarlamadan nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Bu **c# ocr tutorial**da, sadece metni okumakla kalmayıp **OCR için görüntüyü ön işleme** adımlarıyla doğruluğu artıran, tamamen çalışır bir örnek üzerinden ilerleyeceğiz.
@@ -224,8 +220,3 @@ Bu **c# ocr tutorial**da **görüntüden metin tanıma** ve **OCR için görünt
 Denemeler yapın—başka bir filtre ekleyin, kontrast seviyesini ayarlayın veya sonucu daha büyük bir veri akışına entegre edin. Buradaki kavramlar herhangi bir OCR kütüphanesi için geçerlidir: ön‑işleme, yarı‑okunmuş bir faturayı tam‑okunmuş bir belgeye dönüştüren farktır.
 
 Başka sorularınız mı var? El yazısı metin işleme ya da binlerce dosyanın toplu işlenmesi gibi konular merak ediyorsanız yorum bırakın; bu senaryoları birlikte keşfedelim. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /el/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε μετατροπή εικόνας σε κείμενο από ροή με Aspose OCR
 
 ## Γρήγορες απαντήσεις
@@ -188,15 +184,8 @@ Console.WriteLine("RecognizeImageFromStream executed successfully");
 **Δοκιμάστηκε με:** Aspose.OCR 24.12 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά tutorials
 
 - [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Πώς να κάνετε OCR εικόνας – Εκτέλεση OCR σε εικόνα στην OCR Image Recognition](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/net/ocr-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

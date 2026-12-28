@@ -25,10 +25,6 @@ title: Cách sử dụng Aspose OCR để chuyển đổi hình ảnh sang JSON
 url: /vi/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose OCR Để Chuyển Đổi Hình Ảnh Sang JSON
 
 Cách sử dụng Aspose OCR là một câu hỏi phổ biến khi các nhà phát triển cần trích xuất văn bản từ hình ảnh. Nếu bạn muốn **convert image to JSON** hoặc **recognize text from PNG**, hướng dẫn này sẽ đáp ứng nhu cầu của bạn—không thừa thãi, chỉ cung cấp giải pháp thực tế, từ đầu đến cuối.
@@ -258,8 +254,3 @@ class JsonOutputExample
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

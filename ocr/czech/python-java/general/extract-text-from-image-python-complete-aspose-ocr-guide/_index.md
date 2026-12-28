@@ -22,10 +22,6 @@ title: Extrahování textu z obrázku v Pythonu – Kompletní průvodce Aspose 
 url: /cs/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v Pythonu – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku v Pythonu**, ale nebyli jste si jisti, která knihovna zvládne směs latinských a cyrilických znaků? Nejste v tom sami — vývojáři často narazí na tento problém při OCR vícejazykových screenshotů.  
@@ -216,8 +212,3 @@ Got a different use case or ran into an issue? Drop a comment, share your experi
 ![Příklad extrahování textu z obrázku v Pythonu](/images/extract-text-from-image-python.png "Snímek obrazovky ukazující výstup OCR – extrahování textu z obrázku v Pythonu")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

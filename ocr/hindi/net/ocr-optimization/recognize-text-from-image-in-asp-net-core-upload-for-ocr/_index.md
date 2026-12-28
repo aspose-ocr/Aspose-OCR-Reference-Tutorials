@@ -46,10 +46,6 @@ title: ASP.NET Core में छवि से पाठ को पहचान�
 url: /hi/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें ASP.NET Core में – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी वेब API के अंदर **इमेज से टेक्स्ट पहचानने** की ज़रूरत पड़ी और आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस स्कैनर, रसीद ट्रैकर, या यहाँ तक कि एक साधारण “read‑me” फीचर—विश्वसनीय OCR परिणाम प्राप्त करना एक आवश्यक कौशल है।
@@ -214,8 +210,3 @@ curl -X POST https://localhost:5001/api/ocr/recognize \
 - [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [इमेज से टेक्स्ट एक्सट्रैक्ट – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट एक्सट्रैक्ट](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

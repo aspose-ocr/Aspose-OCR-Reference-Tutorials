@@ -22,10 +22,6 @@ title: C#'ta Arapça OCR Nasıl Yapılır – Tam Kılavuz
 url: /tr/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Arapça OCR Nasıl Yapılır – Tam Kılavuz
 
 Arapça OCR **Arapça OCR nasıl yapılır** diye bir şey ihtiyacınız oldu ama “nereden başlamalıyım?” sorusuyla takıldınız mı? Tek başınıza değilsiniz. Arapça OCR, sağ‑dan‑sol yazı, bağlamalar ve zengin karakter seti nedeniyle zorlayıcı görünebilir. İyi haber? Aspose OCR ile bir görüntüden sadece birkaç C# satırıyla Arapça metin çıkarabilirsiniz.
@@ -204,8 +200,3 @@ C#'ta tam **Arapça OCR nasıl yapılır** iş akışını kapsadık: Aspose O
 Kendi resimlerinizle deneyin—ister bir sokak tabelası, bir makbuz ya da taranmış bir sözleşme olsun. Arapça karakterlerin konsolda belirdiğini gördüğünüzde, **Arapça dil OCR**'unun temel parçalarını ustaca kullandığınızı bileceksiniz.
 
 Sorularınız mı var, ya da akıllı bir ayar keşfettiniz mi? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

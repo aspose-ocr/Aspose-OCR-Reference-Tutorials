@@ -21,10 +21,6 @@ title: C#'de OCR Nasıl Kullanılır – PNG Görsellerinden Metni Hızlıca Ç�
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-png-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – PNG Görüntülerinden Metni Hızlıca Çıkarın
 
 Hiç **OCR nasıl kullanılır** diye merak ettiniz mi ve birkaç PNG ekran görüntüsünden metin çıkarmak istediniz mi? Belki taranmış makbuzlar, faturalar veya UI taslaklarınız var ve bu metni aranabilir bir biçimde ihtiyacınız var. İyi haber? Aspose.OCR ile sadece birkaç satır asenkron C# kodu kullanarak görüntüleri metne dönüştürebilirsiniz.  
@@ -232,8 +228,3 @@ Kendi belgelerinizle deneyin, farklı dilleri test edin ve çıktıyı bir arama
 - **Azure Cognitive Services entegrasyonu** bulut tabanlı OCR ve ek özellikler gerektiğinde.  
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu temel akışı nasıl genişlettiğinizi paylaşın. Mutlu kodlamalar!   ![OCR sonucu ekran görüntüsü, çıkarılan metni gösteriyor](/images/ocr-result.png){.align-center alt="OCR örneği çıktısı nasıl kullanılır"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

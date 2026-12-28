@@ -22,10 +22,6 @@ title: Ladda bild från bytes – Komplett Python OCR-guide
 url: /sv/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda bild från bytes – Komplett Python OCR-guide
 
 Har du någonsin behövt **load image from bytes** i Python men varit osäker på hur du får ut texten? Du är inte ensam. I många verkliga projekt får du bilder som råa byte‑strömmar—tänk API‑svar, meddelandeköer eller datablasters—och nästa steg är vanligtvis att **extract text from image**.  
@@ -210,8 +206,3 @@ Känn dig fri att justera koden, lägga till loggning eller integrera den i ett 
 --- 
 
 *Lycklig kodning, och må dina bytes alltid bli läsbar text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να κάνετε ομαδική OCR σε C# – Εξαγωγή κ
 url: /el/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε batch OCR σε C# – Εξαγωγή κειμένου από PNG
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** μια σειρά από στιγμιότυπα οθόνης χωρίς να γράψετε ξεχωριστό πρόγραμμα για κάθε αρχείο; Δεν είστε μόνοι. Σε πολλά έργα καταλήγουμε με δεκάδες PNG που χρειάζονται εξαγωγή κειμένου, και η επεξεργασία τους ένα‑ένα είναι ενοχλητική.  
@@ -223,8 +219,3 @@ lic.SetLicense("Aspose.OCR.lic");
 Νιώστε ελεύθεροι να ρυθμίσετε τον παραλληλισμό, να αντικαταστήσετε τις πηγές εικόνων ή να ενσωματώσετε τα αποτελέσματα σε ευρετήριο αναζήτησης. Ο ουρανός είναι το όριο όταν κυριαρχήσετε στο **how to batch OCR** σε C#.
 
 Καλή προγραμματιστική, και οι εκτελέσεις OCR σας να είναι γρήγορες και χωρίς σφάλματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

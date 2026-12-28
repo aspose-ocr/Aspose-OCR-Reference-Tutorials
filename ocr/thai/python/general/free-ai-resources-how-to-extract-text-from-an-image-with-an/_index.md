@@ -55,10 +55,6 @@ title: 'แหล่งข้อมูล AI ฟรี: วิธีดึงข
 url: /th/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แหล่งทรัพยากร AI ฟรี: ดึงข้อความจากภาพโดยใช้ OCR Engine ใน Python
 
 เคยสงสัยไหมว่าจะแยก **extract text image** ไฟล์อย่างไรโดยไม่ต้องจ่ายแพลตฟอร์ม SaaS ที่ราคาแพง? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ใบเสร็จ, บัตรประจำตัว, โน้ตมือเขียน—คุณต้องการวิธีที่เชื่อถือได้ในการอ่านข้อความจากรูปภาพ และต้องการให้กระบวนการทำงานเบา  
@@ -302,8 +298,3 @@ Hello World On 2026
 - [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนเต็ม](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีดึงข้อความจากภาพจาก URL ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [ดึงข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: C# ile PNG'lerden metin görüntülerini çıkarın – Aspose OCR kullan
 url: /tr/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'lerden Metin Görüntülerini C# ile Çıkarma – Aspose OCR Kullanarak Toplu OCR
 
 Hiç bir klasördeki taranmış PNG'lerden **metin görüntülerini** çıkarmanız gerekti, ancak “Bunu nasıl hızlı yaparım?” sorusunda takıldıysanız? Yalnız değilsiniz. Gerçek dünyadaki birçok projede, geliştiricilerin **maksimum paralellik ayarlaması** yapması gerekir, böylece onlarca sayfa saniyeler içinde, dakikalar yerine işlenir.
@@ -197,8 +193,3 @@ Artık C#'ta **metin görüntülerini çıkarmak**, **maksimum paralellik ayarla
 Sırada ne var? PNG listesini dinamik bir `Directory.GetFiles` döngüsüyle değiştirin, farklı iş parçacığı sayılarıyla deney yapın veya çıktıyı aranabilir bir PDF'ye besleyin. Aynı desen, fazladan neredeyse bir satır kod eklemeden yüzlerce sayfaya ölçeklenebilir.
 
 Sorularınız veya zor bir köşe durumu mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

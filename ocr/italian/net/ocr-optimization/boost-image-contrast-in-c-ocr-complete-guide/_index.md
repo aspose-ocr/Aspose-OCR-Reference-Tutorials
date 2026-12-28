@@ -24,10 +24,6 @@ title: Aumenta il contrasto dell'immagine in OCR C# – Guida completa
 url: /it/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aumentare il Contrasto dell'Immagine in OCR C# – Guida Completa
 
 Hai mai provato a **aumentare il contrasto dell'immagine** su una scansione mossa per poi ottenere testo incomprensibile? Non sei il solo. In molti progetti reali l'immagine è ruotata, rumorosa e semplicemente opaca, il che fa inciampare l'OCR. La buona notizia? Alcuni filtri ben posizionati possono trasformare quel caos in testo pulito e leggibile. In questo tutorial vedremo passo passo come **aumentare il contrasto dell'immagine**, **rimuovere il rumore dell'immagine** e **migliorare l'accuratezza dell'OCR** usando Aspose OCR in C#. Alla fine saprai come **caricare l'immagine per OCR**, eseguire la pipeline e rispondere finalmente alla domanda secoli vecchia “**come fare OCR in C#**?” senza sudare.
@@ -248,8 +244,3 @@ Siamo partiti da un JPEG sfocato e ruotato e, grazie a una pipeline di filtri co
 Quali sono i prossimi passi? Prova a sostituire `ContrastBoostFilter` con `GammaCorrectionFilter` se ti serve un controllo più fine, oppure sperimenta con **dizionari specifici per lingua** per spingere ancora più in alto l'accuratezza. Potresti anche valutare di salvare l'immagine pulita su disco (`inputImage.Save("cleaned.png")`) prima del riconoscimento—utile per il debug.
 
 Sentiti libero di adattare la pipeline ai tuoi dati, e buona programmazione! Se incontri qualche strano comportamento, lascia un commento qui sotto—risolviamo insieme.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

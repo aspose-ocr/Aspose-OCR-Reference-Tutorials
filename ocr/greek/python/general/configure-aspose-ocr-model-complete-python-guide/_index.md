@@ -56,10 +56,6 @@ title: Διαμόρφωση του μοντέλου OCR Aspose – Πλήρης 
 url: /el/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση μοντέλου Aspose OCR – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **διαμορφώσετε το μοντέλο Aspose OCR** ώστε να λειτουργεί αμέσως; Ίσως έχετε κοιτάξει τα έγγραφα, ξύσει το κεφάλι σας και σκεφτείτε, «Υπάρχει πιο απλός τρόπος να πάρω ένα μοντέλο στον υπολογιστή μου χωρίς χειροκίνητες λήψεις;» Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε από όλη τη διαδικασία εγκατάστασης και θα δείξουμε ακόμη **πώς να ενεργοποιήσετε την αυτόματη λήψη μοντέλου** ώστε να μην χρειάζεται ποτέ ξανά να ψάχνετε για αρχεία.
@@ -231,8 +227,3 @@ print(result.text)   # assuming the result object has a `text` attribute
 - [Αποσυμπίεση Κειμένου από Εικόνα με Aspose OCR – Βήμα‑βήμα Οδηγός](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Αποσυμπιέσετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Αποσυμπίεση κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

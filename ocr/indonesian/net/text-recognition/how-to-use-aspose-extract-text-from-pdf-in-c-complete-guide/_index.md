@@ -25,10 +25,6 @@ title: Cara Menggunakan Aspose – Mengekstrak Teks dari PDF dengan C# – Pandu
 url: /id/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose – Mengekstrak Teks dari PDF dengan C# – Panduan Lengkap
 
 Pernah membutuhkan **cara menggunakan Aspose** untuk mengambil teks dari PDF tetapi tidak yakin harus mulai dari mana? Menurut pengalaman saya, hambatan terbesar bukanlah perpustakaan itu sendiri—melainkan menemukan urutan pemanggilan yang tepat untuk mendapatkan teks bersih dan dapat dicari dari setiap halaman. Tutorial ini menunjukkan secara tepat cara menggunakan mesin OCR Aspose untuk **mengekstrak teks dari PDF**, kemudian **mengonversi PDF ke txt** dengan beberapa baris C#.
@@ -205,8 +201,3 @@ Dari sini Anda dapat bereksperimen dengan pemrosesan batch, pengaturan bahasa, a
 Ada pertanyaan tentang penanganan PDF terenkripsi atau integrasi dengan Aspose.PDF untuk file berisi konten campuran? Tinggalkan komentar, dan selamat coding! 
 
 ![Diagram alur kerja Aspose OCR](https://example.com/images/aspose-ocr-workflow.png "Diagram yang menunjukkan cara menggunakan Aspose OCR untuk mengekstrak teks dari PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

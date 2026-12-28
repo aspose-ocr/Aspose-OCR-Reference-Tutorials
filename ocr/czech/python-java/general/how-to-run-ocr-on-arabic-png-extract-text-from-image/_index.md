@@ -24,10 +24,6 @@ title: Jak spustit OCR na arabském PNG – Extrahovat text z obrázku
 url: /cs/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR na arabském PNG – Extrahovat text z obrázku
 
 Už jste se někdy zamýšleli **jak spustit OCR** na obrázku obsahujícím arabské písmo? Možná máte naskenovaný účet, historický rukopis nebo jen snímek obrazovky z sociální sítě a potřebujete text v prohledávatelném formátu. Nejste v tom sami – vývojáři po celém světě narazí na tento problém při práci s pravoto‑levými jazyky.
@@ -224,8 +220,3 @@ Každé z těchto témat staví na základech, které jsme zde probrali, a pom
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

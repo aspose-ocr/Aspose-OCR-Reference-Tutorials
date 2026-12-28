@@ -26,10 +26,6 @@ title: Aspose OCR के साथ अरबी पाठ को पहचान
 url: /hi/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ अरबी टेक्स्ट को पहचानें – पूर्ण बहु‑भाषा ट्यूटोरियल
 
 क्या आपको कभी फोटो से **अरबी टेक्स्ट को पहचानने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी बिना बड़े सेटअप के इसे संभाल सकती है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे रसीद स्कैनर, संकेत अनुवादक, या बहुभाषी चैटबॉट—में इमेज से साफ़ अरबी अक्षर निकालना पहला, और अक्सर सबसे कठिन, कदम होता है।
@@ -208,8 +204,3 @@ class MultiLanguageOcrDemo
 
 *Image illustration (optional)*  
 ![अरबी टेक्स्ट को पहचानने का उदाहरण](https://example.com/arabic-ocr.png "एक्शन में अरबी OCR दिखाते हुए स्क्रीनशॉट")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

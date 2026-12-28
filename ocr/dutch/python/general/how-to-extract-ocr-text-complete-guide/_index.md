@@ -23,12 +23,6 @@ title: Hoe OCR-tekst te extraheren – Complete gids
 url: /nl/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-tekst te extraheren – Complete programmeertutorial
 
 Heb je je ooit afgevraagd **hoe je OCR kunt extraheren** uit een gescand document zonder te eindigen met een rommel van typefouten en gebroken regels? Je bent niet de enige. In veel real‑world projecten ziet de ruwe output van een OCR‑engine eruit als een warachtige alinea, en het opschonen voelt als een karwei.  
@@ -276,8 +270,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# में छवि से पाठ निकालें – Aspose 
 url: /hi/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट निकालें – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालने** की जरूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौनसी लाइब्रेरी विश्वसनीय परिणाम देगी? शायद आपके पास DJVU स्कैन की एक बैच है और आप सिर्फ साधारण टेक्स्ट चाहते हैं बिना थर्ड‑पार्टी टूल्स के झंझट के। इस ट्यूटोरियल में हम Aspose OCR for .NET का उपयोग करके कुछ ही मिनटों में इस समस्या को हल करेंगे।
@@ -244,8 +240,3 @@ dotnet run
 विभिन्न इमेज फ़ॉर्मैट्स के साथ प्रयोग करने, प्री‑प्रोसेसिंग सेटिंग्स को समायोजित करने, या इस कोड को अन्य Aspose लाइब्रेरीज़ के साथ जोड़ने में संकोच न करें। यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें—हैप्पी कोडिंग!  
 
 ![इमेज से टेक्स्ट निकालने का उदाहरण](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

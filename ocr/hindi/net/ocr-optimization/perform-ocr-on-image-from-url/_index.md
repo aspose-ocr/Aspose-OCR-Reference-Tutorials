@@ -70,12 +70,6 @@ url: /hi/net/ocr-optimization/perform-ocr-on-image-from-url/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें
 
 ## परिचय
@@ -218,10 +212,3 @@ Aspose.OCR for .NET के साथ, रिमोट URL से इमेज �
 - [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन कैसे करें](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [इमेज से टेक्स्ट एक्सट्रैक्ट करें – Aspose.OCR के साथ OCR सेटिंग्स](/ocr/net/ocr-settings/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट कैसे एक्सट्रैक्ट करें](/ocr/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

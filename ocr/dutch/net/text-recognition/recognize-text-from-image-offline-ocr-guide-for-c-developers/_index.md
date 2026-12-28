@@ -23,10 +23,6 @@ title: tekst herkennen van afbeelding – Offline OCR-gids voor C#-ontwikkelaars
 url: /nl/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding herkennen – Complete Offline OCR Tutorial
 
 Heb je ooit **tekst uit afbeelding moeten herkennen** maar kan je app niet vertrouwen op een internetverbinding? Misschien bouw je een veld‑service tool die draait op robuuste tablets, of een beveiligde omgeving waarin gegevens nooit het apparaat mogen verlaten. In die situaties is een offline OCR‑engine de oplossing.  
@@ -191,8 +187,3 @@ Je weet nu hoe je **tekst uit afbeelding kunt herkennen** in een offline C#‑om
 Klaar voor de volgende uitdaging? Probeer de Poolse taal te vervangen door Engels, voeg een eenvoudige pre‑processing stap toe met `System.Drawing`, of integreer de output in een doorzoekbare PDF. De mogelijkheden zijn eindeloos, en jij hebt nu de bouwblokken om ze te realiseren.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

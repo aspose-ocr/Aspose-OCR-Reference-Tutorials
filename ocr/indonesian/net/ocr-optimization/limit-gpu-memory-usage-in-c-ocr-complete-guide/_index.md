@@ -24,10 +24,6 @@ title: Batasi Penggunaan Memori GPU dalam OCR C# – Panduan Lengkap
 url: /id/net/ocr-optimization/limit-gpu-memory-usage-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # batasi penggunaan memori GPU dalam C# OCR – Panduan Lengkap
 
 Pernahkah Anda perlu **membatasi penggunaan memori GPU** saat memproses sekumpulan struk? Anda tidak sendirian—para pengembang sering mengalami error out‑of‑memory ketika GPU diminta menangani terlalu banyak gambar sekaligus. Kabar baiknya, Aspose.OCR memungkinkan Anda membatasi jejak memori **dan** mengaktifkan percepatan GPU dalam satu baris kode.  
@@ -220,8 +216,3 @@ Kami telah membahas semua yang Anda perlukan untuk **membatasi penggunaan memori
 Selanjutnya, Anda dapat menjelajahi topik **c# OCR tutorial** yang lebih maju—seperti pemrosesan batch, paket bahasa khusus, atau mengintegrasikan hasil ke dalam basis data. Bereksperimenlah dengan nilai `GpuMemoryLimitMb` yang berbeda untuk menemukan titik optimal bagi beban kerja Anda, dan pantau diagnostik memori‑used agar tidak ada kejutan.
 
 Selamat coding, semoga GPU Anda tetap dingin sementara OCR Anda tetap tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

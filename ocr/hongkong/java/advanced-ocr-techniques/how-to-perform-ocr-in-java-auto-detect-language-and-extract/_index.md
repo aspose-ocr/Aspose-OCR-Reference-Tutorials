@@ -21,10 +21,6 @@ title: 如何在 Java 中執行 OCR – 自動偵測語言並提取文字
 url: /zh-hant/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中執行 OCR – 自動偵測語言並擷取文字
 
 曾經需要了解 **how to perform OCR** 在一張混合英文、西班牙文，甚至可能有日文字符的照片上嗎？你並不孤單——開發者在應用程式必須從掃描文件、收據或多語言標誌中讀取文字時，常會碰到這個障礙。  
@@ -239,8 +235,3 @@ java -cp ".:aspose-ocr-23.10.jar" AutoDetectDemo
 有未涵蓋的情境嗎？留下評論，我們一起來排除問題。祝開發愉快！  
 
 ![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

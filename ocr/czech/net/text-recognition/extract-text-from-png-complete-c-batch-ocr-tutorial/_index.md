@@ -24,10 +24,6 @@ title: Extrahování textu z PNG – Kompletní C# dávkový OCR tutoriál
 url: /cs/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z PNG – Kompletní C# dávkový OCR tutoriál
 
 Už jste někdy potřebovali **extrahovat text z PNG** souborů, ale nevedeli jste, kde začít? Nejste sami — mnoho vývojářů narazí na tento problém, když poprvé zkouší OCR na složce se screenshoty. Dobrou zprávou je, že s několika řádky C# a Aspose OCR můžete převést obrázky na text, číst PNG soubory, procházet obrázky a vše dávkově zpracovat najednou.  
@@ -274,8 +270,3 @@ Nyní máte **kompletní, produkčně připravený způsob, jak extrahovat text 
 Pokud vás zajímají další kroky, zkuste:
 
 - **Převést obrázky na text** pro jiné formáty (JPG, BMP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: Danh sách các mô hình AI được lưu trong bộ nhớ đệm bằng
 url: /vi/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm bằng Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi cách **liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm** trên máy làm việc của mình mà không phải đào bới qua các thư mục khó hiểu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần xác minh những mô hình nào đã được lưu cục bộ, đặc biệt khi làm việc với băng thông hạn chế hoặc triển khai offline. Trong hướng dẫn này, bạn sẽ thấy một cách nhanh chóng, không rườm rà để truy vấn AI SDK, in nội dung bộ nhớ đệm và khám phá chính xác vị trí của các tệp đó.
@@ -309,8 +305,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xử lý hàng loạt ảnh OCR với List trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách trích xuất văn bản từ các tệp ZIP bằng Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

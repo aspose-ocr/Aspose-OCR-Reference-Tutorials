@@ -22,10 +22,6 @@ title: Cách Nhận Dạng Chữ Viết Tay trong Python – Hướng Dẫn Toà
 url: /vi/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhận Diện Văn Bản Viết Tay trong Python – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **cách nhận diện văn bản viết tay** trong một dự án Python nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—các nhà phát triển thường hỏi: “Liệu tôi có thể trích xuất văn bản từ một ghi chú đã quét không?” Tin tốt là các thư viện OCR hiện đại đã biến việc này thành chuyện đơn giản. Trong hướng dẫn này, chúng ta sẽ đi qua **cách nhận diện văn bản viết tay** bằng Aspose OCR, và bạn cũng sẽ học cách **trích xuất văn bản viết tay** một cách đáng tin cậy.
@@ -271,8 +267,3 @@ Chúng ta đã đi qua **cách nhận diện văn bản viết tay** trong Pytho
 Tiếp theo, bạn có thể khám phá **handwritten text recognition python** cho các ghi chú đa ngôn ngữ, hoặc kết hợp OCR với xử lý ngôn ngữ tự nhiên để tự động tóm tắt biên bản họp. Không gì là không thể—hãy thử và để mã của bạn thổi hồn vào những nét bút.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại câu hỏi trong phần bình luận!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

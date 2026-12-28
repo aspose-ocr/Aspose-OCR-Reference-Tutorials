@@ -45,10 +45,6 @@ title: Szöveg kinyerése képből Java – Teljes OCR útmutató
 url: /hu/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése Java – Teljes OCR útmutató
 
 Valaha szükséged volt **extract text from image** funkcióra, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor először próbálja olvasni a malajálam, hindi vagy bármely nem latin írásrendszert egy képről. A jó hír? Az Aspose OCR segítségével néhány sorban megoldható, és ez a bemutató pontosan megmutatja, hogyan.
@@ -249,10 +245,3 @@ System.out.println(ocrResult.getText());
 - [Aspose Ocr Java példa szöveg kinyerése képről GPU-val](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Nyelv felismerése képen Aspose Ocr Java bemutatóval](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Szöveg kinyerése űrlapról Aspose Ocr Java teljes útmutatóval](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Jak používat OCR: Extrahovat text z obrázků v Pythonu'
 url: /cs/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR: Extrahování textu z obrázků v Pythonu
 
 Už jste se někdy zamýšleli **jak používat OCR**, když máte nečistý screenshot nebo naskenovaný účtenku? Nejste v tom sami — vývojáři často potřebují vytáhnout čitelný text z obrázků, zejména PNG, které pocházejí z mobilních aplikací nebo webových nahrávek. V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který vám ukáže, jak **extrahovat text z obrázku**, **rozpoznat text z PNG** souborů a dokonce **načíst obrázek pro OCR** pomocí několika řádků Pythonu.
@@ -269,8 +265,3 @@ Od semene můžete:
 - Přidat post‑processing (např. regex čištění, kontrolu pravopisu) pro zvýšení přesnosti.
 
 Pamatujte, kvalita OCR závisí na ostrosti obrázku, správných jazykových balíčcích a někdy i na mírném předzpracování — tak experimentujte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

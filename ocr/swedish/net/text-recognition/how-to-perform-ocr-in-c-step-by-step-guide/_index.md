@@ -23,10 +23,6 @@ title: Hur man utför OCR i C# – Steg‑för‑steg‑guide
 url: /sv/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i C# – Komplett programmeringshandledning
 
 Har du någonsin undrat **hur man utför OCR** på en bild du just tagit med din telefon? Kanske behöver du hämta texten från ett gatunskylt i en JPEG för en navigationsapp, eller så har du en mängd skannade kontrakt och vill göra dem sökbara. Kort sagt vill du *extrahera text från bild* utan att skicka något till molnet.
@@ -247,8 +243,3 @@ I den här guiden gick vi igenom **hur man utför OCR** med Aspose.OCR, från in
 Känn dig fri att justera språkinställningarna, batch‑processa mappar eller koppla utskriften till ett web‑API. OCR är en byggsten; den verkliga kraften kommer när du väver in den i större arbetsflöden.
 
 Lycka till med kodandet, och må dina bilder alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

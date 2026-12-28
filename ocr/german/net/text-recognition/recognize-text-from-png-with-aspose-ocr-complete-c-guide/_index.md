@@ -66,10 +66,6 @@ title: Texterkennung aus PNG mit Aspose OCR – Vollständiger C#‑Leitfaden
 url: /de/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkennen von Text aus PNG mit Aspose OCR – Vollständiger C# Leitfaden
 
 Haben Sie jemals **Text aus PNG**-Dateien in einer .NET-Anwendung erkennen müssen? Mit Aspose OCR können Sie schnell **Text aus gescannten Seiten extrahieren** und **OCR auf Bildern ausführen**, ohne sich mit Low‑Level‑Bildverarbeitung herumzuschlagen. In diesem Tutorial führen wir Sie durch ein sofort einsatzbereites C#‑Beispiel, erklären, warum jede Zeile wichtig ist, und zeigen Ihnen, wie Sie es für reale Projekte anpassen können.
@@ -300,8 +296,3 @@ Wir haben den gesamten Lebenszyklus von **Text aus PNG erkennen** mit Aspose OCR
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Text aus Bild extrahieren – Zeile erkennen mit Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

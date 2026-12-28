@@ -34,10 +34,6 @@ title: Spusťte OCR na obrázku s Aspose AI – Kompletní Python tutoriál
 url: /cs/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku s Aspose AI – Kompletní Python tutoriál
 
 Už jste se někdy zamýšleli, jak **spustit OCR na obrázku** soubory bez boje s nízkoúrovňovými API? Nejste sami. V mnoha projektech—zpracování faktur, skenování účtenek nebo digitalizace starých dokumentů—získání čistého, prohledávatelného textu z obrázku je první a často nejtěžší krok.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku s Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

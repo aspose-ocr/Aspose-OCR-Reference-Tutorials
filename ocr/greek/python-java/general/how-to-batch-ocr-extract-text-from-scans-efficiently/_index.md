@@ -23,10 +23,6 @@ title: Πώς να κάνετε μαζική OCR – Εξαγωγή κειμέν
 url: /el/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR – Εξαγωγή Κειμένου από Σαρώσεις Αποτελεσματικά
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** σε ένα βουνό σαρωμένων PDF χωρίς να χάσετε το μυαλό σας; Δεν είστε ο μόνος—οι προγραμματιστές ρωτούν συνεχώς, *«Πώς μπορώ να εξάγω κείμενο από σαρώσεις σε μία μόνο εκτέλεση;»* Τα καλά νέα είναι ότι με λίγες γραμμές Python μπορείτε να μετατρέψετε αυτή τη βαρετή εργασία σε μια ομαλή, αυτοματοποιημένη διαδικασία.
@@ -227,8 +223,3 @@ print(data["text"])
 Μόλις καλύψαμε **πώς να κάνετε batch OCR** σε ολόκληρο φάκελο σαρωμένων εικόνων και **να εξάγετε κείμενο από σαρώσεις** σε καθαρά, μηχανικά αναγνώσιμα αρχεία JSON. Η προσέγγιση είναι σκόπιμα απλή: ρυθμίστε το engine μία φορά, δείξτε το σε έναν φάκελο, και αφήστε τη βιβλιοθήκη να κάνει το βαρέως έργο. Από εδώ μπορείτε:
 
 - Συνδέστε το JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

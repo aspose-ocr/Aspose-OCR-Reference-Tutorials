@@ -24,10 +24,6 @@ title: Python ile görüntüden metin çıkarma – Çok Dilli OCR Rehberi
 url: /tr/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Görüntüden Metin Çıkarma – Çok Dilli OCR Rehberi
 
 Görselden **metin çıkarmak** istediğinizde, karışık‑dilli sayfaları işleyebilecek bir kütüphane bulamadığınız oldu mu? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—fatura işleme, sosyal medya izleme veya çok dilli belge arşivleme gibi—Latin ve Kiril karakterlerini aynı anda içeren resimlerle karşılaşırsınız.  
@@ -235,8 +231,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 ---  
 
 ![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

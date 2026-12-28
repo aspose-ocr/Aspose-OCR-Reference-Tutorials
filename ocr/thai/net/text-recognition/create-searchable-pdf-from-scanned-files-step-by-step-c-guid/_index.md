@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จากไฟล�
 url: /th/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้ – คอร์ส C# ฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง PDF ที่สามารถค้นหาได้** จากกองหน้ากระดาษสแกนหรือไม่? บางทีคุณอาจกำลังแปลงสัญญาเก่าเป็นดิจิทัล, หรือแค่ต้องการให้ไฟล์ PDF ของคุณสามารถค้นหาได้ใน Windows Explorer. ไม่ว่ากรณีใด คุณคงสงสัยว่าจะ **แปลง PDF สแกน** ให้เป็นสิ่งที่คุณสามารถค้นหาได้อย่างไร.  
@@ -252,8 +248,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 คุณมีสูตรครบวงจรพร้อมใช้งานสำหรับการแปลงเอกสารสแกนใด ๆ ให้เป็น **สร้าง PDF ที่สามารถค้นหาได้** อย่างมืออาชีพ. ด้วยการตั้งค่า engine OCR, โหลดแหล่งที่มา, รันการจดจำ, และบันทึกผลลัพธ์, คุณได้ครอบคลุมทั้งสายการผลิต—from ภาพดิบถึง PDF ที่สามารถค้นหาและสกัดข้อความได้.  
 
 ลองใช้กับไฟล์ของคุณเอง, ปรับ DPI หรือการตั้งค่าภาษา, แล้วคุณจะ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

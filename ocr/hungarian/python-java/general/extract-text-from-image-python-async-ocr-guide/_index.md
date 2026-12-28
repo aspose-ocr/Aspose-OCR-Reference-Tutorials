@@ -20,10 +20,6 @@ title: Képből szöveg kinyerése Pythonban – Aszinkron OCR útmutató
 url: /hu/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése Python – Aszinkron OCR útmutató
 
 Valaha is szükséged volt **extract text from image Python** szkriptekre, de elakadtál az OCR részén? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy beolvasott dokumentumot szeretne kereshető szöveggé alakítani anélkül, hogy a haját húzná.
@@ -186,8 +182,3 @@ Nyugodtan adaptáld a kódot a saját folyamataidhoz – legyen szó dokumentumk
 - Integráció egy webes keretrendszerrel, például FastAPI-val, egy RESTful OCR szolgáltatás létrehozásához.
 
 Boldog kódolást, és élvezd, ahogy a beolvasott képeket kereshető, szerkeszthető szöveggé alakítod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

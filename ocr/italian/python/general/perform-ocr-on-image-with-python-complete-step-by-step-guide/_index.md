@@ -31,10 +31,6 @@ title: Esegui OCR su un'immagine con Python – Guida completa passo passo
 url: /it/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine con Python – Guida Completa Passo‑per‑Passo
 
 Ti sei mai chiesto come **eseguire OCR su file immagine** senza affidarti a un servizio di terze parti? Non sei solo. In molti progetti—scanner di passaporti, digitalizzatori di ricevute o strumenti di archiviazione—ottenere il testo grezzo da una foto è il primo ostacolo.  
@@ -241,8 +237,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

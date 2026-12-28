@@ -24,10 +24,6 @@ title: Αύξηση της Αντίθεσης Εικόνας σε C# OCR – Π�
 url: /el/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενίσχυση της Αντίθεσης Εικόνας σε C# OCR – Πλήρης Οδηγός
 
 Έχετε προσπαθήσει ποτέ να **boost image contrast** σε μια τρεμάμενη σάρωση και να λάβατε ακατάληπτο κείμενο; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η εικόνα είναι περιστραμμένη, θορυβώδης και απλώς θαμπή, κάτι που κάνει το OCR να δυσκολεύεται. Τα καλά νέα; Μερικά καλά τοποθετημένα φίλτρα μπορούν να μετατρέψουν αυτό το χάος σε καθαρό, αναγνώσιμο κείμενο. Σε αυτό το tutorial θα δούμε ακριβώς πώς να **boost image contrast**, **remove image noise**, και **improve OCR accuracy** χρησιμοποιώντας το Aspose OCR σε C#. Στο τέλος θα ξέρετε πώς να **load image OCR**, να εκτελέσετε τη γραμμή εργασιών και τελικά να απαντήσετε στην παλιά ερώτηση «**how to OCR C#**;» χωρίς κόπο.
@@ -228,8 +224,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 Επόμενα βήματα; Δοκιμάστε να αντικαταστήσετε το `ContrastBoostFilter` με το `GammaCorrectionFilter` αν χρειάζεστε πιο ακριβή έλεγχο, ή πειραματιστείτε με **γλωσσικά‑συγκεκριμένα λεξικά** για να αυξήσετε ακόμη περισσότερο την ακρίβεια. Μπορείτε επίσης να εξετάσετε την αποθήκευση της καθαρισμένης εικόνας στο δίσκο (`inputImage.Save("cleaned.png")`) πριν την αναγνώριση — χρήσιμο για εντοπισμό σφαλμάτων.
 
 Αισθανθείτε ελεύθεροι να προσαρμόσετε την αλυσίδα στα δικά σας δεδομένα, και καλή προγραμματιστική! Αν αντιμετωπίσετε οποιεσδήποτε ιδιομορφίες, αφήστε ένα σχόλιο παρακάτω — ας τα λύσουμε μαζί.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

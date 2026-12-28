@@ -22,10 +22,6 @@ title: Java에서 이미지로 검색 가능한 PDF 만들기 – 단계별 가�
 url: /ko/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 검색 가능한 PDF 만들기 – 단계별 가이드
 
 스캔한 사진에서 **검색 가능한 PDF**를 만들어야 하는데 어떤 API를 선택해야 할지 몰라 고민한 적 있나요? 처음에 비트맵을 실제로 검색할 수 있는 PDF로 변환하려고 할 때 많은 개발자가 이 벽에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 코드만으로도 원본 이미지와 똑같이 보이면서 텍스트 검색이 가능한 PDF를 만들 수 있다는 것입니다.
@@ -242,8 +238,3 @@ Aspose OCR을 활용해 Java에서 이미지로부터 **검색 가능한 PDF** �
 ![검색 가능한 PDF 예시 스크린샷](placeholder-image.png "검색 가능한 PDF 예시")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

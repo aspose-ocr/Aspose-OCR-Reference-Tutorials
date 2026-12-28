@@ -34,10 +34,6 @@ title: Jak stworzyć logger konsolowy i sprawdzić pisownię tekstu OCR w C#
 url: /pl/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć logger konsoli i sprawdzić pisownię tekstu OCR w C#
 
 Jeśli potrzebujesz **utworzyć logger konsoli** do diagnostycznego wyjścia podczas przetwarzania zeskanowanych dokumentów, ten przewodnik pokaże Ci pełne rozwiązanie. Po zakończeniu samouczka będziesz w stanie **poprawić tekst OCR** przy użyciu wbudowanego procesora post‑processingowego sprawdzającego pisownię, korzystając z Aspose AI SDK.
@@ -186,8 +182,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak stworzyć przeszukiwalny PDF przy użyciu przetwarzania wsadowego Aspose OCR – przewodnik C#](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

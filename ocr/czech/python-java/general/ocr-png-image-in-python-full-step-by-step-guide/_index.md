@@ -52,10 +52,6 @@ title: OCR PNG obrázku v Pythonu – Kompletní krok‑za‑krokem průvodce
 url: /cs/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR PNG obrázek v Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy ptali, jak **OCR PNG image** soubory přímo ze skriptu v Pythonu? Možná máte složku plnou naskenovaných starověkých rukopisů a potřebujete **extract text from image** soubory, aniž byste je museli ručně přepisovat. Dobrou zprávou je, že nepotřebujete PhD v počítačovém vidění – stačí pár řádků kódu a správná knihovna a během několika sekund budete číst starověkou řečtinu.
@@ -313,8 +309,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok‑za‑krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak nastavit hodnotu prahu v OCR rozpoznávání obrázků](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [rozpoznat textový obrázek pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

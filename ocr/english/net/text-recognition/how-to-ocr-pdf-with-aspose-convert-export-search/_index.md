@@ -22,10 +22,6 @@ title: 'How to OCR PDF with Aspose: Convert, Export & Search'
 url: /net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR PDF with Aspose: Convert, Export & Search
 
 Ever wondered **how to OCR PDF** files without spending a fortune on third‑party services? You're not alone. In many projects—think invoice automation, archival of legacy documents, or simply making a scanned contract searchable—you need a reliable way to pull text out of images hidden inside PDFs.  
@@ -270,8 +266,3 @@ Next steps you might explore:
 - Combine OCR with AI summarisation APIs to generate quick summaries of long contracts.
 
 Give it a spin, tweak the options to fit your exact scenario, and let the automation do the heavy lifting. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

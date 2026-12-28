@@ -27,10 +27,6 @@ title: 使用自定义 OCR 后处理器清理 OCR 文本 – 完整 Python 指�
 url: /zh/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自定义 OCR 后处理器清理 OCR 文本 – 完整 Python 指南
 
 是否曾经需要**清理 OCR 文本**，但原始输出总是被换行符、杂散空格和低置信度字符所困扰？你并非唯一遇到这种情况的人。在许多实际流水线中，OCR 引擎会给你一段文本以及置信度分数，而你需要想办法将其转化为有用的内容。  
@@ -260,8 +256,3 @@ print("Structured JSON:", structured_result.text)
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何在 Aspose.OCR 中识别页面矩形以进行 OCR 文本识别](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

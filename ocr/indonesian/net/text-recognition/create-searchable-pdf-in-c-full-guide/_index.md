@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari di C# – Panduan Lengkap
 url: /id/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari di C# – Panduan Lengkap
 
 Pernah perlu **membuat PDF yang dapat dicari** dari buku yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek—arsip hukum, perpustakaan riset, atau sekadar mencatat pribadi—mengubah PDF raster menjadi PDF yang dapat dicari adalah keterampilan yang wajib dimiliki.  
@@ -196,8 +192,3 @@ Kami baru saja menunjukkan cara **membuat PDF yang dapat dicari** di C# dari awa
 Langkah selanjutnya? Coba tambahkan font khusus untuk meningkatkan akurasi OCR, atau integrasikan alur kerja ke API web sehingga pengguna dapat mengunggah pemindaian dan menerima PDF yang dapat dicari secara instan. Anda juga dapat menjelajahi komponen Aspose lain seperti `Aspose.PDF` untuk menggabungkan, memisah, atau menstempel PDF setelah OCR.
 
 Selamat coding, semoga PDF Anda selalu dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

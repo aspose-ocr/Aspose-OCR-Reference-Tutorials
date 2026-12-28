@@ -70,10 +70,6 @@ title: recognize text from image using Aspose OCR & AI
 url: /python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image using Aspose OCR & AI
 
 Ever needed to recognize text from image but weren’t sure which library would give you both speed and accuracy? You're not alone. In this guide we’ll walk through a complete, end‑to‑end example that shows **how to load image for OCR**, **perform OCR on image**, and then polish the output with Aspose’s AI post‑processor. By the end you’ll have a ready‑to‑run script that turns a PNG into clean, searchable text.
@@ -268,17 +264,10 @@ Happy coding, and may your OCR results always be crystal‑clear!
 
 ![Screenshot of Python console showing enhanced OCR output](/images/ocr_output.png){alt="Screenshot showing how to recognize text from image using Aspose OCR"}
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

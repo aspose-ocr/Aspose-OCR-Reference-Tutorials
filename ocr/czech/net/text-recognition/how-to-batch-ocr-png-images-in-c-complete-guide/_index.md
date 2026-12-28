@@ -23,10 +23,6 @@ title: Jak dávkově provádět OCR PNG obrázků v C# – Kompletní průvodce
 url: /cs/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak hromadně provádět OCR PNG obrázků v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak hromadně provádět OCR** na složku plnou snímků obrazovky, aniž byste otevírali každý soubor ručně? Nejste jediní – vývojáři se neustále ptají, jak hromadně provádět OCR velkých kolekcí PNG, zejména když je cílem **extrahovat text z PNG** souborů pro následnou analýzu.  
@@ -188,8 +184,3 @@ Právě jsme prošli **jak hromadně provádět OCR** PNG obrázky v C# od zač�
 Co dál? Zkuste vyměnit OCR poskytovatele, přidat vícevláknové post‑zpracování (např. kontrolu pravopisu), nebo nasměrovat `.txt` soubory do vyhledávacího indexu. Možnosti jsou neomezené, jakmile ovládnete batch workflow.  
 
 Máte vlastní nápad, který chcete sdílet? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

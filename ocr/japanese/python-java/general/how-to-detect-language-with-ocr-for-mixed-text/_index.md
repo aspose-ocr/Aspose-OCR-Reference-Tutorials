@@ -21,10 +21,6 @@ title: 混在テキストの言語をOCRで検出する方法
 url: /ja/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 混在テキストで OCR を使用して言語を検出する方法
 
 画像内の多言語文書を扱う際、Aspose OCR を使って言語を検出することは一般的な課題です。**画像からテキストを抽出する方法**として、同じページに英語とフランス語が混在している場合を想像したことはありませんか？本チュートリアルでは、OCR を使用して言語を特定し、テキストを抽出し、混在言語シナリオをスムーズに処理する完全な実行可能サンプルをステップバイステップで解説します。
@@ -137,8 +133,3 @@ Aspose OCR を使用して混在言語画像の **detect language** 方法と、
 - 3 つ以上の言語が交差する **mixed language OCR** の高度なケースに挑戦する。
 
 コードを自由にカスタマイズし、自分の画像でテストしてみてください。問題があればコメントで質問をどうぞ—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

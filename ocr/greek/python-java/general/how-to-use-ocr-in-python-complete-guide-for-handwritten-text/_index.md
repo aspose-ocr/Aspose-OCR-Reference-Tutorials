@@ -56,10 +56,6 @@ title: Πώς να χρησιμοποιήσετε OCR στην Python – Πλή
 url: /el/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε Python – Πλήρης Οδηγός για Χειρόγραφο Κείμενο
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε κείμενο από ένα ακατάστατο χειρόγραφο σημείωμα; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε αποδείξεις εξόδων, πίνακες τάξης ή μια γρήγορη λίστα αγορών—η μετατροπή εκείνης της γραπής σε καθαρό, αναζητήσιμο κείμενο είναι ένα μικρό θαύμα.
@@ -260,8 +256,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

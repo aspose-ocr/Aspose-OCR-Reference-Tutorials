@@ -23,10 +23,6 @@ title: ocr multi page pdf – Convert to HTML with C# Aspose OCR
 url: /net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr multi page pdf – Convert to HTML with C# Aspose OCR
 
 Ever needed to **ocr multi page pdf** files but weren’t sure how to keep the original layout? You’re not alone—many developers hit that wall when they try to extract text from PDF while preserving columns, tables, and images.  
@@ -231,8 +227,3 @@ Opening any file in Chrome renders a faithful replica of the source page, and yo
 You now have a complete, production‑ready solution to **ocr multi page pdf** files, **convert pdf to html**, and **extract text from pdf** using Aspose OCR in C#. The approach handles password‑protected documents, large batches, and even integrates smoothly into web APIs, giving you a flexible foundation for any document‑processing pipeline.
 
 What’s next? Try adding a post‑processing step that strips out unnecessary CSS, or feed the HTML into a search engine indexer. You could also experiment with
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

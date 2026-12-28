@@ -25,10 +25,6 @@ title: 在 Python 中載入 OCR 授權 – 完整逐步指南
 url: /zh-hant/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中載入 OCR 授權 – 完整逐步指南
 
 有沒有想過如何在不重新啟動應用程式的情況下 **load OCR license**？你並不孤單。許多開發者在執行期間授權檔案變更時會卡住，結果追逐本可避免的錯誤訊息。在本教學中，我們將逐步說明載入 OCR 授權所需的完整程式碼，然後即時 **apply updated license**，最後正確 **set license file**，讓你的 OCR 引擎保持順暢。
@@ -204,8 +200,3 @@ load_license_from_path(user_selected_path)
 - [如何在 Java 中設定 Aspose OCR 授權並驗證](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose.OCR for Java 從 TIFF 提取文字](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

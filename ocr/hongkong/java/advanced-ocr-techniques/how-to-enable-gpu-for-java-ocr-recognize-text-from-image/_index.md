@@ -48,10 +48,6 @@ title: 如何在 Java OCR 中啟用 GPU – 從圖像辨識文字
 url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java OCR 中啟用 GPU – 從圖像辨識文字
 
 有沒有想過在 Java 中執行 OCR 時 **如何啟用 GPU**？你並不孤單——許多開發者在處理大型、高解析度的文件（例如發票）時會遇到效能瓶頸。好消息是？使用 Aspose OCR 只需切換一個開關，就能讓顯示卡承擔繁重工作。在本教學中，我們將示範一個 **java ocr example**，它會載入圖像、啟用 GPU 處理，並快速從發票中擷取文字。
@@ -277,10 +273,3 @@ A: 沒有硬性上限，但處理極大批次時可能需要串流方式以降�
 - [從圖像提取文字 Java 完整 OCR 指南](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [使用 Aspose OCR Java 快速指南從圖像提取文字](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 러시아어 텍스트 추출 및 리소스 경로 설정 – As
 url: /ko/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 러시아어 텍스트 추출 및 리소스 경로 설정 – Aspose OCR 가이드
 
 스캔한 여권에서 **러시아어 텍스트를 추출**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 이 튜토리얼에서는 전체 과정을 단계별로 안내합니다—Aspose OCR을 사용해 러시아어 텍스트를 추출하는 방법, 리소스 경로를 설정하는 방법, 그리고 이미지를 올바르게 로드하여 러시아 여권 데이터를 빠르게 읽는 방법을 알려드립니다.
@@ -239,8 +235,3 @@ class Program
 이 가이드에서는 Aspose OCR을 사용해 여권 이미지에서 **러시아어 텍스트를 추출**하는 방법을 단계별로 보여드렸습니다—**리소스 경로 설정**부터 **이미지 OCR 로드**, 최종적으로 **러시아 여권 데이터 읽기**까지. 완전한 복사‑붙여넣기 가능한 코드를 통해 몇 분 안에 실행할 수 있으며, 문제 해결 팁으로 흔한 장애물을 피할 수 있습니다.
 
 예제를 자유롭게 수정하고, 다양한 이미지 품질을 실험하거나 출력을 더 큰 신원 확인 파이프라인에 통합해 보세요. 문제가 발생하면 체크리스트를 다시 확인하거나 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Cách cải thiện độ chính xác OCR với bộ xử lý hậu kỳ 
 url: /vi/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cải thiện độ chính xác OCR với bộ xử lý hậu‑phần Aspose AI
 
 Nếu bạn cần **cải thiện độ chính xác OCR**, hướng dẫn này sẽ chỉ cho bạn cách sử dụng bộ xử lý hậu‑phần Aspose AI để biến kết quả OCR thô thành văn bản thuần sạch và **đầu ra OCR có cấu trúc**. Bạn sẽ thấy một ví dụ Python đầy đủ, có thể chạy được, hiểu vì sao mỗi bước quan trọng, và nhận các mẹo xử lý các trường hợp đặc biệt.
@@ -300,8 +296,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cải thiện độ chính xác OCR với Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [cách cải thiện OCR với Aspose OCR & AI – Hướng dẫn từng bước](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Tăng cường độ chính xác OCR với Aspose OCR – Hướng dẫn Python đầy đủ](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

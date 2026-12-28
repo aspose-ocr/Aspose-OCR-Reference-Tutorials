@@ -23,10 +23,6 @@ title: 如何将JPG转换为可搜索的PDF——一步一步指南
 url: /zh/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 JPG 创建可搜索的 PDF – 完整 C# 教程
 
 是否曾想过 **如何从文档图片创建可搜索的 PDF**？你并不孤单——开发者经常需要将扫描的图像转换为可文本搜索的 PDF，且毫不费力。在本指南中，我们将准确展示这一过程，并额外介绍学习 **convert jpg to pdf with ocr**、**create pdf from scanned image** 和使用 Aspose.OCR **generate pdf from ocr** 的好处。
@@ -173,8 +169,3 @@ new OcrEngine().RecognizeImage("input.jpg").SaveAsPdf("output.pdf");
 ---
 
 *祝编码愉快！如果遇到任何问题，请在下方留言，我会帮助你排查。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

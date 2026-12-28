@@ -10,10 +10,6 @@ url: /ru/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текстовых изображений – Основы OCR
 
 ## Введение
@@ -175,10 +171,3 @@ weight: 20
 **Последнее обновление:** 2025-12-08  
 **Тестировано с:** Aspose.OCR for Java 24.11  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

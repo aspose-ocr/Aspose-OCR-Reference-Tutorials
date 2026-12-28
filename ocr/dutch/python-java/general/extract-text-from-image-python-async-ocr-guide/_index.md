@@ -20,10 +20,6 @@ title: Tekst extraheren uit afbeelding met Python – Async OCR-gids
 url: /nl/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding halen met Python – Async OCR-gids
 
 Heb je ooit **tekst uit afbeelding Python** scripts moeten halen, maar liep je vast bij het OCR‑gedeelte? Je bent niet de enige. Veel ontwikkelaars komen tegen een muur wanneer ze een gescand document hebben en dit willen omzetten naar doorzoekbare tekst zonder zich te frustreren.
@@ -188,8 +184,3 @@ Voel je vrij om de code aan te passen aan je eigen pipelines—of je nu een docu
 - Integratie met een webframework zoals FastAPI voor een RESTful OCR‑service.
 
 Veel programmeerplezier, en geniet van het omzetten van die gescande afbeeldingen naar doorzoekbare, bewerkbare tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

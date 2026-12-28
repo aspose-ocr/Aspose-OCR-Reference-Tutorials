@@ -63,10 +63,6 @@ url: /ar/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب زاوية الانحراف من تدفق البيانات في C# – درس التعرف على الصور
 
 ## المقدمة
@@ -189,10 +185,3 @@ Console.WriteLine(angle);
 - [حساب زاوية الانحراف لمعالجة صورة OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [كيفية استخدام OCR – حساب زاوية الانحراف من URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [كيفية استخدام AspOCR: تصفية معالجة صورة OCR لـ .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -25,10 +25,6 @@ title: Vytvořte prohledávatelný PDF s dávkovým OCR – průvodce C#
 url: /cs/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF pomocí dávkového OCR – průvodce pro C#  
 
 Už jste někdy potřebovali **create searchable pdf** soubory z hromady naskenovaných obrázků, ale uvízli jste už v prvním kroku? Nejste v tom sami — většina vývojářů narazí na stejnou překážku při práci s nepořádkem ve skenech, nerovnoměrnými stránkami nebo prostým hromadným převodem.  
@@ -210,8 +206,3 @@ Nyní máte **complete, production‑ready** řešení pro **create searchable p
 Další kroky? Zkuste přidat vlastní pojmenovací schéma, připojit logovací framework pro zachycení skóre důvěryhodnosti OCR, nebo experimentovat s dalšími `ImageFilters` jako `Sharpen()` pro slabý text. Aspose OCR API je dostatečně flexibilní, aby rostlo s vašimi potřebami.
 
 Šťastné kódování a ať jsou vaše PDF vždy prohledávatelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

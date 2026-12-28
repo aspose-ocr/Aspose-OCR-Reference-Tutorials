@@ -26,10 +26,6 @@ title: Hoe OCR-bronnen te downloaden en tekst uit een afbeelding te herkennen in
 url: /nl/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-bronnen te downloaden en tekst uit afbeelding te herkennen in C#
 
 Heb je je ooit afgevraagd **hoe je OCR**-modules kunt downloaden zodat je OCR kunt uitvoeren zonder internetverbinding? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze afbeeldingen moeten verwerken op een laptop op een afgelegen locatie. Het goede nieuws is dat Aspose OCR het een fluitje van een cent maakt om de taalpakketten die je nodig hebt te halen, de engine naar een lokale map te wijzen, en vervolgens **tekst uit afbeelding**-bestanden te **herkennen**.  
@@ -195,8 +191,3 @@ We hebben **hoe je OCR**‑taalpakketten downloadt, Aspose OCR configureert vo
 Vervolgens kun je **Hindi‑tekst uit afbeelding** naar PDF's extraheren, of de OCR‑output integreren met een vertaal‑API. Hoe dan ook, de offline bronnen die je zojuist hebt gedownload houden je app snel en betrouwbaar, zelfs wanneer het internet niet beschikbaar is.
 
 Heb je vragen of ben je een probleem tegengekomen? Laat een reactie achter hieronder, en veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

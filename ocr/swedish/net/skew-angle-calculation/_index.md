@@ -7,10 +7,6 @@ weight: 20
 url: /sv/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräkning av sned vinkel
 
 ## Introduktion
@@ -60,9 +56,3 @@ Lär dig steg för steg att räta upp bilder i C# med Aspose OCR för förbättr
 ### [Hur du räta upp en bild med Aspose OCR – Komplett C#-guide](./how-to-deskew-image-with-aspose-ocr-complete-c-guide/)
 Lär dig steg för steg hur du använder Aspose OCR i C# för att automatiskt räta upp snedvridna bilder.
 ### [OCR-roterad dokumenthandledning – Automatisk korrigering av snedvinkel och rotation i C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

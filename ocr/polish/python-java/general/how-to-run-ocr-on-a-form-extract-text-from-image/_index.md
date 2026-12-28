@@ -23,10 +23,6 @@ title: Jak uruchomić OCR na formularzu – wyodrębnić tekst z obrazu
 url: /pl/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak uruchomić OCR na formularzu – wyodrębnić tekst z obrazu
 
 Zastanawiałeś się kiedyś **jak uruchomić OCR** na zeskanowanym dokumencie, nie tracąc godzin na kombinowanie z niejasnymi bibliotekami? Nie jesteś sam. W wielu projektach — czy to digitalizacja faktur, archiwizacja umów, czy wyciąganie danych z odręcznych formularzy — możliwość **wyodrębnienia tekstu z obrazu** jest codziennym problemem.
@@ -152,8 +148,3 @@ Omówiliśmy wszystko, co potrzebne, aby **jak uruchomić OCR** na zeskanowanym 
 Co dalej? Spróbuj zamienić JPEG na wielostronicowy TIFF, eksperymentuj z różnymi progami pewności lub zintegrować wynik z bazą danych w celu automatycznego wprowadzania danych. Możliwości są tak szerokie, jak dokumenty, które musisz przetworzyć.
 
 Masz więcej pytań o OCR, wstępne przetwarzanie obrazu lub licencjonowanie? Zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

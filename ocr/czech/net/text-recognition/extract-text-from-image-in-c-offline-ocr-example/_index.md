@@ -24,12 +24,6 @@ title: Extrahování textu z obrázku v C# – Příklad offline OCR
 url: /cs/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku v C# – Příklad offline OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale uvízli jste na API závislých na síti? Nejste v tom sami. Mnoho vývojářů narazí na problém, když OCR služba během běhu zkouší stáhnout jazykové balíčky, zejména v omezených prostředích.
@@ -224,8 +218,3 @@ Právě jsme vám ukázali, jak **extract text from image** pomocí zcela offlin
 Neváhejte kód upravit, přidat další jazyky nebo výstup připojit k databázi. Možnosti jsou neomezené, jakmile zvládnete základy načítání obrázku pro OCR a rozpoznávání textu z fotografie ve stylu pasu.
 
 Máte otázky nebo chcete sdílet své úpravy? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

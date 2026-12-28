@@ -25,10 +25,6 @@ title: Ενσωμάτωση γραμματοσειρών σε PDF – Δημιο
 url: /el/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών σε PDF – Δημιουργία αναζητήσιμων PDF από JPEG
 
 Έχετε χρειαστεί ποτέ να **ενσωματώσετε γραμματοσειρές σε PDF** αρχεία που δημιουργήθηκαν από σαρωμένες εικόνες; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν το πρόβλημα όπου το παραγόμενο PDF φαίνεται εντάξει στον υπολογιστή τους, αλλά εμφανίζει ελλιπές κείμενο όταν ανοίγεται αλλού επειδή οι γραμματοσειρές δεν ενσωματώθηκαν.  
@@ -239,8 +235,3 @@ ocrEngine.Recognize();
 5. Αποθηκεύστε με τις ρυθμισμένες επιλογές.
 
 Τώρα μπορείτε να ενσωματώσετε αυτή τη ροή σε web services, desktop utilities ή batch jobs που χρειάζονται **μετατροπή εικόνας σε αναζητήσιμο PDF** σε πραγματικό χρόνο. Στη συνέχεια, μπορείτε να εξερευνήσετε **πώς να δημιουργήσετε αναζητήσιμο PDF** από πολυσελιδικά PDF ή PDF που δημιουργούνται
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

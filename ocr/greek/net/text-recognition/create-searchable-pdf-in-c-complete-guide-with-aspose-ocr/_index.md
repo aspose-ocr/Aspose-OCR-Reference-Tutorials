@@ -49,10 +49,6 @@ title: Δημιουργία Αναζητήσιμου PDF σε C# – Πλήρη�
 url: /el/net/text-recognition/create-searchable-pdf-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF σε C# – Πλήρης Οδηγός με Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε αναζητήσιμο PDF** απευθείας από μια εικόνα χωρίς να αφήσετε το έργο σας σε C#; Δεν είστε οι μόνοι. Είτε ψηφιοποιείτε πολυγλωσσικά έγγραφα είτε δημιουργείτε μια εφαρμογή σάρωσης αποδείξεων, η μετατροπή μιας φωτογραφίας σε PDF που μπορείτε να αναζητήσετε είναι μια δυνατότητα που αλλάζει το παιχνίδι.
@@ -262,8 +258,3 @@ Searchable PDF saved.
 - [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσέλιδου Αποτελέσματος OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Πώς να κάνετε OCR σε PDF στο .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

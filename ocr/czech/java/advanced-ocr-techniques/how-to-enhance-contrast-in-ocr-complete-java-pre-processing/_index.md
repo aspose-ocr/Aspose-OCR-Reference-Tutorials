@@ -22,10 +22,6 @@ title: Jak zvýšit kontrast v OCR – Kompletní průvodce předzpracováním v
 url: /cs/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit kontrast v OCR – Kompletní průvodce předzpracováním v Javě
 
 Už jste se někdy zamýšleli **jak zlepšit kontrast**, aby váš OCR engine skutečně četl text místo toho, aby produkoval nesmysly? Nejste v tom sami. Většina vývojářů narazí na problém, když je zdrojový obrázek tmavý, nakřivený nebo posetý špičkami, a výsledek je frustrující selhání „rozpoznat text z obrázku“.
@@ -190,8 +186,3 @@ Pokud vás zajímají další triky pro vylepšení obrázků — jako adapt
 ### Šťastné programování!
 
 Nyní víte **jak zlepšit kontrast** a celý příběh předzpracování, který promění nepořádek skenu na čistý, prohledávatelný text. Zanechte komentář, pokud narazíte na problémy, nebo sdílejte, jak jste si pipeline přizpůsobili pro své projekty. Pojďme udržet konverzaci o OCR živou!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

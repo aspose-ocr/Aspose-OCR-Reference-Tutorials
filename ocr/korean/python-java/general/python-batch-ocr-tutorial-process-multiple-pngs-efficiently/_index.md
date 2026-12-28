@@ -46,10 +46,6 @@ title: '파이썬 배치 OCR 튜토리얼: 여러 PNG를 효율적으로 처리�
 url: /ko/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – PNG 이미지용 빠른 멀티스레드 OCR
 
 수백 개의 PNG 스크린샷을 CPU가 과열되지 않게 **python batch ocr tutorial** 하려고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 스캔한 양식을 디지털화하거나 영수증에서 텍스트를 추출하거나 검색 가능한 아카이브를 구축하든, 견고한 배치 OCR 파이프라인은 시간을 절약해 줍니다.
@@ -236,7 +232,6 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 
 ---
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -244,8 +239,3 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 - [Aspose OCR 튜토리얼 – 광학 문자 인식](/ocr/english/)
 - [Aspose.OCR for .NET에서 List를 사용한 배치 OCR 이미지 처리 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

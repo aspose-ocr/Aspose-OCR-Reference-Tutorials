@@ -36,10 +36,6 @@ title: Stáhněte všechny zdroje a jazykové balíčky v C# – kompletní prů
 url: /cs/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stáhněte všechny zdroje a jazykové balíčky v C# – kompletní průvodce
 
 Pokud potřebujete **stáhnout všechny zdroje** pro knihovnu pracující s jazykovými daty, tento průvodce vám ukáže, jak to provést v C#. Ať už chcete **stáhnout jazykový balíček** pro OCR, nastavit **automatické stahování zdrojů**, nebo získat konkrétní soubory, níže uvedené kroky pokrývají všechny scénáře.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Stáhnout OCR jazykový model v C# s Aspose – Kompletní průvodce](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [Jak zkontrolovat podporu OCR jazyků v C# – Kompletní průvodce](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

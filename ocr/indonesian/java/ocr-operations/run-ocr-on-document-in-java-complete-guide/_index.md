@@ -51,10 +51,6 @@ title: Jalankan OCR pada Dokumen di Java – Panduan Lengkap
 url: /id/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Dokumen di Java – Panduan Lengkap
 
 Pernah perlu **menjalankan OCR pada file dokumen** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Baik Anda mendigitalkan arsip lama atau mengambil data dari formulir yang dipindai, mendapatkan teks yang dapat diandalkan dari gambar adalah titik sakit yang umum.
@@ -233,8 +229,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

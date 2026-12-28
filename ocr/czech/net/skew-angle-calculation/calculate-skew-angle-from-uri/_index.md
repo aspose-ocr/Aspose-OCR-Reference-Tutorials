@@ -72,10 +72,6 @@ url: /cs/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit přesnost OCR – vypočítat úhel zkosení z URI
 
 ## Úvod
@@ -204,15 +200,8 @@ A: Odkazujte se na [dokumentaci](https://reference.aspose.com/ocr/net/) pro podr
 **Testováno s:** Aspose.OCR pro .NET 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vypočítat úhel zkosení pro předzpracování OCR obrázku](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/net/ocr-optimization/)
 - [Zlepšit přesnost OCR pomocí pravopisné kontroly v obrázcích](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

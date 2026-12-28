@@ -22,10 +22,6 @@ title: Cách phát hiện ngôn ngữ bằng OCR cho văn bản hỗn hợp
 url: /vi/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phát hiện ngôn ngữ bằng OCR cho văn bản hỗn hợp
 
 Việc phát hiện ngôn ngữ trong hình ảnh bằng Aspose OCR là một thách thức phổ biến khi làm việc với tài liệu đa ngôn ngữ. Bạn đã bao giờ tự hỏi **cách trích xuất văn bản từ hình ảnh** chứa cả tiếng Anh và tiếng Pháp trên cùng một trang chưa? Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy được, cho bạn thấy chính xác cách sử dụng OCR để xác định ngôn ngữ, lấy văn bản ra và xử lý các trường hợp ngôn ngữ hỗn hợp một cách dễ dàng.
@@ -126,8 +122,3 @@ Bây giờ bạn đã biết **cách phát hiện ngôn ngữ** trong một hìn
 - Đào sâu vào các trường hợp **OCR ngôn ngữ hỗn hợp** phức tạp hơn, như tài liệu chuyển đổi giữa ba hoặc nhiều ngôn ngữ.
 
 Bạn có thể tự do chỉnh sửa mã, thử nghiệm trên hình ảnh của mình, và để engine thực hiện công việc nặng. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới—chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

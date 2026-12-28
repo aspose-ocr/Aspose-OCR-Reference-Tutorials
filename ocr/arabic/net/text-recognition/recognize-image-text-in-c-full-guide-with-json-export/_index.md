@@ -21,10 +21,6 @@ title: التعرف على نص الصورة في C# – دليل كامل مع 
 url: /ar/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على نص الصورة في C# – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **التعرف على نص الصورة** من إيصال ممسوح ضوئيًا لكنك لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. في العديد من التطبيقات الواقعية—متتبعات النفقات، معالجات الفواتير، وحتى أدوات الوصول—استخراج الكلمات من صورة هو العائق الأول.  
@@ -246,8 +242,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 ---
 
 ![لقطة شاشة لمخرجات JSON الخاصة بـ OCR – مثال التعرف على نص الصورة](https://example.com/ocr-example.png "مثال التعرف على نص الصورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

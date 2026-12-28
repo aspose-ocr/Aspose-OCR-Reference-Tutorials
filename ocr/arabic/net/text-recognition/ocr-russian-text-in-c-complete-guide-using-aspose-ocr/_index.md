@@ -51,10 +51,6 @@ title: التعرف الضوئي على النص الروسي في C# – دلي
 url: /ar/net/text-recognition/ocr-russian-text-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف الضوئي على النص الروسي في C# – دليل كامل باستخدام Aspose OCR
 
 هل احتجت يومًا إلى التعرف الضوئي على النص الروسي في C# لكنك لم تكن متأكدًا أي مكتبة تثق بها؟ لست وحدك. الحصول على أحرف نظيفة وقابلة للقراءة من صورة سيريليّة قد يشعر كأنك تحل شفرة رسائل سرية—خاصة إذا لم تقم بتعيين نموذج اللغة الصحيح.
@@ -299,8 +295,3 @@ class Program
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

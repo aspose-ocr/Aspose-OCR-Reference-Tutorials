@@ -29,10 +29,6 @@ title: Ví dụ Aspose OCR Java – Trích xuất văn bản từ hình ảnh b�
 url: /vi/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Aspose OCR Java – Trích xuất Văn bản từ Hình ảnh với GPU
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản từ hình ảnh Java** mà không làm chậm máy tính của mình? Bạn không phải là người duy nhất. Trong nhiều tình huống thực tế—như quét biên lai, xác thực CMND, hoặc lưu trữ hàng loạt tài liệu—điểm nghẽn thường là chính engine OCR.  
@@ -217,17 +213,10 @@ Có câu hỏi hoặc cần trợ giúp điều chỉnh cài đặt bộ nhớ c
 
 ![Ví dụ Aspose OCR Java mô tả luồng từ đầu vào hình ảnh → OCR tăng tốc GPU → đầu ra văn bản](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập tới các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm code mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

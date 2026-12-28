@@ -23,10 +23,6 @@ title: Como Desinclinar Imagem para OCR – Guia Completo em C#
 url: /pt/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem para OCR – Guia Completo em C#
 
 Já se perguntou **como desinclinar imagens** antes de enviá‑las para um motor OCR? Você não está sozinho — a maioria dos desenvolvedores enfrenta o mesmo obstáculo quando uma foto escaneada está ligeiramente inclinada, ruidosa ou simplesmente difícil de ler. A boa notícia? Com o Aspose OCR você pode endireitar, limpar e, em seguida, extrair o texto em poucas linhas de C#.
@@ -244,8 +240,3 @@ Pronto para o próximo desafio? Experimente adicionar uma etapa de **detecção 
 Feliz codificação, e que suas imagens estejam sempre perfeitamente retas! 
 
 ![Ilustração de um documento corrigido após desinclinar](deskewed_example.png "como desinclinar imagem")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

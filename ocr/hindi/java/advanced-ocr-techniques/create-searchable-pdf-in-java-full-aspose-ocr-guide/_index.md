@@ -61,10 +61,6 @@ title: जावा में सर्चेबल PDF बनाएं – प�
 url: /hi/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में सर्चेबल PDF बनाएं – पूर्ण Aspose OCR गाइड
 
 क्या आपने कभी सोचा है कि जावा से सीधे **create searchable PDF** फ़ाइलें कैसे बनाएं बिना दर्जनों कमांड‑लाइन टूल्स के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन किए गए PDFs को टेक्स्ट‑सर्चेबल दस्तावेज़ों में बदलते समय समस्या आती है, विशेषकर जब स्रोत PDFs कई पृष्ठों में फैले हों।
@@ -271,8 +267,3 @@ public class FullFeatureDemo {
 - [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java में PDF दस्तावेज़ों की OCR पहचान](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR for Java में PDF दस्तावेज़ों का OCR Reconocimiento](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

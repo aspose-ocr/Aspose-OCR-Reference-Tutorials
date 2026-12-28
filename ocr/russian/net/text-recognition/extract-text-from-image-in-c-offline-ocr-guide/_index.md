@@ -21,10 +21,6 @@ title: Извлечение текста из изображения в C# – 
 url: /ru/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в C# – Руководство по офлайн OCR
 
 Когда‑то вам нужно было **извлекать текст из изображения**, но идея отправлять файлы через интернет вас отталкивала? Вы не одиноки. Во многих регулируемых отраслях данные не могут покидать территорию компании, поэтому решение офлайн OCR становится необходимым. В этом руководстве показано, как именно извлекать текст из изображения в C# с помощью Aspose OCR в офлайн‑режиме — без сетевых вызовов, только локальная обработка.
@@ -187,8 +183,3 @@ class OfflineModeTutorial
 - Загрузите изображение с помощью `Image.FromFile` (**load image file C#**).  
 - Укажите язык с помощью `ocrEngine.Language` (**set OCR language**).  
 - Вызовите `Recognize()` и вы успешно **извлекли текст из изображения**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

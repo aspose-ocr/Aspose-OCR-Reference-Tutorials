@@ -24,10 +24,6 @@ title: Hogyan OCR-eljünk arab nyelven – Teljes C# útmutató az arab szöveg 
 url: /hu/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk arab nyelven – Teljes C# útmutató az arab szöveg kinyeréséhez
 
 Gondolkodtál már azon, **hogyan OCR-eljünk arab** szöveget egy utcai tábla fényképéből anélkül, hogy órákat töltenél a beállításokkal? Nem vagy egyedül. Sok fejlesztő elakad, amikor a nyelv iránya jobbról balra vált, és a karakterkészlet nem latin. A jó hír? Az Aspose.OCR-rel **betöltheted a képet OCR-hez**, **konvertálhatod a képet arab szöveggé**, és **felismerheted az arab karaktereket** néhány C# sorral.
@@ -215,8 +211,3 @@ Próbáld ki a saját képeiddel, kísérletezz a DPI-vel, és nézd meg a köte
 *Kép alt szövege: hogyan OCR-eljünk arab konzol kimenet példája*
 
 Ha bármilyen problémába ütközöl vagy találsz egy okos előfeldolgozási trükköt, nyugodtan hagyj megjegyzést. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: OCR Motorunu Başlat – PDF Metin Çıkarma İçin Tam Rehber
 url: /tr/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Motorunu Başlatma – PDF Metin Çıkarma için Tam Kılavuz
 
 Vietnamca faturalar topluluğu için **OCR motorunu başlatma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede ilk engel, OCR kütüphanesini PDF'lerinizle çalıştırmak, özellikle dili, ön işleme ya da özel bir sözlüğü ayarlamanız gerektiğinde.
@@ -288,8 +284,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [PDF Metin Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Birden çok dil için Aspose OCR ile metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

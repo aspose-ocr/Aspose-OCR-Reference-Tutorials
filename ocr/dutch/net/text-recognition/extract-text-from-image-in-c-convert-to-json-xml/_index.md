@@ -25,10 +25,6 @@ title: Tekst uit afbeelding extraheren in C# – Converteren naar JSON & XML
 url: /nl/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding halen in C# – Omzetten naar JSON & XML
 
 Heb je ooit **tekst uit een afbeelding** moeten halen in een .NET‑project, maar zat je vast bij de vraag “hoe krijg ik die gegevens nu eigenlijk eruit?” Je bent niet de enige. In veel real‑world toepassingen—denk aan factuurverwerking, bon‑scannen of badge‑verificatie—is het ophalen van de ruwe tekens uit een foto de eerste, cruciale stap.  
@@ -292,8 +288,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Wees je ervan bewust dat bredere taalkolommen de herkenningsnauwkeurigheid kunnen beïnvloeden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Extrahujte text z obrázku pomocí Aspose OCR GPU – Kompletní průvodc
 url: /cs/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR GPU – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale uvízli jste v okamžiku, kdy výkon začal hrát roli? Nejste sami — mnoho vývojářů narazí na stejnou překážku, když se OCR stane úzkým hrdlem. V tomto tutoriálu vám ukážeme, jak přesně extrahovat text z obrázku pomocí GPU runtime Aspose OCR, načíst obrázek ze souboru a dokonce nastavit limit paměti GPU pro přísnější kontrolu zdrojů.
@@ -261,8 +257,3 @@ Co dál? Zvažte:
 Neváhejte kód přizpůsobit vlastnímu scénáři — ať už budujete pipeline pro digitalizaci dokumentů, aplikaci pro překlad v reálném čase nebo službu pro skenování účtenek. Základy zůstávají stejné: inicializovat GPU engine, rozumně spravovat paměť a vždy ověřovat confidence.
 
 Máte otázky nebo narazíte na problém? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

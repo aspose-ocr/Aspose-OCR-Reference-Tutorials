@@ -34,10 +34,6 @@ title: Cách tạo logger console và kiểm tra chính tả văn bản OCR tron
 url: /vi/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo console logger và kiểm tra chính tả văn bản OCR trong C#
 
 Nếu bạn cần **tạo console logger** để xuất thông tin chẩn đoán khi xử lý tài liệu đã quét, hướng dẫn này sẽ cung cấp giải pháp hoàn chỉnh. Khi kết thúc tutorial, bạn sẽ có thể **sửa lỗi chính tả OCR** bằng bộ xử lý hậu kỳ tích hợp sẵn sử dụng Aspose AI SDK.
@@ -186,8 +182,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

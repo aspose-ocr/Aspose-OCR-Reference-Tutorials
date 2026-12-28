@@ -24,10 +24,6 @@ title: إنشاء ملف PDF قابل للبحث – تحويل الصورة إ�
 url: /ar/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث – تحويل الصورة إلى EPUB وإضافة نص
 
 هل تريد **إنشاء PDF قابل للبحث** من إيصال ممسوح ضوئياً أو أي صورة؟ في هذا الدرس سنوضح لك كيفية إنشاء PDF قابل للبحث باستخدام Aspose OCR بينما **تحول الصورة إلى EPUB** و**تضيف طبقات نصية قابلة للبحث** — كل ذلك في مشروع C# واحد.  
@@ -178,8 +174,3 @@ namespace OcrToPdfAndEpub
 ## أسئلة شائعة وحالات خاصة
 
 **س: هل يعمل هذا مع لغات غير الإنجليزية؟**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

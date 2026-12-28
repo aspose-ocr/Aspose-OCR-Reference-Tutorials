@@ -23,10 +23,6 @@ title: كيفية تصحيح أخطاء OCR – استخراج النص من ا�
 url: /ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح أخطاء OCR – استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة
 
 إذا احتجت يومًا إلى **extract text from image** في مشروع بايثون وانتهى بك الأمر إلى التعامل مع مخرجات OCR الفوضوية، فأنت في المكان الصحيح. في العديد من سيناريوهات الأتمتة—معالجة الفواتير، مسح الإيصالات، أو رقمنة المستندات التاريخية—التحدي الأول هو تحويل الصورة إلى نص نظيف وقابل للبحث. يوضح هذا الدليل **how to correct OCR errors** باستخدام مدقق الإملاء المدعوم بالذكاء الاصطناعي من Aspose، بالإضافة إلى تغطية الخطوات الأساسية لـ **load image for OCR** والحصول على نتائج موثوقة.
@@ -197,11 +193,6 @@ A: عالج الصور على دفعات، واكتب كل نتيجة إلى ق�
 A: نعم. استخدم `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` قبل تشغيل المعالج اللاحق.
 
 ![مثال استخراج النص من الصورة](extract_text_image.png "استخراج النص من الصورة باستخدام Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

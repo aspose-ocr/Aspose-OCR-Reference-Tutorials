@@ -25,10 +25,6 @@ title: Aspose ile Arapça Metin OCR Kullanımı – C# OCR Örneği
 url: /tr/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile OCR Arapça Metin Kullanımı – C# OCR Örneği
 
 Arapça metin için Aspose OCR kullanımı, bir işaret, bir fiş ya da herhangi bir sağ‑dan‑sol grafikten okunabilir karakterler çıkarmanız gerektiğinde sık sorulan bir sorudur. Bulanık bir dükkan fotoğrafına bakıp harflerin anlamsız göründüğünü hiç merak ettiyseniz, yalnız değilsiniz. Bu öğreticide, **c# ocr örneği** üzerinden görüntü dosyalarından metin çıkaran ve Aspose OCR kütüphanesini kullanarak Arapça metni güvenilir bir şekilde tanıyan bir örnek üzerinden ilerleyeceğiz.
@@ -221,8 +217,3 @@ Yukarıdaki ekran görüntüsü, tam örnek çalıştırıldıktan sonra konsol 
 C: Evet, Aspose.OCR .NET Framework 4.5+ destekler; sadece uygun DLL’leri referans gösterin.
 
 **S: Görüntüm gri tonlamalıysa ne olur**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Magas felbontású OCR az Aspose OCR & GPU használatával C#-ban
 url: /hu/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nagy felbontású OCR az Aspose OCR & GPU használatával C#-ban
 
 Valaha is szükséged volt **szöveg kinyerése képről** fájlokra, amelyek hatalmasak, összetett írásrendszereket tartalmaznak, vagy egyszerűen örökké tart a CPU-n való feldolgozás? Nem vagy egyedül – a fejlesztők gyakran ütköznek teljesítménykorlátokba, amikor nagy felbontású szkennelt dokumentumokat OCR‑elnek, különösen kínai karakterek esetén. A jó hír, hogy az Aspose OCR egy **high resolution ocr** útvonalat kínál, amely a CUDA‑támogatott GPU-kat használja, így a lassú feladat szinte azonnal lefut.
@@ -250,10 +246,3 @@ Megtanultad, hogyan hajts végre **high resolution ocr**-t nagy, többnyelvű k�
 - [Képről szöveg kinyerése Aspose OCR GPU C útmutatóval](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Képről szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/net/ocr-optimization/)
 - [Képről szöveg kinyerése – OCR beállítások Aspose.OCR-rel](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Förbehandla bild‑OCR i Java – Öka noggrannheten och extrahera text
 url: /sv/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla Image OCR i Java – Komplett guide
 
 Har du någonsin haft problem med **preprocess image OCR** eftersom dina skanningar ser ut som ett hav av fläckar och sned text? Du är inte ensam. De flesta utvecklare fastnar när den råa bilden är brusig, snedvriden eller bara har låg kontrast, och OCR‑motorn spottar ut nonsens istället för de förväntade meningarna.  
@@ -221,8 +217,3 @@ Vi har just gått igenom ett praktiskt sätt att **preprocess image OCR** i Java
 Vad blir nästa steg? Prova att experimentera med andra förbehandlingsfunktioner som `setBinarizationThreshold` för binära bilder, eller kedja flera bilder till ett enda batch‑jobb. Du kan också integrera resultatet med Apache Tika för indexering, eller mata in det i en språkmodell för sentiment‑analys. Möjligheterna är oändliga när du har bemästrat grunderna i **how to preprocess OCR**.
 
 Har du frågor om en specifik filtyp eller ett språk? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

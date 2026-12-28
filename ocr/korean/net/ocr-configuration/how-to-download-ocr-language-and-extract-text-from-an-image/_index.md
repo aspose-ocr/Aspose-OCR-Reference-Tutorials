@@ -75,10 +75,6 @@ title: OCR 언어를 다운로드하고 이미지에서 텍스트를 추출하�
 url: /ko/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 언어를 다운로드하고 이미지에서 텍스트를 추출하는 방법
 
 이미지에서 텍스트를 추출하고 **download OCR language** 리소스가 필요하다면, 이 가이드는 Aspose.OCR을 사용하여 정확히 어떻게 수행하는지 보여줍니다. 소스가 키릴 문자(Cyrillic)가 포함된 PNG이든 다른 지원 형식이든, 완전하고 실행 가능한 솔루션을 제공받게 됩니다.
@@ -271,8 +267,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C#에서 OCR 수행 방법 – Aspose를 사용한 키릴 텍스트 인식](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [C#에서 OCR 리소스 다운로드 및 이미지에서 텍스트 인식 방법](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [C#에서 Aspose.OCR 모델 다운로드 및 PNG에서 텍스트 추출 방법](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Κατεβάστε όλους τους πόρους και τα πακέ�
 url: /el/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη όλων των πόρων και πακέτων γλώσσας σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε **λήψη όλων των πόρων** για μια βιβλιοθήκη που εργάζεται με δεδομένα γλώσσας, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε C#. Είτε θέλετε **να κατεβάσετε ένα πακέτο γλώσσας** για OCR, να ρυθμίσετε **αυτόματη λήψη πόρων**, είτε να ανακτήσετε συγκεκριμένα αρχεία, τα παρακάτω βήματα καλύπτουν κάθε σενάριο.
@@ -272,8 +268,3 @@ OCR result: The quick brown fox jumps over the lazy dog.
 - [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

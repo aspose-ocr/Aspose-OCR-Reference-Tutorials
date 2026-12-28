@@ -23,10 +23,6 @@ title: जावा OCR के साथ छवि से खोज योग्
 url: /hi/java/ocr-operations/create-searchable-pdf-from-image-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से Java OCR के साथ सर्चेबल PDF बनाएं
 
 क्या आपको कभी स्कैन किए गए इनवॉइस से **सर्चेबल PDF** बनाने की ज़रूरत पड़ी, लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब वे ऐसा PDF चाहते हैं जिसे वास्तव में खोजा जा सके। अच्छी खबर? Aspose OCR for Java के साथ आप **इमेज को PDF में बदल** सकते हैं, तुरंत OCR चला सकते हैं, और कुछ ही कोड लाइनों में एक साफ़ सर्चेबल फ़ाइल प्राप्त कर सकते हैं।
@@ -187,8 +183,3 @@ public class MultiPageDemo {
 हमने एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से दिखाया कि कैसे Aspose OCR for Java का उपयोग करके इमेज से **सर्चेबल PDF** बनाया जाता है। चरणों में इंजन को इनिशियलाइज़ करना, वैकल्पिक रूप से भाषा सेट करना (“भाषा कैसे सेट करें” का उत्तर), इमेज लोड करना, OCR चलाना, सर्चेबल PDF सहेजना, और वैकल्पिक रूप से साधारण टेक्स्ट निकालना शामिल है। हमने कई पृष्ठों को संभालना, सामान्य समस्याएँ, और आगे की ऑटोमेशन विचारों को भी कवर किया।
 
 अपने रसीदों, कॉन्ट्रैक्ट्स या हाथ से लिखे नोट्स के साथ इसे आज़माएँ—स्थिर चित्रों को सेकंडों में पूरी तरह सर्चेबल दस्तावेज़ों में बदलें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

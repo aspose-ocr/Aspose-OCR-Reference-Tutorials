@@ -52,10 +52,6 @@ title: OCR용 이미지 로드, 영역에서 텍스트 추출 – Java
 url: /ko/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR을 위한 이미지 로드, 영역에서 텍스트 추출 – Java
 
 이미지를 **OCR을 위해 로드**해야 하는데, 관심 있는 부분만 스캔하도록 제한하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서, 양식, 신분증 등—에서는 전체 사진이 아니라 실제 데이터가 들어 있는 **영역에서 텍스트를 추출**하고 싶을 때가 많습니다.
@@ -232,8 +228,3 @@ Java 파일을 저장하고 `mvn compile exec:java -Dexec.mainClass=RoiOcr` 명�
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

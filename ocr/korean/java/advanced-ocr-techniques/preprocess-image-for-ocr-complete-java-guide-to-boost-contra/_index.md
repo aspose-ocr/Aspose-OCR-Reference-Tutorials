@@ -61,10 +61,6 @@ title: OCR을 개선하는 방법 – Aspose와 Java를 사용한 OCR 이미지 
 url: /ko/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 전처리 – 완전 Java 가이드
 
 이미지를 **preprocess image for OCR** 해야 할 때, 어떤 설정이 실제로 차이를 만드는지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 이미지를 OCR 엔진에 넣고 마법이 일어나길 기대하지만, 결과는 엉망이 됩니다. 이 튜토리얼에서는 Aspose OCR for Java를 사용하여 **boosts image contrast**, **contrast level**을 조정하고, 최종적으로 **recognizes text from image**하는 실용적인 엔드‑투‑엔드 예제를 단계별로 살펴보겠습니다.
@@ -268,10 +264,3 @@ A: `setContrastLevel`을 더 작은 단계로 조정하거나, `setDenoiseMode`�
 - [Aspose OCR Java 가이드로 이미지에서 텍스트 추출](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose OCR GPU Java를 사용한 텍스트 이미지 인식](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Java OCR 엔진 생성 – 대형 이미지에서 텍스트 인식](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

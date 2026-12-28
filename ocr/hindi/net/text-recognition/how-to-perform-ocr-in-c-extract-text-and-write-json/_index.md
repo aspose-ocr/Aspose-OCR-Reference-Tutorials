@@ -22,10 +22,6 @@ title: C# में OCR कैसे करें – टेक्स्ट न�
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – पूर्ण गाइड
 
 C# में OCR कैसे करें, यह एक आम बाधा है जब आपको **छवि से टेक्स्ट निकालना** (extract text from image) पड़ता है। इस गाइड में हम PNG से टेक्स्ट पहचानने, विस्तृत परिणाम को JSON स्ट्रिंग में निर्यात करने, और अंत में **JSON फ़ाइल C# में लिखना** (write JSON file C#) दिखाएंगे। क्या आपने कभी स्कैन किए हुए फ़ॉर्म को देखा है और सोचा है कि उन घुमावदार रेखाओं को खोज योग्य टेक्स्ट में कैसे बदला जाए? आप अकेले नहीं हैं; कई डेवलपर्स शुरुआती दौर में इस समस्या से जूझते हैं।
@@ -216,8 +212,3 @@ ocrResult.Symbols.RemoveAll(s => s.Confidence < 0.6);
 आगे आप बैच OCR पाइपलाइन, Azure Cognitive Search के साथ JSON आउटपुट को इंटीग्रेट करना, या कस्टम भाषा मॉडल के साथ प्रयोग कर सकते हैं। एक बार जब आप C# में OCR की बुनियादें मास्टर कर लेते हैं, तो संभावनाएँ असीमित हैं।
 
 यदि आपको कोई समस्या मिली या आप अतिरिक्त एक्सटेंशन के विचार रखते हैं, तो नीचे टिप्पणी करें। Happy coding, और पिक्सेलेटेड स्कैन को साफ़, खोज योग्य डेटा में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

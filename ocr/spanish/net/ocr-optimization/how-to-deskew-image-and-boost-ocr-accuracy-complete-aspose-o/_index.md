@@ -73,10 +73,6 @@ title: Cómo desinclinar la imagen y mejorar la precisión del OCR – Guía com
 url: /es/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen y mejorar la precisión de OCR – Guía completa de Aspose OCR
 
 Cómo enderezar una imagen suele ser el primer obstáculo cuando necesitas resultados de OCR fiables. En esta guía te mostraremos cómo pre‑procesar una imagen para OCR usando la biblioteca Aspose.OCR, cubriendo todo, desde cargar la imagen para OCR hasta reconocer texto de la imagen y, finalmente, cómo mejorar la precisión de OCR con una canalización inteligente de filtros.
@@ -300,8 +296,3 @@ Pruébalo, experimenta con filtros adicionales y observa cómo tus resultados de
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

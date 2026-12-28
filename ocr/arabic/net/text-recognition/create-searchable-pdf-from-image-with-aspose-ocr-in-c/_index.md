@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة باستخدام 
 url: /ar/net/text-recognition/create-searchable-pdf-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من صورة باستخدام Aspose OCR في C#
 
 هل احتجت يومًا إلى **إنشاء ملف PDF قابل للبحث** من صورة ممسوحة ضوئيًا لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار: “كيف أحول JPG إلى PDF يمكنني فعلاً البحث فيه؟” الخبر السار هو أن Aspose OCR يجعل العملية بأكملها سهلة للغاية. في هذا الدليل سنوضح لك بالضبط كيفية **تحويل الصورة إلى PDF**، استخراج النص، والحصول على مستند قابل للبحث يمكنك إرساله إلى أي شخص.
@@ -193,8 +189,3 @@ namespace SearchablePdfDemo
 لا تتردد في التجربة—غيّر اللغة، اضبط حدود الذاكرة، أو اجمع عدة صور في مستند واحد. الاحتمالات لا حصر لها، وAspose OCR يخفّف عنك العبء الثقيل عبر كود نظيف وسهل القراءة.
 
 هل لديك المزيد من الأسئلة حول استخراج النص أو تحويل الصيغ؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

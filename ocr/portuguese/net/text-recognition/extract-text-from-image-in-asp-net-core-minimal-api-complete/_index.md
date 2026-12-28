@@ -56,10 +56,6 @@ title: Extrair Texto de Imagem em ASP.NET Core Minimal API – Guia Completo
 url: /pt/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Imagem em ASP.NET Core Minimal API – Guia Completo
 
 Já se perguntou como **extrair texto de imagem** sem lidar com frameworks pesados? Você não está sozinho. Muitos desenvolvedores precisam de uma maneira rápida de permitir que os usuários enviem uma foto e recebam de volta os caracteres brutos, seja escaneando recibos, digitalizando notas manuscritas ou alimentando um índice de busca.
@@ -297,8 +293,3 @@ Tem perguntas sobre manipulação de PDFs, processamento em lote ou ajuste de GP
 - [Extrair Texto de Imagem Usando Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

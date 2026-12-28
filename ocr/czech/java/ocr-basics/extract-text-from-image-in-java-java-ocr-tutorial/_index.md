@@ -21,10 +21,6 @@ title: Extrahování textu z obrázku v Javě – Java OCR tutoriál
 url: /cs/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku v Javě – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, kde v Javě začít? Nejste v tom sami — vývojáři často narazí na tento problém při převodu naskenovaných značek, účtenek nebo ručně psaných poznámek na prohledávatelné řetězce.  
@@ -228,8 +224,3 @@ Každé z těchto témat staví na základních konceptech pokrytých v tomto **
 Prošli jsme kompletním Java příkladem, který **extrahuje text z obrázku**, a ukázali přesně, jak **načíst obrázek pro OCR**, nakonfigurovat nastavení jazyka a **použít OCR v Javě** k získání čitelných řetězců. Útržek je samostatný, elegantně ošetřuje chyby a lze jej vložit do libovolného Java projektu s minimálním úsilím.  
 
 Vyzkoušejte jej, upravte kód jazyka a brzy budete převádět naskenované dokumenty na prohledávatelná data bez námahy. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

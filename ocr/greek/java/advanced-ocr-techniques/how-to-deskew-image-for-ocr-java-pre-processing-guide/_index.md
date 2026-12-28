@@ -24,10 +24,6 @@ title: Πώς να αφαιρέσετε την κλίση από εικόνα γ
 url: /el/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση Εικόνας για OCR – Οδηγός Προεπεξεργασίας σε Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση εικόνας** που προέρχεται από σαρωτή με παράξενη γωνία; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να εξάγουν κείμενο από έγγραφα με πολλές εικόνες. Τα καλά νέα; Με λίγες γραμμές Java και Aspose OCR μπορείτε να ευθυγραμμίσετε, να αφαιρέσετε θόρυβο και να εξάγετε καθαρό κείμενο χωρίς κόπο.
@@ -179,8 +175,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε πρόβλημα, αφήστε ένα σχόλιο παρακάτω—θα σας βοηθήσω να ρυθμίσετε τις παραμέτρους deskew και denoise.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

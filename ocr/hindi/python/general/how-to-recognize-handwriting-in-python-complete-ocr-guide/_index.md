@@ -42,10 +42,6 @@ title: Python में हस्तलेख पहचान कैसे क�
 url: /hi/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Recognize Handwriting in Python – Complete OCR Guide
 
 क्या आपने कभी सोचा है **फ़ोन से ली गई फोटो में हाथ से लिखी चीज़ों को कैसे पहचानें**? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब उन्हें हाथ से लिखे नोट्स, सिग्नेचर या स्क्रिबल्स को डेटा एंट्री के लिए निकालना होता है। अच्छी खबर? कुछ ही पंक्तियों के Python कोड से आप एक गंदे स्कैन को साफ़, सर्चेबल टेक्स्ट में बदल सकते हैं।
@@ -205,7 +201,6 @@ if __name__ == "__main__":
 
 *हैप्पी कोडिंग! यदि आपको कोई दिक्कत आती है, तो नीचे कमेंट करें और हम मिलकर ट्रबलशूट करेंगे।*
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -213,8 +208,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

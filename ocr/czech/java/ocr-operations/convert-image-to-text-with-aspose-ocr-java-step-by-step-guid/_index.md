@@ -23,10 +23,6 @@ title: Převod obrázku na text pomocí Aspose OCR Java – krok za krokem
 url: /cs/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na text pomocí Aspose OCR Java – Kompletní tutoriál
 
 Už jste někdy potřebovali **convert image to text**, ale výsledek vypadal jako chaotický zmatek? Nejste jediní – mnoho vývojářů narazilo na stejnou překážku, když výstup OCR obsahuje překlepy, chybějící znaky nebo prostě nesmysly.  
@@ -245,8 +241,3 @@ Chcete jít dál? Vyzkoušejte experimentovat s:
 Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komentář níže. Šťastné kódování a užívejte si převod obrázků na prohledávatelný text! 
 
 ![convert image to text example](image-placeholder.png "convert image to text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

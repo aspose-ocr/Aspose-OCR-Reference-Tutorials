@@ -47,10 +47,6 @@ title: Rozpoznání textu z obrázku pomocí Python OCR – kompletní průvodce
 url: /cs/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z obrázku pomocí Python OCR – Kompletní průvodce
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale výsledek vypadal jako nesmysl? Nejste v tom sami. V mnoha situacích malých firem – například skenování účtenek, digitalizace faktur nebo získávání dat z občanských průkazů – je čistý a spolehlivý výstup rozdílem mezi plynulým pracovním procesem a hlavou bolesti.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahovat text z obrázku – OCR optimalizace s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t egy TIFF dokumentumon – Lépésről lépésre 
 url: /hu/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t egy TIFF dokumentumon – Teljes útmutató
 
 Valaha is elgondolkodtál már **hogyan végezzünk OCR-t** egy beolvasott TIFF fájlon anélkül, hogy órákat töltenél a megfelelő könyvtár keresésével? Nem vagy egyedül. Sok fejlesztő akad el, amikor szöveget kell kinyerni tiff képekből, különösen, ha a teljesítmény és a nyelvi beállítások fontosak.
@@ -204,8 +200,3 @@ Ezzel elkészült egy tömör, teljesen működő útmutató a **how to perform 
 Nyugodtan kísérletezz: állítsd be a szálak számát, válts nyelvet, vagy irányítsd az OCR kimenetet egy természetes nyelvi feldolgozási csővezetékbe. A lehetőségek határtalanok, ha már elsajátítottad az alapokat.
 
 Van még kérdésed? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment améliorer la reconnaissance optique de caractères avec un prét
 url: /fr/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer l'OCR avec un prétraitement avancé en Java
 
 Vous vous êtes déjà demandé **comment améliorer les résultats d'OCR** lorsque vos numérisations ressemblent à un désordre ? Peut-être que le document est tourné, parsemé d'artefacts granuleux, ou simplement trop à faible contraste pour être lisible. La bonne nouvelle, c’est qu’une poignée d’étapes de prétraitement peut transformer une image bancale en texte propre, lisible par machine—sans magie.
@@ -209,8 +205,3 @@ Vous avez d’autres questions sur les astuces OCR ou besoin d’aide pour inté
 ![Comment améliorer le prétraitement OCR](/images/ocr-preprocess-example.png "comment améliorer l'ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

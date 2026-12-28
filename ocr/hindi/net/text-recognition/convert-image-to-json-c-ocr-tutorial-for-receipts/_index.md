@@ -25,10 +25,6 @@ title: इमेज को JSON में बदलें – रसीदों
 url: /hi/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को JSON में बदलें – रसीदों के लिए C# OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज को JSON में बदलने** की जरूरत पड़ी लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? इस गाइड में हम आपको एक पूर्ण, अंत‑से‑अंत C# OCR ट्यूटोरियल के माध्यम से ले चलेंगे जो रसीद की फोटो लेता है, टेक्स्ट को पहचानता है, और एक साफ़ JSON पेलोड देता है।  
@@ -209,8 +205,3 @@ Custom JSON output:
 विभिन्न इमेज फ़ॉर्मैट (PNG, TIFF) के साथ प्रयोग करने में संकोच न करें या मोबाइल‑कैप्चर फ़ोटो पर **OCR के साथ रसीद प्रोसेस** फ्लो आज़माएँ। एक विश्वसनीय **इमेज को JSON में बदलने** का तरीका मिलने के बाद संभावनाएँ असीमित हैं।
 
 कोई सवाल है या कोई समस्या आई? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

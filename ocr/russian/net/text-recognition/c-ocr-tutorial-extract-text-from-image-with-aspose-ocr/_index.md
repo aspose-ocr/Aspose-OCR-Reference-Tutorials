@@ -22,10 +22,6 @@ title: 'c# OCR учебник: извлечение текста из изобр
 url: /ru/net/text-recognition/c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Извлечение текста из изображения с Aspose OCR
 
 Ищете **c# ocr tutorial**, который действительно работает? В этом руководстве мы покажем, как **извлекать текст из изображения** и **выполнять OCR для файлов JPG** с использованием библиотеки Aspose.OCR. Независимо от того, создаёте ли вы сканер чеков, архиватор документов или просто хотите читать текст с картинок, приведённые ниже шаги помогут вам перейти от нуля к работающему коду за несколько минут.
@@ -196,8 +192,3 @@ foreach (var file in files)
 Готовы к следующему шагу? Попробуйте заменить `OcrLanguage.Russian` на `OcrLanguage.English`, чтобы распознавать английские чеки, или поэкспериментировать с параметрами `OcrEngine.Settings` (например, `PageSegmentationMode`, `ImagePreprocessing`) для тонкой настройки точности. Вы также можете интегрировать вывод в базу данных, генерировать PDF‑файлы или передавать его в API перевода.
 
 Если возникнут проблемы, обратитесь к документации Aspose.OCR или оставьте комментарий ниже. Приятного кодинга, и пусть результаты OCR всегда будут кристально чистыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

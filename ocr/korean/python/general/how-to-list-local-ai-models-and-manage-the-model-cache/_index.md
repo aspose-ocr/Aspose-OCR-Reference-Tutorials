@@ -55,10 +55,6 @@ title: 로컬 AI 모델을 나열하고 모델 캐시를 관리하는 방법
 url: /ko/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 로컬 AI 모델을 나열하고 모델 캐시를 관리하는 방법
 
 로컬 AI 모델을 **나열**해야 할 경우, 이 가이드는 캐시를 검사하고 모델이 저장된 폴더를 찾으며 AI 엔진이 실행 준비가 되었는지 확인하는 신뢰할 수 있는 방법을 보여줍니다. 개발 환경을 디버깅하거나 모델 가용성을 보고하는 도구를 구축할 때, 아래 단계는 필요한 모든 내용을 다룹니다.
@@ -279,8 +275,3 @@ INFO:root:AI engine ready for inference.
 - [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

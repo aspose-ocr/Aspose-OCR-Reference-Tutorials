@@ -53,10 +53,6 @@ title: 在 Python 中載入 GGUF 模型 – 設定 Hugging Face 模型
 url: /zh-hant/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 GGUF 模型（Python） – 設定 Hugging Face 模型
 
 有沒有想過如何在不與晦澀的 CLI 工具搏鬥的情況下 **load GGUF model python**？你並非唯一有此疑問的人。在許多專案中，最大的障礙往往是讓量化的 GGUF 檔案在本機上高效執行，尤其是當你還需要更大的上下文窗口來處理長提示時。  
@@ -215,8 +211,3 @@ scattering, gives the sky its characteristic blue hue during daylight.
 - [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR 以語言 OCR 圖片文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

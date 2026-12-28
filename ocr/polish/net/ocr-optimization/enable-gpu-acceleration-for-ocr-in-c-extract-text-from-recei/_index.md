@@ -24,10 +24,6 @@ title: Włącz przyspieszenie GPU dla OCR w C# – wyodrębnianie tekstu z parag
 url: /pl/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz przyspieszenie GPU dla OCR w C# – wyodrębnianie tekstu z paragonów
 
 Zastanawiałeś się kiedyś, jak **włączyć przyspieszenie GPU** podczas uruchamiania OCR na obrazie paragonu? Nie jesteś sam. Wielu programistów napotyka problem, gdy ich pipeline OCR oparty na CPU działa wolno, szczególnie przy skanach wysokiej rozdzielczości.  
@@ -226,8 +222,3 @@ Przeszliśmy przez kompletną aplikację konsolową C#, która **włącza przysp
 Wypróbuj to na własnych paragonach, dostosuj ustawienia języka i zobacz, jak rośnie wydajność. Jeśli napotkasz problemy, zostaw komentarz — powodzenia w kodowaniu! 
 
 ![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

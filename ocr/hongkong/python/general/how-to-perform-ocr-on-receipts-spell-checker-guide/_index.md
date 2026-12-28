@@ -45,10 +45,6 @@ title: 如何對收據進行光學字符辨識 – 拼寫檢查指南
 url: /zh-hant/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在收據上執行 OCR – 拼寫檢查指南
 
 有沒有想過 **如何在收據上執行 OCR** 而不至於抓狂？你並不是唯一有此困擾的人。在許多實際應用——如費用追蹤器、簿記工具，甚至是簡單的雜貨清單掃描器——你需要 **extract text from receipt** 圖片，並確保文字可讀。好消息是？只要幾行 Python 以及 Aspose AI，就能在數秒內取得乾淨、經過拼寫檢查的字串。
@@ -243,8 +239,3 @@ Thank you for shopping!
 - [使用 Aspose OCR 從影像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以語言選擇提取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 AspOCR：.NET 影像 OCR 前處理濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

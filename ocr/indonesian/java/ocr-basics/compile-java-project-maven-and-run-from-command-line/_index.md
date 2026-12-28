@@ -48,10 +48,6 @@ title: Kompilasi proyek Java Maven dan jalankan dari baris perintah
 url: /id/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompilasi proyek java maven dan jalankan dari command line
 
 Jika Anda perlu **compile java project maven** dan meluncurkan kelas yang dihasilkan langsung dari terminal, panduan ini menunjukkan cara melakukannya secara tepat. Pada akhir tutorial Anda akan dapat membersihkan artefak lama, mengkompilasi kode sumber, dan **execute java class command line** menggunakan satu rangkaian perintah Maven.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menggunakan OCR di Java – Panduan Lengkap Langkah‑per‑Langkah](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Jalankan OCR pada Gambar dengan Java – Panduan Lengkap Aspose OCR](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Cara Melakukan OCR dengan Aspose OCR di Java – Panduan Langkah‑per‑Langkah](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

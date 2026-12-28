@@ -20,10 +20,6 @@ title: C# OCRチュートリアル – 画像からテキストを抽出
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR チュートリアル – 画像からテキストを抽出する
 
 C# を使って画像から文字を取り出す方法を考えたことがありますか？ あなただけではありません。この **c# ocr tutorial** では、JPEG、PNG、スキャンした PDF などの **extract text from image** ファイルからテキストを抽出するための正確な手順を順に説明します。  
@@ -156,8 +152,3 @@ var inputImage = Image.Load(@"YOUR_DIRECTORY/sample.png");
 この **c# ocr tutorial** では、Aspose.OCR のインストールから JPEG ファイルから可読文字列を抽出するまでをすべてカバーしました。これで **extract text from image**、**recognize text from jpg**、そして **convert image to text** を数行のコードで実行できるようになりました。  
 
 サンプルを実行し、言語設定を調整し、別のファイルタイプを試してみてください。そうすれば、OCR が現代の C# アプリケーションでいかに強力なツールかすぐに実感できるでしょう。質問や処理できない画像があれば、下にコメントを残してください—楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

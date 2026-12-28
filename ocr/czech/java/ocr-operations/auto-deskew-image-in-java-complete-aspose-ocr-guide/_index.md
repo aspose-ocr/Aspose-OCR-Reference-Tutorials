@@ -30,10 +30,6 @@ title: Automatické vyrovnání obrazu v Javě – Kompletní průvodce Aspose O
 url: /cs/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické vyrovnání obrazu v Javě – Kompletní průvodce Aspose OCR
 
 Už jste se někdy zamysleli, jak **auto deskew image** soubory před spuštěním OCR? Možná jste pořízili účtenku na šikmém stole, nebo naskenovaný formulář přišel s mírným náklonem a extrakce textu je zkreslená. To je častý problém, zejména když potřebujete spolehlivé výsledky **extract text OCR** pro následné zpracování.
@@ -215,7 +211,6 @@ Pokud narazíte na potíže, zanechte komentář níže nebo si prohlédněte of
 
 ![Diagram zobrazující automatické vyrovnání nakloněného obrázku před extrakcí OCR – proces automatického vyrovnání obrazu](auto-deskew-diagram.png "pracovní postup automatického vyrovnání obrazu")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -223,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vypočítat úhel náklonu v Javě pomocí Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Rozpoznat text z obrázku s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

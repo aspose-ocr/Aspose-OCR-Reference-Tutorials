@@ -55,10 +55,6 @@ title: Extraire du texte tamoul – tutoriel de conversion d'image en texte avec
 url: /fr/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte tamoul – tutoriel image à texte avec Aspose OCR
 
 Dans ce tutoriel, vous **extraitrez du texte tamoul** d’une image à l’aide d’Aspose OCR pour Java. À la fin du guide, vous disposerez d’un programme exécutable qui transforme toute image de signal tamoul claire en caractères Unicode modifiables, le tout sans faire appel à des services cloud externes.  
@@ -263,11 +259,3 @@ Bon codage, et que vos images se transforment toujours en texte recherchable par
 - [Comment OCR le texte d’une image avec langue en utilisant Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Obtenir le texte OCR en Java Exemple complet Aspose Ocr](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Extraire du texte d’images avec Aspose.OCR – Caractères autorisés](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

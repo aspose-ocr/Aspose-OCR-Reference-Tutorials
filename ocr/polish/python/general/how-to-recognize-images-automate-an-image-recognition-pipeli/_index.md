@@ -23,10 +23,6 @@ title: Jak rozpoznawać obrazy – Zautomatyzuj pipeline rozpoznawania obrazów
 url: /pl/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznawać obrazy – Automatyzacja potoku rozpoznawania obrazów
 
 Zastanawiałeś się kiedyś **jak rozpoznawać obrazy** bez pisania tysięcy linii kodu? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy po raz pierwszy muszą przetworzyć dziesiątki lub setki zdjęć. Dobra wiadomość? Dzięki kilku prostym krokom możesz uruchomić w pełni funkcjonalny potok rozpoznawania obrazów, który grupuje, uruchamia i sprząta wszystko samodzielnie.
@@ -239,8 +235,3 @@ Chcesz iść dalej? Wypróbuj następujące kroki:
 - Podłącz zapis CSV do koszyka w chmurze, aby **automatyzować rozpoznawanie obrazów** w rozproszonych węzłach.  
 
 Śmiało eksperymentuj, psuj rzeczy i potem je naprawiaj — tak naprawdę opanujesz potoki rozpoznawania obrazów. Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

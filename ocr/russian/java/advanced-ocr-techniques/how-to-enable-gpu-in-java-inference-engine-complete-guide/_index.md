@@ -41,10 +41,6 @@ title: Как включить GPU в Java Inference Engine — Полное р�
 url: /ru/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить GPU в Java Inference Engine – Полное руководство
 
 Когда‑то задавались вопросом **как включить GPU** для вашего Java inference engine, но застряли на этапе конфигурации? Вы не одиноки. Во многих проектах машинного обучения узким местом является CPU, а переключение на GPU может сэкономить секунды — а то и минуты — на каждой предсказании.  
@@ -209,8 +205,3 @@ engine.initialize();
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

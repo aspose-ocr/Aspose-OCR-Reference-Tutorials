@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 從 PNG 辨識文字 – GPU 加速批次示範
 url: /zh-hant/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 識別文字 – 完整 C# GPU 加速批次教學
 
 有沒有曾經需要 **recognize text from png** 圖片，但發現過程非常慢？你並不孤單。大多數開發者會先使用簡單的 OCR 呼叫，然後在資料夾裡有數十張截圖時，看到控制台的執行速度像蝸牛般緩慢。  
@@ -202,8 +198,3 @@ class GpuBatchDemo
 對於處理多頁 PDF 有疑問，或想比較 Aspose OCR 與 Tesseract 的差異嗎？歡迎留言或探索我們其他的教學，如 **batch OCR C#**、**OCR performance tips** 與 **GPU‑driven image processing**。祝開發愉快！  
 
 ![顯示 PNG 檔案辨識字元數的主控台輸出 – 使用 GPU 加速辨識文字](image-placeholder.png "recognize text from png 輸出範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

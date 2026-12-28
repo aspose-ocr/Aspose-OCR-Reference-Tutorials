@@ -24,10 +24,6 @@ title: Как распознать чек в C# – Полное руковод
 url: /ru/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать чек в C# – Полное руководство
 
 Когда‑то задавались вопросом **как читать чек** на изображении программно? Возможно, вы создаёте приложение для учёта расходов и нужно извлечь позиции из фотографии кассового чека. По моему опыту самая большая боль – превратить размытый JPEG в структурированные данные, которые действительно можно использовать. Хорошая новость? С несколькими строками C# и Aspose OCR вы можете **извлечь текст из изображения**, а затем **преобразовать изображение в JSON** почти волшебным способом.
@@ -269,8 +265,3 @@ namespace ReceiptReaderDemo
 - **Заменить Aspose OCR** на другой движок (Tesseract, Microsoft Azure OCR), если лицензирование вызывает вопросы — просто сохраните паттерн «load image file C#».
 
 Экспериментируйте, ломайте, а затем возвращайтесь сюда за освежением. Если возникнут проблемы, сообщество (и форумы Aspose) — отличные места для вопросов. Счастливого кодинга и приятного превращения бумажных чеков в чистые, поисковые данные!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

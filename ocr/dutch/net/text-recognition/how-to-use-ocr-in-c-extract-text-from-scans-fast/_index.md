@@ -22,10 +22,6 @@ title: Hoe OCR in C# te gebruiken – Haal snel tekst uit scans
 url: /nl/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in C# – Tekst snel extraheren uit scans
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** om leesbare tekst uit een stapel gescande TIFF‑bestanden te halen? Je bent niet de enige. In veel real‑world projecten—denk aan factuurdigitalisering, archivering van historische documenten, of simpelweg PDF’s doorzoekbaar maken—hebben ontwikkelaars een betrouwbare manier nodig om **tekst uit scans te extraheren** zonder al te veel gedoe.
@@ -258,8 +254,3 @@ class Program
 | **GPU niet gedetecteerd** maar `UseGpu = true` | De engine schakelt stilzwijgend terug naar CPU, maar je kunt `ocrEngine.IsGpuAvailable` controleren na constructie. |
 | **Verkeerd taalpakket** leidt tot onsamenhangende output | Stel `ocrEngine.Language` altijd expliciet in; de standaard kan `Language.Unknown` zijn. |
 | **Bestandspad bevat Unicode‑tekens** | Gebruik `Path.GetFullPath` om te normaliseren, of voorzie met `@"\\?\"` op Windows als paden de limiet overschrijden |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

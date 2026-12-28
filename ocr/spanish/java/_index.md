@@ -52,10 +52,6 @@ url: /es/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Aspose OCR Java – Guías y Ejemplos Exhaustivos
 
 ## Introducción
@@ -152,10 +148,3 @@ Realice OCR en imágenes sin esfuerzo usando Aspose.OCR para Java. Extraiga text
 - [Reconocer Texto en Imagen con el Tutorial Completo de Aspose OCR Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extraer Texto de Imagen Java con Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cómo Configurar la Licencia y Verificar la Licencia de Aspose.OCR en Java](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

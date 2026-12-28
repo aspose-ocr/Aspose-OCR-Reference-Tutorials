@@ -24,10 +24,6 @@ title: Cara Batch OCR di C# – Cara Cepat Mengekstrak Teks dari File PNG
 url: /id/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di C# – Cara Cepat Mengekstrak Teks dari File PNG
 
 Pernah bertanya-tanya **how to batch OCR** seluruh folder screenshot tanpa menulis loop untuk setiap file? Anda bukan satu-satunya. Dalam banyak proyek—misalnya digitalisasi faktur atau pengarsipan kwitansi yang dipindai—Anda berakhir dengan puluhan, bahkan ratusan, file PNG yang perlu teksnya diekstrak. Kabar baik? Dengan Aspose.OCR Anda dapat **extract text PNG** gambar secara paralel, dan seluruh proses dapat diselesaikan hanya dalam beberapa baris C#.
@@ -242,8 +238,3 @@ Anda kini memiliki resep yang solid dan siap produksi untuk **how to batch OCR**
 Siap untuk langkah selanjutnya? Coba ganti callback untuk mengirim hasil ke database, atau tambahkan pra‑pemrosesan gambar (mis., deskew) sebelum OCR. Pola ini skalabel dengan baik, sehingga Anda dapat menyesuaikannya dengan skenario batch‑processing apa pun yang Anda temui.
 
 Selamat coding, semoga pipeline OCR Anda cepat dan bebas error!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

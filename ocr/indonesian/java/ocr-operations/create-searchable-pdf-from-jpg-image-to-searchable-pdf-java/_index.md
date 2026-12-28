@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dari JPG – Panduan Java Mengubah Gambar menj
 url: /id/java/ocr-operations/create-searchable-pdf-from-jpg-image-to-searchable-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari JPG – Panduan Java Mengubah Gambar menjadi PDF yang Dapat Dicari
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama ketika mereka memiliki JPG yang perlu dapat dicari. Kabar baiknya, dengan Aspose OCR untuk Java Anda dapat mengubah gambar tersebut menjadi PDF yang sepenuhnya dapat dicari hanya dengan beberapa baris kode.
@@ -179,8 +175,3 @@ Semua ini dibangun di atas fondasi yang baru saja Anda siapkan.
 Cobalah dengan dokumen Anda sendiri, sesuaikan pengaturan bahasa jika diperlukan, dan biarkan OCR melakukan pekerjaan berat untuk Anda. Selamat coding!  
 
 ![Create searchable PDF example](placeholder.png){alt="Contoh PDF yang dapat dicari"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

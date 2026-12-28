@@ -24,10 +24,6 @@ title: C#'ta PDF'yi Aranabilir Hale Getirme – Tam Aspose OCR Rehberi
 url: /tr/net/text-recognition/convert-pdf-searchable-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF'yi Aranabilir Hale Getirme – Tam Aspose OCR Kılavuzu
 
 Özel OCR döngüleri yazarak saatler harcamadan **PDF'yi aranabilir hale getirmeyi** nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, taranmış bir fatura ya da resim dolu bir PDF aldıklarında metnin aranabilir olması gerektiğinde bir çıkmaza giriyor. İyi haber? Aspose OCR ile bunu tek bir kod satırıyla yapabilirsiniz ve bu öğretici tam olarak nasıl yapılacağını gösteriyor.
@@ -247,8 +243,3 @@ Bu genişletmeler, az önce ele aldığımız aynı temel kod üzerine inşa edi
 ### Conclusion
 
 Aspose OCR ve C# kullanarak **convert PDF searchable** işlemini nasıl yapacağınızı yeni öğrendiniz. Öğreticide motorun başlatılması, dosya yollarının belirtilmesi, dönüşümün gerçekleştirilmesi, ham metnin çıkarılması, çok sayfalı belgelerin ele alınması ve yaygın sorunların giderilmesi konuları ele alındı. Bu bilgiyle artık **extract text scanned PDF**, **searchable pdf from image** oluşturabilir ve verimli bir şekilde **convert scanned pdf** ya da **convert** işlemlerini gerçekleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

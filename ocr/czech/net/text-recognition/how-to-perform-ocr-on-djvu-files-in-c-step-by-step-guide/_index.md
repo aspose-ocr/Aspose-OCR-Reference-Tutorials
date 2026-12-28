@@ -23,10 +23,6 @@ title: Jak provést OCR u souborů DjVu v C# – krok za krokem
 url: /cs/net/text-recognition/how-to-perform-ocr-on-djvu-files-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR na souborech DjVu v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak provést OCR** na dokumentu DjVu, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují **rozpoznat text z obrázku** zdrojů, které jsou uvnitř kontejnerů DjVu. Dobrá zpráva? S několika řádky C# a knihovnou Aspose OCR můžete ten skrytý text extrahovat během okamžiku.
@@ -259,8 +255,3 @@ Spuštěním tohoto skriptu se vytvoří `sample_extracted.txt` s obsahem každ�
 ## Závěr
 
 Probrali jsme **jak provést OCR** na souborech DjVu od začátku do konce, prozkoumali způsoby, jak **rozpoznat text z
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

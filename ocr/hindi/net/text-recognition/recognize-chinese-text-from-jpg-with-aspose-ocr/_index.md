@@ -22,10 +22,6 @@ title: Aspose OCR के साथ JPG से चीनी पाठ को प�
 url: /hi/net/text-recognition/recognize-chinese-text-from-jpg-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG से Aspose OCR के साथ चीनी टेक्स्ट पहचानें
 
 क्या आपको कभी JPG फ़ाइल से **चीनी टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को बहुभाषी स्कैनिंग ऐप्स बनाते समय यह समस्या आती है। अच्छी खबर यह है कि Aspose OCR इसे बहुत आसान बना देता है, यहाँ तक कि जब आपको ऑफ़लाइन काम करना पड़े।
@@ -223,8 +219,3 @@ Console.WriteLine($"Match with expected? {matches}");
 अब आगे क्या? उसी इंजन को कई इमेजेज़ की बैच प्रोसेसिंग के लिए फीड करें, विभिन्न भाषा पैक्स के साथ प्रयोग करें, या OCR स्टेप को ASP .NET Web API में इंटीग्रेट करें ताकि उपयोगकर्ता तस्वीरें अपलोड कर सकें और तुरंत अनूदित टेक्स्ट प्राप्त कर सकें। जब आप भरोसेमंद OCR को आधुनिक .NET टूलिंग के साथ जोड़ते हैं तो संभावनाएँ अनंत हैं।
 
 कोडिंग का आनंद लें, और अगर कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

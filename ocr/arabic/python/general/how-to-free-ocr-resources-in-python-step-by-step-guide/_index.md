@@ -21,13 +21,6 @@ title: كيفية تحرير موارد OCR في بايثون – دليل خط�
 url: /ar/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحرير موارد OCR في بايثون – دليل كامل
 
 هل تساءلت يومًا **how to free ocr** عن الموارد بعد الانتهاء من معالجة الصور؟ لست وحدك؛ كثير من المطورين يواجهون مشكلة عندما يبقى محرك OCR يحتفظ بالذاكرة أو مقبض الملفات مفتوحًا لفترة طويلة بعد انتهاء المهمة. في هذا الدرس سنجيب على هذا السؤال مباشرة، وسنظهر أيضًا **how to list ai** النماذج الموجودة على القرص، بالإضافة إلى نصيحة سريعة حول **how to get ocr** مسارات النماذج و **list ocr models** للصيانة.
@@ -260,8 +253,3 @@ if __name__ == "__main__":
 هل لديك أسئلة أو نصيحة ذكية؟ اترك تعليقًا، شارك تجربتك، ولنستمر في تنشيط مجتمع OCR. برمجة سعيدة! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

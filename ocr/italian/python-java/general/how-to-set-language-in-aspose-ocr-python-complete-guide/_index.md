@@ -24,10 +24,6 @@ title: Come impostare la lingua in Aspose OCR Python – Guida completa
 url: /it/python-java/general/how-to-set-language-in-aspose-ocr-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come impostare la lingua in Aspose OCR Python – Guida completa
 
 Ti sei mai chiesto **come impostare la lingua** quando usi Aspose OCR in Python? Non sei solo—molti sviluppatori incontrano questo problema quando il modello predefinito in inglese non riconosce codici prodotto, numeri di serie o testo multilingue. La buona notizia è che la soluzione è sia semplice che potente. In questo tutorial vedremo come configurare la lingua, aggiungere un dizionario personalizzato, estrarre testo da un'immagine e, infine, elaborare l'immagine per ottenere i migliori risultati OCR.
@@ -170,8 +166,3 @@ Ora sai **come impostare la lingua** in Aspose OCR Python, come **aggiungere voc
 Pronto per la prossima sfida? Prova a sostituire `ocr.Language.ENGLISH` con `ocr.Language.FRENCH` e osserva il miglioramento di accuratezza sulle etichette in lingua francese. Oppure sperimenta con il metodo `set_user_defined_words` per includere un intero catalogo di prodotti—il tuo motore OCR tratterà ogni voce come una corrispondenza ad alta confidenza.
 
 Buona programmazione, e che i risultati OCR siano sempre cristallini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

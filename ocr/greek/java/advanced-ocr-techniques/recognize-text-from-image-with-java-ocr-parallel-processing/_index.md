@@ -24,10 +24,6 @@ title: Αναγνώριση κειμένου από εικόνα με Java OCR �
 url: /el/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα με Java OCR – Οδηγός Παράλληλης Επεξεργασίας
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κείμενο από εικόνα** αλλά να έχετε κολλήσει στο εμπόδιο της απόδοσης; Δεν είστε μόνοι. Πολλοί προγραμματιστές χτυπούν το τοίχο όταν μια μονονηματική μηχανή OCR διασχίζει πολύπλευρα TIFF, μετατρέποντας μια γρήγορη εργασία σε μαραθώνιο.  
@@ -199,8 +195,3 @@ OcrResult part1 = engine.recognize();
 - Ανάπτυξη της λύσης ως μικροϋπηρεσία πίσω από ένα REST endpoint για OCR κατόπιν ζήτησης.
 
 Δοκιμάστε το, προσαρμόστε τον αριθμό νημάτων, και δείτε πόσο πιο γρήγορη γίνεται η διαδικασία σας. Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω—καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

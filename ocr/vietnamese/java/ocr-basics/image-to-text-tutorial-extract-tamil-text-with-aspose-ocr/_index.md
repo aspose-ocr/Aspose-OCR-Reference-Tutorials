@@ -53,10 +53,6 @@ title: Trích xuất văn bản Tamil – hướng dẫn chuyển ảnh thành v
 url: /vi/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản Tamil – hướng dẫn chuyển ảnh thành văn bản với Aspose OCR
 
 Trong hướng dẫn này, bạn sẽ **trích xuất văn bản Tamil** từ một hình ảnh bằng cách sử dụng Aspose OCR cho Java. Khi kết thúc, bạn sẽ có một chương trình có thể chạy được, chuyển bất kỳ hình ảnh biển hiệu Tamil rõ ràng nào thành các ký tự Unicode có thể chỉnh sửa, mà không cần gọi dịch vụ đám mây bên ngoài.  
@@ -262,11 +258,3 @@ Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn chuyể
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Lấy Văn bản OCR trong Java – Ví dụ Aspose OCR Hoàn chỉnh](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Trích xuất Văn bản từ Hình ảnh bằng Aspose.OCR – Ký tự Được cho phép](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

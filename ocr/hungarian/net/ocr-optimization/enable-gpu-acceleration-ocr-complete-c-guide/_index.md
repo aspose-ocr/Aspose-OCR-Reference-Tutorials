@@ -52,10 +52,6 @@ title: GPU-gyorsítás engedélyezése OCR-hez – Teljes C# útmutató
 url: /hu/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU Gyorsítású OCR engedélyezése – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **engedélyezheted a GPU gyorsítású OCR‑t** egy C# projektben anélkül, hogy a hajadba fognál? Nem vagy egyedül. Sok fejlesztő akad el, amikor nagy mennyiségű szöveg kinyerésére van szükség nagy felbontású beolvasott képekből, különösen TIF fájlokból. A jó hír? Az Aspose.OCR segítségével **engedélyezheted a GPU gyorsítású OCR‑t**, **beállíthatod az OCR nyelvet**, és **felismerheted a szöveget TIF** képekből csupán néhány sor kóddal.
@@ -253,8 +249,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

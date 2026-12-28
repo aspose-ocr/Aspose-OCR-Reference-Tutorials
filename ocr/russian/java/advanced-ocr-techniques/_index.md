@@ -7,10 +7,6 @@ weight: 22
 url: /ru/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные методы оптического распознавания символов
 
 ## Введение
@@ -138,10 +134,6 @@ Aspose.OCR для Java меняет правила игры, когда дело
 ### [Создание поискового PDF – Руководство Java по конвертации отсканированных PDF](./create-searchable-pdf-java-guide-to-convert-scanned-pdfs/)
 Узнайте, как преобразовать отсканированные PDF в поисковые PDF с помощью Aspose.OCR для Java.
 
-
-
-
-
 ### [Как распознать текст с изображения в Java с помощью Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Пошаговое руководство по распознаванию текста с изображения в Java с использованием Aspose OCR.
 ### [Как включить GPU для OCR в Java – Полное руководство](./how-to-enable-gpu-for-ocr-in-java-complete-guide/)
@@ -265,9 +257,3 @@ Aspose.OCR для Java меняет правила игры, когда дело
 
 ### [Распознавание текста из изображения в Java – полное руководство по OCR](./recognize-text-from-image-in-java-complete-ocr-guide/)
 Полное руководство по OCR в Java: извлеките текст из изображений с высокой точностью и простотой интеграции.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

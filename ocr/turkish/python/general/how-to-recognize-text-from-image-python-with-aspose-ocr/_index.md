@@ -37,10 +37,6 @@ title: Aspose OCR ile Python’da görüntüden metin tanıma
 url: /tr/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Aspose OCR kullanarak görüntüden metin tanıma
 
 Python ile görüntüden metin tanımanız gerekiyorsa, bu öğretici size eksiksiz, doğrudan çalıştırılabilir bir çözüm gösterir. Aspose OCR'ı isteğe bağlı bir AI post‑işlemcisiyle birlikte kullanmak, Python ekosisteminden çıkmadan daha yüksek kalite sonuçlar elde etmenizi sağlar. Otomatik model indirmesini nasıl yapılandıracağınızı, özel bir önbellek klasörü nasıl ayarlayacağınızı ve basit bir büyük harf dönüştürme post‑işlemcisi nasıl uygulayacağınızı göreceksiniz.
@@ -263,8 +259,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Faturalarda OCR Nasıl Çalıştırılır – Python ile Görüntüden Metin Çıkarma](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

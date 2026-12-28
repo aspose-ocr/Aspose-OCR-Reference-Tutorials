@@ -22,10 +22,6 @@ title: Tekst extraheren uit PNG – Tekst lezen uit afbeelding met OCR
 url: /nl/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit PNG – Tekst lezen uit afbeelding met OCR
 
 Heb je ooit **tekst uit PNG** moeten extraheren maar wist je niet welke bibliotheek betrouwbare resultaten levert? Je bent niet de enige—ontwikkelaars vragen voortdurend: “Hoe lees ik tekst uit afbeeldingsbestanden zoals bonnetjes zonder een eigen neuraal netwerk te schrijven?” Het goede nieuws is dat Aspose OCR het zware werk voor je doet, en je kunt zelfs de GPU inschakelen voor een snelheidsboost.
@@ -248,8 +244,3 @@ We hebben behandeld hoe je **tekst uit PNG**‑bestanden kunt extraheren met Asp
 Voel je vrij om te experimenteren—OCR is een verrassend flexibel hulpmiddel zodra je de juiste instellingen kent. Als je ergens tegenaan loopt, laat dan een reactie achter of raadpleeg de Aspose OCR API‑referentie voor meer verdieping.
 
 Veel plezier met coderen, en geniet van het omzetten van die koppige PNG‑bonnetjes naar doorzoekbare tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 C# 從圖像建立 Excel – 完整 Aspose OCR 指南
 url: /zh-hant/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從圖像建立 Excel – 完整 Aspose OCR 指南
 
 曾經需要 **create excel from image** 但不知從何入手嗎？你並不孤單；許多開發者在處理掃描的發票、收據或從 PDF 中抽取的表格時，都會遇到這個難題。好消息是，使用 Aspose.OCR 只需幾行 C# 程式碼，就能 **convert image to excel**——不必手動複製貼上。
@@ -193,8 +189,3 @@ A: 建立活頁簿後，可使用 `Microsoft.Office.Interop.Excel` 開啟並設�
 現在，你可以輕鬆 **convert image to excel**、**extract table from image**，甚至在僅有純文字的圖像情境下進行轉換。接下來，試著將此例程與檔案監視服務結合，讓任何新掃描的發票一放入資料夾即自動產生成試算表。或是探索 Aspose.Cells，進一步以程式方式美化產生的活頁簿。
 
 有關 OCR、Excel 自動化或其他相關問題，歡迎在下方留言，祝 coding 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

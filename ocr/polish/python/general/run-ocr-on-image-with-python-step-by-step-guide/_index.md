@@ -35,10 +35,6 @@ title: Uruchom OCR na obrazie w Pythonie – przewodnik krok po kroku
 url: /pl/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom OCR na obrazie w Pythonie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **uruchomić OCR na obrazie** w Pythonie, ten przewodnik przeprowadzi Cię przez cały proces. Nauczysz się **wyodrębniać tekst z obrazu**, stosować **korektę tekstu OCR** oraz **poprawiać dokładność OCR** przy użyciu zaledwie kilku linii kodu.
@@ -251,8 +247,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj obraz na tekst: wyodrębnij tekst z obrazu przy użyciu Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

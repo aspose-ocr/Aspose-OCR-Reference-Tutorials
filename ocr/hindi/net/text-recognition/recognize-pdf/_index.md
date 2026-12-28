@@ -39,10 +39,6 @@ url: /hi/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Aspose.OCR के साथ PDF को OCR कैसे करें (how to ocr pdf)
 
 ## परिचय
@@ -174,15 +170,8 @@ foreach (var result in results)
 **परीक्षण किया गया:** Aspose.OCR 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें Aspose.OCR का उपयोग करके](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल निकालें](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

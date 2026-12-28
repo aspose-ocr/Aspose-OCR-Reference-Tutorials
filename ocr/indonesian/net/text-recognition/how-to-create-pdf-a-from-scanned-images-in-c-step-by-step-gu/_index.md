@@ -23,10 +23,6 @@ title: Cara Membuat PDF/A dari Gambar Pindai di C# – Panduan Langkah demi Lang
 url: /id/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat PDF/A dari Gambar yang Dipindai di C# – Tutorial Lengkap
 
 Pernah bertanya-tanya **bagaimana cara membuat PDF/A** dari gambar yang dipindai tanpa harus mencari alat baris perintah yang obscure? Anda tidak sendirian. Dalam banyak proyek manajemen dokumen, kebutuhan untuk **mengonversi gambar ke PDF** sambil menjaga file dapat dicari muncul, dan persyaratan kepatuhan (PDF/A‑2b) dapat terasa seperti tantangan.  
@@ -219,8 +215,3 @@ Dari sini Anda dapat:
 Silakan bereksperimen dengan pengaturan bahasa, opsi pra‑pemrosesan, atau bahkan menyematkan metadata khusus. Satu‑satunya batas adalah spesifikasi PDF—dan imajinasi Anda.
 
 Ada trik yang ingin Anda bagikan? Tinggalkan komentar, atau hubungi saya di GitHub. Selamat coding, dan nikmati PDF yang baru saja Anda arsipkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

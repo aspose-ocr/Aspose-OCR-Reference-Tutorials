@@ -69,10 +69,6 @@ title: C# 中的图像 OCR 预处理 – 完整编程指南
 url: /zh/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中对图像进行 OCR 预处理 – 完整编程指南
 
 是否曾经想过在源图片对比度低或噪声较大时如何 **对图像进行 OCR 预处理**？你并不是唯一有此困惑的人。在许多真实项目中——比如扫描的发票、模糊的收据或旧文档——原始图像根本不足以进行可靠的文本提取。
@@ -338,8 +334,3 @@ public static string PreprocessAndRecognize(string imagePath, double threshold =
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Ekstrak Teks dari PNG – Tutorial OCR Batch C# Lengkap
 url: /id/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PNG – Tutorial Lengkap OCR Batch C#
 
 Pernah perlu **mengekstrak teks dari file PNG** tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebingungan saat pertama kali mencoba OCR pada folder screenshot. Kabar baiknya, dengan beberapa baris C# dan Aspose OCR Anda dapat mengonversi gambar ke teks, membaca file PNG, melakukan loop pada gambar, dan memproses semuanya secara batch dalam satu langkah.  
@@ -274,8 +270,3 @@ Anda kini memiliki **cara lengkap dan siap produksi untuk mengekstrak teks dari 
 Jika Anda penasaran dengan langkah selanjutnya, coba:
 
 - **Convert images to text** untuk format lain (JPG, BMP)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

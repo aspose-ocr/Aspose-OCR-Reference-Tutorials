@@ -64,10 +64,6 @@ title: Lägg till java ocr maven‑beroende för automatisk detektering
 url: /sv/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till java ocr maven-beroende för automatisk detektering
 
 Automatisk språkdetektering är en spelväxlare när du behöver hämta text från bilder som innehåller mer än ett skriftsystem – tänk kvitton som blandar engelska och ryska, eller memes på sociala medier som kombinerar latinska och kyrilliska tecken. I Java kan Aspose OCR for Java automatiskt känna igen språk(en) som finns i en bild, så att du aldrig behöver hårdkoda en språkinställning själv. Den här handledningen visar ett **java ocr example** som demonstrerar hur man lägger till **java ocr maven dependency**, aktiverar **automatic language detection**, bearbetar en blandad‑språk PNG och skriver ut den extraherade texten till konsolen. I slutet kommer du att kunna **convert png to text** på bara några rader kod.
@@ -258,11 +254,6 @@ Om du stöter på detekteringsproblem, kontrollera att bilden är tydlig, har ti
 **Testad med:** Aspose OCR for Java 24.12  
 **Författare:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -276,11 +267,3 @@ Om du stöter på detekteringsproblem, kontrollera att bilden är tydlig, har ti
 - [Detektera språk i bild med Aspose Ocr Java-handledning](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extrahera text från bild i Java komplett OCR‑exempel](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Batch‑OCR av bilder i Java – extrahera text från PNG‑filer snabbt](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

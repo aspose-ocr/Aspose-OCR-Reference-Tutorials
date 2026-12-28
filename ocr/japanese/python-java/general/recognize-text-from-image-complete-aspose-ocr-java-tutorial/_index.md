@@ -21,10 +21,6 @@ title: 画像からテキストを認識する – 完全版 Aspose OCR Java チ
 url: /ja/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識 – 完全な Aspose OCR Java チュートリアル
 
 画像からテキストを**recognize text from image**したいと思ったことはありませんか？しかし「実際にどうやってやるのか」という部分で行き詰まってしまうこともあるでしょう。あなただけではありません。請求書のスキャン、ID 検証、あるいは写真からキャプションを取得するだけの多くのプロジェクトで、JPEG から信頼できるテキストを取得するのはユニコーンを追いかけるように感じられます。
@@ -194,8 +190,3 @@ Aspose OCR は PDF ストリームも受け取れますが、各ページをま�
 - **Post‑processing** として正規表現を利用し、一般的な OCR ミス（例: “0” と “O” の混同）をクリーンアップします。
 
 コーディングを楽しんで、OCR の結果が常にクリアでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

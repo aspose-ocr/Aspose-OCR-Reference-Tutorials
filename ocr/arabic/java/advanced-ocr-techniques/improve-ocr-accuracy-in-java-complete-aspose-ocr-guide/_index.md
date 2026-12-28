@@ -25,10 +25,6 @@ title: تحسين دقة OCR في جافا – دليل Aspose OCR الكامل
 url: /ar/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين دقة OCR في Java – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا لماذا تبدو نتائج OCR الخاصة بك كخط يد طفل صغير؟ إذا كنت تواجه فقدان الحروف، كلمات خاطئة، أو مجرد هراء، فأنت لست وحدك. **تحسين دقة OCR** هو أول شيء يلجأ إليه معظم المطورين عندما يشعرون أن استخراج النص غير موثوق.  
@@ -251,8 +247,3 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 ## الخلاصة
 
 لقد قمنا للتو **بتحسين OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

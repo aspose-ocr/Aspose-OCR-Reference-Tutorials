@@ -23,10 +23,6 @@ title: Förbehandla bild‑OCR i C# – Komplett guide för att öka noggrannhet
 url: /sv/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild‑OCR i C# – Komplett guide för att öka noggrannheten
 
 Har du någonsin funderat på hur man **förbehandlar bild‑OCR** så att textutdraget blir prick‑precist? Du är inte ensam. Ett brusigt, snett foto kan förvandla en perfekt OCR‑motor till ett gissningsspel, och det är frustrerande när du snabbt behöver pålitliga data. I den här handledningen går vi igenom en praktisk lösning som inte bara *läser in bild C#* utan också **förbättrar OCR‑noggrannheten** genom att applicera smarta filter innan du **kör OCR på bild**‑filer.
@@ -184,8 +180,3 @@ Ge den ett försök med dina egna brusiga skanningar – justera filterparametra
 Happy coding, and may your OCR always be crystal clear! 
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration av förbehandlingssteg för OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

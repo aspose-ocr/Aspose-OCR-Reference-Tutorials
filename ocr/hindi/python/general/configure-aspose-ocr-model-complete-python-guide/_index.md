@@ -54,10 +54,6 @@ title: Aspose OCR मॉडल को कॉन्फ़िगर करें �
 url: /hi/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR मॉडल को कॉन्फ़िगर करें – पूर्ण Python गाइड
 
 क्या आपने कभी सोचा है कि **Aspose OCR मॉडल को कॉन्फ़िगर** कैसे किया जाए ताकि वह तुरंत काम करे? शायद आप दस्तावेज़ों को पढ़ते‑बढ़ते रहे, सिर खुजाते रहे, और सोचा हो, “क्या कोई आसान तरीका है जिससे मॉडल को मैन्युअल डाउनलोड किए बिना मेरे मशीन पर लाया जा सके?” आप अकेले नहीं हैं। इस ट्यूटोरियल में हम पूरे सेट‑अप को चरण‑दर‑चरण देखेंगे, और यहाँ तक कि **मॉडल ऑटो‑डाउनलोड** को कैसे सक्षम किया जाए, यह भी दिखाएंगे ताकि आपको फिर कभी फ़ाइलों की तलाश न करनी पड़े।
@@ -231,8 +227,3 @@ print(result.text)   # assuming the result object has a `text` attribute
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

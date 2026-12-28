@@ -23,10 +23,6 @@ title: دليل C# للتعرف الضوئي على الأحرف – معالج�
 url: /ar/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل c# OCR – معالجة دفعة OCR لملفات TIFF الممسوحة ضوئياً
 
 هل تساءلت يوماً كيف **استخراج النص من المستندات الممسوحة ضوئياً** دون الحاجة إلى كتابة كل شيء يدوياً؟ هذا بالضبط ما يمكن أن يحله **دليل c# OCR**. في هذا الدليل سنستعرض تحويل ملف TIFF متعدد الصفحات إلى نص قابل للبحث باستخدام استدعاء واحد نظيف – مثالي لمعالجة دفعة OCR.
@@ -190,8 +186,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 لا تتردد في التجربة – استبدل ملفات الصور الخاصة بك، عدّل تنسيق الإخراج، أو اربط النتائج بقاعدة بيانات. السماء هي الحد عندما تتقن أساسيات OCR في C#.
 
 برمجة سعيدة، ولتظل مسحاتك دائماً واضحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

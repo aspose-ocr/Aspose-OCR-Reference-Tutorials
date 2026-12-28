@@ -22,10 +22,6 @@ title: c# ocr öğretici – Aspose OCR kullanarak görüntüden metin çıkarma
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Eğitimi – Aspose OCR ile Görüntüden Metin Çıkarma
 
 Hiç **görüntüden metin çıkarma** işlemini saçınızı yolmadan merak ettiniz mi? Gerçek dünyadaki birçok uygulamada taranmış bir faturayı okumak, bir fotoğraftan seri numarasını çıkarmak veya sadece bir JPG'yi aranabilir metne dönüştürmek gerekir. Bu **c# ocr tutorial** tam olarak bunu nasıl yapacağınızı gösteriyor, Aspose OCR kütüphanesini kullanarak ve *recognize text from jpg* ile *convert image to text* arasındaki ince farkları bile ele alıyor.
@@ -255,8 +251,3 @@ C: Aspose, su işareti (watermark) içeren tam işlevsel bir değerlendirme modu
 ## Sonuç
 
 Bir **c# OCR tutorial**'ı tamamladınız; bu eğitim Aspose OCR'ı kurmaktan, motoru başlatmaya ve **görüntüden metin çıkarma** dosyalarına—JPEG'ler dahil—kadar sizi yönlendirdi, böylece *convert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Cara memperbaiki kesalahan OCR dengan post‑processor khusus di Python
 url: /id/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memperbaiki kesalahan OCR dengan post‑processor khusus di Python
 
 Jika Anda perlu **memperbaiki kesalahan OCR**, pendekatan yang paling dapat diandalkan adalah menambahkan post‑processor khusus yang memperbaiki kesalahan umum yang dihasilkan oleh mesin OCR. Tutorial ini akan memandu Anda melalui pendaftaran post‑processor, pembersihan teks OCR biasa, penanganan output OCR terstruktur, dan akhirnya pelepasan sumber daya model. Pada akhir tutorial, Anda akan memiliki pipeline yang dapat digunakan kembali yang mengubah hasil OCR yang berisik menjadi teks bersih yang dapat dicari.
@@ -280,17 +276,10 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Create a custom OCR post‑processor in Python with Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Clean OCR Text with a Custom OCR Post Processor – Full Python Guide](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [How to improve OCR accuracy with Aspose AI post‑processor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

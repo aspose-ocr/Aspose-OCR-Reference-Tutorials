@@ -75,10 +75,6 @@ title: Hoe talen detecteren in afbeeldingen met Java – Complete Aspose OCR-gid
 url: /nl/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Talen in Afbeeldingen Detecteren met Java – Complete Aspose OCR Gids
 
 Heb je je ooit afgevraagd **hoe je talen** in een afbeelding kunt detecteren zonder elke taal handmatig op te geven? Je bent niet de enige. In veel real‑world apps—denk aan kassabonnen‑scanners, meertalige bordlezer‑toepassingen of social‑media‑beeldanalyse—maakt het automatisch herkennen van de taal(en) en het extraheren van de tekst een enorm verschil.  
@@ -311,8 +307,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR‑beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Tekst uit afbeeldingen extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
 - [Hoe OCR te gebruiken - Geavanceerde technieken met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

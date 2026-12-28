@@ -33,10 +33,6 @@ title: Aspose AI로 OCR 모델 경로 구성 – 완전 가이드
 url: /ko/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI로 OCR Model Path 구성하기 – 완전 가이드
 
 Ever needed to **configure OCR model path** but weren’t sure where to start? You’re not alone. In many projects the model location is a hidden source of bugs, especially when you want automatic downloading and custom post‑processing. This tutorial shows you, step by step, how to set the model directory, enable on‑demand download, and plug in a spell‑checker‑style post processor using the **Aspose AI OCR** helper.
@@ -202,8 +198,3 @@ ai.free_resources()
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR을 사용해 이미지에서 텍스트 추출 – 허용 문자 지정](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출 방법](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

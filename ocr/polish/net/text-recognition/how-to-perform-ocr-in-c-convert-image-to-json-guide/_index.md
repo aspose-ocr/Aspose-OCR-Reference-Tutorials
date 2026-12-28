@@ -22,10 +22,6 @@ title: Jak przeprowadzić OCR w C# – Przewodnik konwersji obrazu na JSON
 url: /pl/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR w C# – Przewodnik konwersji obrazu do JSON
 
 Zastanawiałeś się kiedyś **jak wykonać OCR** na paragonie, fakturze lub dowolnym zeskanowanym dokumencie przy użyciu C#? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy muszą wyodrębnić tekst *i* zachować układ, nie poświęcając godzin na pisanie własnych parserów.  
@@ -244,8 +240,3 @@ Omówiliśmy **how to perform OCR** w C# od początku do końca, pokazaliśmy, j
 Co dalej? Spróbuj wprowadzić JSON do bazy danych, zwizualizować ramki ograniczające w interfejsie UI lub łańcuchowo przetwarzać wiele plików OCR. Możesz także eksperymentować z innymi funkcjami Aspose, takimi jak rozpoznawanie odręcznego pisma czy wykrywanie kodów kreskowych — oba naturalnie wpasowują się w ten sam pipeline.
 
 Jeśli napotkasz problemy, wróć do wskazówek w sekcji „Load Image File C#” lub zapoznaj się z obszerną dokumentacją Aspose w poszukiwaniu zaawansowanych ustawień. Powodzenia w kodowaniu i miłego przekształcania obrazów w ustrukturyzowane dane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

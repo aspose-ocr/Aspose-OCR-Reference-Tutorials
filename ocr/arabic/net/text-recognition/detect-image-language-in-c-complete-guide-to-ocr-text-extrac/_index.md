@@ -22,10 +22,6 @@ title: اكتشاف لغة الصورة في C# – دليل كامل للتعر
 url: /ar/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف لغة الصورة في C# – دليل شامل لتقنية OCR واستخراج النص
 
 هل احتجت يوماً إلى اكتشاف لغة الصورة قبل استخراج النص؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل ماسحات الفواتير أو قارئات العلامات متعددة اللغات—يجب أولاً معرفة *ما* هي اللغة التي تحتويها الصورة، ثم يمكنك استخراج الأحرف بأمان.
@@ -239,8 +235,3 @@ All done! You've successfully detected image language and extracted text.
 الخطوة التالية: جرّب استبدال `Language.Ukrainian` بلغات أخرى مدعومة أو مرّر ناتج OCR إلى واجهة برمجة تطبيقات ترجمة. هل تريد معالجة ملفات PDF أو مستندات ممسوحة؟ نفس النمط يُطبق—فقط مرّر bitmap مستخرج من صفحة PDF.
 
 لا تتردد في التجربة، مشاركة النتائج، أو طرح الأسئلة في التعليقات. برمجة سعيدة، ولتكن مشاريع OCR دقيقة دائماً!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

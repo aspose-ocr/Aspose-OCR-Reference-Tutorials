@@ -28,10 +28,6 @@ title: OCR回転文書チュートリアル – C#で自動傾き補正と回転
 url: /ja/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 回転文書チュートリアル – C# 開発者向け完全ガイド  
 
 スキャンしたフォームが横向きや斜めになっているときに **ocr rotated document tutorial** に出くわしたことはありませんか？ あなたは一人ではありません。そのような歪んだ画像はクリーンなテキスト抽出を台無しにしますが、良いニュースは Aspose OCR が自動的に画像をまっすぐにしてくれることです。  
@@ -255,8 +251,3 @@ PDF、マルチページ TIFF の取り扱いや Azure Functions との統合に
 - [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

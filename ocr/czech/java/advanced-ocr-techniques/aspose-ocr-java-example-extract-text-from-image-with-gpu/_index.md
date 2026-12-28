@@ -29,10 +29,6 @@ title: Aspose OCR Java příklad – Extrahovat text z obrázku pomocí GPU
 url: /cs/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – Extrahování textu z obrázku s GPU
 
 Už jste se někdy zamýšleli, jak **extrahovat text z obrázku v Java** aplikacích, aniž byste přetížili CPU? Nejste sami. V mnoha reálných scénářích – například skenování účtenek, ověřování ID nebo hromadné archivování dokumentů – úzkým místem je samotný OCR engine.  
@@ -217,17 +213,10 @@ Máte otázky nebo potřebujete pomoci s nastavením paměti pro konkrétní har
 
 ![Aspose OCR Java Example diagram zobrazující tok od vstupu obrázku → GPU‑akcelerované OCR → výstup textu](https://example.com/images/aspose-ocr-java-example-diagram.png "diagram aspose ocr java example")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR v režimu Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Převod obrázku na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Créer un PDF consultable à partir d’un PNG en C# – Guide complet
 url: /fr/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'un PNG en C# – Guide complet
 
 Vous devez **créer un PDF consultable** à partir d'un fichier PNG en C# ? Vous n'êtes pas seul—de nombreux développeurs rencontrent cet obstacle lorsqu'ils souhaitent que leurs images numérisées soient à la fois affichables **et** recherchables par texte. Dans ce tutoriel, nous parcourrons l'ensemble du pipeline : **convertir une image en PDF**, exécuter l'OCR pour **extraire le texte du PNG**, et enfin enregistrer le tout sous forme d'un document **PDF/A‑2b** conforme et consultable.  
@@ -219,8 +215,3 @@ Nous vous avons montré comment **créer un PDF consultable** à partir d'un PNG
 4. Enregistrer le fichier et vérifier la couche consultable.
 
 Essayez-le, ajustez les options, et vous disposerez rapidement d'un pipeline robuste pour transformer n'importe quelle image numérisée en un PDF prêt pour l'archivage et consultable. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

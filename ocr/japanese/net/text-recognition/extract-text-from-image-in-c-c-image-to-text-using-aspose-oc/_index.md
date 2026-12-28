@@ -20,10 +20,6 @@ title: C#で画像からテキストを抽出 – Aspose OCRを使用したC#画
 url: /ja/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを抽出 – 完全な Aspose OCR ガイド
 
 画像からテキストを抽出**したい**けれど、どのライブラリを選べばよいか分からないことはありませんか？ あなただけではありません。PNG のスクリーンショット、スキャンした請求書、あるいは多言語の看板を持っていて、ピクセルを検索可能なテキストに変換したいと考える開発者は多くいます。  
@@ -218,8 +214,3 @@ C# で Aspose OCR を使い、**画像からテキストを抽出**する方�
 次のステップに挑戦してみませんか？ 抽出した文字列を検索インデックスに投入したり、Azure Cognitive Services で翻訳したり、同じテキストレイヤーを持つ検索可能 PDF を生成したり。可能性は無限大です。これで **c# image to text** プロジェクトの確固たる基盤が手に入りました。
 
 ぜひ実験・設定変更・他アプリへの統合を試してみてください。問題があれば下のコメント欄へどうぞ—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Szöveg kinyerése képből – OCR az Aspose AI helyesírás-ellenőrző
 url: /hu/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg kinyerése képből – Teljes OCR és helyesírás-ellenőrző útmutató
 
 Valaha szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár biztosítja a sebességet és a pontosságot? Nem vagy egyedül. Sok valós projektben – gondolj számlafeldolgozásra, nyugták digitalizálására vagy szerződések beolvasására – a tiszta, kereshető szöveg kinyerése a képből az első akadály.
@@ -205,8 +201,3 @@ V: Körülbelül 1,5 GB a kvantált `q4_k_m` verzióhoz. Az első futtatás ut
 Ebben az útmutatóban bemutattuk, hogyan **nyerjünk ki szöveget képből** az Aspose OCR használatával, hogyan konfiguráljunk egy apró AI modellt, alkalmazzunk egy helyesírás-ellenőrző utófeldolgozót, és biztonságosan **felszabadítsuk a GPU erőforrásokat**. A munkafolyamat mindent lefed a kép betöltésétől a saját takarításig, megbízható csővezetéket biztosítva a **számlák szövegének felismerése** esetekhez.
 
 Következő lépések? Próbáld megcserélni a helyesírás-ellenőrzőt egy egyedi entitás‑kivonó modellre
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

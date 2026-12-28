@@ -54,10 +54,6 @@ title: Javaでの混合言語OCR – 完全ステップバイステップガイ�
 url: /ja/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java における混合言語 OCR – 完全ステップバイステップガイド
 
 英語とマラヤーラム語が混在した古文書をデジタル化したい、あるいは複数のスクリプトに対応したスキャナーアプリを作りたい…そんなときに **mixed language OCR** が必要になることがありますよね。このチュートリアルでは、**image to text Java** ワークフローを使って、両言語が含まれるビットマップから **OCR テキスト** を取得する方法をステップバイステップで解説します。
@@ -264,8 +260,3 @@ Java における **mixed language OCR** パイプラインを最初から最後
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

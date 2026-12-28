@@ -53,10 +53,6 @@ title: C#에서 Aspose OCR로 검색 가능한 PDF 만들기 – 단계별 가�
 url: /ko/net/text-recognition/create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 C# 검색 가능한 PDF 만들기 – 단계별 가이드
 
 스캔한 이미지에서 **검색 가능한 PDF** 파일을 비싼 소프트웨어 없이 만들 수 있는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 사무 환경에서 검색 가능한 PDF는 단순 스캔 파일과 실제로 읽고, 복사하고, 색인할 수 있는 문서 사이의 차이를 만들어 줍니다.
@@ -263,8 +259,3 @@ Aspose OCR은 소스 이미지가 멀티페이지 TIFF이거나 이미지가 포
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

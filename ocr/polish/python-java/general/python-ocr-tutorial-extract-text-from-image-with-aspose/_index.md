@@ -23,10 +23,6 @@ title: Poradnik OCR w Pythonie – wyodrębnianie tekstu z obrazu przy użyciu A
 url: /pl/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek OCR w Pythonie – Wyodrębnianie tekstu z obrazu przy użyciu Aspose
 
 Zastanawiałeś się kiedyś, jak wyciągnąć tekst z rozmazanego paragonu lub zeskanowanego formularza bez spędzania godzin na pisaniu własnych wyrażeń regularnych? Nie jesteś sam. W tym **python ocr tutorial** przeprowadzimy Cię przez ładowanie obrazu do OCR, wykonywanie OCR w Pythonie oraz ostateczne rozpoznawanie tekstu z plików paragonów przy użyciu biblioteki Aspose OCR.  
@@ -223,8 +219,3 @@ Co dalej? Rozważ połączenie filtrów Aspose Imaging w celu poprawy skanów o 
 Masz pytania dotyczące obsługi wielostronicowych PDF‑ów lub skryptów niełacińskich? Zostaw komentarz — chętnie pomogę!
 
 **Gotowy, aby podnieść poziom automatyzacji dokumentów?** Pobierz kod, eksperymentuj z różnymi obrazami i pozwól silnikowi OCR wykonać ciężką pracę. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

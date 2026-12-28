@@ -56,10 +56,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Kompletny samo
 url: /pl/java/ocr-basics/extract-text-from-image-with-aspose-ocr-complete-java-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Kompletny samouczek Java
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka zapewni zarówno szybkość, jak i dokładność? Nie jesteś sam. W wielu projektach — myśl o skanowaniu faktur, digitalizacji paragonów lub archiwizacji dokumentów wielojęzycznych — możliwość wyciągnięcia znaków bezpośrednio z obrazu to prawdziwy przełom.
@@ -299,8 +295,3 @@ Masz pytania dotyczące konkretnego scenariusza — może OCR na odręcznych not
 - [Wyodrębnianie tekstu z obrazu w Javie przy użyciu Aspose.OCR tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak wykonać OCR tekstu obrazu z określonym językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

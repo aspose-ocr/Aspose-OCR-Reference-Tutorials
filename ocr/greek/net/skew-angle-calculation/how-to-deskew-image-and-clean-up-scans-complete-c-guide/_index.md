@@ -25,10 +25,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας και 
 url: /el/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση Εικόνας – Πλήρης Οδηγός OCR σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** που φαίνεται σαν να έχει ληφθεί από έναν ασταθή σαρωτή; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν το αρχικό TIFF είναι λίγο στραβό και τα αποτελέσματα του OCR γίνονται ακατάστατα. Τα καλά νέα; Με μερικές γραμμές C# μπορείτε να ευθυγραμμίσετε την εικόνα, να αφαιρέσετε το θολό φόντο και να εξάγετε καθαρό, αναζητήσιμο κείμενο απευθείας από το αρχείο.
@@ -207,8 +203,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το `AutoDeskewFilter` με το `AutoRotateFilter` αν τα έγγραφά σας είναι ανάποδα, ή πειραματιστείτε με το `ContrastEnhancementFilter` για ξεθωριασμένες εκτυπώσεις. Το ίδιο μοτίβο—engine → filters → load → recognize—ισχύει για όλα τα σενάρια του Aspose OCR, ώστε να μπορείτε να επαναχρησιμοποιήσετε αυτή τη δομή για PDFs, PNGs ή ακόμη και φωτογραφίες από κάμερα.
 
 Καλό κώδικα, και το OCR σας να είναι πάντα ακριβές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

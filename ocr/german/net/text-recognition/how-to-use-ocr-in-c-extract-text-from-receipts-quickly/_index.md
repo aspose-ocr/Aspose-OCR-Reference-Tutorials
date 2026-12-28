@@ -23,10 +23,6 @@ title: Wie man OCR in C# verwendet – Text schnell aus Quittungen extrahieren
 url: /de/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in C# verwendet – Text schnell aus Quittungen extrahieren
 
 Haben Sie sich jemals gefragt, **wie man OCR** verwendet, um Daten direkt aus einem Foto einer Supermarktquittung zu extrahieren? Sie sind nicht der Einzige. In vielen Kleinunternehmens‑Apps ist der Engpass, ein verschwommenes PNG in strukturierten Text zu verwandeln, den Sie tatsächlich nutzen können.  
@@ -227,8 +223,3 @@ A: Starten Sie eine `Parallel.ForEach`‑Schleife und verwenden Sie eine einzeln
 
 **Q: Funktioniert das mit mobilen Fotos, die schräg aufgenommen wurden?**  
 A: Die Engine enthält eine grundlegende Entzerrung, aber bei stark verzerrten Bildern sollten Sie sie zunächst mit einer Bildverarbeitungsbibliothek (z. B. OpenCV) vorverarbeiten, um die Quittung zu begradigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

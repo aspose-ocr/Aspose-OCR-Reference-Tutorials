@@ -24,10 +24,6 @@ title: Wie man Bilder entneigt und Scans bereinigt – Vollständiger C#‑Leitf
 url: /de/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild entzerren – Vollständiges C# OCR‑Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man ein Bild entzerrt**, das aussieht, als wäre es von einem wackeligen Scanner aufgenommen worden? Sie sind nicht allein. Die meisten Entwickler stoßen auf dieses Problem, wenn das Quell‑TIFF leicht schief ist und die OCR‑Ergebnisse ein Chaos ergeben. Die gute Nachricht? Mit ein paar Zeilen C# können Sie das Bild begradigen, den körnigen Hintergrund entfernen und sauberen, durchsuchbaren Text direkt aus der Datei extrahieren.
@@ -220,8 +216,3 @@ Wir haben behandelt, **wie man ein Bild entzerrt**, **wie man Rauschen reduziert
 Bereit für den nächsten Schritt? Versuchen Sie, `AutoDeskewFilter` durch `AutoRotateFilter` zu ersetzen, wenn Ihre Dokumente verkehrt herum sind, oder experimentieren Sie mit `ContrastEnhancementFilter` für verblasste Drucke. Das gleiche Muster – Engine → Filter → Laden → Erkennen – gilt für alle Aspose OCR‑Szenarien, sodass Sie dieses Gerüst für PDFs, PNGs oder sogar Kamerafotos wiederverwenden können.
 
 Viel Spaß beim Coden und möge Ihre OCR stets präzise sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

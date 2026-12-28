@@ -22,10 +22,6 @@ title: Wczytaj obraz z bajtów – Kompletny przewodnik po OCR w Pythonie
 url: /pl/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie obrazu z bajtów – Kompletny przewodnik po OCR w Pythonie
 
 Kiedykolwiek potrzebowałeś **załadować obraz z bajtów** w Pythonie, ale nie wiedziałeś, jak wyodrębnić z niego tekst? Nie jesteś sam. W wielu rzeczywistych projektach otrzymujesz obrazy jako surowe strumienie bajtów — pomyśl o odpowiedziach API, kolejkach wiadomości lub blobach w bazie danych — a kolejnym krokiem jest zazwyczaj **wyodrębnienie tekstu z obrazu**.  
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *Miłego kodowania i niech Twoje bajty zawsze zamieniają się w czytelny tekst!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

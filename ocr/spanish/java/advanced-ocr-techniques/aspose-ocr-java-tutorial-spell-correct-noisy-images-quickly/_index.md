@@ -32,10 +32,6 @@ title: Tutorial de Aspose OCR para Java – Corrija ortográficamente imágenes 
 url: /es/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de aspose ocr java – Corrige ortográficamente imágenes ruidosas rápidamente
 
 ¿Alguna vez te has preguntado cómo convertir un escaneo borroso y lleno de manchas en texto nítido y legible usando Java? No estás solo. En este **aspose ocr java tutorial** repasaremos los pasos exactos para cargar tu licencia, activar la corrección ortográfica y obtener cadenas limpias de una imagen ruidosa.  
@@ -200,17 +196,10 @@ Ejecuta el código, experimenta con diferentes imágenes y deja que el motor de 
 
 ![Captura de pantalla de la salida OCR en la consola – aspose ocr java tutorial](/images/ocr-console-output.png "salida del tutorial aspose ocr java")
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo establecer la licencia y verificar la licencia de Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Extraer texto de una imagen Java con Aspose.OCR modo Detectar áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

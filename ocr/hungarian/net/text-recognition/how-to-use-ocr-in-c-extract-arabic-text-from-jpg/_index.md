@@ -25,10 +25,6 @@ title: Hogyan használjunk OCR-t C#-ban – arab szöveg kinyerése JPG-ből
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-arabic-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#‑ban – Arab szöveg kinyerése JPG‑ből
 
 Gondoltad már valaha, **hogyan használjunk OCR-t**, amikor egy arab szöveget tartalmazó képet találsz a merevlemezeden? Nem vagy egyedül. Sok fejlesztő ugyanebben a helyzetben van: van egy JPEG‑ük, szükségük van a benne lévő szavakra, és nem akarnak egy neurális hálót a semmiből kézzel kódolni.  
@@ -186,8 +182,3 @@ Ha más nyelvek iránt vagy kíváncsi, egyszerűen cseréld ki a `Language` enu
 ### TL;DR
 
 Most már tudod, **how to use OCR** C#‑ban **extract Arabic text** egy JPEG‑ből, hatékonyan **recognize text from image** fájlokból és **convert JPG to text**-et. A fenti teljes, futtatható példa minden lépést bemutat, a NuGet csomag telepítésétől a végső karakterlánc kiírásáig. Szerezz be egy mintaképet, illeszd be a kódot, és nézd a varázslatot – nincs szükség külső szolgáltatásokra. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

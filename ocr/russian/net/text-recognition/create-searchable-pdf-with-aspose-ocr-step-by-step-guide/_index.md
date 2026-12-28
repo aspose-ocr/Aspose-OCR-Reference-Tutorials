@@ -26,10 +26,6 @@ title: Создание PDF с возможностью поиска с помо
 url: /ru/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF – Полный учебник Aspose OCR
 
 Когда‑то вам нужно было **создать поисковый PDF** из отсканированного TIFF, но вы не знали, с чего начать? Вы не одиноки. Во многих офисных процессах возможность **распознавать текст с изображения** и встраивать шрифты в PDF является критически важной, особенно когда требуется соответствие PDF/A‑2b для архивирования.  
@@ -217,8 +213,3 @@ class Program
 - При необходимости проверить встраивание шрифтов и соответствие требованиям.
 
 Вот и всё. Теперь у вас есть надёжный, готовый к продакшену способ **convert scanned image to pdf**, обеспечивающий поисковый текст и долговечность документа. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

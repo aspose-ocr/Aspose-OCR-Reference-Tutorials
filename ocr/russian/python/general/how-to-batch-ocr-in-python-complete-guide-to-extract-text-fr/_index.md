@@ -31,10 +31,6 @@ title: Как выполнять пакетное OCR в Python – Полное
 url: /ru/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетное OCR в Python – Полное руководство по извлечению текста из изображений
 
 Если вы задаётесь вопросом **как выполнять пакетное OCR в Python**, вы попали в нужное место. В этом руководстве показан быстрый способ **извлечения текста из изображений** и **преобразования отсканированных страниц в текст** с использованием одного экземпляра OCR‑движка. Больше не нужно копировать‑вставлять файл за файлом — позвольте коду выполнить тяжёлую работу.
@@ -203,8 +199,3 @@ A: Конечно. Сначала преобразуйте каждую стра
 - [Извлечение текста из изображения с Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображений с использованием OCR‑операции по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Как извлечь текст из ZIP‑архивов с помощью Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

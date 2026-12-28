@@ -24,10 +24,6 @@ title: Python OCR útmutató – Kötegelt OCR feldolgozás egyszerűen
 url: /hu/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Bemutató – Kötetes OCR Feldolgozás Egyszerűen
 
 Valaha is szükséged volt egy **python ocr tutorial**-ra, ami tényleg lehetővé teszi, hogy tucatnyi PNG fájlon futtass OCR-t anélkül, hogy a hajadba foglálkossz? Nem vagy egyedül. Sok valós projektben **load png image** fájlokat kell betölteni, egy motorba táplálni, majd a munka befejezésekor felszabadítani az AI erőforrásokat.
@@ -293,8 +289,3 @@ Helyezd ezeket a mappákat a `batch_ocr.py` mellé, és a szkript mock eredmény
 Most már rendelkezel egy **python ocr tutorial**‑ral, amely bemutatja, hogyan **load png image** fájlokat, hogyan végezz **batch OCR processing**‑t, és hogyan kezeld felelősen a **free AI resources**‑t. A komplett, futtatható példa pontosan megmutatja, hogyan **recognize text from image** objektumokból, majd tisztítja fel a memóriát, így egyszerűen beillesztheted saját projektjeidbe hiányzó részek keresése nélkül.
 
 Készen állsz a következő lépésre? Próbáld ki a stub‑olt `aocr` és `ai` modulok helyettesítését valódi könyvtárakkal, például `pytesseract`‑tal és `torchvision`‑nal. Bővítheted a szkriptet JSON‑kimenettel, adatbázisba írással vagy felhő‑tároló bucketbe való integrálással. A lehetőségek végtelenek – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

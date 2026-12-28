@@ -53,10 +53,6 @@ title: Aspose OCR로 이미지에서 OCR 수행 – 힌디어 가이드
 url: /ko/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR으로 이미지에서 OCR 수행 – 힌디어 가이드
 
 이미지 파일에서 **perform OCR on image**를 해야 하는데 힌디어 문자를 추출하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 비라틴 스크립트를 처음 읽을 때 이 장벽에 부딪힙니다. 좋은 소식은 Aspose OCR을 사용하면 매우 간단하게 처리할 수 있으며, 완전히 오프라인에서도 수행할 수 있다는 점입니다.
@@ -262,8 +258,3 @@ Recognized text:
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

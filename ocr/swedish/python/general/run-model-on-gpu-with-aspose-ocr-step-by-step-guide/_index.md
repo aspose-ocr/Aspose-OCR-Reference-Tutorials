@@ -25,10 +25,6 @@ title: Kör modell på GPU med Aspose OCR – Steg‑för‑steg‑guide
 url: /sv/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör modell på GPU med Aspose OCR – Komplett handledning
 
 Har du någonsin undrat hur man **kör modell på GPU** utan att brottas med lågnivå‑CUDA‑kod? Du är inte ensam. Många utvecklare fastnar när de behöver accelerera en stor språkmodell men ändå vill ha enkelheten i ett hög‑nivå‑bibliotek. Den goda nyheten? Aspose OCR levereras med en lättanvänd AI‑motor som kan hämta en modell direkt från Hugging Face, kvantifiera den och placera de första dussinet lager på din GPU — allt i några få rader Python.
@@ -159,8 +155,3 @@ Om du är intresserad av mer avancerad GPU‑tuning, kolla in den officiella Asp
 ---
 
 *Lycka till med kodandet! Om den här handledningen hjälpte dig att få en modell att köra på GPU, låt mig veta i kommentarerna eller dela dina egna tweaks. Ju mer vi experimenterar tillsammans, desto snabbare lär sig communityn.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

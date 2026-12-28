@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz
 url: /tr/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz
 
 Görüntüden **metin çıkarmak** gerektiğinde ama hangi kütüphaneye güvenileceği konusunda emin olmadığınız oldu mu? Son projemde, gürültülü JPEG'lerden el yazısı notları çıkarmak için güvenilir bir yol arıyordum ve Aspose OCR sağlam bir seçenek çıktı. Bu öğreticide **OCR motoru oluşturma**, **görüntüyü OCR için yükleme**, **median filtre uygulama** ve sonunda **OCR tanıma çalıştırma** adımlarını tam olarak göreceksiniz.
@@ -194,8 +190,3 @@ Aspose OCR kullanarak C# içinde **görüntüden metin çıkarma** sürecini a
 - Aspose belirli fontlarda zorlanıyorsa hibrit bir yaklaşım için `Tesseract` ile birleştirin.
 
 Deneyler yapın, filtre parametrelerini ayarlayın ve sonuçlarınızı yorumlarda paylaşın. İyi kodlamalar, ve görüntüleriniz her zaman okunabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

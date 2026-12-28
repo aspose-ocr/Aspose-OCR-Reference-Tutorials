@@ -23,10 +23,6 @@ title: Vytvořit prohledávatelný PDF v C# – Vertikálně spojit obrázky
 url: /cs/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v C# – Vertikální spojení obrázků
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** z několika naskenovaných PNG souborů, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha projektech automatizace dokumentů je největší problém převést hromadu souborů s obrázky na jeden úhledný, prohledávatelný PDF, který můžete indexovat a sdílet.
@@ -219,8 +215,3 @@ Všechny tyto rozšíření přirozeně zahrnují stejné základní koncepty: n
 Probrali jsme vše, co potřebujete k **vytvoření prohledávatelného PDF** ze sady naskenovaných obrázků v C#. Inicializací GPU‑povoleného `OcrEngine`, spuštěním paralelní dávky pomocí `OcrBatchProcessor`, **spojením obrázků vertikálně** a nakonec voláním `RecognizeToPdf` získáte úhledný, prohledávatelný dokument připravený k archivaci nebo indexaci. Extra export do JSON vám poskytuje úplný přehled o výsledcích OCR, což otevírá možnosti pro analytiku nebo vlastní workflowy.
 
 Vyzkoušejte to, experimentujte s různými filtry a sledujte, jak se vaše pipeline pro automatizaci dokumentů stane mnohem plynulejší. Pokud narazíte na nějaké potíže, zanechte komentář – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

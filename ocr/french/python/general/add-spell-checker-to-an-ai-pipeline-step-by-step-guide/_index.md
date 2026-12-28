@@ -55,10 +55,6 @@ title: Ajouter un correcteur orthographique à un pipeline d'IA – guide étape
 url: /fr/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un correcteur orthographique à un pipeline d'IA – guide étape par étape
 
 Si vous devez **add spell checker** à un pipeline d'IA, ce tutoriel vous montre exactement comment le faire. Vous verrez comment définir un post processor, ajouter du post processing, et appliquer la vérification orthographique avec un minimum de code.
@@ -212,8 +208,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Améliorer la précision OCR avec la vérification orthographique dans les images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Post‑processing OCR – Obtenir les choix de caractères](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Comment utiliser AspOCR : filtres de prétraitement OCR d'image pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

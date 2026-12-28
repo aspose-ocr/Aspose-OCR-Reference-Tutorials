@@ -43,10 +43,6 @@ title: เรียกใช้โมเดลบน CPU – ลดการใ�
 url: /th/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รันโมเดลบน CPU – ลดการใช้หน่วยความจำ GPU ด้วย Aspose AI
 
 เคยสงสัยไหมว่าจะ **รันโมเดลบน CPU** อย่างไรเมื่อเซิร์ฟเวอร์ของคุณไม่มี GPU? หรืออาจกำลังต่อสู้กับข้อผิดพลาด out‑of‑memory บน GPU ที่มีขนาดเล็กและต้องการ **ลดการใช้หน่วยความจำ GPU** โดยไม่เสียความเร็วมากเกินไป ในคู่มือนี้เราจะพาไปทำขั้นตอนนั้นอย่างละเอียด: แนบ post‑processor, เริ่มต้น Aspose AI บน CPU, และปรับจำนวนชั้นของ GPU เพื่อลด footprint ของหน่วยความจำให้เล็กที่สุด
@@ -206,8 +202,3 @@ def switch_to_gpu(layers=12):
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

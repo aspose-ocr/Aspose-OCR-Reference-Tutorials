@@ -38,10 +38,6 @@ title: Cara mengenali teks dari gambar dengan Python menggunakan Aspose OCR
 url: /id/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengenali teks dari gambar python dengan Aspose OCR
 
 Jika Anda perlu **recognize text from image python**, tutorial ini menunjukkan solusi lengkap yang siap‑to‑run. Menggunakan Aspose OCR bersama dengan post‑processor AI opsional memberi Anda hasil berkualitas lebih tinggi tanpa meninggalkan ekosistem Python. Anda akan melihat cara mengonfigurasi unduhan model otomatis, mengatur folder cache khusus, dan menerapkan post‑processor kapitalisasi sederhana.
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Konversi Gambar ke Teks: Ekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Cara Menjalankan OCR pada Faktur – Ekstrak Teks dari Gambar dengan Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Konversi gambar ke teks: Ekstrak teks dari gambar dengan Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

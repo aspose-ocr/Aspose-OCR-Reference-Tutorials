@@ -47,10 +47,6 @@ title: Java'da Aspose.OCR kullanarak OCR için GPU'yu nasıl etkinleştirirsiniz
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.OCR ile OCR için GPU'yu nasıl etkinleştirirsiniz
 
 Java'da OCR için **GPU'yu nasıl etkinleştireceğinizi** öğrenmeniz gerekiyorsa, bu kılavuz size tam adımları gösterir. GPU hızlandırmasını etkinleştirmek, **görüntü metnini tanımanıza** birkaç kat daha hızlı olanak tanır; bu, toplu olarak **JPG dosyalarından metin çıkarmak** zorunda olduğunuzda çok önemlidir. Ayrıca **filtre ekleme**, **dil ayarlama** ve son sonucu alma konularını da ele alacağız.
@@ -288,8 +284,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java'da Aspose OCR Kullanarak Görüntüden Metin Okuma – Tam Kılavuz](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR ile Java'da Görüntü OCR Ön İşleme – Doğruluğu Artırma & Metin Çıkarma](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

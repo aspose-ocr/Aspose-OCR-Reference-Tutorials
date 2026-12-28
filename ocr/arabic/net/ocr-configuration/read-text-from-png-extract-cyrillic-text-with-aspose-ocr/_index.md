@@ -22,10 +22,6 @@ title: قراءة النص من PNG – استخراج النص السيريلي
 url: /ar/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة النص من PNG – استخراج النص السيريلي باستخدام Aspose OCR
 
 هل تحتاج إلى **قراءة النص من PNG** واستخراج الأحرف السيريليّة؟ في هذا الدليل سنوضح لك كيفية قراءة النص من PNG باستخدام Aspose OCR، استخراج النص السيريلي، و**تحويل الصورة إلى نص** في بضع أسطر فقط من C#.
@@ -195,8 +191,3 @@ class Program
 جرّب ذلك مع صور مختلفة، جرب خيارات `Settings`، وشاهد تطبيقاتك تصبح قابلة للبحث، متعددة اللغات، وأكثر ذكاءً.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

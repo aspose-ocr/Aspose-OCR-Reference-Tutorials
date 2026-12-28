@@ -22,10 +22,6 @@ title: c# ocr tutorial – Extract Text from Image and Convert Receipt to JSON
 url: /net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-convert-receipt-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Turn a Receipt Image into Structured JSON
 
 Ever wondered how to **extract text from image** files in C# without wrestling with low‑level pixel math? Maybe you’re building a bookkeeping app and need to pull line‑items from a scanned receipt. The good news is you don’t have to reinvent the wheel—Aspose OCR does the heavy lifting for you.
@@ -300,8 +296,3 @@ namespace ReceiptOcrDemo
 --- High‑confidence words (>90) ---
 Subtotal (confidence: 97), $45.00 (confidence: 95), ...
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

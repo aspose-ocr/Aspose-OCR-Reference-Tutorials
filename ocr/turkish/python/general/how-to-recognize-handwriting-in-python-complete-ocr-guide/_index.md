@@ -42,10 +42,6 @@ title: Python'da El Yazısını Tanıma – Tam OCR Rehberi
 url: /tr/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da El Yazısını Tanıma – Tam OCR Rehberi
 
 Telefonunuzdan çektiğiniz bir fotoğrafta **el yazısını nasıl tanıyacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, veri girişi için el yazısı notları, imzalar veya karalamaları çıkarmaları gerektiğinde aynı duvara çarpıyor. İyi haber? Birkaç satır Python kodu ile dağınık bir taramayı temiz, aranabilir metne dönüştürebilirsiniz.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Resimden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Resimden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

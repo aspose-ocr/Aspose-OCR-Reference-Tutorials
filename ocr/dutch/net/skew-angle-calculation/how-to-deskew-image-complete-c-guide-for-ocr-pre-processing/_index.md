@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten – Complete C#‑gids voor OCR‑voorverw
 url: /nl/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Complete C#‑gids voor OCR‑pre‑processing
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** die van een scanner komt en eruitziet als een scheve ansichtkaart? Je bent niet de enige. In veel real‑world projecten zijn de bronfoto’s scheef, ruisig of hebben ze een vlekkerige achtergrond, en dat laat OCR haperen.  
@@ -209,8 +205,3 @@ We hebben stap voor stap **hoe je een afbeelding rechtzet** behandeld, **hoe je 
 Klaar voor de volgende uitdaging? Probeer een map met gescande PDF’s door deze pipeline te voeren, of experimenteer met verschillende ruisverwijderingsinstellingen om te zien hoe ze de vertrouwensscores beïnvloeden. Hoe meer je speelt met de parameters, hoe beter je de afwegingen tussen snelheid en nauwkeurigheid begrijpt.
 
 Heb je vragen of een lastig beeld dat nog steeds niet meewerkt? Laat een reactie achter, en laten we samen het probleem oplossen. Veel programmeerplezier, en moge je OCR‑resultaten altijd kristalhelder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

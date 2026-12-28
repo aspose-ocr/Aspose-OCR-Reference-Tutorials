@@ -55,10 +55,6 @@ title: AsposeAI modellkonfiguráció létrehozása – Lépésről lépésre út
 url: /hu/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI modellkonfiguráció létrehozása – Teljes útmutató
 
 Gondoltad már, hogyan **hozhatsz létre AsposeAI modellkonfigurációt** anélkül, hogy végtelen dokumentációban kellene kutakodni? Nem vagy egyedül. Sok OCR projektben a modellfájlok hiányoznak, vagy manuálisan kell őket másolni, ami gyorsan fájdalmas ponttá válik.  
@@ -299,8 +295,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

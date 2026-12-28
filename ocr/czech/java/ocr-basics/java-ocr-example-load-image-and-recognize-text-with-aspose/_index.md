@@ -42,10 +42,6 @@ title: Příklad OCR v Javě – Načtení obrázku a rozpoznání textu pomocí
 url: /cs/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR příklad – Načtení obrázku a rozpoznání textu pomocí Aspose
 
 Už jste se někdy zamysleli, jak **java ocr example** rychlý způsob, jak vytáhnout text z obrázku? Nejste jediní – vývojáři neustále potřebují převádět naskenované účtenky, občanské průkazy nebo dokonce screenshoty na editovatelné řetězce. Dobrá zpráva? S Aspose.OCR pro Java můžete načíst obrázek, spustit OCR a získat čistý text během několika řádků.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [rozpoznat textový obrázek pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

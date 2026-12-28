@@ -21,10 +21,6 @@ title: Aspose OCR 示例 – 在 C# 中启用拼写检查并修复错误
 url: /zh/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 示例 – 在 C# 中启用拼写检查并修复错误
 
 是否曾需要一个 **Aspose OCR 示例**，不仅能够从图像中读取文本，还能清理那些恼人的拼写错误？你并非唯一遇到这种情况的人。在许多实际项目中，原始 OCR 输出充斥着拼写错误，尤其是当源图像包含低对比度字体或手写笔记时。  
@@ -207,8 +203,3 @@ namespace AsposeOcrDemo
 准备好下一步了吗？尝试将语言切换为西班牙语，处理多页 PDF，或将输出集成到可搜索的 Azure Cognitive Search 索引中。模式相同——只需调整语言标识并可能扩展自定义词典即可。
 
 如果你觉得本指南有帮助，请在 GitHub 上给它加星，分享给团队成员，或在下方留言。祝编码愉快，愿你的 OCR 结果永远无误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

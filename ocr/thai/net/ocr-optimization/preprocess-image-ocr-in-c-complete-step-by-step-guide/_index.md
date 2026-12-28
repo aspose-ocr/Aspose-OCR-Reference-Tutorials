@@ -22,10 +22,6 @@ title: การเตรียมภาพ OCR ด้วย C# – คู่ม
 url: /th/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพ OCR ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **preprocess image OCR** เพราะรูปสแกนของคุณกลับให้ข้อความเป็นอักขระผสมกันหรือเปล่า? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายโครงการจริง—เช่น ใบเสร็จ, บัตรประชาชน, หรือโน้ตมือเขียน—ภาพดิบมักไม่พร้อมสำหรับการจดจำโดยตรง ข่าวดีคือ ขั้นตอนการเตรียมภาพง่าย ๆ สามารถเพิ่มความแม่นยำได้อย่างมาก และคุณสามารถทำทั้งหมดนี้ใน C# ด้วย Aspose.OCR
@@ -243,8 +239,3 @@ Binarization แปลงภาพเป็นสีดำ‑ขาวล้ว�
 Happy coding, and may your OCR always read clean! 
 
 ![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Bild aus Bytes laden – Vollständiger Python‑OCR‑Leitfaden
 url: /de/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild aus Bytes laden – Vollständiger Python OCR Leitfaden
 
 Haben Sie jemals **load image from bytes** in Python benötigt, waren sich aber nicht sicher, wie Sie den Text daraus erhalten? Sie sind nicht allein. In vielen realen Projekten erhalten Sie Bilder als rohe Byte‑Streams – denken Sie an API‑Antworten, Nachrichtenwarteschlangen oder Datenbank‑Blobs – und der nächste Schritt ist normalerweise, **extract text from image**.  
@@ -211,8 +207,3 @@ Fühlen Sie sich frei, den Code anzupassen, Logging hinzuzufügen oder ihn in ei
 --- 
 
 *Viel Spaß beim Coden, und mögen Ihre Bytes stets in lesbaren Text verwandelt werden!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

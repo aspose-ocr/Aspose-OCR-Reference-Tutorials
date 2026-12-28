@@ -23,10 +23,6 @@ title: تحسين دقة التعرف الضوئي على الأحرف في C# �
 url: /ar/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين دقة OCR في C# باستخدام Aspose – دليل خطوة بخطوة
 
 هل تساءلت يومًا كيف **تحسن دقة OCR** عندما تستخرج النص من المستندات الممسوحة ضوئيًا؟ لست وحدك. في العديد من المشاريع الواقعية يواجه محرك OCR ضوضاء، صفحات مائلة، أو أبجديات غير لاتينية، وتظهر النتائج كعبث بدلاً من بيانات مفيدة.  
@@ -169,8 +165,3 @@ Console.WriteLine(ocrResult);
 جرّب الشيفرة مع صورك الخاصة، واختبر مرشحات ما قبل المعالجة، وستلاحظ سريعًا كيف يمكن لتعديلات بسيطة أن تُحدث فرقًا كبيرًا في الدقة. هل تحتاج إلى معالجة PDFs أو TIFFs أو مستندات متعددة الصفحات؟ نفس المبادئ تنطبق—فقط قدّم التدفق المناسب إلى `Recognize`.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالبلور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

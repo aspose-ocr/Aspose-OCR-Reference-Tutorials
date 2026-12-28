@@ -31,10 +31,6 @@ title: Extrahování textu z obrázků v Pythonu – Kompletní průvodce dávko
 url: /cs/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázků v Pythonu – Kompletní průvodce hromadným OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázků**, ale nebyli jste si jisti, kde začít? Nejste sami — vývojáři neustále čelí výzvě převádět naskenované PDF, vyfocené účtenky nebo snímky obrazovky na prohledávatelný text. V tomto tutoriálu projdeme kompletním, připraveným k spuštění příkladem, který ukazuje, jak **převést naskenované obrázky na text**, rozpoznat text z fotografií a dokonce **list image files python**‑style. Na konci budete mít znovupoužitelný skript, který zpracuje celý adresář najednou.
@@ -263,8 +259,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

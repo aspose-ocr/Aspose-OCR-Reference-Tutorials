@@ -46,10 +46,6 @@ title: Java에서 배치 OCR을 사용하여 이미지에서 텍스트 추출하
 url: /ko/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 배치 OCR로 이미지에서 텍스트 추출하는 방법
 
 If you need to **extract text from images** quickly and without writing a loop for each file, batch OCR is the answer. In many real‑world projects you receive a folder full of scans—PNG receipts, JPG screenshots, or multi‑page TIFFs—and you must turn them into searchable text. Aspose OCR lets you do exactly that with a single method call that processes PNG, JPG, and TIFF files together, saving both development time and CPU cycles.
@@ -300,11 +296,3 @@ A: Individual image files up to 200 MB are supported; larger files should be s
 - [이미지에서 텍스트 추출 – Java용 OCR 기본](/ocr/java/ocr-basics/)
 - [Java에서 배치 OCR 완전 가이드 – 텍스트 추출](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Java에서 이미지 OCR 전처리 – 정확도 향상 및 텍스트 추출](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

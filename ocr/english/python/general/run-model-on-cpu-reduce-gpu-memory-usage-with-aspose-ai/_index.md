@@ -43,10 +43,6 @@ title: Run Model on CPU – Reduce GPU Memory Usage with Aspose AI
 url: /python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run Model on CPU – Reduce GPU Memory Usage with Aspose AI
 
 Ever wondered how to **run model on CPU** when your server has no GPU handy? Or maybe you’re battling out‑of‑memory errors on a modest GPU and need to **reduce GPU memory usage** without sacrificing too much speed. In this guide we’ll walk through exactly that: attaching a post‑processor, initializing Aspose AI on the CPU, and fine‑tuning the number of GPU layers to keep memory footprints tiny.
@@ -199,17 +195,10 @@ Armed with these techniques you can keep your inference pipelines lightweight, a
 
 Got questions about a specific model architecture or need help tweaking the layer count for a
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

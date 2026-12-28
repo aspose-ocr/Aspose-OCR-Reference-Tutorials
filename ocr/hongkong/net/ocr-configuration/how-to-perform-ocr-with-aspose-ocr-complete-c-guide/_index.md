@@ -49,10 +49,6 @@ title: 如何使用 Aspose.OCR 進行光學字符辨識 – 完整 C# 指南
 url: /zh-hant/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.OCR 執行 OCR – 完整 C# 指南
 
 有沒有想過 **如何執行 OCR** 於掃描的發票，而不需要編寫大量樣板程式碼？你並不孤單。許多開發者在需要從影像中擷取文字時會卡關，尤其當下游格式必須是 JSON 以便輕鬆使用時。
@@ -238,8 +234,3 @@ OCR complete! JSON saved to C:\Invoices\invoice.json
 - [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR 於 C# 提取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

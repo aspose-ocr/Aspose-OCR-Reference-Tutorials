@@ -70,12 +70,6 @@ url: /ja/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET を使用した画像からのテキスト一括抽出
 
 ## はじめに
@@ -215,10 +209,3 @@ A: コミュニティや専門家から迅速なサポートを受けられる [
 - [Aspose.OCR for .NET を使用した画像からテキストを抽出する方法](/ocr/net/text-recognition/get-recognition-result/)
 - [画像からテキストを抽出 – Aspose.OCR の OCR 設定](/ocr/net/ocr-settings/)
 - [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

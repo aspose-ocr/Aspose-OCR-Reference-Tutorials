@@ -22,10 +22,6 @@ title: Cách chạy OCR và tiền xử lý hình ảnh – Trích xuất văn b
 url: /vi/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chạy OCR – Hướng Dẫn Toàn Diện để Trích Xuất Văn Bản từ Hình Ảnh
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một mẫu quét lộn xộn và nhận được văn bản sạch, có thể tìm kiếm chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, hình ảnh thô đầy các đốm, ánh sáng không đồng đều và những khuyết điểm khác khiến OCR “ra khỏi hộp” gặp khó khăn.  
@@ -174,8 +170,3 @@ Những mở rộng này cho phép bạn mở rộng giải pháp từ một m�
 Chúng ta đã bao quát **cách chạy OCR** từ đầu đến cuối, trình bày **cách tiền xử lý ảnh** để **giảm nhiễu**, và minh họa **cách trích xuất văn bản từ ảnh** bằng một script sạch, có thể tái sử dụng. Bài học chính? Một vài bộ lọc đơn giản — binarization và median blur — có thể biến một bản quét nhiễu thành nguồn dữ liệu đáng tin cậy, giúp bạn tiết kiệm hàng giờ công việc dọn dẹp thủ công.
 
 Hãy chạy script với tài liệu của riêng bạn, tinh chỉnh các ngưỡng, và quan sát độ chính xác tăng lên. Khi đã sẵn sàng, khám phá xử lý hàng loạt hoặc tích hợp kết quả vào cơ sở dữ liệu để lưu trữ có thể tìm kiếm. Chúc lập trình vui vẻ, và mong OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

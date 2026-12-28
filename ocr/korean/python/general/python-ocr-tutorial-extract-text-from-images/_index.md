@@ -22,10 +22,6 @@ title: Python OCR 튜토리얼 – 이미지에서 텍스트 추출하기
 url: /ko/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 튜토리얼 – 이미지에서 텍스트 추출
 
 영수증 사진 같은 지저분한 이미지를 깔끔하고 검색 가능한 텍스트로 바꾸고 싶으신가요? 혼자만 그런 것이 아닙니다. 제 경험에 따르면 가장 큰 장애물은 OCR 엔진 자체가 아니라 이미지를 올바른 형식으로 준비하고 텍스트를 끊김 없이 추출하는 과정입니다.  
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 다양한 이미지 형식, 대비 조정, 언어 전환 등을 실험해 보세요. OCR 분야는 넓고, 지금 익힌 기술은 문서 자동화 프로젝트의 탄탄한 기반이 됩니다.
 
 Happy coding, and may your text always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية إجراء OCR للغة العربية في C# – دليل خ
 url: /ar/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الأحرف العربية في C# – دليل برمجة كامل
 
 هل تساءلت يومًا **كيف تقوم بالتعرف الضوئي على الأحرف العربية** في تطبيق .NET؟ في هذا الدرس سنستعرض الخطوات الدقيقة **لاستخراج النص العربي** من صورة باستخدام Aspose OCR. سواء كنت تبني ماسحًا متعدد اللغات أو تحتاج فقط إلى سحب لافتات عربية إلى قاعدة بيانات، فإن العملية بسيطة جدًا بمجرد توفر المكونات اللازمة.
@@ -217,8 +213,3 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشكلة، اترك تعليقًا أدناه أو راجع وثائق Aspose.OCR للمزيد من خيارات التكوين المتقدمة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

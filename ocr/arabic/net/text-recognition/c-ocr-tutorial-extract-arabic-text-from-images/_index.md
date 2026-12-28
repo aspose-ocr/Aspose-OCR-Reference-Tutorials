@@ -22,10 +22,6 @@ title: دليل OCR بلغة C# – استخراج النص العربي من ا
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – استخراج النص العربي من الصور
 
 هل احتجت يومًا إلى **c# ocr tutorial** يعمل فعليًا على المستندات العربية؟ لست وحدك. في العديد من المشاريع نواجه صعوبة عند محاولة **extract arabic text** من صورة ممسوحة ضوئيًا، وتفشل المقاطع البرمجية المعتادة “image to text c#” إما في التعرف على اللغة أو تتطلب إعدادات معقدة.  
@@ -211,8 +207,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 هل لديك أسئلة أو صورة صعبة لا تتعاون؟ اترك تعليقًا، وسنحل المشكلة معًا. برمجة سعيدة، واستمتع بتحويل الصور إلى نص قابل للبحث!
 
 ![دروس c# OCR استخراج النص العربي من الصورة](https://example.com/placeholder-image.jpg "دروس c# OCR – استخراج النص العربي من الصورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

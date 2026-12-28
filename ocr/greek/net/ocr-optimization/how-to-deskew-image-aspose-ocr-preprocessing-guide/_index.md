@@ -25,10 +25,6 @@ title: πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να διορθώσετε την κλίση εικόνας – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση εικόνας** πριν τη δώσετε σε μια μηχανή OCR; Δεν είστε οι μόνοι. Μια λοξή σάρωση ή μια φωτογραφία τραβηγμένη υπό γωνία μπορεί να «σπάσει» την αναγνώριση κειμένου, αφήνοντάς σας με ακατάληπτο αποτέλεσμα.  
@@ -219,8 +215,3 @@ class PreprocessDemo
 Έχετε ερωτήσεις ή κάποιο παράξενο edge case; Αφήστε ένα σχόλιο και ας το λύσουμε μαζί. Καλό coding!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Mengoreksi Kemiringan Gambar untuk OCR – Panduan C# Langkah demi L
 url: /id/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Tutorial Lengkap OCR C#
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** sehingga mesin OCR Anda benar‑benar membaca teks? Anda tidak sendirian. Dalam banyak proyek dunia nyata—kwitansi yang dipindai, kontrak yang difoto, atau kwitansi blur dari kamera ponsel—gambar tidak selalu tegak lurus. Halaman yang miring mengacaukan pengenalan karakter, dan hasilnya menjadi rangkaian karakter tak terbaca.
@@ -251,8 +247,3 @@ Masing‑masing dapat disisipkan ke dalam rantai `FilterBuilder` yang sama, memb
 ## Kesimpulan
 
 Kami telah membahas semua yang perlu Anda ketahui tentang **bagaimana cara mengoreksi kemiringan gambar** untuk OCR, mengapa penyesuaian kontras adalah cara murah namun kuat untuk **meningkatkan akurasi OCR**, dan bagaimana **mengenali teks dari gambar** menggunakan pipeline bersih yang dapat dipakai ulang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

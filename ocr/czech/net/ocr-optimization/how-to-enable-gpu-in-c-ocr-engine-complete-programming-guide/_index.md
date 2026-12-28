@@ -31,10 +31,6 @@ title: Jak povolit GPU v OCR enginu C# – kompletní programovací průvodce
 url: /cs/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU v OCR enginu C# – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli **jak povolit GPU**, když spouštíte OCR úlohu v C#? Nejste jediní – vývojáři neustále narazí na pomalé zpracování pouze na CPU, zejména u skenů s vysokým rozlišením.  
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR obrázku – Proveďte OCR na obrázku v OCR rozpoznávání obrazu](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrazu](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

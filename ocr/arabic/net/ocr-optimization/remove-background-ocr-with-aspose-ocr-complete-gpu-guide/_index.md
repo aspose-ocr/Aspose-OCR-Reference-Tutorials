@@ -23,10 +23,6 @@ title: إزالة الخلفية من OCR باستخدام Aspose OCR – دلي
 url: /ar/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة خلفية OCR باستخدام Aspose OCR – دليل GPU الكامل
 
 هل تساءلت يومًا كيف **remove background ocr** عندما تحتاج إلى استخراج النص من مسح ضوضائي؟ لست وحدك. في العديد من المشاريع الواقعية يسبب الفوضى الخلفية أن تكون نتائج OCR شبه غير قابلة للقراءة، وتصبح عملية المعالجة على CPU فقط بطيئة جدًا. يوضح هذا الدليل طريقة سريعة مدعومة بالـ GPU لـ *remove background ocr* وتحصل على نص نظيف من الصورة.
@@ -208,8 +204,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.tif"))
 لقد أتقنت الآن **remove background ocr** باستخدام Aspose OCR على الـ GPU. باختيار جهاز الـ GPU المناسب، وتكوين خط أنابيب **preprocess image ocr** المستهدف، وتشغيل خطوة التعرف، يمكنك استخراج بيانات **extract text image** من المسحات الضوضائية بثقة. المثال القابل للتنفيذ أعلاه يمنحك أساسًا قويًا لبناء خطوط معالجة مستندات أكبر، سواء كنت تتعامل مع عقود، فواتير، أو صور أرشيفية.
 
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذا النهج مع أدوات تحويل PDF من Aspose OCR لمعالجة ملفات PDF كاملة، أو استكشف تدفقات GPU المتوازية لتحقيق إنتاجية هائلة. السماء هي الحد — برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: โหลดไฟล์รูปภาพและดึงข้อค�
 url: /th/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดไฟล์รูปภาพและดึงข้อความจากใบเสร็จด้วย GPU OCR ใน C#
 
 เคยต้อง **load image file** แล้วดึงข้อความที่ตรงจากใบเสร็จแต่รู้สึกติดขัดที่ขั้นตอน OCR หรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลายประเภท—เช่น ตัวติดตามค่าใช้จ่าย ระบบสินค้าคงคลัง หรือแม้แต่บอทสแกนใบเสร็จแบบง่าย—ความสามารถในการอ่านภาพใบเสร็จอย่างรวดเร็วสามารถเปลี่ยนเกมได้  
@@ -231,8 +227,3 @@ gpuEngine.Language = OcrLanguage.French;
 ตอนนี้คุณได้เชี่ยวชาญพื้นฐานแล้ว ลองสำรวจต่อ:
 
 * **Fine‑tuning OCR accuracy** – ทดลองกับ `gpuEngine.RecognitionOptions` เช่น `EnableDeskew` หรือ `ContrastEnhancement`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

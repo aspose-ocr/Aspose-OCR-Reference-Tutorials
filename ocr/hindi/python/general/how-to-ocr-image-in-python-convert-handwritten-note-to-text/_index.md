@@ -23,10 +23,6 @@ title: Python में इमेज को OCR कैसे करें – �
 url: /hi/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में इमेज को OCR कैसे करें – हस्तलिखित नोट को टेक्स्ट में बदलें
 
 क्या आप कभी यह सोचते रहे हैं कि **how to OCR image** फ़ाइलों में मौजूद गड़बड़ हस्तलेख को कैसे पढ़ा जाए? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन किए गए नोट को संपादन योग्य टेक्स्ट में बदलने में दिक्कत होती है, खासकर जब नोट टाइप किए हुए की बजाय खुरदरा लिखा हो। अच्छी खबर? कुछ ही पंक्तियों के Python कोड से आप इमेज फ़ाइलों से टेक्स्ट निकाल सकते हैं, नोट को टेक्स्ट में बदल सकते हैं, और यहाँ तक कि हस्तलिखित अक्षरों के लिए इंजन को फाइन‑ट्यून भी कर सकते हैं।
@@ -265,8 +261,3 @@ print(result.text)
 ## निष्कर्ष
 
 हमने Python में **how to OCR image** का मूल प्रश्न उत्तर दिया, **extract text from image** कैसे करें दिखाया, और एक संक्षिप्त **python OCR example** का उपयोग करके **convert note to text** का व्यावहारिक तरीका प्रस्तुत किया। इंजन को स्विच करके
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

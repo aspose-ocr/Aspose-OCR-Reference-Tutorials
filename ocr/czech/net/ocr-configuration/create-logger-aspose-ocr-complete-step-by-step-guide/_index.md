@@ -48,10 +48,6 @@ title: Vytvořte logger Aspose OCR – Kompletní průvodce krok za krokem
 url: /cs/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření loggeru Aspose OCR – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit logger Aspose OCR**, ale nebyli jste si jisti, kde se logger ve AI pipeline hodí? Nejste sami. V mnoha reálných projektech OCR engine odvádí těžkou práci, ale bez správného loggeru vám unikají cenné diagnostické informace, zejména když přidáte **Aspose OCR AI** spell‑check post‑processor.
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
 - [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

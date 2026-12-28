@@ -23,10 +23,6 @@ title: Vytvořte prohledávatelný PDF – Kompletní C# průvodce pro převod o
 url: /cs/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF – Kompletní průvodce v C#
 
 Potřebujete **vytvořit prohledávatelné pdf** ze skenovaného obrázku? Nejsi jediný, kdo se díval na obrovský PNG a přemýšlel, jak ho převést na lehký, textově prohledávatelný dokument. Dobrou zprávou je, že s Aspose.OCR to můžete udělat během několika řádků a zároveň se naučíte, jak **compress PDF images**, **embed fonts PDF**, a **recognize text image** bez potíží.
@@ -211,8 +207,3 @@ Probrali jsme vše, co potřebujete k **create searchable pdf** souborům z obr�
 Jste připraveni na další krok? Zkuste přidat vodoznak, sloučit více prohledávatelných PDF nebo integrovat tuto rutinu do webového API, aby uživatelé mohli nahrávat skeny a okamžitě získat prohledávatelná PDF. Možnosti jsou neomezené a s pevnými základy vám rozšíření workflow přijde snadné.
 
 Šťastné kódování a ať vaše PDF zůstávají malé, prohledávatelné a dokonale vykreslené!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

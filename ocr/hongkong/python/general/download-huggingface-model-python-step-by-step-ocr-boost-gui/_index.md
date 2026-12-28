@@ -23,10 +23,6 @@ title: 下載 huggingface 模型 Python – 一步一步 OCR 加速指南
 url: /zh-hant/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 下載 huggingface model python – 完整 OCR 增強教學
 
 有沒有試過 **download HuggingFace model python**，卻感到有點迷惘？你並不是唯一遇到這種情況的人。在許多專案中，最大的瓶頸往往是把合適的模型下載到本機，然後讓 OCR 結果真正可用。
@@ -180,8 +176,3 @@ for filename in os.listdir(image_folder):
 接下來可以嘗試換成不同的 HuggingFace 模型、實驗其他語言套件，或將清理過的文字輸入下游的 NLP 流程（例如發票項目實體抽取）。只要有想法，基礎已經打好。
 
 有任何問題或遇到仍讓 OCR 卡住的難題圖片嗎？在下方留言，我們一起排除。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

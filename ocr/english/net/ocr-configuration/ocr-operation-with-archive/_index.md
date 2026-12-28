@@ -49,10 +49,6 @@ url: /net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract text using OCR from ZIP archives with Aspose.OCR for .NET
 
 In this tutorial you’ll discover **how to extract text using OCR from ZIP archives** with Aspose.OCR for .NET. Whether you need to turn scanned pictures into searchable strings, build a bulk‑image ingestion pipeline, or create a searchable document store, the steps below cover everything—from installing the library to printing the recognized text for every image inside a ZIP file.
@@ -241,11 +237,3 @@ A: Each `RecognitionResult` includes a `Confidence` property (0‑100 %). You 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images – OCR Settings with Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

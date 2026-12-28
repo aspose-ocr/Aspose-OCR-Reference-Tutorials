@@ -22,10 +22,6 @@ title: Create Searchable PDF in C# – Combine Images Vertically
 url: /net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF in C# – Combine Images Vertically
 
 Ever needed to **create searchable PDF** from a handful of scanned PNGs but weren’t sure where to start? You’re not alone. In many document‑automation projects the biggest pain point is turning a stack of image files into one tidy, searchable PDF that you can index and share.  
@@ -220,8 +216,3 @@ We’ve covered everything you need to **create searchable PDF** from a collecti
 Give it a spin, experiment with different filters, and watch your document‑automation pipeline become a lot smoother. If you run into any quirks, drop a comment—happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

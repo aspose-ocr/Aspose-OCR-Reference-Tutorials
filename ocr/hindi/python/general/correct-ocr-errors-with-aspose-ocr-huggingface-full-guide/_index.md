@@ -21,10 +21,6 @@ title: Aspose OCR और HuggingFace के साथ OCR त्रुटिय�
 url: /hi/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR त्रुटियों को सुधारें – पूर्ण Aspose OCR & HuggingFace ट्यूटोरियल
 
 क्या आपको कभी **OCR त्रुटियों को सुधारने** की ज़रूरत पड़ी लेकिन कच्चे आउटपुट के बाद अटके रहे? आप अकेले नहीं हैं। कई डेवलपर्स स्कैन किए गए दस्तावेज़ों से टेक्स्ट निकालते समय गड़बड़ अक्षरों का सामना करते हैं, विशेष रूप से जब स्रोत में हस्तलेख या कम‑कॉन्ट्रास्ट फ़ॉन्ट होते हैं।
@@ -186,8 +182,3 @@ ai_processor.free_resources()
 - सुधारे गए टेक्स्ट को डाउनस्ट्रीम NLP कार्यों (सारांश, एंटिटी एक्सट्रैक्शन) के साथ संयोजित करना।
 
 कोडिंग का आनंद लें, और आपकी OCR परिणाम त्रुटिरहित हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

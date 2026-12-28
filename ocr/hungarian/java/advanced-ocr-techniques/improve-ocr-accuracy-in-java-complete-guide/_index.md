@@ -47,10 +47,6 @@ title: Az OCR pontosságának javítása Java-ban – Teljes útmutató
 url: /hu/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban az OCR pontosságának javítása – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **javítható az OCR pontossága**, ha régi könyvszkennel vagy homályos nyugtákkal dolgozol? Nem vagy egyedül. Sok valós projektben az OCR motor nyers kimenete titokzatos káoszként jelenik meg, és ez általában azért van, mert a képet nem előfeldolgozták megfelelően, mielőtt **perform OCR image**-t hajtanál végre.  
@@ -257,8 +253,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Szöveg felismerése képen az Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

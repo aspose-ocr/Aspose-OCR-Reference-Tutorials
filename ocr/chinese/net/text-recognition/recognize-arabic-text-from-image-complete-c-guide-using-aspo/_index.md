@@ -59,10 +59,6 @@ title: 从图像识别阿拉伯文字 – 使用 Aspose OCR 的完整 C# 指南
 url: /zh/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过 Aspose OCR 识别图像中的阿拉伯文字 – 完整 C# 指南
 
 是否曾经想要 **从图像中识别阿拉伯文字**，却在第一行代码就卡住了？你并不是唯一遇到这种情况的人。在许多实际应用中——收据扫描、标识翻译或多语言聊天机器人——准确提取阿拉伯字符是必不可少的功能。
@@ -286,7 +282,6 @@ Vietnamese: Hoá đơn: 12345
 
 祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索在项目中的替代实现方式。
@@ -294,8 +289,3 @@ Vietnamese: Hoá đơn: 12345
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

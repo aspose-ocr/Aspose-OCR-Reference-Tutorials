@@ -20,10 +20,6 @@ title: C#でOCRからJSONを保存する方法 – ステップバイステッ�
 url: /ja/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR から JSON を保存する方法 – 完全チュートリアル
 
 C# で OCR の結果から JSON を保存することは、スキャンした書類を構造化データに変換する際によくあるニーズです。このガイドでは、画像からテキストを抽出し、JSON に変換し、最後に C# スタイルで JSON ファイルを書き出す方法を正確に示します—余計な説明はなく、実用的なソリューションだけです。
@@ -246,8 +242,3 @@ class JsonExport
 Now that you know **how to save json**, you might want to:
 
 - **Store the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

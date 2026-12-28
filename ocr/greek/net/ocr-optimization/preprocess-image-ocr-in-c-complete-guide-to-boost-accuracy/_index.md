@@ -24,10 +24,6 @@ title: Προεπεξεργασία OCR εικόνας σε C# – Πλήρης 
 url: /el/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία OCR Εικόνας σε C# – Πλήρης Οδηγός για Βελτίωση της Ακρίβειας
 
 Έχετε αναρωτηθεί ποτέ πώς να **preprocess image OCR** ώστε η εξαγωγή κειμένου να είναι ακριβής; Δεν είστε ο μόνος. Μια θορυβώδης, λοξή φωτογραφία μπορεί να μετατρέψει μια τέλεια μηχανή OCR σε ένα παιχνίδι εικασίας, και αυτό είναι απογοητευτικό όταν χρειάζεστε αξιόπιστα δεδομένα γρήγορα. Σε αυτό το tutorial θα περάσουμε βήμα-βήμα μια πρακτική λύση που όχι μόνο *loads image C#* αλλά επίσης **improve OCR accuracy** εφαρμόζοντας έξυπνα φίλτρα πριν **run OCR on image** αρχεία.
@@ -183,8 +179,3 @@ The quick brown fox jumps over the lazy dog.
 Καλό κώδικα, και να είναι πάντα το OCR σας κρυστάλλινα καθαρό!
 
 ![παράδειγμα προεπεξεργασίας OCR εικόνας](/images/ocr-preprocess-example.png "Εικονογράφηση των βημάτων προεπεξεργασίας για OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

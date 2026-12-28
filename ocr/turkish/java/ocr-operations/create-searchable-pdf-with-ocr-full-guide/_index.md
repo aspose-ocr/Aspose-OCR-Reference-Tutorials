@@ -45,10 +45,6 @@ title: OCR ile Aranabilir PDF Oluşturma – Tam Kılavuz
 url: /tr/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR ile Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Tarama görüntülerinden oluşan bir topluluktan **aranabilir PDF** oluşturmanız gerektiğinde, hangi ayarları değiştirmeniz gerektiğinden emin olmadınız mı? Tek başınıza değilsiniz—çoğu geliştirici, çıktının devasa ve okunamaz bir yığın haline gelmesiyle aynı duvara çarpıyor.  
@@ -214,8 +210,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Görüntüleri PDF C#'a Dönüştür – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

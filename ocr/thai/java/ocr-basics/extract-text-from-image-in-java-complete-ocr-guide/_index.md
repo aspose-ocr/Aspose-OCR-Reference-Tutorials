@@ -49,10 +49,6 @@ title: ดึงข้อความจากภาพใน Java – คู่
 url: /th/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพใน Java – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้องการ **extract text from image** แต่ไม่แน่ใจว่าจะเลือกไลบรารี Java ตัวไหน? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำการดิจิไทซ์ใบเสร็จ, สแกน PDF, หรือสร้างคลังข้อมูลที่ค้นหาได้ การดึงข้อความออกจาก PNG เป็นปัญหาประจำวันของนักพัฒนาหลายคน
@@ -318,8 +314,3 @@ public class OcrDemo {
 - [สกัดข้อความจากรูปภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: แปลงรูปภาพเป็นข้อความด้วย Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

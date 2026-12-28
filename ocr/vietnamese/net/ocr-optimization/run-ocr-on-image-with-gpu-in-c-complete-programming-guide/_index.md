@@ -25,10 +25,6 @@ title: Chạy OCR trên hình ảnh với GPU trong C# – Hướng dẫn lập 
 url: /vi/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh với GPU trong C# – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ cần **run OCR on image** nhưng thấy phiên bản CPU chậm đến mức đau đớn? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét hoá đơn hoặc kho lưu trữ tài liệu quy mô lớn—điểm nghẽn là chính engine OCR.  
@@ -277,8 +273,3 @@ class GpuExample
 ## Kết luận
 
 Bạn giờ đã có một **complete, end‑to‑end solution** để **run OCR on image**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /vi/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng Văn bản PDF với Aspose.OCR cho Java
 
 ## Giới thiệu
@@ -203,10 +197,3 @@ Mở khóa khả năng chuyển đổi hàng loạt hình ảnh thành văn bả
 Mở khóa khả năng tạo PDF có thể tìm kiếm nhanh chóng bằng Aspose OCR, hướng dẫn chi tiết từng bước để chuyển đổi tài liệu.
 
 ### [Tải xuống tất cả tài nguyên và gói ngôn ngữ trong C# – hướng dẫn đầy đủ](./download-all-resources-and-language-packs-in-c-complete-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

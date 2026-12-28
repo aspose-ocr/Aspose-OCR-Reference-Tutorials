@@ -25,10 +25,6 @@ title: تنفيذ التعرف الضوئي على الأحرف في الصور�
 url: /ar/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة وتحويلها إلى EPUB – دليل C# كامل
 
 هل احتجت يومًا إلى **إجراء OCR على صورة** ولكنك لم تكن متأكدًا من كيفية الحصول على النص بصيغة كتاب إلكتروني قابل للقراءة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكون لديهم صفحة ممسوحة ضوئيًا (غالبًا ملف .TIF) ويرغبون في تحويلها إلى EPUB نظيف دون الحاجة إلى النسخ واللصق يدويًا.  
@@ -271,8 +267,3 @@ class Program
 من هنا يمكنك توسيع الحل لمعالجة دفعات من الكتب بالكامل، إضافة غلاف، دمج خطوط، أو حتى دمجه في واجهة برمجة تطبيقات ويب. جميع اللبنات الأساسية موجودة الآن، ولديك مرجع موثوق يمكنك الإشارة إليه للمساعدات الذكية.
 
 **ما التالي؟** جرّب إضافة حلقة تمر عبر مجلد من ملفات TIFF، تجمع نتائج OCR في فصول EPUB متعددة، أو تجربة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

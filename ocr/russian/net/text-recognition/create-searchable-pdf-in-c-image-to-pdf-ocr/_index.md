@@ -25,10 +25,6 @@ title: Создание поискового PDF в C# – изображен�
 url: /ru/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF в C# – Изображение в PDF OCR
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из отсканированного документа, но вы не знали, с чего начать? Вы не одиноки. Во многих офисных процессах поисковый PDF — это разница между тупиковой файлом и поисковым архивом.  
@@ -241,8 +237,3 @@ pdfDoc.Save(outputPdfPath);
 
 * **Convert TIFF to PDF** для не‑поисковых архивов (просто пропустите шаг OCR).  
 * Поэкспериментируйте с **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

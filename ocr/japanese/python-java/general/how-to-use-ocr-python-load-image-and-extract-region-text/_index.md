@@ -40,10 +40,6 @@ title: OCR Pythonの使い方：画像を読み込んで領域のテキストを
 url: /ja/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Python の使い方: 画像を読み込み、領域テキストを抽出する
 
 **How to use OCR in Python** は思ったより簡単です。スキャンした請求書を見て、ページ全体を解析せずに請求書番号だけを取得したいと思ったことはありませんか？同じ悩みを抱える開発者は多く、光学文字認識に初めて触れるときにこの壁にぶつかります。このガイドでは、OCR 用に画像を読み込み、矩形を定義し、その領域のテキストを認識し、最終的に領域テキストを抽出する手順を解説します。最後まで読めば、必要なテキストの一部を抽出できる実行可能なスクリプトが手に入ります。
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR で矩形を準備して画像からテキスト抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

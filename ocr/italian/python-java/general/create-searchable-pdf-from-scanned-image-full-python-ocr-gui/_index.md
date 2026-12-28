@@ -32,10 +32,6 @@ title: Crea PDF Ricercabile da Immagine Scansionata – Guida Completa OCR in Py
 url: /it/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da Immagine Scansionata – Guida Completa OCR in Python
 
 Ti sei mai chiesto come **creare PDF ricercabile** da un'immagine scansionata senza pagare software costosi? Non sei l'unico. In molti uffici, i PDF arrivano come immagini piatte—difficili da cercare, impossibili da copiare‑incollare, e un incubo per gli audit di conformità. La buona notizia? Con poche righe di Python puoi trasformare quel PNG statico in un PDF completamente ricercabile, e il processo è più semplice di quanto pensi.
@@ -265,8 +261,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come eseguire OCR su PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Converti Immagini in PDF C# – Salva Risultato OCR Multi‑pagina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Riconoscimento OCR di Documenti PDF in Aspose.OCR per Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

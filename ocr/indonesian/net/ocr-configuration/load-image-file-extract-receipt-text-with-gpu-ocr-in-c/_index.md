@@ -25,10 +25,6 @@ title: Muat File Gambar & Ekstrak Teks Resi dengan OCR GPU di C#
 url: /id/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat File Gambar & Ekstrak Teks Resi dengan GPU OCR di C#
 
 Pernah perlu **load image file** dan mengambil teks tepat dari sebuah resi tetapi terhambat pada langkah OCR? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata—pelacak pengeluaran, sistem inventaris, atau bahkan bot pemindaian resi sederhana—kemampuan untuk dengan cepat membaca gambar resi dapat menjadi pengubah permainan.  
@@ -229,8 +225,3 @@ gpuEngine.Language = OcrLanguage.French;
 Sekarang Anda telah menguasai dasar-dasarnya, pertimbangkan untuk mengeksplorasi:
 
 * **Fine‑tuning OCR accuracy** – bereksperimen dengan `gpuEngine.RecognitionOptions` seperti `EnableDeskew` atau `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

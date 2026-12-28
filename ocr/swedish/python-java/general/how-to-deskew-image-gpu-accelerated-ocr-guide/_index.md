@@ -22,10 +22,6 @@ title: Hur man räta upp en bild – GPU‑accelererad OCR‑guide
 url: /sv/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild – GPU‑accelererad OCR‑guide
 
 Har du någonsin undrat **how to deskew image** när dina kvitton kommer in i en rolig vinkel? Du är inte ensam; ett snedvridet foto kan förvandla ett perfekt läsbart kvitto till ett rörigt kaos. Den goda nyheten är att med några rader Python kan du automatiskt räta upp, öka kontrasten och extrahera ren ren text—utan manuellt Photoshop.  
@@ -200,8 +196,3 @@ Vi har gått igenom **how to deskew image** med en GPU‑accelererad OCR‑motor
 Prova det med några av dina egna kvitton, justera kontrastnivån, och låt OCR‑motorn göra det tunga arbetet. Om du stöter på egenheter, gå tillbaka till tabellen med kantfall ovan—de flesta problem är bara ett litet justering bort.
 
 Lycka till med kodningen, och må dina bilder alltid vara raka och ljusa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

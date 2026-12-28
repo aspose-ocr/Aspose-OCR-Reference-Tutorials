@@ -64,10 +64,6 @@ title: التعرف على النص المكتوب بخط اليد باستخد�
 url: /ar/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص المكتوب بخط اليد باستخدام Aocr – دليل بايثون كامل
 
 هل تساءلت يومًا كيف يمكنك **التعرف على النص المكتوب بخط اليد** في صورة دون أن تشعر بالإحباط؟ لست وحدك. سواء كنت تقوم برقمنة ملاحظات الاجتماعات، أو معالجة النماذج، أو مجرد تجربة الذكاء الاصطناعي للمتعة، فإن الحصول على نص نظيف وقابل للبحث من خربشة قد يبدو كالسحر.  
@@ -272,8 +268,3 @@ python handwritten_ocr.py
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [استخراج النص من صورة Java باستخدام Aspose.OCR وضعية اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

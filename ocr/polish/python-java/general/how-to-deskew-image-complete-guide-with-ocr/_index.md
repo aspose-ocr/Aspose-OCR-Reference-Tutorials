@@ -24,10 +24,6 @@ title: Jak prostować obraz – Kompletny przewodnik z OCR
 url: /pl/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak deskewować obraz – Kompletny przewodnik z OCR
 
 Zastanawiałeś się kiedyś **jak deskewować obraz**, który powstał w wyniku taniego skanera? Nie jesteś sam. Krzywa strona wygląda nieprofesjonalnie, a co ważniejsze, pochylenie może zakłócić działanie każdego silnika OCR próbującego **rozpoznać tekst z obrazu**.  
@@ -202,8 +198,3 @@ Teraz, gdy wiesz **jak deskewować obraz** i masz solidny **image preprocessing 
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej — chętnie pomogę dopracować pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

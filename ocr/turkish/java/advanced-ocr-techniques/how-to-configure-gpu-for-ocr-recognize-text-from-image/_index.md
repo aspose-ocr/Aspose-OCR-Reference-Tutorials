@@ -23,10 +23,6 @@ title: GPU'yu OCR için nasıl yapılandırılır – görüntüden metin tanım
 url: /tr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU'yu OCR için Nasıl Yapılandırılır – Görüntüden Metin Tanıma
 
 GPU'yu **GPU'yu nasıl yapılandırılır** diye hiç merak ettiniz mi, böylece OCR'niz ışık hızında çalışsın? Tek başınıza değilsiniz. Birçok Java geliştiricisi, özellikle iş yükü arttığında, görüntü‑metin hatlarından performans çıkarmaya çalışırken bir duvara çarpar.  
@@ -192,8 +188,3 @@ Toplu örnek, **how to run OCR** işlemini GPU bağlamını her dosya için yeni
 Sonraki adımlar? Çok‑GPU bir iş istasyonunda farklı `deviceId` değerleriyle denemeler yapın veya OCR çıktısını hata düzeltmesi için bir dil modeli sonrası işlemcisiyle birleştirin. Ayrıca `OcrEngine.setLanguage` metodunu keşfederek Latin dışı scriptlerde doğruluğu artırabilirsiniz.
 
 İyi kodlamalar, GPU’nuz serin kalsın OCR’nuz hızlı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

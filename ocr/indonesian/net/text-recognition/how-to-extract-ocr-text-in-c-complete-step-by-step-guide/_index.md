@@ -23,10 +23,6 @@ title: Cara Mengekstrak Teks OCR di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Teks OCR di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **cara mengekstrak OCR** dari formulir yang dipindai tanpa menghabiskan berjam‑jam menulis parser khusus? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti pemrosesan faktur, pemindaian paspor, atau digitalisasi arsip lama—Anda membutuhkan cara yang andal untuk mengambil teks dari file gambar. Kabar baiknya? Dengan Aspose.OCR Anda dapat melakukannya hanya dengan beberapa baris kode C#.
@@ -252,8 +248,3 @@ Siap untuk langkah selanjutnya? Coba proses batch faktur yang dipindai menggunak
 Jika Anda menemukan panduan ini berguna, jangan ragu untuk membagikannya dengan rekan tim, memberi bintang pada repo, atau meninggalkan komentar dengan cerita sukses OCR Anda sendiri. Selamat coding! 
 
 ![contoh cara mengekstrak ocr](https://example.com/ocr-demo.png "contoh cara mengekstrak ocr")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

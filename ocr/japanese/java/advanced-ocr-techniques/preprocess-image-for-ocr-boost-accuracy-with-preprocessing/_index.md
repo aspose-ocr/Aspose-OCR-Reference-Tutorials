@@ -35,10 +35,6 @@ title: OCRのための画像前処理 – 前処理で精度を向上させる
 url: /ja/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 用画像前処理 – 前処理で精度向上
 
 ソース画像は問題なさそうなのに、OCR の結果が文字化けしていることはありませんか？ 多くの場合、原因は画像内部に潜む歪み、ノイズ、低コントラストといった要素です。 **画像を OCR 用に前処理** すれば、品質が劇的に向上します。  
@@ -227,15 +223,8 @@ public class PreprocessDemo {
 
 `PreprocessDemo.java` として保存し、Aspose OCR JAR をクラスパスに追加（または Maven に宣言）して実行してください。
 
-
-
 ## 次に学ぶべきこと
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

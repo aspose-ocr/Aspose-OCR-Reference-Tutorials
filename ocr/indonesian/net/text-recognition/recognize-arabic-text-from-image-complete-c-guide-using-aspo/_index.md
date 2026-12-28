@@ -62,10 +62,6 @@ title: Mengenali Teks Arab dari Gambar – Panduan Lengkap C# Menggunakan Aspose
 url: /id/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize arabic text from image – Panduan Lengkap C# Menggunakan Aspose OCR
 
 Pernahkah Anda perlu **recognize arabic text from image** tetapi merasa terhambat pada baris kode pertama? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata—pemindai struk, penerjemah tanda, atau chatbot multibahasa—mengekstrak karakter Arab secara akurat adalah fitur yang wajib dimiliki.
@@ -296,8 +292,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

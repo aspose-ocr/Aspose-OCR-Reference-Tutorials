@@ -43,10 +43,6 @@ title: OCR область интереса – извлечение текст�
 url: /ru/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Область интереса OCR – Извлечение текста из прямоугольника в Python
 
 Задумывались ли вы когда‑нибудь, как **ocr region of interest** конкретную часть отсканированного счета без подачи всей страницы в движок? Вы не первый, кто смотрит на размытый чек и думает: «Как извлечь сумму, которая где‑то в правом нижнем углу?» Хорошая новость в том, что вы можете указать библиотеке OCR, где именно искать, что значительно ускорит процесс и повысит точность.
@@ -225,14 +221,8 @@ Amount: 1,245.67
 
 ![пример области интереса OCR](https://example.com/ocr_roi_example.png "пример области интереса OCR")
 
-
 ## Что вам стоит изучить дальше?
 
 - [Как извлечь текст из изображения, подготавливая прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Извлечение текста из изображения Java с Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

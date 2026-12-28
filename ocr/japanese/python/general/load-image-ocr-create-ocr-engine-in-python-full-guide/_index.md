@@ -20,10 +20,6 @@ title: 画像読み込み OCR – PythonでOCRエンジンを作成 – 完全�
 url: /ja/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像 OCR の読み込み – Python で OCR エンジンを作成
 
 画像 **load image OCR** が必要だったことはありませんか？でも、どこから始めればいいか分からなかった… ライブラリを試してみて、意味不明な例外が出て「次は何をすれば？」と思ったことはありませんか？あなたは一人ではありません。このチュートリアルでは、OCR エンジンをゼロから作成し、画像を安全に読み込み、ファイルが欠損している、または破損しているときに発生する避けられない問題を処理する方法を順を追って解説します。
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 - OCR 出力をデータベースや検索インデックスに統合し、文書検索ユースケースに活用する。
 
 質問や遭遇した奇妙なケースがあれば、下のコメント欄に投稿してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

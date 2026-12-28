@@ -22,10 +22,6 @@ title: C# में इमेज से सर्चेबल PDF बनाए�
 url: /hi/net/text-recognition/create-searchable-pdf-from-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से सर्चेबल PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए कॉन्ट्रैक्ट से **searchable PDF बनाना** पड़ा लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं; कई डेवलपर्स को OCR‑ड्रिवेन वर्कफ़्लोज़ से पहली बार निपटते समय यही समस्या आती है। अच्छी खबर यह है कि कुछ ही C# लाइनों और Aspose OCR के साथ आप किसी भी बिटमैप (TIFF, JPEG, PNG…) को सेकंडों में सर्चेबल PDF में बदल सकते हैं।  
@@ -237,8 +233,3 @@ A: हाँ। PDF राइटर स्वचालित रूप से �
 
 * एक पूरे फ़ोल्डर के स्कैन को एकल मर्ज्ड सर्चेबल PDF में बदलने की कोशिश करें।  
 * Aspose PDF की एन्क्रिप्शन सुविधाओं के साथ प्रयोग करें to
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

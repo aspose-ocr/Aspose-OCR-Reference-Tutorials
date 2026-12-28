@@ -55,10 +55,6 @@ url: /ru/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить лицензию OCR и проверить её в Java
 
 ## Введение
@@ -214,10 +210,3 @@ try (InputStream licStream = getClass().getResourceAsStream("/Aspose.OCR.lic")) 
 - [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/java/ocr-basics/)
 - [Распознавание текста на изображении с полным учебником Aspose OCR для Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

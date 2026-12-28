@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Aspose OCR từng 
 url: /vi/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào sẽ cho kết quả đáng tin cậy? Có thể bạn có một loạt các file DJVU và chỉ muốn lấy văn bản thuần mà không phải lục lọi các công cụ của bên thứ ba. Trong tutorial này, chúng ta sẽ giải quyết vấn đề trong vài phút bằng cách sử dụng Aspose OCR cho .NET.
@@ -244,8 +240,3 @@ Tất cả đều dựa trên cùng một đoạn mã cốt lõi mà chúng ta v
 Hãy thử nghiệm với các định dạng ảnh khác nhau, tinh chỉnh các cài đặt tiền xử lý, hoặc kết hợp mã này với các thư viện Aspose khác. Nếu gặp vấn đề, để lại bình luận bên dưới—chúc bạn lập trình vui!  
 
 ![ví dụ trích xuất văn bản từ hình ảnh](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

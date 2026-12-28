@@ -25,10 +25,6 @@ title: Créer un PDF consultable à partir de fichiers numérisés – Guide C# 
 url: /fr/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une pile de pages numérisées ? Peut‑être numérisez‑vous d’anciens contrats, ou vous voulez simplement que vos PDF soient recherchables dans l’Explorateur Windows. Dans tous les cas, vous vous demandez probablement comment **convertir un PDF scanné** en quelque chose que vous pouvez réellement rechercher.  
@@ -254,8 +250,3 @@ Tous ces points s’appuient sur le concept central de **comment exécuter l’O
 Vous disposez maintenant d’une recette complète, prête pour la production, pour transformer n’importe quel document scanné en un **PDF consultable** de qualité. En configurant le moteur OCR, en chargeant la source, en lançant la reconnaissance et en enregistrant le résultat, vous avez couvert l’ensemble du pipeline — de l’image brute au PDF consultable et extractible.  
 
 Essayez avec vos propres fichiers, ajustez le DPI ou les paramètres de langue, et vous verrez rapidement les bénéfices.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

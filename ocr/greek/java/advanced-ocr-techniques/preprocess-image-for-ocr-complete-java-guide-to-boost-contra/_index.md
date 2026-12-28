@@ -63,10 +63,6 @@ title: Πώς να βελτιώσετε το OCR – προεπεξεργασί�
 url: /el/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία εικόνας για OCR – πλήρης οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **προεπεξεργαστείτε εικόνα για OCR** αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις κάνουν πραγματικά τη διαφορά; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές ρίχνουν μια εικόνα σε μια μηχανή OCR και ελπίζουν ότι θα συμβεί το μαγικό, μόνο για να πάρουν ακατάστατο αποτέλεσμα. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό, ολοκληρωμένο παράδειγμα που **ενισχύει την αντίθεση της εικόνας**, ρυθμίζει το **επίπεδο αντίθεσης**, και τελικά **αναγνωρίζει κείμενο από εικόνα** χρησιμοποιώντας το Aspose OCR for Java.
@@ -270,10 +266,3 @@ Hello World!
 - [Εξαγωγή κειμένου από εικόνα με οδηγό Aspose OCR Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Αναγνώριση κειμένου εικόνας χρησιμοποιώντας Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Δημιουργία μηχανής OCR Java για αναγνώριση κειμένου από μεγάλες εικόνες](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

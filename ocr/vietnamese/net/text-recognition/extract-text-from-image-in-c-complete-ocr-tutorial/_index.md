@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR
 url: /vi/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR đầy đủ
 
 Bạn đã bao giờ cần **extract text from image** nhưng không chắc thư viện nào sẽ cho bạn tốc độ *và* độ chính xác? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi xây dựng các pipeline số hoá tài liệu. Tin tốt? Với Aspose OCR bạn có thể lấy văn bản ra từ hầu hết mọi bitmap, và chỉ với vài dòng code bạn sẽ có GPU acceleration chạy ngầm.
@@ -205,8 +201,3 @@ Bây giờ bạn đã có một **C# OCR tutorial** vững chắc, cho thấy ch
 Sẵn sàng cho thử thách tiếp theo? Hãy tắt cờ GPU để xem sự chênh lệch hiệu năng, hoặc thử nghiệm các định dạng hình ảnh khác như PNG hoặc JPEG. Không có giới hạn—chúc bạn lập trình vui!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

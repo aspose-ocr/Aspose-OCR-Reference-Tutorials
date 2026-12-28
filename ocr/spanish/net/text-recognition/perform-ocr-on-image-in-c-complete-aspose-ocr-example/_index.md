@@ -44,10 +44,6 @@ title: Realizar OCR en una imagen en C# – Ejemplo completo de Aspose OCR
 url: /es/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR en una Imagen con C# – Ejemplo Completo de Aspose OCR
 
 ¿Alguna vez necesitaste **realizar OCR en archivos de imagen** desde una aplicación de consola C# pero no sabías cómo extraer el texto y guardarlo de forma ordenada? No eres el único. En muchos flujos de automatización —piense en la digitalización de facturas o el archivado multilingüe de documentos— la capacidad de convertir una foto en texto buscable y luego **c# write json file** es un verdadero impulso de productividad.
@@ -271,17 +267,10 @@ Acabamos de completar un **aspose ocr example** conciso que muestra cómo **perf
 
 Pruébalo, ajusta la configuración de idioma y observa cómo mejora la precisión del OCR. Si encuentras algún obstáculo, revisa la documentación de Aspose.OCR o deja un comentario abajo —¡feliz codificación!
 
-
 ## ¿Qué Deberías Aprender a Continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

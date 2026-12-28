@@ -54,10 +54,6 @@ title: OCR Gambar ke HTML dalam C# – Panduan Pemrograman Lengkap
 url: /id/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Gambar ke HTML dalam C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **OCR image to HTML** tanpa membuat rambut rontok? Anda tidak sendirian. Banyak pengembang perlu **extract text from PNG** file dan kemudian mengubah teks tersebut menjadi HTML yang terstruktur rapi untuk tampilan web atau pemrosesan lanjutan.  
@@ -283,8 +279,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

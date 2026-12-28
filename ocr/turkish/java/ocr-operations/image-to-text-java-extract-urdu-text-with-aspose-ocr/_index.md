@@ -22,10 +22,6 @@ title: 'görüntüden metne java: Aspose OCR ile Urdu Metnini Çıkar'
 url: /tr/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java: Aspose OCR ile Urdu Metnini Çıkarın
 
 Urdu belgeleri için **image to text java** dönüşümüne ihtiyacınız varsa, doğru yerdesiniz. *Metni nasıl çıkaracağınızı* bir el yazısı notunun ya da taranmış bir gazete sayfasının fotoğrafından merak ettiniz mi? Bu rehber, Aspose OCR kullanarak bir görüntüden doğrudan Urdu karakterlerini çeken bir **java ocr example** üzerinden size yol gösterecek.
@@ -173,8 +169,3 @@ Bu fikirlerin tümü, az önce oluşturduğumuz **java ocr example** üzerine in
 Artık Aspose OCR kullanarak bir görüntüden Urdu karakterlerini çıkaran sağlam bir **image to text java** iş akışına sahipsiniz. Eğitim, lisanslamadan dil seçimine, görüntüyü yüklemeye ve sonucu yazdırmaya kadar her adımı kapsadı—böylece kodu herhangi bir Java projesine yapıştırıp çalışmasını izleyebilirsiniz.
 
 Sonra, daha büyük PDF'lerle, farklı yazı sistemleriyle denemeler yapın ya da OCR adımını bir Spring Boot REST uç noktasına entegre etmeyi deneyin. Aynı prensipler—**how to extract text**, **load image o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

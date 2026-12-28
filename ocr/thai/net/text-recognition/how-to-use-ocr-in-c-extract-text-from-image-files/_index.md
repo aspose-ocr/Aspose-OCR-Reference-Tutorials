@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – ดึงข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – แยกข้อความจากไฟล์รูปภาพ
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อดึงข้อความจากใบเสร็จสแกนหรือเอกสารที่ถ่ายรูปหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “ฉันสามารถอ่านข้อความจาก JPG ได้โดยไม่ต้องส่งไปยังบริการคลาวด์หรือไม่?”  
@@ -203,8 +199,3 @@ class Program
 หากคุณมีคำถามเกี่ยวกับประสิทธิภาพ, การสนับสนุนภาษา, หรือการจัดการข้อผิดพลาด อย่าลังเลที่จะคอมเมนต์ด้านล่าง ขอให้สนุกกับการเขียนโค้ดและแปลงรูปภาพเป็นข้อความ!  
 
 ![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 C# 从图像提取文本 – 完整分步指南
 url: /zh/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本（C#）——完整分步指南
 
 是否曾想过 **在 C# 中提取图像文本** 而不必与底层像素处理纠缠？你并不孤单。在许多项目中——发票扫描、收据数字化，或仅仅是将截图转换为可搜索文本——能够从图片中提取文字是一项必备技能。
@@ -186,8 +182,3 @@ Preview:
 ---
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言，或查阅 Aspose.OCR 文档获取高级配置选项。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

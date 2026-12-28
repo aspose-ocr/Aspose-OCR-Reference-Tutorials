@@ -57,10 +57,6 @@ title: استخراج النص من الصورة باستخدام بايثون O
 url: /ar/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Python OCR – كيفية OCR الصورة
 
 هل احتجت يوماً إلى **استخراج النص من صورة** لكن لم تكن متأكدًا أي مكتبة يمكنها التعامل مع الرموز الغريبة مثل “Ł”، “Ž”، أو “ß”؟ لست وحدك. في العديد من المشاريع الواقعية—مثل الإيصالات الممسوحة، اللافتات متعددة اللغات، أو الوثائق التاريخية—قد يكون **التعرف على الأحرف الخاصة** هو الفارق بين مجموعة بيانات قابلة للاستخدام ومجرد طريق مسدود.
@@ -294,8 +290,3 @@ python ocr_demo.py YOUR_DIRECTORY/multilingual.png
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

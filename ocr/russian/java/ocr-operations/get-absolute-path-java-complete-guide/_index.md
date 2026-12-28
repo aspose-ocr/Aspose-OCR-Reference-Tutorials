@@ -72,10 +72,6 @@ title: Получить абсолютный путь в Java – полное 
 url: /ru/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить абсолютный путь в Java – полное руководство
 
 Если вам нужно **получить абсолютный путь java** для папки, где хранятся ресурсы OCR, это руководство покажет точный код для настройки и чтения расположения. Уже после первых двух предложений вы увидите, как API Resources преобразует путь в абсолютное расположение в файловой системе.
@@ -259,8 +255,3 @@ Happy coding!
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

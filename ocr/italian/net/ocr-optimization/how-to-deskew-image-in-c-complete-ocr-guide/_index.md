@@ -24,10 +24,6 @@ title: Come raddrizzare un'immagine in C# – Guida completa all'OCR
 url: /it/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come raddrizzare un'immagine in C# – Guida completa all'OCR
 
 Hai mai avuto bisogno di **how to deskew image** prima di eseguire l'OCR, ma non eri sicuro di quali filtri applicare? Non sei solo—molti sviluppatori incontrano lo stesso problema quando la foto di origine è un po' storta o rumorosa. La buona notizia? Con poche righe di C# e Aspose.OCR puoi raddrizzare, pulire e infine estrarre il testo dall'immagine con una precisione impressionante.
@@ -237,8 +233,3 @@ Buon coding, e che i risultati del tuo OCR siano cristallini!
 --- 
 
 ![how to deskew image example](/images/deskew-example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

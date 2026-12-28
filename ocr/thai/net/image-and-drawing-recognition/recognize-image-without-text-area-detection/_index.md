@@ -9,10 +9,6 @@ url: /th/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจากไฟล์ png ด้วย OCR โดยไม่ใช้การตรวจจับพื้นที่ข้อความ
 
 ## Introduction
@@ -195,10 +191,3 @@ A: ได้, คุณสามารถปรับจูนการจดจ
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

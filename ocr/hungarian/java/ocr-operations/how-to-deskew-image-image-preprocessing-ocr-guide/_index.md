@@ -28,10 +28,6 @@ title: Hogyan kiegyenesítsünk képet – Képelőfeldolgozási OCR útmutató
 url: /hu/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését – Képelőfeldolgozás OCR útmutató
 
 Valaha is elgondolkodtál már **hogyan korrigáljuk a kép dőlését**, hogy az OCR motorod tényleg elolvassa a szöveget? Nem vagy egyedül. Egy ferde szkennelés tökéletes dokumentumot is összekuszálttá tehet, és a legtöbb fejlesztő legalább egyszer szembesül ezzel a problémával.
@@ -220,8 +216,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Dőlés szögének kiszámítása OCR kép előfeldolgozáshoz](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

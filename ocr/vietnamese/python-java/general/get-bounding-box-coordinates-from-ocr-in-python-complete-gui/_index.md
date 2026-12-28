@@ -61,10 +61,6 @@ title: Lấy tọa độ hộp bao từ OCR trong Python – Hướng dẫn toà
 url: /vi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Tọa Độ Hộp Bao (Bounding Box) từ OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **lấy tọa độ hộp bao** cho mỗi từ trong một hoá đơn đã quét, nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá, bạn phải xác định vị trí văn bản trên ảnh để làm nổi bật, che khuất, hoặc đưa vào các phân tích tiếp theo. Tin tốt? Chỉ với vài dòng Python và Aspose.OCR, bạn có thể lấy cả văn bản **và** vị trí chính xác của nó trong một lần xử lý.
@@ -315,17 +311,10 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat Poligon ROI – Panduan Langkah demi Langkah untuk OCR pada Area yan
 url: /id/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Poligon ROI – Tutorial Lengkap untuk OCR pada Area Terpilih
 
 Pernah perlu **membuat poligon ROI** sehingga Anda dapat menjalankan OCR hanya pada bagian gambar yang penting? Mungkin Anda memindai struk dan hanya total yang penting, atau Anda memiliki formulir di mana hanya bidang tanda tangan yang perlu dibaca. Dalam kasus tersebut, **ocr pada area terpilih** menghemat waktu dan meningkatkan akurasi.  
@@ -216,8 +212,3 @@ Kami baru saja **membuat objek poligon ROI**, mendaftarkannya ke mesin OCR, dan 
 Cobalah dengan gambar Anda sendiri—ubah koordinat, tambahkan lebih banyak poligon, atau hubungkan output ke basis data. Langit adalah batasnya setelah Anda menguasai OCR berbasis region.  
 
 Punya pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

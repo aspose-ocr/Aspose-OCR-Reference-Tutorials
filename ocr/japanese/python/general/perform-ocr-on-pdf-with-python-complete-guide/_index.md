@@ -48,10 +48,6 @@ title: PythonでPDFにOCRを実行する – 完全ガイド
 url: /ja/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPDFのOCRを実行する – 完全ガイド
 
 PDFファイルに **OCR を実行** したいけれど、どこから手を付ければいいか分からないことはありませんか？大量のスキャン済み契約書や、通常のテキスト抽出ツールがまったく機能しない巨大なハンドブックがあるかもしれません。要するに、 **PDF を OCR 用に読み込み**、テキストを抽出し、メモリを大量に消費せずに簡単にプレビューしたい、ということです。
@@ -300,8 +296,3 @@ A: もちろん可能です。`aocr` の呼び出し部分を `pytesseract.image
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

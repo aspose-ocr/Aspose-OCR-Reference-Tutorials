@@ -25,10 +25,6 @@ title: Wie man OCR auf Rechnungsbildern anwendet – Vollständige Schritt‑fü
 url: /de/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR auf Rechnungsbildern ausführt – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man OCR** auf einer gescannten Rechnung ausführt und sauberen, durchsuchbaren Text erhält, ohne Stunden mit der Bereinigung zu verbringen? Sie sind nicht allein. In vielen realen Projekten ist die rohe OCR‑Ausgabe voller Fehlinterpretationen – denken Sie an „O“ statt „0“, „l“ statt „1“ oder sogar ganze Wörter, die durcheinander geraten. Die gute Nachricht? Mit ein paar Zeilen Python können Sie nicht nur **perform OCR on image** Dateien ausführen, sondern auch automatisch **correct OCR errors** mithilfe eines leichten Modells von Hugging Face.
@@ -255,8 +251,3 @@ Nächste Schritte? Versuchen Sie, die Pipeline zu erweitern, um **extract key fi
 Viel Spaß beim Programmieren, und möge Ihr OCR‑Ergebnis stets kristallklar sein!
 
 ![wie man OCR auf einem Rechnungsbild ausführt](ocr_invoice_example.png "wie man OCR auf Rechnung ausführt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

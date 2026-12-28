@@ -10,10 +10,6 @@ url: /nl/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit png te extraheren met OCR zonder tekstgebieddetectie
 
 ## Introductie
@@ -174,10 +170,3 @@ Door deze stappen te volgen weet je nu **hoe OCR te gebruiken** in een .NET‑om
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

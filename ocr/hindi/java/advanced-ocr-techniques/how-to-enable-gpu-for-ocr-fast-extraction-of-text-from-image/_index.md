@@ -79,10 +79,6 @@ title: GPU‑accelerated Aspose OCR के साथ छवि से टेक�
 url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-fast-extraction-of-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑त्वरित Aspose OCR के साथ टेक्स्ट निकालना
 
 क्या आपने कभी सोचा है कि OCR के लिए **GPU कैसे सक्षम करें** और फोटो से तुरंत परिणाम प्राप्त करें? आप अकेले नहीं हैं। कई कंप्यूटर‑विजन प्रोजेक्ट्स में बाधा OCR चरण होती है, विशेष रूप से जब आप उच्च‑रिज़ॉल्यूशन PNG फ़ाइलों से निपटते हैं। अच्छी खबर यह है कि Aspose OCR आपको एक ही कोड लाइन से GPU त्वरण चालू करने देता है, जिससे प्रोसेसिंग समय में काफी कमी आती है। इस गाइड में आप सीखेंगे कि **इमेज से टेक्स्ट निकालना**, **PNG से टेक्स्ट पहचानना**, **फ़ोटो इनपुट से टेक्स्ट पढ़ना**, और अंत में **इमेज को टेक्स्ट में बदलना** Aspose OCR लाइब्रेरी का उपयोग करके।
@@ -261,10 +257,3 @@ GPU used: true
 - [Java में OCR के लिए GPU कैसे सक्षम करें और इमेज से टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Aspose OCR GPU Java का उपयोग करके इमेज से टेक्स्ट पहचानें](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Java में बैच इमेज OCR - PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

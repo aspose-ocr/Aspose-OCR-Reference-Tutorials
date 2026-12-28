@@ -32,10 +32,6 @@ title: Nhận dạng văn bản tiếng Ả Rập trong C# – Hướng dẫn đ
 url: /vi/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản tiếng Ả Rập trong C# – Hướng dẫn đầy đủ Aspose.OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để **recognize Arabic text** trong một bức ảnh mà không phải gõ tay không? Bạn không phải là người duy nhất—các nhà phát triển xây dựng máy quét hoá đơn, chatbot đa ngôn ngữ, hoặc công cụ lưu trữ thường gặp phải rào cản này. Tin tốt? Với Aspose.OCR bạn có thể **extract text from image** chỉ trong vài dòng mã, và thư viện còn tự động xử lý các quirks phải‑từ‑trái (RTL) cho bạn.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

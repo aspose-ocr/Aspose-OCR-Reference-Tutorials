@@ -48,10 +48,6 @@ title: Tạo Instance AsposeAI trong Python – Hướng Dẫn Toàn Diện
 url: /vi/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Instance AsposeAI trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo instance AsposeAI** trong dự án Python nhưng không chắc nên dùng những đối số nào cho constructor? Bạn không phải là người duy nhất. Dù bạn đang tạo một demo nhanh hay xây dựng một dịch vụ AI cấp sản xuất, việc khởi tạo instance đúng là bước đầu tiên để có kết quả đáng tin cậy.
@@ -221,14 +217,8 @@ Mỗi mục này dựa trên nền tảng chúng ta đã xây dựng, giúp bạ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

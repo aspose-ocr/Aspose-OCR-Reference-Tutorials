@@ -30,10 +30,6 @@ title: كيفية تنفيذ التعرف الضوئي على الحروف (OCR)
 url: /ar/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في بايثون – دليل كامل لاستخراج النص من الصور
 
 إذا كنت تتساءل **عن كيفية تنفيذ OCR دفعيًا في بايثون**، فأنت في المكان الصحيح. يوضح لك هذا الدرس طريقة سريعة **لاستخراج النص من الصور** و**تحويل الصفحات الممسوحة ضوئيًا إلى نص** باستخدام نسخة واحدة من محرك OCR. لا مزيد من النسخ واللصق ملفًا تلو الآخر—دع الشيفرة تقوم بالعمل الشاق.
@@ -200,8 +196,3 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco…
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

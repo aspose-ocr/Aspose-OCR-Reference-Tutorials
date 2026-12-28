@@ -23,10 +23,6 @@ title: Aspose와 함께 C#에서 OCR 정확도 향상 – 단계별 가이드
 url: /ko/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose로 OCR 정확도 향상 – 단계별 가이드
 
 스캔한 문서에서 텍스트를 추출할 때 **OCR 정확도를 향상**시키는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 잡음, 기울어진 페이지, 라틴 문자가 아닌 알파벳 등 때문에 OCR 엔진이 혼란스러워지고, 결과가 유용한 데이터라기보다 무의미한 문자열처럼 보이곤 합니다.  
@@ -169,8 +165,3 @@ PNG에 키릴어 구문 “Привет мир”(Hello world)가 포함돼 있�
 직접 코드를 실행해 보시고, 전처리 필터를 실험해 보세요. 작은 조정이 정확도에 큰 차이를 만든다는 것을 금방 체감하실 겁니다. PDF, TIFF, 다중 페이지 문서를 다루어야 하나요? 동일한 원칙을 적용해 적절한 스트림을 `Recognize`에 전달하면 됩니다.
 
 코딩을 즐기시고, OCR 결과가 언제나 깨끗하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: OCRでPDFからテキストを抽出 – 完全なPythonガイド
 url: /ja/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからテキストを抽出する OCR – 完全な Python ガイド
 
 PDF が単なるスキャン画像だったことがありますか？その壁にぶつかっているのはあなただけではありません。実務で受け取る PDF の多くは画像のみで、単純に「PDF を読む」だけでは何も取得できません。そこで OCR が登場し、今回は Aspose OCR for Python を使って **PDF からテキストを抽出する方法** を詳しくご紹介します。
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 本稿では、Aspose OCR を用いた Python での **PDF からテキストを抽出** のエンドツーエンドソリューションを解説しました。PDF を OCR 用にロードし、構造化認識を実行し、ページ・ブロック・行・単語を順に走査することで、単なるテキストだけでなく単語ごとの信頼度も取得できます。これは品質管理に不可欠です。
 
 スクリプトを自由にカスタマイズしたり、前処理を追加したり、より大規模なドキュメント処理ワークフローに組み込んだりしてください。疑問や問題があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

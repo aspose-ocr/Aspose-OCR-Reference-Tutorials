@@ -22,10 +22,6 @@ title: كيفية التعرف على اللغة الهندية من الصور 
 url: /ar/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف على اللغة الهندية من الصور باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيف تتعرف على اللغة الهندية** في صورة باستخدام C#؟ لست وحدك—فالكثير من المطورين يواجهون نفس المشكلة عندما يحتاجون لاستخراج الأحرف الهندية من المستندات الممسوحة ضوئيًا أو لقطات الشاشة.  
@@ -228,8 +224,3 @@ namespace HindiOcrDemo
 ---  
 
 ![how to recognize hindi example](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

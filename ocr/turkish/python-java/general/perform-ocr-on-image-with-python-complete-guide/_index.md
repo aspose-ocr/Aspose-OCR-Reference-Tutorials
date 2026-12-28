@@ -31,10 +31,6 @@ title: Python ile Görüntüde OCR Yapma – Tam Rehber
 url: /tr/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Görüntü Üzerinde OCR Gerçekleştirme – Tam Kılavuz
 
 Python'da **perform OCR on image** dosyalarına ihtiyaç duydunuz ama nereden başlayacağınızı bilmiyor muydunuz? Tek başınıza değilsiniz. Makbuzları dijitalleştiriyor, gürültülü bir anket formundan veri çekiyor ya da sadece taranmış bir PDF'yi aranabilir metne dönüştürüyor olun, taranmış bir formdan metin çıkarma yeteneği birçok geliştirici için günlük bir sıkıntıdır.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

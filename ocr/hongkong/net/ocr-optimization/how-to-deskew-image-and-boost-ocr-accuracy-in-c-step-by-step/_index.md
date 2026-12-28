@@ -20,10 +20,6 @@ title: 如何校正圖像傾斜並提升 C# OCR 準確率 – 步驟指南
 url: /zh-hant/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正影像傾斜並提升 OCR 準確度
 
 **如何校正影像傾斜** 是在需要從未完全對齊的照片中擷取文字時常見的障礙。本指南將逐步說明載入影像、前置處理，最後使用 Aspose.OCR 強大的濾鏡鏈 **辨識文字影像**。
@@ -187,8 +183,3 @@ A: 當然可以。將程式碼包在 `foreach (var path in Directory.GetFiles(..
 準備好接受下一個挑戰了嗎？試著將此流程整合到 Web API，或在校正前加入 `new BinarizationFilter()` 以實驗手寫筆記辨識。可能性無限——祝開發順利！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

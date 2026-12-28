@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพใน Java – โหล
 url: /th/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **extract text from image java** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพยายาม **load image for OCR** แล้วได้ข้อความดิบในรูปแบบที่ยากต่อการใช้งาน  
@@ -220,8 +216,3 @@ public class JsonExportExample {
 ![ดึงข้อความจากรูปภาพด้วย Java](placeholder-image.png "ดึงข้อความจากรูปภาพด้วย Java")
 
 *รูปภาพ: การแสดงภาพกระบวนการ OCR – จากไฟล์รูปภาพไปยังผลลัพธ์ JSON.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

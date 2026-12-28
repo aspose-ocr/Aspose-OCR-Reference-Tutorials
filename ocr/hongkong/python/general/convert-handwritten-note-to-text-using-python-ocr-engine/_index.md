@@ -59,10 +59,6 @@ title: 使用 Python OCR 引擎將手寫筆記轉換為文字
 url: /zh-hant/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 引擎將手寫筆記轉換為文字
 
 有沒有想過如何 **將手寫筆記轉換為文字**，而不需要花上數小時打字？你並不是唯一有此疑問的人——學生、研究人員以及辦公室工作者都常常提出同樣的問題。好消息是？只需幾行 Python 程式碼，搭配一個穩固的 OCR 引擎，就能為你完成繁重的工作。
@@ -257,8 +253,3 @@ A: `pytesseract` 在印刷文字上表現優異，但對草寫常有困難。提
 - [使用 Aspose OCR 從圖像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

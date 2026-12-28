@@ -52,10 +52,6 @@ title: Realiza OCR en una imagen con C# – Guía completa paso a paso
 url: /es/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR en Imagen con C# – Guía Completa Paso a Paso
 
 ¿Alguna vez te has preguntado cómo **perform OCR on image** archivos sin lidiar con interfaces pesadas? No eres el único. Ya sea que estés digitalizando recibos, extrayendo datos de formularios escaneados, o simplemente necesites convertir un PNG en texto buscable, unas pocas líneas de C# pueden hacer el trabajo.
@@ -235,8 +231,3 @@ A continuación, prueba cambiar el idioma inglés por otra localidad, experiment
 - [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cómo extraer texto de imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

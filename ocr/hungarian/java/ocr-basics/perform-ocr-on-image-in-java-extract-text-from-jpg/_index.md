@@ -56,10 +56,6 @@ title: OCR végrehajtása képen Java-ban – Szöveg kinyerése JPG-ből
 url: /hu/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen Java‑ban – Szöveg kinyerése JPG‑ből
 
 Szükséged van **OCR végrehajtására képen** Java‑val? Jó helyen vagy. A következő néhány percben megmutatjuk, hogyan **tölts be képet OCR‑hez**, konfigurálj egy modern motorral, és végül **nyerd ki a szöveget a képből** néhány sorral. Nincs titokzatos könyvtár, nincs nehéz beállítás—csak tiszta, futtatható kód.
@@ -228,8 +224,6 @@ Ha több ezer fájlt dolgozol fel, a `setUseGpu(true)` engedélyezése órákat 
 
 Itt van a teljes program, amelyet beilleszthetsz az `OcrDemo.java`‑ba. Fordítható és futtatható úgy, ahogy van, feltéve, hogy az OCR SDK a classpath‑odban van.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -237,8 +231,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR oktatóanyag](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Szöveg kinyerése képből Java‑val Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: OCR का उपयोग करके छवि से टेक्स�
 url: /hi/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR का उपयोग करके इमेज से टेक्स्ट निकालें – पूर्ण जावा गाइड
 
 क्या आप कभी सोचे हैं कि **extract text from image using OCR** बिना सिर दर्द के कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप पुराने दस्तावेज़ों को डिजिटल बना रहे हों, एक सर्चेबल आर्काइव बना रहे हों, या सिर्फ स्क्रीनशॉट को एडिटेबल टेक्स्ट में बदलना चाहते हों, “extract text from image using OCR” वर्कफ़्लो में महारत हासिल करने से आपके अनगिनत घंटे बच सकते हैं।
@@ -252,8 +248,3 @@ A: इमेज को प्री‑प्रोसेस करें: DPI �
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में कन्वर्ट करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Detect Areas Mode के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

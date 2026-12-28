@@ -23,10 +23,6 @@ title: Aspose OCR 예제 – C#에서 맞춤법 검사 활성화 및 오류 수�
 url: /ko/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 예제 – C#에서 맞춤법 검사 활성화 및 오류 수정
 
 이미지에서 텍스트를 읽을 뿐만 아니라 성가신 맞춤법 오류까지 정리해 주는 **Aspose OCR example**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 원시 OCR 출력이 오타로 가득 차 있는데, 특히 원본 이미지에 저대비 글꼴이나 손글씨가 포함된 경우 그렇습니다.  
@@ -211,8 +207,3 @@ namespace AsposeOcrDemo
 다음 단계가 준비되셨나요? 언어를 스페인어로 바꾸어 보거나, 다중 페이지 PDF를 입력해 보거나, 결과를 검색 가능한 Azure Cognitive Search 인덱스로 통합해 보세요. 동일한 패턴을 적용하면 되니 언어 플래그만 조정하고 필요에 따라 사용자 사전을 확장하면 됩니다.
 
 이 가이드가 도움이 되었다면 GitHub에 별을 달아주시고, 팀원과 공유하거나 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, OCR 결과가 언제나 오류 없이 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

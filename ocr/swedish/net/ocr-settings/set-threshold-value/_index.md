@@ -68,12 +68,6 @@ url: /sv/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in tröskelvärde i OCR-bildigenkänning
 
 Välkommen till den spännande världen av Aspose.OCR för .NET! I den här handledningen kommer du att lära dig **hur man ställer in tröskelvärdet** i OCR-bildigenkänning, och dyka djupt in i möjligheterna med Aspose.OCR – ett kraftfullt verktyg som gör optisk teckenigenkänning enkelt i .NET‑applikationer. Oavsett om du är en erfaren utvecklare eller precis har börjat, guidar vi dig genom varje steg så att du kan förbättra OCR‑noggrannheten och känna igen bild‑OCR‑resultat med förtroende.
@@ -233,10 +227,3 @@ Grattis till att du har slutfört denna omfattande handledning om Aspose.OCR fö
 - [OCR-bildigenkänningsinställningar - Ange ignorerade tecken](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Känn igen textbild med Aspose OCR för flera språk](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

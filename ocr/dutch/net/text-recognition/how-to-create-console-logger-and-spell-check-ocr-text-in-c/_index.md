@@ -34,10 +34,6 @@ title: Hoe een consolelogger te maken en OCR-tekst te spellingscontroleren in C#
 url: /nl/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een console‑logger te maken en OCR‑tekst te spell‑checken in C#
 
 Als je een **console‑logger** wilt **maken** voor diagnostische output tijdens het verwerken van gescande documenten, laat deze gids je een volledige oplossing zien. Aan het einde van de tutorial kun je **OCR‑tekst corrigeren** met een ingebouwde spell‑check post‑processor via de Aspose AI SDK.
@@ -186,8 +182,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe een doorzoekbare PDF te maken met Aspose OCR batchverwerking – C#‑gids](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

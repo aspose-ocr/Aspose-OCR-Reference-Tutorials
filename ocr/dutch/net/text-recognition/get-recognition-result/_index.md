@@ -49,10 +49,6 @@ url: /nl/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET
 
 ## Introductie
@@ -199,11 +195,3 @@ In deze gids hebben we **hoe tekst uit een afbeelding te extraheren** met Aspose
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/net/ocr-optimization/)
 - [Tekst uit afbeeldingen extraheren – OCR‑instellingen met Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 如何在 Python 中對 PDF 進行 OCR – 完整指南：從 PDF 中提�
 url: /zh-hant/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中 OCR PDF – 完整指南：從 PDF 提取文字
 
 有沒有想過在不與笨重桌面工具糾纏的情況下 **how to OCR PDF** 檔案？你並不是唯一有此疑問的人。在許多真實世界的專案中——例如發票自動化或數位化檔案掃描——你需要一個可靠的方式，將掃描的 PDF 轉換成可搜尋、可編輯的文字。
@@ -266,7 +262,6 @@ python ocr_pdf.py > extracted_text.txt
 
 ![顯示 OCR PDF 工作流程圖 – how to OCR PDF、load PDF from stream、recognize pages 以及 extract text](ocr-pdf-workflow.png "how to OCR PDF 工作流程圖")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步延伸本章所示技巧。每篇資源皆提供完整可執行的程式碼範例，並附上逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
@@ -274,8 +269,3 @@ python ocr_pdf.py > extracted_text.txt
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

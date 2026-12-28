@@ -23,10 +23,6 @@ title: كيفية تصحيح انحراف الصورة وتشغيل OCR في C# 
 url: /ar/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح انحراف الصورة وتشغيل OCR في C# – دليل شامل
 
 إذا تساءلت يومًا **كيفية تصحيح انحراف الصورة** قبل تشغيل OCR، فأنت في المكان الصحيح. في هذا الدرس سنرشدك إلى تحسين التباين، تحميل صورة لـ OCR، وأخيرًا **استخراج النص من المسح** باستخدام Aspose OCR.  
@@ -211,8 +207,3 @@ class Program
 لقد عرضنا للتو طريقة كاملة وجاهزة للإنتاج **لتصحيح انحراف الصورة** وتشغيل OCR في C#. من خلال ربط فلتر تصحيح الانحراف، خطوة إزالة الضوضاء، تحسين التباين، ومحول ثنائي، تحصل على مدخل نظيف يسمح لـ Aspose OCR باستخراج النص من المسح بشكل موثوق.  
 
 جرّب الكود، عدّل معلمات الفلاتر لتناسب مستنداتك، وستلاحظ مدى سرعة تحسين دقة التعرف. هل لديك أسئلة؟ اترك تعليقًا، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

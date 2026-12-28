@@ -23,10 +23,6 @@ title: Создание PDF с возможностью поиска с помо
 url: /ru/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с помощью Aspose OCR на C#
 
 Когда‑то вам нужно **создать поисковый PDF** из кучи отсканированных документов? Вы не одиноки — многие команды сталкиваются с задачей преобразования PDF‑файлов, содержащих только изображения, в документы, по которым можно искать текст. Хорошая новость: с Aspose OCR вы можете **преобразовать отсканированный PDF** в полностью поисковый вариант всего в несколько строк кода на C#. В этом руководстве мы пройдем весь процесс, от добавления OCR в PDF до **включения ускорения на GPU** для повышения скорости.
@@ -239,8 +235,3 @@ else
 - **Расширенная поддержка языков:** Исследуйте `ocrEngine.Language = Language.Multilingual` для документов, содержащих смешанные скрипты.
 - **Очистка после OCR:** Используйте `TextFragmentAbsorber` из Aspose.PDF для исправления типичных ошибок OCR (например, «0» vs «O»).
 - **Безопасность**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

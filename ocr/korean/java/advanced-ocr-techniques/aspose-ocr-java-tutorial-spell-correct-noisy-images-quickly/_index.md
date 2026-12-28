@@ -29,10 +29,6 @@ title: aspose ocr java 튜토리얼 – 잡음이 많은 이미지의 철자를 
 url: /ko/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – 잡음이 많은 이미지를 빠르게 맞춤법 교정
 
 흐릿하고 잡음이 많은 스캔을 Java를 사용해 선명하고 읽을 수 있는 텍스트로 바꾸는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 이 **aspose ocr java tutorial**에서는 라이선스를 로드하고, 맞춤법 교정을 활성화하며, 잡음이 많은 이미지에서 깨끗한 문자열을 추출하는 정확한 단계를 안내합니다.  
@@ -204,8 +200,3 @@ public class SpellCorrectDemo {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

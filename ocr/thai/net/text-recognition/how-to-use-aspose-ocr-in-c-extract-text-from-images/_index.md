@@ -29,10 +29,6 @@ title: วิธีใช้ Aspose OCR ใน C# – ดึงข้อคว�
 url: /th/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose OCR ใน C# – ดึงข้อความจากรูปภาพ
 
 เคยสงสัย **วิธีใช้ Aspose** เพื่อดึงคำจากรูปถ่ายของเอกสารหรือไม่? คุณไม่ได้เป็นคนแรกที่งงกับเรื่องนี้ ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างเชิงปฏิบัติแบบครบวงจรที่แสดงให้เห็นอย่างชัดเจนว่าจะแยกข้อความจากรูปภาพอย่างไร, รัน OCR บนรูปภาพเป็นชุด, และแม้กระทั่งจดจำข้อความจากการสแกนด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -226,8 +222,3 @@ class Program
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

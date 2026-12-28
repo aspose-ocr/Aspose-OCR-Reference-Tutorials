@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖像提取文字 – 完整 C# 指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從影像提取文字 – 完整 C# 教學
 
 是否曾經需要 **從影像提取文字**，卻卡在「怎麼把像素讀進程式」的問題上？你並不孤單。在許多實務應用中——例如收據掃描、身分驗證，或只是將手寫筆記數位化——取得可靠的 OCR 結果往往是成敗關鍵。
@@ -234,8 +230,3 @@ class Program
 準備好下一步了嗎？試著把 Tamil 語言包換成其他語言，或是嘗試平行批次處理多個檔案。你也可以探索 Aspose 的 **image preprocessing utilities**，進一步提升對於複雜掃描的辨識率。
 
 如有任何問題，歡迎在下方留言——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

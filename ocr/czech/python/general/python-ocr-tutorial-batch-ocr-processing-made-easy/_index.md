@@ -22,10 +22,6 @@ title: Python OCR tutoriál – Hromadné zpracování OCR snadno
 url: /cs/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutoriál – Snadné zpracování OCR po dávkách
 
 Už jste někdy potřebovali **python ocr tutorial**, který vám skutečně umožní spustit OCR na desítkách PNG souborů, aniž byste si trhali vlasy? Nejste sami. V mnoha reálných projektech musíte **load png image** soubory, předat je enginu a pak po dokončení uvolnit AI zdroje.
@@ -291,8 +287,3 @@ Umístěte tyto složky vedle `batch_ocr.py` a skript poběží, vypisujíc mock
 Nyní máte **python ocr tutorial**, který demonstruje, jak **load png image** soubory, provést **batch OCR processing** a zodpovědně spravovat **free AI resources**. Kompletní, spustitelný příklad ukazuje přesně, jak **recognize text from image** objekty a následně úklid, takže jej můžete zkopírovat do vlastních projektů bez hledání chybějících částí.
 
 Jste připraveni na další krok? Vyzkoušejte výměnu stubovaných modulů `aocr` a `ai` za skutečné knihovny jako `pytesseract` a `torchvision`. Můžete také rozšířit skript o výstup do JSON, odesílání výsledků do databáze nebo integraci s cloudovým úložištěm. Možnosti jsou neomezené – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

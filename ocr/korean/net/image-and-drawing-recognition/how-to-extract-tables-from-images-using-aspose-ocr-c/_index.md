@@ -22,10 +22,6 @@ title: Aspose OCR(C#)을 사용하여 이미지에서 표 추출하는 방법
 url: /ko/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract Tables from Images using Aspose OCR (C#)
 
 스캔한 청구서나 스프레드시트 스크린샷에서 **표를 추출**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 표 사진을 CSV나 DataTable 같은 형태로 변환해야 할 때가 많습니다. 좋은 소식은 Aspose OCR을 사용하면 몇 줄의 C# 코드만으로 손쉽게 처리할 수 있다는 것입니다.
@@ -257,8 +253,3 @@ extractedTables[0].SaveXls(@"C:\Output\invoice_table.xls");
 ---
 
 *Happy coding! If you ran into any snags or have ideas for improvement, drop a comment below. We’ll figure it out together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

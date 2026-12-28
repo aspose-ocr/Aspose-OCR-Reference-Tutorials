@@ -23,10 +23,6 @@ title: Como executar OCR com Aspose OCR em C# – Guia Completo
 url: /pt/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como executar OCR com Aspose OCR em C# – Guia Completo
 
 Se você está se perguntando **como executar OCR** em uma imagem de recibo usando C#, chegou ao lugar certo. Neste tutorial, vamos percorrer **extrair texto de imagem** e então **converter imagem para JSON** ou **converter imagem para XML** com Aspose OCR — tudo em um único programa autônomo.
@@ -252,8 +248,3 @@ Agora que você pode **como extrair texto** e obter dados estruturados, consider
 - Combinar Aspose OCR com um modelo de machine‑learning para categorizar automaticamente tipos de despesa.
 
 Sinta‑se à vontade para experimentar — troque `receipt.png` por faturas, cartões de visita ou notas manuscritas. O mesmo padrão funciona em
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

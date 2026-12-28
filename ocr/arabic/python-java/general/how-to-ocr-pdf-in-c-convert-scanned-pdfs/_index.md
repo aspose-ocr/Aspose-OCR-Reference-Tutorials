@@ -25,10 +25,6 @@ title: كيفية تنفيذ OCR لملف PDF في C# – تحويل ملفات 
 url: /ar/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام C# – تحويل ملفات PDF الممسوحة ضوئياً
 
 هل احتجت يوماً إلى **how to OCR PDF** لكنك علقّت في ملف ممسوح ضوئياً يرفض التعاون؟ لست وحدك. في العديد من المشاريع الواقعية—مثل رقمنة الفواتير أو أرشفة التقارير التاريخية—تنتهي بك الأمور إلى مجموعة من الصور المدمجة داخل ملف PDF، والطريقة الوحيدة لجعلها قابلة للبحث هي تشغيل OCR عليها.  
@@ -204,8 +200,3 @@ namespace OcrPdfDemo
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك قابلة للبحث دائماً! 
 
 ![مثال على كيفية OCR PDF يظهر ملفات الإدخال والإخراج](https://example.com/ocr-pdf-demo.png "كيفية OCR PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

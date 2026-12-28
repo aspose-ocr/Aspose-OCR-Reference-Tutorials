@@ -23,10 +23,6 @@ title: Cara Menjalankan OCR dengan Aspose & Hugging Face – Panduan Lengkap
 url: /id/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR dengan Aspose & Hugging Face – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menjalankan OCR** pada tumpukan dokumen yang dipindai tanpa menghabiskan berjam-jam mengatur pengaturan? Anda tidak sendirian. Dalam banyak proyek, pengembang perlu **mengenali teks dari pemindaian** dengan cepat, namun mereka terhambat oleh unduhan model dan proses pasca‑pemrosesan.  
@@ -174,8 +170,3 @@ Rasakan **bebas** untuk bereksperimen—ganti model, ubah `gpu_layers`, atau tam
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose OCR untuk opsi konfigurasi yang lebih mendalam.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

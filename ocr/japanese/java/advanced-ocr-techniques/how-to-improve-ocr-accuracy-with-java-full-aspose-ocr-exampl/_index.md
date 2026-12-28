@@ -65,10 +65,6 @@ title: JavaでOCR精度を向上させる方法 – 完全なAspose OCRサンプ
 url: /ja/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCR精度を向上させる方法 – 完全なAspose OCR例
 
 スキャン画像がごちゃごちゃで **OCR精度を向上させる方法** が気になったことはありませんか？ あなただけではありません。ノイズが多い文書、光が不均一、コントラストが低いテキストは、完璧なOCRエンジンでも推測ゲームに変えてしまいます。良いニュースは、賢い前処理パイプラインを導入すれば、揺らいだ画像をきれいな機械可読テキストに変換できることです。
@@ -285,8 +281,3 @@ Aspose OCR は前処理パイプラインを適用する前に自動でカラー
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

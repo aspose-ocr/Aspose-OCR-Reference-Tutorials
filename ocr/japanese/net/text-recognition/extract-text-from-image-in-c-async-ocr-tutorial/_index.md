@@ -22,10 +22,6 @@ title: C#で画像からテキストを抽出する – 非同期OCRチュート
 url: /ja/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – 完全な C# 非同期 OCR ガイド
 
 画像からテキストを抽出する必要があったことはありますか？どの API を選べば良いか分からないこともあるでしょう。実際のプロジェクト、例えば請求書スキャナー、レシートアプリ、クイックビュー ユーティリティなどでは、画像からテキストを取り出す機能が日常的に求められます。
@@ -220,8 +216,3 @@ else
 次のステップに進む準備はできましたか？PDF に置き換えてみたり、異なる言語で実験したり、OCR 出力を検索インデックスに流し込んだりしてみてください。可能性はほぼ無限で、非同期パターンを使えば重い処理が裏で行われている間もメインスレッドをブロックしません。
 
 コーディングを楽しんでください。そして、画像が常に鮮明で正確な OCR が行えるよう願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /de/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schwellenwert festlegen in der OCR-Bilderkennung
 
 Willkommen in der spannenden Welt von Aspose.OCR für .NET! In diesem Tutorial lernen Sie **wie man den Schwellenwert festlegt** in der OCR-Bilderkennung und tauchen tief in die Möglichkeiten von Aspose.OCR ein – ein leistungsstarkes Werkzeug, das die optische Zeichenerkennung in .NET-Anwendungen zum Kinderspiel macht. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst anfangen, wir führen Sie durch jeden Schritt, damit Sie die OCR‑Genauigkeit verbessern und OCR‑Ergebnisse von Bildern mit Zuversicht erkennen können.
@@ -234,10 +228,3 @@ Herzlichen Glückwunsch zum Abschluss dieses umfassenden Tutorials zu Aspose.OCR
 - [OCR-Bilderkennungs‑Einstellungen – Ignorierte Zeichen angeben](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Bild in Text konvertieren – OCR auf Bild von URL ausführen](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Textbild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

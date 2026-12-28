@@ -20,10 +20,6 @@ title: 如何在高解析度圖像上執行 OCR – 完整 Java 指南
 url: /zh-hant/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在高解析度圖像上執行 OCR – 完整 Java 指南
 
 有沒有想過 **如何在大量掃描文件上執行 OCR**，卻不會讓你的應用程式卡住？你並不孤單。在許多實務專案中，輸入往往是多 MB 的 TIFF，需要快速處理，而傳統的單執行緒方式根本無法應付。
@@ -211,8 +207,3 @@ public class ParallelOcrDemo {
 - **微調信心門檻**：調整引擎的信心分數，以過濾低品質的辨識結果。
 
 如果你對 **從 TIFF 辨識文字** 有任何疑問，或想分享自己的效能技巧，歡迎在下方留言。祝程式碼順利，OCR 準確率長虹！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

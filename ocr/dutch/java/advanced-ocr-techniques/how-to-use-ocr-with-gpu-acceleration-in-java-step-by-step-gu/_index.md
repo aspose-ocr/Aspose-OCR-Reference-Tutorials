@@ -52,10 +52,6 @@ title: Hoe een tekstafbeelding te herkennen met OCR en GPU in Java
 url: /nl/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekstafbeelding te herkennen met OCR en GPU in Java
 
 Heb je je ooit afgevraagd **hoe je OCR** kunt gebruiken om tekst uit een afbeelding te halen zonder een miljoen regels code te schrijven? Je bent niet de enige. In veel projecten—factuurscanning, bonverwerking, of gewoon het digitaliseren van oude documenten—hebben ontwikkelaars een betrouwbare manier nodig om **tekstafbeeldingen** te **herkennen**, vooral PNG's die vaak schone, hoge‑resolutie graphics bevatten.  
@@ -253,11 +249,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe OCR‑afbeeldingstekst met taal gebruiken met Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Afbeelding voorbewerken Ocr in Java Verbeter Nauwkeurigheid Tekst extraheren](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

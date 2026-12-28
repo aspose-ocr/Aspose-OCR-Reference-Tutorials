@@ -54,10 +54,6 @@ title: 在 Python 中创建 AsposeAI 实例 – 快速指南
 url: /zh/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中创建 AsposeAI 实例 – 快速指南
 
 有没有想过如何在 Python 中 **create AsposeAI instance** 而不被文档淹没？你并不是唯一有这种困惑的人。无论是原型化聊天机器人，还是为应用添加视觉能力，先让 Aspose AI 库跑起来都是必须跨过的第一道坎。
@@ -263,8 +259,3 @@ With Logging health: True
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

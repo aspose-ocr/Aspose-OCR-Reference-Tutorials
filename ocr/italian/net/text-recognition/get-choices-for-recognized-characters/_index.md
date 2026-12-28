@@ -52,10 +52,6 @@ url: /it/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione post-OCR – ottenere le scelte dei caratteri
 
 ## Introduzione
@@ -210,15 +206,8 @@ In questo **tutorial Aspose OCR**, abbiamo esplorato come **ottenere le scelte d
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/net/ocr-optimization/)
 - [Specificare i caratteri consentiti OCR – Utilizzando Aspose.OCR per .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

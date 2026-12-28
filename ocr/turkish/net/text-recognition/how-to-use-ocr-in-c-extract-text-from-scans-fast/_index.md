@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Kullanılır – Taramalardan Metni Hızlıca Çıkar
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Taramalardan Metni Hızlıca Çıkarın
 
 Hiç **OCR nasıl kullanılır** sorusunu aklınıza getirdiniz mi ve taranmış TIFF dosyalarının bir yığınından okunabilir metin çıkarmak istediniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—fatura dijitalleştirme, tarihi belgelerin arşivlenmesi ya da PDF'leri aranabilir hâle getirme gibi—geliştiricilerin **taramalardan metin çıkarmak** için güvenilir bir yola ihtiyacı var ve bu işi zahmetsizce yapmak istiyorlar.
@@ -259,8 +255,3 @@ class Program
 | **GPU algılanmadı** ama `UseGpu = true` | Motor sessizce CPU’ya geri döner; oluşturulduktan sonra `ocrEngine.IsGpuAvailable` kontrol edebilirsiniz. |
 | **Yanlış dil paketi** garip çıktıya neden olur | `ocrEngine.Language` değerini her zaman açıkça ayarlayın; varsayılan `Language.Unknown` olabilir. |
 | **Dosya yolu Unicode karakterler içeriyor** | `Path.GetFullPath` ile normalleştirin, ya da Windows’da yollar 260 karakteri aşıyorsa `@"\\?\"` önekini ekleyin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

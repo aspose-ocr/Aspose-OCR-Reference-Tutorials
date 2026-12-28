@@ -31,10 +31,6 @@ title: Trích xuất văn bản PDF bằng OCR trong Python – Hướng dẫn c
 url: /vi/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản PDF OCR trong Python – Hướng dẫn Bước‑bước Hoàn chỉnh
 
 Bạn đã bao giờ cần **extract pdf text OCR** nhưng không chắc thư viện nào có thể xử lý các PDF đa trang mà không gặp rắc rối? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như hợp đồng pháp lý, hoá đơn đã quét, hoặc báo cáo lưu trữ—việc lấy được văn bản sạch, có thể tìm kiếm từ một PDF là một kỹ năng cần thiết.
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Bước‑bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

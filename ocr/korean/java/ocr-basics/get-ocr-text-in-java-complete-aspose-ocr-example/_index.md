@@ -60,10 +60,6 @@ title: Java에서 OCR 사용 방법 – 완전한 Aspose OCR 예제
 url: /ko/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 사용 방법 – 완전한 Aspose OCR 예제
 
 스캔한 문서에서 **OCR 텍스트를 얻어야** 하고 Java 프로젝트에서 **OCR을 어떻게 사용하는지** 궁금하다면, 바로 여기입니다. 인보이스 처리 자동화, 다국어 영수증에서 데이터 추출, 손글씨 양식을 검색 가능한 텍스트로 변환 등, 첫 번째 단계는 이미지를 편집 가능한 문자로 변환하는 것입니다. 이 튜토리얼은 Aspose OCR for Java로 만든 **java OCR example**를 따라가며 **load image OCR** 방법, 언어 설정 구성, 그리고 **extract text scanned image** 데이터를 몇 줄의 코드만으로 수행하는 방법을 보여줍니다.
@@ -266,10 +262,3 @@ A: 예, Aspose OCR for Java는 플랫폼에 독립적이며 네이티브 종속�
 - [Java 이미지 텍스트 변환 완전 Aspose OCR 예제](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [Aspose OCR Java 완전 가이드로 이미지 로드](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출하는 방법](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

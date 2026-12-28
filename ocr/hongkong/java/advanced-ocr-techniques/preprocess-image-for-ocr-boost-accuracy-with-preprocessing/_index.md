@@ -35,10 +35,6 @@ title: 預處理圖像以用於 OCR – 以預處理提升準確度
 url: /zh-hant/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 預處理圖像以進行 OCR – 透過預處理提升準確度
 
 有沒有想過，為什麼你的 OCR 結果看起來像是一團亂碼，即使原始圖片看起來沒問題？大多數情況下，問題隱藏在圖像中——傾斜、噪點、低對比度——這些都會讓即使是最聰明的辨識器也卡住。**Preprocess image for OCR**，你會看到品質大幅提升。  
@@ -227,15 +223,8 @@ public class PreprocessDemo {
 
 Save this as `PreprocessDemo.java`, add the Aspose OCR JAR to your classpath (or declare it in Maven), and run:
 
-
-
 ## 接下來該學什麼？
 
 - [如何使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 偵測區域模式從 Java 圖像提取文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 計算 Java 傾斜角度](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüyü OCR'lamak – GPU Hızlandırmalı C# Kılav
 url: /tr/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntü OCR'ı – GPU Hızlandırmalı C# Kılavuzu
 
 Dosya devasa, 300 DPI tarama olduğunda ve saniyeler içinde sonuçlara ihtiyacınız olduğunda **görüntüyü OCR'lamak** merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler özellikle yüksek çözünürlüklü resimlerde yavaş CPU‑only OCR motorlarıyla sürekli mücadele ediyor. İyi haber? Aspose OCR, GPU'nuzu kullanmanıza olanak tanıyarak işleme süresini büyük ölçüde kısaltırken doğruluğu yüksek tutar.
@@ -187,8 +183,3 @@ Kodu birkaç farklı dosyada deneyin—bulanık bir fiş, parlak bir broşür ya
 Sonraki adımda **batch processing** (tarama klasörünü döngüye alarak) ya da OCR sonucunu **search index**'e entegre ederek hızlı belge geri getirme üzerine çalışabilirsiniz. Her iki konu da burada ele alınan kavramların doğal bir uzantısıdır ve mükemmel takip projeleridir.
 
 İyi kodlamalar, OCR hatlarınız hızlı ve kusursuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

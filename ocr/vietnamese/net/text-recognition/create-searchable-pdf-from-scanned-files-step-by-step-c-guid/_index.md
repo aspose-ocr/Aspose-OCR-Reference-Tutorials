@@ -23,10 +23,6 @@ title: Tạo PDF có thể tìm kiếm từ các tệp quét – Hướng dẫn 
 url: /vi/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một đống các trang đã quét chưa? Có thể bạn đang số hoá các hợp đồng cũ, hoặc chỉ muốn các PDF của mình có thể tìm kiếm trong Windows Explorer. Dù sao đi nữa, bạn chắc đang tự hỏi làm sao **chuyển đổi scanned pdf** thành một thứ mà bạn thực sự có thể tìm kiếm.
@@ -252,8 +248,3 @@ Tất cả những điều này dựa trên khái niệm cốt lõi **how to run
 Bạn giờ đã có một công thức hoàn chỉnh, sẵn sàng cho môi trường production để biến bất kỳ tài liệu đã quét nào thành một **create searchable pdf** xuất sắc. Bằng cách cấu hình engine OCR, tải nguồn, chạy nhận dạng, và lưu kết quả, bạn đã bao quát toàn bộ pipeline — từ hình ảnh thô đến PDF có thể tìm kiếm, có thể trích xuất văn bản.  
 
 Hãy thử với các file của bạn, điều chỉnh DPI hoặc cài đặt ngôn ngữ, và bạn sẽ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

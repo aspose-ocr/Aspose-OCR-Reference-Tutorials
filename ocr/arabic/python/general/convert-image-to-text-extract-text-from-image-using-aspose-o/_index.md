@@ -24,10 +24,6 @@ title: 'تحويل الصورة إلى نص: استخراج النص من الص
 url: /ar/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص – دليل بايثون الكامل
 
 هل احتجت يومًا إلى **تحويل الصورة إلى نص** لكن لم تكن متأكدًا من أي مكتبة تثق بها؟ لست وحدك. كثير من المطورين يواجهون صعوبة في استخراج النص من ملفات الصور، خاصةً عندما يكون المصدر PNG أو مستندًا ممسوحًا. الخبر السار هو أن Aspose OCR يجعل العملية بأكملها سهلة للغاية.
@@ -245,8 +241,3 @@ engine.language = ocr.Language.French | ocr.Language.English
 هل أنت مستعد للخطوة التالية؟ جرّب تمرير مجلد من الإيصالات الممسوحة إلى السكربت، أو دمج مخرجات OCR في قاعدة بيانات SQLite قابلة للبحث. الاحتمالات لا حصر لها، ومع Aspose OCR لديك محرك موثوق تحت الغطاء.
 
 إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو راجع وثائق Aspose OCR للحصول على خيارات تكوين متقدمة. برمجة سعيدة، واستمتع بتحويل الصور إلى نص قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

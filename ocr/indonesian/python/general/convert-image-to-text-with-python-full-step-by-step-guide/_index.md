@@ -26,10 +26,6 @@ title: Mengonversi Gambar ke Teks dengan Python – Panduan Langkah-demi-Langkah
 url: /id/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks – Tutorial Python Lengkap
 
 Pernah perlu **mengonversi gambar ke teks** tetapi selalu mendapatkan hasil yang berantakan? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika output OCR dipenuhi dengan salah eja, simbol tak terduga, atau pemisahan baris yang salah. Kabar baiknya? Dengan beberapa baris Python dan Aspose OCR, Anda dapat mengambil teks yang jelas dari gambar **dan** membersihkannya secara otomatis.
@@ -267,8 +263,3 @@ Jika Anda mencari langkah selanjutnya, pertimbangkan:
 * Menyimpan hasil ke basis data vektor untuk pencarian semantik.
 
 Cobalah, bereksperimenlah dengan parameter model, dan biarkan pipeline OCR‑to‑text menjadi andalan dalam kotak peralatan ingest data Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java에서 OCR 사용 방법 – Aspose.OCR로 PDF에서 텍스트 추출
 url: /ko/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 사용 방법 – Aspose.OCR로 PDF에서 텍스트 추출
 
 스캔된 PDF를 검색 가능한 텍스트로 변환하기 위해 **OCR을 어떻게 사용하는지** 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 PDF가 이미지 묶음으로 들어올 때 벽에 부딪히며, 일반적인 텍스트 추출기는 아무 결과도 반환하지 못합니다. 좋은 소식은? 몇 줄의 Java 코드와 Aspose.OCR만 있으면 **PDF에서 텍스트 추출**, **PDF를 이미지로 변환**, **스캔된 PDF 인식**을 하나의 간편한 워크플로우로 수행할 수 있다는 것입니다.
@@ -225,8 +221,3 @@ java -cp ".:path/to/aspose-ocr.jar" PdfOcrDemo
 ---
 
 *코딩 즐겁게! 라이선스 오류나 예상치 못한 null 결과 등 문제가 발생하면 아래에 댓글을 남겨 주세요. 언제든 디버깅을 도와드리겠습니다.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

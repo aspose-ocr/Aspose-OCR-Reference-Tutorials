@@ -23,10 +23,6 @@ title: 使用 Aspose OCR 创建可搜索 PDF – 步骤指南
 url: /zh/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可搜索的 PDF – 完整 Aspose OCR 教程
 
 是否曾经需要 **创建可搜索的 PDF**，但不确定从何入手？你并不孤单。在许多办公流程中，**从图像识别文本** 并在 PDF 中嵌入字体是成败关键，尤其是当你必须满足 PDF/A‑2b 归档合规性时。
@@ -214,8 +210,3 @@ class Program
 - 如有需要，验证字体嵌入和合规性。
 
 以上即全部内容。现在你拥有了一种可靠、可投入生产的方式来 **convert scanned image to pdf**，确保文本可搜索且文档具备长期可用性。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

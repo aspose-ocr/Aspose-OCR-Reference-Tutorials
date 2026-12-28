@@ -22,10 +22,6 @@ title: 'كيفية تنفيذ OCR دفعةً: استخراج نص سريع وم�
 url: /ar/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعة: استخراج نص سريع ومتوازي
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعة** عندما يكون لديك العشرات من الصفحات الممسوحة ضوئيًا، لقطات الشاشة، وملفات PDF متراكمة؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة: معالجة كل ملف على حدة تصبح عنق زجاجة مؤلم.
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 * استبدال مجموعة الخيوط المدمجة بـ `asyncio` إذا كانت مكتبة OCR توفر واجهات غير متزامنة.  
 
 استمر في التجربة—استبدل Tesseract، Azure Cognitive Services، أو Google Vision، وستلاحظ أن النمط نفسه ينطبق. نتمنى لك OCR موفقًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

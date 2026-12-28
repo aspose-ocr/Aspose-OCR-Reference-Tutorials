@@ -25,10 +25,6 @@ title: Tạo tệp EPUB từ hình ảnh – Hướng dẫn OCR C# toàn diện
 url: /vi/net/text-recognition/create-epub-file-from-image-complete-c-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tập Tin EPUB Từ Hình Ảnh – Hướng Dẫn OCR C# Đầy Đủ
 
 Bạn đã bao giờ cần **tạo tập tin EPUB** từ một bức ảnh đã quét nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất; các nhà phát triển thường hỏi: “Làm sao để biến một file JPEG của một trang thành một cuốn e‑book đúng chuẩn?”  
@@ -297,8 +293,3 @@ Chúng ta vừa minh họa cách **create EPUB file** từ một ảnh duy nhấ
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm ảnh bìa, thử nghiệm các ngôn ngữ OCR khác nhau, hoặc tích hợp logic này vào một API ASP.NET để người dùng có thể tải ảnh lên và nhận EPUB ngay lập tức. Các khả năng cho **convert image to epub** gần như vô hạn—hãy bắt tay vào xây dựng một dự án tuyệt vời.
 
 Chúc lập trình vui vẻ, và mong e‑book của bạn luôn hiển thị hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

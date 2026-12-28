@@ -21,10 +21,6 @@ title: 对图像进行 OCR – 结构化文本提取完整指南
 url: /zh/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on image – 结构化文本提取完整指南
 
 是否曾经需要**run OCR on image**文件，却不确定如何保留每个单词的精确位置？你并不孤单。在许多项目中——收据扫描、表单数字化或 UI 测试——你不仅需要原始文本，还需要能够告诉你每行在图片上位置的边界框。
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 接下来可以尝试将 `aocr` 引擎替换为其他库（如 Tesseract、EasyOCR），比较它们的结构化输出差异。尝试不同的后处理策略，如拼写检查或自定义正则过滤，以提升特定领域的准确率。如果你在构建更大的流水线，考虑将 `(text, bounds)` 对存入数据库，以便后续分析。
 
 祝编码愉快，愿你的 OCR 项目始终精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

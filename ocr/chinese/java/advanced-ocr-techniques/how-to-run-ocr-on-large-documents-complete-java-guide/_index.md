@@ -23,10 +23,6 @@ title: 如何使用 Aspose OCR Java 对大型文档进行 OCR
 url: /zh/java/advanced-ocr-techniques/how-to-run-ocr-on-large-documents-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # 如何使用 Aspose OCR Java 对大型文档进行 OCR  
 
 在多页扫描上运行 OCR 过去意味着会占用大量内存和 CPU 的长时间作业。如今，借助 Aspose OCR for Java 的内置多核引擎，您可以在几秒钟内对巨大的 TIFF 文件进行 **如何运行 OCR**。本指南将逐步演示每一步，解释每个设置为何重要，并展示如何在保持应用响应的同时高效提取 TIFF 文件中的文本。  
@@ -238,10 +234,3 @@ ocrEngine.getEngineOptions().setPreprocess(true);
 - [使用 Aspose OCR Java 快速指南从图像提取文本](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)  
 - [Java 批量图像 OCR：快速从 PNG 文件提取文本](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)  
 - [如何为 Java OCR 启用 GPU 以识别图像文本](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

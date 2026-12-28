@@ -20,10 +20,6 @@ title: Python OCR 教程 – 使用 Aspose 從圖像提取文字
 url: /zh-hant/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教學 – 使用 Aspose 從圖像提取文字
 
 有沒有想過在不花費數小時撰寫自訂正則表達式的情況下，從模糊的收據或掃描的表單中抽取文字？你並不孤單。在本 **python ocr tutorial** 中，我們將逐步說明如何載入圖像進行 OCR、在 Python 中執行 OCR，最後使用 Aspose OCR 函式庫辨識收據檔案中的文字。
@@ -220,8 +216,3 @@ if __name__ == "__main__":
 對多頁 PDF 或非拉丁文字有疑問嗎？歡迎留言，我很樂意協助！
 
 **準備好提升文件自動化層級了嗎？** 取得程式碼、嘗試不同圖像，讓 OCR 引擎幫你完成繁重工作。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να κάνετε ομαδική OCR σε C# – Πλήρης Οδ
 url: /el/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε παρτίδες σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR σε παρτίδες** σε ένα βουνό σαρωμένων τιμολογίων χωρίς να γράψετε ξεχωριστό script για κάθε αρχείο; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα το πρόβλημα δεν είναι η ακρίβεια του OCR, αλλά ο τεράστιος όγκος των εικόνων — συχνά TIFF — που πρέπει να μετατραπούν σε αναζητήσιμο κείμενο.  
@@ -295,8 +291,3 @@ dotnet run
 - Προσθήκη **διαχείρισης σφαλμάτων** για κατεστραμμένα TIFF ή προβλήματα δικαιωμάτων.
 
 Δοκιμάστε το,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

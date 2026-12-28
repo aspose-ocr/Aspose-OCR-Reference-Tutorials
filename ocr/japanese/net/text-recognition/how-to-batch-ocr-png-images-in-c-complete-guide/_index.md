@@ -19,10 +19,6 @@ title: C#でPNG画像を一括OCRする方法 – 完全ガイド
 url: /ja/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PNG 画像をバッチ OCR する方法 – 完全ガイド
 
 スクリーンショットが大量に入ったフォルダを、手動で1つずつ開かずに **バッチ OCR** したいと思ったことはありませんか？ あなただけではありません—開発者は大規模な PNG コレクションをバッチ OCR する方法を常に尋ねています。特に、テキスト抽出した PNG ファイルを下流の分析に利用したい場合は必須です。  
@@ -184,8 +180,3 @@ C# で PNG 画像を **バッチ OCR** する方法を、最初から最後ま�
 次のステップは？ OCR プロバイダーを差し替えてみる、スペルチェックなどのマルチスレッド後処理を追加する、あるいは `.txt` を検索インデックスに投入するなど、バッチワークフローをマスターしたら可能性は無限です。
 
 何か独自の工夫があればコメントで共有してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

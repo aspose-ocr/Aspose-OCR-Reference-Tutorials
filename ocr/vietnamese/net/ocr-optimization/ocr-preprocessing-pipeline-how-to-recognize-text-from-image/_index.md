@@ -24,10 +24,6 @@ title: Quy trình tiền xử lý OCR – Cách nhận dạng văn bản từ h�
 url: /vi/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đường ống tiền xử lý OCR – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ gặp khó khăn trong việc **nhận dạng văn bản từ hình ảnh** có dạng lệch, nhiễu, hoặc chỉ đơn giản là khó đọc? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bức ảnh thô mà bạn nhận được từ máy quét hoặc camera điện thoại cần một chút chăm sóc trước khi công cụ OCR có thể thực hiện công việc của nó.  
@@ -221,8 +217,3 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn ch�
 ---
 
 ![Sơ đồ của một đường ống tiền xử lý OCR hiển thị các bước: tải hình ảnh → cân chỉnh thông minh → giảm nhiễu → OCR → xuất văn bản](ocr-preprocessing-pipeline.png "sơ đồ đường ống tiền xử lý OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

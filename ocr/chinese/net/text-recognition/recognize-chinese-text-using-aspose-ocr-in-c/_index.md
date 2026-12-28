@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 在 C# 中识别中文文本
 url: /zh/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 C# 中识别中文文本
 
 是否曾需要从照片中**识别中文文本**，但不确定该选哪个库？你并不孤单——许多开发者在首次遇到中文标识、收据或扫描文档时都会卡住。好消息是？使用 Aspose OCR，你可以**离线完全识别中文文本**，整个过程只需几行 C# 代码。  
@@ -253,8 +249,3 @@ Parallel.ForEach(imageFiles, file =>
 ---
 
 ![展示 OCR 流程以识别中文文本的图示](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

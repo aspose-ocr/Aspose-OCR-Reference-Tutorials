@@ -56,10 +56,6 @@ title: Δημιουργία Αναζητήσιμου PDF με Aspose OCR – Π�
 url: /el/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF με Aspose OCR – Πλήρης Οδηγός Java
 
 Κάποτε χρειάστηκε να **δημιουργήσετε αναζητήσιμο PDF** από μια σαρωμένη απόδειξη αλλά δεν ήξερες ποια βιβλιοθήκη μπορεί να το κάνει; Δεν είσαι μόνος—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να μετατρέψουν μια απλή εικόνα σε PDF που μπορείς πραγματικά να ψάξεις.  
@@ -257,7 +253,6 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 ![παράδειγμα δημιουργίας αναζητήσιμου pdf](https://example.com/images/create-searchable-pdf.png "Στιγμιότυπο οθόνης που δείχνει ένα αναζητήσιμο PDF που δημιουργήθηκε από το Aspose OCR")
 
-
 ## Τι Θα Μάθεις Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσεις επιπλέον δυνατότητες API και να εξερευνήσεις εναλλακτικές προσεγγίσεις στα δικά σου πρότζεκτ.
@@ -265,8 +260,3 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
 - [OCR Αναγνώριση Εγγράφων PDF σε Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

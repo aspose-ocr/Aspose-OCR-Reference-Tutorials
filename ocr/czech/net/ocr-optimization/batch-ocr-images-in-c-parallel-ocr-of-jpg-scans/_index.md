@@ -24,10 +24,6 @@ title: Dávkové OCR obrázků v C# – Paralelní OCR JPG skenů
 url: /cs/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dávkové OCR obrázků v C# – Paralelní OCR JPG skenů
 
 Už jste někdy potřebovali **batch OCR images**, ale nebyli jste si jisti, jak rozšířit práci na více souborů? Nejste sami – vývojáři často narazí na problém, když se snaží číst text ze skenů po jednom. Dobrou zprávou je, že s Aspose OCR můžete **extract text from jpg** soubory, **read text from scans**, a **process image list** položky paralelně pomocí několika řádků C#.
@@ -215,8 +211,3 @@ Jste připraveni na další krok? Zkuste změnit jazyk na francouzštinu, přide
 Máte otázky nebo chcete sdílet vlastní úpravy? Zanechte komentář níže a šťastné programování!
 
 ![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Batch OCR di C# – Ekstrak Teks dari Pemindaian
 url: /id/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di C# – Ekstrak Teks dari Scan
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** ketika Anda memiliki folder penuh PDF atau JPEG yang dipindai? Anda bukan satu-satunya yang menatap tumpukan gambar dan berpikir, “Harus ada cara yang lebih cepat untuk mengambil teksnya.” Dalam tutorial ini kami akan membahas solusi praktis yang tidak hanya memungkinkan Anda **mengekstrak teks dari scan** tetapi juga mempercepat proses dengan akselerasi GPU dan paralelisme.
@@ -238,8 +234,3 @@ Selanjutnya? Coba ide-ide berikut:
 - **Bungkus aplikasi konsol dalam Windows Service** untuk pemantauan terus-menerus pada folder drop.
 
 Silakan bereksperimen, sesuaikan level paralelisme, atau ganti model bahasa. Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

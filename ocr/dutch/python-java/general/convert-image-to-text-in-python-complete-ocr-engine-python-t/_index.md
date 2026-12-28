@@ -32,10 +32,6 @@ title: Afbeelding naar Tekst Converteren in Python – Volledige OCR‑engine Py
 url: /nl/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar Tekst Converteren in Python – Complete OCR Engine Python Tutorial
 
 Heb je ooit **afbeelding naar tekst** moeten converteren maar wist je niet welke bibliotheek je kon vertrouwen? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst proberen tekens uit een gescande bon of een foto van een bord te halen. Het goede nieuws? Het OCR‑ecosysteem van Python maakt het werk bijna moeiteloos.
@@ -174,8 +170,6 @@ Deze aanpassingen maken vaak van een middelmatig **python ocr example** een prod
 
 Hieronder staat het volledige, kant‑klaar script dat alle onderdelen samenvoegt. Sla het op als `convert_image_to_text.py` en voer `python convert_image_to_text.py` uit.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -183,8 +177,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit Afbeelding Extracten met Aspose OCR – Stapsgewijze Gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Afbeelding naar Tekst Converteren – OCR Uitvoeren op Afbeelding van URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hoe Tekst uit Afbeelding Extracten door Rechthoeken Voor te Bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

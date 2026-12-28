@@ -65,10 +65,6 @@ url: /tr/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR'ı Nasıl Geliştirirsiniz – Aspose.OCR for .NET ile İzin Verilen Karakterleri Ayarlama
 
 Bu öğreticide, Aspose.OCR for .NET kullanırken **izin verilen karakterleri belirleyerek** **OCR** sonuçlarını nasıl iyileştireceğinizi keşfedeceksiniz. OCR motorunu yalnızca rakamlar gibi bilinen bir beyaz listeyle sınırlamak, doğruluğu artırır, işleme süresini kısaltır ve istenmeyen sembolleri ortadan kaldırır. Seri numaraları, fatura kimlikleri veya sayaç okumaları gibi verileri çıkarıyor olun, aşağıdaki adımlar bu tekniği dakikalar içinde uygulamanızı sağlar.
@@ -206,11 +202,3 @@ Bu adımları izleyerek **OCR** doğruluğunu karakter setini sınırlayarak nas
 - [OCR Görüntü Tanıma Ayarları - Yoksayılan Karakterleri Belirleme](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Aspose.OCR Filtreleri ile .NET için Görüntü OCR Ön İşleme](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

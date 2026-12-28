@@ -23,10 +23,6 @@ title: Yüksek Çözünürlüklü Görüntülerde OCR Nasıl Çalıştırılır 
 url: /tr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yüksek Çözünürlüklü Görüntülerde OCR Çalıştırma – Tam Java Rehberi
 
 Hiç **OCR nasıl çalıştırılır** diye büyük bir taranmış belgeyi uygulamanız yavaşlamadan nasıl işleyebileceğinizi merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede giriş, hızlı işlenmesi gereken çok megabaytlık bir TIFF dosyasıdır ve geleneksel tek iş parçacıklı yaklaşım yeterli olmaz.  
@@ -210,8 +206,3 @@ Bir sonraki meydan okumaya hazır mısınız? Şunları deneyin:
 - **İnce ayar** motorun güven eşiğini düşük kalite tanıma sonuçlarını filtreleyecek şekilde ayarlayın.
 
 Eğer **TIFF dosyalarından metin tanıma** hakkında sorularınız varsa veya kendi performans ipuçlarınızı paylaşmak istiyorsanız, aşağıya bir yorum bırakın. Kodlamanız keyifli olsun ve OCR’nuz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Aspose AI पोस्ट‑प्रोसेसर के साथ OCR
 url: /hi/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI पोस्ट‑प्रोसेसर के साथ OCR सटीकता कैसे सुधारें
 
 यदि आपको **OCR सटीकता सुधारें** की आवश्यकता है, तो यह गाइड आपको दिखाएगा कि Aspose AI पोस्ट‑प्रोसेसर का उपयोग करके कच्चे OCR परिणामों को साफ़ साधारण टेक्स्ट और **संरचित OCR आउटपुट** में कैसे बदला जाए। आप एक पूर्ण, चलाने योग्य Python उदाहरण देखेंगे, प्रत्येक चरण के महत्व को समझेंगे, और किनारे के मामलों को संभालने के लिए टिप्स प्राप्त करेंगे।
@@ -301,8 +297,3 @@ if __name__ == "__main__":
 - [Aspose OCR & AI पोस्ट‑प्रोसेसर के साथ OCR सटीकता सुधारें](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [Aspose OCR & AI के साथ OCR सुधारने का तरीका – चरण‑दर‑चरण गाइड](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Aspose OCR के साथ OCR सटीकता बढ़ाएँ – पूर्ण Python गाइड](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

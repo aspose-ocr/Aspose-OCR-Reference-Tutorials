@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trên PNG tiếng Ả Rập – Trích xuất vă
 url: /vi/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chạy OCR trên PNG Tiếng Ả Rập – Trích Xuất Văn Bản Từ Hình Ảnh
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một hình ảnh chứa chữ viết tiếng Ả Rập chưa? Có thể bạn có một biên lai đã quét, một bản thảo lịch sử, hoặc chỉ đơn giản là một ảnh chụp màn hình của một bài đăng trên mạng xã hội và bạn cần văn bản ở định dạng có thể tìm kiếm. Bạn không đơn độc—các nhà phát triển trên toàn thế giới đều gặp khó khăn này khi làm việc với các ngôn ngữ viết từ phải sang trái.
@@ -224,8 +220,3 @@ Mỗi chủ đề này dựa trên những nền tảng đã được trình bà
 ---
 
 ![cách chạy OCR trên PNG tiếng Ả Rập](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Используйте все ядра процессора в Java — 
 url: /ru/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование всех ядер CPU в Java — Полное руководство по настройке пула потоков
 
 Задумывались ли вы когда‑нибудь, как **использовать все ядра CPU** в Java‑приложении без излишней инженерии? Вы не одиноки. Когда вы запускаете фонового работника или конвейер обработки данных, количество потоков по умолчанию часто оставляет большую часть вычислительной мощности простаивающей.  
@@ -260,8 +256,3 @@ Fixed task 3 on pool-2-thread-4
 - [Как использовать OCR — продвинутые техники с Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Как установить количество потоков для повышения точности OCR в .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Распознавание текста на изображении с Aspose OCR — Полный учебник по OCR на Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

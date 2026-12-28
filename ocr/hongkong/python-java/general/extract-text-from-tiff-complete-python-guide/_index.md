@@ -17,10 +17,6 @@ title: 從 TIFF 中提取文字 – 完整 Python 指南
 url: /zh-hant/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 TIFF 提取文字 – 完整 Python 指南
 
 需要在你的 Python 專案中 **從 TIFF 提取文字** 嗎？本指南將向你展示如何使用 Aspose OCR 函式庫 **將 TIFF 轉換為文字**，而且步驟簡單，即使是初學者也能跟上。  
@@ -255,8 +251,3 @@ python extract_tiff_text.py /path/to/your/input.tif
 ![從 TIFF 提取文字的 OCR 流程圖](https://example.com/placeholder-image.png "使用 Python 從 TIFF 提取文字")
 
 *Image alt text: 從 TIFF 提取文字的 OCR 流程圖*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Nyelv felismerése képről az Aspose OCR-rel – C# útmutató
 url: /hu/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nyelv felismerése képből – Teljes C# útmutató
 
 Szükséged volt már **nyelv felismerése képből**, és azon tűnődtél, miért látszanak összekuszálva az OCR eredmények? Nem vagy egyedül; a vegyes nyelvű képernyőképek gyakori fejfájást okoznak a dokumentum‑automatizálással foglalkozó fejlesztőknek. Ebben a tutorialban lépésről‑lépésre bemutatunk egy gyakorlati megoldást, amely nem csak **nyelv felismerése képből**, hanem **szöveg kinyerése képből** is az Aspose OCR segítségével, miközben a kód tiszta és újrahasználható marad.
@@ -155,8 +151,3 @@ Mindezek a forgatókönyvek ugyanazt az alaplogikát használják, amelyet most 
 Próbáld ki a saját képernyőképeiddel, kísérletezz különböző képminőségekkel, és hagyd, hogy a motor végezze a nehéz munkát. Ha bármilyen furcsaságba ütközöl, a fenti tippek segítenek, hogy ne akadjon el a haladás.
 
 Jó kódolást, és legyenek az OCR eredményeid mindig pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Exécuter la reconnaissance optique de caractères sur une image avec Asp
 url: /fr/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter l'OCR sur une image – Tutoriel complet Aspose OCR Cloud
 
 Vous avez déjà eu besoin d'exécuter l'OCR sur des fichiers image mais la sortie brute ressemblait à un méli-mélo ? D'après mon expérience, le principal point douloureux n'est pas la reconnaissance elle‑-même — c'est le nettoyage. Heureusement, Aspose OCR Cloud vous permet d'attacher un post‑processeur LLM qui peut *nettoyer le texte OCR* automatiquement. Dans ce tutoriel, nous passerons en revue tout ce dont vous avez besoin : du **téléchargement d'un modèle Hugging Face** à la configuration du LLM, en passant par l'exécution du moteur OCR, jusqu'à la finition du résultat.
@@ -215,8 +211,3 @@ Si vous êtes à l'aise avec ce pipeline, envisagez d'expérimenter avec :
 N'hésitez pas à ajuster la valeur `gpu_layers`, changer de modèle, ou brancher votre propre prompt. Le ciel est la limite, et le code que vous avez maintenant est votre rampe de lancement.
 
 Bon codage, et que vos sorties OCR restent toujours propres ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

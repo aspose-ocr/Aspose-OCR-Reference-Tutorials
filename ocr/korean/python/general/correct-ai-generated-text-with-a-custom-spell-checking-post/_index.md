@@ -47,10 +47,6 @@ title: 맞춤형 맞춤법 검사 후처리기로 AI 생성 텍스트 교정하�
 url: /ko/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤형 맞춤법 검사 후처리기로 AI 생성 텍스트 교정하기
 
 AI가 **생성한 텍스트를 교정**해야 할 경우, 이 가이드는 Python에서 간결하게 수행하는 방법을 보여줍니다. **맞춤법 검사 텍스트**를 후처리기로 적용하면, 언어 모델이 만들 수 있는 오타나 문법 실수를 자동으로 정리할 수 있습니다.
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

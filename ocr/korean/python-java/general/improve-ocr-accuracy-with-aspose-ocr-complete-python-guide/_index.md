@@ -60,10 +60,6 @@ title: Aspose OCR로 OCR 정확도 향상 – 완전한 파이썬 가이드
 url: /ko/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR로 OCR 정확도 향상 – 완전한 Python 가이드
 
 Ever needed to **OCR 정확도 향상** but the results kept looking like gibberish? You’re not the only one. Whether you’re digitizing old invoices or pulling data from multilingual receipts, a shaky OCR engine can turn a simple task into a nightmare.
@@ -285,8 +281,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR를 사용한 언어 선택으로 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

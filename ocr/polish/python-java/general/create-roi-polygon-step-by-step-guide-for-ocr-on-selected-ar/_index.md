@@ -23,10 +23,6 @@ title: Utwórz wielokąt ROI – Przewodnik krok po kroku dla OCR w wybranym obs
 url: /pl/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wielokąt ROI – Pełny tutorial OCR na wybranym obszarze
 
 Kiedykolwiek potrzebowałeś **utworzyć wielokąt ROI**, aby uruchomić OCR tylko na części obrazu, która ma znaczenie? Być może skanujesz paragony i interesują Cię tylko sumy, albo masz formularz, w którym tylko pole podpisu wymaga odczytu. W takich przypadkach **ocr on selected area** oszczędza czas i zwiększa dokładność.  
@@ -216,8 +212,3 @@ Właśnie **utworzyliśmy obiekty ROI polygon**, zarejestrowaliśmy je w silniku
 Wypróbuj to na własnych obrazach — dostosuj współrzędne, dodaj kolejne wielokąty lub podłącz wynik do bazy danych. Gdy opanujesz OCR oparty na regionach, nie ma granic, co możesz osiągnąć.  
 
 Masz pytania lub chcesz podzielić się ciekawym przypadkiem użycia? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

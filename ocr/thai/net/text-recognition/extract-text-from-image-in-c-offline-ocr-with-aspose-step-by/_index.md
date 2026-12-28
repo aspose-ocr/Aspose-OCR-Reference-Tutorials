@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพใน C# – OCR แบ�
 url: /th/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน C# – OCR แบบออฟไลน์ด้วย Aspose
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่กังวลเรื่องความล่าช้าของเครือข่ายหรือข้อจำกัดด้านลิขสิทธิ์หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องรัน OCR บนเซิร์ฟเวอร์ที่ไม่มีการเชื่อมต่ออินเทอร์เน็ต โดยเฉพาะเมื่อแหล่งข้อมูลมีทั้งอักขระภาษาอังกฤษและอาหรับ  
@@ -245,8 +241,3 @@ class Program
 - ผสานผลลัพธ์ OCR กับ **Entity Framework** เพื่อบันทึกข้อมูลที่ดึงได้ลงฐานข้อมูล
 
 ขอให้เขียนโค้ดสนุกนะครับ และจำไว้ว่า OCR ที่ดีที่สุดเริ่มจากรูปภาพที่สะอาดและทรัพยากรภาษาเหมาะสม หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่าง—ผมยินดีช่วยเหลือ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

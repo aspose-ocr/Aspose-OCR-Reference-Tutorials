@@ -44,10 +44,6 @@ title: 在 AsposeAI 中設定模型目錄 – 完整指南
 url: /zh-hant/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 AsposeAI 中設定模型目錄 – 完整指南
 
 有沒有想過如何在不手動搜尋檔案的情況下 **設定模型目錄** 給 AsposeAI？你並不是唯一有此疑問的人。當你啟用自動下載時，函式庫可以即時取得最新模型，但仍需要一個整潔的儲存位置。本教學將帶你設定 AsposeAI，使其 **自動下載模型** 並 **將其快取** 到你指定的地方。
@@ -251,8 +247,3 @@ except Exception as e:
 - [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
 - [在 .NET 中設定執行緒數以提升 OCR 準確度](/ocr/english/net/ocr-settings/set-threads-count/)
 - [如何在 OCR 影像辨識中設定閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

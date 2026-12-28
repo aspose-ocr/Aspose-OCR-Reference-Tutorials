@@ -64,10 +64,6 @@ title: Αναγνώριση χειρόγραφου κειμένου με το Ao
 url: /el/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση χειρόγραφου κειμένου με Aocr – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναγνωρίσετε χειρόγραφο κείμενο** σε μια φωτογραφία χωρίς να τσακώσετε τα μαλλιά σας; Δεν είστε ο μόνος. Είτε ψηφιοποιείτε σημειώσεις συναντήσεων, επεξεργάζεστε φόρμες, είτε απλώς παίζετε με AI για διασκέδαση, η λήψη καθαρού, αναζητήσιμου κειμένου από μια γραφή μπορεί να φαίνεται σαν μαγεία.  
@@ -272,8 +268,3 @@ A: Η `recognize()` του Aocr επιστρέφει απλό κείμενο, α
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

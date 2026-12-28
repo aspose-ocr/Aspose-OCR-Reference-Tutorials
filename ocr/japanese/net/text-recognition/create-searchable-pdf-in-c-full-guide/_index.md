@@ -21,10 +21,6 @@ title: C#で検索可能なPDFを作成する – 完全ガイド
 url: /ja/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で検索可能なPDFを作成 – 完全ガイド
 
 スキャンした本から **検索可能なPDF** を作成する必要があったが、どこから始めればよいか分からなかったことはありませんか？ あなたは一人ではありません。多くのプロジェクト—法務アーカイブ、研究図書館、あるいは個人のメモ取り—で、ラスタPDFを検索可能なものに変換することは必須のスキルです。  
@@ -202,8 +198,3 @@ C# で **検索可能な PDF** を作成する手順—PDF の読み込み、OCR
 次のステップは？ カスタムフォントを追加して OCR 精度を向上させる、あるいは Web API に統合してユーザーがスキャンをアップロードし、即座に検索可能な PDF を受け取れるようにする、などがあります。また、OCR 後に `Aspose.PDF` を使って PDF の結合、分割、スタンプ付与などの追加処理も検討してください。
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

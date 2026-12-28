@@ -24,10 +24,6 @@ title: Utwórz przeszukiwalny PDF ze skanowanych plików przy użyciu Aspose OCR
 url: /pl/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF z zeskanowanych plików przy użyciu Aspose OCR
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z stosu zeskanowanych dokumentów, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem przy budowaniu potoków zarządzania dokumentami. Dobra wiadomość? Z Aspose OCR możesz **konwertować zeskanowane PDF**, dodać OCR i precyzyjnie dostroić jakość obrazu w zaledwie kilku linijkach C#.
@@ -225,8 +221,3 @@ Co dalej? Spróbuj eksperymentować z:
 Śmiało zostaw komentarz, jeśli napotkasz problem lub odkryjesz sprytną modyfikację. Szczęśliwego kodowania i ciesz się natychmiast przeszukiwalnymi PDF‑ami!
 
 ![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

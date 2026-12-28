@@ -20,10 +20,6 @@ title: 从图像中提取文本 – 完整的 C# OCR 指南（含噪声消除）
 url: /zh/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像提取文本 – 完整的 C# OCR 指南
 
 是否曾经需要**从图像提取文本**，但结果充满错误？也许图片有点抖动、背景噪声大，或文字略有倾斜。根据我的经验，这些细小的瑕疵往往是 OCR 结果不佳的最大罪魁祸首。好消息是，只需进行几步预处理——比如降噪和去倾斜——就能在不改动任何识别代码的前提下显著**提升 OCR 准确率**。
@@ -246,8 +242,3 @@ Aspose.OCR 可以逐页处理。遍历 `PdfDocument.Pages`，将每页转换为�
 有疑问或发现奇怪的边缘情况？在下方留言，我很乐意帮助你微调工作流。祝编码愉快，愿你的 OCR 永远清晰如镜！
 
 ![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

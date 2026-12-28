@@ -21,10 +21,6 @@ title: C#で画像のバッチOCR – JPGスキャンの並列OCR
 url: /ja/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でバッチOCR画像 – JPGスキャンの並列OCR
 
 Ever needed to **batch OCR images** but weren’t sure how to scale the work across multiple files? You’re not alone—developers often hit a wall when they try to read text from scans one by one. The good news is that with Aspose OCR you can **extract text from jpg** files, **read text from scans**, and **process image list** items in parallel with just a few lines of C#.
@@ -212,8 +208,3 @@ class BatchDemo
 質問や独自のチューニングを共有したい方はコメントを残してください。Happy coding!
 
 ![バッチOCR画像処理フロー](https://example.com/placeholder.png "バッチOCR画像ワークフローを示す図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

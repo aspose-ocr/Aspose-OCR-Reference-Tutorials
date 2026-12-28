@@ -25,10 +25,6 @@ title: Execute o modelo na GPU com Aspose OCR – Guia passo a passo
 url: /pt/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Executar modelo na GPU com Aspose OCR – Tutorial Completo
 
 Já se perguntou como **executar modelo na GPU** sem lutar com código CUDA de baixo nível? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando precisam acelerar um modelo de linguagem grande, mas ainda desejam a simplicidade de uma biblioteca de alto nível. A boa notícia? Aspose OCR vem com um motor de IA fácil de usar que pode buscar um modelo diretamente do Hugging Face, quantizá‑lo e mover as primeiras doze camadas para sua GPU — tudo em poucas linhas de Python.
@@ -155,8 +151,3 @@ print(result.text)
 Se você está interessado em ajustes de GPU mais avançados, confira o guia oficial de desempenho do Aspose OCR ou a documentação do CUDA Toolkit para variáveis de ambiente como `CUDA_VISIBLE_DEVICES`.
 
 *Feliz codificação! Se este tutorial ajudou você a colocar um modelo rodando na GPU, deixe um comentário ou compartilhe suas próprias adaptações. Quanto mais experimentamos juntos, mais rápido a comunidade aprende.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

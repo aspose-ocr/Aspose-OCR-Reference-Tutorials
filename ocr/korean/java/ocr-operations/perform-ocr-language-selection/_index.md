@@ -74,10 +74,6 @@ url: /ko/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR을 사용한 OCR 기울기 보정 및 언어 선택 수행 방법
 
 ## 소개
@@ -287,10 +283,3 @@ A: Aspose.OCR만으로는 직접 추출할 수 없습니다. 먼저 PDF 페이�
 - [Aspose.OCR을 사용한 Java에서 기울기 각도 계산 방법](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 OCR 방법](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java에서 PDF 문서 인식 OCR](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

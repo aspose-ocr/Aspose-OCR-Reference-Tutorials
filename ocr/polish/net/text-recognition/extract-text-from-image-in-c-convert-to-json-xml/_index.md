@@ -25,10 +25,6 @@ title: Wyodrębnij tekst z obrazu w C# – konwertuj do JSON i XML
 url: /pl/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – konwersja do JSON i XML
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu** w projekcie .NET, ale utknąłeś przy pytaniu „jak właściwie uzyskać te dane?” Nie jesteś sam. W wielu rzeczywistych aplikacjach — myśl o przetwarzaniu faktur, skanowaniu paragonów czy weryfikacji identyfikatorów — pobranie surowych znaków z obrazu jest pierwszym, kluczowym krokiem.  
@@ -281,8 +277,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Pamiętaj, że szersze zestawy językowe mogą
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

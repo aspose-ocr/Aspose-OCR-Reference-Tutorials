@@ -61,10 +61,6 @@ title: Trích xuất văn bản từ hình ảnh trong Python bằng aocr OCR Ba
 url: /vi/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong Python bằng aocr OCR Batch
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng cảm thấy choáng ngợp bởi hàng chục bước nhỏ? Bạn không phải là người duy nhất. Dù bạn đang số hoá các mẫu quét, lấy dữ liệu từ biên lai, hay xây dựng một kho lưu trữ có thể tìm kiếm, việc có được kết quả OCR đáng tin cậy ở quy mô lớn có thể giống như leo lên một ngọn đồi dốc.
@@ -321,17 +317,10 @@ A: Thư viện đi kèm các gói ngôn ngữ. Cài đặt module ngôn ngữ mo
 
 Đó là tất cả—bây giờ bạn đã có một nền tảng vững chắc
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

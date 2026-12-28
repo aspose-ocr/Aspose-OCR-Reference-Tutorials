@@ -52,10 +52,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – cyrylica
 url: /pl/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – cyrylica
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z obrazu**, gdy obraz zawiera znaki cyrylicy? Nie jesteś jedyny. W wielu projektach — czy to skanowanie paszportów, digitalizacja starych archiwów, czy budowanie wielojęzycznego chatbota — napotkasz moment, w którym będziesz musiał wyciągnąć tekst cyrylicą z obrazu bez ręcznego kopiowania.  
@@ -253,8 +249,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

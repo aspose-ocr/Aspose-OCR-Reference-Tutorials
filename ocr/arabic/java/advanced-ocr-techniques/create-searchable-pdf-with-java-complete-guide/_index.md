@@ -48,10 +48,6 @@ title: كيفية استخدام مكتبة Java PDF OCR لإنشاء ملفات
 url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مكتبة Java PDF OCR لإنشاء ملفات PDF قابلة للبحث
 
 إذا كنت بحاجة إلى تحويل ملفات PDF التي تحتوي على صور فقط إلى مستندات قابلة للبحث بالنص، فإن **Java PDF OCR library** هي الطريقة الأكثر موثوقية للقيام بذلك. باستخدام Aspose OCR يمكنك تحميل ملف PDF ممسوح ضوئياً، ضبط الدقة المثالية، وإنتاج ملف PDF قابل للبحث ببضع أسطر من Java فقط. يشرح هذا الدليل كل خطوة — التثبيت، التكوين، والتحويل — حتى تتمكن من تقديم ملفات PDF قابلة للبحث يمكن للمستخدمين فهرستها، نسخها، والبحث فيها فوراً.
@@ -262,9 +258,3 @@ public class PdfToSearchableDemo {
 - [إنشاء PDF قابل للبحث من ملفات ممسوحة ضوئياً دليل Java](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [كيفية تشغيل OCR على صور عالية الدقة دليل Java كامل](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [OCR متعدد اللغات في Java دليل خطوة بخطوة كامل](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

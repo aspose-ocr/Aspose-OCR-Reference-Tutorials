@@ -24,10 +24,6 @@ title: C#'ta görüntüden metin tanıma – Tam Aspose OCR Rehberi
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden metin tanıma C# – Tam Aspose OCR Öğreticisi
 
 Hiç **recognize text from image** yapmanız gerekti ama hangi kütüphaneyi seçeceğinizi bilemediğiniz oldu mu? Belki taranmış bir dizi fiş, bir PNG ekran görüntüsü ya da el yazısı bir notunuz var ve bunu aranabilir verilere dönüştürmek istiyorsunuz. İyi haber: Aspose.OCR ile bunu birkaç satır C# koduyla yapabilirsiniz ve hatta çıktıyı diğer sistemlere besleyebileceğiniz düzenli bir JSON dosyası olarak alırsınız.
@@ -178,8 +174,3 @@ Sonraki adımlar? JSON’u bir arama indeksine besleyin, dil algılamasıyla bir
 Kenarı durumlar veya performans ayarlarıyla ilgili sorularınız mı var? Aşağıya yorum bırakın—mutlu kodlamalar! 
 
 ![recognize text from image demo](/images/ocr-demo.png "Aspose OCR'un görüntüden metin tanıma sürecini gösteren diyagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

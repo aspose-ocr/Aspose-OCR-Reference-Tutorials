@@ -23,10 +23,6 @@ title: استخراج النص من الصورة باستخدام بايثون �
 url: /ar/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام بايثون – دليل OCR متعدد اللغات
 
 هل احتجت يوماً إلى **استخراج النص من صورة** لكن لم تكن متأكدًا أي مكتبة يمكنها التعامل مع صفحات متعددة اللغات؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل معالجة الفواتير، مراقبة وسائل التواصل الاجتماعي، أو أرشفة المستندات متعددة اللغات—ستصادف صورًا تحتوي على أحرف لاتينية وسيريلية معًا.
@@ -220,8 +216,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ---  
 
 ![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

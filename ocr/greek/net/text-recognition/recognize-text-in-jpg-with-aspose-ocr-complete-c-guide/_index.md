@@ -24,10 +24,6 @@ title: Αναγνώριση κειμένου σε jpg με το Aspose OCR – �
 url: /el/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου σε jpg – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο σε jpg** αρχεία αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν για πρώτη φορά να εξάγουν λέξεις από μια φωτογραφία ή σαρωμένο έγγραφο.  
@@ -217,8 +213,3 @@ namespace ImageToEpubDemo
 Δοκιμάστε το, πειραματιστείτε με διαφορετικές ποιότητες εικόνας και αφήστε τη μηχανή OCR να κάνει το δύσκολο έργο. Καλό κώδικα!
 
 ![αναγνώριση κειμένου σε jpg εξαγωγή στιγμιότυπο](placeholder-image.png "παράδειγμα αναγνώρισης κειμένου σε jpg")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tutorial OCR C# – Ekstrak Teks Arab dari Gambar
 url: /id/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Ekstrak Teks Arab dari Gambar
 
 Pernah membutuhkan **c# ocr tutorial** yang benar‑benar bekerja pada dokumen Arab? Anda tidak sendirian. Dalam banyak proyek kami menemui kebuntuan saat mencoba **ekstrak teks Arab** dari gambar yang dipindai, dan potongan kode “image to text c#” biasanya tidak mengenali bahasa atau memerlukan konfigurasi yang rumit.  
@@ -233,8 +229,3 @@ Ada pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar, da
 ---
 
 ![tutorial c# ocr mengekstrak teks Arab dari gambar](https://example.com/placeholder-image.jpg "tutorial c# ocr – ekstrak teks Arab dari gambar")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

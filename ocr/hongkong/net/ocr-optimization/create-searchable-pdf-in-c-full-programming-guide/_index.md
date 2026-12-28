@@ -23,10 +23,6 @@ title: 在 C# 中建立可搜尋的 PDF – 完整程式設計指南
 url: /zh-hant/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立可搜尋的 PDF – 完整程式指南
 
 是否曾需要從掃描圖像 **建立可搜尋的 PDF**，卻不知從何下手？你並不孤單——許多開發者在首次嘗試將雜訊較多的 PNG 轉換成可搜尋、可保存的 PDF 時，都會卡在同一個問題上。好消息是？使用 Aspose OCR 只需幾行程式碼，同時你還會學會 **將影像轉換為 PDF**、**設定 PDF 中繼資料**，以及 **提升 OCR 準確度**。
@@ -213,8 +209,3 @@ class Program
 盡情實驗、敢於破壞再修復——這就是最佳程式碼的誕生方式。若遇到問題，歡迎在下方留言或前往 Aspose 社群論壇，社群回應相當迅速。
 
 祝開發順利，享受將靜態掃描檔轉換成可搜尋、可搜尋 PDF 的過程吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

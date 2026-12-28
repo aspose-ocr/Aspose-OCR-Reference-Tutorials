@@ -63,10 +63,6 @@ title: Vytvořte konzolový logger v C# – Kompletní průvodce pro povolení a
 url: /cs/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření konzolového loggeru v C# – Kompletní průvodce povolením automatického stahování a opravou OCR textu
 
 Už jste se někdy zamýšleli, jak **vytvořit konzolový logger** v .NET konzolové aplikaci a zároveň nechat Aspose AI engine automaticky stáhnout svůj model? Pokud bojujete s nepřesným výstupem OCR, nejste sami. V tomto tutoriálu si připojíme jednoduchý logger, zapneme **enable auto download** pro AI model a nakonec **correct OCR text** pomocí Aspose spell‑check post‑processoru. Na konci budete mít připravený ukázkový projekt, který provede všechny tři kroky bez zbytečných hádanek.
@@ -355,8 +351,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

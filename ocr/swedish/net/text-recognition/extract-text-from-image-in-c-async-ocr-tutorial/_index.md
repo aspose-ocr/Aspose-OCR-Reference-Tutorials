@@ -23,10 +23,6 @@ title: Extrahera text från bild i C# – Asynkron OCR-handledning
 url: /sv/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – Komplett C# Async OCR‑guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket API du ska välja? Du är inte ensam. I många verkliga projekt—tänk fakturaskannrar, kvittappar eller snabbläsningsverktyg—är förmågan att dra ut text ur en bild ett dagligt krav.  
@@ -221,8 +217,3 @@ Du har nu ett robust, end‑to‑end‑exempel som visar hur du **extract text f
 Redo för nästa steg? Prova att byta till en PDF, experimentera med olika språk, eller skicka OCR‑utdata till ett sökindex. Möjligheterna är praktiskt taget oändliga, och med det asynkrona mönstret blockerar du inte din huvudtråd medan det tunga arbetet sker i bakgrunden.
 
 Lycka till med kodandet, och må dina bilder alltid vara tillräckligt skarpa för exakt OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

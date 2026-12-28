@@ -55,10 +55,6 @@ title: Aspose OCR PythonでOCRを実行する方法
 url: /ja/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR PythonでOCRを実行する方法
 
 Pythonを使ってレシートや請求書、スキャンしたドキュメントで **OCRを実行する方法** を疑問に思ったことはありませんか？ あなただけではありません。実際のプロジェクトでは、画像からテキストを抽出することが、Automation、Analytics、またはアーカイブへの第一歩となります。  
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 - [Aspose OCRで画像からテキストを抽出する – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像認識でJSON結果を取得するためのAspose OCRの使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose OCRを使用したストリームからの画像テキスト抽出の実行方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

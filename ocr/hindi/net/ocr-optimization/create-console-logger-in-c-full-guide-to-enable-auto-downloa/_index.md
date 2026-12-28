@@ -62,10 +62,6 @@ title: C# में कंसोल लॉगर बनाएं – ऑटो�
 url: /hi/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कंसोल लॉगर बनाएं – ऑटो‑डाउनलोड सक्षम करने और OCR टेक्स्ट को सही करने के पूर्ण गाइड
 
 क्या आप कभी सोचते थे कि .NET कंसोल एप्लिकेशन में **कंसोल लॉगर कैसे बनाएं** जबकि Aspose AI इंजन को अपना मॉडल स्वचालित रूप से डाउनलोड करने दें? यदि आप अस्थिर OCR आउटपुट से जूझ रहे हैं, तो आप अकेले नहीं हैं। इस ट्यूटोरियल में हम एक सरल लॉगर सेट करेंगे, AI मॉडल के लिए **ऑटो डाउनलोड सक्षम** करेंगे, और अंत में Aspose के स्पेल‑चेक पोस्ट‑प्रोसेसर के साथ **OCR टेक्स्ट को सही** करेंगे। अंत तक आपके पास एक तैयार‑चलाने योग्य नमूना होगा जो इन तीनों को बिना किसी रहस्यमय चरण के करता है।
@@ -354,8 +350,3 @@ This is a test
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

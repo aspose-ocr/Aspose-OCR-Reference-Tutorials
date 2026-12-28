@@ -24,12 +24,6 @@ title: OCR Metnini Nasıl Çıkarılır – Tam Rehber
 url: /tr/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Metni Nasıl Çıkarılır – Tam Programlama Öğreticisi
 
 Hiç **OCR nasıl çıkarılır** diye merak ettiniz mi, taranmış bir belgeden yazım hataları ve kırık satırlarla dolu bir karmaşa elde etmeden? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde OCR motorundan gelen ham çıktı karışık bir paragraf gibi görünür ve temizlemek bir iş gibi hissettirir.  
@@ -277,8 +271,3 @@ def final_cleanup(structured: StructuredResult) -> str:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 Aspose OCR 中去除评估水印 – 完整的 Java 许可证指南
 url: /zh/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除评估水印 – 完整的 Java 许可证教程
 
 是否曾经想过在不与永无止境的弹窗斗争的情况下 **删除 Aspose OCR 输出中的评估水印**？你并不是唯一有此困扰的人。在许多 Java 项目中，试用运行后首先出现的就是顽固的水印，这会让演示瞬间显得不专业。
@@ -200,8 +196,3 @@ try {
 接下来，考虑使用相同模式探索 **如何为其他 Aspose 产品（PDF、Words、Slides）加载许可证**，或深入研究 OCR 高级设置，如语言包和自定义预处理器。这两者都自然延伸了你刚刚掌握的概念。
 
 祝编码愉快，享受无水印的 OCR 结果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

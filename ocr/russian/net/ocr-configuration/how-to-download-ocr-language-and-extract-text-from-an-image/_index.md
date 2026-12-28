@@ -76,10 +76,6 @@ title: Как скачать язык OCR и извлечь текст из из
 url: /ru/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скачать языковой пакет OCR и извлечь текст из изображения
 
 Если вам нужно **скачать ресурсы OCR‑языка** и извлечь текст из изображения, это руководство покажет, как сделать это с помощью Aspose.OCR. Независимо от того, является ли источник PNG‑файлом с кириллическими символами или любым другим поддерживаемым форматом, вы получите полностью готовое решение.
@@ -267,17 +263,10 @@ dotnet run
 
 Приятного кодинга и наслаждайтесь возможностями динамической загрузки OCR‑языков!
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

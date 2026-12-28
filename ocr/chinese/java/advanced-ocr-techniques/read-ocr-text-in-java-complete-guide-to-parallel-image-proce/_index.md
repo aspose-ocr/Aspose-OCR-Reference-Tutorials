@@ -50,10 +50,6 @@ title: 在 Java 中读取 OCR 文本——并行图像处理完整指南
 url: /zh/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中读取 OCR 文本 – 并行图像处理完整指南
 
 是否曾经需要从装满照片的文件夹中 **读取 OCR 文本**，但觉得过程会慢得像爬行一样？你并不是第一个想知道 Java 能否一次处理数十张图片的人。好消息是？使用 Aspose OCR，你可以 **从图像中提取文本**、**将图像转换为文本**，甚至只需几行代码就能启动 **并行 OCR 处理**。  
@@ -309,8 +305,3 @@ public class BatchOcrDemo {
 - [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR 按语言进行图像文本 OCR 的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

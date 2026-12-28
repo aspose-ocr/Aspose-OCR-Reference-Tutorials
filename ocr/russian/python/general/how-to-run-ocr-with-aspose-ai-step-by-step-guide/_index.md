@@ -24,10 +24,6 @@ title: Как запустить OCR с Aspose AI – пошаговое рук�
 url: /ru/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как запустить OCR с Aspose AI – Полное руководство
 
 Когда‑нибудь задумывались **как запустить OCR** на отсканированном счете и получить идеально чистые цифры без часов, потраченных на исправление опечаток? Вы не одиноки. Во многих реальных проектах сырой текст, полученный от классического OCR‑движка, всё ещё содержит посторонние символы, сломанные знаки валют или искажённые цифры — особенно когда исходное изображение шумное.  
@@ -232,8 +228,3 @@ ai.free_resources()
 Мы рассмотрели **how to run OCR** с Aspose, загрузку модели Hugging Face по требованию, создание prompt, который **corrects OCR errors**, и, наконец, **free gpu memory**, чтобы ваша рабочая станция оставалась отзывчивой. Весь процесс помещён в один автономный Python‑файл — без внешних скриптов, без ручного управления моделями и без оставшихся в памяти GPU‑выделений.
 
 Дальнейшие шаги? Попробуйте заменить `financial_prompt` на
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

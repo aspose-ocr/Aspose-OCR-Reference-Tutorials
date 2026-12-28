@@ -32,10 +32,6 @@ title: Hur man OCR:ar en fakturabild i Python och förbättrar OCR‑noggrannhet
 url: /sv/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här OCR‑ar du fakturabilder i Python och förbättrar OCR‑noggrannhet
 
 Om du behöver **ocr invoice image** i ett Python‑projekt visar den här guiden en komplett, färdig‑att‑köra‑lösning. Genom att ansluta en lättviktig AI‑postprocessor kommer du att **improve OCR accuracy** utan att betala för molntjänster, tack vare **free AI resources**.  
@@ -237,8 +233,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man känner igen text från bild i Python med Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Hur man extraherar text från en bild med en OCR‑motor i](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

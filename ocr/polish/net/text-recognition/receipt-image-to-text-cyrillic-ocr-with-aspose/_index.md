@@ -25,10 +25,6 @@ title: Obraz paragonu na tekst – OCR cyrylicy z Aspose
 url: /pl/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # obraz paragonu na tekst – OCR cyryliczne z Aspose
 
 Czy kiedykolwiek potrzebowałeś zamienić **obraz paragonu na tekst**, ale wszystkie znaki są cyrylicą? Nie jesteś jedynym, który się nad tym zastanawia. W wielu aplikacjach detalicznych lub księgowych paragony pojawiają się w rosyjskim, bułgarskim lub serbskim alfabecie, a Ty wciąż potrzebujesz czystego, przeszukiwalnego ciągu znaków.  
@@ -218,8 +214,3 @@ Uruchom program (`dotnet run` z folderu projektu) i otrzymasz plik `.txt` z wyni
 Masz teraz solidne, kompleksowe rozwiązanie do zamiany **obrazu paragonu na tekst** — szczególnie dla skryptów cyrylicznych — przy użyciu Aspose OCR. Omówiliśmy, jak **utworzyć silnik OCR**, **załadować obraz do OCR**, **wyodrębnić tekst cyrylicą** i **rozpoznać znaki cyrylicy** w zaledwie kilku linijkach C#.  
 
 Następne kroki? Spróbuj przetworzyć folder z paragonami, eksperymentuj z `ImagePreprocessor`, aby zwiększyć dokładność, lub połącz wynik OCR z bazą danych w celu automatycznej księgowości. Jeśli musisz obsłużyć inne alfabety, zamień `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Görüntüden Metin Çıkarma Java – Tam OCR Rehberi
 url: /tr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma Java – Tam OCR Rehberi
 
 Ever needed to **extract text from image** but weren't sure which library to pick? You're not alone—many developers hit that wall when they first try to read Malayalam, Hindi, or any non‑Latin script from a picture. The good news? With Aspose OCR you can do it in a handful of lines, and this tutorial will show you exactly how.
@@ -217,11 +213,6 @@ Give it a spin with different languages, try batch processing, or hook it into a
 **Tested With:** Aspose.OCR 23.10 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -258,11 +249,3 @@ System.out.println(ocrResult.getText());
 - [Aspose Ocr Java Örneği GPU ile Görüntüden Metin Çıkarma](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Aspose Ocr Java Öğreticisi ile Görüntü Dilini Algıla](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java Tam Kılavuzu ile Formdan Metin Çıkarma](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 이미지에서 텍스트 추출 파이썬 – 비동기 OCR 가이드
 url: /ko/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 Python – 비동기 OCR 가이드
 
 스크립트에서 **이미지에서 텍스트 추출 Python**을 해야 하는데 OCR 단계에서 막히신 적 있나요? 당신만 그런 것이 아닙니다. 스캔한 문서를 가지고 검색 가능한 텍스트로 변환하려다 머리카락을 뽑을 지경에 이른 개발자들이 많이 있습니다.
@@ -187,8 +183,3 @@ if __name__ == "__main__":
 - FastAPI와 같은 웹 프레임워크와 통합해 RESTful OCR 서비스 제공.
 
 코딩을 즐기시고, 스캔 이미지가 검색 가능하고 편집 가능한 텍스트로 변환되는 경험을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

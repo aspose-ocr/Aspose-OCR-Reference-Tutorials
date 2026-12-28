@@ -24,10 +24,6 @@ title: Cara OCR PDF dengan Aspose OCR – Panduan Lengkap Langkah demi Langkah
 url: /id/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF dengan Aspose OCR – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara OCR PDF** tanpa harus berurusan dengan alat baris perintah atau membayar layanan SaaS yang mahal? Anda tidak sendirian. Dalam banyak proyek—otomatisasi faktur, pengarsipan kontrak yang dipindai, atau membangun basis pengetahuan yang dapat dicari—Anda akan membutuhkan ekstraksi teks dari PDF dengan cepat dan dapat diandalkan.  
@@ -178,8 +174,3 @@ Anda kini memiliki solusi lengkap, siap produksi untuk **bagaimana cara OCR PDF*
 Cobalah, sesuaikan DPI atau pengaturan bahasa, dan saksikan PDF yang sebelumnya tidak dapat dibaca menjadi aset yang dapat dicari. Ingin melangkah lebih jauh? Coba indeks JSON ke Elasticsearch, atau pasca‑proses XML dengan XSLT untuk menghasilkan laporan khusus.
 
 Selamat coding, semoga PDF Anda selalu dapat dibaca! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Ekstrak Teks dari PDF Gambar – Panduan Python untuk Mengonversi Dokumen
 url: /id/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PDF Gambar – Panduan Python untuk Mengonversi Dokumen Pindai menjadi Teks
 
 Pernah membutuhkan untuk **extract text from images pdf** tanpa menghabiskan berjam‑jam mengetik ulang? Dalam panduan ini kami akan menunjukkan cara **convert scanned documents to text** menggunakan alur kerja OCR asynchronous yang sederhana di Python.  
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR – Karakter yang Diizinkan](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

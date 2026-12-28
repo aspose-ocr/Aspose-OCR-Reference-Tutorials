@@ -25,10 +25,6 @@ title: Как распознавать арабский с помощью OCR в
 url: /ru/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR арабского в C# – Полное руководство по программированию
 
 Когда‑то задавались вопросом, **как выполнить OCR арабского** из отсканированного документа без часов настройки? Вы не одиноки — разработчики постоянно сталкиваются с проблемой, когда арабские символы искажаются или просто исчезают. Хорошая новость? С Aspose OCR вы можете превратить изображение с арабским текстом в чистый, индексируемый текст за несколько строк кода.
@@ -211,8 +207,3 @@ class ArabicDemo
 - Интегрировать процесс в ASP.NET Core API, чтобы клиенты могли загружать изображения и получать текст в формате JSON.
 
 Попробуйте, и вы быстро станете экспертом по арабскому OCR в своей команде. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

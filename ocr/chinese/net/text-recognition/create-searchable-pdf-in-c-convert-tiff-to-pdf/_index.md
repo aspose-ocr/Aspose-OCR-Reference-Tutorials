@@ -22,10 +22,6 @@ title: 在 C# 中创建可搜索的 PDF – 将 TIFF 转换为 PDF
 url: /zh/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建可搜索的 PDF – 将 TIFF 转换为 PDF
 
 是否曾需要从扫描文档**创建可搜索的 PDF**但不知从何入手？您并不孤单。在许多办公自动化项目中，需求是将多页 TIFF 转换为可以搜索、复制和索引的 PDF。
@@ -198,8 +194,3 @@ class SearchablePdfDemo
 欢迎随意实验——更换输入格式、尝试不同的 OCR 语言，或将 PDF 输送到文档管理系统。只要掌握了 **convert tiff to pdf** 与 **write pdf to file** 的编程方法，天地皆可为您所用。
 
 祝编码愉快，愿您的 PDF 永远可搜索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Kép OCR végrehajtása – Tiszta eredmények és a körülhatároló do
 url: /hu/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR végrehajtása – Tiszta eredmények és a körülhatároló doboz koordináták megjelenítése
 
 Volt már, hogy **képen OCR-t kellett végrehajtani**, de csak rendezetlen szöveget kaptál, és nem tudtad, hol helyezkedik el az egyes szavak a képen? Nem vagy egyedül. Sok projektben – számlák digitalizálása, nyugták beolvasása vagy egyszerű szövegkinyerés – a nyers OCR kimenet csak az első akadály. A jó hír? Tisztíthatod ezt a kimenetet, és azonnal megtekintheted az egyes régiók körülhatároló doboz koordinátáit anélkül, hogy rengeteg sablonkódot kellene írnod.
@@ -180,8 +176,3 @@ Most már megtanultad, **hogyan kell OCR-t végrehajtani képen**, tisztítani a
 Ha bármilyen furcsasággal találkozol, ne feledd, hogy a legnagyobb előny egy szilárd post‑processzálási lépésből származik; egy tiszta karakterlánc sokkal könnyebben kezelhető, mint egy nyers karakterhalmaz.
 
 Boldog kódolást, és legyenek mindig rendezettek az OCR csővezetékek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

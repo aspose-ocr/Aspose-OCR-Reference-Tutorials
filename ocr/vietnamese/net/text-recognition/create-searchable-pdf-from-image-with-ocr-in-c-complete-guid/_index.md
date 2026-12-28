@@ -31,10 +31,6 @@ title: Tạo PDF có thể tìm kiếm từ hình ảnh bằng OCR trong C# – 
 url: /vi/net/text-recognition/create-searchable-pdf-from-image-with-ocr-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ Hình ảnh với OCR trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ các hoá đơn, biên lai hoặc ghi chú viết tay được quét chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn này khi xây dựng các quy trình quản lý tài liệu. Tin tốt là gì? Với Aspose.OCR, bạn có thể **chuyển đổi hình ảnh sang PDF**, nhúng ảnh gốc, và thậm chí kiểm soát DPI đầu ra, tất cả chỉ trong vài dòng C#.
@@ -194,8 +190,3 @@ Có câu hỏi về các trường hợp đặc biệt, giấy phép, hoặc t�
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

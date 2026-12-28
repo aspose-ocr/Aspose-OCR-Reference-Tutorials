@@ -23,10 +23,6 @@ title: C# में इमेज को डेस्क्यू कैसे �
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू कैसे करें – Aspose OCR का उपयोग करके पूर्ण गाइड
 
 क्या आपने कभी स्कैनर से निकली हुई इमेज को **इमेज को डेस्क्यू कैसे करें** के बारे में सोचा है जो अजीब कोण पर टिल्ट हो गई हो? आप अकेले नहीं हैं—कई डेवलपर्स को रसीदों, इनवॉइस या हस्तलिखित नोट्स से टेक्स्ट निकालते समय यही समस्या आती है। अच्छी खबर यह है कि Aspose OCR के साथ आप इमेज का रोटेशन ठीक कर सकते हैं और कुछ ही लाइनों में साफ़, सर्चेबल टेक्स्ट निकाल सकते हैं।
@@ -213,8 +209,3 @@ namespace DeskewDemo
 - विभिन्न OCR सेटिंग्स जैसे `ocrEngine.Settings.Language` या `ocrEngine.Settings.RecognitionMode` के साथ प्रयोग करना ताकि गैर‑इंग्लिश दस्तावेज़ों की सटीकता बढ़े।
 
 इसे आज़माएँ, सेटिंग्स को ट्यून करें, और इंजन को भारी काम करने दें। जैसा कि हमेशा, यदि आपको कोई समस्या आती है या आपके पास कोई चतुर ऑप्टिमाइज़ेशन है तो नीचे कमेंट छोड़ें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

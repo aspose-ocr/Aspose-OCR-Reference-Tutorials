@@ -51,10 +51,6 @@ title: Προεπεξεργασία εικόνας για OCR σε C# – Πλή
 url: /el/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία Εικόνας για OCR σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ γιατί τα αποτελέσματα του OCR σας μοιάζουν με ακατάστατο μπερδεμένο κείμενο παρόλο που η πηγή φωτογραφίας είναι σχετικά καθαρή; Η αλήθεια είναι ότι οι περισσότεροι κινητήρες OCR — συμπεριλαμβανομένου του Aspose OCR — αναμένουν μια καθαρή, καλά ευθυγραμμισμένη εικόνα. **Preprocess image for OCR** είναι το πρώτο βήμα για να μετατρέψετε μια τρεμάμενη, χαμηλής αντίθεσης σάρωση σε καθαρό, μηχανικά αναγνώσιμο κείμενο.
@@ -177,8 +173,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

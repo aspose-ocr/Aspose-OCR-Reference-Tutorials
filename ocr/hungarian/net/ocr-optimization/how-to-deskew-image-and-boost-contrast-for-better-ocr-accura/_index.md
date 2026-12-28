@@ -25,10 +25,6 @@ title: Hogyan korrigáljuk a kép ferdeségét és növeljük a kontrasztot a jo
 url: /hu/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet kiegyenlíteni a képet és növelni a kontrasztot a jobb OCR pontosság érdekében
 
 Gondolkodtál már azon, **hogyan lehet kiegyenlíteni a képet** olyan fájlok esetén, amelyek szkennerről vagy okostelefonról származnak?  
@@ -256,8 +252,3 @@ Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
 --- 
 
 ![hogyan kiegyenlítsd a képet példa](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

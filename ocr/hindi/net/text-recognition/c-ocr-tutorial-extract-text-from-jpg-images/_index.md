@@ -22,10 +22,6 @@ title: 'c# OCR ट्यूटोरियल: JPG इमेजेज़ से 
 url: /hi/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – चित्रों को संपादन योग्य टेक्स्ट में बदलें
 
 क्या आपको कभी तेज़ प्रूफ़‑ऑफ़‑कॉन्सेप्ट के लिए **c# OCR tutorial** की ज़रूरत पड़ी, लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। चाहे आप रसीद स्कैनर, दस्तावेज़ अभिलेख बनाते हों, या सिर्फ इमेज‑टू‑टेक्स्ट रूपांतरण के साथ खेल रहे हों, *extract text from image* फ़ाइलों से टेक्स्ट निकालने की क्षमता किसी भी .NET डेवलपर के लिए उपयोगी कौशल है।
@@ -175,8 +171,3 @@ public class OcrController : ControllerBase
 - OCR आउटपुट को **Natural Language Processing** के साथ मिलाएँ ताकि दस्तावेज़ों को ऑटो‑टैग किया जा सके या डेटाबेस भरे जा सकें।
 
 क्या आपके पास किसी विशेष परिदृश्य के बारे में प्रश्न है, या आप साझा करना चाहते हैं कि आपने पाइपलाइन को कैसे ट्यून किया? नीचे टिप्पणी छोड़ें—हम आपके *c# OCR tutorial* सफर को अधिकतम बनाने में मदद करने के लिए खुश हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

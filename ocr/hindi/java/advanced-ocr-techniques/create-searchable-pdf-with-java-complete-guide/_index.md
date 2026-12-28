@@ -50,10 +50,6 @@ title: एक Java PDF OCR लाइब्रेरी का उपयोग �
 url: /hi/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PDF OCR लाइब्रेरी का उपयोग करके सर्चेबल PDFs कैसे बनाएं
 
 यदि आपको इमेज‑ओनली PDFs को टेक्स्ट‑सर्चेबल दस्तावेज़ों में बदलना है, तो **Java PDF OCR लाइब्रेरी** सबसे भरोसेमंद तरीका है। Aspose OCR के साथ आप स्कैन किया हुआ PDF लोड कर सकते हैं, इष्टतम रिज़ॉल्यूशन सेट कर सकते हैं, और केवल कुछ ही Java लाइनों में सर्चेबल PDF बना सकते हैं। यह ट्यूटोरियल आपको हर चरण—इंस्टॉलेशन, कॉन्फ़िगरेशन, और कन्वर्ज़न—के माध्यम से ले जाता है, ताकि आप सर्चेबल PDFs प्रदान कर सकें जिन्हें उपयोगकर्ता तुरंत इंडेक्स, कॉपी और सर्च कर सकें।
@@ -264,8 +260,3 @@ A: आप OCR इंजन को पास करने से पहले `Pd
 - [स्कैन की गई फ़ाइलों से सर्चेबल PDF बनाना Java गाइड](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [हाई रिज़ॉल्यूशन इमेजेज़ पर OCR चलाने का पूर्ण Java गाइड](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [जावा में मिश्रित भाषा OCR का पूर्ण चरण-दर-चरण गाइड](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Cara mengaktifkan GPU untuk Aspose OCR – tutorial lengkap
 url: /id/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengaktifkan GPU untuk Aspose OCR – tutorial lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan GPU** saat menggunakan Aspose OCR? Anda bukan satu-satunya—pengembang yang menangani volume dokumen besar sering menemui batasan kinerja karena mesin OCR terjebak pada CPU. Kabar baik? Mengaktifkan percepatan GPU cukup sederhana, dan dapat mengurangi beberapa detik per halaman. Dalam panduan ini kami akan membahas **bagaimana cara mengaktifkan GPU**, menjalankan **pemrosesan OCR batch**, mengekstrak teks yang dikenali, dan bahkan memilih perangkat GPU yang tepat. Pada akhir Anda akan mengetahui **cara menggunakan Aspose** untuk ekstraksi teks OCR super cepat.
@@ -318,9 +314,3 @@ J: Mesin mengalirkan data gambar, sehingga Anda dapat memproses gambar hingga 10
 - [Cara Menggunakan OCR di C untuk Mengekstrak Teks Dari Gambar dengan Akselerasi GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Mengekstrak Teks Dari Gambar dengan Aspose OCR GPU Panduan C](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Menghapus Latar Belakang OCR dengan Aspose OCR Panduan Lengkap GPU](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

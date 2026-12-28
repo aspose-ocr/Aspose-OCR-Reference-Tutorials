@@ -23,10 +23,6 @@ title: Извлечение текста из PDF с помощью OCR‑дви
 url: /ru/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PDF с помощью OCR Engine Python – Полный учебник
 
 Когда‑нибудь вам нужно было **извлечь текст из PDF**, но файл представляет собой просто отсканированное изображение? Вы не одиноки. Во многих реальных проектах получаемый PDF не содержит выделяемого текста, поэтому единственный путь — **читать PDF с помощью OCR**.  
@@ -260,8 +256,3 @@ python extract_pdf_ocr.py
 - Интеграция с `pdf2image` для предобработки PDF с сложными макетами.  
 
 Попробуйте его на партии многостраничных счетов‑фактур, отрегулируйте порог уверенности и посмотрите, как быстро можно превратить отсканированные PDF в поисковый, редактируемый текст. Если возникнут проблемы, оставляйте комментарий ниже — удачной OCR‑работы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

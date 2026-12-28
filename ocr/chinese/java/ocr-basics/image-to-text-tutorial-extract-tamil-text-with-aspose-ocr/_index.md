@@ -50,10 +50,6 @@ title: 提取泰米尔文文本 – 使用 Aspose OCR 的图像转文本教程
 url: /zh/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取泰米尔文文本 – 使用 Aspose OCR 的图像转文本教程
 
 在本教程中，您将使用 Aspose OCR for Java **提取泰米尔文文本** 从图片中。完成本指南后，您将拥有一个可运行的程序，能够将任何清晰的泰米尔文标志图像转换为可编辑的 Unicode 字符，且无需调用外部云服务。
@@ -258,10 +254,3 @@ A: 引擎可处理最高 **200 MB** 的图像；更大的文件应在识别前
 - [如何使用 Aspose.OCR 进行语言选择的图像文字 OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [在 Java 中获取 OCR 文本的完整 Aspose OCR 示例](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [使用 Aspose.OCR 从图像提取文本 – 允许的字符](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

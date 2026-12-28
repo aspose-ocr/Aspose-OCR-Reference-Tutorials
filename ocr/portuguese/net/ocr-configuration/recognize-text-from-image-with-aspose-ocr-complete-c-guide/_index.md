@@ -23,10 +23,6 @@ title: Reconheça texto de imagem com Aspose OCR – Guia Completo em C#
 url: /pt/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de imagem com Aspose OCR – Guia Completo em C#
 
 Já precisou **reconhecer texto de imagem** mas ficou preso em detalhes de configuração? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando o motor OCR tenta baixar pacotes de idioma em tempo de execução, ou quando não conseguem extrair caracteres chineses de uma foto de placa.
@@ -200,8 +196,3 @@ Você acabou de aprender como **reconhecer texto de imagem** usando Aspose OCR e
 O código completo e executável acima demonstra um fluxo prático que pode ser inserido em projetos reais. A partir daqui, experimente diferentes qualidades de imagem, adicione tratamento de erros ou integre a saída a um sistema maior. As possibilidades são praticamente infinitas.
 
 Tem dúvidas sobre outros idiomas, otimização de desempenho ou implantação na nuvem? Sinta‑se à vontade para deixar um comentário — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Python OCR 教程：从图像中提取表格文本
 url: /zh/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教程：从图像中提取表格文本
 
 是否曾经需要一个实际上演示如何从扫描表单中提取表格的 **python ocr tutorial**？你并不是唯一的需求者。大多数教程只停留在通用文本提取上，让你猜测如何隔离出你关心的整齐数据网格。  
@@ -228,8 +224,3 @@ Aspose OCR 可以返回 `region_result.words`，其中每个单词都包含边�
 ---
 
 *祝编码愉快！如果遇到任何问题，请在下方留言——我很乐意帮助你微调提取过程。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

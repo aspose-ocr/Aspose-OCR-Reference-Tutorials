@@ -25,10 +25,6 @@ title: Estrai il testo dalle immagini con Aspose OCR – Guida Python
 url: /it/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo dalle immagini con Aspose OCR – Guida Python
 
 Hai mai avuto bisogno di **estrarre testo dalle immagini** ma non sapevi da dove cominciare? Non sei l'unico: gli sviluppatori si trovano spesso a dover trasformare PDF scansionati, screenshot rumorosi o ricevute fotografate in stringhe ricercabili e modificabili.  
@@ -261,8 +257,3 @@ In questa guida abbiamo mostrato come **estrarre testo dalle immagini** usando A
 Pronto per il passo successivo? Considera di abbinare questa pipeline OCR a un unificatore PDF per creare PDF ricercabili, o collegala a un trigger di storage cloud in modo che ogni scansione caricata venga processata immediatamente. Il cielo è il limite, e ora hai una solida base su cui costruire.
 
 Hai domande o idee per miglioramenti? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

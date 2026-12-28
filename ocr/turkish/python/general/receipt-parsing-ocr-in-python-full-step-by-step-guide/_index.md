@@ -32,10 +32,6 @@ title: Python ile Makbuz Ayrıştırma OCR – Tam Adım Adım Rehber
 url: /tr/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Makbuz Ayrıştırma OCR – Tam Adım‑Adım Kılavuz
 
 Hiç bulanık bir süpermarket makbuzunu temiz, aranabilir JSON'a nasıl dönüştürebileceğinizi merak ettiniz mi? **Receipt parsing OCR** cevaptır ve bunu çalıştırmak için bilgisayarlı görme alanında doktora derecesine ihtiyacınız yok. Bu öğreticide, bir görüntüyü yükleyen, yapılandırılmış metin tanıması yapan ve güzel biçimlendirilmiş bir JSON dizesi üreten pratik bir **python ocr example** üzerinden adım adım ilerleyeceğiz—bu, muhasebe yazılımına veya analiz boru hatlarına beslemek için mükemmeldir.
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüyü OCR Nasıl Yapılır – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

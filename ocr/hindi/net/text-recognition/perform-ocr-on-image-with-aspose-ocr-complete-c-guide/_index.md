@@ -31,10 +31,6 @@ title: Aspose.OCR के साथ इमेज पर OCR करें – प�
 url: /hi/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR के साथ इमेज पर OCR करें – पूर्ण C# गाइड
 
 क्या आप कभी सोचते थे कि सही लाइब्रेरी खोजने में घंटों बिताए बिना **perform OCR on image** फ़ाइलों को कैसे प्रोसेस किया जाए? मेरे अनुभव में, Aspose.OCR पूरी प्रक्रिया को एक आसान टहलने जैसा बना देता है, विशेष रूप से जब आपको Cyrillic में लिखी **extract text from png** फ़ाइलों की आवश्यकता होती है।  
@@ -174,8 +170,3 @@ OCR गुणवत्ता 72 dpi से नीचे गिरती है
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [एकाधिक भाषाओं के लिए Aspose OCR के साथ इमेज टेक्स्ट पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

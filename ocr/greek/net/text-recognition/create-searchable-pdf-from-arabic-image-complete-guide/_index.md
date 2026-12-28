@@ -26,10 +26,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Αραβική �
 url: /el/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Αραβική Εικόνα – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αναζητήσιμο PDF** από μια σαρωμένη αραβική απόδειξη αλλά δεν ήξερατε πώς να διατηρήσετε την αρχική εμφάνιση ενώ το κείμενο παραμένει επιλέξιμο; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης εγγράφων η πρόκληση δεν είναι μόνο η μετατροπή μιας εικόνας σε PDF, αλλά και η διατήρηση της οπτικής διάταξης και η προσθήκη ενός κρυφού στρώματος κειμένου που μπορούν να ευρετοποιήσουν οι μηχανές αναζήτησης.
@@ -258,8 +254,3 @@ class Program
 - **Ενσωμάτωση με Azure Blob Storage** – αποθήκευση των παραγόμενων PDF απευθείας στο cloud για επόμενες ροές εργασίας.
 
 Κάθε ένα από αυτά τα θέματα συνδέεται φυσικά με τις δευτερεύουσες λέξεις-κλειδιά **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

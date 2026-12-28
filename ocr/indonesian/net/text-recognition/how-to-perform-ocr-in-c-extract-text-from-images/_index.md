@@ -58,10 +58,6 @@ title: Cara melakukan OCR di C# – mengekstrak teks dari gambar
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan OCR di C# – mengekstrak teks dari gambar
 
 Jika Anda perlu **how to perform OCR** dalam aplikasi .NET, tutorial ini memberi Anda solusi lengkap yang siap dijalankan. Menggunakan Aspose.OCR Anda dapat **extract text from image** file, **convert image to text**, dan **recognize text from JPEG** dengan hanya beberapa baris kode.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menggunakan OCR di C# – Mengekstrak Teks dari File Gambar](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Mengonversi Gambar ke Teks di C# dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Cara Melakukan OCR di C# – Mengekstrak Teks dan Menulis JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να ενεργοποιήσετε την GPU για το Aspose OC
 url: /el/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το GPU για το Aspose OCR σε C# – Γρήγορη μετατροπή εικόνας σε απλό κείμενο
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το GPU** όταν χρησιμοποιείτε το Aspose OCR για να μετατρέψετε μια εικόνα σε επεξεργάσιμο κείμενο; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν το πρόβλημα απόδοσης όταν επεξεργάζονται μεγάλες τιμολόγια ή σαρωμένα συμβόλαια. Τα καλά νέα; Η μετατροπή μιας εικόνας σε απλό κείμενο μπορεί να γίνει αστραπιαία γρήγορα μόλις αξιοποιήσετε την κάρτα γραφικών σας.
@@ -232,8 +228,3 @@ foreach (var file in files)
 <img src="gpu-ocr.png" alt="πώς να ενεργοποιήσετε το gpu με Aspose OCR σε C# – μετατρέψτε εικόνα σε απλό κείμενο γρήγορα">
 
 *Καλό κώδικα! Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα επίσημα φόρουμ της Aspose για πιο λεπτομερείς οδηγίες.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

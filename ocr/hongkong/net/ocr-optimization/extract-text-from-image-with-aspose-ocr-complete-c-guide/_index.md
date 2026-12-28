@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 從圖像提取文字 – 完整 C# 教學
 url: /zh-hant/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從圖像提取文字 – 完整 C# 指南
 
 是否曾需要 **從圖像提取文字**，但結果充滿錯誤？你並不孤單——大多數開發人員在來源圖片傾斜、雜訊多或對比度低時都會遇到這個問題。好消息是，簡短的前處理流程可以把模糊的快照變成 OCR 的乾淨來源，而 Aspose OCR 讓整個過程變得輕而易舉。
@@ -208,8 +204,3 @@ foreach (var region in ocrResult.Regions)
 接下來，你可以探索更進階的濾鏡、處理多頁文件，或將 OCR 結果整合至搜尋索引。無論選擇何種方式，核心流程——初始化、前處理、辨識、消費——皆保持不變。
 
 想更上一層樓嗎？可嘗試加入 `BinarizationFilter` 以處理黑白掃描，或將輸出接入資料庫以產生可搜尋的 PDF。祝開發順利，願每張送入 Aspose 的圖像都能返回清晰可讀的文字！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 Java 中使用 OCR 的完整逐步指南
 url: /zh-hant/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR – 完整逐步指南
 
 有沒有曾經需要在模糊的螢幕截圖上 **how to use OCR**，卻發現輸出像是亂碼？你並不是唯一遇到這種情況的人。在許多實際應用中——掃描收據、數位化表單或從 meme 中提取文字——取得可靠結果取決於幾個簡單的設定。
@@ -195,8 +191,3 @@ public class OcrDemo {
 對 OCR、影像前處理或 Java 整合還有其他問題嗎？留下評論吧，祝開發愉快！
 
 ![如何使用 OCR 範例](/images/ocr-demo.png "如何使用 OCR – Java 範例展示前處理與結果")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

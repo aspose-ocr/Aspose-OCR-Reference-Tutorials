@@ -22,10 +22,6 @@ title: Jak wyprostować obraz i zwiększyć kontrast dla lepszej dokładności O
 url: /pl/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz i zwiększyć kontrast dla lepszej dokładności OCR
 
 Zastanawiałeś się kiedyś, **jak prostować obraz** pochodzący ze skanera lub smartfona?  
@@ -253,8 +249,3 @@ Szczęśliwego kodowania i niech wyniki OCR będą zawsze krystalicznie czyste!
 --- 
 
 ![przykład prostowania obrazu](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

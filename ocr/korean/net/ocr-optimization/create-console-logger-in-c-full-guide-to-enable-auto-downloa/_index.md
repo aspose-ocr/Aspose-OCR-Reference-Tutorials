@@ -60,10 +60,6 @@ title: C#에서 콘솔 로거 만들기 – 자동 다운로드 및 정확한 OC
 url: /ko/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 콘솔 로거 만들기 – 자동 다운로드 활성화 및 OCR 텍스트 교정 전체 가이드
 
 .NET 콘솔 앱에서 **콘솔 로거를 만들면서** Aspose AI 엔진이 모델을 자동으로 다운로드하도록 하고 싶으신가요? OCR 결과가 불안정해서 고민하고 계시다면 혼자가 아닙니다. 이번 튜토리얼에서는 간단한 로거를 연결하고, AI 모델에 **자동 다운로드 활성화**를 설정한 뒤, Aspose의 맞춤법 검사 후처리기로 **OCR 텍스트를 교정**하는 방법을 다룹니다. 끝까지 따라오시면 세 가지 기능을 모두 수행하는 실행 가능한 샘플을 얻을 수 있습니다.
@@ -352,8 +348,3 @@ This is a test
 - [Aspose.OCR를 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR으로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR를 이용한 이미지 텍스트 추출 – 스웨덴어 OCR 설정](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

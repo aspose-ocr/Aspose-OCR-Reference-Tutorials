@@ -23,10 +23,6 @@ title: Cómo enderezar una imagen – Guía de OCR acelerada por GPU
 url: /es/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo **how to deskew image** – Guía OCR acelerada por GPU
 
 ¿Alguna vez te has preguntado **how to deskew image** cuando tus recibos llegan en ángulo? No estás solo; una foto inclinada puede convertir un recibo perfectamente legible en un desastre confuso. La buena noticia es que con unas pocas líneas de Python puedes auto‑deskew, aumentar el contraste y extraer texto plano limpio—sin necesidad de Photoshop manual.
@@ -201,8 +197,3 @@ Hemos recorrido **how to deskew image** usando un motor OCR acelerado por GPU, d
 Pruébalo con algunos de tus propios recibos, ajusta el nivel de contraste y deja que el OCR haga el trabajo pesado. Si encuentras peculiaridades, revisa la tabla de casos límite anterior—la mayoría de los problemas se resuelven con un pequeño ajuste.
 
 ¡Feliz codificación, y que tus imágenes siempre estén rectas y brillantes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

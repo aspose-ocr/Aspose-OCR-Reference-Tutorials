@@ -27,10 +27,6 @@ title: Comment faire de l'OCR par lots avec Aspose OCR – Guide complet Python
 url: /fr/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire du OCR par lots avec Aspose OCR – Guide complet Python
 
 Vous vous êtes déjà demandé **comment faire du OCR par lots** sur un dossier entier de PDF numérisés ou de photos sans écrire un script séparé pour chaque fichier ? Vous n'êtes pas seul. Dans de nombreuses pipelines réelles, vous devez **extraire du texte d'images**, corriger les fautes d'orthographe, et enfin libérer les ressources IA que vous avez allouées. Ce tutoriel vous montre exactement comment faire cela avec Aspose OCR, un post‑processeur IA léger, et quelques lignes de Python.
@@ -210,8 +206,3 @@ Nous avons couvert l’ensemble du pipeline pour **how to batch OCR** :
 Le traitement OCR par lots n’a pas besoin d’être une corvée. En combinant Aspose OCR avec un modèle IA léger, vous obtenez une **solution tout‑en‑un** qui **extrait du texte d'images**, **applique la vérification orthographique**, **corrige les erreurs OCR**, et **libère proprement les ressources IA**. Testez le script sur un dossier d’essai, ajustez le nombre de couches GPU pour correspondre à votre matériel, et vous disposerez d’un pipeline prêt pour la production en quelques minutes.
 
 Des questions sur l’ajustement du modèle, la gestion des PDF, ou l’intégration dans un service web ? Laissez un commentaire ci‑dessous ou contactez‑moi sur GitHub. Bon codage, et que votre OCR soit toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

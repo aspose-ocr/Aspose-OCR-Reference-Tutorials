@@ -47,10 +47,6 @@ title: Szöveg kinyerése képről java használatával az Aspose OCR – útmut
 url: /hu/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése Java-val az Aspose OCR segítségével – útmutató
 
 Valaha szükséged volt **extract text from image**-re, de végül az egész képet kellett feldolgoznod, CPU‑ciklusokat pazarolva és zajos eredményeket kapva? Nem vagy egyedül. Sok valós alkalmazásban – gondolj a számlascan‑okra, útlevélolvasókra vagy adatbeviteli űrlapokra – csak néhány mező érdekel, nem az egész vászon.  
@@ -300,8 +296,3 @@ A: Igen. Az Aspose OCR ingyenes próbaverziót kínál, de a telepítéshez kere
 - [Képről szöveg kinyerése Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Kép előfeldolgozása OCR-ban Java-ban a pontosság növeléséhez – szöveg kinyerése](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Nyelv felismerése képen az Aspose OCR Java oktatóval](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

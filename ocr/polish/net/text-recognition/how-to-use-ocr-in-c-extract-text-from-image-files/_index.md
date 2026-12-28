@@ -24,10 +24,6 @@ title: Jak używać OCR w C# – wyodrębniać tekst z plików graficznych
 url: /pl/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w C# – Wyodrębnianie tekstu z plików graficznych
 
 Zastanawiałeś się kiedyś, **jak używać OCR**, aby wyciągnąć tekst ze zeskanowanego paragonu lub sfotografowanego dokumentu? Nie jesteś jedyny — deweloperzy ciągle pytają: „Czy mogę odczytać tekst z JPG bez wysyłania go do usługi w chmurze?”
@@ -205,8 +201,3 @@ Gotowy na kolejny krok? Spróbuj przetworzyć stronę PDF przekonwertowaną na o
 Jeśli masz pytania dotyczące wydajności, wsparcia językowego lub obsługi błędów, zostaw komentarz poniżej. Miłego kodowania i przyjemności z zamieniania obrazów w czysty tekst!  
 
 ![diagram jak używać OCR](ocr-process.png "Diagram przedstawiający przepływ pracy OCR od ładowania obrazu do wyodrębniania tekstu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

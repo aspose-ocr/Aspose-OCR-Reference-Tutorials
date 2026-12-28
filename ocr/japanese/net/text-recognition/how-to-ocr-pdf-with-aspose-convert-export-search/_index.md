@@ -22,10 +22,6 @@ title: AsposeでPDFをOCRする方法：変換、エクスポート、検索
 url: /ja/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeでPDFをOCRする方法：変換、エクスポート、検索
 
 サードパーティのサービスに高額な費用をかけずに **PDFをOCRする方法** を考えたことはありませんか？ あなただけではありません。多くのプロジェクト—たとえば請求書の自動化、レガシー文書のアーカイブ、または単にスキャンした契約書を検索可能にしたい場合—PDF内部に隠された画像からテキストを抽出できる信頼できる方法が必要です。
@@ -270,8 +266,3 @@ A: `ocrEngine.ErrorMessage` を確認してください。主な原因は PDF �
 - OCR 結果を AI 要約 API と組み合わせ、長文契約書の要約を自動生成。
 
 ぜひ試してみて、オプションをシナリオに合わせて調整し、オートメーションに任せましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

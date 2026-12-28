@@ -25,10 +25,6 @@ title: Uruchom OCR na obrazie przy użyciu GPU w C# – Kompletny przewodnik pro
 url: /pl/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom OCR na obrazie przy użyciu GPU w C# – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **uruchomić OCR na obrazie** i odkryłeś, że wersja CPU jest wyjątkowo wolna? Nie jesteś sam. W wielu rzeczywistych aplikacjach — pomyśl o skanerach faktur czy dużych archiwach dokumentów — wąskim gardłem jest sam silnik OCR.  
@@ -277,8 +273,3 @@ class GpuExample
 ## Zakończenie
 
 Masz teraz **kompletne, kompleksowe rozwiązanie** do **uruchamiania OCR na obrazie**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

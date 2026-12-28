@@ -19,10 +19,6 @@ title: Tekst uit afbeelding extraheren in C# – Volledige gids
 url: /nl/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren in C# – Volledige gids
 
 Wilt u snel en betrouwbaar **extract text from image**? Met Aspose OCR kunt u dat precies doen in een paar regels C#.  
@@ -273,8 +269,3 @@ public class ConsoleLogger : ILogger
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

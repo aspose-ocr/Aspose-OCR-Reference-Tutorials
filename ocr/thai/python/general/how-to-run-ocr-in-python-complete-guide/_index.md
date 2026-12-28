@@ -44,10 +44,6 @@ title: วิธีรัน OCR ด้วย Python – คู่มือค�
 url: /th/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรัน OCR ใน Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีรัน OCR** บนชุดไฟล์ PDF ที่สแกนหลายไฟล์โดยไม่ต้องเสียเวลาปรับตั้งค่าหลายชั่วโมงหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอุปสรรคแรกคือการดึงข้อความที่เชื่อถือได้จากภาพ และความแตกต่างระหว่างผลลัพธ์ที่คลาดเคลื่อนกับการสกัดที่สะอาดมักขึ้นอยู่กับขั้นตอนอัจฉริยะไม่กี่ขั้นตอน
@@ -290,8 +286,3 @@ Total $60.50
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

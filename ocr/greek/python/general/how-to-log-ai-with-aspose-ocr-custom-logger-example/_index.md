@@ -24,10 +24,6 @@ title: Πώς να καταγράψετε το AI με το Aspose OCR – Πα�
 url: /el/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Καταγράψετε AI με Aspose OCR – Παράδειγμα Προσαρμοσμένου Logger
 
 Έχετε αναρωτηθεί ποτέ **πώς να καταγράψετε AI** όταν παίζετε με το Aspose OCR; Ίσως δοκιμάσατε τον προεπιλεγμένο logger κονσόλας και σκεφτήκατε, “Είναι εντάξει, αλλά μπορώ να το κάνω πιο όμορφο ή να στέλνω τα logs σε αρχείο;” Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από ένα πλήρες **παράδειγμα προσαρμοσμένου logger**, θα σας δείξουμε τον ακριβή κώδικα που χρειάζεστε και θα εξηγήσουμε *γιατί* κάθε μέρος είναι σημαντικό.
@@ -232,8 +228,3 @@ def file_logger(message: str):
 ---
 
 ![στιγμιότυπο πώς να καταγράψετε ai](image.png "πώς να καταγράψετε ai παράδειγμα")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

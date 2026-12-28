@@ -47,10 +47,6 @@ title: Reconhecer texto a partir de imagem no ASP.NET Core – upload para OCR
 url: /pt/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto a partir de imagem em ASP.NET Core – Tutorial Completo
 
 Já precisou **reconhecer texto a partir de imagem** dentro de uma Web API e não sabia por onde começar? Você não está sozinho. Em muitos projetos—pense em scanners de notas fiscais, rastreadores de recibos ou até um simples recurso “leia‑me”—obter resultados confiáveis de OCR é uma habilidade indispensável.
@@ -215,8 +211,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

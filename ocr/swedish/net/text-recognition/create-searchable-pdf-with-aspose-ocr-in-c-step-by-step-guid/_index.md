@@ -54,10 +54,6 @@ title: Skapa sökbar PDF med Aspose OCR i C# – Steg‑för‑steg‑guide
 url: /sv/net/text-recognition/create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa searchable PDF med Aspose OCR i C# – Steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **create searchable PDF**‑filer från skannade bilder utan att köpa dyr programvara? Du är inte ensam. I många kontorsarbetsflöden är en searchable PDF skillnaden mellan en dödlig scan och ett dokument som du faktiskt kan läsa, kopiera eller indexera.
@@ -262,8 +258,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#'de Hint metnini tanıma – Tam Aspose OCR Rehberi
 url: /tr/net/text-recognition/recognize-hindi-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta hindi metnini tanıma – Tam Aspose OCR Kılavuzu
 
 Hiç taranmış bir makbuzdan **hindi metnini tanıma** ihtiyacı duydunuz mu ama hangi kütüphanenin bunu yapabileceğinden emin değildiniz? Yalnız değilsiniz. Bu öğreticide, görüntü dosyalarından metin nasıl çıkarılır, gerekli dil paketleri nasıl indirilir ve hatta tek bir düzenli kod örneğiyle **urdu metnini okuma** gösterilecektir.
@@ -175,8 +171,3 @@ Tüm bu fikirler aynı temel kod parçacığını yeniden kullanır, böylece h�
 Aspose OCR kullanarak **hindi metnini tanıma** için paket kurulumundan **download language packs** adımına, görüntü yüklemeden **extract plain text** işlemine kadar ihtiyacınız olan her şeyi ele aldık. Tam örnek kutudan çıkar çıkmaz çalışır ve açıklamalar sadece *nasıl* değil, *neden* her adımın önemli olduğunu da gösterir.
 
 Kendi belgelerinizle deneyin, dil listesini ayarlayın ve motorun piksel verisinden doğrudan Unicode karakterleri çekmesini izleyin. Herhangi bir sorunla karşılaşırsanız “Yaygın Tuzaklar” tablosuna göz atın ya da aşağıya bir yorum bırakın – iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

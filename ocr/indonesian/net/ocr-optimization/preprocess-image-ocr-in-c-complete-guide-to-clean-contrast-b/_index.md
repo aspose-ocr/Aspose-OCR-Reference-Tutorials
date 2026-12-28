@@ -25,10 +25,6 @@ title: Pra‑pemrosesan OCR Gambar di C# – Panduan Lengkap untuk Ekstraksi Tek
 url: /id/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra-pemrosesan OCR Gambar – Ekstraksi Teks Bersih dengan Kontras Ditingkatkan dalam C#
 
 Pernahkah Anda perlu **preprocess image OCR** karena gambar sumber miring, berisik, atau hanya sulit dibaca? Anda tidak sendirian. Dalam banyak proyek dunia nyata—bayangkan memindai struk, mendigitalkan dokumen lama, atau memasukkan data ke dalam pipeline pembelajaran mesin—gambar mentah jarang keluar dengan sempurna.  
@@ -217,8 +213,3 @@ Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
 
 *Gambar yang menggambarkan alur pra-pemrosesan*  
 ![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

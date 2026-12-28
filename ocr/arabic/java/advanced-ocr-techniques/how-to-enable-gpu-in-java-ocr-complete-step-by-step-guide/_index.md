@@ -54,10 +54,6 @@ title: كيفية تمكين وحدة معالجة الرسومات في OCR ب�
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU في OCR للغة Java – دليل كامل خطوة‑بخطوة
 
 هل تساءلت يومًا **كيف يمكنك تمكين GPU** للتعرف الضوئي على الأحرف في Java؟ لست وحدك—المطورون يسألون باستمرار: “هل يمكنني جعل OCR أسرع دون إعادة كتابة كل شيء؟” الجواب المختصر هو نعم، والجواب المفصل موجود هنا. في هذا الدرس سنستعرض **مثال java ocr** ي **يستخرج النص من ملفات JPEG**، **يحول الصورة إلى نص**، ويستفيد من **GPU accelerated OCR** للحصول على نتائج سريعة للغاية.
@@ -247,8 +243,3 @@ for (String path : imagePaths) {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

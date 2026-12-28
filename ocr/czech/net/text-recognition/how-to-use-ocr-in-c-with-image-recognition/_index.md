@@ -35,10 +35,6 @@ title: Jak používat OCR v C# s rozpoznáváním obrazu
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# s rozpoznáváním obrazu
 
 Pokud potřebujete **jak používat OCR** v aplikaci C#, tento průvodce vás provede celým procesem. Ať už digitalizujete naskenované smlouvy nebo extrahujete informace z fotografií, naučíte se rychle a spolehlivě **rozpoznávat textové obrázky**.
@@ -183,8 +179,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Použít Windows.Media.Ocr k rozpoznání textového obrázku v C# – Kompletní OCR průvodce](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [Jak používat OCR v C# – Asynchronní extrakce textu z obrázku](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [Jak používat OCR v C# – Extrakce textu z obrázku s Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

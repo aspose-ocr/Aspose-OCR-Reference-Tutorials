@@ -23,10 +23,6 @@ title: 'OCR''yi toplu işleme: hızlı paralel metin çıkarımı'
 url: /tr/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # toplu ocr nasıl yapılır: hızlı paralel metin çıkarma
 
 Hiç **toplu ocr nasıl yapılır** diye merak ettiniz mi, etrafta onlarca taranmış sayfa, ekran görüntüsü ve PDF'ler varken? Tek tek her dosyayı işlemek, çoğu geliştiricinin aynı duvara çarpması gibi, acı verici bir darboğaz haline geliyor.  
@@ -242,8 +238,3 @@ Bundan sonra şunları yapabilirsiniz:
 * OCR kütüphaneniz async API'ler sunuyorsa, yerleşik iş parçacığı havuzunu `asyncio` ile değiştirin.  
 
 Denemeye devam edin—Tesseract, Azure Cognitive Services veya Google Vision'ı değiştirin, aynı desenin uygulandığını göreceksiniz. İyi OCR'lamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

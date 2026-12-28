@@ -23,10 +23,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Asynchroniczny tutorial OCR
 url: /pl/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu – Kompletny przewodnik C# Async OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, które API wybrać? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o skanerach faktur, aplikacjach do paragonów czy narzędziach szybkiego podglądu — możliwość wyciągnięcia tekstu ze zdjęcia jest codziennym wymogiem.  
@@ -221,8 +217,3 @@ Masz teraz solidny, kompleksowy przykład, który pokazuje, jak **wyodrębnić t
 Gotowy na kolejny krok? Spróbuj zamienić obraz na PDF, eksperymentuj z różnymi językami lub przekieruj wynik OCR do indeksu wyszukiwania. Możliwości są praktycznie nieograniczone, a dzięki wzorcowi async nie blokujesz głównego wątku, gdy ciężka praca odbywa się w tle.
 
 Miłego kodowania i niech Twoje obrazy zawsze będą wystarczająco ostre, aby zapewnić dokładny OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

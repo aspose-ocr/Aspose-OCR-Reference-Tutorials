@@ -69,10 +69,6 @@ title: C#でOCR用画像前処理 – 完全プログラミングガイド
 url: /ja/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCR用画像前処理 – 完全プログラミングガイド
 
 ソース画像が低コントラストまたはノイズが多い場合に **preprocess image for OCR** する方法を考えたことがありますか？ あなただけではありません。実際のプロジェクトでは、スキャンした請求書、ぼやけた領収書、古い文書など、元の画像だけでは信頼できるテキスト抽出に十分でないことが多いです。
@@ -338,8 +334,3 @@ C# で **preprocess image for OCR** をゼロから実装しました：カス�
 - [AspOCR の使い方：.NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR 画像認識で閾値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Aspose.OCR for .NET を使用して画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

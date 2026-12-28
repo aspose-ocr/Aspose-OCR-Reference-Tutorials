@@ -29,10 +29,6 @@ title: Cara Batch OCR di Python – Panduan Lengkap untuk Mengekstrak Teks dari 
 url: /id/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di Python – Panduan Lengkap untuk Mengekstrak Teks dari Gambar
 
 Jika Anda bertanya-tanya **bagaimana melakukan batch OCR di Python**, Anda berada di tempat yang tepat. Tutorial ini menunjukkan cara cepat untuk **mengekstrak teks dari gambar** dan **mengonversi halaman yang dipindai menjadi teks** menggunakan satu instance mesin OCR. Tidak lagi menyalin‑tempel satu file demi satu file—biarkan kode melakukan pekerjaan berat.
@@ -201,8 +197,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Cara Mengekstrak Teks dari Arsip ZIP Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

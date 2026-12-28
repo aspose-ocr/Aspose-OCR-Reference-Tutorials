@@ -26,10 +26,6 @@ title: 'Μετατροπή εικόνας σε κείμενο: Εξαγωγή κ
 url: /el/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εικόνας σε Κείμενο – Πλήρης Οδηγός Python
 
 Έχετε χρειαστεί ποτέ να **μετατρέψετε εικόνα σε κείμενο** αλλά δεν ήξερες ποια βιβλιοθήκη να εμπιστευτείς; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες στην εξαγωγή κειμένου από αρχεία εικόνας, ειδικά όταν η πηγή είναι PNG ή σαρωμένο έγγραφο. Τα καλά νέα είναι ότι το Aspose OCR κάνει όλη τη διαδικασία παιχνιδάκι.
@@ -243,8 +239,3 @@ engine.language = ocr.Language.French | ocr.Language.English
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να τροφοδοτήσετε έναν φάκελο με σαρωμένες αποδείξεις στο script, ή ενσωματώστε το OCR output σε μια searchable βάση SQLite. Οι δυνατότητες είναι ατελείωτες, και με το Aspose OCR έχετε έναν αξιόπιστο κινητήρα στο παρασκήνιο.
 
 Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose OCR για προχωρημένες ρυθμίσεις. Καλή προγραμματιστική δουλειά και απολαύστε τη μετατροπή εικόνων σε αναζητήσιμο κείμενο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

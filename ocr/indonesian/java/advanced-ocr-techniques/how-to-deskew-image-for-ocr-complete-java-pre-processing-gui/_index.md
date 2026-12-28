@@ -61,10 +61,6 @@ title: Cara deskew gambar untuk OCR – panduan lengkap pra‑pemrosesan Java
 url: /id/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar untuk OCR – Panduan Pra‑pemrosesan Java Lengkap
 
 Pernah bertanya‑tanya **cara mengoreksi kemiringan gambar** sebelum memberi makan ke mesin OCR? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti faktur yang dipindai, formulir tulisan tangan, atau arsip koran lama—pemindaian yang miring dapat merusak akurasi pengenalan. Kabar baik? Dengan hanya beberapa baris Java dan pustaka Aspose OCR, Anda dapat meluruskan, membersihkan, dan menbinarisasi gambar sehingga mesin OCR membacanya seperti profesional.
@@ -237,11 +233,6 @@ Jika Anda mengalami kendala atau memiliki ide untuk perbaikan lebih lanjut, ting
 **Diuji dengan:** Aspose.OCR 23.12 for Java  
 **Penulis:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -255,11 +246,3 @@ Jika Anda mengalami kendala atau memiliki ide untuk perbaikan lebih lanjut, ting
 - [Pra‑proses Gambar OCR di Java Tingkatkan Akurasi Ekstrak Teks](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Kurangi Noise Gambar dalam OCR dengan Aspose Panduan Java Lengkap](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Hitung Sudut Kemiringan dengan Aspose OCR Java – Panduan Lengkap](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

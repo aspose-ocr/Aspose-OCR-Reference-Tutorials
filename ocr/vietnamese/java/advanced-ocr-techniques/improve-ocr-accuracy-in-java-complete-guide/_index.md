@@ -46,10 +46,6 @@ title: Cải thiện độ chính xác OCR trong Java – Hướng dẫn toàn d
 url: /vi/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện Độ chính xác OCR trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **cải thiện độ chính xác OCR** khi làm việc với các bản quét sách cũ hoặc biên lai mờ không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, đầu ra thô từ một công cụ OCR trông giống như một mớ hỗn độn khó hiểu, và điều đó thường là do hình ảnh chưa được tiền xử lý đúng cách trước khi bạn **perform OCR image**.  
@@ -258,8 +254,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

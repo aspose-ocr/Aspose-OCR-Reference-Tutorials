@@ -72,10 +72,6 @@ title: Java 절대 경로 가져오기 – 완전 가이드
 url: /ko/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 절대 경로 java – 완전 가이드
 
 If you need to **get absolute path java** for a folder that stores OCR resources, this guide shows you the exact code to configure and read the location. By the end of the first two sentences you will see how the Resources API resolves a path to an absolute file system location.
@@ -289,8 +285,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

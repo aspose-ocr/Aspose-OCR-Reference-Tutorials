@@ -22,10 +22,6 @@ title: Cara Menggunakan OCR di Java – Panduan Lengkap Langkah demi Langkah
 url: /id/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **how to use OCR** pada screenshot yang miring dan bertanya-tanya mengapa outputnya terlihat seperti omong kosong? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata—memindai struk, mendigitalkan formulir, atau mengambil teks dari meme—mendapatkan hasil yang dapat diandalkan bergantung pada beberapa pengaturan sederhana.
@@ -197,8 +193,3 @@ Siap untuk langkah selanjutnya? Coba ganti persegi ROI untuk memfokuskan pada ba
 Ada pertanyaan lebih lanjut tentang OCR, preprocessing gambar, atau integrasi Java? Tinggalkan komentar, dan selamat coding! 
 
 ![How to use OCR example](/images/ocr-demo.png "how to use OCR – Java example showing preprocessing and result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

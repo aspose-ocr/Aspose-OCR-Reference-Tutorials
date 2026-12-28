@@ -54,10 +54,6 @@ title: Aspose OCR Maven निर्भरता जोड़ें ताकि
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Maven निर्भरता जोड़ें ताकि Java में छवि पाठ निकाला जा सके
 
 यदि आपको **Java में छवि पाठ निकालना** जल्दी और भरोसेमंद तरीके से चाहिए, तो Aspose OCR Maven निर्भरता जोड़ना शुरू करने का सबसे सरल तरीका है। चाहे आप इनवॉइस‑प्रोसेसिंग पाइपलाइन, खोज योग्य अभिलेखागार, या मोबाइल‑बैकएंड बना रहे हों जो हस्तलिखित फ़ॉर्म पढ़ता है, यह लाइब्रेरी आपको बिल्ट‑इन स्पेल‑चेकिंग, भाषा चयन, और कस्टम डिक्शनरी समर्थन के साथ तैयार OCR इंजन देती है। इस ट्यूटोरियल में आप देखेंगे कि Maven निर्भरता कैसे जोड़ें, इंजन को कैसे कॉन्फ़िगर करें, और किसी भी समर्थित छवि फ़ॉर्मेट से साफ़, सुधारा हुआ पाठ कैसे प्राप्त करें।
@@ -202,11 +198,6 @@ Aspose OCR **70+ भाषाओं** का समर्थन करता ह
 **परीक्षण किया गया:** Aspose OCR 24.10 for Java  
 **लेखक:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -294,11 +285,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [छवियों से टेक्स्ट निकालें – Java के लिए OCR मूल बातें](/ocr/java/ocr-basics/)
 - [image to text java: Aspose.OCR के साथ छवि को टेक्स्ट में बदलें](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Java के साथ छवि पर OCR चलाएँ – पूर्ण Aspose OCR गाइड](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

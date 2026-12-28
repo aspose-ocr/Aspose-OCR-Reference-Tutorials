@@ -47,10 +47,6 @@ title: Python에서 OCR 사용 방법 – 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 사용 방법 – 이미지에서 텍스트 추출
 
 Python 프로젝트에서 **OCR을 어떻게 사용하는지** 궁금했던 적 있나요? 여러분만 그런 것이 아닙니다. 영수증 스캐너를 만들든, 문서 보관 시스템을 구축하든, 혹은 스크린샷을 편집 가능한 텍스트로 바꾸고 싶든, **이미지 파일에서 텍스트를 추출**하는 능력은 게임 체인저가 됩니다.
@@ -267,8 +263,3 @@ print("Recognized text:\n", ocr_result.text)
 - [Aspose OCR으로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR 최적화 with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

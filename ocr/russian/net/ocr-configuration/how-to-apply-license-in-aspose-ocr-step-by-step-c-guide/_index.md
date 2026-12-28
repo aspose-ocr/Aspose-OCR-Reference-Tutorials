@@ -55,10 +55,6 @@ title: Как установить лицензию Aspose в C# – полно�
 url: /ru/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить лицензию Aspose в C# – полное руководство
 
 Если вам нужно **set Aspose license C#** для библиотеки OCR и избежать ограничений пробной версии, вы попали в нужное место. Этот учебник проведет вас через каждый шаг — от чтения файла `.lic` как необработанных байтов до передачи этих байтов в `MemoryStream` и, наконец, вызова `License.SetLicense`. К концу у вас будет переиспользуемый фрагмент кода, который работает в консольных приложениях, веб‑службах, Azure Functions или любом проекте .NET 6+.
@@ -273,11 +269,3 @@ class LicenseDemo
 - [Как проверить поддержку языков OCR в C# — полное руководство](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Как включить GPU для Aspose OCR — пошаговое руководство](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображения с помощью Aspose OCR — полное руководство C#](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

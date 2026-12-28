@@ -31,10 +31,6 @@ title: OCR‑Zeichensatz – OCR‑Engine in Python abrufen und verwenden
 url: /de/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Zeichensatz – OCR‑Engine in Python abrufen und verwenden
 
 Möchten Sie den **ocr character set** kennen, den Ihre Bibliothek unterstützt? In diesem Tutorial zeigen wir Ihnen, wie Sie **use OCR engine** nutzen, um unterstützte Zeichen für verschiedene Skripte abzufragen, und warum das für reale Projekte wichtig ist.
@@ -243,17 +239,10 @@ def plot_character_grid(chars, title="OCR Character Set"):
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
 - [OCR‑Nachbearbeitung – Zeichenoptionen abrufen](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

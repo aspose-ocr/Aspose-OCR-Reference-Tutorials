@@ -20,10 +20,6 @@ title: 如何在 Aspose OCR 中設定授權 – 快速 Python 教程
 url: /zh-hant/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose OCR 中設定授權 – 快速 Python 教學
 
 有沒有想過 **如何設定 Aspose OCR 的授權** 而不讓自己抓狂？你並不是唯一的。大多數開發者第一次嘗試解鎖完整功能時，都會卡在「Trial version」浮水印的困擾。好消息是，解決方法相當簡單，而且可以立即驗證。
@@ -188,8 +184,3 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 我們完整說明了 **如何在 Aspose OCR 中設定授權** 的全過程，示範了 **如何驗證授權**，並提供一段可直接執行、會印出「License OK」的腳本。透過提前處理錯誤與使用環境變數，你的應用程式將既安全又穩健。
 
 對 OCR、授權或將 Aspose 整合至更大管線有更多疑問嗎？歡迎留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

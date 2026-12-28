@@ -44,10 +44,6 @@ title: Java में OCR के लिए GPU को कैसे सक्ष�
 url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में OCR के लिए GPU कैसे सक्षम करें – पूर्ण गाइड
 
 यदि आप अपने OCR पाइपलाइन के लिए **GPU कैसे सक्षम करें** खोज रहे हैं और प्रोसेसिंग समय को नाटकीय रूप से कम करना चाहते हैं, तो आप सही जगह पर आए हैं। GPU एक्सेलेरेशन टेक्स्ट एक्सट्रैक्शन का भारी काम CPU से ग्राफ़िक्स कार्ड पर ले जाता है, जो विशेष रूप से तब मूल्यवान होता है जब आप हाई‑रेज़ोल्यूशन स्कैन या हजारों पृष्ठों को बैच‑प्रोसेस करते हैं।
@@ -246,8 +242,3 @@ ocrEngine.setLogLevel(OcrLogLevel.DEBUG);
 - [Aspose Ocr GPU Java का उपयोग करके टेक्स्ट इमेज पहचानें](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Aspose Ocr Java क्विक गाइड के साथ इमेज से टेक्स्ट निकालें](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Java में बैच इमेज OCR - PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

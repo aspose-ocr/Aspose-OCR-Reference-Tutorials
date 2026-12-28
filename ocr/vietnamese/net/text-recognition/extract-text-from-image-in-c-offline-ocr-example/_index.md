@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Ví dụ OCR offli
 url: /vi/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Ví dụ OCR Offline
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng gặp khó khăn với các API phụ thuộc vào mạng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề khi dịch vụ OCR cố gắng tải các gói ngôn ngữ tại thời gian chạy, đặc biệt trong các môi trường bị hạn chế.
@@ -222,8 +218,3 @@ Chúng tôi vừa cho bạn thấy cách **trích xuất văn bản từ hình �
 Bạn có thể tự do chỉnh sửa mã, thêm nhiều ngôn ngữ hơn, hoặc đưa kết quả vào cơ sở dữ liệu. Khi đã nắm vững các kiến thức cơ bản về tải hình ảnh cho OCR và nhận dạng văn bản từ ảnh kiểu hộ chiếu, mọi thứ đều có thể.
 
 Có câu hỏi hoặc muốn chia sẻ các chỉnh sửa của bạn? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

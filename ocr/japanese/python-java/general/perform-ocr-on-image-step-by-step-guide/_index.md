@@ -21,10 +21,6 @@ title: 画像でOCRを実行する – ステップバイステップガイド
 url: /ja/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像で OCR を実行する – 完全プログラミングチュートリアル
 
 画像から **OCR を実行** したいけど、どのライブラリを選べばいいか、信頼できる結果を得るにはどうすればいいか分からないことはありませんか？このガイドでは、**画像からテキストを抽出** するために必要なすべてを、画像の読み込みから言語オプションの調整まで、ステップバイステップで解説します。**OCR の精度を向上させる** 方法も随所に紹介します。
@@ -228,8 +224,3 @@ if __name__ == "__main__":
 | **言語設定が間違っている** | デフォルト言語が英語以外に設定されている可能性 | `engine.setLanguage("eng")` を `recognize()` の前に呼び出す |
 | **辞書に欠けている用語** | ドメイン固有の単語が文字化けする | Step 3 のように `setDictionary` で追加 |
 | **ブラックリストの文字が原因** | 重要な記号が除外されている | 必要に応じてブラックリストを調整 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

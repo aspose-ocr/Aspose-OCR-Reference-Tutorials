@@ -23,10 +23,6 @@ title: 使用 GPU 的 Aspose OCR（Java）从图像识别文本
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-with-gpu-aspose-ocr-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 GPU Aspose OCR（Java）从图像识别文本
 
 是否曾经需要在 Java 后端快速 **recognize text from image**？借助 Aspose OCR 的 GPU 加速，你可以在每次扫描中节省数秒——不再等待 CPU 处理大量像素。在本教程中，我们将演示如何开启 GPU，可选地 **set GPU memory limit**，以及最终 **load image for OCR**，只需几行代码即可得到干净的文本字符串。
@@ -146,8 +142,3 @@ Total          $3.75
 | **首次运行慢** | GPU 上下文初始化开销 | 在正式工作负载前先处理一张小的虚拟图像以热身引擎 |
 
 请记住，**set gpu memory limit** 是可选的，但
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

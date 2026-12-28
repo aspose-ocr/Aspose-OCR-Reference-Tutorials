@@ -26,13 +26,6 @@ title: Wyodrębnianie tekstu z obrazów PNG w C# – wsadowe OCR przy użyciu As
 url: /pl/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wyodrębnianie tekstu z obrazów PNG w C# – Batch OCR przy użyciu Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazów** z folderu zeskanowanych PNG, ale utknąłeś przy pytaniu „jak to przyspieszyć?”? Nie jesteś sam. W wielu rzeczywistych projektach programiści muszą **ustawiać maksymalny stopień równoległości**, aby dziesiątki stron były przetwarzane w sekundach zamiast minut.  
@@ -220,8 +213,3 @@ Masz teraz solidny, kompleksowy przepis, jak **wyodrębniać tekst z obrazów** 
 Co dalej? Spróbuj zamienić listę PNG na dynamiczną pętlę `Directory.GetFiles`, eksperymentuj z różnymi liczbami wątków lub przekieruj wynik do przeszukiwalnego PDF‑a. Ten sam wzorzec skaluje się do setek stron przy zaledwie jednej dodatkowej linii kodu.
 
 Masz pytania lub trudny przypadek brzegowy? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

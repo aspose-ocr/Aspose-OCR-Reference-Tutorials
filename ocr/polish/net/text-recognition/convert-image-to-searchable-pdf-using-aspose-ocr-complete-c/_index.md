@@ -51,10 +51,6 @@ title: Konwertuj obraz na przeszukiwalny PDF przy użyciu Aspose OCR – Komplet
 url: /pl/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie obrazu na przeszukiwalny PDF przy użyciu Aspose OCR – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **konwertować obraz na przeszukiwalny PDF**, ale nie wiedziałeś, która biblioteka poradzi sobie zarówno z OCR, jak i ze standardem PDF/A‑2b? Nie jesteś sam. W wielu procesach korporacyjnych — myśl o archiwizacji umów czy digitalizacji faktur — możliwość przekształcenia zeskanowanego obrazu w PDF, w którym można wyszukiwać tekst, przy zachowaniu zgodności, to prawdziwy przełom.
@@ -286,8 +282,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konwertowanie obrazów na PDF C# – zapisywanie wielostronicowego wyniku OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

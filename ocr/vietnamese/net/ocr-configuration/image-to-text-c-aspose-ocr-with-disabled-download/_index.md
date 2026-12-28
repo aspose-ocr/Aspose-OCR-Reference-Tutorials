@@ -50,10 +50,6 @@ title: chuyển hình ảnh sang văn bản C# – Aspose OCR với tải xuốn
 url: /vi/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cố gắng chuyển một bức ảnh đã quét thành văn bản có thể chỉnh sửa bằng **image to text c#**, chỉ để gặp khó khăn khi thư viện cố tải các gói ngôn ngữ một cách tự động? Bạn không phải là người duy nhất. Trong nhiều môi trường sản xuất, bạn sẽ muốn giữ mọi thứ ở chế độ offline—không có các cuộc gọi mạng bất ngờ, không có độ trễ ẩn. Đó là lý do tại sao hướng dẫn này cho bạn biết chính xác cách **load image OCR**, tắt tính năng **disable automatic download**, và cuối cùng **extract Cyrillic text** với Aspose OCR.  
@@ -231,8 +227,3 @@ Aspose cung cấp công cụ **Language Pack Downloader** mà bạn có thể ch
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Chạy OCR trên PDF – Hướng Dẫn Toàn Diện Để Tăng Độ Ch
 url: /vi/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chạy OCR trên PDF – Hướng dẫn toàn diện để tăng độ chính xác
 
 Bạn đã bao giờ tự hỏi làm thế nào để **run OCR on PDF** mà không phải chi trả một khoản tiền lớn cho các SDK thương mại chưa? Bạn không phải là người duy nhất. Dù bạn đang số hoá hoá đơn, trích xuất dữ liệu từ các báo cáo đã quét, hay chỉ đơn giản là tò mò về việc trích xuất văn bản được AI hỗ trợ, khả năng **run OCR on PDF** một cách hiệu quả là một kỹ năng không thể thiếu đối với bất kỳ nhà phát triển hiện đại nào.
@@ -257,8 +253,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

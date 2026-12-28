@@ -23,10 +23,6 @@ title: Szöveg kinyerése PNG-ből C#-ban – Teljes OCR útmutató
 url: /hu/net/text-recognition/extract-text-from-png-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése PNG-ből C#‑ban – Teljes OCR útmutató
 
 Valaha is szükséged volt **extract text from PNG** fájlok kinyerésére, de nem tudtad, hol kezdjed? Nem vagy egyedül – a legtöbb fejlesztő ugyanitt ütközik, amikor szkennelt grafikákkal vagy képernyőképekkel találkozik, amelyeket kereshető szöveggé kell alakítani. A jó hír? Néhány C#‑os sor és az Aspose OCR segítségével bármely PNG‑t pillanatok alatt szerkeszthető karakterláncokká alakíthatsz.
@@ -248,8 +244,3 @@ Ha készen állsz a következő lépésre, próbáld ki ugyanazt a pipeline‑t 
 Van kérdésed a szélsőséges esetekkel, teljesítményhangolással vagy licenceléssel kapcsolatban? Írj kommentet vagy jelezd az Aspose közösségben – jó kódolást!  
 
 ![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

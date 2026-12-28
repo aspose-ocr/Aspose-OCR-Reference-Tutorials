@@ -24,10 +24,6 @@ title: Dávkové OCR obrázky v C# – Kompletní průvodce extrakcí textu
 url: /cs/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hromadné OCR obrázků v C# – Kompletní průvodce extrakcí textu
 
 Už jste někdy potřebovali **hromadně OCR obrázky**, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když poprvé zkusí **extrahovat text z obrázků** ve velkém. Dobrou zprávou je, že s několika řádky C# a Aspose.OCR můžete převést složku plnou obrázků na úhledné soubory `.txt` během chvilky.
@@ -165,8 +161,3 @@ Další kroky? Zkuste přidat jednoduché UI pomocí WinForms nebo WPF, integrov
 Šťastné programování a ať jsou vaše OCR batch procesy bez chyb!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

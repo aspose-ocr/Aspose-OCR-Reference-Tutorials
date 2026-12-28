@@ -23,10 +23,6 @@ title: كيفية التعرف الضوئي على النص العربي وال�
 url: /ar/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص العربي والهندي باستخدام Aspose OCR
 
 هل تساءلت يومًا **كيفية التعرف الضوئي على النص العربي** الذي يتدفق من اليمين إلى اليسار، مع استخراج الحروف الهندية من إيصال؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحتاجون إلى **التعرف على النص العربي** و**التعرف على النص الهندي** في نفس سير العمل.  
@@ -192,8 +188,3 @@ class MultiLangDemo
 * **اكتشاف لغة هجين** – تمرير الصورة الخام إلى نموذج تحديد اللغة قبل اختيار الـ enum.  
 
 جرّبه، عدّل خطوات المعالجة المسبقة، وستلاحظ تحسنًا سريعًا في دقة OCR. إذا واجهت أي مشاكل، أرسل  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

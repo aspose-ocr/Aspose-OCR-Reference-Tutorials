@@ -48,10 +48,6 @@ title: Utför OCR på PDF med Aspose OCR i Java – Komplett guide
 url: /sv/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # utför OCR på PDF med Aspose OCR i Java – Komplett guide
 
 Har du någonsin behövt **utföra OCR på PDF**‑filer men varit osäker på vilket bibliotek som låter dig göra det utan huvudvärk? Du är inte ensam—skannade PDF‑filer finns överallt, från kvitton till juridiska kontrakt, och att extrahera texten kan kännas som att bryta upp ett kassaskåp. 
@@ -238,8 +234,3 @@ Lycka till med kodandet, och må dina PDF‑er alltid vara sökbara!
 - [Känna igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
 - [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

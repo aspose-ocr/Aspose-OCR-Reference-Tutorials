@@ -24,10 +24,6 @@ title: Táblázat kinyerése dokumentumból – Lépésről lépésre Python út
 url: /hu/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract table from document – Teljes Python útmutató
 
 Valaha szükséged volt **extract table from document**-ra, de nem tudtad, hol kezdjed? Nem vagy egyedül — sok fejlesztő ütközik ugyanabba a falba, amikor PDF-ekkel dolgozik, amelyek táblázatokban rejtenek adatokat. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldást mutatunk be, amely nem csak **how to read tables from pdf** fájlok olvasását mutatja be, hanem **how to iterate table rows**-t is, így az adatokat bárhová továbbíthatod.
@@ -214,8 +210,3 @@ Következő lépések, amelyeket érdemes felfedezni:
 - Ugyanazon pipeline használata **táblázatok visszaírásához** új PDF‑be (fordított folyamat).  
 
 Próbáld ki a szkriptet néhány saját PDF‑eddel, és nézd meg, milyen gyorsan tudsz statikus táblázatokat cselekvő adatokká alakítani. Jó kinyerést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

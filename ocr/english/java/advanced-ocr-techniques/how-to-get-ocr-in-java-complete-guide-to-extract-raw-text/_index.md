@@ -42,10 +42,6 @@ title: Extract Raw Text with Aspose.OCR API in Java – Complete Guide
 url: /java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Get OCR in Java – Complete Guide to Extract Raw Text
 
 Ever wondered **how to get OCR** results without the library’s automatic clean‑up? Maybe you’re dealing with a handwritten note and you need the exact characters the engine saw, not a “pretty‑printed” version. In this tutorial we’ll walk through a hands‑on example that shows exactly **how to get OCR** output, how to **extract raw text**, and why you might want to **turn off spell correction** when recognizing handwritten text. By the end you’ll also know **how to load image** files into the Aspose OCR engine without a hitch.
@@ -277,15 +273,8 @@ Next up, you might want to explore:
 
 Give those a try, and feel free to drop your questions in the comments. Happy coding, and may your OCR be ever accurate!
 
-
 ## Related Tutorials
 
-- [How to OCR Image Text with Language Using Aspose.OCR]({{< relref "ocr/english/java/ocr-operations/perform-ocr-language-selection" >}})
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode]({{< relref "ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode" >}})
-- [recognize text image with Aspose OCR – Full Java OCR Tutorial]({{< relref "ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [How to OCR Image Text with Language Using Aspose.OCR](../../ocr-operations/perform-ocr-language-selection/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](../../ocr-operations/perform-ocr-detect-areas-mode/)
+- [recognize text image with Aspose OCR – Full Java OCR Tutorial](../../ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)

@@ -53,10 +53,6 @@ title: Tekst herkennen uit afbeelding in C# met Aspose OCR – Complete gids
 url: /nl/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding herkennen in C# met Aspose OCR – Complete gids
 
 Heb je ooit **tekst uit afbeelding herkennen** moeten, maar wist je niet welke bibliotheek Russische of andere Cyrillische scripts kon verwerken? Je bent niet de enige. In veel automatiseringsprojecten is de bron een eenvoudig PNG‑bestand, maar het extraheren van de juiste tekens voelt als tanden trekken.  
@@ -248,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

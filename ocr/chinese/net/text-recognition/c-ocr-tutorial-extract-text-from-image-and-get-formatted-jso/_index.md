@@ -21,10 +21,6 @@ title: C# OCR 教程 – 从图像提取文本并获取格式化的 JSON
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – 从图像提取文本并格式化 JSON 输出
 
 是否曾经想过如何在 C# 项目中 **extract text from image** 文件，而无需处理低层像素？这正是这个 *c# ocr tutorial* 所解决的问题。只需几分钟，你就会看到如何 **load image for ocr**，运行 Aspose OCR，并 **format json output**，以便直接将数据馈入你的 API 或数据库。
@@ -211,8 +207,3 @@ class JsonResultDemo
 如果遇到任何问题，请再次确认图像路径正确，并在调用 `Recognize` 前加载 Aspose OCR 许可证（如果有）。祝编码愉快，愿你的 OCR 结果始终清晰！
 
 *展示 OCR 流程的图片（alt text: "c# ocr tutorial diagram showing load image, recognize text, serialize to JSON")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

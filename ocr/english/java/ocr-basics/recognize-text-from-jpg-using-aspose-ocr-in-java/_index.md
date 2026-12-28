@@ -50,10 +50,6 @@ title: recognize text from jpg using Aspose OCR in Java
 url: /java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from jpg using Aspose OCR in Java – Complete Guide
 
 Ever needed to **recognize text from jpg** but weren’t sure which library would make it painless? You’re not alone. Whether you’re digitizing old invoices, pulling data from scanned forms, or just curious about turning pictures into searchable strings, this tutorial shows exactly how to **load image for OCR**, **extract text from image**, and **convert image to text** with Aspose OCR in Java.
@@ -253,17 +249,10 @@ public class SimpleOcr {
         OcrEngine engine = new OcrEngine();
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

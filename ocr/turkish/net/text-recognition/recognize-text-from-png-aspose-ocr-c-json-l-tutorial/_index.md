@@ -23,10 +23,6 @@ title: png'den metin tanıma – Aspose OCR C# JSON‑L öğreticisi
 url: /tr/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png'den metin tanıma – Tam Aspose OCR C# Kılavuzu
 
 Hiç **png'den metin tanıma** ihtiyacı duydunuz ama hangi kütüphanenin temiz, satır‑satır sonuçlar vereceğinden emin değildiniz? Yalnız değilsiniz. Birçok küçük işletme uygulamasında makbuz bir PNG görüntüsü olarak bulunur ve tutarı, tarihi ya da satıcı adını çıkarmak günlük bir sorun olur.  
@@ -233,8 +229,3 @@ Aspose OCR kullanarak **png dosyalarından metin tanıma**, **makbuzdan metin ç
 Birkaç örnek makbuzla deneyin, güven eşiğini ayarlayın ve gürültülü bir görüntü yığınına nasıl hızlıca analiz için hazır yapılandırılmış veri dönüştüğünü görün. Rahat hissettiğinizde, toplu işleme keşfedin ya da harcama kategorilerini otomatik sınıflandırmak için küçük bir ML modeli ekleyin.
 
 Sorularınız mı var, ya da akıllı bir düzenleme mi buldunuz? Aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

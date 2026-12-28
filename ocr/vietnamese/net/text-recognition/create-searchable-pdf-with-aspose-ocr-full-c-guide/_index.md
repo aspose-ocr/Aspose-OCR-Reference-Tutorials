@@ -46,10 +46,6 @@ title: Tạo PDF có thể tìm kiếm với Aspose OCR – Hướng dẫn đầ
 url: /vi/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm với Aspose OCR – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một tài liệu đã quét nhưng luôn gặp phải watermark? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **tạo PDF có thể tìm kiếm** với Aspose OCR trong C# và **loại bỏ watermark đánh giá** trong một quy trình gọn gàng, duy nhất.  
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak provést OCR na čínských obrázcích – Kompletní průvodce C#
 url: /cs/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR na čínských obrázcích – Kompletní průvodce v C#  
 
 Už jste se někdy zamysleli **jak provádět OCR** na obrázku, který obsahuje čínské znaky? Nejste v tom jediní. V mnoha aplikacích – skenování účtenek, digitalizace učebnic nebo tvorba vícejazykového vyhledávače – získání čistého textu z obrázku je klíčová funkce.  
@@ -259,8 +255,3 @@ Spusťte program, otevřete `out.txt` nebo `out.epub` a uvidíte čisté, prohle
 ## Závěr  
 
 Právě jsme prošli **jak provádět OCR** na čínských obrázcích od začátku do konce, ukázali vám, jak **extrahovat čínský text**, **převést výsledek na ePub**, a aplikovat několik  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

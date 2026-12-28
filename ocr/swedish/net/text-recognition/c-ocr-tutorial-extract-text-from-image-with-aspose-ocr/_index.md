@@ -21,10 +21,6 @@ title: 'c# ocr-handledning: Extrahera text från bild med Aspose OCR'
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR‑handledning – Extrahera text från bild med Aspose OCR
 
 Letar du efter en **c# ocr tutorial** som faktiskt fungerar? I den här guiden visar vi hur du **extraherar text från en bild** och **utför OCR på JPG**‑filer med Aspose.OCR‑biblioteket. Oavsett om du bygger en kvittescanner, ett dokumentarkiv eller bara är nyfiken på att läsa text från bilder, så tar stegen nedan dig från noll till fungerande kod på några minuter.
@@ -195,8 +191,3 @@ Du har precis slutfört en **c# ocr tutorial** som visar hur man **extraherar te
 Redo för nästa steg? Prova att byta **OcrLanguage.Russian** mot **OcrLanguage.English** för att känna igen engelska kvitton, eller experimentera med `OcrEngine.Settings`‑alternativen (t.ex. `PageSegmentationMode`, `ImagePreprocessing`) för att finjustera noggrannheten. Du kan också integrera resultatet i en databas, generera PDF‑filer eller skicka det till ett översättnings‑API.
 
 Om du stöter på problem, kolla Aspose.OCR‑dokumentationen eller lämna en kommentar nedan. Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cara Membebaskan Sumber Daya OCR di Python – Panduan Langkah demi Langk
 url: /id/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membebaskan Sumber Daya OCR di Python – Panduan Lengkap
 
 Pernah bertanya-tanya **how to free ocr** resources setelah selesai memproses gambar? Anda tidak sendirian; banyak pengembang mengalami kebuntuan ketika mesin OCR tetap menyimpan memori atau handle file lama setelah pekerjaan selesai. Dalam tutorial ini kami akan menjawab pertanyaan tersebut secara langsung, dan juga menunjukkan **how to list ai** models yang berada di disk, plus tip cepat tentang **how to get ocr** model paths dan **list ocr models** untuk pemeliharaan.
@@ -258,8 +254,3 @@ Siap untuk tantangan berikutnya? Coba ganti model Aspose default dengan model ya
 Punya pertanyaan atau tip cerdas? Tinggalkan komentar, bagikan pengalaman Anda, dan mari kita terus menggerakkan komunitas OCR. Selamat coding! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

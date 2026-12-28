@@ -44,10 +44,6 @@ title: How to Change Language in OCR – Set Arabic Language Step‑by‑Step
 url: /python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Change Language in OCR – Complete Programming Guide
 
 How to change language in OCR engines is a frequent hurdle when you start dealing with multilingual documents. In this tutorial we’ll walk you through the exact steps to set the OCR language to Arabic, complete with a runnable code sample and explanations for every line. If you’ve ever wondered *“how to set OCR* to a different script without breaking the pipeline*, you’re in the right place*.
@@ -272,17 +268,10 @@ You now know **how to change language in OCR** engines, specifically how to set 
 
 Next steps? Try adding support for more languages, experiment with multi‑language strings (`"ar+eng"`), or integrate this logic into a web service that lets users upload documents in any script. If you’re curious about *set language OCR* in other libraries (EasyOCR, Google Vision
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

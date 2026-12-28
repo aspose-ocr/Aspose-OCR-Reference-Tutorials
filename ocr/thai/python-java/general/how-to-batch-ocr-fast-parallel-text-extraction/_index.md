@@ -22,10 +22,6 @@ title: 'วิธีทำ OCR แบบแบตช์: การสกัด�
 url: /th/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ batch OCR: การสกัดข้อความแบบขนานที่เร็ว
 
 เคยสงสัย **how to batch ocr** หรือไม่เมื่อคุณมีหน้าสแกนหลายสิบหน้า, ภาพหน้าจอ, และ PDF กระจัดกระจายอยู่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกัน: การประมวลผลไฟล์แต่ละไฟล์ทีละหนึ่งกลายเป็นคอขวดที่เจ็บปวด  
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 * แทนที่ thread pool ที่สร้างไว้ด้วย `asyncio` หากไลบรารี OCR ของคุณมี API แบบ async.  
 
 ทดลองต่อไป—เปลี่ยนเป็น Tesseract, Azure Cognitive Services, หรือ Google Vision, แล้วคุณจะเห็นรูปแบบเดียวกันทำงาน. ขอให้สนุกกับ OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

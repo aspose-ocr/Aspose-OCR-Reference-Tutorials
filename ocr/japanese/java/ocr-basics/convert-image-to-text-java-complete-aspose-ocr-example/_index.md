@@ -29,10 +29,6 @@ title: 画像をテキストに変換する Java – 完全な Aspose OCR サン
 url: /ja/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像をテキストに変換 Java – 完全な Aspose OCR ウォークスルー
 
 画像をテキストに変換 Java が必要だったことはありますか？ しかし、どのライブラリが実際に重い処理を行うのか分からないことも多いでしょう。あなたは一人ではありません。多くの開発者が画像 Java ファイルからテキストを読み取ろうとしたときに壁にぶつかり、堅牢な OCR エンジンが不安定なプロトタイプと本番環境向けソリューションの違いを生むことを実感します。
@@ -216,8 +212,3 @@ Hello World
 - [Aspose OCR でテキスト画像を認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR for Java を使用して URL から画像のテキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

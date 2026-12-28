@@ -37,10 +37,6 @@ title: Jak naprawić błędy OCR przy użyciu własnego postprocesora w Pythonie
 url: /pl/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak naprawić błędy OCR przy użyciu własnego post‑procesora w Pythonie
 
 Jeśli potrzebujesz **jak naprawić błędy OCR**, najpewniejszym podejściem jest dodanie własnego post‑procesora, który koryguje typowe pomyłki popełniane przez silnik OCR. Ten tutorial przeprowadzi Cię przez rejestrację post‑procesora, czyszczenie zwykłego tekstu OCR, obsługę strukturalnego wyjścia OCR oraz ostateczne zwolnienie zasobów modelu. Na końcu będziesz mieć wielokrotnego użytku pipeline, który przekształca zaszumione wyniki OCR w czysty, przeszukiwalny tekst.
@@ -215,8 +211,6 @@ Wdrożenie tych wskazówek pomaga utrzymać czystą bazę kodu i zapewnia, że *
 
 Poniżej znajduje się samodzielny skrypt, który łączy wszystkie kroki. Uruchom go jako `python ocr_fix_pipeline.py`.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -224,8 +218,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz własny post‑procesor OCR w Pythonie z Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Wyczyść tekst OCR przy użyciu własnego post‑procesora OCR – Pełny przewodnik w Pythonie](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Jak poprawić dokładność OCR przy użyciu post‑procesora Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

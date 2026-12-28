@@ -23,10 +23,6 @@ title: Hur man OCR:ar arabiska – komplett C#‑guide för att extrahera arabis
 url: /sv/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man OCR:ar arabiska – Komplett C#-guide för att extrahera arabisk text
 
 Har du någonsin undrat **hur man OCR:ar arabiska** texter från ett gatunärbild utan att spendera timmar på att justera inställningarna? Du är inte ensam. Många utvecklare stöter på problem när språkets riktning vänder från vänster till höger och teckenuppsättningen inte är latin. Den goda nyheten? Med Aspose.OCR kan du **ladda bild för OCR**, **konvertera bild till arabisk text**, och **igenkänna arabiska tecken** på bara några rader C#.
@@ -210,8 +206,3 @@ Prova med dina egna bilder, justera DPI och experimentera med batch‑bearbetnin
 ![Skärmdump som visar hur man OCR:ar arabiskt utdata i konsolen](/images/ocr-arabic-output.png "exempel på hur man OCR:ar arabiskt")
 
 *Bildens alt‑text: exempel på hur man OCR:ar arabiskt konsolutdata*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

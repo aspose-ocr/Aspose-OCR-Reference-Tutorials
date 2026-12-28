@@ -25,10 +25,6 @@ title: Aspose OCR'yi Kullanarak Görüntüyü JSON'a Dönüştürme
 url: /tr/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'yi Görüntüyü JSON'a Dönüştürmek İçin Nasıl Kullanılır
 
 Aspose OCR'yi nasıl kullanılır sorusu, geliştiricilerin resimlerden metin çekmesi gerektiğinde sıkça sorulan bir sorudur. **Görüntüyü JSON'a dönüştürmek** veya **PNG'den metin tanımak** istiyorsanız, bu kılavuz size kapsamlı bir çözüm sunar—gereksiz ayrıntı yok, sadece pratik, uçtan uca bir çözüm.
@@ -258,8 +254,3 @@ class JsonOutputExample
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

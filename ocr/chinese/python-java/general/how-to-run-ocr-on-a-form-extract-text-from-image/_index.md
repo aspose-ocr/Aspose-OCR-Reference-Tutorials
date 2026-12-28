@@ -19,10 +19,6 @@ title: 如何在表单上运行 OCR——从图像中提取文本
 url: /zh/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在表单上运行 OCR – 从图像中提取文本
 
 是否曾想过在扫描文档上 **how to run ocr** 而不需要花费数小时去摆弄晦涩的库？你并不孤单。在许多项目中——无论是数字化发票、归档合同，还是从手写表单中提取数据——能够 **extract text from image** 文件是日常的痛点。
@@ -148,8 +144,3 @@ Aspose OCR 提供了 `TableRecognizer` 类，但这超出了本入门指南的
 下一步？尝试将 JPEG 换成多页 TIFF，实验不同的置信度阈值，或将输出集成到数据库实现自动数据录入。可能性与您需要处理的文档数量一样广阔。
 
 对 OCR、图像预处理或许可证还有疑问？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

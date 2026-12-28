@@ -22,10 +22,6 @@ title: How to Use OCR in C# – Extract Text from Image
 url: /net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR in C# – Extract Text from Image
 
 Ever wondered **how to use OCR** when you have a screenshot full of Korean text and you need the plain string back? You're not the only one scratching your head over this. In this tutorial we’ll walk through a complete, ready‑to‑run example that **extracts text from image**, **converts image to text**, and even shows you how to **read Korean characters** with Aspose.OCR.
@@ -202,8 +198,3 @@ We’ve taken you step‑by‑step through **how to use OCR** in C# to **extract
 Ready for the next challenge? Try swapping in a different language, processing PDFs page by page, or integrating the OCR call into a web API so users can upload pictures and get instant text results. The possibilities are endless, and now you have a solid foundation to build on.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

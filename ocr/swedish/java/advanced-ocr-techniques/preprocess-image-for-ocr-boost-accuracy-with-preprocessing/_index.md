@@ -37,10 +37,6 @@ title: Förbehandla bild för OCR – Öka noggrannheten med förbehandling
 url: /sv/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild för OCR – Öka noggrannheten med förbehandling
 
 Har du någonsin undrat varför dina OCR‑resultat ser ut som ett rörigt kaos även om källbilden verkar okej? I de flesta fall gömmer sig boven i bilden – snedvridning, brus, låg kontrast – saker som får även den smartaste igenkännaren att krångla. **Förbehandla bild för OCR** och du kommer att se ett dramatiskt hopp i kvalitet.  
@@ -229,15 +225,8 @@ public class PreprocessDemo {
 
 Spara detta som `PreprocessDemo.java`, lägg till Aspose OCR‑JAR‑filen i din classpath (eller deklarera den i Maven), och kör:
 
-
-
 ## Vad bör du lära dig härnäst?
 
 - [Hur man OCR‑avläser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahera text från bild i Java med Aspose.OCR Detect Areas‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hur man beräknar snedvridningsvinkel i Java med Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

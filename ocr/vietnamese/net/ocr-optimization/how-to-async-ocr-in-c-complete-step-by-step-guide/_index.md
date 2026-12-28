@@ -25,10 +25,6 @@ title: Cách thực hiện OCR bất đồng bộ trong C# – Hướng dẫn ch
 url: /vi/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thực hiện async OCR trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách thực hiện async OCR trong C#** mà không làm chặn luồng UI của mình chưa? Bạn không phải là người duy nhất. Khi bạn cần trích xuất văn bản từ tài liệu quét trong khi giữ cho ứng dụng phản hồi nhanh, OCR bất đồng bộ là bí quyết. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để thực hiện async OCR với Aspose OCR, giải thích lý do mỗi phần quan trọng, và cung cấp cho bạn một mẫu sẵn sàng chạy mà bạn có thể đưa vào bất kỳ dự án .NET nào.
@@ -184,8 +180,3 @@ Bước tiếp theo? Hãy thử xử lý một loạt PDF, thử nghiệm các n
 Có câu hỏi về **Aspose OCR async** hoặc cần trợ giúp tùy chỉnh mã cho trường hợp cụ thể của bạn? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ! 
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Chạy OCR trên hình ảnh bằng Python – hướng dẫn từng bư�
 url: /vi/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên hình ảnh với Python – hướng dẫn từng bước
 
 Nếu bạn cần **run OCR on image** các tệp trong Python, hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình. Bạn sẽ học cách **extract text from image**, áp dụng **OCR text correction**, và **improve OCR accuracy** chỉ với vài dòng mã.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi hình ảnh thành văn bản: Trích xuất văn bản từ hình ảnh bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

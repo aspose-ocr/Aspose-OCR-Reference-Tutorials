@@ -23,10 +23,6 @@ title: دورة OCR بايثون – استخراج النص من الصورة �
 url: /ar/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج Python OCR – استخراج النص من صورة باستخدام Aspose
 
 هل تساءلت يومًا كيف تستخرج النص من إيصال غير واضح أو نموذج ممسوح ضوئيًا دون قضاء ساعات في كتابة تعبيرات regex مخصصة؟ لست وحدك. في هذا **python ocr tutorial** سنستعرض تحميل صورة لـ OCR، تنفيذ OCR في Python، وأخيرًا التعرف على النص من ملفات الإيصالات باستخدام مكتبة Aspose OCR.  
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 هل لديك أسئلة حول معالجة ملفات PDF متعددة الصفحات أو النصوص غير اللاتينية؟ اترك تعليقًا—سأكون سعيدًا بالمساعدة!  
 
 **هل أنت مستعد للارتقاء بأتمتة مستنداتك؟** احصل على الكود، جرب صورًا مختلفة، ودع محرك OCR يقوم بالعمل الشاق. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

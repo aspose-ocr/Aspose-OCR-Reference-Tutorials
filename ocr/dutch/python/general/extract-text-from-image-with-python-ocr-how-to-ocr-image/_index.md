@@ -57,10 +57,6 @@ title: Tekst extraheren uit afbeelding met Python OCR – Hoe een afbeelding OCR
 url: /nl/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren met Python OCR – Hoe een afbeelding OCR'en
 
 Heb je ooit **tekst uit een afbeelding** moeten halen, maar wist je niet welke bibliotheek geschikt is voor vreemde tekens zoals “Ł”, “Ž” of “ß”? Je bent niet de enige. In veel real‑world projecten—denk aan gescande bonnen, meertalige borden of historische documenten—kan het **herkennen van speciale tekens** het verschil maken tussen een bruikbare dataset en een dood punt.
@@ -294,8 +290,3 @@ Probeer het, pas de taalinstellingen aan, en zie je data direct doorzoekbaar wor
 - [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze handleiding](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

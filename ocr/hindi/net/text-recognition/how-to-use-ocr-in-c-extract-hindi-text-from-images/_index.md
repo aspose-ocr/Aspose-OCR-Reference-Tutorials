@@ -24,10 +24,6 @@ title: C# में OCR का उपयोग कैसे करें – छ
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग कैसे करें – छवियों से हिंदी टेक्स्ट निकालें
 
 क्या आप कभी सोचते रहे हैं **how to use OCR** को स्कैन किए हुए रसीद से हिंदी वाक्य निकालने के लिए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें *convert image to text* की जरूरत होती है उन भाषाओं के लिए जो जटिल लिपियों का उपयोग करती हैं।  
@@ -199,8 +195,3 @@ Aspose.OCR प्रिंटेड टेक्स्ट पर केंद्
 अगली चुनौती के लिए तैयार हैं? `Language.Hindi` को `Language.Arabic` या `Language.ChineseSimplified` से बदलकर देखें कि वही कोड अन्य लिपियों से **extracts text** कैसे करता है। या फ़ोल्डर में कई छवियों को बैच प्रोसेस करने का प्रयोग करें—सिर्फ फ़ाइल नामों पर लूप करें और गति के लिए वही `OcrEngine` इंस्टेंस पुनः उपयोग करें।
 
 कोडिंग का आनंद लें, और आपका OCR परिणाम हमेशा स्पष्ट रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

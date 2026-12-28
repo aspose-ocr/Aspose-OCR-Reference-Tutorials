@@ -43,10 +43,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย OCR –
 url: /th/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ด้วย OCR – คู่มือเต็ม
 
 เคยต้องการ **สร้าง PDF ที่ค้นหาได้** จากชุดของภาพสแกนแต่ไม่แน่ใจว่าจะต้องปรับตั้งค่าอย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่ก็เจอปัญหาเดียวกันเมื่อผลลัพธ์ออกมาเป็นไฟล์ขนาดใหญ่ที่อ่านไม่ได้  
@@ -214,8 +210,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [จดจำข้อความ PDF – การดำเนินการ OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/)
 - [OCR จดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [แปลงภาพเป็น PDF C# – บันทึกผลลัพธ์ OCR หลายหน้า](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

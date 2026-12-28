@@ -73,10 +73,6 @@ title: Lấy đường dẫn tuyệt đối trong Java – hướng dẫn toàn 
 url: /vi/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy đường dẫn tuyệt đối java – hướng dẫn đầy đủ
 
 Nếu bạn cần **lấy đường dẫn tuyệt đối java** cho một thư mục lưu trữ tài nguyên OCR, hướng dẫn này sẽ cho bạn thấy đoạn mã chính xác để cấu hình và đọc vị trí. Sau hai câu đầu tiên, bạn sẽ thấy cách API Resources giải quyết một đường dẫn thành vị trí hệ thống tệp tuyệt đối.
@@ -260,8 +256,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách thiết lập giấy phép Aspose OCR và xác minh trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cách OCR tài liệu PDF với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Cách trích xuất văn bản từ ảnh qua URL bằng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

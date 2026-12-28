@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt trong C# – Cách nhanh để tríc
 url: /vi/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt trong C# – Cách nhanh để Trích xuất Văn bản từ Tệp PNG
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** cho một thư mục đầy ảnh chụp màn hình mà không cần viết vòng lặp cho từng tệp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như số hóa hoá đơn hoặc lưu trữ biên lai đã quét—bạn sẽ có hàng chục, thậm chí hàng trăm tệp PNG cần trích xuất văn bản. Tin tốt? Với Aspose.OCR, bạn có thể **trích xuất văn bản PNG** các hình ảnh một cách song song, và toàn bộ quá trình chỉ cần vài dòng C#.
@@ -243,8 +239,3 @@ Bây giờ bạn đã có một công thức vững chắc, sẵn sàng cho sả
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi callback để đẩy kết quả vào cơ sở dữ liệu, hoặc thêm tiền xử lý ảnh (ví dụ, chỉnh góc) trước OCR. Mẫu này mở rộng tốt, vì vậy bạn có thể áp dụng nó cho bất kỳ kịch bản xử lý hàng loạt nào.
 
 Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn nhanh chóng và không lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

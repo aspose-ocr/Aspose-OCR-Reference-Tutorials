@@ -24,10 +24,6 @@ title: Come eseguire l'OCR sui PDF – Guida passo passo con modalità manoscrit
 url: /it/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR su PDF – Tutorial completo
 
 Ti sei mai chiesto **come eseguire OCR** su un PDF multilingua che contiene scrittura a mano disordinata? Non sei solo. In molti progetti reali—pensa alla digitalizzazione di fatture o all'archiviazione di lettere storiche—l'estrazione di testo semplice non è sufficiente. Questa guida ti mostra esattamente come eseguire OCR su PDF, caricare PDF OCR, passare alla modalità OCR per scrittura a mano, e poi perfezionare i risultati con un **Hugging Face OCR model** per correzioni ortografiche e grammaticali.
@@ -198,8 +194,3 @@ Provalo con i tuoi documenti, sperimenta con modelli diversi, o integra la pipel
 - Approfondisci le tecniche di quantizzazione di Hugging Face per ridurre ulteriormente le dimensioni del modello.
 
 Buon hacking OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

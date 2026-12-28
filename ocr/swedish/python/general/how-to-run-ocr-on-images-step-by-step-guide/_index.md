@@ -23,10 +23,6 @@ title: Hur man kör OCR på bilder – Steg‑för‑steg‑guide
 url: /sv/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör OCR – Komplett handledning för exakt textutvinning
 
 Har du någonsin funderat **hur man kör OCR** på en skärmdump som är full av stavfel? Du är inte ensam. I många projekt behöver utvecklare hämta ren, sökbar text från skannade dokument, kvitton eller till och med memes, och den råa utskriften kan bli rörig. Den goda nyheten? Med några rader Python kan du ladda en bild, köra OCR‑motorn och sedan förbättra resultaten med en AI‑förstärkt efterbehandlare.  
@@ -201,8 +197,3 @@ Redo för nästa utmaning? Prova att integrera **extract text from image** i en 
 Happy coding! 🚀
 
 ![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

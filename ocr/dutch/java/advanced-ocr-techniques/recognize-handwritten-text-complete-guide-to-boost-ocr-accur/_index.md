@@ -51,10 +51,6 @@ title: Hoe OCR op een afbeelding uit te voeren en handgeschreven tekst te herken
 url: /nl/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR op afbeelding uit te voeren en handgeschreven tekst te herkennen
 
 Heb je ooit **handgeschreven tekst** moeten herkennen van een foto, maar kreeg je alleen maar onzin? Je bent niet de enige. In veel projecten—bon‑apps, notitie‑apps of archiverings‑tools—kan handgeschreven OCR aanvoelen als het najagen van een bewegend doel.  
@@ -293,11 +289,6 @@ A: Een commerciële licentie van de OCR‑leverancier is vereist voor productie�
 **Getest met:** Example OCR Library 3.2.1 (Java)  
 **Auteur:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -316,11 +307,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java‑voorbeeld Tekst herkennen van afbeelding Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Afbeelding voorbewerken Ocr in Java Verbeter nauwkeurigheid Tekst extraheren](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Hoe GPU in te schakelen voor Ocr in Java Tekst herkennen van afbeelding](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Create searchable PDF from Image with OCR – C# Guide
 url: /net/text-recognition/create-searchable-pdf-from-image-with-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create searchable PDF from Image with OCR – C# Guide
 
 Ever needed to **create searchable PDF** from a scanned picture? With Aspose OCR you can do it in a handful of lines, no heavy‑weight libraries required. In this tutorial we’ll **convert image to PDF**, sprinkle an **OCR text layer** on top, and finally **write PDF bytes to file** so you end up with a standards‑compliant PDF/A‑2b document that your users can actually search.
@@ -186,8 +182,3 @@ All of these build on the same core pattern we covered: load, recognize, configu
 *Ready to turn your scanned archives into searchable PDFs? Grab the code, point it at your images, and let Aspose do the heavy lifting. Happy coding!*
 
 ![Create searchable PDF example](/images/create-searchable-pdf.png "Illustration of a searchable PDF generated from an image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

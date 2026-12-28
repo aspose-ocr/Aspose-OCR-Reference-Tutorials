@@ -23,10 +23,6 @@ title: Créer un PDF interrogeable en C# – Combiner les images verticalement
 url: /fr/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable en C# – Combiner les images verticalement
 
 Vous avez déjà eu besoin de **créer un PDF interrogeable** à partir d’une poignée de PNG numérisés mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul. Dans de nombreux projets d’automatisation de documents, le principal problème est de transformer une pile de fichiers image en un PDF propre et interrogeable que vous pouvez indexer et partager.  
@@ -221,8 +217,3 @@ Nous avons couvert tout ce qu’il faut pour **créer un PDF interrogeable** à 
 Essayez, expérimentez avec différents filtres, et voyez votre pipeline d’automatisation documentaire devenir beaucoup plus fluide. Si vous rencontrez des difficultés, laissez un commentaire—bon codage !
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

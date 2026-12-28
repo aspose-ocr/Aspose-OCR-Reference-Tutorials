@@ -72,10 +72,6 @@ title: Absolute pad verkrijgen in Java – volledige gids
 url: /nl/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Absolute pad java ophalen – volledige gids
 
 Als je **absolute pad java** nodig hebt voor een map die OCR‑bronnen opslaat, laat deze gids je de exacte code zien om de locatie te configureren en te lezen. Aan het einde van de eerste twee zinnen zie je hoe de Resources‑API een pad resolveert naar een absoluut bestandssysteem‑pad.
@@ -252,17 +248,10 @@ Je weet nu hoe je **absolute pad java** kunt verkrijgen voor OCR‑bronnen met b
 
 Happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

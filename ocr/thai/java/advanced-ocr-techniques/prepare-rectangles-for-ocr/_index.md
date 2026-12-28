@@ -35,12 +35,6 @@ url: /th/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุงความแม่นยำของ OCR โดยการรับรู้สี่เหลี่ยมหน้ากระดาษใน Aspose.OCR
 
 ในสายงานอัตโนมัติเอกสารสมัยใหม่, **recognize page rectangles** เป็นเทคนิคสำคัญที่ทำให้คุณบอกเครื่อง OCR ว่าต้องมองหาในตำแหน่งใดโดยตรง การจำกัด Aspose.OCR ให้ทำงานเฉพาะพื้นที่ที่มีข้อความจริง ๆ จะช่วยเพิ่มความเร็ว ลดสัญญาณรบกวน และได้ผลลัพธ์ที่สะอาดขึ้น ในบทแนะนำนี้เราจะเดินผ่านทุกขั้นตอน—ตั้งค่าห้องสมุด, การให้ลิขสิทธิ์, การกำหนดสี่เหลี่ยม, และสุดท้ายการเรียกใช้ OCR API—เพื่อให้คุณสามารถดึงข้อความจากภาพใดก็ได้อย่างมั่นใจและ **ปรับปรุงความแม่นยำของ OCR**.
@@ -175,10 +169,3 @@ import java.util.ArrayList;
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [ตัวอย่าง Aspose OCR Java – การจดจำบรรทัดในภาพ](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [การจดจำอักขระด้วย Java OCR: หน้าเฉพาะ](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

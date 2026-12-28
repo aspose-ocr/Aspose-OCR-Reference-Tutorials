@@ -30,10 +30,6 @@ title: 在 Aspose AI OCR 中启用 GPU 层 – 完整编程指南
 url: /zh/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose AI OCR 中启用 GPU 层 – 完整编程指南
 
 有没有想过在运行 Aspose AI 增强的 OCR 时如何 **启用 GPU 层**？简而言之，你可以将前几层 transformer 卸载到显卡上，这通常可以将推理时间减半。本指南将带你完成整个过程——从获取模型 **download model HuggingFace**，到 **configure LLM model**，最后通过一个小型拼写检查后处理器 **improve OCR accuracy**。
@@ -239,8 +235,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

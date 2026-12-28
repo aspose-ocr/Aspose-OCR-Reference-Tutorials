@@ -53,10 +53,6 @@ title: Crea PDF ricercabile in Java – Guida completa
 url: /it/java/ocr-operations/create-searchable-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile in Java – Guida Completa
 
 Ti è mai capitato di dover **creare PDF ricercabili** da immagini scansionate ma non eri sicuro quale libreria ti permettesse di farlo senza una montagna di codice boiler‑plate? Non sei solo. Molti sviluppatori si trovano di fronte a questo ostacolo quando provano a trasformare un PNG di una ricevuta in un PDF effettivamente ricercabile.
@@ -257,8 +253,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Riconosci Testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/english/java/ocr-operations/)
 - [Riconoscimento OCR di Documenti PDF in Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Come fare OCR di PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

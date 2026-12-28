@@ -48,10 +48,6 @@ title: 如何添加 Java OCR Maven 依赖并定义感兴趣区域
 url: /zh/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加 Java OCR Maven 依赖并定义 ROI
 
 如果您需要在 **recognize text in Java**，但想将扫描限制在图像的特定部分，第一步是为 Aspose OCR 添加 **java ocr maven dependency**。本教程将指导您添加 Maven 构件、配置感兴趣区域（ROI），并提取所需文本——非常适合处理收据、发票或任何文本位置可预测的文档。
@@ -197,11 +193,6 @@ A: 没有硬性限制；引擎返回 ROI 内找到的全部文本，对于大区
 **Tested With:** Aspose.OCR 24.10 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
 ```
 ROI text: TOTAL $12.34
 ```
@@ -211,11 +202,3 @@ ROI text: TOTAL $12.34
 - [使用 Aspose Ocr Java 快速指南提取图像文本](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Aspose Ocr Java 示例：从区域提取文本](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [加载图像进行 OCR 区域文本提取（Java）](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

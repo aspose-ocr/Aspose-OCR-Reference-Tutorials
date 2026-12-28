@@ -48,10 +48,6 @@ title: Создание поискового PDF из изображения �
 url: /ru/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF – Полный C#‑урок
 
 Когда‑нибудь задумывались, как **создать поисковый PDF** из отсканированного счета без часов работы в графическом инструменте? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить изображение в PDF, который выглядит как оригинал и позволяет пользователям копировать или искать текст.  
@@ -231,17 +227,10 @@ namespace SearchablePdfDemo
 
 *Если этот гид оказался полезным, поставьте ⭐, поделитесь им с коллегами или оставьте комментарий со своими доработками. Счастливого кодинга!*
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом материале. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

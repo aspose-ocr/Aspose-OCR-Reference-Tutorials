@@ -22,10 +22,6 @@ title: วิธีแสดงรายการโมเดลใน Aspose OC
 url: /th/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแสดงรายการโมเดลใน Aspose OCR AI – คู่มือ Python
 
 เคยสงสัย **วิธีแสดงรายการโมเดล** ที่ได้ติดตั้งไว้บนเครื่องของคุณเมื่อทำงานกับ Aspose OCR AI หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจออุปสรรคนี้ ในหลายโครงการคุณต้องตรวจสอบโฟลเดอร์โมเดล ยืนยันว่าโมเดลใดบ้างที่มีอยู่ หรือแม้แต่ดีบักปัญหาโมเดลที่หายไป—ทั้งหมดนี้โดยไม่ต้องออกจาก Python REPL
@@ -244,8 +240,3 @@ A: ใช้ `list_remote()` เพื่อตรวจสอบว่า Aspos
 ![ภาพหน้าจอการแสดงรายการโมเดล](https://example.com/images/how-to-list-models.png "วิธีแสดงรายการโมเดล")
 
 *Image alt text:* **ภาพหน้าจอการแสดงรายการโมเดล** (fulfills primary keyword requirement).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

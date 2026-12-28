@@ -24,10 +24,6 @@ title: Nhận dạng văn bản đa ngôn ngữ trong C# với Aspose OCR – H�
 url: /vi/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng Văn bản Đa ngôn ngữ trong C# với Aspose OCR – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **multilingual text recognition** trong một ứng dụng .NET nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi cách *extract text from image* các tệp chứa cả ký tự Latin và Cyrillic. Trong tutorial này, chúng ta sẽ thực hiện một giải pháp thực tế bằng Aspose OCR, bao gồm mọi thứ từ **load image for OCR** đến **run OCR recognition** và cuối cùng là **recognize Cyrillic characters** một cách đáng tin cậy.
@@ -245,8 +241,3 @@ Chúc bạn lập trình vui vẻ, và hy vọng kết quả OCR luôn trong su�
 ---
 
 ![Sơ đồ mô tả luồng nhận dạng văn bản đa ngôn ngữ – tải ảnh, đặt ngôn ngữ, chạy OCR, lấy văn bản](/images/multilingual-ocr-flow.png "Sơ đồ luồng nhận dạng văn bản đa ngôn ngữ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

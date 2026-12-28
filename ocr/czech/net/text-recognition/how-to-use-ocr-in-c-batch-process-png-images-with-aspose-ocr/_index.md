@@ -25,10 +25,6 @@ title: Jak používat OCR v C# – Dávkové zpracování PNG obrázků s Aspose
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Dávkové zpracování PNG obrázků pomocí Aspose OCR
 
 Už jste se někdy zamýšleli **how to use OCR**, jak získat text z hromady PNG souborů, aniž byste museli psát samostatnou rutinu pro každý z nich? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují **extract text PNG** aktiva ve velkém měřítku, zejména když jsou obrázky v adresáři a musíte spustit OCR engine pro každý soubor.  
@@ -218,8 +214,3 @@ Nyní víte **how to use OCR** v C# k **extract text PNG** souborům, **batch OC
 Jste připraveni na další krok? Zkuste nahradit výstup do konzole CSV reportem, experimentovat s GPU akcelerací nebo předat OCR text do vyhledávacího indexu. Možnosti jsou neomezené a základní vzor – inicializovat jednou, spustit paralelně, elegantně zpracovávat chyby – vám dobře poslouží v jakémkoli pipeline pro zpracování obrázků.
 
 Šťastné programování a ať jsou vaše OCR úlohy rychlé a bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

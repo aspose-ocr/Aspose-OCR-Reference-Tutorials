@@ -49,10 +49,6 @@ title: Convert notes to text – fix errors con Aspose OCR
 url: /it/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti appunti in testo – correggi gli errori con Aspose OCR
 
 Se hai bisogno di **convertire appunti in testo** e sei stanco di correggere manualmente gli errori OCR, sei nel posto giusto. Le pipeline da scrittura a mano a testo spesso fraintendono le lettere, eliminano caratteri o scambiano simboli simili, lasciandoti un output rumoroso che richiede una pulizia laboriosa. Il motore di correzione ortografica integrato di Aspose OCR estrae automaticamente **testo pulito** e può essere esteso con un **dizionario personalizzato** per vocabolari specifici del dominio. In questo **tutorial OCR Java** ti guideremo attraverso un esempio completo e eseguibile che carica un'immagine scansionata dei tuoi appunti, esegue l'OCR e restituisce testo rifinito e ricercabile.
@@ -268,10 +264,3 @@ Sentiti libero di modificare l'esempio, aggiungere i tuoi dizionari e condivider
 - [Come fare OCR di un'immagine in Java per appunti scritti a mano con correzione ortografica](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Rileva la lingua dell'immagine con il tutorial Aspose OCR Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Estrai testo da immagine Java Guida OCR completa con correzione ortografica](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

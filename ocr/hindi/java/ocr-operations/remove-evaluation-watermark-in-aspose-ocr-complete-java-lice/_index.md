@@ -22,10 +22,6 @@ title: Aspose OCR में इवैल्यूएशन वाटरमार
 url: /hi/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मूल्यांकन वॉटरमार्क हटाएँ – पूर्ण Java लाइसेंस ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि Aspose OCR आउटपुट से **मूल्यांकन वॉटरमार्क** को बिना अनंत स्प्लैश स्क्रीन के कैसे हटाया जाए? आप अकेले नहीं हैं। कई Java प्रोजेक्ट्स में ट्रायल रन के बाद सबसे पहले जो चीज़ दिखाई देती है वह वह जिद्दी वॉटरमार्क है, और यह डेमो को जल्दी ही गैर‑पेशेवर बना सकता है।  
@@ -202,8 +198,3 @@ try {
 अगला कदम, उसी पैटर्न का उपयोग करके अन्य Aspose उत्पादों (PDF, Words, Slides) के लिए **लाइसेंस कैसे लोड करें** की खोज करें, या भाषा पैक्स और कस्टम प्री‑प्रोसेसर जैसी उन्नत OCR सेटिंग्स में डुबकी लगाएँ। दोनों विषय आपके अभी-अभी सीखे हुए अवधारणाओं को स्वाभाविक रूप से विस्तारित करेंगे।
 
 Happy coding, and enjoy watermark‑free OCR results!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

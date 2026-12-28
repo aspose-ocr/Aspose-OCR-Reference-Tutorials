@@ -22,10 +22,6 @@ title: C#에서 OCR 실행하기 – PNG에서 아랍어 텍스트 추출
 url: /ko/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 실행하기 – PNG에서 아랍어 텍스트 추출
 
 아랍어 문자가 포함된 사진에서 **OCR을 실행하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 PNG에서 **아랍어 텍스트를 추출**해야 할 때, 오른쪽에서 왼쪽으로 쓰는 스크립트를 문제 없이 처리할 라이브러리를 몰라 난관에 부딪히곤 합니다.  
@@ -220,8 +216,3 @@ ocrEngine.Language = OcrLanguage.AutoDetect;
 다음 단계는? `OcrLanguage.Arabic`을 한국어나 세르비아어 키릴 문자 등으로 바꿔서 라이브러리의 다국어 기능을 확인해 보세요. 전처리 플래그를 실험해 노이즈가 많은 스캔의 정확도를 높이거나, OCR 루틴을 웹 API에 통합해 사용자가 이미지를 업로드하고 즉시 텍스트 결과를 받을 수 있도록 해보세요.
 
 코딩을 즐기세요, 그리고 OCR 결과가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

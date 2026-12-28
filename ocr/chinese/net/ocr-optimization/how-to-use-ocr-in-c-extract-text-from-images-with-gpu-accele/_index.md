@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 OCR – 使用 GPU 加速从图像中提取文本
 url: /zh/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 完整指南
 
 有没有想过 **如何使用 OCR** 在 .NET 项目中，而不必编写上千行代码？也许你已经扫描了一个巨大的 TIFF 文件并且需要快速获取文本，或者你只是想为报表仪表盘统计字符数。无论哪种情况，你都来对地方了。在本教程中，我们将演示如何从图像中提取文本、显示字符计数，并使用 **GPU acceleration OCR** 对整个过程进行加速——全部使用 **C# Aspose OCR** 库。
@@ -302,8 +298,3 @@ namespace AsposeOcrDemo
 - 在 Azure Functions 或 AWS Lambda 上部署，使用支持 GPU 的实例实现弹性伸缩。  
 
 动手尝试、故意出错、再改进，这才是实际 OCR 项目的构建方式。祝编码愉快，愿你的扫描件永远可读！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

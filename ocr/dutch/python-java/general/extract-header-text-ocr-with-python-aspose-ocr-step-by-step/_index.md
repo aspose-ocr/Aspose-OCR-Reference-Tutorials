@@ -23,10 +23,6 @@ title: Koptekst extraheren met OCR in Python Aspose OCR – Stap‑voor‑stap g
 url: /nl/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopteksttekst OCR – Volledige Python Aspose OCR Tutorial
 
 Heb je ooit **headertekst OCR** moeten **extraheren** van een gescande factuur, maar wilde je niet de hele pagina verwerken? Je bent niet de enige. In veel real‑world pipelines bevat de header de meest kritische informatie—factuurnummer, datum, leveranciersnaam—dus het snel eruit halen kan veel downstream werk besparen.
@@ -237,8 +233,3 @@ Je hebt nu een **volledige, citeerbare** gids voor **headertekst OCR extraheren*
 Vervolgens kun je **specifieke gebiedstekst extraheren** verkennen voor andere zones zoals voetteksten of regel‑items, of deze aanpak combineren met een PDF‑naar‑afbeelding converter om volledige‑document‑pijplijnen te automatiseren. De mogelijkheden zijn eindeloos—onthoud alleen om je ROI‑coördinaten nauwkeurig te houden en je afbeeldingen in hoge resolutie.
 
 Heb je een lastige lay-out? Deel deze in de reacties en we passen de ROI samen aan. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

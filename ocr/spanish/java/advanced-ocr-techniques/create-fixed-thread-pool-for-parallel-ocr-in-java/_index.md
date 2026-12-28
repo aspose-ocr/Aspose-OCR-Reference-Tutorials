@@ -49,10 +49,6 @@ title: Cómo crear un fixed thread pool en Java para OCR paralelo
 url: /es/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un pool de hilos fijo en Java para OCR paralelo
 
 Si necesitas **create fixed thread pool java** para acelerar los trabajos de OCR, estás en el lugar correcto. El OCR de un solo hilo rápidamente se convierte en un cuello de botella cuando tienes docenas de imágenes para procesar. Al crear un pool de hilos de trabajo que se ejecutan en paralelo, puedes reducir drásticamente el tiempo total de procesamiento mientras mantienes el uso de CPU bajo control. Esta guía te lleva paso a paso por la extracción de texto de imágenes, la ejecución eficiente de OCR y la conversión de imagen a texto java sin sobrecargar tu sistema.
@@ -269,11 +265,3 @@ public class ParallelOcrTutorial {
 - [Pool de hilos fijo Java OCR paralelo para PNG](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Reconocer texto de imagen con procesamiento OCR paralelo en Java](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Ejemplo Aspose OCR Java extraer texto de TIFF con paralelo](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

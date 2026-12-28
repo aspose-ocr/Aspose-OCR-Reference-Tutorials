@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การคำนวณมุมเอียง
 
 ## การแนะนำ
@@ -60,9 +56,3 @@ url: /th/net/skew-angle-calculation/
 เรียนรู้ขั้นตอนการแก้ไขมุมเอียงของภาพด้วย Aspose OCR ใน C# อย่างละเอียดและครบถ้วน
 ### [บทแนะนำเอกสารที่หมุน OCR – การแก้ไขมุมเอียงและการหมุนอัตโนมัติใน C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 เรียนรู้วิธีจัดการเอกสารที่หมุนใน OCR ด้วยการแก้ไขมุมเอียงและการหมุนอัตโนมัติใน C# ด้วย Aspose.OCR
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

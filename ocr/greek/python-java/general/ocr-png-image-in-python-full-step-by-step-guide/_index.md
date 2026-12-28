@@ -54,10 +54,6 @@ title: OCR εικόνας PNG σε Python – Πλήρης οδηγός βήμα
 url: /el/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR PNG Image σε Python – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ αναρωτηθεί πώς να **OCR PNG image** αρχεία απευθείας από ένα script Python; Ίσως έχετε έναν φάκελο γεμάτο σαρωμένα αρχαία χειρόγραφα και χρειάζεται να **extract text from image** αρχεία χωρίς να πληκτρολογείτε τα πάντα χειροκίνητα. Τα καλά νέα είναι ότι δεν χρειάζεστε διδακτορικό στην υπολογιστική όραση—απλώς μερικές γραμμές κώδικα και τη σωστή βιβλιοθήκη, και θα διαβάζετε αρχαία ελληνικά σε δευτερόλεπτα.
@@ -315,8 +311,3 @@ digits = pytesseract.image_to_string(img, lang=self.lang, config='outputbase dig
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

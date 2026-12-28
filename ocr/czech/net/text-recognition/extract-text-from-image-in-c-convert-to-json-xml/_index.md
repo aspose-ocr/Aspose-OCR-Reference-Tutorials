@@ -25,10 +25,6 @@ title: Extrahovat text z obrázku v C# – převést do JSON a XML
 url: /cs/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku v C# – Převést na JSON a XML
 
 Už jste někdy potřebovali **extrahovat text z obrázku** v .NET projektu, ale uvízli jste u otázky „jak vlastně získat data ven?“ Nejste v tom sami. V mnoha reálných aplikacích – například zpracování faktur, skenování účtenek nebo ověřování průkazů – je získání surových znaků z obrázku prvním, klíčovým krokem.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Uvědomte si, že širší sady jazyků mohou
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

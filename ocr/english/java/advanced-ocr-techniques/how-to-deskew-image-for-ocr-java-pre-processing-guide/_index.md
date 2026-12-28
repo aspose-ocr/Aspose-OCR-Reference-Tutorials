@@ -22,10 +22,6 @@ title: How to Deskew Image for OCR – Java Pre‑Processing Guide
 url: /java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image for OCR – Java Pre‑Processing Guide
 
 Ever wondered **how to deskew image** files that come out of a scanner at a weird angle? You're not the only one—many developers hit that snag when they try to extract text from image‑heavy documents. The good news? With a few lines of Java and Aspose OCR you can straighten, denoise, and pull out clean text without breaking a sweat.
@@ -177,8 +173,3 @@ Give those ideas a whirl, experiment with different filter strengths, and you’
 ---
 
 *Happy coding! If you hit a snag, drop a comment below—I'll help you fine‑tune the deskew and denoise parameters.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

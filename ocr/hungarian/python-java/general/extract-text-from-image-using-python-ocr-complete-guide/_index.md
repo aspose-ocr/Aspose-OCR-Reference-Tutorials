@@ -51,10 +51,6 @@ title: Képből szöveg kinyerése Python OCR-rel – Teljes útmutató
 url: /hu/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése Python OCR-rel – Teljes útmutató
 
 Valaha is szükséged volt **kép szövegének kinyerésére**, de nem tudtad, melyik könyvtár tudja automatikusan kezelni a több nyelvet? Nem vagy egyedül – a fejlesztők gyakran kérdezik, *hogyan lehet OCR‑szöveget kinyerni*, amikor nemzetközi dokumentumokkal, nyugtákkal vagy beolvasott szórólapokkal dolgoznak. Ebben a bemutatóban egy gyakorlati Python példán keresztül mutatjuk be, hogyan lehet szöveget kinyerni egy képből, és közben **valós időben felismerni a nyelvet**, így a többnyelvű kép‑OCR egyszerűvé válik.
@@ -211,8 +207,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [szöveg felismerése képen több nyelven az Aspose OCR‑rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

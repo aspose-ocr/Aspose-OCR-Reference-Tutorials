@@ -19,10 +19,6 @@ title: C# OCR 教程——在几分钟内识别 JPG 中的文字
 url: /zh/net/text-recognition/c-ocr-tutorial-recognize-text-from-jpg-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 在几分钟内识别 JPG 文本
 
 是否曾经需要一个 **c# OCR 教程**，能够让你从零开始读取 JPEG 文件中的文本？你并不孤单。无论你是在构建护照扫描仪、收据记录器，还是仅仅对从图片中提取文字感兴趣，本指南将向你展示如何使用 Aspose.OCR **识别 jpg 中的文本**。  
@@ -230,8 +226,3 @@ namespace OcrDemo
 - 将 OCR 步骤集成到 Web API 中，实现即时图像处理。
 
 随意尝试不同的图像质量，添加预处理（噪声去除、二值化），或将输出与数据库结合以实现可搜索的存档。祝编码愉快，愿你的 OCR 结果始终清晰如晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

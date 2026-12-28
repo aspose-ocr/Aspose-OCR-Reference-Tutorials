@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása – Kép EPUB formátumba konvertálása és
 url: /hu/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása – Kép konvertálása EPUB‑ra és szöveg hozzáadása
 
 Szeretnél **kereshető PDF‑et** létrehozni egy beolvasott nyugtáról vagy bármely képről? Ebben az útmutatóban megmutatjuk, hogyan készíts kereshető PDF‑et az Aspose OCR segítségével, miközben **képet konvertálsz EPUB‑ra** és **kereshető szövegréteget** adsz hozzá – mindezt egyetlen C# projektben.
@@ -179,8 +175,3 @@ Ha a PDF‑et az Adobe Acrobat‑ban nyitod meg, és a **File → Properties
 ## Gyakori kérdések és szélhelyzetek
 
 **K: Működik ez nem‑angol nyelvekkel is?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

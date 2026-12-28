@@ -61,10 +61,6 @@ title: Python'da OCR Destekli Karakterleri Al – Tam Rehber
 url: /tr/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Desteklenen Karakterleri Al – Tam Kılavuz
 
 Belirli bir dil için **get OCR supported characters** nasıl alınır diye hiç merak ettiniz mi? Tek başınıza değilsiniz. İster bir fiş tarayıcısı, ister çok dilli bir belge ayrıştırıcı geliştirin, motorunuzun tanıyabildiği glifleri tam olarak bilmek hayat kurtarıcıdır. Bu öğreticide, kütüphaneyi kurmaktan dili yapılandırmaya ve sonunda bu karakterleri listelemeye kadar tüm süreci adım adım göstereceğiz— böylece OCR hattınızı dakikalar içinde hata ayıklayıp ince ayar yapabilirsiniz.
@@ -286,8 +282,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

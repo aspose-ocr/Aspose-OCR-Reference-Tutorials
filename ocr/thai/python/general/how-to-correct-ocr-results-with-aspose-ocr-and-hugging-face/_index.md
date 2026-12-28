@@ -24,10 +24,6 @@ title: วิธีแก้ไขผลลัพธ์ OCR ด้วย Aspose 
 url: /th/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขผลลัพธ์ OCR ด้วย Aspose OCR และ Hugging Face – คู่มือแบบขั้นตอน
 
 เคยสงสัย **วิธีแก้ไข OCR** ที่ผลลัพธ์ยังดูเหมือนเป็นรอยเปื้อนหลังจากการสแกนครั้งแรกหรือไม่? คุณไม่ได้เป็นคนเดียวเลย การจดบันทึกด้วยมือ การสแกนที่คอนทราสต์ต่ำ หรือภาพถ่ายจากโทรศัพท์ราคาถูกมักทำให้เครื่อง OCR ต้องเดาและผลลัพธ์ดิบอาจเต็มไปด้วยการสะกดผิด ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันครบวงจรที่ **รัน OCR บนภาพ**, ใช้ Aspose OCR เพื่อดึงข้อความดิบ, แล้วใช้ **โมเดล Hugging Face** เพื่อทำความสะอาดการสะกดและไวยากรณ์ – ตอบคำถาม “วิธีแก้ไข OCR” อย่างเต็มที่
@@ -253,8 +249,3 @@ ocr_engine.dispose()
 ตอนนี้คุณสามารถทำความสะอาดโน้ตที่เขียนด้วยมือ, ใบเสร็จ, หรือสแกนคุณภาพต่ำใด ๆ ได้โดยไม่ต้องแก้ไขด้วยมือ อยากไปต่อ? ลองสลับโมเดล Qwen เป็นเวอร์ชัน LLaMA ที่ใหญ่กว่า, หรือผสานสคริปต์เข้ากับ Flask API เพื่อให้เว็บแอปของคุณแก้ไข OCR แบบเรียลไทม์
 
 มีคำถามเกี่ยวกับการโหลดภาพสำหรับ OCR, การปรับแต่ง prompt, หรือการขยายโซลูชัน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Prétraitement de l'OCR d'image en C# – Guide complet avec filtres
 url: /fr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraitement de l'OCR d'image en C# – Guide complet avec filtres
 
 Vous avez déjà eu du mal à **prétraiter l'OCR d'image** parce que vos scans sont de travers, granuleux ou tout simplement difficiles à lire ? Vous n'êtes pas seul. Dans de nombreux projets réels, une photo tremblante d’un reçu ou un formulaire numérisé bruyant peut faire produire à l’engin OCR du charabia au lieu de données utiles.  
@@ -193,8 +189,3 @@ Dans ce guide, nous avons **prétraité l’OCR d’image** en ajoutant une sér
 Rappelez‑vous, la clé d’un bon OCR n’est pas seulement un moteur puissant — c’est une entrée propre. En réduisant le bruit de l’image et en alignant correctement le texte, vous donnez au reconnaisseur les meilleures chances de succès.  
 
 N’hésitez pas à expérimenter avec les valeurs des filtres, à tester différents formats d’image, ou à combiner cette approche avec d’autres bibliothèques Aspose. Si vous rencontrez un problème, laissez un commentaire ci‑dessous ou consultez la documentation officielle d’Aspose pour approfondir chaque classe de filtre. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

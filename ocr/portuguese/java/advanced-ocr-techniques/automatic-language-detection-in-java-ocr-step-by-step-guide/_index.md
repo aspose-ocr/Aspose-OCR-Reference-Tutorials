@@ -64,10 +64,6 @@ title: Adicionar dependência Maven java ocr para detecção automática
 url: /pt/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar dependência Maven java ocr para detecção automática
 
 A detecção automática de idioma é um divisor de águas quando você precisa extrair texto de imagens que contêm mais de um script — pense em recibos que misturam English e Russian, ou memes de redes sociais que combinam caracteres Latin e Cyrillic. Em Java, Aspose OCR for Java pode reconhecer automaticamente o(s) idioma(s) presente(s) em uma imagem, de modo que você nunca precise codificar manualmente uma configuração de idioma. Este tutorial mostra um **java ocr example** que demonstra como adicionar a **java ocr maven dependency**, habilitar **automatic language detection**, processar um PNG de idioma misto e imprimir o texto extraído no console. Ao final, você será capaz de **convert png to text** em apenas algumas linhas de código.
@@ -261,11 +257,6 @@ Se encontrar problemas de detecção, verifique se a imagem está nítida, tem c
 **Testado com:** Aspose OCR for Java 24.12  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -279,11 +270,3 @@ Se encontrar problemas de detecção, verifique se a imagem está nítida, tem c
 - [Detectar Imagem de Idioma com Tutorial Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extrair Texto de Imagem em Java Exemplo Completo de OCR](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [OCR em Lote de Imagens em Java Extrair Texto de Arquivos PNG Rápido](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

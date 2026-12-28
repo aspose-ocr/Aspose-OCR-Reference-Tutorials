@@ -54,10 +54,6 @@ title: Python에서 이미지 텍스트 추출 – 전체 OCR 가이드
 url: /ko/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 이미지에서 텍스트 추출 – 전체 OCR 가이드
 
 이미지에서 **텍스트를 추출**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 이 튜토리얼에서는 **OCR을 위한 이미지 로드**, **Python에서 OCR 수행**, 그리고 **영수증을 JSON으로 변환**하는 방법을 몇 줄의 코드만으로 안내합니다.
@@ -255,8 +251,3 @@ python receipt_ocr.py
 - [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR for .NET을 사용해 이미지에서 표 추출하는 방법](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

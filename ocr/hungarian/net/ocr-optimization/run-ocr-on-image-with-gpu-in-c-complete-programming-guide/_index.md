@@ -25,10 +25,6 @@ title: OCR futtatása képen GPU-val C#-ban – Teljes programozási útmutató
 url: /hu/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen GPU-val C#‑ban – Teljes programozási útmutató
 
 Ever needed to **run OCR on image** files but found the CPU version painfully slow? You're not alone. In many real‑world apps—think invoice scanners or large‑scale document archives—the bottleneck is the OCR engine itself.  
@@ -275,8 +271,3 @@ class GpuExample
 ## Következtetés
 
 You now have a **complete, end‑to‑end solution** to **run OCR on image
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

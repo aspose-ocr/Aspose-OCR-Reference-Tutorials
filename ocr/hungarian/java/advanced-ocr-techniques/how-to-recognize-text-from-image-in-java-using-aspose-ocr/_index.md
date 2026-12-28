@@ -56,10 +56,6 @@ title: Hogyan ismerjünk fel szöveget képről Java‑ban az Aspose OCR segíts
 url: /hu/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel szöveget képről Java-ban az Aspose OCR használatával
 
 Ha **szöveget kell felismertetni képről** egy Java alkalmazásban, ez a tutorial egy kész‑a‑futtatásra megoldást mutat be. Megmutatjuk, hogyan lehet szöveget kinyerni jpg fájlokból, engedélyezni a GPU gyorsítást, és alkalmazni a helyesírási javítást, hogy megválaszoljuk a gyakori kérdést *hogyan javítható az OCR pontossága*.
@@ -231,8 +227,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Kép előfeldolgozása OCR-hez Java-ban az Aspose OCR-rel – Pontosság növelése és szöveg kinyerése](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Hogyan használjuk az OCR-t Java-ban – Szöveg gyors felismerése képről](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Szöveg felismerése képről az Aspose OCR-rel – Teljes Java útmutató](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

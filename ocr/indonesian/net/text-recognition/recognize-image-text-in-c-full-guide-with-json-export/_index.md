@@ -22,10 +22,6 @@ title: Mengenali teks gambar di C# – Panduan Lengkap dengan Ekspor JSON
 url: /id/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks gambar dalam C# – Panduan Langkah-demi-Langkah Lengkap
 
 Pernah membutuhkan untuk **recognize image text** dari kwitansi yang dipindai tetapi tidak yakin pustaka mana yang harus dipilih? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata—pelacak pengeluaran, pemroses faktur, bahkan alat aksesibilitas—mengambil kata‑kata dari gambar adalah rintangan pertama.  
@@ -231,8 +227,3 @@ Apa selanjutnya? Coba ganti Aspose dengan mesin lain (Tesseract, Microsoft OCR) 
 Ada pertanyaan tentang skalabilitas, penanganan error, atau integrasi dengan Azure Functions? Tinggalkan komentar atau hubungi saya di GitHub. Selamat coding, semoga OCR Anda selalu tajam! 
 
 ![Tangkapan layar output JSON OCR – contoh recognize image text](https://example.com/ocr-example.png "contoh recognize image text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

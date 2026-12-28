@@ -23,10 +23,6 @@ title: Διορθώστε τα σφάλματα OCR με το Aspose OCR & Huggi
 url: /el/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διόρθωση Σφαλμάτων OCR – Πλήρης Οδηγός Aspose OCR & HuggingFace
 
 Έχετε χρειαστεί ποτέ να **διορθώσετε σφάλματα OCR** αλλά νιώσατε κολλημένοι μετά το ακατέργαστο αποτέλεσμα; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν ακατάστατους χαρακτήρες όταν εξάγουν κείμενο από σαρωμένα έγγραφα, ειδικά όταν η πηγή περιέχει χειρόγραφη ή χαμηλής αντίθεσης γραμματοσειρά.
@@ -190,8 +186,3 @@ ai_processor.free_resources()
 - Συνδυασμό του διορθωμένου κειμένου με downstream εργασίες NLP (συνοψίσεις, εξαγωγή οντοτήτων).
 
 Καλό προγραμματισμό, και εύχομαι τα αποτελέσματα OCR σας να είναι άψογα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

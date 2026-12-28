@@ -49,10 +49,6 @@ title: 使用 OCR 的自動語言偵測 – 完整 Python 指南
 url: /zh-hant/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自動語言偵測與 OCR – 完整 Python 指南
 
 有沒有想過如何讓 OCR 引擎 *猜測* 掃描文件的語言，而不需要你事先告訴它要找什麼？這正是 **automatic language detection** 所做的事，當你處理多語言 PDF、街道標誌照片，或任何混合文字的影像時，它會徹底改變遊戲規則。
@@ -218,8 +214,3 @@ python automatic_language_detection_ocr.py
 - [如何使用 Aspose.OCR 進行語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 於 C# 抽取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 辨識多語言影像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

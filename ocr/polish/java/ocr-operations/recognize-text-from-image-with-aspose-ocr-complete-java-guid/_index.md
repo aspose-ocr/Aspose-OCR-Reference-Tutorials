@@ -56,10 +56,6 @@ title: Rozpoznaj tekst z obrazu za pomocą Aspose OCR – kompletny przewodnik J
 url: /pl/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR – kompletny przewodnik Java
 
 Jeśli potrzebujesz **rozpoznawać tekst z obrazu** w aplikacji Java, ten tutorial przedstawia gotowe rozwiązanie. Po zakończeniu przewodnika będziesz w stanie wyodrębnić tekst z plików jpg, konwertować obraz na tekst oraz uzyskać wartość `ocr image to string` za pomocą kilku linijek kodu.
@@ -288,8 +284,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

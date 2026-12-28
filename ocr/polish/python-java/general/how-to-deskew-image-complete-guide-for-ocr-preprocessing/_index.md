@@ -29,10 +29,6 @@ title: Jak wyprostować obraz – Kompletny przewodnik po przetwarzaniu wstępny
 url: /pl/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyrównać obraz – Kompletny przewodnik po przetwarzaniu wstępnym OCR
 
 Zastanawiałeś się kiedyś **jak wyrównać obraz**, który wygląda, jakby został zrobiony krzywym skanerem? Nie jesteś jedyny. W wielu rzeczywistych projektach pierwszą rzeczą, którą musisz zrobić, zanim będziesz mógł **wyodrębnić tekst z obrazu**, jest wyprostowanie tego skrzywienia.  
@@ -220,8 +216,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by
 url: /python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step Guide
 
 Ever wondered **how to correct OCR** output that still looks like a scribble after the first pass? You're not the only one. Handwritten notes, low‑contrast scans, or cheap phone photos often leave the OCR engine guessing, and the raw result can be riddled with misspellings. In this tutorial we’ll walk through a complete solution that **runs OCR on an image**, uses Aspose OCR to extract the raw text, and then leverages a **Hugging Face model** to clean up spelling and grammar – effectively answering the question “how to correct OCR”.
@@ -255,8 +251,3 @@ In this guide we demonstrated **how to correct OCR** results by chaining Aspose�
 Now you can confidently clean up handwritten notes, receipts, or any low‑quality scan without manually editing each line. Want to go further? Try swapping the Qwen model for a larger LLaMA variant, or integrate the script into a Flask API so your web app can correct OCR on the fly.  
 
 Got questions about loading image for OCR, tweaking the prompt, or scaling the solution? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

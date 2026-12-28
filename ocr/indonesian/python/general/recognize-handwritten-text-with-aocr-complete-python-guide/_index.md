@@ -64,10 +64,6 @@ title: Mengenali teks tulisan tangan dengan Aocr – Panduan Python Lengkap
 url: /id/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks tulisan tangan dengan Aocr – Panduan Python Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengenali teks tulisan tangan** dalam sebuah foto tanpa membuat Anda stres? Anda bukan satu‑satunya. Baik Anda mendigitalkan catatan rapat, memproses formulir, atau sekadar bermain dengan AI untuk bersenang‑senang, mendapatkan teks bersih yang dapat dicari dari coretan dapat terasa seperti sihir.  
@@ -267,14 +263,8 @@ Selanjutnya, coba proses batch catatan, bereksperimen dengan pra‑pemrosesan ga
 
 Punya pertanyaan lebih lanjut atau ingin berbagi hasil? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

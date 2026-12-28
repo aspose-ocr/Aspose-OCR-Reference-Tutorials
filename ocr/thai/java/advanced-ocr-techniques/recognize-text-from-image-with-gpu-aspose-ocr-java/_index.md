@@ -24,10 +24,6 @@ title: แยกข้อความจากภาพด้วย GPU Aspose O
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-with-gpu-aspose-ocr-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย GPU Aspose OCR (Java)
 
 เคยต้อง **จดจำข้อความจากภาพ** อย่างรวดเร็วบนแบ็กเอนด์ Java หรือไม่? ด้วยการเร่งความเร็วด้วย GPU ของ Aspose OCR คุณจะลดเวลาในการสแกนลงเป็นวินาที—ไม่ต้องรอให้ CPU ทำงานกับเมกะไบต์ของพิกเซลอีกต่อไป ในบทแนะนำนี้เราจะสาธิตการเปิดใช้งาน GPU, ตั้งค่าขีดจำกัดหน่วยความจำ GPU (ถ้าต้องการ) และสุดท้าย **โหลดภาพสำหรับ OCR** เพื่อให้คุณได้สตริงข้อความที่สะอาดในไม่กี่บรรทัดของโค้ด
@@ -147,8 +143,3 @@ Total          $3.75
 | **ประสิทธิภาพช้าในรอบแรก** | ค่าเริ่มต้นของคอนเท็กซ์ GPU ใช้เวลา | ทำการวอร์ม‑อัพเอนจินโดยประมวลผลภาพ dummy ขนาดเล็กก่อนงานจริง |
 
 จำไว้ว่า **set gpu memory limit** เป็นตัวเลือกเสริมแต่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

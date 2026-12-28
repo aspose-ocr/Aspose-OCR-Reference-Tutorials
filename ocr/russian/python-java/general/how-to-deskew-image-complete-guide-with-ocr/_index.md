@@ -24,10 +24,6 @@ title: Как выпрямить изображение — Полное рук�
 url: /ru/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения – Полное руководство с OCR
 
 Когда‑то задумывались **как исправить наклон изображения**, полученного с дешевого сканера? Вы не одиноки. Криво отсканированная страница выглядит непрофессионально, а главное, наклон может сбить с толку любой OCR‑движок, пытающийся **распознать текст с изображения**.  
@@ -202,8 +198,3 @@ print(recognized_text)
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставляйте комментарий ниже — с радостью помогу настроить конвейер.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak použít Aspose OCR k převodu obrázku na text v C#
 url: /cs/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose OCR pro převod obrázku na text v C#
 
 Už jste se někdy zamysleli **jak použít Aspose** k získání textu z obrázku, aniž byste museli psát vlastní neuronovou síť? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují *převést obrázek na text* za běhu — zejména když zdrojový jazyk používá cyrilické znaky. Dobrá zpráva? Aspose OCR dělá tento problém téměř triviálním.
@@ -220,8 +216,3 @@ Jste připraveni na další výzvu? Zkuste propojit tento OCR výstup s vyhledá
 Šťastné kódování a ať jsou vaše obrázky vždy dokonale čisté! 
 
 ![Příklad použití Aspose OCR](/images/aspose-ocr-demo.png "jak použít aspose OCR screenshot ukazující výstup konzole")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

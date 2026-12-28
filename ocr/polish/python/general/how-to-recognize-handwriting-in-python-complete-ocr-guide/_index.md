@@ -44,10 +44,6 @@ title: Jak rozpoznawać odręczne pismo w Pythonie – Kompletny przewodnik po O
 url: /pl/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznawać odręczne pismo w Pythonie – Kompletny przewodnik OCR
 
 Zastanawiałeś się kiedyś **jak rozpoznać odręczne pismo** na zdjęciu zrobionym telefonem? Nie jesteś sam. Wielu programistów napotyka ten sam problem, gdy muszą wyodrębnić odręczne notatki, podpisy lub bazgroły do wprowadzania danych. Dobra wiadomość? Kilka linijek Pythona pozwala zamienić nieczytelny skan w czysty, przeszukiwalny tekst.
@@ -214,8 +210,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

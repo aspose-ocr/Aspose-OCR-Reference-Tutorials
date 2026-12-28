@@ -21,10 +21,6 @@ title: hoe TIFF OCR'en – grote TIFF's streamen en teksttegels extraheren in Ja
 url: /nl/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe tiff ocren – Grote TIFF's streamen en teksttegels extraheren in Java
 
 Ever wondered **how to ocr tiff** files that are too big to load into memory at once? You're not the only one. Many developers hit a wall when their TIFF images are split into dozens of tiles, and the usual `ocrEngine.recognize()` call just chokes.  
@@ -227,8 +223,3 @@ Je hebt nu een stevige kennis van **how to ocr tiff** bestanden met de streaming
 Volgende stappen? Probeer `"en"` te vervangen door een andere taal, of experimenteer met verschillende afbeeldingsformaten (`.png`, `.jpg`). Je kunt het OCR‑resultaat ook direct naar een zoekindex of een PDF‑generator voeren. Het patroon blijft hetzelfde: stream, stitch, recognize.
 
 Heb je vragen over het schalen naar honderden tegels, of heb je hulp nodig bij foutafhandeling? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

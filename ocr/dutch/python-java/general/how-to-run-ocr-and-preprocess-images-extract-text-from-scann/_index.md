@@ -23,10 +23,6 @@ title: Hoe OCR uit te voeren en afbeeldingen voor te bewerken – Tekst extraher
 url: /nl/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren – Een volledige gids voor het extraheren van tekst uit afbeeldingen
 
 Heb je je ooit afgevraagd **hoe je OCR uitvoert** op een rommelig gescande formulier en schone, doorzoekbare tekst krijgt? Je bent niet de enige. In veel real‑world projecten is de ruwe afbeelding vol met stippen, ongelijke verlichting en andere eigenaardigheden die standaard OCR laten haperen.  
@@ -175,8 +171,3 @@ Deze uitbreidingen laten je de oplossing opschalen van één enkel formulier naa
 We hebben **hoe OCR uit te voeren** van begin tot eind behandeld, laten zien **hoe afbeelding voor te verwerken** om **ruis te verminderen**, en demonstreren **hoe tekst uit een afbeelding te extraheren** met een schoon, reproduceerbaar script. De belangrijkste les? Een paar eenvoudige filters — binarisatie en median blur — kunnen een ruisvolle scan omzetten in een betrouwbare gegevensbron, waardoor je uren handmatige opschoning bespaart.
 
 Probeer het script met je eigen documenten, pas de drempels aan, en zie de nauwkeurigheid stijgen. Wanneer je er klaar voor bent, verken batchverwerking of integreer de output in een database voor doorzoekbare archieven. Veel programmeerplezier, en moge je OCR altijd spot‑on zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

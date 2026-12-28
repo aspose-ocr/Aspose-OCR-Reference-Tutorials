@@ -23,10 +23,6 @@ title: Cách OCR hình ảnh trong Python – Chuyển ghi chú viết tay thàn
 url: /vi/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR Hình ảnh trong Python – Chuyển Ghi chú viết tay thành Văn bản
 
 Bạn đã bao giờ tự hỏi **how to OCR image** cho các tệp chứa chữ viết tay lộn xộn chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chuyển một ghi chú đã quét thành văn bản có thể chỉnh sửa, đặc biệt khi ghi chú được viết vội vàng thay vì gõ. Tin tốt là gì? Chỉ với vài dòng Python, bạn có thể trích xuất văn bản từ các tệp hình ảnh, convert note to text, và thậm chí tinh chỉnh engine cho các ký tự viết tay.
@@ -267,8 +263,3 @@ A: Hãy thử tiền xử lý hình ảnh: tăng độ tương phản, áp dụn
 ## Kết luận
 
 Chúng tôi đã trả lời câu hỏi cốt lõi **how to OCR image** trong Python, trình bày cách **extract text from image**, và cho thấy cách thực tế để **convert note to text** bằng một **python OCR example** ngắn gọn. Bằng cách chuyển engine sang
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

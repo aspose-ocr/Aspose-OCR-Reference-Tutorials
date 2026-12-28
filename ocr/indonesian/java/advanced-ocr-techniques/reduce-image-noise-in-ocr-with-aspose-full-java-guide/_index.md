@@ -54,10 +54,6 @@ title: Pra-pemrosesan gambar untuk OCR dengan Aspose di Java – panduan
 url: /id/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra-pemrosesan gambar untuk OCR dengan Aspose di Java – panduan
 
 Jika Anda pernah mencoba mengekstrak teks dari pemindaian yang berisik, Anda tahu betapa cepatnya akurasi OCR dapat menurun. **Image preprocessing for OCR** adalah serangkaian langkah yang membersihkan gambar sebelum mesin pengenalan dijalankan – menghapus bintik, meluruskan halaman yang miring, dan menajamkan kontras. Dalam tutorial ini kami akan membahas contoh Java lengkap yang dapat dijalankan yang menunjukkan secara tepat cara menerapkan filter tersebut dengan Aspose OCR, mengapa setiap filter penting, dan hasil apa yang dapat Anda harapkan.
@@ -217,8 +213,3 @@ Kami telah membahas solusi lengkap end‑to‑end yang **mengurangi noise gambar
 - [Mengenali Gambar Teks dengan Tutorial Aspose OCR Java Lengkap](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Kurangi Noise Gambar dalam OCR dengan Panduan Aspose Java Lengkap](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

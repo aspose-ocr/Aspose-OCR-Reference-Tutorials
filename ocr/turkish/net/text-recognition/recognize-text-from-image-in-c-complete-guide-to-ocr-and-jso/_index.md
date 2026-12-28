@@ -22,10 +22,6 @@ title: C#'ta Görüntüden Metin Tanıma – OCR ve JSON İçin Tam Kılavuz
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam C# OCR Öğreticisi
 
 Görüntüden metin tanıma ihtiyacınız oldu mu ama hangi kütüphaneyi seçeceğinizden emin değildiniz? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—gider takipçileri, fiş tarayıcıları veya belge arşivleyicileri—metni güvenilir bir şekilde çıkarmak ilk engeldir.  
@@ -290,8 +286,3 @@ Sonraki adımlar? JSON'ı sınırlayıcı kutuları çizen bir ön‑yüze besle
 OCR, Aspose veya JSON işleme hakkında daha fazla sorunuz mu var? Aşağıya yorum bırakın, iyi kodlamalar! 
 
 ![Görüntüden metin tanıma örnek fiş görüntüsü](receipt.jpg "Fiş görüntüsü örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

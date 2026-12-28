@@ -56,10 +56,6 @@ title: Vegyes nyelvű OCR Java-ban – Teljes lépésről lépésre útmutató
 url: /hu/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vegyes nyelvű OCR Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **vegyes nyelvű OCR**-re, de nem tudtad, hogyan valósítsd meg Java‑ban? Nem vagy egyedül. Akár régi dokumentumokat digitalizálsz, amelyek angol és malajálam nyelv között váltogatnak, akár egy szkenner alkalmazást építesz, amely több írásrendszert támogat, a kihívás valós. Ebben az útmutatóban pontosan megmutatjuk, hogyan **kaphatsz OCR szöveget** egy bitmapből, amely mindkét nyelvet tartalmazza, egy tömör **image to text Java** munkafolyamat segítségével.
@@ -262,8 +258,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

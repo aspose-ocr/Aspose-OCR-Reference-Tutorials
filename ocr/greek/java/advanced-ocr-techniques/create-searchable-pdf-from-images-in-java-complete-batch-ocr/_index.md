@@ -33,10 +33,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Εικόνες �
 url: /el/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Εικόνες σε Java – Πλήρης Οδηγός Batch OCR
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από ένα σωρό σαρωμένων εικόνων; Δεν είστε μόνοι—οι εταιρείες συνεχώς μετατρέπουν τα χαρτικά αρχεία σε αναζητήσιμα PDF ώστε τα δεδομένα τους να είναι άμεσα εύρετα.  
@@ -222,8 +218,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 - [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/spanish/java/ocr-operations/)
 - [OCR αναγνώριση εγγράφων PDF σε Aspose.OCR για Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Αναγνώριση κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

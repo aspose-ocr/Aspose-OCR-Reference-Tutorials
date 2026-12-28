@@ -23,10 +23,6 @@ title: التعرف على النص من الصورة في C# – دليل Aspos
 url: /ar/net/text-recognition/recognize-text-from-image-in-c-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في C# – دليل Aspose OCR الكامل
 
 هل احتجت يوماً إلى **التعرف على النص من صورة** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يصلهم صورة لوثيقة في البريد. الخبر السار؟ باستخدام Aspose OCR يمكنك تحويل تلك الصورة إلى نص قابل للتحرير ببضع أسطر من كود C#، وحتى الحصول على نتائج مدققة إملائيًا مباشرةً.
@@ -181,8 +177,3 @@ using (var bitmap = new Bitmap(imagePath))
 لا تتردد في تجربة صيغ صور مختلفة، تعديل إعدادات اللغة، أو دمج هذا الكود في سير عمل أكبر. إذا واجهت أي عقبات، فإن وثائق Aspose OCR هي مرجع ممتاز، لكن الكود أعلاه يجب أن يعمل مباشرةً في معظم السيناريوهات اليومية.
 
 برمجة سعيدة، ولتكون صورك دائمًا واضحة بما يكفي لـ **التعرف على النص من صورة** بسهولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

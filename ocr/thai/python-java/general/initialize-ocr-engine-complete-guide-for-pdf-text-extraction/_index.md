@@ -45,10 +45,6 @@ title: เริ่มต้นเครื่องมือ OCR – คู่�
 url: /th/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เริ่มต้นเครื่อง OCR – คู่มือฉบับสมบูรณ์สำหรับการสกัดข้อความจาก PDF
 
 เคยต้อง **initialize OCR engine** สำหรับชุดใบแจ้งหนี้ภาษาเวียดนามแต่ไม่รู้จะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ อุปสรรคแรกคือการทำให้ไลบรารี OCR สื่อสารกับ PDF ของคุณได้ โดยเฉพาะเมื่อคุณต้องปรับภาษา การเตรียมภาพล่วงหน้า หรือพจนานุกรมแบบกำหนดเอง  
@@ -288,8 +284,3 @@ for page_index, page in enumerate(pages, start=1):
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak rozpoznat text z PNG v Javě pomocí Aspose OCR
 url: /cs/java/ocr-operations/how-to-recognize-text-from-png-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznat text z PNG v Javě pomocí Aspose OCR
 
 Pokud potřebujete **rozpoznat text z PNG** souborů v Java aplikaci, tento tutoriál vám ukáže kompletní, připravené řešení. Na konci průvodce budete schopni **extrahovat text z obrázku**, převést naskenovaný obrázek na text a **načíst obrázek pro OCR** pomocí knihovny Aspose OCR.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Příklad Java OCR – Načíst obrázek a rozpoznat text s Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Dávkové OCR obrázků v Javě – Rychle extrahovat text z PNG souborů](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Extrahovat text z obrázku v Javě pomocí Aspose OCR – průvodce](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

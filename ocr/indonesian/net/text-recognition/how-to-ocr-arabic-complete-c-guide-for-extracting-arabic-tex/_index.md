@@ -24,10 +24,6 @@ title: Cara OCR Bahasa Arab – Panduan Lengkap C# untuk Mengekstrak Teks Arab
 url: /id/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr arabic – Complete C# Guide for Extracting Arabic Text
 
 Pernah bertanya‑tanya **bagaimana cara OCR Arabic** pada foto tanda jalan tanpa menghabiskan berjam‑jam mengutak‑atik pengaturan? Anda tidak sendirian. Banyak pengembang menemui kendala ketika arah bahasa berbalik kanan‑ke‑kiri dan set karakter bukan Latin. Kabar baiknya? Dengan Aspose.OCR Anda dapat **load image for OCR**, **convert image arabic text**, dan **recognize arabic characters** hanya dengan beberapa baris C#.
@@ -215,8 +211,3 @@ Cobalah dengan gambar Anda sendiri, ubah DPI, dan eksperimen dengan pemrosesan b
 *Image alt text: how to OCR Arabic console output example*
 
 Feel free to drop a comment if you hit any snags or discover a clever pre‑processing trick. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

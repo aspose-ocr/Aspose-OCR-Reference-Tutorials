@@ -46,10 +46,6 @@ title: GPU を使用した OCR Java で tiff ファイルからテキストを�
 url: /ja/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU を使用した OCR Java で TIFF ファイルからテキストを抽出する方法
 
 ## クイック回答
@@ -220,11 +216,3 @@ A: このライブラリは TIFF、JPEG、PNG、BMP、PDF、GIF など、30 種�
 - [Java OCR の GPU 有効化ステップバイステップガイド](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [Aspose OCR を使用した画像からのテキスト認識 完全 Java ガイド](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Java で画像 OCR を前処理し、精度とテキスト抽出を向上させる](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

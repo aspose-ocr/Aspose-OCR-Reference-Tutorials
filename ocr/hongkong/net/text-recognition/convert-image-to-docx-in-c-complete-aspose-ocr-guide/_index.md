@@ -21,10 +21,6 @@ title: 在 C# 中將圖片轉換為 DOCX – 完整的 Aspose OCR 指南
 url: /zh-hant/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將圖像轉換為 DOCX – 完整 Aspose OCR 指南
 
 需要 **convert image to DOCX** 但不知道從哪裡開始？將掃描的表格轉換為可編輯的 Word 文件比想像中更簡單。在本教學中，我們將完整演示整個流程——載入 JPG、從表格中 **extract text from form** 圖像、保留版面配置，最後儲存為 DOCX 檔案。完成後，您將能夠 **extract text from form** 圖像、**convert jpg to word**，甚至處理多頁掃描等邊緣情況。
@@ -242,8 +238,3 @@ namespace ImageToDocxDemo
             // -----------------------------------------------------------
             string outputPath = @"YOUR_DIRECTORY\form.docx"; // <-- change this
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görsellerden Düz Metin Çıkarma
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR Nasıl Kullanılır – Görsellerden Düz Metin Çıkarma
 
 Hiç **OCR nasıl kullanılır** sorusunu, yerel kütüphanelerle uğraşmadan bir .NET projesinde merak ettiniz mi? Belki taranmış fişlerden oluşan bir klasörünüz, Kiril alfabesiyle yazılmış birkaç ekran görüntünüz var ya da sadece bir JPEG’den hızlı analiz için metni çıkarmanız gerekiyor. İyi haber, Aspose OCR bu süreci çocuk oyuncağı haline getiriyor.
@@ -224,8 +220,3 @@ foreach (var line in ocrResult.Lines)
 C#’ta **OCR nasıl kullanılır** sorusunu, JPEG’den **düz metin çıkarma**, **OCR için görsel yükleme**, **JPG metin tanıma** adımlarını göstererek ve hatta **Kiril metni** elde ederek ele aldık. Örnek tamamen işlevsel, sadece tek bir NuGet paketine ihtiyaç duyuyor ve çok‑dilli belgeler, toplu işler veya gerçek‑zaman tarama senaryoları için genişletilebilir.
 
 Bir sonraki meydan okumaya hazır mısınız? Kiril dilini Arapça ile değiştirin, `AutoRotate` bayrağıyla deney yapın veya çıktıyı bir arama indeksine entegre edin. Olanaklar sınırsızdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

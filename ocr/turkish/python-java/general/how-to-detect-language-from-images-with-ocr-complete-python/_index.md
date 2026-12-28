@@ -51,10 +51,6 @@ title: OCR ile Görsellerden Dil Nasıl Tespit Edilir – Tam Python Rehberi
 url: /tr/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden Dil Tespiti OCR ile – Tam Python Rehberi
 
 Bir resmi manuel olarak açmadan **dilin nasıl tespit edileceğini** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—örneğin fiş tarayıcıları, çok dilli belge arşivleri veya basit bir fotoğraf‑metin uygulaması—metnin hangi dile ait olduğunu bilmeniz gerekir, böylece sonraki işlemleri yapabilirsiniz.  
@@ -286,17 +282,10 @@ Kenarlık durumlarıyla ilgili sorularınız mı var, ya da ilginç bir kullanı
 
 ![görüntüden dili nasıl tespit ederim](ocr-demo.png "Python OCR kullanarak görüntüden dil tespitini gösteren ekran görüntüsü")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR Kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

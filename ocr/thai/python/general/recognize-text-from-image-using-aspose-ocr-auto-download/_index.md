@@ -34,10 +34,6 @@ title: แปลงข้อความจากภาพโดยใช้ Asp
 url: /th/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจากภาพ** แต่ผลลัพธ์ OCR กลับเป็นข้อความสับสนกันหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ผลลัพธ์ดิบมักขาดเครื่องหมายวรรคตอน ผสมเลขผิด หรือแม้แต่ล้มเหลวโดยสิ้นเชิงกับสแกนคุณภาพต่ำ  
@@ -100,8 +96,6 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 
 นี่คือจุดที่เวทมนตร์เกิดขึ้น การสลับคุณสมบัติบางอย่างจะสั่งให้ Aspose ดึงโมเดล Qwen2.5‑3B‑Instruct ล่าสุดจาก Hugging Face ครั้งแรกที่รัน หลังจากนั้นการรันต่อไปจะใช้สำเนาที่แคชไว้แล้ว จึงไม่มีค่าใช้จ่ายเครือข่ายหลังจากการดาวน์โหลดครั้งแรก
 
-
-
 ## ควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ในโครงการของคุณเอง
@@ -109,8 +103,3 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

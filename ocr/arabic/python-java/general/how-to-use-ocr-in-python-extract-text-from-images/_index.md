@@ -47,10 +47,6 @@ title: كيفية استخدام OCR في بايثون – استخراج الن
 url: /ar/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في بايثون – استخراج النص من الصور
 
 هل تساءلت يومًا **كيف تستخدم OCR** في مشروع بايثون؟ لست الوحيد. سواء كنت تبني ماسحًا للإيصالات، أو مؤرشفًا للوثائق، أو مجرد فضولي حول تحويل لقطة شاشة إلى نص قابل للتحرير، فإن القدرة على **استخراج النص من صورة** هي تغيير جذري.
@@ -265,8 +261,3 @@ print("Recognized text:\n", ocr_result.text)
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [استخراج نص الصورة بلغة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

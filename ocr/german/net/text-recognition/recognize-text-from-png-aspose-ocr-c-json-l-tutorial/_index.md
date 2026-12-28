@@ -24,10 +24,6 @@ title: Text aus PNG erkennen – Aspose OCR C# JSON‑L‑Tutorial
 url: /de/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texterkennung aus PNG – Vollständiger Aspose OCR C# Leitfaden
 
 Haben Sie jemals **Texte aus PNG**-Dateien erkennen müssen, waren sich aber nicht sicher, welche Bibliothek Ihnen saubere, zeilenweise Ergebnisse liefert? Sie sind nicht allein. In vielen Kleinunternehmens‑Apps liegt der Beleg als PNG‑Bild vor, und das Extrahieren von Betrag, Datum oder Händlernamen ist ein tägliches Problem.  
@@ -245,8 +241,3 @@ Wir haben Ihnen gerade gezeigt, wie Sie **Texte aus PNG**‑Dateien mit Aspose O
 Probieren Sie es mit ein paar Beispielbelegen aus, passen Sie die Vertrauensschwelle an, und Sie werden sehen, wie schnell ein unordentlicher Stapel Bilder in strukturierte Daten für Analysen umgewandelt wird. Sobald Sie sich sicher fühlen, erkunden Sie die Batch‑Verarbeitung oder fügen Sie ein kleines ML‑Modell hinzu, das Ausgabenkategorien automatisch klassifiziert.
 
 Haben Sie Fragen oder eine clevere Optimierung entdeckt? Hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

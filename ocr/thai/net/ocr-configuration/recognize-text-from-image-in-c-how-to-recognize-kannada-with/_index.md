@@ -22,10 +22,6 @@ title: จดจำข้อความจากภาพใน C# – วิ�
 url: /th/net/ocr-configuration/recognize-text-from-image-in-c-how-to-recognize-kannada-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพใน C# – วิธีจดจำภาษากันนาดาโดยใช้ Aspose OCR
 
 เคยต้อง **recognize text from image** แต่ภาษาที่ต้องการเป็นภาษาที่หายากอย่างกันนาดาไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องสร้างแอปสแกนหลายภาษา ข่าวดีคือ? ด้วย Aspose.OCR คุณสามารถดาวน์โหลดแพ็คภาษา Kannada ครั้งเดียวแล้วใช้งาน OCR ได้แบบออฟไลน์ทั้งหมด ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการทั้งหมด ตั้งแต่การดึงทรัพยากรภาษาไปจนถึงการสกัดข้อความ Kannada จากรูปภาพ
@@ -206,8 +202,3 @@ class Program
 ขั้นตอนต่อไป? ลอง **extract Kannada text from image** เป็นงานแบตช์ ผสาน engine เข้ากับ endpoint ASP.NET Core หรือทดลองปรับตัวเลือก preprocessing เพื่อเพิ่มความแม่นยำบนสแกนคุณภาพต่ำ ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณรวม OCR library ที่แข็งแกร่งกับความคิดสร้างสรรค์ใน C#
 
 ขอให้เขียนโค้ดสนุกและภาพของคุณเป็น crystal‑clear เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

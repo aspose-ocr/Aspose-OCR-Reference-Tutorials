@@ -23,10 +23,6 @@ title: Aspose OCR ile jpg'de metin tanıma – Tam C# Rehberi
 url: /tr/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG'de Metin Tanıma – Tam C# Rehberi
 
 JPG dosyalarında **JPG'de metin tanıma** ihtiyacı hiç duydunuz mu ama hangi kütüphaneyi seçeceğinizden emin değildiniz? Yalnız değilsiniz. Birçok geliştirici, bir fotoğraf ya da taranmış belgeden kelimeleri çıkarmaya ilk kez çalıştıklarında aynı duvara çarpar.  
@@ -232,8 +228,3 @@ Deneyin, farklı görüntü kaliteleriyle oynayın ve OCR motorunun zor işini y
 ---
 
 ![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

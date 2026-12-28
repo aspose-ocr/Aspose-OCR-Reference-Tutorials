@@ -25,10 +25,6 @@ title: C#'ta Aranabilir PDF Oluşturma – Adım Adım Rehber
 url: /tr/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Hiç **aranabilir PDF** oluşturmanız gerektiğinde taranmış bir belgeden nasıl başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici, iş akışlarının düz bir görüntü yerine aranabilir bir arşiv gerektirdiği zaman bu engelle karşılaşıyor. İyi haber? Birkaç satır C# ve Aspose OCR ile herhangi bir taranmış TIFF (veya başka bir görüntü) dosyasını anında aranabilir ve metin çıkarımı için hazır bir PDF/A‑2b dosyasına dönüştürebilirsiniz.
@@ -210,8 +206,3 @@ C# kullanarak Aspose OCR ve Aspose PDF ile **aranabilir PDF** dosyaları olu
 Sırada ne var? Düzinece TIFF dosyasını toplu işleyin, farklı OCR dilleriyle deney yapın ya da sonucu bir belge‑yönetim sistemine entegre edin. Ayrıca filigran ekleme, dijital imza ya da depolama verimliliği için PDF sıkıştırma gibi ek özellikleri keşfedebilirsiniz.
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da bu örneği kendi projelerinizde nasıl genişlettiğinizi paylaşın. İyi kodlamalar, statik taramaları aranabilir ve geleceğe dayanıklı PDF’lere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

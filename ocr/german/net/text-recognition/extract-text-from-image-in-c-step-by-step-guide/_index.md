@@ -23,10 +23,6 @@ title: Text aus Bild in C# extrahieren – Schritt‑für‑Schritt‑Anleitung
 url: /de/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild in C# extrahieren – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **Text aus einem Bild extrahieren** müssen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollen? Sie sind nicht allein — Entwickler fragen ständig: „Wie konvertiere ich ein JPG in Text, ohne Daten in die Cloud zu senden?“ Die gute Nachricht ist, dass Aspose OCR Ihnen eine vollständig offline Lösung bietet, die direkt in Ihrer .NET‑App funktioniert.
@@ -225,8 +221,3 @@ class Program
         try
         {
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

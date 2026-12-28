@@ -24,10 +24,6 @@ title: Jak logować AI przy użyciu Aspose OCR – Przykład własnego loggera
 url: /pl/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rejestrować AI przy użyciu Aspose OCR – Przykład własnego loggera
 
 Zastanawiałeś się kiedyś, **jak rejestrować AI**, gdy bawisz się Aspose OCR? Może próbowałeś domyślnego loggera konsolowego i pomyślałeś: „W porządku, ale czy mogę to zrobić ładniej albo zapisywać logi do pliku?” Nie jesteś sam. W tym samouczku przejdziemy przez kompletny **przykład własnego loggera**, pokażemy dokładny kod, którego potrzebujesz, i wyjaśnimy *dlaczego* każdy element ma znaczenie.
@@ -232,8 +228,3 @@ Miłego kodowania i niech Twoje logi będą zawsze tak przejrzyste, jak wyniki O
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

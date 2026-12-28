@@ -64,10 +64,6 @@ title: Kézírásos szöveg felismerése Aocr-rel – Teljes Python útmutató
 url: /hu/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kézírásos szöveg felismerése Aocr‑dal – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **ismerhetünk fel kézírásos szöveget** egy fényképen anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Legyen szó értekezleti jegyzetek digitalizálásáról, űrlapok feldolgozásáról vagy egyszerűen csak szórakoztató AI‑kísérletezésről, a karcsi szövegből tiszta, kereshető szöveget nyerni igazi varázslatnak tűnhet.  
@@ -272,8 +268,3 @@ Van még kérdésed vagy szeretnéd megosztani az eredményeidet? Írj egy megje
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

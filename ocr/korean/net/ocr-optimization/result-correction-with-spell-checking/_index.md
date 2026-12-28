@@ -14,10 +14,6 @@ url: /ko/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 맞춤법 검사를 통한 OCR 정확도 향상
 
 Optical Character Recognition (OCR)을 사용할 때 궁극적인 목표는 **improve OCR accuracy**를 달성하여 추출된 텍스트가 원본 이미지와 완벽히 일치하도록 하는 것입니다. 맞춤법 오류는 특히 원본 이미지가 잡음이 많거나 특수한 글꼴을 포함할 때 흔한 오류 원인입니다. Aspose.OCR for .NET은 이러한 실수를 교정할 뿐만 아니라 사용자 정의 사전을 통해 엔진을 확장할 수 있는 내장 맞춤법 검사 기능을 제공합니다. 이 튜토리얼에서는 맞춤법 검사를 사용하여 OCR 결과를 향상시키는 방법을 배우고, 전후 결과를 확인하며, 특정 언어 요구에 맞게 교정 과정을 맞춤화하는 방법을 알아봅니다.
@@ -167,10 +163,3 @@ A5: 커뮤니티 지원 및 안내를 위해 [Aspose.OCR forum](https://forum.as
 **마지막 업데이트:** 2026-04-29  
 **테스트 환경:** Aspose.OCR for .NET 최신 버전  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

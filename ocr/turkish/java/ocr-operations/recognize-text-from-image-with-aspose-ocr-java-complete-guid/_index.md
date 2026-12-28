@@ -24,10 +24,6 @@ title: Aspose OCR Java ile Görüntüden Metin Tanıma – Tam Kılavuz
 url: /tr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java ile Görüntüden Metin Tanıma – Tam Kılavuz
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—makbuz tarama, formları dijitalleştirme veya ekran görüntülerinden altyazı çekme gibi—bir bitmap’ten temiz, ham metin elde etmek günlük bir mücadele.  
@@ -206,8 +202,3 @@ Aspose OCR for Java kullanarak **görüntüden metin tanıma**, **OCR için gör
 Sonraki adımda, **görüntüden toplu metin çıkarma**, dil ipuçlarıyla deneyler yapma veya çıktıyı bir arama indeksine entegre etme üzerine çalışabilirsiniz. Ne seçerseniz seçin, burada ele aldığımız temeller OCR hattınızı güvenilir ve bakımını kolay tutacaktır.
 
 Deneyimlerinizi paylaşmak ister misiniz? Lütfen bir yorum bırakın ya da kendi **Aspose OCR Java örneğinizi** paylaşın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

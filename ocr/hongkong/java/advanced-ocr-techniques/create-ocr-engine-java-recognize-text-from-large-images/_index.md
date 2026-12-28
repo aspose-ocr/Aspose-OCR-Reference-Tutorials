@@ -48,10 +48,6 @@ title: 從 TIFF 中提取文字 – 使用 Aspose OCR 於 Java
 url: /zh-hant/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 Java 中從 TIFF 提取文字  
 
 如果您需要從數十或數百兆位元組大小的 TIFF 檔案**提取文字**，本教學提供了可投入生產的解決方案。您將學習如何在 Java 中建立 OCR 引擎、透過 `InputStream` 串流處理大型 TIFF，並在不耗盡 JVM 堆積的情況下取得準確的 Unicode 文字。
@@ -317,8 +313,3 @@ A: 引擎可處理高達數 GB 的圖像，唯一限制是暫存區塊所需的�
 - [使用 Aspose Ocr Java 教學從影像辨識文字](/ocr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/)
 - [使用 Aspose Ocr Java 快速指南提取影像文字](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [使用 Aspose Ocr GPU Java 辨識文字影像](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

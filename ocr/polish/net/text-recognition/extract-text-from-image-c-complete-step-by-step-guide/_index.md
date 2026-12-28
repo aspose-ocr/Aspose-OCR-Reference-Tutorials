@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik krok po krok
 url: /pl/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z obrazu C#** bez walki z niskopoziomowym przetwarzaniem pikseli? Nie jesteś jedyny. W wielu projektach — skanowanie faktur, digitalizacja paragonów lub po prostu zamiana zrzutów ekranu w tekst przeszukiwalny — możliwość wyciągnięcia słów z obrazu jest niezbędną umiejętnością.
@@ -190,8 +186,3 @@ Każde z tych rozszerzeń opiera się na podstawowych koncepcjach omówionych tu
 ---
 
 *Szczęśliwego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź dokumentację Aspose.OCR pod kątem zaawansowanych opcji konfiguracji.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

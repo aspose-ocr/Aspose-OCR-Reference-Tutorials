@@ -39,10 +39,6 @@ title: Comment télécharger le modèle OCR et extraire du texte d’un PNG avec
 url: /fr/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment télécharger le modèle OCR et extraire du texte d'un PNG avec Aspose.OCR en C#
 
 Si vous devez **télécharger le modèle OCR** pour Aspose.OCR, ce guide vous montre comment **extraire du texte d'un PNG** rapidement et de manière fiable. Vous verrez comment **convertir une image en texte**, **reconnaître le texte à partir d'une image**, et enfin **lire le texte à partir d'une image** dans une application console C# propre.
@@ -241,8 +237,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte d'une image en C# – OCR hors ligne avec Aspose (Guide étape par étape)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment extraire du texte d'une image en utilisant Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

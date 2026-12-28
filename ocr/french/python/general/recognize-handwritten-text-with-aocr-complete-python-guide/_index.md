@@ -64,10 +64,6 @@ title: Reconnaître le texte manuscrit avec Aocr – Guide complet Python
 url: /fr/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître le texte manuscrit avec Aocr – Guide complet Python
 
 Vous êtes-vous déjà demandé comment **reconnaître le texte manuscrit** sur une photo sans perdre patience ? Vous n'êtes pas seul. Que vous numérisiez des notes de réunion, traitiez des formulaires ou que vous vous amusiez simplement avec l'IA, obtenir un texte propre et interrogeable à partir d’un gribouillis peut sembler magique.  
@@ -272,8 +268,3 @@ Des questions supplémentaires ou envie de partager vos résultats ? Laissez u
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Python'da OCR Nasıl Kullanılır – TIFF'ten Metin Çıkarma
 url: /tr/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Kullanılır – TIFF'ten Metin Çıkarma
 
 Hiç **Python'da OCR nasıl kullanılır** diye merak ettiniz mi ve taranmış bir kitabı düzenlenebilir metne dönüştürmek istediniz mi? Tek başınıza değilsiniz—geliştiriciler, araştırmacılar ve hobi meraklıları, çok sayfalı TIFF görüntüleriyle çalışırken aynı engelle karşılaşıyor. İyi haber? **ocr library python** sayesinde küçük bir OCR motoru başlatabilir, bir TIFF dosyasına yönlendirebilir ve saniyeler içinde temiz, aranabilir metin elde edebilirsiniz.
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for Java ile tiff'ten metin çıkarma](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Tạo PDF có thể tìm kiếm từ hình ảnh – Hướng dẫn Java 
 url: /vi/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ hình ảnh – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một bức ảnh đã quét nhưng không chắc thư viện nào nên dùng? Bạn không phải là người duy nhất. Trong nhiều dự án—như tự động hoá báo cáo chi phí hay lưu trữ kỹ thuật số—khả năng chuyển một hình ảnh thông thường thành PDF mà bạn thực sự có thể tìm kiếm là một bước đột phá.
@@ -193,8 +189,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử xử lý hàng loạt một thư
 Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Happy coding!  
 
 ![Sơ đồ mô tả luồng: hình ảnh → engine OCR → PDF có thể tìm kiếm](image-placeholder.png "luồng tạo PDF có thể tìm kiếm")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

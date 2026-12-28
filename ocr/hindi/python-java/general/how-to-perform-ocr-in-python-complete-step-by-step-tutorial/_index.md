@@ -24,10 +24,6 @@ title: Python में OCR कैसे करें – पूर्ण चर
 url: /hi/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR कैसे करें – पूर्ण चरण‑दर‑चरण ट्यूटोरियल  
 
 क्या आपने कभी सोचा है कि **OCR कैसे करें** उस तस्वीर पर जो आपने अभी अपने फोन से ली है? आप अकेले नहीं हैं—दुनिया भर के डेवलपर्स को जटिल नेटिव लाइब्रेरीज़ से जूझे बिना इमेज फ़ाइलों से टेक्स्ट पहचानने का भरोसेमंद तरीका चाहिए।  
@@ -178,8 +174,3 @@ python run_ocr.py
 हमने वह सब कवर किया जो आपको Python में **OCR कैसे करें** जानने के लिए चाहिए: ट्रायल लाइसेंस सक्रिय करें, इंजन बनाएं, PNG लोड करें, पहचान चलाएँ, और परिणाम प्रिंट करें। कुछ ही लाइनों से आप **इमेज से टेक्स्ट पहचान**, **PNG से टेक्स्ट निकालें**, और **इमेज को टेक्स्ट में बदल** सकते हैं किसी भी डाउनस्ट्रीम एप्लिकेशन के लिए।  
 
 इसे आज़माएँ, DPI या भाषा सेटिंग्स को ट्यून करें, और इंजन को भारी काम करने दें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

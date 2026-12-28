@@ -50,10 +50,6 @@ title: 在 Java 中添加 Aspose OCR Maven 依赖以提取图像文本
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加 Aspose OCR Maven 依赖以在 Java 中提取图像文本
 
 如果您需要 **在 Java 中快速可靠地提取图像文本**，添加 Aspose OCR Maven 依赖是最直接的入门方式。无论您是在构建发票处理流水线、可搜索档案库，还是读取手写表单的移动后端，该库都提供了即插即用的 OCR 引擎，内置拼写检查、语言选择和自定义词典支持。在本教程中，您将看到如何添加 Maven 依赖、配置引擎，并从任何受支持的图像格式中获取干净、校正后的文本。
@@ -220,11 +216,6 @@ Aspose OCR 支持 **70+ 语言**。要处理混合语言页面，请为每种语
 **测试环境：** Aspose OCR 24.10 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -312,11 +303,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [从图像提取文本 – Java OCR 基础](/ocr/java/ocr-basics/)
 - [image to text java：使用 Aspose.OCR 将图像转换为文本](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [在 Java 中完整使用 Aspose OCR 运行图像 OCR 指南](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

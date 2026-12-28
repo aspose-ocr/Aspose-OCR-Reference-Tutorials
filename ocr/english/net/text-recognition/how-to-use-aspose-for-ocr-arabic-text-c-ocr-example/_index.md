@@ -23,10 +23,6 @@ title: How to Use Aspose for OCR Arabic Text – C# OCR Example
 url: /net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose for OCR Arabic Text – C# OCR Example
 
 How to use Aspose for OCR Arabic text is a common question when you need to pull readable characters out of a sign, a receipt, or any right‑to‑left graphic. If you’ve ever stared at a blurry storefront photo and wondered why the letters look like gibberish, you’re not alone. In this tutorial we’ll walk through a **c# ocr example** that extracts text from image files and reliably recognize arabic text using the Aspose OCR library.
@@ -219,8 +215,3 @@ The screenshot above shows the console output after running the full example. Th
 A: Yes, Aspose.OCR supports .NET Framework 4.5+; just reference the appropriate DLLs.
 
 **Q: What if my image is grayscale
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

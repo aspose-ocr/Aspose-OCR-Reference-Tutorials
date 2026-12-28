@@ -24,10 +24,6 @@ title: Cách Nhận Dạng Tiếng Hindi Từ Hình Ảnh trong C# – Hướng 
 url: /vi/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhận Diện Tiếng Hindi Từ Hình Ảnh trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách nhận diện tiếng Hindi** trong một bức ảnh bằng C# chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần trích xuất các ký tự Hindi từ tài liệu đã quét hoặc ảnh chụp màn hình.  
@@ -248,8 +244,3 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một ngôi sao,
 ---  
 
 ![how to recognize hindi example](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

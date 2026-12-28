@@ -25,10 +25,6 @@ title: Hur man batchar OCR med Aspose OCR – Fullständig Python‑guide
 url: /sv/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man batch‑OCR med Aspose OCR – Fullständig Python‑guide
 
 Har du någonsin undrat **hur man batch‑OCR** en hel mapp med skannade PDF‑filer eller foton utan att skriva ett separat skript för varje fil? Du är inte ensam. I många verkliga pipelines behöver du **extrahera text från bilder**, rensa stavfel och slutligen frigöra eventuella AI‑resurser du har allokerat. Den här handledningen visar exakt hur du gör det med Aspose OCR, en lättviktig AI‑post‑processor, och några rader Python.
@@ -208,8 +204,3 @@ Från här kan du:
 Batch‑OCR behöver inte vara ett krångligt arbete. Genom att utnyttja Aspose OCR tillsammans med en lättviktig AI‑modell får du en **one‑stop‑solution** som **extraherar text från bilder**, **applikerar stavningskontroll**, **korrigerar OCR‑fel**, och **friger AI‑resurser** på ett rent sätt. Prova skriptet på en testmapp, justera GPU‑lagersantalet så det passar din hårdvara, så har du en produktionsklar pipeline på några minuter.
 
 Har du frågor om att finjustera modellen, hantera PDF‑filer eller integrera detta i en webbtjänst? Lämna en kommentar nedan eller ping mig på GitHub. Happy coding, and may your OCR be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

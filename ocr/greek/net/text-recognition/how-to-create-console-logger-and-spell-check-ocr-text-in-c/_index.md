@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε καταγραφέα κονσόλ�
 url: /el/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε καταγραφέα κονσόλας και ορθογραφικό έλεγχο κειμένου OCR σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε καταγραφέα κονσόλας** για διαγνωστική έξοδο κατά την επεξεργασία σαρωμένων εγγράφων, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση. Στο τέλος του tutorial θα μπορείτε να **διορθώσετε κείμενο OCR** με έναν ενσωματωμένο ορθογραφικό post‑processor χρησιμοποιώντας το Aspose AI SDK.
@@ -187,8 +183,3 @@ The quick brown fox jumps over the lazy dog.
 - [Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να δημιουργήσετε PDF με δυνατότητα αναζήτησης με το Aspose OCR Batch Processing – Οδηγός C#](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

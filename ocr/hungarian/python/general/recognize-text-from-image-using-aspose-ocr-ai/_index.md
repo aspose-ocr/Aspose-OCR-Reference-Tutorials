@@ -71,10 +71,6 @@ title: Szöveg felismerése képről az Aspose OCR és AI segítségével
 url: /hu/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg felismerése képről az Aspose OCR & AI segítségével
 
 Valaha szükséged volt már arra, hogy szöveget ismerj fel egy képen, de nem tudtad, melyik könyvtár biztosítja a sebességet és a pontosságot egyaránt? Nem vagy egyedül. Ebben az útmutatóban egy teljes, vég‑től‑végig példát mutatunk be, amely bemutatja, hogyan **töltsünk be képet az OCR-hez**, **végezzük el az OCR-t a képen**, majd finomítsuk a kimenetet az Aspose AI utófeldolgozójával. A végére egy kész‑futásra kész szkriptet kapsz, amely egy PNG‑t tiszta, kereshető szöveggé alakít.
@@ -276,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képről Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

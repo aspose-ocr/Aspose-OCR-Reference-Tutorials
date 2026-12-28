@@ -50,10 +50,6 @@ title: Rozpoznání textu z obrázku v C# – kompletní příklad OCR
 url: /cs/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z obrázku v C# – Kompletní příklad OCR
 
 Už jste se někdy zamýšleli, jak **rozpoznat text z obrázku** v C# aplikaci, aniž byste si trhali vlasy nad rozmazanými skeny? Nejste v tom sami. Ať už digitalizujete účtenky, extrahujete data z formulářů, nebo si jen hrajete s AI‑poháněnými triky na obrázky, získání čistých OCR výsledků závisí na správném předzpracování – například automatickém narovnání obrazu a redukci šumu.  
@@ -278,8 +274,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

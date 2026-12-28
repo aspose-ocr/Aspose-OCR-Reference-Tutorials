@@ -24,10 +24,6 @@ title: التعرف على النص المكتوب بخط اليد في بايث
 url: /ar/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص المكتوب بخط اليد في بايثون – دليل محرك OCR
 
 هل احتجت يومًا إلى **التعرف على النص المكتوب بخط اليد** لكن شعرت بالحيرة عند سؤال “من أين أبدأ؟”؟ لست وحدك. سواءً كنت تقوم برقمنة ملاحظات الاجتماعات أو استخراج البيانات من نموذج ممسوح ضوئيًا، فإن الحصول على نتيجة OCR موثوقة قد يبدو كمطاردة وحيد القرن.  
@@ -199,8 +195,3 @@ python handwriting_ocr.py
 - **دمج واجهة المستخدم:** اجمع مع Flask أو FastAPI لتقديم خدمة رفع عبر الويب.  
 
 هل لديك أسئلة حول صيغة صورة معينة أو تحتاج مساعدة في ضبط النموذج؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

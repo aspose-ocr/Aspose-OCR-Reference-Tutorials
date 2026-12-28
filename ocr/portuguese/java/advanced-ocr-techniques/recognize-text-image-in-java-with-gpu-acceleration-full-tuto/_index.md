@@ -53,10 +53,6 @@ title: Reconhecer imagem de texto em Java com aceleração GPU – Tutorial comp
 url: /pt/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acceleration-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconhecer imagem de texto em Java com aceleração GPU – Tutorial Completo
 
 Já se perguntou como **recognize text image** rápido o suficiente para processamento em tempo real? Talvez você tenha experimentado uma biblioteca OCR simples de CPU e sentido a lentidão, especialmente em digitalizações de alta resolução. A boa notícia? Com Aspose.OCR para Java você pode ativar o suporte GPU em uma única linha e observar o aumento drástico de velocidade.
@@ -262,8 +258,3 @@ Se você gostou deste guia, confira nossos tutoriais relacionados sobre **java o
 - [Extrair Imagens de Texto – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Como fazer OCR de Texto em Imagem com Idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

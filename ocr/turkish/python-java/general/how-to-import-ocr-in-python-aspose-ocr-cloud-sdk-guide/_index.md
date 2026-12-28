@@ -45,10 +45,6 @@ title: Python'da OCR Nasıl İçe Aktarılır – Aspose OCR Cloud SDK Kılavuzu
 url: /tr/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Nasıl İçe Aktarılır – Tam Adım‑Adım Kılavuz
 
 Python projesinde **OCR nasıl içe aktarılır** diye hiç merak ettiniz mi, saçlarınızı çekmeden? Tek başınıza değilsiniz. Birçok geliştirici, ilk satır `import …` olduğunda ve yorumlayıcı belirsiz bir hata verdiğinde bir duvara çarpar. İyi haber? **Aspose OCR Cloud SDK** ile süreç neredeyse ağrısız ve kurulu sürümü tek bir satırda bile doğrulayabilirsiniz.
@@ -172,17 +168,10 @@ Tüm bu konular, az önce kurduğunuz aynı **Aspose OCR Cloud SDK**’yı kulla
 
 *Kodlamanız keyifli olsun! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın, birlikte çözümleyelim.*
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı bir şekilde ele alan tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

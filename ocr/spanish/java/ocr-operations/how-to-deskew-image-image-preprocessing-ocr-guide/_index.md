@@ -31,10 +31,6 @@ title: Cómo enderezar la imagen – Guía de preprocesamiento de imágenes para
 url: /es/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen – Guía de preprocesamiento de imágenes OCR
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** para que tu motor OCR realmente lea el texto? No eres el único. Un escaneo inclinado puede convertir un documento perfecto en un desastre confuso, y la mayoría de los desarrolladores se topan con ese problema al menos una vez.
@@ -223,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calcular ángulo de sesgo para preprocesamiento de imagen OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cómo establecer el valor de umbral en reconocimiento de imagen OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

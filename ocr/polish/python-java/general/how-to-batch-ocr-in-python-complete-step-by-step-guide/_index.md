@@ -44,10 +44,6 @@ title: Jak wykonywać OCR wsadowo w Pythonie – Kompletny przewodnik krok po kr
 url: /pl/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonywać OCR wsadowo w Pythonie – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak wykonywać OCR wsadowo** stos zeskanowanych stron bez pisania pętli blokującej interfejs użytkownika? Nie jesteś jedyny. Przetwarzanie dziesiątek plików PNG jeden po drugim może przypominać obserwowanie schnącej farby, szczególnie gdy każde zdjęcie zajmuje sekundę lub dwie na dekodowanie.  
@@ -296,8 +292,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnij tekst z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Jak wykonywać OCR wsadowo na obrazach z listą w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีดึง OCR ใน Python – คู่มือทีล�
 url: /th/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อมูล OCR ด้วย Python – คู่มือฉบับเต็ม
 
 เคยสงสัย **how to extract ocr** จากใบเสร็จที่เบลอหรือใบแจ้งหนี้ที่สแกนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อจำเป็นต้องได้ข้อความที่สะอาดและอ่านได้โดยเครื่องจากรูปภาพ ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของ Python คุณสามารถแปลงรูปภาพใบเสร็จให้เป็นข้อความที่มีความมั่นใจสูงและสามารถค้นหาได้.
@@ -203,8 +199,3 @@ python ocr_receipt.py
 เราได้เดินผ่าน **python ocr example** ครบชุดที่แสดง **how to extract ocr** จากภาพใบเสร็จ, กรองสัญลักษณ์ที่ความมั่นใจต่ำ, และส่งออกผลลัพธ์ที่สะอาด ขั้นตอนง่าย ๆ โค้ดครบถ้วน และวิธีการยืดหยุ่นพอที่จะปรับใช้ในโครงการขนาดใหญ่
 
 ลองใช้กับใบเสร็จของคุณเอง ปรับค่าเกณฑ์ความมั่นใจ แล้วขยายเป็นการประมวลผลแบบแบตช์ หากเจอปัญหาเช่นโลโก้จางหรือฟอนต์แปลก ๆ ให้จำวิธีแก้กรณีขอบด้านบน Happy coding, and may your OCR pipelines be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드
 url: /ko/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드
 
 이미지에서 **빠르게 텍스트를 추출**해야 하나요? 당신만 그런 것이 아닙니다—개발자들은 끊임없이 노이즈가 많은 스캔, 영수증, 청구서와 씨름합니다. 이 튜토리얼에서는 *이미지에서 텍스트를 추출*하는 방법뿐만 아니라 **관심 영역 정의**, **OCR용 이미지 로드**, 그리고 청구서에서 필요한 정확한 라인을 추출하는 전체 솔루션을 단계별로 안내합니다.
@@ -195,8 +191,3 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 행복한 코딩 되시길 바라며, 추출된 텍스트가 언제나 깨끗하길 바랍니다!  
 
 ![Aspose OCR을 사용하여 이미지에서 텍스트를 추출하는 방법을 보여주는 워크플로우 다이어그램](workflow.png){: .center-image alt="이미지에서 텍스트를 추출하는 워크플로우 (Aspose OCR 사용)"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

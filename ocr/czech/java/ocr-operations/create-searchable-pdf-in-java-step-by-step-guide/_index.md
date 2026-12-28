@@ -49,10 +49,6 @@ title: Jak použít aspose ocr java příklad k vytvoření prohledávatelného 
 url: /cs/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít příklad aspose ocr java k vytvoření prohledávatelného PDF
 
 Už jste se někdy ptali, jak **vytvořit prohledávatelné pdf** soubory ze zásobníku naskenovaných obrázků? Nejste sami — mnoho vývojářů narazí na tuto překážku, když potřebují textově prohledávatelné dokumenty pro archivaci nebo soulad. Dobrou zprávou je, že s několika řádky Java a Aspose OCR můžete během několika sekund převést jakýkoli naskenovaný PDF do plně prohledávatelného PDF. Tento tutoriál ukazuje **aspose ocr java example**, který vás provede nastavením, laděním DPI a jazyka a finálním voláním konverze.
@@ -239,10 +235,3 @@ A: Existují jiné nástroje, ale Aspose OCR nabízí nejkompletnější Java 
 - [Jak OCR PDF dokumenty s Aspose.OCR pro Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Získat OCR text v Javě kompletní příklad Aspose Ocr](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Vytvořit prohledávatelný PDF z obrázku s OCR Java tutoriálem](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hogyan használjunk OCR-t C#-ban – Szöveg kinyerése képből aszinkro
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR‑t C#‑ban – Szöveg kinyerése képből aszinkron módon
 
 Valaha is szükséged volt **hogyan használjuk az OCR‑t** egy nyugta, számla vagy beolvasott űrlap esetén, és azon tűnődtél, miért hiányosak vagy szinkron módon blokkolóak a talált kódrészletek? Nem vagy egyedül. Sok valós alkalmazásban **szöveget kell kinyerni a képből** anélkül, hogy a felhasználói felület lefagyna, és emellett rugalmasan szeretnéd megadni a megfelelő nyelvet a felismeréshez.  
@@ -218,8 +214,3 @@ Egy önálló szkriptben most már mindent megvan, amire szükséged van a szöv
 Készen állsz a következő lépésre? Próbáld ki a `OcrLanguage.English` helyett egy másik nyelvet, kísérletezz különböző képformátumokkal, vagy csatlakoztasd a kimenetet egy egyszerű adatbázishoz. A lehetőségek annyira szélesek, mint a dokumentumok, amiket olvasni szeretnél.
 
 Van kérdésed vagy elakadtál? Írj kommentet alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

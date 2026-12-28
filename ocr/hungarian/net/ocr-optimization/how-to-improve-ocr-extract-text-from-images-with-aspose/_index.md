@@ -24,10 +24,6 @@ title: Hogyan javítsuk az OCR-t – Szöveg kinyerése képekből az Aspose seg
 url: /hu/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk az OCR-t – Szöveg kinyerése képekből az Aspose segítségével
 
 Gondolkodtál már azon, **hogyan javítható az OCR** eredménye, ha a forráskép szemcsés, ferde vagy egyszerűen csak zajos? Nem vagy egyedül. Sok valós projektben egy elmosódott nyugta vagy egy döntött személyi igazolvány teljesen felboríthat egy szabványos OCR‑motort.  
@@ -197,8 +193,3 @@ Ha elakadsz, nyugodtan írj egy megjegyzést, vagy oszd meg saját trükkjeidet 
 ---  
 
 ![how to improve OCR example](/images/aspose-ocr-example.png "how to improve OCR – before and after filter application")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

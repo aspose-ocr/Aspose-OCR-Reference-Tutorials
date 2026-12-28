@@ -23,10 +23,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة – دليل كامل C# Aspose OCR
 
 هل احتجت يومًا إلى التعرف على النص من صورة لكنك لم تعرف أي مكتبة ستقوم بالعمل الشاق فعليًا؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل ماسحات الفواتير، قارئات الإيصالات، أو أدوات ترجمة اللافتات متعددة اللغات—تُعد القدرة على استخراج الأحرف من ملف JPEG أو PNG أمرًا حيويًا للغاية.  
@@ -218,8 +214,3 @@ Console.WriteLine("Annotated image saved as hindi_sample_annotated.png");
 > **الخطوات التالية** – جرّب استبدال `OcrLanguage.Hindi` بـ `OcrLanguage.Multilingual` للتعامل مع المستندات متعددة النصوص، أو دمج الطريقة في واجهة برمجة تطبيقات ASP.NET Core بحيث يمكن للمستخدمين رفع الصور مباشرة. يمكنك أيضًا استكشاف بيانات `OcrResult` الوصفية لإنشاء ملفات PDF قابلة للبحث أو إمداد النص إلى خدمة ترجمة.
 
 إذا واجهت أي شذوذ، اترك تعليقًا أدناه أو تحقق من منتديات Aspose OCR. برمجة سعيدة، ولتكون صورك دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

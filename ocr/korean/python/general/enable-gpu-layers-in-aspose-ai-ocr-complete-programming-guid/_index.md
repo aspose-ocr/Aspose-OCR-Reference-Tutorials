@@ -30,10 +30,6 @@ title: Aspose AI OCR에서 GPU 레이어 활성화 – 완전 프로그래밍 �
 url: /ko/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI OCR에서 GPU 레이어 활성화 – 완전 프로그래밍 가이드
 
 Aspose AI가 강화된 OCR을 실행할 때 **GPU 레이어를 활성화**하는 방법이 궁금했나요? 간단히 말해, 처음 몇 개의 트랜스포머 레이어를 그래픽 카드로 오프로드하면 추론 시간이 절반으로 줄어드는 경우가 많습니다. 이 가이드는 모델 **download model HuggingFace**를 가져오는 것부터 **configure LLM model**까지, 그리고 마지막으로 작은 맞춤법 검사 후처리기로 **improve OCR accuracy**까지 전체 과정을 안내합니다.
@@ -241,8 +237,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [이미지에서 맞춤법 검사로 OCR 정확도 향상](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR에서 영역 감지 모드로 정확도 향상](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

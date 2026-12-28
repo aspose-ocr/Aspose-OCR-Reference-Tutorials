@@ -69,12 +69,6 @@ url: /tr/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Görüntü Tanıma'da Eşik Değerini Ayarlama
 
 Aspose.OCR for .NET'in heyecan verici dünyasına hoş geldiniz! Bu öğreticide **eşik değerini nasıl ayarlayacağınızı** öğrenecek, Aspose.OCR'ın .NET uygulamalarında optik karakter tanımayı nasıl kolaylaştırdığını derinlemesine keşfedeceksiniz. İster deneyimli bir geliştirici olun ister yeni başlıyor olun, OCR doğruluğunu artırmak ve görüntü OCR sonuçlarını güvenle tanımak için her adımı sizinle birlikte geçeceğiz.
@@ -234,10 +228,3 @@ Aspose.OCR for .NET ile bu kapsamlı öğreticiyi tamamladığınız için tebri
 - [OCR Görüntü Tanıma Ayarları - Yoksayılan Karakterleri Belirtme](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose OCR ile Çoklu Dilde Metin Görüntüsü Tanıma](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

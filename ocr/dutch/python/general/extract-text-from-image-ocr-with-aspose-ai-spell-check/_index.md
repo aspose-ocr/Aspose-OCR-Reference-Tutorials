@@ -25,10 +25,6 @@ title: tekst uit afbeelding extraheren – OCR met Aspose AI Spell‑Check
 url: /nl/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeelding extraheren – Complete OCR- en spell‑checkgids
 
 Heb je ooit **tekst uit afbeelding** moeten extraheren maar wist je niet welke bibliotheek zowel snelheid als nauwkeurigheid biedt? Je bent niet de enige. In veel real‑world projecten—denk aan factuurverwerking, kassabon digitalisatie, of het scannen van contracten—het verkrijgen van schone, doorzoekbare tekst uit een foto is de eerste hindernis.
@@ -205,8 +201,3 @@ A: Ongeveer 1,5 GB voor de gekwantiseerde `q4_k_m` versie. Het wordt gecached 
 In deze tutorial hebben we laten zien hoe je **tekst uit afbeelding** kunt extraheren met Aspose OCR, een klein AI‑model configureert, een spell‑check post‑processor toepast, en veilig **GPU‑bronnen vrijgeeft**. De workflow omvat alles van het laden van de afbeelding tot het opruimen, waardoor je een betrouwbare pijplijn krijgt voor **tekst van factuur herkennen** scenario's.
 
 Volgende stappen? Probeer de spell‑check te vervangen door een aangepast entity‑extractie model
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

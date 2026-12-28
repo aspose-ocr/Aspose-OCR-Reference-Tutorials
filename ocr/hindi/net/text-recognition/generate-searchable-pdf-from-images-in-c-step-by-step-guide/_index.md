@@ -24,10 +24,6 @@ title: C# में इमेजेस से सर्चेबल PDF बन�
 url: /hi/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Searchable PDF from Images in C# – Complete Tutorial
 
 क्या आपको कभी **स्कैन की गई तस्वीर से searchable PDF** बनाना था लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स OCR से पहली बार मिलते ही इस समस्या का सामना करते हैं। अच्छी खबर? Aspose OCR के साथ आप **छवि से टेक्स्ट निकाल सकते हैं**, **सादा टेक्स्ट आउटपुट कर सकते हैं**, और **छवि को PDF में बदल सकते हैं** सिर्फ कुछ ही लाइनों के C# कोड से।
@@ -216,8 +212,3 @@ else
 ---
 
 **Happy coding!** अगर आपको कोई अजीब बात मिलती है, तो नीचे कमेंट करें या Aspose OCR डॉक्यूमेंटेशन में गहराई से देखें। आपका अगला प्रोजेक्ट—चाहे वह इनवॉइसिंग हो, आर्काइविंग हो, या searchable नॉलेज बेस बनाना—अब बहुत आसान हो गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

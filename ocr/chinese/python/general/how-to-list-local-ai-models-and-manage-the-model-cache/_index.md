@@ -53,10 +53,6 @@ title: 如何列出本地 AI 模型并管理模型缓存
 url: /zh/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何列出本地 AI 模型并管理模型缓存
 
 如果您需要 **列出本地 AI 模型**，本指南将向您展示一种可靠的方法来检查缓存、定位模型存储的文件夹，并确认 AI 引擎已准备好运行。无论您是在调试开发环境还是构建报告模型可用性的工具，以下步骤都涵盖了您所需的全部内容。
@@ -277,8 +273,3 @@ INFO:root:AI engine ready for inference.
 - [如何显示信息 – 列出本地模型、名称、大小、最近使用时间](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [列出缓存模型 – 如何查看缓存文件夹并显示缓存目录](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [如何在 Python 中删除文件 – 清除模型缓存教程](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

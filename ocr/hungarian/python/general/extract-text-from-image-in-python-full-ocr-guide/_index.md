@@ -56,10 +56,6 @@ title: Kép szövegének kinyerése Pythonban – Teljes OCR útmutató
 url: /hu/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése Pythonban – Teljes OCR útmutató
 
 Valaha szükséged volt **kép szövegének kinyerésére**, de nem tudtad, hol kezdj? Ebben az útmutatóban végigvezetünk, hogyan **tölts be képet OCR-hez**, **végezz OCR-t Pythonban**, és **alakítsd át a nyugtát JSON-re** — mindezt csak néhány sor kóddal.
@@ -247,8 +243,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
 - [Hogyan nyerj ki táblázatot képből Aspose.OCR használatával .NET-hez](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

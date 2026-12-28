@@ -65,10 +65,6 @@ title: Kép előfeldolgozása OCR-hez Pythonban – Teljes útmutató
 url: /hu/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép előfeldolgozása OCR-hez Pythonban – Teljes útmutató
 
 Valaha is elgondolkodtál, hogyan **preprocess image for OCR** úgy, hogy a szöveg tiszta és megbízható legyen? Nem vagy egyedül – a legtöbb fejlesztő ugyanazzal a problémával szembesül, amikor a beolvasott oldal ferde vagy a kontraszt nagyon változó. A jó hír, hogy néhány Python sorral kiegyenesítheted a rendetlenséget, binarizálhatod a képet, és tiszta, kereshető szöveget kapsz.
@@ -264,8 +260,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

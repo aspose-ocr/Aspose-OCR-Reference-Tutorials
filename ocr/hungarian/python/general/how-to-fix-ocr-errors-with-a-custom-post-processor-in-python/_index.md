@@ -38,10 +38,6 @@ title: Hogyan javítsuk ki az OCR hibákat egy egyedi utófeldolgozóval Pythonb
 url: /hu/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk az OCR hibákat egy egyedi post‑processzorral Pythonban
 
 Ha szükséged van arra, hogy **hogyan javítsuk az OCR hibákat**, a legmegbízhatóbb megközelítés egy egyedi post‑processzor hozzáadása, amely kijavítja az OCR motor által előállított gyakori hibákat. Ez az útmutató végigvezet a post‑processzor regisztrálásán, a sima OCR szöveg tisztításán, a strukturált OCR kimenet kezelésén, és végül a modell erőforrásainak felszabadításán. A végére egy újrahasználható csővezetékkel fogsz rendelkezni, amely a zajos OCR eredményeket tiszta, kereshető szöveggé alakítja.
@@ -279,7 +275,6 @@ print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
 ```
 
-
 ## Mit érdemes következőként megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -287,8 +282,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Egyedi OCR post‑processor létrehozása Pythonban az Aspose AI-val](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [OCR szöveg tisztítása egy egyedi OCR post‑processorrel – Teljes Python útmutató](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Hogyan javítsuk az OCR pontosságát az Aspose AI post‑processorral](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

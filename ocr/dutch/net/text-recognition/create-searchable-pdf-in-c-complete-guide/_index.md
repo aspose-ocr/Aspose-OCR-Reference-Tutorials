@@ -24,10 +24,6 @@ title: Maak een doorzoekbare PDF in C# – Complete gids
 url: /nl/net/text-recognition/create-searchable-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken in C# – Complete gids
 
 Heb je ooit een **zoekbare PDF** moeten maken van een gescand document, maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dezelfde muur aan bij het werken met TIFF‑bestanden en OCR. In deze tutorial lopen we stap voor stap door een praktische oplossing die je in staat stelt om **PDF uit afbeelding te genereren**, de originele afbeelding in te sluiten voor perfecte doorzoekbaarheid, en af te sluiten met een nette **OCR naar PDF C#** workflow.  
@@ -261,8 +257,3 @@ Voel je vrij om de `PdfExportOptions` (compressie, PDF‑versie, etc.) aan te pa
 Heb je vragen over het schalen naar duizenden bestanden of het integreren in een ASP.NET API? Laat een reactie achter hieronder of ping me op GitHub—veel plezier met coderen!  
 
 ![Voorbeeld van zoekbare PDF](/images/searchable-pdf.png "Voorbeeld van zoekbare PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

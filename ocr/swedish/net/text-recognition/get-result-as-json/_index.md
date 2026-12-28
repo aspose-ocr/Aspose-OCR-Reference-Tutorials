@@ -9,10 +9,6 @@ url: /sv/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Få resultat som JSON i OCR-bildigenkänning
 
 ## Introduktion
@@ -126,10 +122,3 @@ Genom att följa dessa steg vet du nu **hur man använder Aspose** OCR för att 
 **Författare:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe je een afbeelding rechtzet en de OCR‑nauwkeurigheid verbetert in C#
 url: /nl/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten en OCR‑nauwkeurigheid verbeteren in C#
 
 **Hoe een afbeelding rechtzetten** is een veelvoorkomend obstakel wanneer je tekst uit een foto wilt halen die niet perfect uitgelijnd is. In deze gids lopen we door het laden van de afbeelding, het voorbewerken ervan en uiteindelijk **tekstherkenning op afbeelding** met de krachtige filterketen van Aspose.OCR.
@@ -192,8 +188,3 @@ We hebben laten zien **hoe een afbeelding rechtzetten** via code, de stap **afbe
 Klaar voor de volgende uitdaging? Probeer deze pipeline te integreren in een web‑API, of experimenteer met handgeschreven notities door de `new BinarizationFilter()` vóór het rechtzetten toe te voegen. De mogelijkheden zijn eindeloos—veel plezier met coderen!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

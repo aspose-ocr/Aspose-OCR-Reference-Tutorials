@@ -24,10 +24,6 @@ title: Créer un PDF interrogeable à partir d'une image en Java – Guide étap
 url: /fr/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF recherchable à partir d’une image en Java – Guide étape par étape
 
 Vous avez déjà eu besoin de **créer un PDF recherchable** à partir d’une image numérisée sans savoir quelle API choisir ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils essaient de transformer un bitmap en PDF réellement interrogeable. La bonne nouvelle ? Avec Aspose OCR, vous pouvez le faire en quelques lignes, et le résultat ressemble exactement à l’image originale tout en étant texte‑recherchable.
@@ -244,8 +240,3 @@ Si ce guide vous a été utile, laissez une étoile sur GitHub ou commentez ci�
 ![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

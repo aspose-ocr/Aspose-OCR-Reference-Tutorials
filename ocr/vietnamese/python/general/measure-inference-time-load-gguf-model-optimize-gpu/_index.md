@@ -23,10 +23,6 @@ title: Đo thời gian suy luận – Tải mô hình GGUF & Tối ưu GPU
 url: /vi/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đo Thời Gian Suy Luận – Tải Mô Hình GGUF & Tối Ưu GPU
 
 Bạn đã bao giờ cần **đo thời gian suy luận** cho một mô hình ngôn ngữ lớn nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một khó khăn khi lần đầu tải tệp GGUF từ Hugging Face và cố gắng chạy nó trên môi trường hỗn hợp CPU/GPU.
@@ -219,8 +215,3 @@ Tiếp theo, bạn có thể muốn:
 - Kết hợp mô hình với pipeline OCR thực tế thay vì văn bản giả mà chúng tôi đã dùng ở đây.
 
 Chúc lập trình vui vẻ, và hy vọng các con số độ trễ của bạn luôn thấp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

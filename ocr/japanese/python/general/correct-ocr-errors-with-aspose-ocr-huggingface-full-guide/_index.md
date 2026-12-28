@@ -19,10 +19,6 @@ title: Aspose OCR と HuggingFace で OCR エラーを修正する – 完全ガ
 url: /ja/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRエラーの修正 – 完全な Aspose OCR & HuggingFace チュートリアル
 
 生の出力だけで **OCRエラーを修正** したいと思ったことはありませんか？ 同じように悩んでいる開発者は多いです。スキャンした文書からテキストを抽出する際、特に手書きやコントラストの低いフォントが含まれると文字化けが起きやすくなります。  
@@ -186,8 +182,3 @@ ai_processor.free_resources()
 - 修正後のテキストを下流の NLP タスク（要約、エンティティ抽出）に活用  
 
 Happy coding, and may your OCR results be flawless!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

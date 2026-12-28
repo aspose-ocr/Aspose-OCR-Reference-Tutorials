@@ -21,10 +21,6 @@ title: C#で画像OCRを前処理 – クリーンでコントラスト強化さ
 url: /ja/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像 OCR の前処理 – クリーンでコントラスト強化されたテキスト抽出（C#）
 
 画像が歪んでいたり、ノイズが多かったり、単に読みにくいという理由で **preprocess image OCR** が必要になったことはありませんか？ あなたは一人ではありません。実際のプロジェクトでは、レシートのスキャンや古い文書のデジタル化、機械学習パイプラインへのデータ投入など、元の画像が完璧に仕上がっていることはほとんどありません。  
@@ -209,8 +205,3 @@ class Program
 
 *画像 OCR 前処理ワークフロー*  
 ![画像 OCR 前処理ワークフロー](https://example.com/ocr-workflow.png "画像 OCR 前処理ワークフロー")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

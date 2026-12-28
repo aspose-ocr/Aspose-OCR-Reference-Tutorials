@@ -24,10 +24,6 @@ title: Cara OCR Gambar dengan Aspose OCR – Panduan C# yang Dipercepat GPU
 url: /id/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Gambar dengan Aspose OCR – Panduan C# yang Dipercepat GPU
 
 Pernah bertanya-tanya **bagaimana cara OCR gambar** ketika file‑nya merupakan pemindaian besar dengan 300 DPI dan Anda membutuhkan hasil dalam hitungan detik? Anda tidak sendirian—para pengembang terus berjuang melawan mesin OCR yang hanya menggunakan CPU yang lambat, terutama pada gambar beresolusi tinggi. Kabar baiknya? Aspose OCR memungkinkan Anda memanfaatkan GPU, secara dramatis memotong waktu pemrosesan sambil mempertahankan akurasi yang tinggi.
@@ -187,8 +183,3 @@ Cobalah kode tersebut pada beberapa file berbeda—coba struk yang buram, flyer 
 Selanjutnya, Anda dapat menjelajahi **pemrosesan batch** (mengulang folder berisi pemindaian) atau mengintegrasikan hasil OCR ke dalam **indeks pencarian** untuk pengambilan dokumen yang cepat. Kedua topik tersebut berkembang secara alami dari konsep yang dibahas di sini dan merupakan proyek lanjutan yang sempurna.
 
 Selamat coding, semoga pipeline OCR Anda cepat dan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

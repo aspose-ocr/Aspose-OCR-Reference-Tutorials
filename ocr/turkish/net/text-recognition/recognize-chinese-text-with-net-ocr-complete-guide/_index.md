@@ -31,10 +31,6 @@ title: Çince Metni .NET OCR ile Tanıma – Tam Kılavuz
 url: /tr/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET OCR ile Çince Metin Tanıma – Tam Kılavuz
 
 Hiç taranmış bir belgeden **Çince metin tanıma** ihtiyacı duydunuz ama ağ gecikmesi istemediniz mi? Tek başınıza değilsiniz. Çok dilli bir fiş tarayıcısı ya da bir miras‑koruma aracı geliştiriyor olun, **görüntüden metin çıkarma** işlemini yerel olarak yapabilmek gerçek bir oyun‑değiştirici.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

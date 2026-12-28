@@ -33,10 +33,6 @@ title: إجراء التعرف الضوئي على الأحرف في الصور�
 url: /ar/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة واكتشاف الكلمات المكتوبة بشكل خاطئ في C#
 
 هل تساءلت يومًا كيف تقوم **perform OCR on image** للملفات دون أن تمزق شعرك؟ لست وحدك. سواءً كنت تقوم برقمنة رسائل قديمة، أو مسح الفواتير، أو بناء سير عمل مستندات ذكي، فإن استخراج نص نظيف من الصور هو العقبة الأولى. الخبر السار؟ مع Aspose.OCR يمكنك إنشاء حل خلال دقائق، والمكافأة هي أنك يمكنك أيضًا **detect misspelled words** و **get spelling suggestions** في نفس العملية.
@@ -236,8 +232,3 @@ class SpellCheckDemo
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

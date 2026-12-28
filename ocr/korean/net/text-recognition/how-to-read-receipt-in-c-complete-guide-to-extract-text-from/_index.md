@@ -24,10 +24,6 @@ title: C#에서 영수증 읽는 방법 – 이미지에서 텍스트 추출 완
 url: /ko/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 영수증 읽는 방법 – 완전 가이드
 
 프로그램matically **영수증을 읽는 방법**을 궁금해 본 적 있나요? 아마도 비용 추적 앱을 만들면서 식료품 영수증 사진에서 항목을 추출해야 할 수도 있을 겁니다. 제 경험상 가장 큰 고통은 흐릿한 JPEG를 실제로 사용할 수 있는 구조화된 데이터로 바꾸는 일입니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose OCR만 있으면 **이미지에서 텍스트 추출**하고, **이미지를 JSON으로 변환**하는 작업을 거의 마법처럼 할 수 있다는 것입니다.
@@ -269,8 +265,3 @@ namespace ReceiptReaderDemo
 - **Aspose OCR을 다른 엔진** (Tesseract, Microsoft Azure OCR)으로 교체—라이선스가 문제라면 동일한 “load image file C#” 패턴을 유지하면 됩니다.
 
 실험하고, 오류를 만들고, 필요하면 여기서 다시 참고하세요. 문제가 생기면 커뮤니티(및 Aspose 포럼)에서 질문하면 됩니다. 즐거운 코딩 되시고, 종이 영수증을 깔끔하고 검색 가능한 데이터로 바꾸는 재미를 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Ustaw maksymalną liczbę wątków w Aspose OCR Java – przyspiesz OCR
 url: /pl/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ustaw maksymalną liczbę wątków w Aspose OCR Java – przyspiesz OCR
 
 Zastanawiałeś się kiedyś, jak **set max threads** przy użyciu Aspose OCR w Javie? Ustawienie maksymalnej liczby wątków pozwala **speed up OCR** i **extract text image** znacznie szybciej na maszynach wielordzeniowych. W tym samouczku przeprowadzimy kompletny, gotowy do uruchomienia przykład, który dokładnie pokazuje, jak skonfigurować przetwarzanie równoległe, dlaczego ma to znaczenie i czego możesz oczekiwać jako wynik.
@@ -213,8 +209,3 @@ Jeśli znacznie przekroczysz liczbę fizycznych rdzeni, system operacyjny zaczni
 
 1. **Profile First** – Uruchom bazowy pomiar bez żadnych ustawień równoległych, a następnie włącz `setMaxParallelThreads` i porównaj czasy.  
 2. **Batch Process** – If you have dozens of images, feed them sequentially through the same `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

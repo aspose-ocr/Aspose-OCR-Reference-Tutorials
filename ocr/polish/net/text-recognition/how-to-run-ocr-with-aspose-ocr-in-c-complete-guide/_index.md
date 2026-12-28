@@ -23,10 +23,6 @@ title: Jak uruchomić OCR z Aspose OCR w C# – Kompletny przewodnik
 url: /pl/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR przy użyciu Aspose OCR w C# – Kompletny przewodnik
 
 Jeśli zastanawiasz się **jak uruchomić OCR** na obrazie paragonu przy użyciu C#, trafiłeś we właściwe miejsce. W tym samouczku przeprowadzimy Cię przez **wyodrębnianie tekstu z obrazu** oraz **konwersję obrazu do JSON** lub **konwersję obrazu do XML** przy użyciu Aspose OCR — wszystko w jednym, samodzielnym programie.
@@ -252,8 +248,3 @@ Teraz, gdy możesz **wyodrębniać tekst** i uzyskać ustrukturyzowane dane, roz
 - Połącz Aspose OCR z modelem uczenia maszynowego, aby automatycznie kategoryzować typy wydatków.
 
 Śmiało eksperymentuj — zamień `receipt.png` na faktury, wizytówki lub odręczne notatki. Ten sam wzorzec działa w różnych przypadkach
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

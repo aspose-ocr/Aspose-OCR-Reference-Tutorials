@@ -69,10 +69,6 @@ title: إجراء التعرف الضوئي على الأحرف (OCR) على م�
 url: /ar/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على PDF باستخدام Aspose.OCR – دليل C# كامل
 
 هل تساءلت يومًا **كيف تقوم بإجراء OCR على ملفات PDF** دون التعامل مع العشرات من أدوات سطر الأوامر؟ أنت لست وحدك. سواءً كنت تقوم برقمنة الفواتير، أو أرشفة التقارير القديمة، أو تحتاج فقط إلى نسخة قابلة للبحث من عقد ممسوح ضوئيًا، فإن تحويل PDF ثابت إلى شيء يمكنك البحث فيه فعليًا يُغيّر قواعد اللعبة.
@@ -275,8 +271,3 @@ class PdfOcrDemo
 - [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [كيفية إجراء OCR على PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

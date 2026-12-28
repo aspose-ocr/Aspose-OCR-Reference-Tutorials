@@ -23,10 +23,6 @@ title: Hoe een afbeelding te deskewen voor OCR – Java-preprocessinggids
 url: /nl/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten voor OCR – Java Pre‑Processing Gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding** die scheef van een scanner komt, recht kunt zetten? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze tekst uit beeld‑zware documenten willen halen. Het goede nieuws? Met een paar regels Java en Aspose OCR kun je de afbeelding rechtzetten, ruis verwijderen en schone tekst extraheren zonder al te veel gedoe.
@@ -178,8 +174,3 @@ Probeer die ideeën, experimenteer met verschillende filtersterktes, en je hebt 
 ---
 
 *Happy coding! Als je een probleem tegenkomt, laat dan een reactie achter—ik help je graag de deskew‑ en denoise‑parameters af te stemmen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

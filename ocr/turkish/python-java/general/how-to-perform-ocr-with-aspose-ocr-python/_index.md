@@ -58,10 +58,6 @@ title: Aspose OCR Python ile OCR Nasıl Yapılır
 url: /tr/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Python ile OCR Nasıl Yapılır
 
 Hiç **OCR nasıl yapılır** diye bir makbuz, fatura ya da taranmış bir belgeyi Python kullanarak merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde, görüntülerden metin çıkarmak otomasyon, analiz veya arşivleme yolunda ilk adımdır.  
@@ -275,8 +271,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

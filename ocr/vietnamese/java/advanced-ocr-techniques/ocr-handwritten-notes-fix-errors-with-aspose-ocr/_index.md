@@ -49,10 +49,6 @@ title: Chuyển ghi chú sang văn bản – sửa lỗi với Aspose OCR
 url: /vi/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi ghi chú thành văn bản – sửa lỗi với Aspose OCR
 
 Nếu bạn cần **chuyển đổi ghi chú thành văn bản** và đã chán ngấy việc sửa lỗi OCR bằng tay, bạn đang ở đúng nơi. Các quy trình chuyển viết tay sang văn bản thường hiểu sai chữ cái, bỏ sót ký tự, hoặc hoán đổi các ký hiệu tương tự, khiến bạn nhận được đầu ra nhiễu và phải dọn dẹp tốn thời gian. Bộ kiểm tra chính tả tích hợp của Aspose OCR tự động **trích xuất văn bản sạch** và có thể mở rộng với **từ điển tùy chỉnh** cho các từ vựng chuyên ngành. Trong **hướng dẫn Java OCR** này, chúng tôi sẽ hướng dẫn một ví dụ đầy đủ, có thể chạy được, tải một hình ảnh đã quét của ghi chú của bạn, thực hiện OCR và trả về văn bản đã được tinh chỉnh, có thể tìm kiếm.
@@ -268,11 +264,3 @@ Bạn có thể tự do chỉnh sửa ví dụ, thêm các từ điển của m�
 - [Cách OCR Hình ảnh trong Java Ghi chú Viết tay với Kiểm tra Chính tả](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Phát hiện Ngôn ngữ Hình ảnh với Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Trích xuất Văn bản từ Hình ảnh Java Hướng dẫn OCR đầy đủ với Spell C](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

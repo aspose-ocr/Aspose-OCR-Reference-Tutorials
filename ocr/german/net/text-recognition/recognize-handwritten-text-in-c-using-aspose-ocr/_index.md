@@ -24,10 +24,6 @@ title: Handschriftlichen Text in C# mit Aspose OCR erkennen
 url: /de/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handschriftlichen Text in C# mit Aspose OCR erkennen
 
 Haben Sie jemals **handgeschriebenen Text** von einem Foto einer Einkaufsliste erkennen müssen, aber das Ergebnis sah aus wie Kauderwelsch? Sie sind nicht allein – handschriftliche Notizen sind berüchtigt unordentlich, und die meisten generischen OCR‑Tools stolpern über kursive Schleifen.  
@@ -211,8 +207,3 @@ Wenn Sie neugierig sind, wie man andere Bildformate verarbeitet, schauen Sie sic
 **Fazit:** Mit nur wenigen Zeilen C# können Sie zuverlässig **handgeschriebenen Text** aus einem JPEG‑ oder gescannten Dokument erkennen und unordentliche Kritzeleien in saubere, durchsuchbare Zeichenketten verwandeln. Probieren Sie es aus, passen Sie die Vorverarbeitungs‑Flags an und sehen Sie, wie Ihre Notizen sofort durchsuchbar werden.  
 
 Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

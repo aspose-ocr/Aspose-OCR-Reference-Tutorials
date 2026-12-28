@@ -22,10 +22,6 @@ title: 'OCR 사용 방법: C#에서 이미지를 HTML로 변환하기'
 url: /ko/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 사용 방법: C#에서 이미지를 HTML 로 변환하기
 
 Ever wondered **how to use OCR** to turn a menu photo into clean, searchable HTML? You're not the only one—developers constantly need to **extract text from image** files, especially when dealing with receipts, flyers, or scanned PDFs. The good news? With a few lines of C# you can recognize text from JPG, grab the raw strings, and instantly write a styled HTML page.
@@ -214,8 +210,3 @@ A: 일반적으로는 안전하지만, 원본 이미지에 악성 스크립트�
 * 이 코드를 ASP.NET Core API에 통합해 클라이언트가 이미지를 업로드하고 즉시 HTML을 받을 수 있게 하기.
 
 자유롭게 실험하고, 오류를 만들고, 댓글로 질문해 주세요. 즐거운 코딩 되시길 바라며, OCR 모험이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

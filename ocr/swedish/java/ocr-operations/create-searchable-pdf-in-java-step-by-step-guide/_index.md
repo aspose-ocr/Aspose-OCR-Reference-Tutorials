@@ -48,10 +48,6 @@ title: Hur du använder aspose ocr java-exempel för att skapa sökbar PDF
 url: /sv/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder aspose ocr java-exempel för att skapa sökbar PDF
 
 Har du någonsin undrat hur man **skapa sökbar pdf** filer från en hög av skannade bilder? Du är inte ensam—många utvecklare stöter på detta hinder när de behöver text‑sökbara dokument för arkivering eller efterlevnad. Den goda nyheten är att med några rader Java och Aspose OCR kan du förvandla vilken skannad PDF som helst till en fullt sökbar PDF på sekunder. Den här handledningen visar ett **aspose ocr java example** som guidar dig genom installation, DPI‑ och språkinställningar samt det slutgiltiga konverteringsanropet.
@@ -238,10 +234,3 @@ A: Andra verktyg finns, men Aspose OCR erbjuder det mest kompletta Java‑API�
 - [Hur man OCR‑ar PDF-dokument med Aspose.OCR för Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Hämta OCR‑text i Java komplett Aspose OCR‑exempel](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Skapa sökbar PDF från bild med OCR Java‑handledning](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

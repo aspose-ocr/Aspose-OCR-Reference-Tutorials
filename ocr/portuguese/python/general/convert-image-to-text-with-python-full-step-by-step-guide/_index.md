@@ -25,10 +25,6 @@ title: Converter imagem em texto com Python – Guia completo passo a passo
 url: /pt/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Imagem em Texto – Tutorial Completo em Python
 
 Já precisou **converter imagem em texto** e acabou obtendo resultados confusos? Você não está sozinho. Muitos desenvolvedores esbarram em resultados de OCR cheios de erros ortográficos, símbolos estranhos ou quebras de linha incorretas. A boa notícia? Com algumas linhas de Python e Aspose OCR, você pode extrair texto direto de qualquer imagem **e** limpá‑lo automaticamente.
@@ -266,8 +262,3 @@ Se você está pensando no próximo passo, considere:
 * Armazenar resultados em um banco de dados vetorial para busca semântica.
 
 Experimente, ajuste os parâmetros do modelo e deixe o pipeline OCR‑para‑texto se tornar um recurso essencial na sua caixa de ferramentas de ingestão de dados. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

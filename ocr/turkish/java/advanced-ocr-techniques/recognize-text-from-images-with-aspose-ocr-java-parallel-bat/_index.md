@@ -59,10 +59,6 @@ title: Aspose OCR ile Görsellerden Metin Tanıma – Java Paralel Toplu Rehberi
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden Metin Tanıma – Aspose OCR Java Paralel Toplu İşlem Öğreticisi
 
 Hiç **görüntülerden metin tanıma** işleminin UI'nızı dondurmadığı bir şekilde nasıl yapılacağını merak ettiniz mi? Belki elinizde tarama, ekran görüntüsü ya da PNG ve JPEG dosyalarının karışımından oluşan bir klasör var ve metni acilen elde etmeniz gerekiyor. İyi haber? Aspose OCR for Java ile kahvenizi yudumlarken **png'den metin çıkarma** (ve diğer formatlar) yapan çok‑iş parçacıklı bir toplu işlem başlatabilirsiniz.
@@ -322,8 +318,3 @@ Kodlamaktan keyif alın, metin çıkarımınız hızlı ve kusursuz olsun!
 - [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

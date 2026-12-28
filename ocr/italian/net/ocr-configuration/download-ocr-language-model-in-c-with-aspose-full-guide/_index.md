@@ -24,10 +24,6 @@ title: Scarica il modello linguistico OCR in C# con Aspose – Guida completa
 url: /it/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scarica il modello linguistico OCR – Guida completa a Aspose OCR
 
 Ti è mai capitato di dover **scaricare i file del modello linguistico OCR** al volo ma non sapevi come automatizzare il processo? Non sei solo. Molti sviluppatori si trovano in difficoltà quando cercano di supportare arabo, hindi, russo o qualsiasi altro script senza dover cercare manualmente i pacchetti di risorse.  
@@ -238,8 +234,3 @@ Prossimi passi da esplorare:
 - **Integrazione con Azure Blob Storage** per condividere i modelli cache tra più server.  
 
 Sentiti libero di sperimentare, aggiungere la tua gestione degli errori o persino contribuire con una libreria wrapper che astrae la logica di download‑e‑cache per l’intero team. Buona programmazione e goditi un’esperienza OCR fluida!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

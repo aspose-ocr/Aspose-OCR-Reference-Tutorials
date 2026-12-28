@@ -54,10 +54,6 @@ title: Aspose OCR के साथ छवि पर OCR करें – हि�
 url: /hi/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज पर OCR करें – हिंदी गाइड
 
 क्या आपको कभी **इमेज पर OCR करना** पड़ा है लेकिन हिंदी अक्षर निकालने में अटक गए थे? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार गैर‑लैटिन स्क्रिप्ट पढ़ते समय यही समस्या आती है। अच्छी बात यह है कि Aspose OCR इसे काफी आसान बनाता है, और आप इसे पूरी तरह ऑफ़लाइन भी कर सकते हैं।
@@ -264,8 +260,3 @@ Recognized text:
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [एकाधिक भाषाओं के लिए Aspose OCR के साथ इमेज टेक्स्ट पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

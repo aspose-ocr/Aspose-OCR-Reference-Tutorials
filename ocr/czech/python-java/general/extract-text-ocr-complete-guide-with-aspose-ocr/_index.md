@@ -24,10 +24,6 @@ title: Extrahování textu OCR – Kompletní průvodce s Aspose OCR
 url: /cs/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Kompletní průvodce s Aspose OCR
 
 Už jste někdy potřebovali **extract text ocr** z rozmazaného skenu, ale nebyli jste si jisti, proč výsledek vypadá jako nesmysl? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když je obrázek nakloněný, šumivý nebo prostě jen málo kontrastní. Dobrou zprávou je, že několik úprav konfigurace může proměnit nepořádný obrázek v čistý, prohledávatelný text. V tomto tutoriálu projdeme kompletní, end‑to‑end příklad, který vám ukáže, jak **improve ocr accuracy**, **load image ocr**, **preprocess image ocr**, a nakonec **run OCR scan** s Aspose OCR pro Python.
@@ -170,8 +166,3 @@ Probrali jsme, jak **extract text ocr** pomocí Aspose OCR pro Python, od licenc
 - **Prozkoumejte hromadné zpracování** stovek skenů — zabalte kroky do funkce a předávejte jí složku s obrázky.
 
 Klidně upravte kód, přidejte vlastní logování nebo jej zapojte do větší pipeline pro správu dokumentů. Pokud narazíte na nějaké problémy, zanechte komentář níže — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

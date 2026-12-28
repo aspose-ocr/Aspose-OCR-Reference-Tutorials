@@ -23,10 +23,6 @@ title: Jak spustit OCR v C# – Kompletní průvodce s Aspose OCR
 url: /cs/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR v C# – Kompletní průvodce s Aspose OCR
 
 Už jste se někdy ptali, **jak spustit OCR** na fotografii a získat z ní text, aniž byste si trhali vlasy? Nejste v tom sami. Ať už digitalizujete faktury, skenujete účtenky nebo jen chcete vytvořit prohledávatelný PDF, extrakce textu z obrázku je každodenní potřebou mnoha vývojářů.  
@@ -243,8 +239,3 @@ Probrali jsme **jak spustit OCR** na obrázku pomocí Aspose OCR, od inicializac
 Další kroky? Zkuste zpracovávat PDF stránky, experimentujte s různými jazyky (nastavte `ocrEngine.Config.Language = "spa"` pro španělštinu) nebo integrujte tento tok do webového API, které zpracovává nahrané soubory za běhu. Možnosti jsou neomezené a s nástroji, které jsme probírali, jste dobře vybaveni pro jakýkoli OCR úkol.
 
 Šťastné kódování a ať je váš text vždy čistý a OCR rychlé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

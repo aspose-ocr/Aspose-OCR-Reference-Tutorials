@@ -33,10 +33,6 @@ title: Как выполнять OCR рукописного текста в Pyth
 url: /ru/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознавать рукописный текст в Python – OCR рукописных заметок
 
 Когда‑то задавались вопросом **как распознавать рукописный текст** прямо с фотографии вашей тетради? Вы не одиноки. Во многих проектах — будь то оцифровка протоколов встреч или создание приложения для заметок — **распознавание рукописного текста** является тем недостающим элементом, который превращает неупорядоченное изображение в данные, доступные для поиска.
@@ -228,8 +224,3 @@ if __name__ == "__main__":
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

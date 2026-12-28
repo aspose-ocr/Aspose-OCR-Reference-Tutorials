@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazu w Pythonie – Przewodnik po wielojęzyczn
 url: /pl/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wyodrębnianie tekstu z obrazu w Pythonie – Przewodnik po wielojęzycznym OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, która biblioteka poradzi sobie ze stronami zawierającymi wiele języków? Nie jesteś sam. W wielu rzeczywistych aplikacjach — myśl o przetwarzaniu faktur, monitoringu mediów społecznościowych czy archiwizacji dokumentów wielojęzycznych — natrafisz na obrazy zawierające zarówno znaki łacińskie, jak i cyrylicę.
@@ -222,8 +218,3 @@ Miłego kodowania i niech Twoje potoki OCR będą zawsze precyzyjne!
 ---  
 
 ![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "przykład wyodrębniania tekstu z obrazu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

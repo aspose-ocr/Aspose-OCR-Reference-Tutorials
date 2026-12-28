@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása PNG-ből – Teljes Java útmutató
 url: /hu/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása PNG‑ből – Teljes Java útmutató
 
 Szükséged volt már **kereshető pdf** létrehozására egy beolvasott képből, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a falba a dokumentumkezelő folyamatok építése során. A jó hír? Néhány Java‑sorral és az Aspose OCR‑rel **convert image to pdf**, beágyazhatod a rejtett szöveget, és egy tökéletesen kereshető dokumentumot kapsz.
@@ -193,8 +189,3 @@ Most megmutattuk, hogyan **create searchable pdf**-t készíthetsz PNG‑ből Ja
 Mi a következő? Próbáld meg egy köteg beolvasott számlát egy ciklusba betáplálni, tárold a rejtett szöveget egy adatbázisban a teljes szöveges kereséshez, vagy kísérletezz különböző nyelvekkel és kép‑előfeldolgozási technikákkal. Ugyanez a minta más formátumokra is működik – csak cseréld ki a bemeneti fájlt, és máris **image to searchable pdf**-t tudsz készíteni.
 
 Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

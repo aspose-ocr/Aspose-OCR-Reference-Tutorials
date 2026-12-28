@@ -22,10 +22,6 @@ title: 在 C# 中建立可搜尋的 PDF – 完整指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立可搜尋的 PDF – 完整指南
 
 是否曾需要 **建立可搜尋的 PDF**，卻不知從何下手？你並不孤單。無論是法律檔案、研究圖書館，或是個人筆記，將點陣 PDF 轉換成可搜尋的 PDF 都是必備技能。
@@ -203,8 +199,3 @@ A: OCR 引擎會自動跳過已有可選取文字的頁面，以節省時間。�
 接下來的步驟？可嘗試加入自訂字型以提升 OCR 準確度，或將工作流程整合至 Web API，讓使用者上傳掃描檔即時取得可搜尋的 PDF。亦可探索其他 Aspose 元件，如 `Aspose.PDF`，用於 OCR 後的合併、分割或蓋章等操作。
 
 祝開發順利，願你的 PDF 永遠可搜尋！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

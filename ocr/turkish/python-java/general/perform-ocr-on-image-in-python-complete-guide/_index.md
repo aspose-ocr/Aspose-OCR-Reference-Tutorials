@@ -30,10 +30,6 @@ title: Python’da Görüntü Üzerinde OCR Yapma – Tam Kılavuz
 url: /tr/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Yapma – Python ile Tam Kılavuz
 
 Hiç **görüntüde OCR gerçekleştirme** ihtiyacı duydunuz mu ama ilk satırda takıldınız mı? Yalnız değilsiniz. Bu rehberde **OCR için görüntü yükleme**, hafif bir **OCR engine** kurma ve sadece birkaç komutla **PNG'den metin tanıma** işlemini nasıl yapacağınızı adım adım göstereceğiz.
@@ -195,14 +191,8 @@ Sorularınız veya işbirliği etmeyen tuhaf bir görüntünüz varsa, aşağıy
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Görüntüyü Metne Dönüştür – URL'den Görüntüde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Görüntüde OCR için Dikdörtgenler Hazırlayarak Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

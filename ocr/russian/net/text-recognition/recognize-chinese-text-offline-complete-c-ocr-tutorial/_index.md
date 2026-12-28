@@ -23,10 +23,6 @@ title: Распознавание китайского текста офлайн
 url: /ru/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание китайского текста офлайн – Полный C# OCR‑урок
 
 Когда‑то вам нужно было **распознать китайский текст** из отсканированного PNG, но ваше приложение работает на машине без интернета? Вы не одиноки. Во многих корпоративных сценариях — например, на изолированных серверах или полевых устройствах — использование облачных сервисов просто невозможно.  
@@ -203,8 +199,3 @@ class OfflineExample
 ![пример распознавания китайского текста](/images/recognize-chinese-text.png "Скриншот, показывающий вывод распознавания китайского текста в консоли")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Görüntüyü Düzeltme – GPU Hızlandırmalı OCR Rehberi
 url: /tr/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Düzeltme – GPU Hızlandırmalı OCR Kılavuzu
 
 Makbuzlarınız eğik bir açıyla geldiğinde **görüntüyü nasıl düzeltirsiniz** diye hiç merak ettiniz mi? Tek başınıza değilsiniz; eğik bir fotoğraf, tamamen okunabilir bir makbuzu karışık bir hale getirebilir. İyi haber şu ki, birkaç satır Python kodu ile otomatik olarak düzeltme, kontrastı artırma ve temiz düz metin çıkarma işlemlerini yapabilirsiniz—manuel Photoshop müdahalesine gerek yok.  
@@ -200,8 +196,3 @@ GPU hızlandırmalı bir OCR motoru kullanarak **görüntüyü nasıl düzeltirs
 Kendi makbuzlarınızla deneyin, kontrast seviyesini ayarlayın ve OCR’un ağır işini yapmasına izin verin. Bir sorunla karşılaşırsanız, yukarıdaki kenar‑durum tablosuna geri dönün—çoğu sorun sadece bir ayar değişikliğiyle çözülür.
 
 Kodlamanın tadını çıkarın, ve görüntüleriniz her zaman düz ve parlak olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

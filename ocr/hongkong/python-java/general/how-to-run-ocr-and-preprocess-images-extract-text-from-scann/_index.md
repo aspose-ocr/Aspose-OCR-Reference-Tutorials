@@ -20,10 +20,6 @@ title: 如何執行 OCR 及圖像預處理 – 從掃描表格提取文字
 url: /zh-hant/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何執行 OCR – 完整的圖像文字提取指南
 
 有沒有想過 **如何執行 OCR** 在雜亂的掃描表格上，並取得乾淨、可搜尋的文字？你並非唯一有此疑問的人。在許多實務專案中，原始影像充斥斑點、光線不均以及其他會讓即時 OCR 表現不佳的因素。  
@@ -172,8 +168,3 @@ Amount: $123.45
 我們已完整說明 **如何執行 OCR**，展示 **如何前處理影像** 以 **降低雜訊**，並以乾淨、可重現的腳本示範 **如何從影像抽取文字**。關鍵是什麼？只要使用二值化與中值模糊這兩個簡單濾鏡，即可將雜訊掃描轉為可靠的資料來源，為你節省大量手動清理的時間。
 
 把腳本套用到自己的文件上，調整閾值，觀察準確度提升。當你準備好時，可探索批次處理或將輸出整合至資料庫，以建立可搜尋的檔案庫。祝編程愉快，願你的 OCR 永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

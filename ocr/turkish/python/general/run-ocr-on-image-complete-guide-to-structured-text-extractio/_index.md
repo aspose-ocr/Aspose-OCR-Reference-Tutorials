@@ -23,10 +23,6 @@ title: Görüntüde OCR Çalıştırma – Yapılandırılmış Metin Çıkarma 
 url: /tr/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Çalıştırma – Yapılandırılmış Metin Çıkarma İçin Tam Kılavuz
 
 Hiç **run OCR on image** dosyalarını çalıştırmanız gerekti ama her kelimenin tam konumunu nasıl koruyacağınızdan emin değildiniz? Yalnız değilsiniz. Birçok projede—makbuz tarama, form dijitalleştirme veya UI testi—yalnız ham metni değil, aynı zamanda her satırın resimde nerede olduğunu gösteren sınırlama kutularına da ihtiyacınız var.  
@@ -247,8 +243,3 @@ Artık **run OCR on image** ve **extract text with coordinates** işlemlerini **
 Sırada ne var? `aocr` motorunu başka bir kütüphane (Tesseract, EasyOCR) ile değiştirip yapılandırılmış çıktılarının nasıl farklılaştığını görün. Yazım denetimi veya özel regex filtreleri gibi farklı post‑processing stratejileriyle alanınız için doğruluğu artırın. Daha büyük bir veri akışı kuruyorsanız, `(text, bounds)` çiftlerini ilerideki analizler için bir veritabanında saklamayı düşünün.
 
 İyi kodlamalar, ve OCR projeleriniz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

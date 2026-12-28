@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah demi Langk
 url: /id/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑demi‑Langkah
 
 Butuh **ekstrak teks dari gambar** dengan cepat? Anda tidak sendirian—para pengembang terus berjuang dengan pemindaian berisik, kwitansi, dan faktur. Dalam tutorial ini kami akan membahas solusi lengkap yang tidak hanya menunjukkan cara *ekstrak teks dari gambar* tetapi juga mendemonstrasikan cara **mendefinisikan region of interest**, **memuat gambar untuk OCR**, dan mengambil baris tepat yang Anda butuhkan dari sebuah faktur.  
@@ -197,8 +193,3 @@ Siap untuk langkah berikutnya? Coba integrasikan skrip ini ke dalam API Flask se
 Selamat coding, semoga teks yang Anda ekstrak selalu bersih!  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Alur untuk mengekstrak teks dari gambar menggunakan Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

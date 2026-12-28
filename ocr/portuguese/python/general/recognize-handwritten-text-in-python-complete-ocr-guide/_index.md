@@ -46,10 +46,6 @@ title: reconheça texto manuscrito em Python – Guia completo de OCR
 url: /pt/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto manuscrito em Python – Guia Completo de OCR
 
 Já precisou **reconhecer texto manuscrito** a partir de uma foto dos seus rabiscos de reunião, mas não sabia qual biblioteca usar? Você não está sozinho. No mundo da digitalização de anotações, transformar um esboço rápido em texto pesquisável pode parecer mágica — até que você vê o código em ação.
@@ -242,8 +238,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

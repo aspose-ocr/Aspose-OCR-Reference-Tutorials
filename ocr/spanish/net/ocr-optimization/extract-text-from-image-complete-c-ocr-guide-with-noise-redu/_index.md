@@ -23,10 +23,6 @@ title: Extraer texto de una imagen – Guía completa de OCR en C# con reducció
 url: /es/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen – Guía completa de OCR en C#
 
 ¿Alguna vez necesitaste **extraer texto de una imagen** pero los resultados estaban llenos de errores? Tal vez la foto estaba un poco temblorosa, el fondo ruidoso o el texto ligeramente inclinado. En mi experiencia, esas pequeñas imperfecciones son los mayores culpables de los malos resultados de OCR. ¿La buena noticia? Con unos pocos pasos de preprocesamiento —como aplicar reducción de ruido y corrección de inclinación— puedes **mejorar drásticamente la precisión del OCR** sin cambiar una sola línea de código de reconocimiento.
@@ -249,8 +245,3 @@ Acabamos de **extraer texto de una imagen** usando Aspose.OCR, demostramos cómo
 ¿Tienes preguntas o encontraste un caso límite curioso? Deja un comentario abajo; estaré encantado de ayudarte a afinar el flujo de trabajo. ¡Feliz codificación, y que tu OCR sea siempre cristalino!
 
 ![Diagrama que muestra la tubería de preprocesamiento OCR – extraer texto de imagen después de reducción de ruido, umbral adaptativo y corrección de inclinación](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

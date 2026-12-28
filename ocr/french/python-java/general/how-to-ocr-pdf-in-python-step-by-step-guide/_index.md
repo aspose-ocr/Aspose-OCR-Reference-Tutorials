@@ -24,10 +24,6 @@ title: Comment faire de l’OCR d’un PDF en Python – Guide étape par étape
 url: /fr/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR de PDF en Python – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment faire de l'OCR de PDF** lorsqu'un fichier n'est qu'une image d'une page ? Vous n'êtes pas seul. Dans ce tutoriel, nous passerons en revue les étapes exactes pour faire de l'OCR de fichiers PDF, extraire du texte d'un PDF et transformer un PDF numérisé en texte recherchable — le tout avec du code Python simple.
@@ -210,8 +206,3 @@ Vous devriez voir une sortie console confirmant le texte de chaque page ainsi qu
 ## Conclusion
 
 Nous avons couvert **comment faire de l'OCR de PDF** avec Python, démontré une méthode propre pour **ocr pdf with python**, montré comment **extraire du texte d'un PDF**, expliqué les mécanismes derrière **reconnaître du texte à partir d'un PDF**, et enfin fourni un extrait prêt à l'emploi qui **convertit un PDF numérisé en texte**. L'ensemble du processus est encapsulé
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

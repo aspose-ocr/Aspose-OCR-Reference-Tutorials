@@ -54,10 +54,6 @@ title: Comment activer le GPU pour Java OCR – Reconnaître le texte à partir 
 url: /fr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer le GPU pour l'OCR Java – reconnaître du texte à partir d'une image
 
 Vous vous êtes déjà demandé **comment activer le GPU** lors de l'OCR en Java ? Vous n'êtes pas seul — de nombreux développeurs rencontrent un plafond de performance lorsqu'ils traitent de gros documents haute résolution comme des factures. La bonne nouvelle ? Avec Aspose OCR, il suffit d'actionner un seul interrupteur et de laisser la carte graphique faire le gros du travail. Dans ce tutoriel, nous parcourrons un **exemple java ocr** qui charge une image, active le traitement GPU et extrait le texte d'une facture en un éclair.
@@ -285,11 +281,3 @@ R : Il n’y a pas de limite stricte, mais le traitement de très gros lots pe
 - [Extract Text From Image Java Complete Ocr Guide](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

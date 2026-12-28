@@ -23,10 +23,6 @@ title: Vytvořte prohledávatelný PDF pomocí Javy – krok za krokem
 url: /cs/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF pomocí Javy – kompletní tutoriál
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** z papírového skenu, ale nebyli jste si jisti, kde začít? Nejste v tom sami; nespočet vývojářů narazilo na tuto překážku, když jejich pracovní postup vyžaduje textově prohledávatelné dokumenty místo statických obrázků. Dobrá zpráva? Několika řádky Javy a Aspose OCR můžete převést jakékoli naskenované PDF na plně prohledávatelné – bez nutnosti ručních OCR nástrojů.
@@ -197,8 +193,3 @@ Nyní víte, jak **create searchable PDF** soubory v Javě pomocí Aspose OCR.
 Jste připraveni na další krok? Prozkoumejte **how to convert pdf** do dalších formátů (DOCX, HTML) s Aspose PDF, nebo se ponořte hlouběji do **extract text from pdf** pro úlohy zpracování přirozeného jazyka. Prohledávatelná PDF, která dnes vytvoříte, se stanou základem pro výkonné vyhledávače, skripty pro data‑mining a přístupné archivní dokumenty zítra.
 
 Šťastné kódování a ať jsou vaše PDF vždy prohledávatelná!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

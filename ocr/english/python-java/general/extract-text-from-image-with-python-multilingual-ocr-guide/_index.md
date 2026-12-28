@@ -22,10 +22,6 @@ title: extract text from image with Python – Multilingual OCR Guide
 url: /python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image with Python – Multilingual OCR Guide
 
 Ever needed to **extract text from image** but weren’t sure which library could handle mixed‑language pages? You’re not alone. In many real‑world apps—think invoice processing, social‑media monitoring, or multilingual document archiving—you’ll run into pictures that contain both Latin and Cyrillic characters.  
@@ -219,8 +215,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 ---  
 
 ![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

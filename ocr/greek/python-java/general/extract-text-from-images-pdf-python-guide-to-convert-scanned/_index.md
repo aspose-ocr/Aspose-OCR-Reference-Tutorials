@@ -33,10 +33,6 @@ title: Εξαγωγή κειμένου από εικόνες PDF – Οδηγό�
 url: /el/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PDF Εικόνων – Οδηγός Python για τη Μετατροπή Σαρωμένων Εγγράφων σε Κείμενο
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από pdf εικόνων** χωρίς να ξοδεύετε ώρες ξαναπληκτρολόγηση; Σε αυτόν τον οδηγό θα σας δείξουμε πώς να **μετατρέψετε σαρωμένα έγγραφα σε κείμενο** χρησιμοποιώντας μια απλή ασύγχρονη ροή εργασίας OCR σε Python.  
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας Λειτουργία OCR σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας Aspose.OCR – Επιτρεπόμενοι Χαρακτήρες](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

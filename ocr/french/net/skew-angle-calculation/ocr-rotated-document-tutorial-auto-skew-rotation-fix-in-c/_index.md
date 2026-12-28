@@ -34,10 +34,6 @@ title: Tutoriel OCR de document pivoté – Correction automatique de l’inclin
 url: /fr/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel OCR Document Tourné – Guide complet pour les développeurs C#
 
 Vous êtes déjà tombé sur un **tutoriel OCR document tourné** lorsqu’un formulaire numérisé arrive de travers ou incliné ? Vous n’êtes pas seul. Ces images bancales peuvent ruiner une extraction de texte propre, mais la bonne nouvelle, c’est qu’Aspose OCR peut redresser les choses automatiquement.
@@ -266,14 +262,8 @@ Des questions sur la gestion des PDF, des TIFF multi‑pages, ou l’intégratio
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas‑à‑pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

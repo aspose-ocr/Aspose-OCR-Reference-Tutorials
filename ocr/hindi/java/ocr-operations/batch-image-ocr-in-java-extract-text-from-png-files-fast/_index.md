@@ -23,10 +23,6 @@ title: जावा में बैच इमेज OCR – PNG फ़ाइल
 url: /hi/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch Image OCR in Java – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें
 
 क्या आपको कभी **batch image OCR** को PNG स्कैन की फ़ोल्डर पर चलाने की ज़रूरत पड़ी है लेकिन गति को लेकर चिंतित रहे हैं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—इनवॉइस डिजिटाइज़ेशन, स्कैन की गई पुस्तकों का अभिलेख, या रसीदों की प्रोसेसिंग—में डेवलपर्स को **PNG से टेक्स्ट निकालना** जल्दी और भरोसेमंद तरीके से करना पड़ता है।  
@@ -227,8 +223,3 @@ lic.setLicense("Aspose.OCR.Java.lic");
 Happy coding, and may your text extraction be swift and spot‑on! 
 
 ![एकाधिक PNG फ़ाइलों को संभालते हुए समानांतर OCR कार्यकर्ताओं का आरेख](/images/batch-ocr-diagram.png){: .center alt="बैच इमेज OCR प्रोसेसिंग डायग्राम"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: ทำ OCR บนรูปภาพ – คู่มือขั้นต
 url: /th/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพ – การสอนเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้อง **ทำ OCR บนรูปภาพ** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนหรือจะได้ผลลัพธ์ที่เชื่อถือได้หรือไม่? คุณไม่ได้อยู่คนเดียว ในคู่มือนี้เราจะพาคุณผ่านทุกขั้นตอนที่จำเป็นเพื่อ **ดึงข้อความจากรูปภาพ** ตั้งแต่การโหลดรูปจนถึงการปรับตัวเลือกภาษาเพื่อที่คุณจะ **ปรับปรุงความแม่นยำของ OCR** ในทุกขั้นตอน
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 | **ภาษาไม่ตรง** | ภาษาเริ่มต้นอาจตั้งเป็นอื่นที่ไม่ใช่อังกฤษ | เรียก `engine.setLanguage("eng")` ก่อน `recognize()` |
 | **พจนานุกรมขาดคำ** | คำเฉพาะด้านกลายเป็นอักขระผิด | เพิ่มคำผ่าน `setDictionary` ตามขั้นตอนที่ 3 |
 | **อักขระใน blacklist ทำให้** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

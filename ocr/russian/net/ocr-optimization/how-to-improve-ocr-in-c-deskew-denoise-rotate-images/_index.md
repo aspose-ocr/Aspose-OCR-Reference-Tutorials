@@ -24,10 +24,6 @@ title: Как улучшить OCR в C# – выравнивание, удал�
 url: /ru/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить OCR в C# – выравнивание, удаление шума и вращение изображений
 
 Когда‑нибудь задумывались **how to improve OCR** результаты при работе с неровными, зернистыми сканами? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда OCR‑движок возвращает бессмыслицу из‑за наклона исходного изображения или множества пятен. Хорошая новость? Всего несколькими строками C# вы можете автоматически выпрямить страницу, избавиться от шума и повысить точность распознавания.
@@ -210,8 +206,3 @@ A: Да, такие библиотеки, как Tesseract, можно комб�
 ---
 
 Вот и всё! Теперь у вас есть надёжный, готовый к продакшну подход к **how to improve OCR** в C#. Поиграйте с настройками, добавьте ещё несколько изображений и наблюдайте, как растёт качество распознавания. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

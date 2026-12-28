@@ -63,10 +63,6 @@ title: Come rimuovere l'inclinazione di un'immagine per OCR – guida completa a
 url: /it/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine per OCR – guida completa di pre‑processing Java
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** prima di inviarla a un motore OCR? Non sei solo. In molti progetti reali—pensa a fatture scannerizzate, moduli scritti a mano o archivi di vecchi giornali—una scansione storta può compromettere l'accuratezza del riconoscimento. La buona notizia? Con poche righe di Java e la libreria Aspose OCR, puoi raddrizzare, pulire e binarizzare le tue immagini in modo che il motore OCR le legga come un professionista.
@@ -241,11 +237,6 @@ Se hai incontrato difficoltà o hai idee per ulteriori miglioramenti, lascia un 
 **Testato con:** Aspose.OCR 23.12 per Java  
 **Autore:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -259,11 +250,3 @@ Se hai incontrato difficoltà o hai idee per ulteriori miglioramenti, lascia un 
 - [Preprocessa l'immagine OCR in Java per aumentare l'accuratezza ed estrarre testo](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Riduci il rumore dell'immagine in OCR con Aspose – Guida completa Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Calcola l'angolo di inclinazione con Aspose OCR Java – Guida completa](/ocr/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

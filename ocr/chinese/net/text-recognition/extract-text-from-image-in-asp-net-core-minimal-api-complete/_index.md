@@ -54,10 +54,6 @@ title: 在 ASP.NET Core Minimal API 中从图像提取文本 – 完整指南
 url: /zh/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 ASP.NET Core Minimal API 中提取图像文本 – 完整指南
 
 是否曾想过在不使用重量级框架的情况下**从图像中提取文本**？你并不孤单。许多开发者需要一种快速方式，让用户上传图片并返回原始字符，无论是扫描收据、数字化手写笔记，还是为搜索索引提供支持。
@@ -295,8 +291,3 @@ app.Run();
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

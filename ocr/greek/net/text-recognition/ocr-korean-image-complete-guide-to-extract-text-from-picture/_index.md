@@ -25,10 +25,6 @@ title: 'OCR Κορεακής Εικόνας: Πλήρης Οδηγός για τ
 url: /el/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Κορεακής Εικόνας – Πλήρης Οδηγός για την Εξαγωγή Κειμένου από Εικόνες
 
 Έχετε ποτέ χρειαστεί να **OCR Korean image** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να διαχειριστεί το Hangul αξιόπιστα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να **how to extract text** από κορεακές πινακίδες, μενού ή σαρωμένα έγγραφα.  
@@ -226,8 +222,3 @@ namespace OcrKoreanDemo
 **Έτοιμοι για επόμενη βήμα;** Δοκιμάστε να αντικαταστήσετε το `Language.Korean` με `Language.Arabic` ή `Language.Tamil` για να δείτε πώς η ίδια διαδικασία **recognize text from image** λειτουργεί σε άλλα αλφάβητα. Ή πειραματιστείτε με τις ιδιότητες `ocrEngine.Config` για να βελτιώσετε την απόδοση σε θορυβώδεις σαρώσεις.
 
 Καλή προγραμματιστική, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα καθαρά και ακριβή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

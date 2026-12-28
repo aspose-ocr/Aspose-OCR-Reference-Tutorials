@@ -24,10 +24,6 @@ title: Jak povolit GPU pro OCR v C# – Rozpoznávání textu
 url: /cs/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro OCR v C# – Rozpoznání textu
 
 Už jste se někdy zamýšleli **jak povolit GPU** pro OCR, když potřebujete rozpoznat text z obrazových souborů? Nejste sami – vývojáři neustále narazí na pomalé rozpoznávání založené na CPU, zejména u velkých účtenek nebo vysoce rozlišených skenů. Dobrá zpráva? S několika řádky C# můžete přepnout režim, říct enginu, aby běžel na GPU, a dokonce omezit jeho využití paměti.
@@ -261,8 +257,3 @@ Právě jste si osvojili **jak povolit GPU** pro OCR v C# a naučili se **rozpoz
 Vyzkoušejte ho, upravte limit paměti podle vašeho hardwaru a sledujte nárůst rychlosti. Až budete připraveni, ponořte se do předzpracování nebo dávkového zpracování, abyste z jednojazdného demoa proměnili v enterprise řešení.
 
 Šťastné programování, a ať
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

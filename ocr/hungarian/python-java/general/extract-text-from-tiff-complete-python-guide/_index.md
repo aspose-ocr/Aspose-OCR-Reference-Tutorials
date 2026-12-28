@@ -19,10 +19,6 @@ title: Szöveg kinyerése TIFF-ből – Teljes Python útmutató
 url: /hu/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése TIFF‑ből – Teljes Python útmutató
 
 Szükséged van **szöveg kinyerésére TIFF** képekből a Python projektedben? Ez az útmutató megmutatja, hogyan **konvertálj TIFF‑et szöveggé** az Aspose OCR könyvtár segítségével, és mindezt úgy, hogy még egy kezdő is követhesse.  
@@ -259,8 +255,3 @@ Kérdésed van a skálázással, licenceléssel vagy felhő tárolóval való in
 ![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "Extract text from TIFF using Python")
 
 *Kép alt szöveg: Szöveg kinyerése TIFF‑ből Python segítségével*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

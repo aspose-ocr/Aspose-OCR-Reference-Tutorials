@@ -24,10 +24,6 @@ title: Jak naprawić błędy OCR – wyodrębnić tekst z obrazu przy użyciu As
 url: /pl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić błędy OCR – wyodrębnić tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku
 
 Jeśli kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu** w projekcie Python i musiałeś zmagać się z niechlujnym wynikiem OCR, jesteś we właściwym miejscu. W wielu scenariuszach automatyzacji — przetwarzanie faktur, skanowanie paragonów czy digitalizacja dokumentów historycznych — pierwszym wyzwaniem jest przekształcenie zdjęcia w czysty, przeszukiwalny tekst. Ten samouczek pokazuje **jak poprawić błędy OCR** przy użyciu AI‑napędzanego sprawdzania pisowni Aspose, a także omawia niezbędne kroki do **załadowania obrazu do OCR** i uzyskania wiarygodnych wyników.
@@ -201,11 +197,6 @@ O: Tak. Użyj `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"]
 ---
 
 ![Extract text from image example](extract_text_image.png "Extract text from image with Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

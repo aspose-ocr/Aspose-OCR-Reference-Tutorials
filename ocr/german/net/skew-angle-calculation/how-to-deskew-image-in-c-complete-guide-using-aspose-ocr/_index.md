@@ -24,10 +24,6 @@ title: Wie man ein Bild in C# entzerrt – kompletter Leitfaden mit Aspose OCR
 url: /de/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in C# entneigt – Vollständige Anleitung mit Aspose OCR
 
 Haben Sie sich schon einmal gefragt, **wie man Bilddateien entneigt**, die von einem Scanner schräg eingescannt wurden? Sie sind nicht allein – viele Entwickler stoßen darauf, wenn sie Text aus Quittungen, Rechnungen oder handschriftlichen Notizen extrahieren wollen. Die gute Nachricht: Mit Aspose OCR können Sie die Bildrotation korrigieren und sauberen, durchsuchbaren Text mit nur wenigen Zeilen Code erhalten.
@@ -214,8 +210,3 @@ Mögliche nächste Schritte:
 - Experimentieren mit verschiedenen OCR‑Einstellungen wie `ocrEngine.Settings.Language` oder `ocrEngine.Settings.RecognitionMode`, um die Genauigkeit für nicht‑englische Dokumente zu verbessern.  
 
 Probieren Sie es aus, passen Sie die Einstellungen an und lassen Sie die Engine die schwere Arbeit übernehmen. Wie immer, wenn Sie auf ein Problem stoßen oder eine clevere Optimierung teilen möchten, hinterlassen Sie einen Kommentar unten. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

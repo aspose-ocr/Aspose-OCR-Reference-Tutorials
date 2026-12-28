@@ -47,10 +47,6 @@ title: Trích xuất văn bản từ hình ảnh java bằng Aspose OCR – hư�
 url: /vi/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh java bằng Aspose OCR – hướng dẫn
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng lại phải phân tích toàn bộ bức tranh, lãng phí tài nguyên CPU và nhận được kết quả nhiễu à? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét hoá đơn, máy đọc hộ chiếu, hoặc các biểu mẫu nhập dữ liệu—bạn chỉ quan tâm đến một vài trường, không phải toàn bộ canvas.  
@@ -299,8 +295,3 @@ A: Có. Aspose OCR cung cấp bản dùng thử miễn phí, nhưng cần giấy
 - [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR Chế độ phát hiện khu vực](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Tiền xử lý hình ảnh OCR trong Java tăng độ chính xác Trích xuất văn bản](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Phát hiện ngôn ngữ hình ảnh với Aspose OCR Java Hướng dẫn](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

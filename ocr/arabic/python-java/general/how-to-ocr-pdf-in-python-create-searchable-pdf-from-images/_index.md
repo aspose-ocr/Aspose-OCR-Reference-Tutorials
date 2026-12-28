@@ -47,10 +47,6 @@ title: كيفية إجراء OCR لملف PDF باستخدام بايثون – 
 url: /ar/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PDF إلى نص قابل للبحث – تحويل الصور الممسوحة ضوئياً إلى ملفات PDF قابلة للبحث
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR لملفات PDF** عندما يكون لديك فقط صورة ممسوحة ضوئيًا لفاتورة أو إيصال؟ لست وحدك. في العديد من المكاتب تصل الأوراق الواردة كملفات PNG أو JPEG مسطحة، والخطوة التالية—جعل المحتوى قابلًا للبحث—تبدو كصندوق أسود.
@@ -285,8 +281,3 @@ if __name__ == "__main__":
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

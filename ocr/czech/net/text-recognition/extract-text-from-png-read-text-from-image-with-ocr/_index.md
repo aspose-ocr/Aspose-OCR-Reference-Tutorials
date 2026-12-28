@@ -22,10 +22,6 @@ title: Extrahovat text z PNG – Číst text z obrázku pomocí OCR
 url: /cs/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z PNG – Číst text z obrázku pomocí OCR
 
 Už jste někdy potřebovali **extrahovat text z PNG**, ale nebyli jste si jisti, která knihovna vám poskytne spolehlivé výsledky? Nejste v tom jediní — vývojáři se stále ptají: „Jak přečíst text ze souborů obrázků, jako jsou účtenky, aniž bychom psali vlastní neuronovou síť?“ Dobrou zprávou je, že Aspose OCR za vás udělá těžkou práci a můžete dokonce zapnout GPU pro zvýšení rychlosti.
@@ -250,8 +246,3 @@ Probrali jsme, jak **extrahovat text z PNG** souborů pomocí Aspose OCR, ukáza
 Neváhejte experimentovat — OCR je překvapivě flexibilní nástroj, jakmile znáte správné nastavení. Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte referenci Aspose OCR API pro podrobnější informace.
 
 Šťastné kódování a užijte si převod těch neústupných PNG účtenek na prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

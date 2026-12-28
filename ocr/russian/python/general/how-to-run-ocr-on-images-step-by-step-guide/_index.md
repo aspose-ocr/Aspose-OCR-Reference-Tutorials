@@ -24,10 +24,6 @@ title: Как запустить OCR на изображениях – поша�
 url: /ru/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как запустить OCR – Полный учебник по точному извлечению текста
 
 Вы когда‑нибудь задумывались **как запустить OCR** на скриншоте, полном опечаток? Вы не одиноки. Во многих проектах разработчикам нужно получить чистый, индексируемый текст из отсканированных документов, чеков или даже мемов, а необработанный вывод может быть беспорядочным. Хорошая новость? С несколькими строками Python вы можете загрузить изображение, запустить OCR‑движок и затем улучшить результаты с помощью AI‑усиленного пост‑процессора.  
@@ -186,8 +182,3 @@ python ocr_demo.py
 Удачной разработки! 🚀
 
 ![пример запуска OCR](https://example.com/ocr-demo.png "пример запуска OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Načtení obrázku pro OCR pomocí Aspose OCR Java – Kompletní průvod
 url: /cs/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení obrázku pro OCR pomocí Aspose OCR Java – Kompletní průvodce
 
 Potřebujete **načíst obrázek pro OCR** v Java aplikaci? Nejste jediní, kdo nad tím přemýšlí. Naštěstí Aspose OCR pro Java celý proces téměř zjednodušuje, zejména když do toho přidáte opravu pravopisu.
@@ -170,8 +166,3 @@ Co dál? Zkuste zaměnit `OcrLanguage.ENGLISH` za jiný jazyk, experimentujte s 
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat text z obrázku v Javě pomocí Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

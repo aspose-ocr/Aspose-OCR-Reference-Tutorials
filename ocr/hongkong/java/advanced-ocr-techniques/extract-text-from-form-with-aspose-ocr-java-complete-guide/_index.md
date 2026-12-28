@@ -48,10 +48,6 @@ title: 使用 Aspose OCR Java 從表格提取文字 – 完整指南
 url: /zh-hant/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR Java 從表單提取文字 – 完整指南
 
 是否曾需要 **從表單提取文字**，但不確定如何只針對您關心的欄位？您並不孤單——大多數開發者在掃描表單帶有雜訊背景或不需要的邊緣時都會遇到同樣的問題。好消息是？使用 Aspose OCR for Java，您可以精準定位特定矩形，自動校正旋轉，並在幾行程式碼內提取乾淨的文字。
@@ -229,8 +225,3 @@ John Doe
 - [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR 偵測區域模式在 Java 中提取影像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

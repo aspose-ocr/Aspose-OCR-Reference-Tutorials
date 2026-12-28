@@ -60,10 +60,6 @@ title: Java에서 검색 가능한 PDF 만들기 – 전체 Aspose OCR 가이드
 url: /ko/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 검색 가능한 PDF 만들기 – 전체 Aspose OCR 가이드
 
 Java에서 수십 개의 명령줄 도구를 사용하지 않고 바로 **searchable PDF** 파일을 만드는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스캔된 PDF를 텍스트 검색이 가능한 문서로 변환해야 할 때, 특히 원본 PDF가 여러 페이지에 걸쳐 있을 때 벽에 부딪히곤 합니다.
@@ -264,8 +260,3 @@ public class FullFeatureDemo {
 - [PDF 텍스트 인식 – Aspose.OCR for Java의 OCR 작업](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java에서 PDF 문서 OCR 인식](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR for Java에서 PDF 문서 OCR 인식 (스페인어)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

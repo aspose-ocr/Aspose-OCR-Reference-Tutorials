@@ -25,10 +25,6 @@ title: Jak použít OCR v C# – Extrahovat čistý text z obrázků
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Extrahovat prostý text z obrázků
 
 Už jste se někdy zamýšleli **jak používat OCR** v .NET projektu, aniž byste se museli potýkat s nativními knihovnami? Možná máte složku naskenovaných účtenek, několik snímků obrazovky s cyrilskými popisky, nebo jen potřebujete vytáhnout text z JPEG pro rychlou analýzu. Dobrou zprávou je, že Aspose OCR dělá celý proces hračkou.
@@ -222,8 +218,3 @@ foreach (var line in ocrResult.Lines)
 Právě jsme prošli **jak používat OCR** v C# k **extrahování prostého textu** z JPEG, ukázali kroky **načíst obrázek pro OCR**, ukázali, jak **rozpoznat text jpg**, a dokonce vytáhli **cyrilský text** z obrázku. Ukázka je plně funkční, vyžaduje jen jeden NuGet balíček a může být rozšířena pro zpracování vícejazykových dokumentů, dávkových úloh nebo scénářů skenování v reálném čase.
 
 Připraveni na další výzvu? Zkuste vyměnit cyrilský jazyk za arabštinu, experimentujte s příznakem `AutoRotate`, nebo integrujte výstup do vyhledávacího indexu. Možnosti jsou neomezené.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

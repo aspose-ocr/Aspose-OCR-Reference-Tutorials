@@ -24,10 +24,6 @@ title: Wie man ein Bild mit Aspose OCR entschiefet – Vollständige C#‑Anleit
 url: /de/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild mit Aspose OCR entneigt – Vollständige C#‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man ein Bild entneigt**, bevor man es an eine OCR‑Engine übergibt? Sie sind nicht allein – schiefe Scans, aus einem Winkel aufgenommene Fotos oder leicht gekrümmte PDFs können jede Texterkennungs‑Bibliothek aus dem Gleichgewicht bringen.  
@@ -209,8 +205,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, mehrere Bilder zu einer
 Haben Sie Fragen zu einem bestimmten Dateityp oder benötigen Hilfe beim Anpassen des `ContrastBoost`‑Werts? Hinterlassen Sie einen Kommentar unten oder besuchen Sie die Aspose‑Foren. Viel Spaß beim Coden, und möge Ihre OCR immer punktgenau sein!  
 
 ![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram showing original skewed image and deskewed result – how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

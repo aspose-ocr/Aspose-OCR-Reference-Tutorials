@@ -22,10 +22,6 @@ title: C#에서 OCR을 얻는 방법 – 스트림에서 텍스트 인식
 url: /ko/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 가져오기 – 스트림에서 텍스트 인식하기
 
 전체 이미지를 디스크에 저장하지 않고 .NET 앱에서 **OCR를 어떻게 가져올 수 있는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **스트림에서 텍스트를 인식**해야 합니다—예를 들어 네트워크를 통해 도착하는 이미지, 카메라 피드, 혹은 클라우드 스토리지 API를 처리할 때.  
@@ -270,8 +266,3 @@ static async Task<string> OcrFromAsyncStream(OcrEngine engine, Stream asyncSourc
 - Azure Functions 또는 AWS Lambda와 결합하여 서버리스 텍스트 추출 파이프라인을 구축하세요.
 
 코딩을 즐기세요, 그리고 여러분의 스트림이 언제나 선명하고 OCR 결과가 완벽하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,12 +38,6 @@ url: /id/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Halaman Spesifik Java – Tutorial Pengakuan Karakter Optik Java
 
 Jika Anda perlu **mengekstrak teks dari gambar di Java**, terutama ketika Anda hanya peduli pada satu halaman, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.OCR. Kami akan menelusuri penyiapan lingkungan, mengimpor paket yang tepat, dan menulis kode Java yang melakukan **ocr specific page java** secara instan. Pada akhir tutorial Anda akan memahami mengapa menargetkan satu halaman dapat **meningkatkan kinerja OCR**, dan Anda akan memiliki potongan kode yang dapat digunakan kembali untuk proyek apa pun yang membutuhkan ekstraksi teks yang tepat.
@@ -170,10 +164,3 @@ Anda kini telah menguasai **cara melakukan OCR specific page java menggunakan As
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Contoh Aspose OCR Java – Mengenali Garis dalam Gambar](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

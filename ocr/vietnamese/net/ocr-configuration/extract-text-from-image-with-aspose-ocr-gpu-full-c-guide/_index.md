@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR GPU – Hư�
 url: /vi/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh bằng Aspose OCR GPU – Hướng dẫn C# Đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng gặp khó khăn khi hiệu năng trở thành vấn đề? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải cùng một rào cản khi OCR trở thành nút thắt. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách trích xuất văn bản từ hình ảnh bằng runtime GPU của Aspose OCR, tải hình ảnh từ tệp, và thậm chí đặt giới hạn bộ nhớ GPU để kiểm soát tài nguyên chặt chẽ hơn.
@@ -263,8 +259,3 @@ Tiếp theo bạn có thể cân nhắc:
 Hãy tự do điều chỉnh mã cho kịch bản của mình—dù bạn đang xây dựng một pipeline số hoá tài liệu, một ứng dụng dịch thời gian thực, hay một dịch vụ quét biên lai. Những nguyên tắc cơ bản vẫn giống nhau: khởi tạo engine GPU, quản lý bộ nhớ một cách khôn ngoan, và luôn kiểm tra mức tin cậy.
 
 Có câu hỏi hoặc gặp vấn đề? Để lại bình luận bên dưới, chúng ta sẽ cùng nhau khắc phục. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose OCR을 사용한 이미지에서 텍스트 추출 – 완전한 C#
 url: /ko/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 Aspose OCR – 완전한 C# 가이드
 
 이미지에서 **텍스트를 추출**해야 했지만 “실제로 픽셀을 코드에 어떻게 넣지?”라는 질문에 막힌 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 스캐너, 신분증 확인, 혹은 손글씨 메모를 디지털화하는 등 많은 실제 애플리케이션에서 신뢰할 수 있는 OCR 결과는 성공 여부를 가르는 기능입니다.
@@ -220,8 +216,3 @@ class Program
 다음 단계가 준비되셨나요? Tamil 팩을 다른 언어로 교체하거나, 여러 파일을 병렬로 배치 처리해 보세요. 또한 Aspose의 **image preprocessing utilities**를 활용해 까다로운 스캔에서도 정확도를 최대화할 수 있습니다.
 
 문제가 발생하면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: ตัวอย่าง Aspose OCR Java – ดึงข้อควา�
 url: /th/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Aspose OCR Java – ดึงข้อความจากภาพด้วย GPU
 
 เคยสงสัยไหมว่า **extract text from image Java** applications อย่างไรโดยไม่ทำให้ CPU ของคุณทำงานช้าเกินไป? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์จริง—เช่น การสแกนใบเสร็จ, การตรวจสอบบัตรประจำตัว, หรือการเก็บเอกสารจำนวนมาก—คอขวดคือเอนจิน OCR เอง  
@@ -206,8 +202,3 @@ Total          $5.85
 - [วิธีตั้งค่าไลเซนส์และตรวจสอบไลเซนส์ Aspose.OCR ใน Java](/ocr/english/java/ocr-basics/set-license/)  
 - [ดึงข้อความจาก Image Java ด้วยโหมด Detect Areas ของ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)  
 - [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

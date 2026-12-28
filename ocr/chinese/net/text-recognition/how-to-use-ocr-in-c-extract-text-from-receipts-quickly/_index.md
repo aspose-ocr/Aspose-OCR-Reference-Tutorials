@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 快速提取收据文本
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 快速提取收据文本
 
 有没有想过 **how to use OCR** 从杂货收据的照片中直接提取数据？你并不是唯一有这种想法的人。在许多小型企业应用中，瓶颈在于将模糊的 PNG 转换为可实际使用的结构化文本。  
@@ -226,8 +222,3 @@ A: 启动一个 `Parallel.ForEach` 循环并复用同一个 `OcrEngine` 实例 �
 
 **Q: 这能处理倾斜拍摄的手机照片吗？**  
 A: 引擎自带基本的去倾斜功能，但对于严重倾斜的图像，你可能需要先使用图像处理库（例如 OpenCV）进行预处理，将收据校正。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

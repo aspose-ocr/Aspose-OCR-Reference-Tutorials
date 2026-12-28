@@ -23,10 +23,6 @@ title: extrair texto de imagem com Python – Guia de OCR multilíngue
 url: /pt/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrair texto de imagem com Python – Guia de OCR Multilíngue
 
 Já precisou **extrair texto de imagem** mas não tinha certeza de qual biblioteca poderia lidar com páginas de idiomas mistos? Você não está sozinho. Em muitos aplicativos do mundo real—pense em processamento de faturas, monitoramento de redes sociais ou arquivamento de documentos multilíngues—você encontrará imagens que contêm caracteres latinos e cirílicos.  
@@ -220,8 +216,3 @@ Feliz codificação, e que seus pipelines de OCR sejam sempre precisos!
 ---  
 
 ![Captura de tela do texto multilíngue extraído – exemplo de extração de texto de imagem](image-placeholder.png "exemplo de extração de texto de imagem")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

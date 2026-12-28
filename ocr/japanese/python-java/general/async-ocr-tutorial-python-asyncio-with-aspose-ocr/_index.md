@@ -42,10 +42,6 @@ title: 非同期 OCR チュートリアル – Python asyncio と Aspose OCR
 url: /ja/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 非同期 OCR チュートリアル – Python asyncio と Aspose OCR
 
 アプリをブロックせずに光学文字認識（OCR）を実行する方法を考えたことはありますか？ **非同期 OCR チュートリアル** では、Python の `asyncio` と Aspose OCR ライブラリを使用した、ブロックしないテキスト抽出を実際に確認できます。
@@ -230,8 +226,3 @@ async def safe_async_ocr(image_path):
 - [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR チュートリアル – 光学文字認識](/ocr/english/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

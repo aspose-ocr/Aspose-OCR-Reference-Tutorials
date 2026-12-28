@@ -26,10 +26,6 @@ title: Чтение встроенного ресурса в .NET — Пол
 url: /ru/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение встроенного ресурса – Полное руководство по установке лицензии Aspose
 
 Когда‑нибудь вам нужно было **читать встроенный ресурс** во время выполнения и вы задавались вопросом, как лицензировать библиотеку Aspose OCR без жёстко прописанных путей? Вы не одиноки. Во многих корпоративных приложениях файл лицензии находится внутри сборки, поэтому вам не нужно поставлять дополнительные файлы или беспокоиться об отсутствующих разрешениях. Этот учебник покажет вам точно, как прочитать встроенный ресурс и установить лицензию Aspose с помощью метода .NET `GetManifestResourceStream`.
@@ -232,8 +228,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставьте комментарий ниже или проверьте форумы Aspose для дополнительных примеров.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Buat Prosesor Pemeriksa Ejaan dengan Aspose OCR AI – Panduan Lengkap
 url: /id/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Processor Pemeriksa Ejaan dengan Aspose OCR AI – Panduan Lengkap
 
 Pernah membutuhkan **create spell check processor** untuk pipeline OCR Anda tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek otomatisasi dokumen, output OCR mentah penuh dengan typo, dan memperbaikinya secara manual mengalahkan tujuan otomatisasi.
@@ -300,8 +296,6 @@ This is an example
 
 Jika model perlu diunduh, Anda akan melihat baris log singkat seperti:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -309,8 +303,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Meningkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

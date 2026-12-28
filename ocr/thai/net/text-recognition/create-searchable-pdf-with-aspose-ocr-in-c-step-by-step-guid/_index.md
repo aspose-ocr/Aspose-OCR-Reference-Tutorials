@@ -53,10 +53,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Aspose 
 url: /th/net/text-recognition/create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัยไหมว่า จะ **สร้าง PDF ที่ค้นหาได้** จากภาพสแกนโดยไม่ต้องซื้อซอฟต์แวร์ราคาแพง? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการทำงานของสำนักงาน PDF ที่ค้นหาได้คือความแตกต่างระหว่างการสแกนที่ไม่มีประโยชน์และเอกสารที่คุณสามารถอ่าน คัดลอก หรือทำดัชนีได้จริง
@@ -263,8 +259,3 @@ Aspose OCR จะตรวจจับการแบ่งหน้าโดย
 - [วิธีทำ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [แปลงภาพเป็น PDF C# – บันทึกผลลัพธ์ OCR หลายหน้า](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

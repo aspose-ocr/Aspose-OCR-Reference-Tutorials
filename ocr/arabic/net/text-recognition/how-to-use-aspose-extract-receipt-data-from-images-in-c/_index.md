@@ -23,10 +23,6 @@ title: كيفية استخدام Aspose – استخراج بيانات الإي
 url: /ar/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose – استخراج بيانات الإيصال من الصور في C#
 
 هل تساءلت يومًا **كيف تستخدم Aspose** لاستخلاص معلومات منظمة من صورة إيصال؟ لست وحدك. سواء كنت تبني تطبيق تتبع نفقات أو تقوم بأتمتة إدخال الفواتير، فإن المشكلة هي نفسها: لديك ملف PNG أو JPEG، وتحتاج إلى اسم التاجر، التاريخ، والمبلغ الإجمالي دون كتابة يدوية.
@@ -247,8 +243,3 @@ namespace ReceiptExtractor
 ما الخطوات التالية؟ جرّب إدخال القيم المستخرجة إلى قاعدة بيانات، أو إنشاء ملخص إيصال PDF، أو حتى تمريرها إلى نموذج تعلم آلي لتصنيف النفقات. يمكنك أيضًا تجربة أنواع مستندات منظمة أخرى مثل الفواتير أو ملصقات الشحن—`ExtractInvoiceData` في Aspose يعمل بطريقة مشابهة جدًا.
 
 هل لديك أسئلة حول الحالات الخاصة أو تريد معرفة كيفية التعامل مع ملفات PDF متعددة الصفحات؟ اترك تعليقًا أو راجع وثائق Aspose.OCR الرسمية للسيناريوهات المتقدمة. برمجة سعيدة، واستمتع ببساطة **how to use Aspose** لأتمتة الإيصالات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

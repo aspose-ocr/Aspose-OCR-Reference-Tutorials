@@ -37,10 +37,6 @@ title: Καταγράψτε τα τοπικά μοντέλα AI σε Python – 
 url: /el/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταγραφή τοπικών μοντέλων AI σε Python – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **καταγραφή τοπικών μοντέλων AI** σε ένα μηχάνημα ανάπτυξης, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να επαληθεύσετε ότι το μοντέλο AI έχει αρχικοποιηθεί, να ενεργοποιήσετε αυτόματη λήψη όταν λείπει το μοντέλο, και τέλος να εμφανίσετε τον φάκελο που αποθηκεύει τα μοντέλα.
@@ -253,8 +249,3 @@ Model directory: /home/user/.ai/models
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

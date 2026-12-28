@@ -48,10 +48,6 @@ title: 在 C# 中进行 OCR 图像预处理 – 完整指南
 url: /zh/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中对图像进行 OCR 预处理 – 完整指南
 
 有没有想过，尽管原始照片相当清晰，为什么 OCR 结果却像一团乱麻？事实是，大多数 OCR 引擎——包括 Aspose OCR——都要求图像干净、对齐良好。**Preprocess image for OCR** 是将模糊、低对比度的扫描图像转化为清晰、机器可读文本的第一步。
@@ -174,8 +170,3 @@ The quick brown fox jumps over the lazy dog.
 - [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
 - [如何使用 Aspose.OCR for .NET 从图像提取文本](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

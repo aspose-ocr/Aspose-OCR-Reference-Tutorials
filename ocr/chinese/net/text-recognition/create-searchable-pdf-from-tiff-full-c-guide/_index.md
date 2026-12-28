@@ -22,10 +22,6 @@ title: 从 TIFF 创建可搜索 PDF – 完整 C# 指南
 url: /zh/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 TIFF 创建可搜索 PDF – 完整 C# 指南
 
 是否曾需要 **创建可搜索的 PDF**，但不知从何入手？你并不孤单——许多开发者在需要 PDF/A‑2b 文档以便搜索引擎索引时都会遇到这个难题。在本教程中，我们将逐步演示所需的完整代码，解释每行代码的意义，并展示如何 **将 tiff 转换为 pdf** 而不丢失任何文本。
@@ -221,8 +217,3 @@ namespace SearchablePdfDemo
 接下来可以尝试批量处理发票、实验不同语言设置，或将此工作流与文档管理系统结合。掌握了 **大规模创建可搜索 pdf** 的技巧后，想象空间无限。
 
 如果在使用过程中遇到问题或有改进建议，欢迎留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Perform OCR on Image – Step‑by‑Step Guide
 url: /python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image – Complete Programming Tutorial
 
 Ever needed to **perform OCR on image** but weren’t sure which library to pick or how to get reliable results? You’re not alone. In this guide we’ll walk through everything you need to **extract text from image**, from loading the picture to tweaking language options so you can **improve OCR accuracy** every step of the way.
@@ -230,8 +226,3 @@ Run the script and watch the console. If you see the “OCR Output” block with
 | **Wrong language** | Default language may be set to something other than English | Call `engine.setLanguage("eng")` before `recognize()` |
 | **Missing dictionary terms** | Domain‑specific words become garbled | Add them via `setDictionary` as shown in Step 3 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

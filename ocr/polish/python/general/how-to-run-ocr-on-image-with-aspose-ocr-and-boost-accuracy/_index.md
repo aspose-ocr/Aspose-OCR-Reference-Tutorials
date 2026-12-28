@@ -33,10 +33,6 @@ title: Jak uruchomić OCR na obrazie przy użyciu Aspose OCR i zwiększyć dokł
 url: /pl/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR na obrazie przy użyciu Aspose OCR i zwiększyć dokładność
 
 Jeśli potrzebujesz **uruchomić OCR na obrazach** w Pythonie, ten przewodnik pokaże Ci kompletny, gotowy do produkcji przepływ pracy. Zobaczysz, jak skonfigurować model OCR, wyodrębnić tekst z zdjęć faktur oraz poprawić dokładność OCR przy użyciu AI post‑processora Aspose.
@@ -234,17 +230,10 @@ Eksperymentując z tymi pomysłami, przekształcisz prostą demonstrację OCR w 
 
 *Teraz wiesz, jak uruchomić OCR na obrazach przy użyciu Aspose OCR, skonfigurować model OCR dla optymalnej wydajności oraz poprawić dokładność OCR przy pomocy AI post‑processora. Zastosuj te kroki w własnych przepływach przetwarzania faktur i ciesz się czystszym, bardziej niezawodnym wyodrębnianiem tekstu.*
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

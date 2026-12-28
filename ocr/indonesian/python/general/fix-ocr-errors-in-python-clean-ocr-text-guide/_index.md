@@ -24,10 +24,6 @@ title: Perbaiki Kesalahan OCR di Python – Panduan Membersihkan Teks OCR
 url: /id/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbaiki Kesalahan OCR di Python – Panduan Pembersihan Teks OCR
 
 Pernah menatap faktur yang dipindai dan berpikir, *“Bagaimana cara memperbaiki kesalahan OCR sebelum saya memasukkannya ke dalam basis data?”* Anda tidak sendirian. Di dunia otomatisasi dokumen, satu karakter yang salah dibaca dapat merusak seluruh alur kerja, jadi mempelajari **cara membersihkan OCR** output sangat penting.  
@@ -216,8 +212,3 @@ Siap untuk langkah selanjutnya? Cobalah menambahkan validator regex untuk kode p
 ---
 
 *Selamat coding, dan semoga pipeline OCR Anda tetap bebas kesalahan!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

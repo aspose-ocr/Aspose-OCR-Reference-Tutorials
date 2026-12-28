@@ -21,18 +21,6 @@ title: Python에서 OCR 리소스를 해제하는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 OCR 리소스를 해제하는 방법 – 완전 가이드
 
 이미지를 처리한 뒤 **how to free ocr** 리소스를 해제하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 OCR 엔진이 작업이 끝난 후에도 메모리나 파일 핸들을 계속 열어 두는 상황에 부딪히곤 합니다. 이 튜토리얼에서는 그 질문에 바로 답하고, 디스크에 존재하는 **how to list ai** 모델을 나열하는 방법과 **how to get ocr** 모델 경로를 얻는 간단한 팁, 그리고 **list ocr models** 를 통한 정리 방법도 보여드립니다.
@@ -265,8 +253,3 @@ if __name__ == "__main__":
 질문이나 자신만의 팁이 있나요? 댓글로 공유하고 OCR 커뮤니티가 활기롭게 성장하도록 함께해요. 즐거운 코딩 되세요! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

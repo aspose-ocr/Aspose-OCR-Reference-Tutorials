@@ -24,10 +24,6 @@ title: كيفية تمكين الـ GPU لتقنية OCR في جافا – دل�
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين وحدة معالجة الرسومات لـ Java OCR – دليل كامل
 
 هل تساءلت يومًا **عن كيفية تمكين وحدة معالجة الرسومات** عندما تحاول استخراج النص من صورة؟ إذا احتجت إلى تشغيل OCR على مسح ضوئي عالي الدقة وشعرت أن المعالج يتوقف، فأنت لست وحدك. في هذا الدليل سنستعرض **دورة تعليمية لجافا OCR** لا تُظهر لك فقط كيفية استخراج النص بل وتُظهر أسرع طريقة لـ **recognize text image java**‑style عبر تشغيل دعم GPU التجريبي.
@@ -231,8 +227,3 @@ ocrEngine.getLanguage().setSpanish(true);
 ما الخطوة التالية؟ جرّب معالجة مجموعة من الصور داخل حلقة، جرب لغات مختلفة، أو اجمع ذلك مع Apache Tika لفهرسة النص المستخرج تلقائيًا. السماء هي الحد عندما تقترن OCR المدعوم بـ GPU مع مكتبات Java أخرى.
 
 هل لديك أسئلة حول **كيفية استخراج النص** من صور صعبة، أو تريد معرفة المزيد عن حيل **recognize text image java**؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

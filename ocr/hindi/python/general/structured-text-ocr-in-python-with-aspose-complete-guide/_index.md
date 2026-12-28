@@ -45,10 +45,6 @@ title: Aspose के साथ Python में संरचित टेक्�
 url: /hi/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Structured Text OCR – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **structured text OCR** का उपयोग करके हाथ से लिखी नोट को सेटिंग्स को घंटों तक समायोजित किए बिना कैसे पढ़ा जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब वे **load image OCR** करने की कोशिश करते हैं और मूल लेआउट को बरकरार रखते हैं। अच्छी खबर? Aspose OCR for Python इसे बहुत आसान बनाता है, और आप AI‑ड्रिवेन स्पेल‑चेकिंग को एक साफ़ **OCR post processing** चरण के रूप में जोड़ सकते हैं।
@@ -248,7 +244,6 @@ for ent in doc.ents:
 
 ---
 
-
 ## आप अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -256,8 +251,3 @@ for ent in doc.ents:
 - [छवि से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [छवि पहचान में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/english/net/text-recognition/get-result-as-json/)
 - [भाषा के साथ छवि टेक्स्ट OCR करने के लिए Aspose.OCR का उपयोग कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

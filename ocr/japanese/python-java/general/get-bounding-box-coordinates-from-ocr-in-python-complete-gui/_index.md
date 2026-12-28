@@ -59,10 +59,6 @@ title: PythonでOCRからバウンディングボックス座標を取得する�
 url: /ja/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOCRからバウンディングボックス座標を取得する – 完全ガイド
 
 スキャンした請求書のすべての単語の **バウンディングボックス座標** を取得したいが、どこから始めればよいか分からないことはありませんか？ あなただけではありません。多くの自動化プロジェクトでは、画像上のテキストをハイライトしたり、マスクしたり、下流の分析に渡したりする必要があります。良いニュースは、数行の Python と Aspose.OCR を使えば、テキスト **と** その正確な位置を一度の処理で取得できることです。
@@ -313,7 +309,6 @@ def box_to_rect(box):
     return (x_min, y_min
 ```
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
@@ -321,8 +316,3 @@ def box_to_rect(box):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

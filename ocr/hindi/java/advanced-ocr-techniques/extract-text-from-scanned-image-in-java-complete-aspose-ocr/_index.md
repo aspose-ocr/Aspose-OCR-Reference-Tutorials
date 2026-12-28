@@ -61,10 +61,6 @@ title: जावा में स्कैन की गई छवि से ट
 url: /hi/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन की गई इमेज से टेक्स्ट निकालें – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **स्कैन की गई इमेज से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन “कैसे?” पर अटक गए? आप अकेले नहीं हैं। चाहे आप पुराने अभिलेखों को डिजिटाइज़ कर रहे हों, इनवॉइस से डेटा निकाल रहे हों, या सर्चेबल PDF लाइब्रेरी बना रहे हों, TIFF स्कैन से विश्वसनीय टेक्स्ट निकालना एक समस्या हो सकती है।  
@@ -263,8 +259,3 @@ A: जांचें कि इमेज पूरी तरह सफ़ेद
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

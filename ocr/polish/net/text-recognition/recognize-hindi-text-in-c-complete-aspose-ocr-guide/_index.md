@@ -24,10 +24,6 @@ title: Rozpoznawanie tekstu hindi w C# – kompletny przewodnik po Aspose OCR
 url: /pl/net/text-recognition/recognize-hindi-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu hindi w C# – Kompletny przewodnik Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać tekst hindi** z zeskanowanego paragonu, ale nie byłeś pewien, która biblioteka to umożliwi? Nie jesteś sam. W tym tutorialu pokażemy, jak wyodrębnić tekst z plików graficznych, pobrać wymagane pakiety językowe i nawet **odczytać tekst urdu** za pomocą jednego, schludnego przykładu kodu.
@@ -175,8 +171,3 @@ Wszystkie te pomysły wykorzystują ten sam podstawowy fragment kodu, więc jest
 Omówiliśmy wszystko, co potrzebne, aby **recognize hindi text** przy użyciu Aspose OCR, od instalacji pakietu i **download language packs**, po wczytanie obrazu i **extract plain text**. Pełny przykład działa od razu, a wyjaśnienia dostarczają wglądu w *dlaczego* każdy krok ma znaczenie, a nie tylko *jak* go wykonać.
 
 Wypróbuj go na własnych dokumentach, dostosuj listę języków i obserwuj, jak silnik wyciąga znaki Unicode bezpośrednio z danych pikseli. Jeśli napotkasz problemy, zajrzyj ponownie do tabeli „Częste problemy i wskazówki” lub zostaw komentarz poniżej – miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

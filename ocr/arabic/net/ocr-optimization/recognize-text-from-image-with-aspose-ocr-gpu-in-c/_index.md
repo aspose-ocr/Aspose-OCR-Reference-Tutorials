@@ -20,10 +20,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة باستخدام Aspose OCR GPU – دليل كامل
 
 هل احتجت يومًا إلى **التعرف على النص من صورة** لكن الملف كان TIFF عالي الدقة وضخم؟ لست وحدك. في العديد من المشاريع الواقعية، يؤدي مسح الأرشيفات أو معالجة الفواتير إلى ملفات .tif ضخمة لا تستطيع مكتبات OCR العادية التعامل معها.
@@ -204,8 +200,3 @@ foreach (var pageResult in pages)
 هل لديك أسئلة حول اختيار GPU، حزم اللغات، أو توسيع العملية لمئات الصفحات يوميًا؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!  
 
 ![Diagram illustrating the OCR pipeline where a high‑resolution TIFF is fed into the GPU engine, producing recognized text output – recognize text from image](https://example.com/ocr-pipeline.png "recognize text from image using Aspose OCR GPU engine")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

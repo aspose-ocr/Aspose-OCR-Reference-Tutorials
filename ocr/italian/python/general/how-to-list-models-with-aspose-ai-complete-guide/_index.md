@@ -51,10 +51,6 @@ title: Come elencare i modelli con Aspose AI – Guida completa
 url: /it/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come elencare i modelli con Aspose AI – Guida completa
 
 Come elencare i modelli con Aspose AI è una domanda che sorge non appena inizi a sperimentare con grandi modelli linguistici in Python. In questo tutorial vedremo come abilitare **auto download**, configurare una cache locale e scaricare un modello direttamente da Hugging Face—così potrai essere operativo senza dover cercare manualmente i file.
@@ -281,8 +277,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

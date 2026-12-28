@@ -53,10 +53,6 @@ title: Automatische taaldetectie met OCR – Complete Python‑gids
 url: /nl/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische Taalherkenning met OCR – Complete Python Gids
 
 Heb je je ooit afgevraagd hoe je een OCR‑engine *laat raden* welke taal een gescand document heeft zonder dat je het vertelt waar het op moet letten? Dat is precies wat **automatische taalherkenning** doet, en het is een echte game‑changer wanneer je werkt met meertalige PDF‑bestanden, foto’s van verkeersborden, of elke afbeelding die verschillende schriftsoorten combineert.  
@@ -238,8 +234,3 @@ Voel je vrij om te experimenteren met verschillende afbeeldingsformaten (`.jpg`,
 - [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

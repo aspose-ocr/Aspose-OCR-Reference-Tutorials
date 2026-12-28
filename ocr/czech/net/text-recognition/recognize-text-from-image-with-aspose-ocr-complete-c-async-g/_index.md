@@ -26,10 +26,6 @@ title: Rozpoznání textu z obrázku pomocí Aspose OCR – Kompletní asynchron
 url: /cs/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku – Kompletní průvodce C# Async
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale nebyli jste si jisti, kterou API zvolit? Nejste sami. Mnoho vývojářů narazí na problém, když mají obrovský TIFF nebo naskenovaný PDF a chtějí rychle získat slova. Dobrá zpráva? S Aspose OCR můžete **rozpoznat text z obrázku** během několika řádků C#—a můžete to provést asynchronně, aby UI zůstalo responzivní.
@@ -204,8 +200,3 @@ Chcete jít dál? Zkuste převést rozpoznaný řetězec do prohledávatelného 
 - Naučte se, jak **extrahovat text z dokumentu** PDF pomocí Aspose.PDF.
 - Prozkoumejte jazykově specifická nastavení OCR pro vícejazyčné skeny.
 - Integrovat asynchronní OCR tok do ASP.NET Core Web API pro zpracování dokumentů za běhu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

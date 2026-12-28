@@ -38,12 +38,6 @@ url: /vi/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Trang Cụ Thể Java – Hướng Dẫn Nhận Dạng Ký Tự Quang Học Java
 
 Nếu bạn cần **trích xuất văn bản từ hình ảnh trong Java**, đặc biệt khi bạn chỉ quan tâm đến một trang duy nhất, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.OCR. Chúng tôi sẽ hướng dẫn cách thiết lập môi trường, nhập các gói cần thiết, và viết mã Java thực hiện **ocr specific page java** ngay lập tức. Khi hoàn thành, bạn sẽ hiểu tại sao việc nhắm mục tiêu một trang duy nhất có thể **cải thiện hiệu suất OCR**, và bạn sẽ có một đoạn mã có thể tái sử dụng cho bất kỳ dự án nào cần trích xuất văn bản chính xác.
@@ -156,10 +150,3 @@ Bạn đã thành thạo **cách thực hiện OCR specific page java bằng Asp
 - [Trích xuất văn bản từ hình ảnh Java với chế độ Phát hiện khu vực của Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách nhận diện hình chữ nhật trang cho nhận dạng văn bản OCR trong Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Ví dụ Aspose OCR Java – Nhận dạng các dòng trong hình ảnh](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

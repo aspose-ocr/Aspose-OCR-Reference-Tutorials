@@ -33,10 +33,6 @@ title: Tekst extraheren uit afbeelding – Tekst lezen uit een gebied met OCR
 url: /nl/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren – Tekst lezen uit regio met OCR
 
 Heb je ooit **tekst uit afbeelding extraheren** moeten, maar alleen een specifiek deel is relevant—zoals het totaalbedrag op een factuur? Je bent niet de enige. In veel praktijkprojecten zul je merken dat je **tekst uit regio lezen** moet in plaats van de hele afbeelding te analyseren. Gelukkig kun je met een paar regels Python een afbeelding laden voor OCR, een region of interest (ROI) definiëren, en precies de tekens die je nodig hebt extraheren.
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan használjuk az OCR-t C#-ban – Szöveg gyors felismerése képrő
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#-ban – Szöveg felismerése képről gyorsan
 
 Gondoltad már valaha, **hogyan használjunk OCR-t** egy .NET projektben, hogy szöveget nyerjünk ki egy képből? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor *szöveget kell felismerni képfájlokból*, különösen JPEG-ekből, és egy „varázslatos” kódrészletet keres, ami egyszerűen működik.
@@ -288,8 +284,3 @@ Tehát nyugodtan próbáld ki a kódot, kísérletezz különböző képminősé
 ---
 
 ![OCR használati példa képernyőkép](placeholder-image.png "OCR használata C#-ban példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Παράλληλη Επεξεργασία OCR σε Java – Πλήρης 
 url: /el/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παραλληλική Επεξεργασία OCR σε Java – Πλήρης Οδηγός
 
 Κάποτε χρειάζεστε **παραλληλική επεξεργασία OCR** αλλά δεν ήσασταν σίγουροι πώς να την κλιμακώσετε για τεράστια πολυ‑σελίδα αρχεία TIFF; Δεν είστε οι μόνοι—οι προγραμματιστές παλεύουν συνεχώς με αργές μονονηματικές σάρωση όταν τα έγγραφα φτάνουν σε εκατοντάδες σελίδες.  
@@ -222,8 +218,3 @@ Page 2: Another line appears here.
 - [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρες Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

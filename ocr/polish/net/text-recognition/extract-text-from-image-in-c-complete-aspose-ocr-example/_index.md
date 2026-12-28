@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Kompletny przykład OCR Aspose
 url: /pl/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Kompletny przykład Aspose OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka utrzyma responsywność Twojego interfejsu? Nie jesteś sam. W wielu aplikacjach desktopowych lub webowych w momencie wywołania ciężkiej procedury OCR cały wątek się zawiesza — dopóki nie odkryjesz asynchronicznych możliwości Aspose OCR.  
@@ -248,8 +244,3 @@ Każdy z tych tematów opiera się na tych samych podstawowych koncepcjach, któ
 ---
 
 *Miłego kodowania! Jeśli napotkałeś jakiekolwiek problemy przy wyodrębnianiu tekstu z obrazu, zostaw komentarz poniżej — rozwiążmy je razem.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

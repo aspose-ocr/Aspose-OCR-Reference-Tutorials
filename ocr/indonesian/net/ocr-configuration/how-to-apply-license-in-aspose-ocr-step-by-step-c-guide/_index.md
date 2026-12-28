@@ -55,10 +55,6 @@ title: Cara mengatur lisensi Aspose di C# – panduan lengkap
 url: /id/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur lisensi Aspose di C# – panduan lengkap
 
 Jika Anda perlu **mengatur lisensi Aspose C#** untuk perpustakaan OCR dan menghindari pembatasan trial default, Anda berada di tempat yang tepat. Tutorial ini memandu Anda melalui setiap langkah—dari membaca file `.lic` sebagai byte mentah hingga memasukkan byte tersebut ke dalam `MemoryStream` dan akhirnya memanggil `License.SetLicense`. Pada akhir tutorial Anda akan memiliki potongan kode yang dapat digunakan kembali yang berfungsi di aplikasi console, layanan web, Azure Functions, atau proyek .NET 6+ apa pun.
@@ -273,10 +269,3 @@ class LicenseDemo
 - [Cara Memeriksa Dukungan Bahasa OCR di C – Panduan Lengkap](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Cara Mengaktifkan GPU untuk Aspose OCR – Panduan Langkah demi Langkah](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan C Lengkap](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

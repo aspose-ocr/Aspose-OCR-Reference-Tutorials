@@ -53,10 +53,6 @@ title: Как определить язык на изображениях с п�
 url: /ru/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обнаружить язык на изображениях с помощью OCR – Полное руководство по Python
 
 Когда‑нибудь задавались вопросом **как обнаружить язык** на картинке, не открывая её вручную? Вы не одиноки. Во многих проектах — будь то сканеры чеков, многоязычные архивы документов или простое приложение «фото‑в‑текст» — необходимо знать, *какой* язык у текста, прежде чем можно будет дальше его обрабатывать.  
@@ -290,14 +286,8 @@ if __name__ == "__main__":
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

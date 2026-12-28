@@ -22,10 +22,6 @@ title: Criar PDF pesquisável em C# – Guia completo
 url: /pt/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em C# – Guia completo
 
 Já precisou **criar PDF pesquisável** a partir de um livro escaneado, mas não sabia por onde começar? Você não está sozinho. Em muitos projetos—arquivos jurídicos, bibliotecas de pesquisa ou apenas anotações pessoais—transformar um PDF raster em um pesquisável é uma habilidade indispensável.  
@@ -203,8 +199,3 @@ Acabamos de mostrar como **criar PDFs pesquisáveis** em C# do início ao fim—
 Próximos passos? Experimente adicionar fontes personalizadas para melhorar a precisão do OCR, ou integrar o fluxo de trabalho em uma API web para que os usuários possam enviar digitalizações e receber PDFs pesquisáveis instantaneamente. Você também pode explorar outros componentes Aspose como `Aspose.PDF` para mesclar, dividir ou aplicar marcas em PDFs após o OCR.
 
 Feliz codificação, e que seus PDFs estejam sempre pesquisáveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Spusťte OCR na obrázku pomocí Javy – Kompletní průvodce Aspose OCR
 url: /cs/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku pomocí Javy – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **spustit OCR na obrázku** a nebyli jste si jisti, kde začít? Možná máte několik PNG snímků obrazovky obsahujících text v hindštině a přemýšlíte, jestli Java dokáže získat slova bez masivního nastavení strojového učení. Dobrá zpráva je: můžete, a je to překvapivě jednoduché s Aspose OCR.
@@ -200,8 +196,3 @@ Ukázali jsme, jak **spustit OCR na obrázku** pomocí Aspose OCR pro Javu, ja
 Jste připraveni na další výzvu? Vyzkoušejte zaměnit `Language.HINDI` za `Language.AUTO` a zadejte smíšený skriptový dokument, nebo experimentujte s PDF vstupem (Aspose OCR také podporuje PDF). Můžete také integrovat tento úryvek do Spring Boot REST endpointu a zpřístupnit OCR jako webovou službu.
 
 Šťastné kódování a ať jsou vaše obrázky vždy čitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

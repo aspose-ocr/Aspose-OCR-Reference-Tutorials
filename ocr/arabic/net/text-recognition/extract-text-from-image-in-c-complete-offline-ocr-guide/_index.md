@@ -23,10 +23,6 @@ title: استخراج النص من الصورة في C# – دليل OCR كام
 url: /ar/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – دليل OCR كامل دون اتصال
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكنك كنت قلقًا من تأخر الشبكة أو قيود الترخيص؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يجب أن يعمل تطبيقهم في بيئة معزولة، ومع ذلك يحتاج إلى OCR موثوق. الخبر السار؟ مع Aspose OCR يمكنك تشغيل كامل سير العمل محليًا، **استخراج النص من الصورة** دون الحاجة إلى الإنترنت مطلقًا.
@@ -200,8 +196,3 @@ class OfflineDemo
 ما الخطوة التالية؟ جرّب معالجة ملفات PDF، مسح صفحات متعددة، أو دمج الناتج مع فهرس بحث. السماء هي الحد عندما تتقن OCR غير المتصل.
 
 برمجة سعيدة، ولتكون صورك دائمًا واضحة كالبلور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

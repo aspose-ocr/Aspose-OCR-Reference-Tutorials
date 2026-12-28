@@ -23,10 +23,6 @@ title: Jak použít OCR v Javě – Rychle rozpoznat text z obrázku
 url: /cs/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Javě – Rychle rozpoznat text z obrázku
 
 Už jste se někdy zamýšleli **jak používat OCR** k vytažení textu z fotografie účtenky? Možná jste zkusili několik online nástrojů, jen abyste skončili s rozbitými znaky nebo formátem, který nejde zpracovat. Dobrá zpráva je, že s několika řádky Java kódu můžete **rozpoznat text z obrázku**, **extrahovat text z PNG** účtenek a dokonce **převést účtenku do JSON** pro další zpracování.  
@@ -240,8 +236,3 @@ Probrali jsme **jak používat OCR** v Javě k **rozpoznání textu z obrázku**
 Dále můžete zkoumat pokročilejší scénáře: posílat JSON do Apache Kafka pro real‑time zpracování, aplikovat regexy pro získání částek, nebo integrovat s cloudovou OCR službou pro škálovatelnost. Ať už zvolíte jakýkoli směr, základy, které jste právě získali, zůstanou stejné.
 
 Máte otázky nebo jste narazili na problém při zkoušení? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování a užívejte si převod těch špinavých obrázků účtenek na čistá, prohledávatelná data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

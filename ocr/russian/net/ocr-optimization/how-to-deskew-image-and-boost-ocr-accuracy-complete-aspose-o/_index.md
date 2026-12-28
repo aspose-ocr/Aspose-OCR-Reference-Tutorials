@@ -73,10 +73,6 @@ title: Как исправить наклон изображения и повы
 url: /ru/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения и повысить точность OCR – Полное руководство по Aspose OCR
 
 Как исправить наклон изображения часто является первой преградой, когда нужны надёжные результаты OCR. В этом руководстве мы пройдёмся по предобработке изображения для OCR с использованием библиотеки Aspose.OCR, охватывая всё от загрузки изображения для OCR до распознавания текста с изображения и, наконец, как улучшить точность OCR с помощью умного конвейера фильтров.
@@ -300,8 +296,3 @@ class Program
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

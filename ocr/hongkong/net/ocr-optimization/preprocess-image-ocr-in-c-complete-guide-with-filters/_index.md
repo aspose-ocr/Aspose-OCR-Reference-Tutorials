@@ -20,10 +20,6 @@ title: C# 圖像 OCR 預處理 – 完整濾鏡指南
 url: /zh-hant/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中預處理圖像 OCR – 完整濾鏡指南
 
 曾經因為掃描檔歪斜、顆粒感或根本難以辨識而苦惱於 **preprocess image OCR** 嗎？你並不孤單。在許多真實專案中，收據的晃動照片或噪點多的掃描表單，會讓 OCR 引擎輸出亂碼而非有用的資料。  
@@ -189,8 +185,3 @@ Total: $123.45
 記住，優秀的 OCR 成功關鍵不只在於強大的引擎——更在於乾淨的輸入。透過降低影像噪點與正確校正文字方向，你就為辨識器提供了最佳的成功機會。
 
 歡迎自行調整濾鏡參數、嘗試不同影像格式，或將此方法與其他 Aspose 函式庫結合使用。若遇到問題，請在下方留言或查閱 Aspose 官方文件，深入了解各個濾鏡類別的細節。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

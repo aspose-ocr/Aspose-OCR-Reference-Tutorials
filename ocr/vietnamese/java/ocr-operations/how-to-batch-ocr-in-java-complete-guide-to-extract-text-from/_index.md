@@ -46,10 +46,6 @@ title: Cách trích xuất văn bản từ hình ảnh trong Java bằng batch O
 url: /vi/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ hình ảnh trong Java bằng OCR hàng loạt
 
 Nếu bạn cần **trích xuất văn bản từ hình ảnh** một cách nhanh chóng và không phải viết vòng lặp cho từng tệp, OCR hàng loạt là câu trả lời. Trong nhiều dự án thực tế, bạn nhận được một thư mục đầy các bản quét—biên lai PNG, ảnh chụp màn hình JPG, hoặc TIFF đa trang—và bạn phải chuyển chúng thành văn bản có thể tìm kiếm. Aspose OCR cho phép bạn làm điều đó chỉ với một lời gọi phương thức, xử lý đồng thời các tệp PNG, JPG và TIFF, tiết kiệm thời gian phát triển và tài nguyên CPU.
@@ -300,11 +296,3 @@ A: Hỗ trợ các tệp hình ảnh riêng lẻ lên tới 200 MB; các tệp
 - [Extract Text from Images – OCR Basics for Java](/ocr/java/ocr-basics/)
 - [How To Batch Ocr In Java Complete Guide To Extract Text From](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

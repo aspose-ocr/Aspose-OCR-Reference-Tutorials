@@ -47,10 +47,6 @@ title: Mengenali teks dari gambar dengan Python OCR – Panduan Lengkap
 url: /id/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks dari Gambar dengan Python OCR – Panduan Lengkap
 
 Pernah perlu **mengenali teks dari gambar** tetapi hasilnya terlihat seperti omong kosong? Anda tidak sendirian. Dalam banyak skenario usaha kecil—misalnya memindai struk, mendigitalkan faktur, atau mengambil data dari kartu identitas—mendapatkan output yang bersih dan dapat diandalkan adalah perbedaan antara alur kerja yang lancar dan sakit kepala.
@@ -235,17 +231,10 @@ Langkah selanjutnya? Coba proses batch struk dalam loop, simpan tiap hasil ke CS
 
 Punya pertanyaan tentang format struk tertentu atau ingin tahu cara menangani PDF multi‑halaman? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

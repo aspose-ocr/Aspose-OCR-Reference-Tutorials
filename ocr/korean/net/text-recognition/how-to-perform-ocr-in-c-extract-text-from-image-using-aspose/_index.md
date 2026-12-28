@@ -23,10 +23,6 @@ title: C#에서 OCR 수행 방법 – Aspose OCR을 사용하여 이미지에서
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – Aspose OCR을 사용하여 이미지에서 텍스트 추출
 
 C#에서 **OCR을 수행하는 방법**을 고민해 본 적 있나요? 머리카락이 빠질 정도로 복잡하지는 않습니다. 많은 개발자들이 스캔한 양식, 영수증, 손글씨 메모에서 텍스트를 추출해야 할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 코드만으로 **이미지에서 텍스트를 추출**할 수 있습니다.
@@ -199,8 +195,3 @@ namespace AsposeOcrDemo
 행복한 코딩 되세요, 그리고 OCR 결과가 언제나 정확하기를 바랍니다! 
 
 ![Aspose OCR 라이브러리를 사용한 C# OCR 수행 방법을 보여주는 다이어그램](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

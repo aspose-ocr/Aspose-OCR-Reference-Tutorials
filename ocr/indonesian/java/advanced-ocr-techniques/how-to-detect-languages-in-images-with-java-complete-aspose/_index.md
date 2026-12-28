@@ -75,10 +75,6 @@ title: Cara Mendeteksi Bahasa dalam Gambar dengan Java – Panduan Lengkap Aspos
 url: /id/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendeteksi Bahasa dalam Gambar dengan Java – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya **bagaimana cara mendeteksi bahasa** di dalam sebuah gambar tanpa harus menentukan masing‑masing secara manual? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—seperti pemindai struk, pembaca tanda multibahasa, atau analisis gambar media sosial—kemampuan untuk secara otomatis menemukan bahasa dan mengekstrak teks menjadi pengubah permainan.  
@@ -289,8 +285,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

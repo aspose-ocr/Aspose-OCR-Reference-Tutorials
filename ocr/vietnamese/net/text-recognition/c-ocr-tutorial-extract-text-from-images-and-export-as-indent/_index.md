@@ -26,10 +26,6 @@ title: Hướng dẫn OCR bằng C# – Trích xuất văn bản từ hình ản
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Trích xuất văn bản từ hình ảnh và xuất dưới dạng JSON có thụt lề
 
 Bạn đã bao giờ cần một **c# ocr tutorial** chuyển từ một bức ảnh chứa văn bản ngay thành một tệp JSON được định dạng đẹp mắt? Bạn không phải là người duy nhất. Trong nhiều dự án – như quét hoá đơn, phân tích biên lai, hoặc thậm chí trích xuất văn bản meme đơn giản – bạn sẽ có một tệp PNG và tự hỏi làm sao lấy ra các từ mà không phải viết bộ nhận dạng tùy chỉnh.  
@@ -243,8 +239,3 @@ Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn luôn c
 ---  
 
 ![sơ đồ hướng dẫn c# ocr](image.png "Sơ đồ minh họa quy trình OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Come eseguire l'OCR in batch con Python – Guida completa passo passo
 url: /it/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR batch in Python – Guida completa passo‑per‑passo
 
 Ti sei mai chiesto **come eseguire OCR batch** su una pila di pagine scansionate senza scrivere un ciclo che blocca la tua UI? Non sei l'unico. Elaborare decine di file PNG uno‑a‑uno può sembrare come guardare la vernice asciugarsi, soprattutto quando ogni immagine richiede uno o due secondi per essere decodificata.  
@@ -295,8 +291,3 @@ Provalo, modifica le impostazioni della lingua, e magari sostituisci `pyocr` con
 - [Estrarre testo da immagine con Aspose OCR – Guida passo‑per‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Estrarre testo da immagini usando l'operazione OCR su cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Come eseguire OCR batch su immagini con lista in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

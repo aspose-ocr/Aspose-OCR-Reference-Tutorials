@@ -23,10 +23,6 @@ title: Как пакетно выполнять OCR в C# — преобраз
 url: /ru/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетное OCR в C# – Преобразование многостраничного TIFF в текст
 
 Вы когда‑нибудь задумывались **как выполнять пакетное OCR** стопку отсканированных страниц без написания цикла для каждого изображения? Вы не одиноки. Во многих проектах — например, обработка счетов или оцифровка архивов — необходимость **преобразовать TIFF в текст** возникает ежедневно, а обработка по одной странице за раз быстро превращается в кошмар.
@@ -254,8 +250,3 @@ ocrEngine.AutoRotate = true;             // Detects rotated text automatically
 Готовы к следующему шагу? Попробуйте сочетать этот подход с библиотекой генерации PDF, чтобы получать поисковые PDF, или подключите вывод к базе данных для архивов с поиском. Вы также можете поэкспериментировать с другими форматами изображений (PNG, JPEG), заменив `Image.FromMultiPageFile` на `Image.FromFile`.
 
 Есть дополнительные вопросы об OCR, лицензировании или оптимизации производительности? Оставляйте комментарий ниже, и удачной разработки!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

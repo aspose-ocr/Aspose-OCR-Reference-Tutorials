@@ -21,10 +21,6 @@ title: 문서에서 표 추출 – 단계별 파이썬 가이드
 url: /ko/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서에서 표 추출 – 완전한 파이썬 튜토리얼
 
 문서에서 **표를 추출**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 표 안에 숨겨진 데이터를 포함한 PDF를 다룰 때 같은 장벽에 부딪힙니다. 이 튜토리얼에서는 **PDF에서 표를 읽는 방법**을 보여줄 뿐만 아니라 **표 행을 반복하는 방법**을 시연하는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 안내합니다. 이를 통해 데이터를 원하는 곳으로 파이프할 수 있습니다.
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - 동일 파이프라인을 사용해 **표를 새 PDF에 다시 쓰기**(역방향 흐름).  
 
 스크립트를 직접 몇 개의 PDF에 적용해 보면서 정적인 표를 어떻게 빠르게 실행 가능한 데이터로 바꿀 수 있는지 확인해 보세요. 즐거운 추출 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

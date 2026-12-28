@@ -46,10 +46,6 @@ title: Wykonaj OCR na obrazie przy użyciu Aspose AI – Kompletny przewodnik
 url: /pl/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie z Aspose AI – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **wykonać OCR na plikach obrazu** bez konieczności używania ciężkich bibliotek? W wielu rzeczywistych aplikacjach wystarczy wyciągnąć tekst ze zeskanowanej faktury lub paragonu, a następnie ewentualnie oczyścić go za pomocą sprawdzania pisowni. Dobra wiadomość jest taka, że Aspose AI czyni to dziecinnie prostym, a także **wyodrębnia czysty tekst z obrazu** w jednym, czytelnym skrypcie.
@@ -240,8 +236,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Afbeeldingen naar tekst converteren – Complete batch‑OCR‑gids voor 
 url: /nl/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen naar Tekst Converteren – Complete Batch OCR-gids voor C#-ontwikkelaars
 
 Heb je ooit **afbeeldingen naar tekst moeten converteren** maar zat je vast bij de vraag “hoe verwerk ik een hele map?”? Je bent niet de enige. In veel real‑world projecten—denk aan factuurdigitalisering, bonarchivering, of zelfs het scannen van handgeschreven notities—moeten ontwikkelaars **tekst uit afbeeldingen extraheren** in bulk, niet één bestand per keer.  
@@ -208,8 +204,3 @@ We hebben alles behandeld wat je nodig hebt om **afbeeldingen naar tekst te conv
 Volgende stappen? Probeer de gegenereerde `.txt`‑bestanden te koppelen aan een full‑text zoekmachine zoals **Lucene.NET**, of voer ze in een machine‑learning pipeline voor sentimentanalyse. Je kunt ook **OCR opslaan als tekst** in andere formaten (CSV, JSON) verkennen om beter te passen bij downstream datamodellen.
 
 Veel plezier met coderen, en moge je afbeeldingen altijd omgezet worden in schone, doorzoekbare tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

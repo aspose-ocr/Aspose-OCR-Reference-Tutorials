@@ -23,10 +23,6 @@ title: Hapus Kemiringan pada Gambar – Panduan Lengkap Pra‑pemrosesan OCR
 url: /id/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Kemiringan pada Gambar – Panduan Lengkap Pra‑pemrosesan OCR
 
 Pernah perlu **remove skew from image** sebelum memberi ke mesin OCR? Anda bukan satu‑satunya—dokumen yang dipindai, foto kwitansi, atau tangkapan layar sering kali datang miring, dan sudut kecil itu dapat merusak pengenalan teks.  
@@ -220,8 +216,3 @@ Kami telah menunjukkan cara **remove skew from image**, **reduce noise in image*
 Siap untuk langkah selanjutnya? Coba tambahkan `BinarizeFilter` untuk memaksa output hitam‑putih, atau bereksperimen dengan level `ContrastBoostFilter` yang berbeda untuk melihat bagaimana mereka memengaruhi akurasi pengenalan. Semakin Anda bermain dengan pipeline, semakin Anda akan memahami bagaimana setiap filter berkontribusi pada hasil OCR yang bersih.
 
 Selamat coding, dan semoga gambar Anda selalu lurus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

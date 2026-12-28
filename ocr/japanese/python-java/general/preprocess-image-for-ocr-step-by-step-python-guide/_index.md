@@ -64,10 +64,6 @@ title: OCR用画像前処理 – ステップバイステップ Python ガイド
 url: /ja/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 用画像前処理 – 完全 Python チュートリアル
 
 もし **OCR 用画像前処理** が必要なら、ノイズの多いスキャン、傾いたページ、あるいは協調しない低コントラストの写真に直面したことがあるでしょう。画像からテキストを抽出しようとして、文字化けした結果になることはありませんか？ そんな時に、しっかりした前処理チェーンが、数語の読めるテキストと、完全な文字起こしの悪夢との違いを生み出します。
@@ -244,8 +240,3 @@ A: もちろんです。`ImagePreprocessor` は拡張可能で、`add_filter` �
 - [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [.NET 用 AspOCR の使用方法：画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

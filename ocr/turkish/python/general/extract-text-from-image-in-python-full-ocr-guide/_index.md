@@ -56,10 +56,6 @@ title: Python'da Görüntüden Metin Çıkarma – Tam OCR Rehberi
 url: /tr/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Görüntüden Metin Çıkarma – Tam OCR Rehberi
 
 Görüntüden **metin çıkarmak** gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Bu öğreticide **OCR için görüntü yükleme**, **Python'da OCR gerçekleştirme** ve **fişi JSON'a dönüştürme** konularını adım adım göstereceğiz — sadece birkaç satır kodla.
@@ -257,8 +253,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for .NET ile Görüntüden Metin – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR for .NET kullanarak görüntüden tablo nasıl çıkarılır](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

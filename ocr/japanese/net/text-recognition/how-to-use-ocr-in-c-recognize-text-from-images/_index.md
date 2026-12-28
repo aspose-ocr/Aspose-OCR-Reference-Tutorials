@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – 画像からテキストを認識する
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – 画像からテキストを認識する
 
 スクリーンショットを編集可能なテキストに変換する **OCR の使い方** が気になったことはありませんか？ あなたは一人ではありません。画像ファイルから *テキストを認識* したいが、すぐに実行できるサンプルが見つからずに壁にぶつかる開発者は多いです。  
@@ -234,8 +230,3 @@ C# での **OCR の使い方** を、ライセンスの読み込みからクリ�
 ---
 
 ![画像からテキストを認識する OCR フロー: ライセンス読み込み → エンジン作成 → 画像ストリーム読み込み → 認識 → テキスト出力](image-placeholder.png "画像からテキストを認識する OCR フロー")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

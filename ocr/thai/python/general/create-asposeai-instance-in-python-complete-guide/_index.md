@@ -47,10 +47,6 @@ title: สร้างอินสแตนซ์ AsposeAI ใน Python – ค
 url: /th/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างอินสแตนซ์ AsposeAI ใน Python – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **สร้างอินสแตนซ์ AsposeAI** ในโปรเจกต์ Python แต่ไม่แน่ใจว่าจะใช้พารามิเตอร์คอนสตรัคเตอร์ใด? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำต้นแบบสาธิตอย่างรวดเร็วหรือสร้างบริการ AI ระดับผลิตจริง การตั้งค่าอินสแตนซ์ให้ถูกต้องเป็นขั้นตอนแรกสู่ผลลัพธ์ที่เชื่อถือได้  
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 - [วิธีการดึงข้อมูล OCR – การกำหนดค่า OCR](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

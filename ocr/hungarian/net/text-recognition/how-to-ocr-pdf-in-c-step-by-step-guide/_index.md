@@ -24,10 +24,6 @@ title: Hogyan OCR-elj PDF-et C#-ban – Lépésről lépésre útmutató
 url: /hu/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR‑oljuk a PDF-et C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan OCR‑oljuk a PDF** fájlokat közvetlenül a C# alkalmazásodból? Lehet, hogy egy halom beolvasott számlád van, és szöveget szeretnél kinyerni anélkül, hogy kézzel másolnád‑beillesztenéd. Ez gyakori fájdalompont, különösen akkor, ha a PDF‑ek képalapúak, és a hagyományos szövegkinyerés nem működik.  
@@ -250,8 +246,3 @@ Készen állsz a következő lépésre? Próbáld meg az OCR kimenetet egy telje
 ---
 
 ![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

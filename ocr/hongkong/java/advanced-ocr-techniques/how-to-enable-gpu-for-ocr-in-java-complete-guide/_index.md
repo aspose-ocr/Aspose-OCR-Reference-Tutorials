@@ -41,10 +41,6 @@ title: 如何在 Java 中啟用 GPU 進行 OCR – 完整指南
 url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中啟用 GPU 進行 OCR – 完整指南
 
 如果您想 **如何啟用 GPU** 以加速 OCR 工作流程並大幅縮短處理時間，您已來對地方。GPU 加速將繁重的文字擷取工作從 CPU 轉移到顯示卡，對於處理高解析度掃描或批次上千頁文件尤其有價值。
@@ -243,9 +239,3 @@ ocrEngine.setLogLevel(OcrLogLevel.DEBUG);
 - [Recognize Text Image Using Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Batch Image Ocr In Java Extract Text From Png Files Fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,12 +37,6 @@ url: /ar/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR صفحة محددة Java – دليل التعرف الضوئي على الحروف في Java
 
 إذا كنت بحاجة إلى **استخراج النص من صورة في Java**، خاصةً عندما يهمك صفحة واحدة فقط، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.OCR. سنستعرض إعداد البيئة، استيراد الحزم المناسبة، وكتابة كود Java الذي ينفّذ **ocr specific page java** فورًا. في النهاية ستفهم لماذا استهداف صفحة واحدة يمكنه **تحسين أداء OCR**، وستحصل على مقتطف قابل لإعادة الاستخدام لأي مشروع يحتاج إلى استخراج نص دقيق.
@@ -169,10 +163,3 @@ try {
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية التعرف على مستطيلات الصفحة للتعرف على نص OCR في Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [مثال Aspose OCR Java – التعرف على الخطوط في الصور](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

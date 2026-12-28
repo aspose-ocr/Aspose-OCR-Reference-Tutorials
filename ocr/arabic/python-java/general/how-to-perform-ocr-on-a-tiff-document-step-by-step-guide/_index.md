@@ -23,10 +23,6 @@ title: كيفية تنفيذ التعرف الضوئي على الأحرف (OCR)
 url: /ar/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR على مستند TIFF – دليل كامل
 
 هل تساءلت يومًا **كيف تقوم بإجراء OCR** على ملف TIFF ممسوح ضوئيًا دون قضاء ساعات في البحث عن المكتبة المناسبة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج النص من صور TIFF، خاصة عندما تكون الأداء وإعدادات اللغة مهمة.
@@ -201,8 +197,3 @@ python ocr_tiff_example.py
 لا تتردد في التجربة: عدّل عدد الخيوط، غيّر اللغات، أو أدخل مخرجات OCR في خط أنابيب معالجة اللغة الطبيعية. السماء هي الحد عندما تتقن الأساسيات.
 
 هل لديك أسئلة أخرى؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

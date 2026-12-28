@@ -50,10 +50,6 @@ title: Πώς να εξάγετε κείμενο από εικόνα με Aspose
 url: /el/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από εικόνα με το Aspose OCR σε Java
 
 Αν χρειάζεστε **εξαγωγή κειμένου από εικόνα** αρχεία που περιέχουν ένα μείγμα αγγλικών, ουκρανικών και αραβικών χαρακτήρων, το Aspose OCR το καθιστά απλό. Σε αυτό το tutorial θα δείτε ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που δείχνει πώς να **φορτώσετε εικόνα για OCR**, ενεργοποιήσετε *πολυγλωσσικό OCR*, και τελικά **εκτελέσετε OCR στην εικόνα** για να λάβετε καθαρό, αναγνώσιμο κείμενο. Τα βήματα εξηγούνται με απλή γλώσσα, ώστε να κατανοείτε τόσο *τι* πρέπει να κάνετε όσο και *γιατί* είναι σημαντικό.
@@ -291,11 +287,3 @@ A: Το Aspose OCR λειτουργεί με Java 8 έως Java 21, συμπ
 - [Φόρτωση εικόνας για OCR σε Java – Οδηγός βήμα προς βήμα](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Αυτόματη ανίχνευση γλώσσας σε OCR Java – Οδηγός βήμα προς βήμα](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Πώς να ενεργοποιήσετε GPU για OCR σε Java – Εξαγωγή κειμένου από εικόνα](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

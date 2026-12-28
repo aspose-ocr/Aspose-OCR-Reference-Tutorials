@@ -22,10 +22,6 @@ title: Python에서 OCR 추출 방법 – 단계별 튜토리얼
 url: /ko/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 추출 방법 – 완전 가이드
 
 흐릿한 영수증이나 스캔한 청구서에서 **how to extract ocr**가 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 이미지에서 깨끗하고 기계가 읽을 수 있는 텍스트가 필요할 때마다 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 Python 코드만으로 영수증 사진을 고신뢰도, 검색 가능한 텍스트로 변환할 수 있다는 것입니다.
@@ -203,8 +199,3 @@ These variations ensure your **how to use OCR** knowledge scales beyond the simp
 우리는 **python ocr example**을 통해 영수증 이미지에서 **how to extract ocr** 텍스트를 추출하고, 낮은 신뢰도의 심볼을 필터링한 뒤 깨끗한 결과를 출력하는 전체 과정을 살펴보았습니다. 단계는 간단하고 코드도 독립적이며, 더 큰 프로젝트에 적용하기에도 유연합니다.
 
 직접 영수증으로 시도해 보고, 신뢰도 임계값을 조정한 뒤 배치 처리로 확장해 보세요. 로고가 흐리거나 특이한 폰트와 같은 문제에 직면한다면 위의 예외 상황 팁을 기억하세요. 즐거운 코딩 되시고, OCR 파이프라인이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

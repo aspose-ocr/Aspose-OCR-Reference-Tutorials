@@ -25,10 +25,6 @@ title: Szöveg kinyerése képből C#-ban – Átalakítás JSON-re és XML-re
 url: /hu/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből C#‑ban – Konvertálás JSON‑ba és XML‑be
 
 Valaha szükséged volt **szöveg kinyerésére képből** egy .NET projektben, de elakadtál a „hogyan tudom valójában kinyerni az adatokat?” kérdésnél? Nem vagy egyedül. Sok valós alkalmazásban – gondolj csak számlafeldolgozásra, nyugták beolvasására vagy jelvény ellenőrzésre – a nyers karakterek képből való kinyerése az első, kulcsfontosságú lépés.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Be aware that broader language sets may
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

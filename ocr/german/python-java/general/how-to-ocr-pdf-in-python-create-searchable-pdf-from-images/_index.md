@@ -48,10 +48,6 @@ title: Wie man PDFs in Python OCRt – Durchsuchbare PDFs aus Bildern erstellen
 url: /de/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF OCR‑t – Gescannte Bilder in durchsuchbare PDFs umwandelt
 
 Haben Sie sich schon einmal gefragt, **wie man PDF OCR‑t**, wenn Sie nur ein gescanntes Bild einer Rechnung oder eines Belegs haben? Sie sind nicht allein. In vielen Büros kommen eingehende Unterlagen als flache PNG‑ oder JPEG‑Dateien, und der nächste Schritt – diese Inhalte durchsuchbar zu machen – fühlt sich wie eine Black‑Box an.  
@@ -281,14 +277,8 @@ Probieren Sie es mit Ihren eigenen Rechnungen, Belegen oder gescannten Verträge
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

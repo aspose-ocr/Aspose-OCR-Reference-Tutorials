@@ -58,10 +58,6 @@ title: Trích xuất văn bản từ hình ảnh trong Java – Lấy văn bản
 url: /vi/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong Java – Lấy Văn bản từ OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc nên chọn thư viện Java nào? Bạn không cô đơn. Dù bạn đang số hoá biên lai, lấy số sê-ri từ ảnh sản phẩm, hay chỉ đơn giản là thử nghiệm một dự án phụ thú vị, việc chuyển một bức ảnh thành văn bản có thể chỉnh sửa là một rào cản phổ biến.
@@ -296,8 +292,3 @@ Chúng ta đã đi qua mọi thứ bạn cần để **extract text from image**
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

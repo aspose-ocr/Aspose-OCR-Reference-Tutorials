@@ -24,10 +24,6 @@ title: Como Desinclinar Imagem para OCR – Guia Passo a Passo em C#
 url: /pt/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem – Tutorial Completo de OCR em C#
 
 Já se perguntou **como desinclinar imagem** para que seu motor de OCR realmente leia o texto? Você não está sozinho. Em muitos projetos do mundo real—recibos escaneados, contratos fotografados ou recibos borrados de uma câmera de celular—a foto não está perfeitamente vertical. Uma página inclinada atrapalha o reconhecedor de caracteres, e o resultado é um amontoado de nonsense.
@@ -251,8 +247,3 @@ Cada um desses pode ser inserido na mesma cadeia `FilterBuilder`, proporcionando
 ## Conclusão
 
 Cobrimos tudo o que você precisa saber sobre **como desinclinar imagem** para OCR, por que ajustar o contraste é uma forma barata porém poderosa de **melhorar a precisão do OCR**, e como **reconhecer texto de imagem** usando um pipeline limpo e reutilizável.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

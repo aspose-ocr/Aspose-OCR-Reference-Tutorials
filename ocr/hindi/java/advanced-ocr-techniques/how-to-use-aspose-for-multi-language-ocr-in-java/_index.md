@@ -50,10 +50,6 @@ title: Aspose OCR के साथ Java में छवि से टेक्�
 url: /hi/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से पाठ निकालने के लिए Aspose OCR को Java में कैसे उपयोग करें
 
 यदि आपको उन छवि फ़ाइलों से **छवि से पाठ निकालना** है जिनमें अंग्रेज़ी, यूक्रेनी और अरबी अक्षर मिश्रित हैं, तो Aspose OCR इसे सरल बनाता है। इस ट्यूटोरियल में आप एक पूर्ण, तैयार‑चलाने‑योग्य उदाहरण देखेंगे जो दिखाता है कि कैसे **OCR के लिए छवि लोड करें**, *बहु‑भाषा OCR* सक्षम करें, और अंत में **छवि पर OCR चलाएँ** ताकि साफ़, पठनीय पाठ प्राप्त हो सके। चरणों को साधारण भाषा में समझाया गया है, ताकि आप समझ सकें *क्या* करना है और *क्यों* यह महत्वपूर्ण है।
@@ -292,11 +288,3 @@ A: Aspose OCR Java 8 से लेकर Java 21 तक काम करत�
 - [Java में OCR के लिए छवि लोड करने की चरण‑दर‑चरण गाइड](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Java OCR में स्वचालित भाषा पहचान चरण‑दर‑चरण गाइड](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Java में OCR के लिए GPU सक्षम करने और छवि से पाठ निकालने की विधि](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Ορισμός Συσκευής GPU για OCR σε C# – Πλήρης �
 url: /el/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Συσκευής GPU για OCR σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Θέλετε να **ορίσετε τη συσκευή GPU** για ταχύτερη επεξεργασία OCR; Σε αυτόν τον οδηγό θα σας δείξουμε ακριβώς πώς να ορίσετε τη συσκευή GPU χρησιμοποιώντας το Aspose OCR, και στη συνέχεια να εξάγετε κείμενο από εικόνα απόδειξης σε λίγες μόνο γραμμές κώδικα.  
@@ -236,8 +232,3 @@ class GpuDemo
 Μη διστάσετε να αφήσετε σχόλιο αν αντιμετωπίσετε δυσκολίες, και καλή προγραμματιστική διασκέδαση!
 
 ![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

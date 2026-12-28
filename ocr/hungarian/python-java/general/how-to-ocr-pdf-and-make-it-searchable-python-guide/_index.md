@@ -24,10 +24,6 @@ title: Hogyan OCR-eljünk PDF-et és tegyük kereshetővé – Python útmutató
 url: /hu/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-elj PDF-et és tegyük kereshetővé – Python útmutató
 
 Valaha is elgondolkodtál **hogyan OCR-elj PDF** fájlokat anélkül, hogy hatalmas összeget költenél kereskedelmi szoftverekre? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy beolvasott szerződést, számlát vagy bármilyen képalapú PDF-et kereshető dokumentummá kell alakítania. A jó hír? Néhány Python sor és az Aspose OCR segítségével átalakíthatod a beolvasott PDF-et, kinyerheted a szöveget, és végül percek alatt kereshetővé teheted a PDF-et.
@@ -220,8 +216,3 @@ További kérdéseid vannak **ocr scanned pdf python** témában, vagy segítsé
 --- 
 
 ![how to ocr pdf example](image-placeholder.png){alt="how to ocr pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

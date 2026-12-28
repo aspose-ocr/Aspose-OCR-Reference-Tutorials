@@ -19,10 +19,6 @@ title: 如何在 C# 中提取 OCR 文字 – 完整逐步指南
 url: /zh-hant/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中擷取 OCR 文字 – 完整逐步教學
 
 有沒有想過 **如何擷取 OCR** 文字，卻不想花上數小時寫自訂的解析程式？你並不是唯一有此需求的人。在許多實務專案中——例如發票處理、護照掃描或舊檔案數位化——都需要一個可靠的方式，從影像檔案中抽取文字。好消息是，只要使用 Aspose.OCR，幾行 C# 程式碼就能搞定。
@@ -248,8 +244,3 @@ Aspose.OCR 只能處理影像，但你可以結合 Aspose.PDF，先把每一頁 
 如果本指南對你有幫助，歡迎分享給同事、為專案加星，或在下方留言分享你的 OCR 成功案例。祝開發順利！
 
 ![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: C#에서 아랍어 텍스트 인식 – 완전한 Aspose.OCR 가이드
 url: /ko/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 아랍어 텍스트 인식 – 완전한 Aspose.OCR 가이드
 
 사진에 있는 **아랍어 텍스트**를 직접 입력하지 않고도 인식할 수 있는 방법이 궁금하신가요? 여러분만 그런 것이 아닙니다—청구서 스캐너, 다국어 챗봇, 아카이브 도구 등을 개발하는 개발자들은 언제나 이 문제에 직면합니다. 좋은 소식은? Aspose.OCR을 사용하면 **이미지에서 텍스트 추출**을 몇 줄의 코드만으로 할 수 있으며, 라이브러리가 오른쪽‑에서‑왼쪽(RTL) 특성을 자동으로 처리해 줍니다.
@@ -202,14 +198,8 @@ System.Console.WriteLine($"Text saved to {outputPath}");
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

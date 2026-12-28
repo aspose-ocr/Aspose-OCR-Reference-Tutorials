@@ -25,10 +25,6 @@ title: Excel aus Bild mit Aspose OCR erstellen – Schritt‑für‑Schritt‑An
 url: /de/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel aus Bild mit Aspose OCR – Vollständiges Tutorial
 
 Haben Sie jemals **Excel aus Bild erstellen** müssen, waren sich aber nicht sicher, welche Bibliothek Tabellen zuverlässig verarbeiten kann? Sie sind nicht allein – viele Entwickler stoßen an Grenzen, wenn sie versuchen, einen gescannten Beleg oder ein aus PDF exportiertes Diagramm in eine ordentliche Tabellenkalkulation zu verwandeln.  
@@ -243,8 +239,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, diesen Workflow mit ein
 ![Beispiel für Excel aus Bild erstellen](image.png "Excel aus Bild erstellen - Aspose OCR Ausgabe")
 
 *Bildunterschrift: Die erzeugte Excel‑Datei spiegelt die im PNG erfasste Originaltabelle wider.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

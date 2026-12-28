@@ -72,10 +72,6 @@ title: 使用 Java 检测图像中的语言 – 完整的 Aspose OCR 指南
 url: /zh/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 检测图像中的语言 – 完整 Aspose OCR 指南
 
 是否曾想过 **如何在图片中检测语言** 而不需要手动指定每一种？你并不孤单。在许多真实场景——比如收据扫描、多语言标识读取或社交媒体图像分析——能够自动识别语言并提取文字是改变游戏规则的关键。
@@ -308,8 +304,3 @@ public class MixedLangDemo {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

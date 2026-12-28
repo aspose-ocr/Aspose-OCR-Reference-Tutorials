@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 将扫描图像生成可搜索的 PDF
 url: /zh/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 将扫描图像转换为可搜索 PDF
 
 是否曾需要 **创建可搜索 PDF**，但只拿到纸质发票却不知从何入手？使用 Aspose OCR，你只需几行 C# 代码即可 **创建可搜索 PDF**——无需外部服务，也无需手动复制粘贴。
@@ -200,8 +196,3 @@ Console.WriteLine("OCR completed. Extracted text length: " + extracted.Length);
 ## 结论
 
 现在你已经掌握了 **create searchable PDF** 的完整方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

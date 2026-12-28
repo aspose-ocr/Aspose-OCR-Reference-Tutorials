@@ -22,10 +22,6 @@ title: โหลดภาพจากไบต์ – คู่มือ OCR ด
 url: /th/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดรูปภาพจากไบต์ – คู่มือ OCR ด้วย Python ฉบับสมบูรณ์
 
 เคยต้องการ **load image from bytes** ใน Python แต่ไม่แน่ใจว่าจะดึงข้อความออกมาอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ คุณจะได้รับรูปภาพเป็นสตรีมไบต์ดิบ—เช่น การตอบกลับจาก API, คิวข้อความ, หรือบล็อบในฐานข้อมูล—and ขั้นตอนต่อไปมักจะเป็นการ **extract text from image**  
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *Happy coding, and may your bytes always turn into readable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

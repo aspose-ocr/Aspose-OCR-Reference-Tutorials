@@ -56,10 +56,6 @@ title: Jak korzystać z OCR w Pythonie – Kompletny przewodnik po tekście odr�
 url: /pl/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Pythonie – Kompletny przewodnik po ręcznie pisanym tekście
 
 Zastanawiałeś się kiedyś **jak używać OCR**, aby wyciągnąć tekst z niechlujnej odręcznej notatki? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o paragonach, tablicach w klasie czy szybkiej liście zakupów — przekształcenie tego pisma w czysty, przeszukiwalny tekst to mały cud.
@@ -262,8 +258,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak używać AspOCR: Filtry wstępnego przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

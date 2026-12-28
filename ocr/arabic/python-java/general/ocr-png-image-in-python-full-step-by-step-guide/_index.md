@@ -52,10 +52,6 @@ title: التعرف الضوئي على الأحرف (OCR) لصورة PNG في �
 url: /ar/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صورة PNG OCR في بايثون – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا كيف يمكنك **OCR PNG image** مباشرةً من سكريبت بايثون؟ ربما لديك مجلد مليء بالمخطوطات القديمة الممسوحة وتحتاج إلى **extract text from image** دون كتابة كل شيء يدويًا. الخبر السار هو أنك لا تحتاج إلى دكتوراه في رؤية الحاسوب—فقط بضع أسطر من الكود والمكتبة المناسبة، وستتمكن من قراءة اليونانية القديمة في ثوانٍ.
@@ -327,8 +323,3 @@ digits = pytesseract.image_to_string(img, lang=self.lang, config='outputbase dig
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

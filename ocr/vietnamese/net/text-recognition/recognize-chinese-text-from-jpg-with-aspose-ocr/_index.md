@@ -23,10 +23,6 @@ title: Nhận dạng văn bản tiếng Trung từ JPG bằng Aspose OCR
 url: /vi/net/text-recognition/recognize-chinese-text-from-jpg-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản tiếng Trung từ JPG bằng Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản tiếng Trung** từ một tệp JPG nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc—nhiều nhà phát triển gặp phải rào cản này khi xây dựng các ứng dụng quét đa ngôn ngữ. Tin tốt là Aspose OCR giúp việc này trở nên cực kỳ dễ dàng, ngay cả khi bạn phải làm việc offline.
@@ -224,8 +220,3 @@ Bạn vừa học cách **recognize chinese text** từ một tệp JPG bằng A
 Tiếp theo bạn muốn làm gì? Hãy thử xử lý một loạt ảnh bằng cùng một engine, khám phá các gói ngôn ngữ khác, hoặc tích hợp bước OCR vào một ASP .NET Web API để người dùng có thể tải lên ảnh và nhận ngay văn bản đã dịch. Khi kết hợp OCR đáng tin cậy với công cụ .NET hiện đại, khả năng là vô hạn.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

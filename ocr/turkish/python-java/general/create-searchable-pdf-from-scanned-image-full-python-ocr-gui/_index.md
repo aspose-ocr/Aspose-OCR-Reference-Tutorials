@@ -32,10 +32,6 @@ title: Tarama Görüntüsünden Aranabilir PDF Oluşturma – Tam Python OCR Reh
 url: /tr/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarama Görüntüsünden Aranabilir PDF Oluşturma – Tam Python OCR Kılavuzu
 
 Hiç pahalı bir yazılım ödemeden taranmış bir fotoğraftan **aranabilir PDF** oluşturmayı düşündünüz mü? Yalnız değilsiniz. Birçok ofiste PDF'ler düz görüntüler olarak gelir—aramak zor, kopyala‑yapıştır imkânsız ve uyum denetimleri için bir kabus. İyi haber? Birkaç satır Python koduyla bu statik PNG'yi tamamen aranabilir bir PDF'ye dönüştürebilirsiniz ve süreç düşündüğünüzden çok daha kolay.
@@ -270,17 +266,10 @@ python create_searchable_pdf.py
 
 Bir şey görmelisiniz
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Nasıl .NET'te Aspose.OCR ile PDF OCR yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Görüntüleri PDF'ye Dönüştür C# – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

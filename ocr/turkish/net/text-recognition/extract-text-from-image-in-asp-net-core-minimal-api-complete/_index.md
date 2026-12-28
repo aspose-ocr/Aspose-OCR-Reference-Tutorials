@@ -56,10 +56,6 @@ title: ASP.NET Core Minimal API'de Görüntüden Metin Çıkarma – Tam Kılavu
 url: /tr/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core Minimal API ile Görüntüden Metin Çıkarma – Tam Kılavuz
 
 Hiç **görüntüden metin çıkarma** işlemini ağır çerçevelerle uğraşmadan yapmayı düşündünüz mü? Yalnız değilsiniz. Birçok geliştirici, kullanıcıların bir fotoğraf bırakıp ham karakterleri alabilmesi için hızlı bir yol arıyor; ister fiş tarama, el yazısı notları dijitalleştirme, isterse bir arama indeksini besleme olsun.
@@ -297,8 +293,3 @@ PDF işleme, toplu işlem veya GPU ayarları hakkında sorularınız mı var? Yo
 - [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
 - [Aspose.OCR .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR ile Dil Seçimi Kullanarak C#’ta Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Buat PDF yang Dapat Dicari dengan Aspose OCR Java – Panduan Lengkap
 url: /id/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Dapat Dicari dengan Aspose OCR Java – Panduan Lengkap
 
 Pernah perlu **membuat PDF yang dapat dicari** dari tanda terima yang dipindai tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Mengubah gambar statis menjadi PDF yang dapat Anda cari isinya adalah keterampilan yang mengubah cara kerja siapa pun yang menangani faktur, kontrak, atau alur kerja berbasis kertas.
@@ -241,8 +237,3 @@ Punya pertanyaan tentang **cara menggunakan OCR** dalam konteks lain, atau butuh
 - [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
 - [OCR Mengenali Dokumen PDF di Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'hur man batchar OCR: snabb parallell textutvinning'
 url: /sv/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man batch OCR: snabb parallell textutvinning
 
 Har du någonsin funderat på **hur man batch OCR** när du har dussintals skannade sidor, skärmbilder och PDF-filer liggande omkring? Du är inte ensam—de flesta utvecklare stöter på samma problem: att bearbeta varje fil en efter en blir en smärtsam flaskhals.  
@@ -237,8 +233,3 @@ Från och med nu kan du:
 * Ersätt den inbyggda trådpoolen med `asyncio` om ditt OCR‑bibliotek erbjuder async‑API:er.  
 
 Fortsätt experimentera—byt ut mot Tesseract, Azure Cognitive Services eller Google Vision, så ser du att samma mönster gäller. Lycka till med OCR‑andet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

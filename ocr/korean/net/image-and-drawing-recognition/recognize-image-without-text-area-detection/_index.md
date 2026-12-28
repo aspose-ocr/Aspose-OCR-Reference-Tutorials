@@ -9,10 +9,6 @@ url: /ko/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 영역 감지 없이 OCR을 사용하여 PNG에서 텍스트 추출하는 방법
 
 ## Introduction
@@ -173,10 +169,3 @@ A: 네, `AsposeOcr` 인스턴스의 `Language` 및 `RecognitionOptions` 속성�
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

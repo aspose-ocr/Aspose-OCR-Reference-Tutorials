@@ -21,10 +21,6 @@ title: Estrai il testo da una scansione in C# – Guida completa all'OCR di Aspo
 url: /it/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai Testo da una Scansione – Guida Completa a Aspose OCR
 
 Ti è mai capitato di dover **estrarre testo da file di scansione** ma di ottenere un output incomprensibile? Non sei l'unico. In molti progetti reali—pensiamo alla digitalizzazione di fatture o all'archiviazione di documenti vecchi—ottenere testo pulito da un’immagine scansionata è il primo ostacolo. La buona notizia? Con poche righe di C# e Aspose OCR puoi trasformare un JPEG rumoroso in caratteri leggibili, e una piccola pre‑elaborazione fa la differenza tra “meh” e “wow”.
@@ -193,8 +189,3 @@ Con questi blocchi costitutivi puoi ora integrare OCR in processori di fatture, 
 - Combina l’output OCR con il Natural Language Processing per estrarre automaticamente i campi chiave.
 
 Sentiti libero di lasciare un commento se incontri difficoltà o scopri un trucco intelligente. Buona programmazione, e che le tue scansioni siano sempre cristalline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Aspose OCR के साथ पायथन में इमेज से
 url: /hi/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ Aspose OCR का उपयोग करके छवि से टेक्स्ट कैसे पहचानें
 
 यदि आपको **छवि से टेक्स्ट पहचानना Python में** चाहिए, तो यह ट्यूटोरियल आपको एक पूर्ण, तुरंत चलाने योग्य समाधान दिखाता है। Aspose OCR को एक वैकल्पिक AI पोस्ट‑प्रोसेसर के साथ उपयोग करने से आप Python इकोसिस्टम से बाहर निकले बिना उच्च‑गुणवत्ता वाले परिणाम प्राप्त कर सकते हैं। आप देखेंगे कि स्वचालित मॉडल डाउनलोड कैसे कॉन्फ़िगर करें, कस्टम कैश फ़ोल्डर कैसे सेट करें, और एक सरल कैपिटलाइज़ेशन पोस्ट‑प्रोसेसर कैसे लागू करें।
@@ -256,7 +252,6 @@ ai.free_resources()
 
 *कोडिंग का आनंद लें! यदि आपको समस्याएँ आती हैं, तो दोबारा जांचें कि आपका इमेज पाथ सही है और पहला रन मॉडल फ़ेच करने के लिए इंटरनेट एक्सेस रखता है।*
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
@@ -264,8 +259,3 @@ ai.free_resources()
 - [छवि को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [इनवॉइस पर OCR चलाने का तरीका – Python के साथ छवि से टेक्स्ट निकालें](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
 - [छवि को टेक्स्ट में बदलें: Aspose OCR (Python) के साथ छवि से टेक्स्ट निकालें](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

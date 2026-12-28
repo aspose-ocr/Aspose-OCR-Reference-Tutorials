@@ -24,10 +24,6 @@ title: OCR‑förbehandlingspipeline – Hur man känner igen text från bild i 
 url: /sv/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – Komplett C#‑guide
 
 Har du någonsin haft problem med att **recognize text from image**‑filer som är sneda, brusiga eller helt enkelt svåra att läsa? Du är inte ensam. I många verkliga projekt kräver den råa bilden du får från en scanner eller en telefonkamera lite extra omsorg innan OCR‑motorn kan göra sitt jobb.  
@@ -221,8 +217,3 @@ Lycka till med kodandet, och må dina OCR‑resultat alltid vara korrekta! 🚀
 ---
 
 ![Diagram of an ocr preprocessing pipeline showing steps: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

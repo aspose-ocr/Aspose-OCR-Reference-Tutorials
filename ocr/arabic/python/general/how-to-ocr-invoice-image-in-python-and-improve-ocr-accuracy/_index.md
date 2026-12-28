@@ -33,10 +33,6 @@ title: كيفية إجراء OCR لصورة الفاتورة في بايثون �
 url: /ar/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR لصورة الفاتورة في بايثون وتحسين دقة OCR
 
 إذا كنت بحاجة إلى **ocr invoice image** في مشروع بايثون، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. من خلال إرفاق معالج ما بعد AI خفيف الوزن، ستحقق **تحسين دقة OCR** دون الحاجة للدفع مقابل خدمات السحابة، بفضل **free AI resources**.  
@@ -238,8 +234,3 @@ Total Amount: $1,250.00
 - [كيفية التعرف على النص من صورة بايثون باستخدام Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
 - [تحويل الصورة إلى نص: استخراج النص من الصورة باستخدام Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: كيفية استخراج النص من صورة باستخدام محرك OCR في](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

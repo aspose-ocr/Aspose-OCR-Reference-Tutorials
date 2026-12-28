@@ -18,10 +18,6 @@ title: 在 C# 中从图像识别文本 – 嵌入 Aspose OCR 许可证
 url: /zh/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从图像识别文本 – 嵌入 Aspose OCR 许可证
 
 是否曾经需要在 C# 应用程序中**从图像识别文本**？只要正确嵌入许可证，使用 Aspose OCR 进行图像文字识别就轻而易举。在本指南中，我们还将展示如何**使用 OCR 提取文本**，并解答一直存在的疑问——**如何在不触及文件系统的情况下嵌入许可证**。
@@ -224,8 +220,3 @@ dotnet run --project OcrDemo
 接下来可以做什么？尝试让引擎处理一批文件，实验语言包，或将 OCR 输出导入搜索索引。同样的模式——嵌入许可证 → 初始化引擎 → 加载图像 → 识别——同样适用于 PDF、多页 TIFF，甚至实时摄像头流。
 
 对边缘情况有疑问或需要调试困难图像的帮助？留下评论吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

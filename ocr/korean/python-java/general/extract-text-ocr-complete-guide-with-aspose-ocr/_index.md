@@ -22,10 +22,6 @@ title: 텍스트 추출 OCR – Aspose OCR과 함께하는 완전 가이드
 url: /ko/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Aspose OCR을 활용한 완전 가이드
 
 흔들리는 스캔에서 **extract text ocr**을(를) 추출해야 했지만 결과가 왜 의미 없는 문자처럼 보였는지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—이미지가 기울어졌거나, 노이즈가 있거나, 단순히 대비가 낮을 때 많은 개발자들이 같은 문제에 부딪힙니다. 좋은 소식은 몇 가지 설정만 조정하면 지저분한 사진을 깨끗하고 검색 가능한 텍스트로 바꿀 수 있다는 것입니다. 이 튜토리얼에서는 **ocr 정확도 향상**, **load image ocr**, **preprocess image ocr**, 그리고 최종적으로 Aspose OCR for Python으로 OCR 스캔을 실행하는 전체 엔드‑투‑엔드 예제를 단계별로 안내합니다.
@@ -168,8 +164,3 @@ processed_image.save("processed_debug.png")
 - **배치 처리**를 탐색해 수백 개의 스캔을 한 번에 처리하도록 함수를 래핑하고 이미지 폴더를 입력으로 사용하세요.
 
 코드를 자유롭게 수정하고 로깅을 추가하거나 더 큰 문서 관리 파이프라인에 연결해 보세요. 문제가 생기면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

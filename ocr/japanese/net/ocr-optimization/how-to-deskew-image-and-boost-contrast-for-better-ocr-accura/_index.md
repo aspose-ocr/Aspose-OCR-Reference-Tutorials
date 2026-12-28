@@ -20,10 +20,6 @@ title: 画像の傾きを補正し、コントラストを強化してOCR精度�
 url: /ja/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾きを補正し、コントラストを上げて OCR 精度を向上させる方法
 
 スキャナーやスマートフォンで取得した画像の **画像の傾きを補正する方法** でお悩みですか？  
@@ -251,8 +247,3 @@ foreach (var region in ocrResult.Regions)
 --- 
 
 ![画像の傾きを補正する例](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

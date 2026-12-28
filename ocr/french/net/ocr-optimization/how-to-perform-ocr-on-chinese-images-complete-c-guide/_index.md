@@ -25,10 +25,6 @@ title: Comment effectuer la reconnaissance optique de caractères sur des images
 url: /fr/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer la reconnaissance optique de caractères (OCR) sur des images chinoises – Guide complet C#  
 
 Vous vous êtes déjà demandé **comment effectuer l'OCR** sur une image contenant des caractères chinois ? Vous n'êtes pas le seul. Dans de nombreuses applications—numérisation de reçus, digitalisation de manuels ou création d'un moteur de recherche multilingue—obtenir du texte propre à partir d'une image est une fonctionnalité décisive.  
@@ -262,8 +258,3 @@ Exécutez le programme, ouvrez `out.txt` ou `out.epub`, et vous verrez des carac
 ## Conclusion  
 
 Nous venons de couvrir **comment effectuer l'OCR** sur des images chinoises de bout en bout, en vous montrant comment **extraire du texte chinois**, **convertir le résultat en ePub**, et appliquer une poignée de  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

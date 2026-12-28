@@ -54,10 +54,6 @@ url: /pl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z obrazów przy użyciu Aspose.OCR dla .NET
 
 ## Wprowadzenie
@@ -172,10 +168,3 @@ Odkryj moc Aspose.OCR dla .NET dzięki naszym samouczkom dotyczącym ustawień O
 - [Wyodrębnij tekst z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/net/ocr-optimization/)
 - [Wyodrębnij obrazy tekstu – Ustawienia OCR](/ocr/net/ocr-settings/)
 - [Wstępne przetwarzanie obrazu OCR z filtrami Aspose.OCR dla .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

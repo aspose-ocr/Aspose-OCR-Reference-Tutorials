@@ -51,10 +51,6 @@ title: 從掃描圖像建立可搜尋 PDF – Java OCR 指南
 url: /zh-hant/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從掃描圖像建立可搜尋的 PDF – Java OCR 指南
 
 有沒有想過如何在不花大筆錢購買第三方服務的情況下，從一堆掃描頁面**建立可搜尋的 PDF**？你並不孤單。許多開發者在需要**轉換掃描 PDF**檔案，使使用者真的能搜尋時，常會卡在同一個問題上。
@@ -243,8 +239,3 @@ searchablePdf.getInfo().setAuthor(original.getInfo().getAuthor());
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

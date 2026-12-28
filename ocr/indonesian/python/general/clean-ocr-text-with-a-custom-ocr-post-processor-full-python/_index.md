@@ -31,10 +31,6 @@ title: Bersihkan Teks OCR dengan Pengolah Pasca OCR Kustom – Panduan Python Le
 url: /id/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membersihkan Teks OCR dengan Post Processor OCR Kustom – Panduan Python Lengkap
 
 Pernah membutuhkan untuk **membersihkan teks OCR** tetapi output mentah terus terganggu oleh pemutusan baris, spasi yang tidak diinginkan, dan karakter dengan kepercayaan rendah? Anda tidak sendirian. Dalam banyak alur kerja dunia nyata, mesin OCR memberikan Anda sekumpulan teks beserta skor kepercayaan, dan Anda harus mencari cara mengubahnya menjadi sesuatu yang berguna.  
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

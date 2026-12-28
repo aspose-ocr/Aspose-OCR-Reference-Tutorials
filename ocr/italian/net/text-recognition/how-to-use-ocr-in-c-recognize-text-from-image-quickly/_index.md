@@ -24,10 +24,6 @@ title: Come usare l'OCR in C# – Riconosci rapidamente il testo da un'immagine
 url: /it/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare OCR in C# – Riconoscere rapidamente il testo da un'immagine
 
 Ti sei mai chiesto **come usare OCR** in un progetto .NET per estrarre il testo da un'immagine? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono *riconoscere testo da immagine* file, specialmente JPEG, e finiscono per cercare uno snippet “magico” che funzioni.
@@ -286,8 +282,3 @@ Quindi avanti—prova il codice, sperimenta con diverse qualità di immagine e l
 ---
 
 ![screenshot dell'esempio di come usare OCR](placeholder-image.png "esempio di come usare OCR in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

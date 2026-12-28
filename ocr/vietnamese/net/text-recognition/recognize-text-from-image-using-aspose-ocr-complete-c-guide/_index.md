@@ -55,10 +55,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/net/text-recognition/recognize-text-from-image-using-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **nhận dạng văn bản từ hình ảnh** mà không phải đau đầu vì những vấn đề ngôn ngữ? Bạn không phải là người duy nhất. Các nhà phát triển thường gặp khó khăn khi hình ảnh chứa ký tự Cyrillic, và công cụ OCR mặc định chỉ đưa ra những ký tự vô nghĩa. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế giúp bạn có được văn bản sạch sẽ, dễ đọc trong vài giây.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Распознавание текста с изображения с по
 url: /ru/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения с помощью Aspose OCR – Java Tutorial
 
 Когда‑то вам нужно было **распознать текст с изображения**, но вы не знали, какую библиотеку выбрать? Вы не одиноки. Во многих реальных проектах — сканирование счетов, оцифровка рукописных заметок или извлечение подписей из скриншотов — точные результаты OCR имеют решающее значение.  
@@ -193,8 +189,3 @@ public class SpellCorrectDemo {
 Готовы к следующему шагу? Попробуйте обработать многостраничный PDF, поэкспериментируйте с собственным словарём для отраслевой терминологии или передайте результат в API перевода. Возможности безграничны, а основной шаблон — лицензия → движок → язык → корректор → ввод → распознавание → вывод — остаётся неизменным.
 
 Счастливого кодинга, и пусть ваши результаты OCR всегда будут безупречными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

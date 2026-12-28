@@ -52,10 +52,6 @@ title: Как запустить постобработку проверки о�
 url: /ru/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как запустить постпроцессор проверки орфографии с помощью Aspose OCR и AI
 
 Если вам нужно **запустить постпроцессор проверки орфографии** для вывода OCR, это руководство покажет готовое решение, готовое к запуску. Независимо от того, очищаете ли вы отсканированные счета, обрабатываете формы или улучшаете текст, извлечённый из фотографий, нижеописанные шаги позволят вам подключить AI‑движок проверки орфографии от Aspose к любому объекту `OcrResult`.
@@ -294,14 +290,8 @@ class Program
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

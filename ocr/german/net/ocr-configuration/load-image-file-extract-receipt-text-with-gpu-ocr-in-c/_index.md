@@ -25,10 +25,6 @@ title: Bilddatei laden & Belegtext mit GPU‑OCR in C# extrahieren
 url: /de/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilddatei laden & Belegtext mit GPU-OCR in C# extrahieren
 
 Haben Sie jemals **load image file** und den genauen Text von einem Beleg extrahieren müssen, aber beim OCR‑Schritt festgesteckt? Sie sind nicht allein. In vielen realen Anwendungen—Ausgaben‑Tracker, Inventursysteme oder sogar einfache Beleg‑Scanning‑Bots—kann die Fähigkeit, ein Belegbild schnell zu lesen, ein echter Wendepunkt sein.  
@@ -233,8 +229,3 @@ Die Engine wendet dann den entsprechenden Zeichensatz an.
 Jetzt, da Sie die Grundlagen gemeistert haben, sollten Sie folgendes erkunden:
 
 * **Fine‑tuning OCR accuracy** – experimentieren Sie mit `gpuEngine.RecognitionOptions` wie `EnableDeskew` oder `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

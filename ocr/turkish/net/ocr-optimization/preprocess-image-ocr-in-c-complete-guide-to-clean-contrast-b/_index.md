@@ -25,10 +25,6 @@ title: C#'ta Görüntü OCR Ön İşleme – Temiz, Kontrast Artırılmış Meti
 url: /tr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü OCR Ön İşleme – Temiz, Kontrast‑Artırılmış Metin Çıkarma C#'ta
 
 Kaynak resim eğik, gürültülü ya da sadece okunması zor olduğunda **preprocess image OCR** yapmanız gerektiğini hiç hissettiniz mi? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde—örneğin fiş tarama, eski belgeleri dijitalleştirme veya verileri bir makine‑öğrenimi boru hattına besleme—ham görüntü nadiren tamamen pürüzsüz çıkar.  
@@ -225,8 +221,3 @@ Kodlamaktan keyif alın, ve OCR sonuçlarınız kristal gibi net olsun!
 
 *Ön işleme hattını gösteren görsel*  
 ![ön işleme görüntü OCR iş akışı](https://example.com/ocr-workflow.png "ön işleme görüntü OCR iş akışı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

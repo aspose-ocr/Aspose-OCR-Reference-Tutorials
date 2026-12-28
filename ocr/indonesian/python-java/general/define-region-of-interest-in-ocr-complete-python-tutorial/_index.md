@@ -31,10 +31,6 @@ title: Mendefinisikan wilayah minat dalam OCR – Tutorial Python Lengkap
 url: /id/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definisikan wilayah minat dalam OCR – Tutorial Python Lengkap
 
 Pernah bertanya-tanya bagaimana cara **define region of interest in OCR** sehingga Anda hanya membaca bagian gambar yang benar‑benar Anda perlukan? Dalam tutorial ini kami akan memandu Anda langkah demi langkah, serta menunjukkan cara **load image for OCR** dan mengekstrak teks bahasa Spanyol dari kartu identitas hanya dengan beberapa baris Python.  
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

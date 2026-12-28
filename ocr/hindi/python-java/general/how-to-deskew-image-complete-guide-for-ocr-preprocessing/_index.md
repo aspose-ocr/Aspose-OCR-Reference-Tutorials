@@ -30,10 +30,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – OCR प्रीप्रोसेसिंग के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **how to deskew image** फ़ाइलें जो एक टेढ़े स्कैनर से ली गई लगती हैं, उन्हें कैसे ठीक किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में वह पहला काम जो आपको **extract text from image** करने से पहले करना पड़ता है, वह है उस झुकाव को सीधा करना।  
@@ -219,8 +215,3 @@ show_comparison(raw_image, preprocessed)
 - [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर को प्रीप्रोसेस करें](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

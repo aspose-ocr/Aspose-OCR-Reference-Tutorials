@@ -21,10 +21,6 @@ title: Java에서 이미지 텍스트 추출 – Java OCR 튜토리얼
 url: /ko/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 (Java) – 완전한 OCR 가이드
 
 이미지를 **텍스트로 추출**하고 싶지만 Java에서 어디서 시작해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 스캔한 표지판, 영수증, 손글씨 메모 등을 검색 가능한 문자열로 변환하려 할 때 자주 이 벽에 부딪힙니다.  
@@ -224,8 +220,3 @@ Most SDKs let you pass a comma‑separated list, like `"en,kn"`. The engine will
 우리는 **이미지에서 텍스트를 추출**하는 완전한 Java 예제를 단계별로 살펴보았습니다. **OCR용 이미지 로드**, 언어 설정, 그리고 **Java에서 OCR 사용**을 통해 읽을 수 있는 문자열을 얻는 방법을 정확히 보여드렸습니다. 이 스니펫은 독립형이며 오류를 우아하게 처리하고, 최소한의 설정만으로 어떤 Java 프로젝트에도 바로 적용할 수 있습니다.  
 
 한 번 실행해 보고, 언어 코드를 바꾸어 보면서 스캔된 문서를 손쉽게 검색 가능한 데이터로 변환해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

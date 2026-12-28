@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten – Complete C#-preprocessgids voor OCR
 url: /nl/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe afbeelding rechtzetten – Complete C# Pre‑processing Gids voor OCR
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** voordat je deze aan een OCR‑engine voert? Je bent niet de enige. In veel real‑world scenario's—gescandeerde contracten, bonnetjes of oude fotokopieën—ligt de tekst een beetje scheef, de foto is korrelig en het contrast is overal. Het goede nieuws? Een paar regels C#‑code kunnen die scheefstand rechtzetten, ruis verwijderen en het contrast verhogen, waardoor je OCR een solide basis krijgt.
@@ -222,8 +218,3 @@ We hebben net behandeld **hoe je een afbeelding rechtzet** in C# terwijl we tege
 Klaar voor de volgende stap? Probeer de `ContrastFilter` te vervangen door een `BinarizeFilter` om te zien hoe binaire (zwart‑wit) conversie je resultaten beïnvloedt, of experimenteer met de `ResizeFilter` om een afbeelding met hogere resolutie aan de engine te voeren. Hetzelfde patroon geldt ongeacht welke filters je kiest, dus je hebt nu een flexibele basis voor al je toekomstige OCR‑projecten.
 
 Heb je vragen over het verwerken van PDF‑bestanden, meertalige OCR, of het integreren hiervan in een ASP.NET API? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

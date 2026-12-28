@@ -21,10 +21,6 @@ title: 如何在 C# 中为 Aspose OCR 启用 GPU – 快速将图像转换为纯
 url: /zh/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中为 Aspose OCR 启用 GPU – 快速将图像转换为纯文本
 
 是否曾想过在使用 Aspose OCR 将图片转换为可编辑文本时 **如何启用 GPU**？你并不孤单——许多开发者在处理大型发票或扫描合同时会遇到性能瓶颈。好消息是？一旦利用显卡，将图像转换为纯文本的速度可以快如闪电。
@@ -228,8 +224,3 @@ foreach (var file in files)
 <img src="gpu-ocr.png" alt="如何在 C# 中使用 Aspose OCR 启用 GPU – 快速将图像转换为纯文本">
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言或访问 Aspose 官方论坛获取更深入的帮助。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

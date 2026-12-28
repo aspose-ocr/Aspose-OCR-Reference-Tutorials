@@ -46,10 +46,6 @@ url: /zh-hant/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR 濾鏡預處理圖像 OCR（適用於 .NET）
 
 ## 介紹
@@ -187,11 +183,3 @@ A5: 當然可以！依照本教學的步驟操作，即可順利將 Aspose.OCR �
 - [從圖像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/net/ocr-optimization/)
 - [計算 OCR 圖像預處理的傾斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [如何設定執行緒數量以提升 .NET 中的 OCR 準確度](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

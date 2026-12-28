@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása kötegelt OCR-rel – C# útmutató
 url: /hu/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása kötegelt OCR-rel – C# útmutató
 
 Valaha is szükséged volt **kereshető pdf** fájlok létrehozására egy hegynyi beolvasott képből, de már az első lépésnél elakadtál? Nem vagy egyedül – a legtöbb fejlesztő ugyanazzal a problémával szembesül, amikor rendezetlen beolvasásokat, egyenetlen oldalakat vagy egyszerű tömeges átalakítást kell kezelni.  
@@ -226,8 +222,3 @@ Most már rendelkezel egy **teljes, termelés‑kész** megoldással, amely **ke
 Mi a következő lépés? Próbálj ki egy egyedi elnevezési sémát, csatlakoztass egy naplózási keretrendszert az OCR pontossági pontszámok rögzítéséhez, vagy kísérletezz más `ImageFilters`‑ekkel, például a `Sharpen()`‑nal a halvány szöveg javításához. Az Aspose OCR API elég rugalmas ahhoz, hogy a szükségleteiddel együtt növekedjen.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig kereshetők!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

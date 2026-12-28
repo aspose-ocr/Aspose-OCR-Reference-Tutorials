@@ -21,10 +21,6 @@ title: Aspose OCR ve HuggingFace ile OCR Hatalarını Düzeltme – Tam Kılavuz
 url: /tr/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Hatalarını Düzeltme – Tam Aspose OCR & HuggingFace Öğreticisi
 
 Hiç **OCR hatalarını düzeltmek** gerektiğinde ham çıktıda takılmış gibi hissettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle kaynak el yazısı veya düşük kontrastlı yazı tipleri içerdiğinde, taranmış belgelerden metin çıkarırken karışık karakterlerle karşılaşıyor.
@@ -188,8 +184,3 @@ Sonra şunları denemeyi düşünün:
 - Düzeltilen metni sonraki NLP görevleriyle birleştirme (özetleme, varlık çıkarımı).
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız kusursuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

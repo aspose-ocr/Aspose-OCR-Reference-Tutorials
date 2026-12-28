@@ -27,10 +27,6 @@ title: PythonでOCR用画像を読み込む – 完全ガイド
 url: /ja/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOCR用画像を読み込む – 完全ガイド
 
 Pythonで **load image for OCR** が必要だったことはありますか？でも、どこから始めればいいか分からない…という方は多いです。画像からテキストを抽出しようとしたときに壁にぶつかるのは開発者なら誰でも経験することです。このチュートリアルでは、パッケージのインストールから文字の抽出、さらにはパフォーマンス測定まで、**how to use OCR library** を示す完全に実行可能なサンプルをステップバイステップで解説します。
@@ -264,8 +260,3 @@ python ocr_demo.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

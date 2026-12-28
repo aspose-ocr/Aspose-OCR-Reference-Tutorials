@@ -54,10 +54,6 @@ title: Aspose OCR Maven függőség hozzáadása a képek szövegének kinyerés
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Maven függőség hozzáadása a képből szöveg kinyeréséhez Java-ban
 
 Ha gyorsan és megbízhatóan szeretne **képből szöveget kinyerni Java-ban**, az Aspose OCR Maven függőség hozzáadása a legegyszerűbb módja a kezdésnek. Akár számlafeldolgozó csővezeték, kereshető archívum vagy kézírásos űrlapokat olvasó mobil‑backend épít, a könyvtár egy kész OCR motorral rendelkezik beépített helyesírás-ellenőrzéssel, nyelvválasztással és egyéni szótár támogatással. Ebben az útmutatóban megmutatjuk, hogyan adja hozzá a Maven függőséget, konfigurálja a motort, és hogyan nyerjen tiszta, javított szöveget bármely támogatott képfájlból.
@@ -222,11 +218,6 @@ Próbálja ki a lépéseket, kísérletezzen a konfigurációs beállításokkal
 **Tested With:** Aspose OCR 24.10 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -314,11 +305,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [Szöveg kinyerése képekből – OCR alapok Java-hoz](/ocr/java/ocr-basics/)
 - [kép szöveggé java: Kép konvertálása szöveggé az Aspose.OCR-rel](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [OCR futtatása képen Java-val – Teljes Aspose OCR útmutató](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

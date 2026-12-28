@@ -24,10 +24,6 @@ title: Rozpoznání textu z obrázku – krok za krokem Python OCR tutoriál
 url: /cs/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku – Kompletní průvodce Python OCR
 
 Už jste někdy potřebovali **recognize text from image**, ale nevedeli ste, kde začít? Možná máte naskenovaný formulář, účtenku nebo snímek obrazovky a chcete získat slova uvnitř konkrétního políčka. Dobrou zprávou je, že s několika řádky Pythonu můžete načíst obrázek pro OCR, zaměřit se na jediný region a získat přesně ten text, který potřebujete – bez ručního kopírování.
@@ -199,8 +195,3 @@ Dále můžete zkoumat:
 - Přechod na cloudovou OCR službu (Google Vision, Azure Computer Vision), když potřebujete vyšší spolehlivost ve velkém měřítku.
 
 Vyzkoušejte to, upravte souřadnice obdélníku podle vlastních formulářů a nechte automatizaci převzít kontrolu. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

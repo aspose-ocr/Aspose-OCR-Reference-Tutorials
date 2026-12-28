@@ -51,10 +51,6 @@ title: แยกข้อความจากภาพใน C# ด้วย As
 url: /th/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image in C# using Aspose OCR – Complete Guide
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าห้องสมุดใดสามารถจัดการกับภาษารัสเซียหรือสคริปต์ Cyrillic อื่น ๆ ได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติแหล่งข้อมูลเป็นไฟล์ PNG ธรรมดา แต่การสกัดอักขระที่ถูกต้องรู้สึกเหมือนดึงฟันออก  
@@ -242,8 +238,3 @@ class AutoDownloadExample
 - [สกัดข้อความจากภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image ด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

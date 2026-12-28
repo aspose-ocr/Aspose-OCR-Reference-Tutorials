@@ -25,10 +25,6 @@ title: Vyčistit AI generovaný text – povolit kontrolu pravopisu a automatick
 url: /cs/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clean AI Generated Text – Povolení kontroly pravopisu a automatické opravy
 
 Už jste někdy dostali odstavec od LLM, který na první pohled vypadá dobře, ale je plný skrytých překlepů? To je klasický problém **clean ai generated text** a děje se častěji, než si myslíte. V tomto tutoriálu vás provedeme přesně **how to enable spellcheck**, připojíme vestavěný post‑processor a získáme vylepšený, automaticky opravený výstup, který můžete rovnou vložit do své aplikace.
@@ -195,8 +191,3 @@ Neváhejte experimentovat: vyměňte vestavěnou kontrolu pravopisu za externí 
 ---
 
 *Šťastné kódování! Pokud narazíte na nějaké problémy při **cleaning AI generated text**, zanechte komentář níže nebo mi pošlete zprávu na Twitteru. Udržujme ty výstupy zářivé.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

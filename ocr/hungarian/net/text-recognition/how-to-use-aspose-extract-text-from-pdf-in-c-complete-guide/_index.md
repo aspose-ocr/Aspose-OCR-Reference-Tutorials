@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose‑t – Szöveg kinyerése PDF‑ből C#‑b
 url: /hu/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose – Szöveg kinyerése PDF‑ből C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt arra, hogy **how to use Aspose** a PDF‑ből szöveget nyerj ki, de nem tudtad, hol kezdjed? Tapasztalatom szerint a legnagyobb akadály nem maga a könyvtár – hanem annak a megfelelő hívássorozatnak a megtalálása, amely minden oldalról tiszta, kereshető szöveget ad. Ez az útmutató pontosan megmutatja, hogyan használhatod az Aspose OCR motorját **szöveg kinyerésére PDF‑ből**, majd **PDF‑t txt‑be konvertálhatsz** néhány C#‑s sorral.
@@ -205,8 +201,3 @@ Innen tovább kísérletezhetsz kötegelt feldolgozással, nyelvi beállítások
 Van kérdésed a titkosított PDF‑ek kezelésével vagy az Aspose.PDF integrálásával vegyes tartalmú fájlok esetén? Hagyj megjegyzést, és jó kódolást! 
 
 ![Aspose OCR munkafolyamat diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram, amely bemutatja, hogyan használjuk az Aspose OCR‑t szöveg kinyerésére PDF‑ből")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

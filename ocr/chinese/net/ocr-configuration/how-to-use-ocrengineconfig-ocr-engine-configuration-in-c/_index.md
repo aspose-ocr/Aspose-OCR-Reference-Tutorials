@@ -52,10 +52,6 @@ title: 如何使用 OcrEngineConfig – C# 中的 OCR 引擎配置
 url: /zh/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OcrEngineConfig – C# 中的 OCR 引擎配置
 
 如何使用 OcrEngineConfig 是需要对 OCR 流程进行细粒度控制的开发者常见的问题。无论你在处理扫描发票、数字化历史阿拉伯手稿，还是构建多语言扫描器，掌握 OCR 引擎配置都能为你节省时间并避免麻烦。
@@ -222,8 +218,3 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 - [如何提取 OCR – OCR 配置](/ocr/english/net/ocr-configuration/)
 - [使用 Aspose.OCR 进行语言选择的图像文字提取（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

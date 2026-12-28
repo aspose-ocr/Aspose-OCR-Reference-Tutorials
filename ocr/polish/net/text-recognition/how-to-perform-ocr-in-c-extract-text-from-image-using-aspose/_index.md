@@ -24,10 +24,6 @@ title: Jak przeprowadzić OCR w C# – wyodrębnić tekst z obrazu przy użyciu 
 url: /pl/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR w C# – Wyodrębnić tekst z obrazu przy użyciu Aspose OCR
 
 Zastanawiałeś się kiedyś, **jak wykonać OCR** w C# bez tracenia włosów? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą wyciągnąć tekst ze zeskanowanych formularzy, paragonów czy odręcznych notatek. Dobra wiadomość? Dzięki Aspose OCR możesz **wyodrębnić tekst z obrazu** w zaledwie kilku linijkach kodu.
@@ -200,8 +196,3 @@ Co dalej? Spróbuj zamienić model angielski na inny język, poeksperymentuj z r
 Miłego kodowania i niech wyniki OCR będą zawsze precyzyjne! 
 
 ![Diagram ilustrujący, jak wykonać OCR w C# przy użyciu biblioteki Aspose OCR](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

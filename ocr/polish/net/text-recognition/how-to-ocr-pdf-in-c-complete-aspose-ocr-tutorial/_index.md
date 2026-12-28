@@ -23,10 +23,6 @@ title: Jak wykonać OCR PDF w C# – Kompletny samouczek Aspose OCR
 url: /pl/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR PDF – Kompletny tutorial Aspose OCR dla C#
 
 Zastanawiałeś się kiedyś **jak wykonać OCR PDF** w plikach, gdy wbudowana warstwa tekstowa jest brakująca lub uszkodzona? Być może masz ogromną e‑książkę i potrzebujesz **wyodrębnić tekst z PDF** bez ręcznego kopiowania stron po jednej. W tym tutorialu przeprowadzimy praktyczne rozwiązanie, które robi dokładnie to, używając Aspose OCR dla C#. Po zakończeniu będziesz mógł **uruchomić OCR PDF** na dowolnym dokumencie — dużym lub małym — i otrzymać czysty, przeszukiwalny tekst.
@@ -243,8 +239,3 @@ Give it a try on your own PDFs, tweak the page list, and see how quickly you can
 ---
 
 ![jak wykonać OCR PDF](/images/how-to-ocr-pdf.png "jak wykonać OCR PDF – przykład Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: tekst herkennen uit afbeelding – Stapsgewijze Python OCR‑handleiding
 url: /nl/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen van afbeelding – Complete Python OCR Walkthrough
 
 Heb je ooit **tekst herkennen van afbeelding** moeten doen, maar wist je niet waar te beginnen? Misschien heb je een gescande formulier, een bonnetje of een screenshot en wil je alleen de woorden binnen een bepaald vakje. Het goede nieuws is dat je met een paar regels Python de afbeelding kunt laden voor OCR, je kunt richten op één regio, en de exacte tekst kunt ophalen die je nodig hebt — geen handmatig kopiëren meer.
@@ -200,8 +196,3 @@ Next, you might explore:
 - Switching to a cloud‑based OCR service (Google Vision, Azure Computer Vision) when you need higher reliability at scale.
 
 Give it a spin, tweak the rectangle coordinates to match your own forms, and watch the automation take over. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

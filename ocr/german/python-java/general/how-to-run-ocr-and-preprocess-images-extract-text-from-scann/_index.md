@@ -23,10 +23,6 @@ title: Wie man OCR ausführt und Bilder vorverarbeitet – Text aus gescannten F
 url: /de/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR ausführt – Ein vollständiger Leitfaden zum Extrahieren von Text aus Bildern
 
 Haben Sie sich schon einmal gefragt, **wie man OCR** auf einem unordentlichen gescannten Formular ausführt und sauberen, durchsuchbaren Text erhält? Sie sind nicht allein. In vielen realen Projekten ist das Rohbild voller Sprenkel, ungleichmäßiger Beleuchtung und anderer Eigenheiten, die ein Standard‑OCR zum Stolpern bringen.  
@@ -175,8 +171,3 @@ Diese Erweiterungen ermöglichen es Ihnen, die Lösung von einem einzelnen Formu
 Wir haben **wie man OCR ausführt** von Anfang bis Ende behandelt, gezeigt, **wie man Bild vorverarbeitet**, um **Rauschen zu reduzieren**, und demonstriert, **wie man Text aus einem Bild extrahiert** mit einem sauberen, reproduzierbaren Skript. Die zentrale Erkenntnis? Ein paar einfache Filter – Binarisierung und Median‑Blur – können einen verrauschten Scan in eine zuverlässige Datenquelle verwandeln und Ihnen Stunden manueller Nachbearbeitung ersparen.
 
 Probieren Sie das Skript mit Ihren eigenen Dokumenten, justieren Sie die Schwellenwerte und beobachten Sie, wie die Genauigkeit steigt. Wenn Sie bereit sind, erkunden Sie die Stapelverarbeitung oder integrieren Sie die Ausgabe in eine Datenbank für durchsuchbare Archive. Viel Spaß beim Programmieren, und möge Ihre OCR immer treffsicher sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

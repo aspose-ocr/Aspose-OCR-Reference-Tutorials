@@ -25,10 +25,6 @@ title: OCR végrehajtása képen C#-ban – Teljes Aspose OCR útmutató
 url: /hu/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR végrehajtása C#‑ban – Teljes Aspose OCR útmutató
 
 Szükséged volt már **képről OCR végrehajtására**, de nem tudtad, melyik könyvtárat válaszd egy C# projektben? Nem vagy egyedül. Sok valós alkalmazásban – gondolj csak a nyugtáskölcsönzőkre, a többnyelvű táblák olvasására vagy az archiválás digitalizálására – a **szöveg kinyerése a képből** gyorsan döntő előnyt jelent.
@@ -197,8 +193,3 @@ Most már tudod, hogyan **végezz OCR‑t képen** az Aspose OCR segítségével
 Innen tovább felfedezheted a kötegelt feldolgozást, integrálhatod az OCR kimenetet egy fordító API‑val, vagy tárolhatod az eredményeket kereshető adatbázisban. Bármelyik irányba is lépsz, a fő minta változatlan: inicializáld a motort, konfiguráld a nyelvet, adj neki egy képet, és olvasd ki a szöveget.
 
 Van még kérdésed OCR‑rel, többnyelvű támogatással vagy teljesítményhangolással kapcsolatban? Írj egy megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

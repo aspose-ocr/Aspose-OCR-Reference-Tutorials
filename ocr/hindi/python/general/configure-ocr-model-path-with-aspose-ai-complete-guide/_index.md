@@ -34,10 +34,6 @@ title: Aspose AI के साथ OCR मॉडल पाथ कॉन्फ़�
 url: /hi/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI के साथ OCR मॉडल पाथ कॉन्फ़िगर करें – पूर्ण गाइड
 
 क्या आपको कभी **OCR मॉडल पाथ कॉन्फ़िगर** करने की ज़रूरत पड़ी लेकिन शुरू कहाँ से करें, समझ नहीं आया? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में मॉडल का स्थान बग्स का छिपा स्रोत बन जाता है, ख़ासकर जब आप ऑटोमैटिक डाउनलोड और कस्टम पोस्ट‑प्रोसेसिंग चाहते हैं। यह ट्यूटोरियल आपको चरण‑दर‑चरण दिखाता है कि मॉडल डायरेक्टरी कैसे सेट करें, ऑन‑डिमांड डाउनलोड कैसे सक्षम करें, और **Aspose AI OCR** हेल्पर का उपयोग करके स्पेल‑चेक‑स्टाइल पोस्ट‑प्रोसेसर कैसे जोड़ें।
@@ -203,8 +199,3 @@ ai.free_resources()
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज़ टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR से इमेज़ से टेक्स्ट एक्सट्रैक्ट करें – अनुमति वाले कैरेक्टर्स](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज़ से टेक्स्ट कैसे एक्सट्रैक्ट करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: how to use OCR in C# – Extract Text from Receipts Quickly
 url: /net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use OCR in C# – Extract Text from Receipts Quickly
 
 Ever wondered **how to use OCR** to pull data straight out of a photo of a grocery receipt? You're not the only one. In many small‑business apps, the bottleneck is turning a blurry PNG into structured text you can actually work with.  
@@ -223,8 +219,3 @@ A: Spin up a `Parallel.ForEach` loop and reuse a single `OcrEngine` instance –
 
 **Q: Does this work with mobile photos taken at an angle?**  
 A: The engine includes basic deskewing, but for heavily skewed images you might pre‑process with an image‑processing library (e.g., OpenCV) to straighten the receipt first.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

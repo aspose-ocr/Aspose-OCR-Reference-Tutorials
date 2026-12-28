@@ -70,10 +70,6 @@ url: /zh/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提高 OCR 准确率 – 从 URI 计算倾斜角度
 
 ## 介绍
@@ -202,14 +198,8 @@ A: 请参阅 [documentation](https://reference.aspose.com/ocr/net/) 获取关于
 **测试环境：** Aspose.OCR for .NET 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [计算 OCR 图像预处理的倾斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [从图像提取文本 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/net/ocr-optimization/)
 - [通过图像拼写检查提升 OCR 准确率](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

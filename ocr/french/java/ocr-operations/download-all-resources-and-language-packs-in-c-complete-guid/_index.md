@@ -36,10 +36,6 @@ title: Télécharger toutes les ressources et les packs de langue en C# – guid
 url: /fr/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Télécharger toutes les ressources et les packs de langues en C# – guide complet
 
 Si vous devez **télécharger toutes les ressources** d’une bibliothèque qui travaille avec des données de langue, ce guide vous montre exactement comment le faire en C#. Que vous cherchiez à **télécharger un pack de langue** pour l’OCR, à configurer le **téléchargement automatique des ressources**, ou à récupérer des fichiers spécifiques, les étapes ci‑dessous couvrent chaque scénario.
@@ -265,7 +261,6 @@ OCR result: The quick brown fox jumps over the lazy dog.
 
 Le programme montre **télécharger toutes les ressources**, **téléchargement en masse**
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -273,8 +268,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Télécharger le modèle de langue OCR en C# avec Aspose – Guide complet](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [Comment vérifier la prise en charge des langues OCR en C# – Guide complet](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extraire le texte d’une image en C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'التعرف الضوئي على الأحرف في الصورة الكو
 url: /ar/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR صورة كورية – دليل كامل لاستخراج النص من الصور
 
 هل احتجت يومًا إلى **OCR Korean image** لكن لم تكن متأكدًا أي مكتبة يمكنها التعامل مع الهانغول بشكل موثوق؟ أنت لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **how to extract text** من اللافتات الكورية أو القوائم أو المستندات الممسوحة.  
@@ -224,8 +220,3 @@ namespace OcrKoreanDemo
 **هل أنت مستعد للارتقاء؟** جرب استبدال `Language.Korean` بـ `Language.Arabic` أو `Language.Tamil` لترى كيف يتعامل نفس الخط الأنابيب مع **recognize text from image** في خطوط أخرى. أو جرّب خصائص `ocrEngine.Config` لضبط الأداء للصور المشوشة.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة ودقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

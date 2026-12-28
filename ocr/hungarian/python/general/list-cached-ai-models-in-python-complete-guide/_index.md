@@ -73,10 +73,6 @@ title: Gyorsítótárazott AI modellek listázása Pythonban – Teljes útmutat
 url: /hu/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyorsítótárazott AI modellek listázása Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **listázhatod a gyorsítótárazott AI modelleket** a munkaállomásodon anélkül, hogy rejtett mappákban kellene keresgélned? Nem vagy egyedül. Sok fejlesztő akad el, amikor meg kell erősítenie, mely modellek vannak már helyben tárolva, különösen korlátozott sávszélesség vagy offline telepítés esetén. Ebben a tutorialban egy gyors, felesleges részlet nélküli módszert mutatunk be, amellyel lekérdezheted az AI SDK‑t, kiírhatod a gyorsítótár tartalmát, és pontosan megtudhatod, hol találhatók a fájlok.
@@ -312,8 +308,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: 在 Python 中提升 OCR 准确率 – 完整的逐步指南
 url: /zh/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 Python 中 OCR 准确率 – 完整分步指南
 
 是否曾尝试 **提升 OCR 准确率**，却得到一堆乱码？你并不孤单。大多数开发者在原始图像噪声大、倾斜或对比度低时都会碰壁。好消息是：只需几招预处理技巧，就能把模糊的截图变成干净、机器可读的文本。
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 OCR 수행 방법 – 이미지에서 아랍어 텍스트 추출
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 이미지에서 아랍어 텍스트 추출하기
 
 아랍어 청구서나 스캔한 문서에서 **OCR을 수행하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 비트맵에서 아랍어 문자를 추출하려 할 때 벽에 부딪히곤 합니다. 좋은 소식은 몇 줄의 C# 코드만으로 이미지 파일에서 텍스트를 인식하고, 이미지를 텍스트로 변환하며, 궁극적으로 **아랍어 텍스트를 추출**하여 후속 처리에 활용할 수 있다는 것입니다.
@@ -230,8 +226,3 @@ C#에서 **OCR을 수행**하고 이미지에서 **아랍어 텍스트를 추출
 궁금한 점이 있으면 댓글로 알려주시고, 여러분만의 프로젝트에 이 패턴을 적용한 사례도 공유해 주세요. 즐거운 코딩 되세요!  
 
 ![이미지에서 OCR 수행 예시](images/ocr_flow.png "이미지에서 OCR 수행 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

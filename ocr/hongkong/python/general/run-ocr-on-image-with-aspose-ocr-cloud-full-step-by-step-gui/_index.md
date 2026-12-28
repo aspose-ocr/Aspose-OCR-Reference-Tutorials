@@ -21,10 +21,6 @@ title: 使用 Aspose OCR Cloud 於圖片執行 OCR – 完整逐步指南
 url: /zh-hant/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 完整 Aspose OCR Cloud 教程
 
 有沒有遇過要在圖像檔案上執行 OCR，但原始輸出卻像是一團亂碼？依我之見，最大的痛點其實不是辨識本身，而是後續的清理。幸好，Aspose OCR Cloud 允許你掛接一個 LLM 後處理器，能自動 *清理 OCR 文字*。在本教學中，我們會一步步帶你完成：從 **下載 Hugging Face 模型**、設定 LLM、執行 OCR 引擎，到最後拋光結果。
@@ -211,8 +207,3 @@ with open("cleaned_note.txt", "w", encoding="utf-8") as f:
 隨意調整 `gpu_layers` 數值、替換模型，或套用自己的提示語。未來的可能性無限，而你現在手上的程式碼，就是起飛的發射台。
 
 祝開發順利，願你的 OCR 輸出永遠乾淨！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

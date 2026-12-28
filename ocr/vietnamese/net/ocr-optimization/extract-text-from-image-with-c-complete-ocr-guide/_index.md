@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh bằng C# – Hướng dẫn OC
 url: /vi/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **extract text from image** nhưng kết quả đầy lỗi chưa? Bạn không phải là người duy nhất; một bức ảnh nhiễu, lệch có thể khiến ngay cả công cụ OCR tốt nhất cũng trở thành trò đoán. Tin tốt là gì? Với một vài bước tiền xử lý, bạn có thể cải thiện độ chính xác một cách đáng kể và cuối cùng có được văn bản sạch, có thể tìm kiếm được.
@@ -228,8 +224,3 @@ Chúng tôi đã trình bày mọi thứ bạn cần để **extract text from i
 Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa văn bản đã trích xuất vào chỉ mục tìm kiếm toàn văn, hoặc thử nghiệm với ghi chú viết tay bằng cách điều chỉnh độ mạnh của denoise. Không gì là không thể khi bạn đã nắm vững các kiến thức cơ bản về tiền xử lý OCR.
 
 Nếu bạn thấy tutorial này hữu ích, hãy đánh dấu sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Pythonでaocr OCRバッチを使用して画像からテキストを抽�
 url: /ja/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでaocr OCRバッチを使用して画像からテキストを抽出する
 
 画像から**テキストを抽出**したいけれど、細かい手順が多くて圧倒されていませんか？ あなただけではありません。スキャンしたフォームのデジタル化、レシートからのデータ抽出、検索可能なアーカイブの構築など、スケールで信頼できるOCR結果を得ることは、急な坂道を登るように感じられることがあります。
@@ -325,8 +321,3 @@ A: ライブラリには言語パックが同梱されています。目的の�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

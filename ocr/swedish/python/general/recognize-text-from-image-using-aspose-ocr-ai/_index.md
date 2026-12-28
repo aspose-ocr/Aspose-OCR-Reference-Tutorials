@@ -70,10 +70,6 @@ title: Känn igen text från bild med Aspose OCR & AI
 url: /sv/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild med Aspose OCR & AI
 
 Har du någonsin behövt känna igen text från en bild men varit osäker på vilket bibliotek som ger både hastighet och noggrannhet? Du är inte ensam. I den här guiden går vi igenom ett komplett, end‑to‑end‑exempel som visar **hur man laddar bild för OCR**, **utför OCR på bild**, och sedan polerar resultatet med Asposes AI‑postprocessor. I slutet har du ett färdigt skript som omvandlar en PNG till ren, sökbar text.
@@ -275,8 +271,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

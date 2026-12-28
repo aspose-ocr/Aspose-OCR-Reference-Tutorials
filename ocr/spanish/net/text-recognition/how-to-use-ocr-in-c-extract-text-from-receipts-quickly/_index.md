@@ -23,10 +23,6 @@ title: Cómo usar OCR en C# – Extraer texto de recibos rápidamente
 url: /es/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo usar OCR en C# – Extraer texto de recibos rápidamente
 
 ¿Alguna vez te has preguntado **cómo usar OCR** para extraer datos directamente de una foto de un recibo de supermercado? No eres el único. En muchas aplicaciones de pequeñas empresas, el cuello de botella es convertir un PNG borroso en texto estructurado con el que realmente puedas trabajar.  
@@ -222,8 +218,3 @@ A: Inicia un bucle `Parallel.ForEach` y reutiliza una única instancia de `OcrEn
 
 **Q: ¿Funciona esto con fotos móviles tomadas en ángulo?**  
 A: El motor incluye desalineación básica, pero para imágenes muy sesgadas podrías pre‑procesarlas con una biblioteca de procesamiento de imágenes (p.ej., OpenCV) para enderezar el recibo primero.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

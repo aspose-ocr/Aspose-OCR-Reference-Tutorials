@@ -51,10 +51,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 教學 – 全面指南與範例
 
 ## 介紹
@@ -151,10 +147,3 @@ A: 先對影像做前處理（二值化、去噪），計算並校正斜角，�
 - [使用 Aspose Ocr 完整 Java OCR 教學辨識文字影像](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR Detect Areas Mode 從 Java 影像擷取文字](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

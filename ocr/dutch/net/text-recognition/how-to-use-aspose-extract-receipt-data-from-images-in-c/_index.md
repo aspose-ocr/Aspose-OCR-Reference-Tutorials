@@ -24,10 +24,6 @@ title: Hoe Aspose te gebruiken – Bongegevens uit afbeeldingen extraheren in C#
 url: /nl/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe gebruik je Aspose – Ontvang bongegevens uit afbeeldingen in C#
 
 Heb je je ooit afgevraagd **hoe je Aspose** kunt gebruiken om gestructureerde informatie uit een foto van een bon te halen? Je bent niet de enige. Of je nu een uitgaven‑tracking app bouwt of factuurinvoer automatiseert, het probleem is hetzelfde: je hebt een PNG of JPEG, en je hebt de naam van de winkel, datum en totaalbedrag nodig zonder handmatig te typen.
@@ -244,8 +240,3 @@ In deze gids hebben we behandeld **how to use Aspose** om **load receipt image**
 Wat nu? Probeer de geëxtraheerde waarden in een database te plaatsen, een PDF‑bonsamenvatting te genereren, of ze zelfs te voeden aan een machine‑learning model voor uitgavenclassificatie. Je kunt ook experimenteren met andere gestructureerde documenttypen zoals facturen of verzendetiketten—Aspose’s `ExtractInvoiceData` werkt op zeer vergelijkbare wijze.
 
 Heb je vragen over edge cases of wil je zien hoe je multi‑page PDF’s kunt verwerken? Laat een reactie achter of bekijk de officiële Aspose.OCR‑documentatie voor geavanceerde scenario’s. Happy coding, en geniet van de eenvoud van **how to use Aspose** voor bonautomatisering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

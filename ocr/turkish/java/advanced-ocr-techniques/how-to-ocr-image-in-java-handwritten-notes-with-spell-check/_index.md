@@ -71,10 +71,6 @@ title: Java'da el yazısı notlarla görüntüyü metne OCR ile dönüştürme
 url: /tr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da El Yazısı Notlarla Görüntüyü Metne OCR Nasıl Yapılır
 
 Ever wondered **görüntüyü metne OCR nasıl yapılır** when the source is a scribbled grocery list or a meeting‑minute sketch? You’re not alone. In many real‑world apps, developers need to read handwritten notes and turn them into searchable text—no manual re‑typing required.  
@@ -329,10 +325,3 @@ Got questions about a particular edge case, or want to share how you integrated 
 - [Java’da El Yazısı Notlarla Yazım Denetimi ile Görüntüyü OCR Nasıl Yapılır](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Java’da Görüntü OCR Ön İşleme – Doğruluğu Artırma ve Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose OCR Java ile Görüntüden Metin Çıkarma Hızlı Kılavuz](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

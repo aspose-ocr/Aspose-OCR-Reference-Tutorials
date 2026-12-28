@@ -56,10 +56,6 @@ title: recognize text image with Aspose OCR – Complete C# Guide
 url: /net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text image with Aspose OCR – Complete C# Guide
 
 Ever needed to **recognize text image** but the results looked fuzzy or painfully slow? You're not the only one. Whether you're scanning a high‑resolution invoice or pulling data from a scanned contract, getting clean, reliable output is crucial. In this tutorial we’ll walk through a full, ready‑to‑run example that **recognize text image** from a high‑resolution file, **extract text image**, and even **set OCR language** for best accuracy—all while leveraging GPU acceleration.
@@ -276,17 +272,10 @@ Next steps? Try:
 
 Got questions about **process invoice OCR** or need help tweaking the language packs? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

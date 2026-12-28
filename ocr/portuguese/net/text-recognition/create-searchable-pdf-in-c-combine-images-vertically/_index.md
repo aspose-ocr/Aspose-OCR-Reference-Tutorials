@@ -23,10 +23,6 @@ title: Criar PDF pesquisável em C# – Combinar imagens verticalmente
 url: /pt/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em C# – Combinar Imagens Verticalmente
 
 Já precisou **criar PDF pesquisável** a partir de alguns PNGs digitalizados, mas não sabia por onde começar? Você não está sozinho. Em muitos projetos de automação de documentos, o maior ponto crítico é transformar uma pilha de arquivos de imagem em um PDF pesquisável, organizado, que você possa indexar e compartilhar.  
@@ -221,8 +217,3 @@ Cobremos tudo o que você precisa para **criar PDF pesquisável** a partir de um
 Experimente, teste diferentes filtros e observe seu pipeline de automação de documentos ficar muito mais fluido. Se encontrar algum problema, deixe um comentário — feliz codificação!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

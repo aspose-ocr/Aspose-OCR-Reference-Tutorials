@@ -71,10 +71,6 @@ title: Hoe een afbeelding naar tekst OCR'en in Java met handgeschreven notities
 url: /nl/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-afbeelding naar tekst in Java met handgeschreven notities
 
 Heb je je ooit afgevraagd **hoe je een afbeelding naar tekst OCR't** wanneer de bron een gekrabbelde boodschappenlijst of een schets van een vergaderingsnotulen is? Je bent niet de enige. In veel real‑world apps moeten ontwikkelaars handgeschreven notities lezen en omzetten naar doorzoekbare tekst—geen handmatig opnieuw typen nodig.  
@@ -329,10 +325,3 @@ Heb je vragen over een specifiek randgeval, of wil je delen hoe je dit in een mo
 - [Hoe OCR-afbeelding in Java met handgeschreven notities en spellingscontrole](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Afbeelding voorbewerken OCR in Java voor nauwkeurigheid en tekst extractie](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Tekst extraheren uit afbeelding met Aspose OCR Java snelle gids](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Các bước tiền xử lý OCR trong C# – Tăng độ chính xác v�
 url: /vi/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các bước tiền xử lý OCR trong C# – Tăng độ chính xác với Aspose.OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để thực hiện **ocr preprocessing steps** đúng từ lần đầu chưa? Nếu bạn từng nhìn vào văn bản rối rắm sau khi đưa một bức ảnh nghiêng vào engine OCR, bạn sẽ hiểu cảm giác đó. Tin tốt là gì? Một vài thủ thuật tiền xử lý có thể **improve OCR accuracy** một cách đáng kể, và bạn có thể thực hiện chúng chỉ trong vài dòng C#.
@@ -229,8 +225,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Đặt số lượng luồng để cải thiện độ chính xác OCR trong .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Tính góc nghiêng cho tiền xử lý ảnh OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

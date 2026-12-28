@@ -70,10 +70,6 @@ title: Hogyan konvertáljunk képet szöveggé az Aspose OCR-rel Java-ban
 url: /hu/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk képet szöveggé az Aspose OCR segítségével Java-ban
 
 Ha gyorsan és megbízhatóan szeretnél **kép konvertálása szöveggé** megoldást, az Aspose OCR for Java az egyik legpontosabb, azonnal használható megoldás. Legyen szó beolvasott nyugtáról, egy címke PNG képernyőképről vagy egy többoldalas PDF‑ről, amelyet kereshető szöveggé szeretnél alakítani, ez az útmutató minden lépésen végigvezet – a könyvtár projektbe való hozzáadásától, a kép betöltésén, a karakterek felismerésén, egészen a kapott szöveg alkalmazásban való felhasználásáig.
@@ -282,10 +278,3 @@ A: Nem. Az Aspose OCR egy tisztán Java könyvtár; minden natív komponens a JA
 - [Aspose Ocr Java Kép konvertálása HTML-re Teljes lépésről lépésre útmutató](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Kötegelt kép OCR Java‑ban – Szöveg gyors kinyerése PNG fájlokból](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Nyelvfelismerés képen Aspose Ocr Java tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

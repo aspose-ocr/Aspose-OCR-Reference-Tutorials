@@ -25,10 +25,6 @@ title: Buat Excel dari Gambar dengan C# – Panduan Lengkap Aspose OCR
 url: /id/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Excel dari Gambar dengan C# – Panduan Lengkap Aspose OCR
 
 Pernah perlu **membuat excel dari gambar** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebuntuan ini saat menangani faktur, kwitansi, atau tabel yang di‑scan dari PDF. Kabar baiknya, dengan Aspose.OCR Anda dapat **mengonversi gambar ke excel** hanya dengan beberapa baris C#—tanpa harus menyalin‑tempel secara manual.
@@ -197,8 +193,3 @@ Kita baru saja menelusuri alur kerja praktis **membuat excel dari gambar** mengg
 Sekarang Anda dapat **mengonversi gambar ke excel**, **mengekstrak tabel dari gambar**, bahkan menangani konversi teks mentah dengan usaha minimal. Selanjutnya, coba sambungkan rutinitas ini dengan layanan file‑watcher sehingga setiap faktur yang dipindai dan ditempatkan di folder otomatis berubah menjadi spreadsheet. Atau jelajahi Aspose.Cells untuk menata workbook yang dihasilkan secara programatik.
 
 Punya pertanyaan lebih lanjut tentang OCR, otomatisasi Excel, atau hal lainnya? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

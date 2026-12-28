@@ -52,10 +52,6 @@ title: Jak włączyć GPU dla OCR w Javie – wyodrębnianie tekstu z obrazu
 url: /pl/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć GPU dla OCR w Javie – wyodrębnić tekst z obrazu
 
 Zastanawiałeś się kiedyś **jak włączyć GPU**, uruchamiając OCR na zdjęciu wysokiej rozdzielczości? Nie jesteś sam. Wielu programistów Java napotyka problemy, gdy ich potok OCR zwalnia na konfiguracji wyłącznie CPU, szczególnie gdy rozmiar obrazu rośnie powyżej kilku megapikseli. Dobra wiadomość? Włączenie przyspieszenia GPU w Aspose OCR jest dziecinnie proste i pozwala **wyodrębnić tekst z obrazu** w ułamku czasu.
@@ -286,10 +282,3 @@ Gotowy na kolejny krok? Spróbuj przekazać wynik OCR do potoku przetwarzania j�
 - [Jak skonfigurować GPU dla OCR rozpoznawania tekstu z obrazu](/ocr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/)
 - [Rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Wyodrębnianie tekstu z obrazu z przewodnikiem Aspose OCR Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

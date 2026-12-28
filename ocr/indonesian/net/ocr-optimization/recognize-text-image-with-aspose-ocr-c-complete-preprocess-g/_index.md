@@ -23,10 +23,6 @@ title: Mengenali gambar teks dengan Aspose OCR C# – Panduan Pra‑pemrosesan L
 url: /id/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali gambar teks dengan Aspose OCR C# – Panduan Preprocess Lengkap
 
 Pernahkah Anda perlu **mengenali gambar teks** namun hasilnya lebih mirip karangan acak daripada kalimat yang dapat dibaca? Anda tidak sendirian—scan yang berisik, kwitansi yang miring, atau screenshot dengan kontras rendah dapat menjadikan OCR sebuah permainan menebak. Kabar baiknya? Dengan Aspose OCR C# Anda dapat membersihkan gambar bermasalah tersebut sebelum mesin bahkan melihatnya, dan outputnya menjadi jauh lebih jelas.
@@ -256,8 +252,3 @@ Kami baru saja menunjukkan cara **mengenali gambar teks** secara andal menggunak
 Ambil kode ini, arahkan ke scan Anda sendiri, sesuaikan ambang‑ambangnya, dan Anda akan melihat peningkatan yang sama pada faktur, kwitansi, atau catatan tulisan tangan. Selanjutnya, Anda dapat menjelajahi fitur lanjutan **aspose ocr c#** seperti kamus khusus, OCR berbasis wilayah, atau integrasi dengan Azure Blob storage untuk pipeline berskala besar.
 
 Selamat coding, semoga hasil OCR Anda selalu jernih kristal!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

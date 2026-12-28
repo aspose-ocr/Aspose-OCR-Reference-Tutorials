@@ -46,10 +46,6 @@ title: Aspose ile Python’da Yapılandırılmış Metin OCR – Tam Rehber
 url: /tr/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Yapılandırılmış Metin OCR – Tam Kılavuz
 
 Saatlerce ayarları ayarlamadan el yazısı bir notu **structured text OCR** yapmayı hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, **load image OCR** yapmaya ve orijinal düzeni korumaya çalışırken bir duvara çarpar. İyi haber? Aspose OCR for Python bu işi çocuk oyuncağı haline getiriyor ve hatta AI destekli imla denetimini temiz bir **OCR post processing** adımı olarak ekleyebiliyorsunuz.
@@ -256,8 +252,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

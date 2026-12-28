@@ -76,10 +76,6 @@ url: /th/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR – โหมดตรวจจับพื้นที่ในการจดจำภาพ OCR
 
 ## บทนำ
@@ -219,8 +215,6 @@ A: ใช่, คุณสามารถสำรวจความสามา
 **ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -257,7 +251,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [วิธีดึงข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [วิธีสกัดตารางจากภาพโดยใช้ Aspose.OCR for .NET](/ocr/net/text-recognition/recognize-table/)
 - [ปรับปรุงความแม่นยำของ OCR ด้วยการตรวจสอบการสะกดในภาพ](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

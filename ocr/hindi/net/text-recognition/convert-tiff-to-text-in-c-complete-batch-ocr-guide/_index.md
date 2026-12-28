@@ -47,10 +47,6 @@ title: C# में TIFF को टेक्स्ट में परिवर�
 url: /hi/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में TIFF को टेक्स्ट में बदलें – पूर्ण बैच OCR गाइड
 
 क्या आपको कभी **TIFF को टेक्स्ट में बदलने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स स्कैन किए गए दस्तावेज़ों के साथ काम करते समय बैच OCR में फंस जाते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक समाधान के माध्यम से चलेंगे जो Aspose.OCR का उपयोग करके **TIFF फ़ाइलों से टेक्स्ट निकालता** है, और हम इसे समानांतर (parallel) करेंगे ताकि बड़े फ़ोल्डर सेकंडों में समाप्त हो जाएँ।
@@ -196,8 +192,3 @@ Aspose.OCR कई भाषाओं का समर्थन करता ह�
 - [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

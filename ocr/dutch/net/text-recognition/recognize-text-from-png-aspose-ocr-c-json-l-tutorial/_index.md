@@ -23,10 +23,6 @@ title: herken tekst van png – Aspose OCR C# JSON‑L handleiding
 url: /nl/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen uit png – Volledige Aspose OCR C# Gids
 
 Heb je ooit **tekst herkennen uit png** bestanden nodig gehad, maar wist je niet welke bibliotheek je schone, regel‑voor‑regel resultaten geeft? Je bent niet de enige. In veel kleine‑ondernemingsapps staat het bonnetje als een PNG‑afbeelding, en het extraheren van het bedrag, de datum of de verkopernaam is een dagelijks pijnpunt.  
@@ -244,8 +240,3 @@ We hebben zojuist laten zien hoe je **tekst herkennen uit png** bestanden kunt d
 Probeer het met een paar voorbeeldbonnetjes, pas de vertrouwensdrempel aan, en je zult zien hoe snel een rommelige stapel afbeeldingen verandert in gestructureerde data klaar voor analyse. Zodra je er vertrouwd mee bent, kun je batchverwerking verkennen of een klein ML‑model toevoegen om uitgaven‑categorieën automatisch te classificeren.
 
 Heb je vragen, of heb je een slimme aanpassing ontdekt? Laat een reactie achter – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

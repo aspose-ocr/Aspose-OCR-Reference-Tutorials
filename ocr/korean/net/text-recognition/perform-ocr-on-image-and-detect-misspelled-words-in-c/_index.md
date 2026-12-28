@@ -30,10 +30,6 @@ title: 이미지에서 OCR을 수행하고 C#에서 맞춤법 오류 단어를 �
 url: /ko/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 수행 및 C#에서 맞춤법 오류 감지
 
 이미지 파일에서 **perform OCR on image** 하는 것이 머리카락을 뽑을 정도로 어려운 일이라고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 오래된 편지를 디지털화하거나 영수증을 스캔하거나 스마트 문서 워크플로를 구축하든, 사진에서 깨끗한 텍스트를 추출하는 것이 첫 번째 장벽입니다. 좋은 소식은? Aspose.OCR을 사용하면 몇 분 안에 솔루션을 만들 수 있으며, 추가로 **detect misspelled words**와 **get spelling suggestions**도 같은 실행에서 할 수 있습니다.
@@ -232,8 +228,3 @@ class SpellCheckDemo
 - [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR .NET을 사용한 이미지에서 텍스트 추출](/ocr/english/net/image-and-drawing-recognition/)
 - [Aspose.OCR for .NET을 사용한 이미지 텍스트 추출 – OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

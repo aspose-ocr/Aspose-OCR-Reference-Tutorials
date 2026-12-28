@@ -33,10 +33,6 @@ title: Trích xuất văn bản từ PDF hình ảnh – Hướng dẫn Python �
 url: /vi/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PDF Hình ảnh – Hướng dẫn Python để Chuyển Đổi Tài liệu Quét thành Văn bản
 
 Bạn đã bao giờ cần **trích xuất văn bản từ pdf hình ảnh** mà không phải mất hàng giờ gõ lại? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **chuyển đổi tài liệu quét thành văn bản** bằng một quy trình OCR bất đồng bộ đơn giản trong Python.  
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

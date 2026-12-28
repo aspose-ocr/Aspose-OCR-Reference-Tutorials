@@ -23,10 +23,6 @@ title: Aspose OCR と Hugging Face で OCR 結果を修正する方法 – ス�
 url: /ja/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR と Hugging Face で OCR 結果を修正する方法 – ステップバイステップガイド
 
 最初の処理だけで文字が手書きのように読めない **OCR の修正方法** を考えたことはありませんか？ あなただけではありません。手書きのメモ、コントラストの低いスキャン、安価なスマホ写真などは、OCR エンジンが推測に頼らざるを得ず、生の結果には誤字脱字が多数含まれがちです。このチュートリアルでは、**画像に対して OCR を実行**し、Aspose OCR で生テキストを抽出し、さらに **Hugging Face のモデル** を使ってスペルと文法を整える完全なソリューションを順を追って解説します。実質的に「OCR をどう修正するか」の疑問に答える内容です。
@@ -252,8 +248,3 @@ ocr_engine.dispose()
 これで手書きメモや領収書、低品質スキャンでも手作業で編集することなくクリーンにできます。さらに踏み込むなら、Qwen モデルをより大きな LLaMA 系に置き換えるか、Flask API に組み込んでウェブアプリからリアルタイムに OCR を修正することも可能です。
 
 画像の読み込みやプロンプト調整、スケーリングに関する質問があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

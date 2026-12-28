@@ -45,10 +45,6 @@ title: Paralelní zpracování OCR v Javě – kompletní průvodce
 url: /cs/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paralelní zpracování OCR v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **paralelní zpracování OCR**, ale nebyli jste si jisti, jak to rozšířit na obrovské více‑stránkové soubory TIFF? Nejste v tom sami — vývojáři neustále bojují se pomalými jednovláknovými skeny, když dokumenty mají stovky stránek.  
@@ -219,8 +215,3 @@ Máte otázky nebo chcete sdílet své vlastní tipy na výkon? Zanechte koment�
 - [rozpoznat textový obrázek s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

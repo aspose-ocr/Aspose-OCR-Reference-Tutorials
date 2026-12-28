@@ -56,10 +56,6 @@ title: Tạo đối tượng AsposeAI trong Python – hướng dẫn OCR ngắn
 url: /vi/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đối tượng AsposeAI trong Python – hướng dẫn OCR ngắn gọn
 
 Nếu bạn cần **tạo đối tượng AsposeAI** trong Python, hướng dẫn này sẽ dẫn bạn qua các bước chính xác. Dù bạn đang xây dựng một pipeline xử lý tài liệu hay thử nghiệm với OCR, bạn sẽ thấy cách khởi tạo đối tượng này với cả cài đặt mặc định và một callback ghi log tùy chỉnh.
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển Đổi Hình Ảnh thành Văn Bản: Trích Xuất Văn Bản từ Hình Ảnh bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Cách Ghi Log AI với Aspose OCR – Ví dụ Logger Tùy Chỉnh](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Cách OCR Văn Bản trong Hình Ảnh theo Ngôn Ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

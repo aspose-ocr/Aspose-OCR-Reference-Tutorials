@@ -24,10 +24,6 @@ title: πώς να κάνετε OCR αραβικά – Οδηγός C# για τ
 url: /el/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR στα Αραβικά – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR στα Αραβικά** απευθείας από ένα σαρωμένο συμβόλαιο ή ένα στιγμιότυπο οθόνης; Δεν είστε οι μόνοι—οι προγραμματιστές ρωτούν συνεχώς: «Μπορώ πραγματικά να εξάγω αραβικούς χαρακτήρες από ένα PNG χωρίς να χάσω την κατεύθυνση;» Η σύντομη απάντηση είναι ναι, και αυτός ο οδηγός θα σας καθοδηγήσει σε όλη τη διαδικασία, από τη φόρτωση της εικόνας μέχρι την εκτύπωση του αποτελέσματος.
@@ -200,8 +196,3 @@ namespace ArabicOcrDemo
 Αν αντιμετωπίσετε πρόβλημα ή έχετε μια έξυπνη βελτιστοποίηση να μοιραστείτε, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική!  
 
 ![πώς να κάνετε OCR αραβικό παράδειγμα](arabic-ocr-example.png){alt="πώς να κάνετε OCR αραβικό παράδειγμα"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

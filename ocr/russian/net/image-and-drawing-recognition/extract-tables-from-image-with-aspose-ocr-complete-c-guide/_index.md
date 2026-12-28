@@ -69,10 +69,6 @@ title: Извлечение таблиц из изображения с помо
 url: /ru/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение таблиц из изображения – Полное руководство на C#  
 
 Когда‑нибудь вам нужно было **извлечь таблицы из изображения**, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой, пытаясь превратить отсканированные счета или чеки в пригодные данные. Хорошая новость? С Aspose OCR вы можете **преобразовать изображение в таблицу** всего в несколько строк кода на C#.
@@ -341,8 +337,3 @@ class Program
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

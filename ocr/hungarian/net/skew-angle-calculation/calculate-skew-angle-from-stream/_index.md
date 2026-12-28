@@ -64,10 +64,6 @@ url: /hu/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a ferdeségi szöget egy adatfolyamból C#-ban – Képfelismerési útmutató
 
 ## Bevezetés
@@ -186,11 +182,3 @@ V: Az Aspose.OCR közösségi [forum](https://forum.aspose.com/c/ocr/16) nagysze
 - [Ferdeségi szög számítása OCR képelőfeldolgozáshoz](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hogyan használjuk az OCR-t – Ferdeségi szög számítása URI-ból](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

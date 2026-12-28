@@ -36,10 +36,6 @@ title: C#에서 Aspose OCR을 사용한 이미지‑PDF OCR 단계별 가이드
 url: /ko/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR을 사용한 이미지 → PDF OCR: 단계별 가이드
 
 .NET 애플리케이션에서 **image to PDF OCR**이 필요하다면, 이 가이드는 OCR용 이미지를 로드하고, 전처리하며, 인식된 텍스트를 검색 가능한 PDF로 내보내는 방법을 정확히 보여줍니다. 이미지에서 키릴 문자 텍스트를 추출하고 결과를 PDF 파일로 저장하는 전체 *Aspose OCR C# example*을 확인할 수 있습니다.
@@ -233,8 +229,3 @@ namespace ImageToPdfOcrDemo
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [C#에서 OCR 수행 방법 – Aspose OCR을 사용한 이미지에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [.NET용 Aspose.OCR을 사용한 이미지 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

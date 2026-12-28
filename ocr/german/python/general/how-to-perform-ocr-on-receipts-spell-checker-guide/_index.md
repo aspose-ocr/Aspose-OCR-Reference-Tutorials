@@ -47,10 +47,6 @@ title: Wie man OCR auf Quittungen durchführt – Leitfaden für die Rechtschrei
 url: /de/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR auf Belegen durchführt – Rechtschreibprüfer‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man OCR** auf einem Beleg durchführt, ohne sich die Haare zu raufen? Sie sind nicht der Einzige. In vielen realen Apps – Ausgaben‑Tracker, Buchhaltungs‑Tools oder sogar ein einfacher Scanner für Einkaufsliste – müssen Sie **Text aus Beleg**‑Bildern extrahieren und sicherstellen, dass der Text lesbar ist. Die gute Nachricht? Mit ein paar Zeilen Python und Aspose AI erhalten Sie in Sekunden einen sauberen, rechtschreibgeprüften String.
@@ -245,8 +241,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter vorverarbeiten für .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

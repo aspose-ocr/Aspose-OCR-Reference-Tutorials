@@ -43,10 +43,6 @@ title: Cách Nhận Dạng Chữ Viết Tay trong Python – Hướng Dẫn OCR 
 url: /vi/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhận Diện Văn Bản Handwriting trong Python – Hướng Dẫn OCR Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách nhận diện handwriting** trong một bức ảnh chụp bằng điện thoại chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất các ghi chú viết tay, chữ ký hoặc những vệt bút để nhập dữ liệu. Tin tốt là gì? Chỉ với vài dòng Python, bạn có thể biến một bản scan lộn xộn thành văn bản sạch sẽ, có thể tìm kiếm được.
@@ -213,8 +209,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách thực hiện trích xuất văn bản hình ảnh từ luồng bằng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

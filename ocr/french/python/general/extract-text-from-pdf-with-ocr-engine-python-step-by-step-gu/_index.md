@@ -23,10 +23,6 @@ title: Extraire du texte d'un PDF avec le moteur OCR Python – Guide étape par
 url: /fr/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'un PDF avec le moteur OCR Python – Tutoriel complet
 
 Vous avez déjà eu besoin d'**extraire du texte d'un PDF** mais le fichier n'est qu'une image numérisée ? Vous n'êtes pas seul. Dans de nombreux projets réels, le PDF que vous recevez ne contient aucun texte sélectionnable, donc la seule solution est de **lire le PDF avec OCR**.  
@@ -260,8 +256,3 @@ Les prochaines étapes que vous pourriez explorer :
 - Intégrer `pdf2image` pour pré‑traiter les PDF contenant des mises en page complexes.  
 
 Essayez-le sur un lot de factures multi‑pages, ajustez le seuil de confiance, et voyez à quelle vitesse vous pouvez transformer des PDF numérisés en texte consultable et éditable. Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous — bonne OCRisation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расчет угла перекоса
 
 ## Введение
@@ -62,9 +58,3 @@ url: /ru/net/skew-angle-calculation/
 
 ### [Учебник по обработке повернутых документов OCR – автоматическое исправление перекоса и вращения в C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Узнайте, как автоматически исправлять перекос и вращение изображений в OCR с помощью Aspose.OCR для .NET в C#.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

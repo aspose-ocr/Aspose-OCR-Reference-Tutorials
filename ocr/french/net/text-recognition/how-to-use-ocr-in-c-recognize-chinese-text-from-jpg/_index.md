@@ -54,10 +54,6 @@ title: Comment utiliser l'OCR en C# – Reconnaître le texte chinois à partir 
 url: /fr/net/text-recognition/how-to-use-ocr-in-c-recognize-chinese-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser l’OCR en C# – Reconnaître du texte chinois depuis un JPG
 
 Vous êtes-vous déjà demandé **comment utiliser l’OCR** pour extraire des mots d’une photo que vous avez prise avec votre téléphone ? Vous n’êtes pas seul. Dans de nombreux projets réels—pensez aux scanners de reçus, aux applications de traduction ou à la saisie automatisée de données—vous aurez besoin d’**extraire du texte depuis une image** rapidement et de manière fiable.
@@ -291,14 +287,8 @@ Des questions sur l’optimisation des performances, la licence ou l’intégrat
 
 ![Capture d’écran de la sortie console montrant comment utiliser l’OCR en C# pour reconnaître du texte chinois depuis une image JPG](ocr-chinese-demo.png "sortie console de l’utilisation de l’OCR")
 
-
 ## Tutoriels associés
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

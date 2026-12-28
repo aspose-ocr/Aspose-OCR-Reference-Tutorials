@@ -25,10 +25,6 @@ title: Извлечение текста из изображения на Python
 url: /ru/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения Python – Полное руководство по Aspose OCR
 
 Когда‑то вам нужно было **извлечь текст из изображения python**, но вы не знали, какая библиотека справится с миксом латинских и кириллических символов? Вы не одиноки — разработчики постоянно сталкиваются с этой проблемой при OCR‑обработке многоязычных скриншотов.  
@@ -219,8 +215,3 @@ Aspose OCR включает встроенные функции выпрямле
 ![Извлечение текста из изображения python пример](/images/extract-text-from-image-python.png "Скриншот, показывающий вывод OCR – извлечение текста из изображения python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

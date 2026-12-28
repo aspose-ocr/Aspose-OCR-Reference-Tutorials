@@ -67,10 +67,6 @@ title: 如何在 Java 中將圖像 OCR 為文字（含手寫筆記）
 url: /zh-hant/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用手寫筆記將圖像 OCR 為文字
 
 有沒有想過當來源是一張塗鴉的雜貨清單或會議紀要草圖時，**how to OCR image to text**？你並不孤單。在許多實際應用中，開發人員需要讀取手寫筆記並將其轉換為可搜尋的文字——無需手動重新輸入。  
@@ -323,11 +319,3 @@ A: 可將 OCR 步驟包在 `for (File file : folder.listFiles())` 迴圈中，�
 - [如何在 Java 手寫筆記中使用 OCR 並進行拼寫檢查](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [在 Java 中預處理圖像 OCR 以提升準確度與文字擷取](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [使用 Aspose OCR Java 快速指南從圖像擷取文字](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

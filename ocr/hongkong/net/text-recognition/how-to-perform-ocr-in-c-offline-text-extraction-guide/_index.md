@@ -21,10 +21,6 @@ title: 如何在 C# 中執行 OCR – 離線文字提取指南
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中執行 OCR – 離線文字擷取指南
 
 有沒有想過 **如何在 C# 應用程式中執行 OCR**，而不必將任何資料傳到雲端？你並不孤單。許多開發者需要一種可靠的方式，*從影像檔案中擷取文字*，同時將所有處理保留在本機——尤其是處理敏感文件時。
@@ -198,8 +194,3 @@ class OfflineDemo
 記住，成功的 OCR 依賴於良好的資源、適當的前處理，以及對多頁文件等邊緣案例的處理。歡迎自行嘗試其他語言、微調引擎設定，或將程式碼整合至更大的工作流程。
 
 祝開發順利，願你的文字永遠可讀！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Hogyan engedélyezzük a GPU-t az Aspose OCR-hez – teljes útmutató
 url: /hu/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az Aspose OCR-hez – teljes útmutató
 
 Valaha is elgondolkodtál **hogyan engedélyezzük a GPU-t**, amikor az Aspose OCR-t használod? Nem vagy egyedül – a hatalmas dokumentum mennyiséggel dolgozó fejlesztők gyakran teljesítménykorlátba ütköznek, mert az OCR motor a CPU-ra van korlátozva. A jó hír? A GPU gyorsítás bekapcsolása meglehetősen egyszerű, és másodperceket spórolhat minden egyes oldalon. Ebben az útmutatóban végigvezetünk a **GPU engedélyezésének** folyamatán, futtatunk **kötegelt OCR feldolgozást**, kinyerjük a felismert szöveget, és még a megfelelő GPU eszközt is kiválasztjuk. A végére **tudni fogod, hogyan használjuk az Aspose-t** villámgyors OCR szövegkinyeréshez.
@@ -318,8 +314,3 @@ A: A motor adatfolyamként dolgozza fel a képet, így akár 10 000 × 10�
 - [Hogyan használjuk az OCR-t C‑ben szöveg kinyeréséhez GPU gyorsítással](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Szöveg kinyerése képből Aspose OCR GPU C útmutatóval](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Háttér eltávolítása OCR‑rel Aspose OCR komplett GPU útmutatóval](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

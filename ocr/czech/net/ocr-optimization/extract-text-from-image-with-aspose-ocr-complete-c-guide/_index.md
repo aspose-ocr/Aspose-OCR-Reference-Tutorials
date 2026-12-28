@@ -24,10 +24,6 @@ title: Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#
 url: /cs/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale výsledky byly plné chyb? Nejste v tom sami — většina vývojářů narazí na tento problém, když je zdrojový obrázek nakřivený, šumivý nebo má nízký kontrast. Dobrou zprávou je, že krátká předzpracovatelská rutina může proměnit nejistý snímek v čistý zdroj pro OCR a Aspose OCR to celé udělá hračkou.
@@ -211,8 +207,3 @@ Ukázali jsme, jak **extrahovat text z obrázku** pomocí Aspose OCR, a předs
 Odtud můžete zkoumat pokročilejší filtry, pracovat s více stránkovými dokumenty nebo integrovat OCR výsledky do vyhledávacího indexu. Ať už zvolíte cokoli, základní vzorec — inicializace, předzpracování, rozpoznání a využití — zůstává stejný.
 
 Jste připraveni posunout se dál? Vyzkoušejte `BinarizationFilter` pro černobílé skeny, nebo napojte výstup do databáze pro prohledávatelné PDF. Šťastné programování a ať každý obrázek, který pošlete do Aspose, vrátí ostrý, čitelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

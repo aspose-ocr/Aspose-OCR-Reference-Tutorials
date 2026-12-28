@@ -23,10 +23,6 @@ title: التعرف على نص الصورة في C# – OCR عربي مع Aspos
 url: /ar/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على نص الصورة في C# – OCR عربي باستخدام Aspose
 
 هل احتجت يومًا إلى **التعرف على نص الصورة** من إيصال مكتوب بالعربية ولكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند التعامل مع النصوص من اليمين إلى اليسار. في هذا الدرس سنستعرض مثالًا كاملاً وجاهزًا للتنفيذ بلغة C# يستخدّم OCR لاستخراج النص العربي، يقوم بتنزيل نموذج اللغة المطلوب تلقائيًا، ويطبع النتيجة على وحدة التحكم.
@@ -216,8 +212,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - توسيع الحل ليشمل لغات أخرى من اليمين إلى اليسار مثل العبرية أو الفارسية.
 
 جرّبه، عدّل خيارات ما قبل المعالجة، ودع OCR يتولى الجزء الصعب. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

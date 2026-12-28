@@ -23,10 +23,6 @@ title: C#에서 OCR 사용 방법 – GPU 가속을 통한 이미지에서 텍�
 url: /ko/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 완전 가이드
 
 수천 줄의 코드를 작성하지 않고도 .NET 프로젝트에서 **OCR을 어떻게 사용할 수 있는지** 궁금하셨나요? 대용량 TIFF 파일을 스캔하고 텍스트를 빠르게 추출해야 하거나, 보고서 대시보드를 위해 문자 수를 세고 싶을 수도 있습니다. 어느 쪽이든, 여기서 바로 답을 찾으실 수 있습니다. 이번 튜토리얼에서는 이미지에서 텍스트를 추출하고, 문자 수를 표시하며, **GPU 가속 OCR** 로 프로세스를 한층 끌어올리는 방법을 **C# Aspose OCR** 라이브러리를 사용해 단계별로 안내합니다.
@@ -304,8 +300,3 @@ namespace AsposeOcrDemo
 - GPU 지원 인스턴스를 활용한 Azure Functions 또는 AWS Lambda로 솔루션 확장  
 
 직접 시도해보고, 문제를 발견하고, 개선해보세요. 이것이 실제 OCR 프로젝트가 만들어지는 방식입니다. 즐거운 코딩 되시고, 스캔 파일이 언제나 읽히길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /tr/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Görüntü Tanıma'da JSON Sonucu Alın
 
 ## Giriş
@@ -126,10 +122,3 @@ Bu adımları izleyerek, artık **how to use Aspose** OCR'yi **extract text imag
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

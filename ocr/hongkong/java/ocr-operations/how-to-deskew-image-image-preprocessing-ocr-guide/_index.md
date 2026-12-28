@@ -26,10 +26,6 @@ title: 如何校正圖像傾斜 – 圖像前處理 OCR 指南
 url: /zh-hant/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正圖像傾斜 – 圖像前處理 OCR 指南
 
 有沒有想過 **如何校正圖像傾斜**，讓你的 OCR 引擎真的能讀取文字？你並不是唯一遇到這個問題的人。傾斜的掃描會把完美的文件變成一團亂碼，而且大多數開發者至少會遇到一次這種情況。
@@ -218,8 +214,3 @@ Please remit payment within 30 days.
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

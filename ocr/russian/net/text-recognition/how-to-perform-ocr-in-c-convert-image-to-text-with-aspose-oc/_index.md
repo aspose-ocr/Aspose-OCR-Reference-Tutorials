@@ -32,10 +32,6 @@ title: Как выполнить OCR в C# – преобразовать изо
 url: /ru/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR в C# – Полное руководство
 
 Когда‑нибудь задавались вопросом **как выполнять OCR** в приложении C# без борьбы с низкоуровневой обработкой изображений? Вы не одиноки. Многие разработчики нуждаются в надёжном способе **преобразовать изображение в текст**, особенно при работе со сканированными документами или фотографиями чеков. В этом руководстве мы пройдём по точным шагам загрузки изображения для OCR, запуска движка распознавания и, наконец, чтения извлечённого текста — всё с помощью Aspose OCR.
@@ -237,8 +233,3 @@ This is a sample image for OCR testing.
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Преобразовать изображение в текст — выполнить OCR на изображении из URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Как выполнить OCR изображения — выполнить OCR на изображении в распознавании изображений OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

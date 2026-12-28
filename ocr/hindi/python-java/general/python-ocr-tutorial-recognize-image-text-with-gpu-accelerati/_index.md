@@ -47,10 +47,6 @@ title: Python OCR ट्यूटोरियल – GPU एक्सेले�
 url: /hi/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Recognize Image Text with GPU Acceleration
 
 क्या आपने कभी सोचा है कि **छवि टेक्स्ट को पहचानने** के लिए Python स्क्रिप्ट में सेटिंग्स को कई घंटे तक ट्यून किए बिना कैसे किया जाए? आप अकेले नहीं हैं। इस **python ocr tutorial** में हम आपको एक साफ़, एंड‑टू‑एंड तरीका दिखाएंगे जिससे आप हाई‑रेज़ोल्यूशन तस्वीर से स्पेनिश टेक्स्ट निकाल सकें, और साथ ही GPU एक्सेलेरेशन जोड़ेंगे ताकि प्रक्रिया तेज़ी से चले।
@@ -284,8 +280,6 @@ print(final_text)
 
 **Expected output (example):**
 
-
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -293,8 +287,3 @@ print(final_text)
 - [छवि से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR में OCR टेक्स्ट रिकग्निशन के लिए पेज रेक्टेंगल्स कैसे तैयार करें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

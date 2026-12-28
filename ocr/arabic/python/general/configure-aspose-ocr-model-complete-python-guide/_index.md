@@ -54,10 +54,6 @@ title: تكوين نموذج Aspose OCR – دليل بايثون الكامل
 url: /ar/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين نموذج Aspose OCR – دليل Python كامل
 
 هل تساءلت يوماً كيف **تُكوّن نموذج Aspose OCR** بحيث يعمل فوراً دون أي إعدادات إضافية؟ ربما قرأت الوثائق، وحكّيت رأسك، وفكرت: “هل هناك طريقة أبسط للحصول على نموذج على جهازي دون تحميلات يدوية؟” لست وحدك. في هذا الدرس سنستعرض الإعداد الكامل، وسنُظهر لك **كيفية تمكين التحميل التلقائي للنموذج** حتى لا تحتاج للبحث عن الملفات مرة أخرى.
@@ -224,7 +220,6 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 *برمجة سعيدة! إذا صادفت أي مشكلة…*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شرح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -232,8 +227,3 @@ print(result.text)   # assuming the result object has a `text` attribute
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [استخراج نص الصورة بلغة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

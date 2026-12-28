@@ -75,10 +75,6 @@ url: /tr/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR ile OCR Çarpıklık Düzeltmesi ve Dil Seçimini Nasıl Gerçekleştirirsiniz
 
 ## Giriş
@@ -290,11 +286,3 @@ Artık Aspose.OCR for Java kullanarak **görüntüden metin çıkarma**, uygun d
 - [Aspose.OCR kullanarak Java'da çarpıklık açısını nasıl hesaplanır](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/java/ocr-operations/recognize-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

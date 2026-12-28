@@ -25,10 +25,6 @@ title: Hoe OCR-taalpakket voor Russisch te downloaden – Complete gids
 url: /nl/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR‑taalpakket voor Russisch te downloaden – Complete gids
 
 Heb je je ooit afgevraagd **hoe je OCR**‑taalgegevens kunt downloaden zodat je app Cyrillische tekst kan lezen? Je bent niet de enige. In veel projecten is de eerste hindernis het verkrijgen van het juiste taalpakket, vooral wanneer je **Russisch** moet herkennen zonder elke keer een internetverbinding.
@@ -185,8 +181,3 @@ Als je nieuwsgierig bent naar **download‑taalpakket**‑strategieën voor groo
 ---
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt bij het **downloaden van OCR**‑taalpakketten of hulp nodig hebt met een specifieke afbeelding, laat dan een reactie achter. Ik reageer sneller dan een neuraal netwerk een label kan afleiden.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Extrahování tabulek z obrázku pomocí Aspose OCR – Kompletní průvo
 url: /cs/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování tabulek z obrázku – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **extrahovat tabulky z obrázku**, ale nebyli jste si jisti, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když se snaží převést naskenované faktury nebo účtenky na použitelné údaje. Dobrá zpráva? S Aspose OCR můžete **převést obrázek na tabulku** během několika řádků C# kódu.  
@@ -336,8 +332,3 @@ Právě jsme vám ukázali, jak
 - [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)  
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)  
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

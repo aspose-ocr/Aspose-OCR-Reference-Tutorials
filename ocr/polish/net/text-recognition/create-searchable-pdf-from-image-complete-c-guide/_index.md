@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF z obrazu – Kompletny przewodnik C#
 url: /pl/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z obrazu – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanego PNG, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu projektach — pomyśl o digitalizacji faktur lub archiwizacji starych instrukcji — możliwość przekształcenia obrazu w PDF, który można naprawdę przeszukiwać, to prawdziwa zmiana gry.  
@@ -239,8 +235,3 @@ Właśnie nauczyłeś się, jak **utworzyć przeszukiwalny PDF** z obrazu PNG pr
 Od tego momentu możesz eksperymentować z konwersjami wsadowymi, różnymi językami lub silniejszą kompresją — co tylko pasuje do Twojego przepływu pracy. Jeśli napotkasz problemy, fora Aspose oraz dokumentacja API są solidnymi źródłami, ale powyższe kroki pokryją 90 % typowych przypadków użycia.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: c# example ocr cyrillic – perform OCR on Cyrillic text
 url: /cs/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# example ocr cyrillic – provedení OCR na cyrilickém textu
 
 Pokud potřebujete **c# example ocr cyrillic**, tento tutoriál vás provede celým procesem. Naučíte se, jak nakonfigurovat C# OCR knihovnu, načíst obrázek obsahující cyrilické znaky a získat prostý text z rozpoznávacího enginu.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR v C# – Rozpoznat cyrilický text s Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [číst text z png – extrahovat cyrilický text s Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [Extrahovat text z obrázku v C# – Kompletní příklad Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

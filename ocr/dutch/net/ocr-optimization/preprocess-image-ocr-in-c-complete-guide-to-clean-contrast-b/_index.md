@@ -25,10 +25,6 @@ title: Voorverwerking van afbeelding‑OCR in C# – Complete gids voor schone, 
 url: /nl/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image OCR – Schone, Contrast‑Verhoogde Tekstextractie in C#
 
 Heb je ooit **preprocess image OCR** moeten doen omdat de bronafbeelding scheef, ruisachtig of gewoon moeilijk leesbaar is? Je bent niet de enige. In veel real‑world projecten—denk aan het scannen van bonnetjes, het digitaliseren van oude documenten, of het voeden van data in een machine‑learning pipeline—komt de ruwe afbeelding zelden perfect gepolijst uit.  
@@ -227,8 +223,3 @@ Happy coding, and may your OCR results be crystal clear!
 
 *Image illustrating the preprocessing pipeline*  
 ![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

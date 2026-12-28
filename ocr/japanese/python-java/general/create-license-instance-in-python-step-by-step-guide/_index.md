@@ -43,10 +43,6 @@ title: Pythonでライセンスインスタンスを作成する – ステッ�
 url: /ja/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でライセンス インスタンスを作成 – 完全セットアップ ガイド
 
 Python 用 Aspose OCR の **create license instance** が必要ですか？このページが適切です。このチュートリアルでは、SDK が `.lic` ファイルの場所を認識できるように **configure license path** の方法も併せて紹介します。
@@ -233,8 +229,3 @@ Python で **create license instance** し、Aspose OCR SDK の **configure lice
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

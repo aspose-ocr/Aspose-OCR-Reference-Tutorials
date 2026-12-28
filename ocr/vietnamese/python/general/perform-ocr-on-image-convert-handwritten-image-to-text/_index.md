@@ -24,10 +24,6 @@ title: Thực hiện OCR trên hình ảnh – Chuyển đổi hình ảnh viế
 url: /vi/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên Hình ảnh – Trích xuất Văn bản Viết tay Toàn Stack
 
 Bạn đã bao giờ cần **perform OCR on image** các tệp nhưng không chắc liệu engine có thể đọc được chữ viết tay lộn xộn không? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như máy quét biên lai chi phí hoặc công cụ ghi chú—bạn sẽ gặp phải những bức ảnh chứa các nét vẽ cần được chuyển thành văn bản thuần.  
@@ -223,8 +219,3 @@ Chúng tôi vừa đi qua một ví dụ thực tế về cách **perform OCR on
 Từ đây bạn có thể **extract text from jpg** các tệp hàng loạt, đưa kết quả vào ứng dụng ghi chú, hoặc kết hợp với tổng hợp giọng nói để tăng khả năng tiếp cận. Không giới hạn, và đoạn mã trên cung cấp nền tảng vững chắc để thử nghiệm.
 
 Có một cách tiếp cận bạn muốn chia sẻ—có thể là định dạng tệp khác hoặc một thủ thuật tiền xử lý độc đáo? Hãy để lại bình luận, và chúng ta sẽ tiếp tục trao đổi. Chúc bạn lập trình vui vẻ, và tận hưởng việc biến những nét vẽ thành vàng kỹ thuật số!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

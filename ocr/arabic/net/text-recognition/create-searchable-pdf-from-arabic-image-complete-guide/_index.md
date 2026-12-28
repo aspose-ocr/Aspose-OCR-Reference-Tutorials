@@ -24,10 +24,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة عربية – د
 url: /ar/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من صورة عربية – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من فاتورة عربية ممسوحة ضوئياً لكنك لم تكن متأكدًا من كيفية الحفاظ على المظهر الأصلي مع إمكانية تحديد النص؟ لست وحدك. في العديد من مشاريع أتمتة المستندات التحدي ليس مجرد تحويل الصورة إلى PDF، بل أيضًا الحفاظ على التخطيط البصري وإضافة طبقة نص مخفية يمكن لمحركات البحث فهرستها.
@@ -256,8 +252,3 @@ class Program
 - **التكامل مع Azure Blob Storage** – تخزين ملفات PDF المولدة مباشرةً في السحابة لتدفقات عمل لاحقة.
 
 كل من هذه المواضيع يتضمن بطبيعة الحال الكلمات المفتاحية الثانوية **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

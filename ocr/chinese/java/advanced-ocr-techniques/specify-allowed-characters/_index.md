@@ -56,10 +56,6 @@ url: /zh/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR – 使用 Aspose.OCR 从图像中提取文本
 
 在现代 Java 应用程序中，**如何使用 OCR** 是一个常见问题，尤其是当您需要将扫描的发票、收据或打印表单转换为可搜索的文本时。本教程将带您完成一个完整的 **Aspose.OCR for Java** 示例：从图像中提取文本，限制输出为自定义字符集，并应用临时许可证以快速评估。
@@ -188,14 +184,8 @@ A: 该库还支持块、段落和整页识别、语言包以及高级图像预�
 **测试环境：** Aspose.OCR for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose OCR Java 示例 – 识别图像中的行](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

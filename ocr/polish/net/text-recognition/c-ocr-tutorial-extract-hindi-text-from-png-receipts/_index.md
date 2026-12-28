@@ -25,10 +25,6 @@ title: c# OCR tutorial – wyodrębnij tekst hindi z paragonów PNG
 url: /pl/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Wyodrębnianie tekstu w języku hindi z plików PNG
 
 Zastanawiałeś się kiedyś, jak **odczytać tekst z PNG** w aplikacji C#? Może masz mnóstwo paragonów w języku hindi i potrzebujesz automatycznie wyciągnąć kwoty. Właśnie to omawia ten c# ocr tutorial — zamiana obrazu na tekst możliwy do przeszukiwania przy użyciu kilku linijek kodu.
@@ -210,8 +206,3 @@ Jeśli któryś z tych tematów Cię interesuje, sprawdź nasze tutoriale o **co
 ### Powodzenia w kodowaniu!
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy, lub podziel się, jak rozbudowałeś ten **c# ocr tutorial** w swoich projektach. Pamiętaj, OCR to dopiero pierwszy krok — czyste dane to miejsce, gdzie dzieje się prawdziwa magia. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

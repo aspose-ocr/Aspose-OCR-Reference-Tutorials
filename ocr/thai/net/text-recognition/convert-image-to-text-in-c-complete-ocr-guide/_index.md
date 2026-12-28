@@ -22,10 +22,6 @@ title: แปลงรูปภาพเป็นข้อความใน C# 
 url: /th/net/text-recognition/convert-image-to-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความใน C# – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้อง **แปลงรูปภาพเป็นข้อความ** ในโปรเจกต์ .NET แต่ไม่แน่ใจว่าจะใช้ไลบรารีไหนไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนต้องต่อสู้กับการดึงอักขระจากภาพหน้าจอ, PDF ที่สแกน, หรือโน้ตมือเขียน และมักต้องสร้างโซลูชันซ้ำเอง  
@@ -214,8 +210,3 @@ dotnet run
 คุณได้เรียนรู้วิธี **convert image to text** ใน C# ด้วย Aspose OCR แล้ว โดยการ **create OCR engine**, **load image file C#**, **read image stream C#**, และ **extract image text C#** คุณสามารถเปลี่ยนรูปภาพใด ๆ ที่มีข้อความให้เป็นสตริงที่ค้นหาได้ในไม่กี่วินาที  
 
 ลองใช้กับภาษาต่าง ๆ, batch ขนาดใหญ่, หรือแม้กระทั่งฟีดเว็บแคมแบบเรียลไทม์ – รูปแบบเดียวกันใช้ได้ทุกกรณี หากเจอปัญหาใด ๆ ตรวจสอบตารางการแก้ไขปัญหาข้างบนหรือเข้าไปที่ฟอรั่มชุมชนของ Aspose ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

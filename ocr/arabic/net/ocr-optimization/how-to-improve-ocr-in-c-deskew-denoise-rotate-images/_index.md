@@ -24,10 +24,6 @@ title: كيفية تحسين OCR في C# – تصحيح الميل، إزالة 
 url: /ar/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين OCR في C# – تصحيح الميل، إزالة الضوضاء وتدوير الصور
 
 هل تساءلت يومًا **how to improve OCR** عن نتائج OCR عندما تتعامل مع مسحات غير منتظمة ومحببة؟ لست وحدك. يواجه معظم المطورين عقبة عندما تُعيد محرك OCR نصًا غير مفهوم لأن الصورة الأصلية مائلة أو مليئة بالبقع. الخبر السار؟ ببضع أسطر فقط من C# يمكنك تصحيح الصفحة تلقائيًا، وإزالة الضوضاء، وتعزيز دقة التعرف.
@@ -209,8 +205,3 @@ Console.WriteLine("OCR text saved to output.txt");
 
 ---
 هذا كل شيء! لديك الآن نهجًا قويًا وجاهزًا للإنتاج لـ **how to improve OCR** في C#. جرّب الإعدادات، أضف بعض الصور الإضافية، وشاهد جودة التعرف تتحسن. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

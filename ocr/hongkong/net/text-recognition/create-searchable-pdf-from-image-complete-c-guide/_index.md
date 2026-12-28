@@ -22,10 +22,6 @@ title: 從圖像建立可搜尋的 PDF – 完整 C# 指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像建立可搜尋的 PDF – 完整 C# 教學
 
 是否曾需要 **從掃描的 PNG 建立可搜尋的 PDF**，卻不知從何下手？您並不孤單。無論是發票數位化或是舊手冊歸檔，能將圖片轉成可搜尋的 PDF 都是顛覆性的改變。  
@@ -236,8 +232,3 @@ license.SetLicense("Aspose.OCR.lic");
 接下來，您可以嘗試批次轉換、支援更多語言或更高壓縮率，依照工作流程自行調整。若遇到問題，Aspose 論壇與 API 文件都是不錯的資源，而上述核心步驟已涵蓋約 90 % 的常見情境。
 
 祝開發順利，願您的 PDF 永遠可搜尋！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

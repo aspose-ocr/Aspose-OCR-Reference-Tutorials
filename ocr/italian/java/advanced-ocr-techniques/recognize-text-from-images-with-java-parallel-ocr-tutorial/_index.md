@@ -47,10 +47,6 @@ title: Come estrarre testo da PNG in Java usando OCR parallelo
 url: /it/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre testo da PNG in Java usando OCR parallelo
 
 Se hai bisogno di **estrarre testo da PNG** rapidamente e in modo affidabile, sei nel posto giusto. Che tu stia digitalizzando fatture, trasformando screenshot in record ricercabili o costruendo un archivio su larga scala, convertire le immagini in testo è un passaggio critico. In questo tutorial otterrai un esempio Java completo, pronto all'uso, che utilizza il motore parallelo integrato di Aspose OCR per **estrarre testo da PNG** su larga scala.
@@ -296,11 +292,3 @@ Se hai riscontrato anomalie o hai idee per ampliare questo tutorial, lascia un c
 - [Esempio Aspose OCR Java Converti Immagine in Testo Rapido](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Converti Immagini in Testo in Java Guida all'Elaborazione Batch OCR](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Esempio Aspose OCR Java Estrai Testo da Immagine con GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

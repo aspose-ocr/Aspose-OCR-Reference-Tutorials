@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten – Complete gids met OCR
 url: /nl/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Complete gids met OCR
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** die uit een goedkope scanner komt? Je bent niet de enige. Een scheve pagina ziet er onprofessioneel uit, en nog belangrijker, de helling kan elke OCR‑engine die probeert **tekst uit een afbeelding te herkennen** in de war brengen.  
@@ -202,8 +198,3 @@ Voel je vrij om te experimenteren met verschillende drempelwaarden, denoise‑ra
 ---
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt, laat dan een reactie achter—ik help je graag de pipeline fijn af te stemmen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

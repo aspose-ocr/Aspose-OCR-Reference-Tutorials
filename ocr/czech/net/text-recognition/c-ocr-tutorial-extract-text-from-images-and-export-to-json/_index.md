@@ -22,10 +22,6 @@ title: c# OCR tutoriál – Extrahujte text z obrázků a exportujte do JSON
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutoriál – Extrahování textu z obrázků a export do JSON
 
 Už jste se někdy ptali, jak extrahovat text ze skenované faktury, aniž byste strávili hodiny psaním vlastních parserů? Nejste v tom sami. V tomto **c# OCR tutoriálu** vám ukážeme přesně, jak načíst obrázek pro OCR, spustit rozpoznávací engine a poté **zapsat JSON do souboru**, abyste mohli data předat do následných systémů.
@@ -212,8 +208,3 @@ Každé z těchto rozšíření staví na základních konceptech, které jsme p
 V tomto **c# OCR tutoriálu** jsme prošli všemi kroky potřebnými k **načtení obrázku pro OCR**, **jak extrahovat text**, převodu výsledku do **OCR image to JSON** payloadu a nakonec **zapsání JSON do souboru**. Kompletní ukázkový kód je připravený k vložení do jakéhokoli .NET projektu a vysvětlení vám poskytují kontext potřebný k přizpůsobení řešení reálným scénářům.
 
 Vyzkoušejte to na své vlastní sadě účtenek nebo faktur – vyladěte předzpracování obrázku, experimentujte s různými jazyky a sledujte, jak JSON výstup roste. Pokud narazíte na potíže, podívejte se znovu na tabulku s problémy nebo zanechte komentář níže. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

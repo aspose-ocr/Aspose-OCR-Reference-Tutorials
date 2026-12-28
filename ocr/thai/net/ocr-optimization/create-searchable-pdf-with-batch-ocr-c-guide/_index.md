@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย OCR แ
 url: /th/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ด้วยการทำ OCR เป็นชุด – คู่มือ C#
 
 เคยต้อง **สร้างไฟล์ PDF ที่ค้นหาได้** จากภาพสแกนจำนวนมากแต่รู้สึกติดขัดตั้งแต่ขั้นตอนแรกหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกันเมื่อต้องจัดการกับสแกนที่รก หน้าไม่เรียบ หรือการแปลงเป็นชุดจำนวนมาก  
@@ -224,8 +220,3 @@ Aspose OCR สามารถรับ PDF โดยตรง; มันจะ
 ขั้นตอนต่อไป? ลองเพิ่มรูปแบบการตั้งชื่อไฟล์เอง, เชื่อมต่อ framework การบันทึก log เพื่อเก็บคะแนนความเชื่อมั่นของ OCR, หรือทดลองใช้ `ImageFilters` อื่น ๆ เช่น `Sharpen()` สำหรับข้อความที่จาง Aspose OCR API มีความยืดหยุ่นพอที่จะเติบโตตามความต้องการของคุณ  
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณค้นหาได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

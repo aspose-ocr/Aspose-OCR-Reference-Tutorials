@@ -20,10 +20,6 @@ title: 從文件提取表格 – 步驟式 Python 指南
 url: /zh-hant/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從文件中擷取表格 – 完整 Python 教學
 
 是否曾需要 **從文件中擷取表格**，卻不知從何下手？你並不孤單——許多開發者在面對隱藏於 PDF 表格中的資料時，都會卡在同一個問題上。在本教學中，我們將一步步示範一個實用的端到端解決方案，不僅說明 **如何從 pdf 讀取表格**，還會示範 **如何遍歷表格列**，讓你可以把資料導入任意你需要的地方。
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - 使用相同管線 **寫回表格** 到新 PDF（逆向流程）。  
 
 試著用自己的 PDF 執行這段腳本，看看多快就能把靜態表格變成可操作的資料。祝你擷取順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Rozpoznání textu z PNG v Pythonu – Kompletní průvodce OCR enginem
 url: /cs/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z PNG v Pythonu – Kompletní průvodce OCR enginem
 
 Už jste někdy potřebovali **rozpoznat text z PNG** souborů, ale nebyli jste si jisti, kterou Python knihovnu zvolit? Nejste v tom sami. Ať už digitalizujete naskenované manuály, získáváte sériová čísla z produktových štítků nebo extrahujete data z obrázku technického dokumentu, spolehlivý OCR pipeline vám může ušetřit hodiny ručního kopírování‑vkládání.
@@ -282,7 +278,6 @@ def main():
     # ----
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -290,8 +285,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

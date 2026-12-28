@@ -26,10 +26,6 @@ title: Αναγνώριση κινέζικου κειμένου εκτός σύ�
 url: /el/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κινέζου κειμένου εκτός σύνδεσης – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κινέζικο κείμενο** από ένα σαρωμένο έγγραφο αλλά η εφαρμογή σας τρέχει σε μηχάνημα χωρίς internet; Δεν είστε ο μόνος που αντιμετωπίζει αυτό το πρόβλημα. Σε πολλές εταιρικές ή περιπτώσεις edge‑device το δίκτυο είναι είτε περιορισμένο από firewall είτε απλώς μη διαθέσιμο, οπότε πρέπει να κάνετε τον μηχανισμό OCR να λειτουργεί εντελώς εκτός σύνδεσης.  
@@ -208,8 +204,3 @@ class OfflineSetup
 ---  
 
 ![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi OCR
 
 ## Pendahuluan
@@ -55,8 +51,6 @@ Jelajahi potensi besar Aspose.OCR untuk .NET saat Anda dengan mudah melakukan pe
 
 ## Tutorial Konfigurasi OCR
 
-
-
 ### [OCROperation dengan Arsip dalam Pengenalan Gambar OCR](./ocr-operation-with-archive/)
 Buka potensi OCR dalam aplikasi .NET dengan Aspose.OCR. Pelajari cara mengekstrak teks dari gambar arsip langkah demi langkah.
 
@@ -90,16 +84,8 @@ Pelajari cara mengekstrak teks Arab dari gambar menggunakan Aspose OCR dalam apl
 ### [Cara Mengatur Lisensi Aspose di C# – Panduan Lengkap](./how-to-set-aspose-license-in-c-complete-guide/)
 Pelajari cara mengatur lisensi Aspose di C# secara lengkap untuk mengaktifkan semua fitur produk.
 
-
-
-
-
-
-
 ### [Cara Menerapkan Lisensi di Aspose OCR – Panduan Langkah demi Langkah C#](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Pelajari cara mengaktifkan lisensi Aspose OCR dalam aplikasi C# Anda dengan panduan langkah demi langkah.
-
-
 
 ### [Buat PDF yang dapat dicari di C# – Panduan konversi OCR](./create-searchable-pdf-in-c-ocr-conversion-guide/)
 Panduan langkah demi langkah membuat PDF dapat dicari dengan menggunakan Aspose.OCR di C#.
@@ -166,7 +152,6 @@ Panduan lengkap untuk mengunduh model AI yang diperlukan menggunakan Aspose AI d
 - Mengindeks arsip dokumen besar untuk repositori yang dapat dicari.  
 - Membangun pipeline data multibahasa yang membaca kwitansi dalam bahasa Prancis, Jerman, atau Jepang.  
 
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Dapatkah saya menggunakan Aspose.OCR dalam aplikasi .NET komersial?**  
@@ -187,10 +172,3 @@ A: Ya, objek `OcrResult` menyediakan nilai kepercayaan yang dapat Anda periksa s
 **Terakhir Diperbarui:** 2025-12-21  
 **Diuji Dengan:** Aspose.OCR 24.11 untuk .NET  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

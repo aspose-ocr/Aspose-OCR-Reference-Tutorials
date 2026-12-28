@@ -76,10 +76,6 @@ url: /hi/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR सटीकता में सुधार – OCR इमेज पहचान में डिटेक्ट एरिया मोड
 
 ## परिचय
@@ -219,8 +215,6 @@ Console.WriteLine(result);
 **परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -257,7 +251,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल निकालने का तरीका](/ocr/net/text-recognition/recognize-table/)
 - [इमेज में स्पेल चेकिंग के साथ OCR सटीकता में सुधार](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

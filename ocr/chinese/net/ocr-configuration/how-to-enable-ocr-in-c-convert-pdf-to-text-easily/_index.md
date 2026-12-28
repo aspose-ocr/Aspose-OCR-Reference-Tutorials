@@ -21,10 +21,6 @@ title: 如何在 C# 中启用 OCR – 轻松将 PDF 转换为文本
 url: /zh/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中启用 OCR – 轻松将 PDF 转换为文本
 
 如何在 C# 中启用 OCR 是许多开发者在需要从 PDF 中提取文本时常问的问题。如果你曾盯着一张扫描的发票并想知道 *“怎么在不手动重新输入的情况下提取文本？”*，那么你来对地方了。在本教程中，我们将逐步演示一个完整、可直接运行的解决方案，既展示 **如何启用 OCR**，又演示 **如何将 PDF 转换为文本**、**如何从多语言文档中提取文本**，以及 **如何使用 C# 识别 PDF** 内容。
@@ -217,8 +213,3 @@ Welcome to our report...
 下一步？尝试将语言标志切换为中文或韩文，实验 `ImageProcessingOptions` 以处理噪声扫描，或将提取的文本输送到自然语言处理管道中。所有这些扩展仍然依赖同一个核心原则：在开始时 **正确地启用 OCR**。
 
 祝编码愉快，愿你的 PDF 永远可搜索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

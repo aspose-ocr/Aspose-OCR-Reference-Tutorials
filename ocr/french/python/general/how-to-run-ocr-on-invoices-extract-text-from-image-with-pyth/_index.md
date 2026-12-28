@@ -25,10 +25,6 @@ title: Comment faire de l’OCR sur les factures – Extraire le texte d’une i
 url: /fr/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exécuter l'OCR sur les factures – Extraire du texte d'une image avec Python
 
 Vous vous êtes déjà demandé **comment exécuter l'OCR** sur une facture numérisée et obtenir un texte propre et consultable ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque la sortie brute de l'OCR est truffée de fautes d'orthographe, de sauts de ligne cassés et de ponctuation manquante. Dans ce tutoriel, nous parcourrons une solution full‑stack qui non seulement **extrait du texte d'une image**, mais aussi **améliore la précision de l'OCR** grâce à un post‑traitement avec un modèle AI d'Aspose.
@@ -305,8 +301,3 @@ Nous avons couvert **comment exécuter l'OCR** sur les factures, du chargement d
 Testez-le avec différents formats de factures—peut‑être un reçu manuscrit ou un contrat numérisé. Le même pipeline s’adapte avec peu de modifications, prouvant qu’une combinaison OCR + IA bien structurée est un outil polyvalent pour tout projet d’automatisation de documents.
 
 Si vous avez trouvé ce guide utile, pensez à le partager avec vos collègues ou à mettre une étoile sur le dépôt qui héberge les paquets Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

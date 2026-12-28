@@ -23,10 +23,6 @@ title: huggingface 모델 파이썬 다운로드 – 단계별 OCR 부스트 가
 url: /ko/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # download huggingface model python – 완전 OCR 향상 튜토리얼
 
 **download HuggingFace model python**을 시도해 본 적이 있지만 막막했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 가장 큰 병목 현상은 좋은 모델을 머신에 가져오는 것이며, 그 다음에 OCR 결과를 실제로 유용하게 만드는 것입니다.  
@@ -182,8 +178,3 @@ We’ve just walked through a complete, end‑to‑end example that shows you ho
 What’s next? Try swapping in a different HuggingFace model, experiment with other language packs, or feed the cleaned text into a downstream NLP pipeline (e.g., entity extraction for invoice line items). The sky’s the limit, and the foundation you just built is solid.
 
 Got questions or a tricky image that still trips the OCR? Drop a comment below, and let’s troubleshoot together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

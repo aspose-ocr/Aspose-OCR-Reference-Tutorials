@@ -29,10 +29,6 @@ title: Cách chỉnh nghiêng ảnh – Hướng dẫn toàn diện cho tiền x
 url: /vi/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Hướng Lại Hình Ảnh – Hướng Dẫn Toàn Diện cho Tiền Xử Lý OCR
 
 Bạn đã bao giờ tự hỏi **cách định hướng lại hình ảnh** khi chúng trông như được quét bằng một máy quét lệch? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, việc đầu tiên bạn phải làm trước khi **trích xuất văn bản từ hình ảnh** là làm thẳng những góc nghiêng đó.  
@@ -217,14 +213,8 @@ Bạn sẽ làm gì tiếp theo trong hành trình OCR? Hãy thử:
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, cùng các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

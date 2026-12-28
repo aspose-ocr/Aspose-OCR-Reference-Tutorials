@@ -24,10 +24,6 @@ title: Szöveg felismerése képről az Aspose OCR segítségével – Teljes C#
 url: /hu/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Full C# Tutorial
 
 Valaha szükséged volt **recognize text from image**-re, de az eredmények folyamatosan hiányozták a domain‑specifikus szavakat? Nem vagy egyedül. Sok projektben—számlák beolvasása, jelvények olvasása, vagy egyszerűen feliratok kinyerése képernyőképekből—a alapértelmezett OCR motor egyszerűen nem elég okos a szókincsedhez.  
@@ -199,8 +195,3 @@ Ezek mind a útmutatóban lefektetett alapokra épülnek, lehetővé téve, hogy
 ---
 
 *Boldog kódolást! Ha elakadsz, hagyj megjegyzést alább, vagy nézd meg az Aspose.OCR dokumentációt a mélyebb konfigurációs lehetőségekért. Ne feledd, egy jól megtervezett custom dictionary gyakran a titkos összetevő, amely a középszerű OCR‑t éles szövegkinyeréssé varázsolja.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

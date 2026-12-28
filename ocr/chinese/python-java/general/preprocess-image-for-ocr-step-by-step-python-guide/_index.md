@@ -64,10 +64,6 @@ title: OCR 图像预处理——一步一步的 Python 指南
 url: /zh/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 预处理图像用于 OCR – 完整 Python 教程
 
 如果你需要**preprocess image for OCR**，你可能已经遇到过噪声扫描、倾斜页面或低对比度的照片，这些都不配合。是否曾尝试从图像中提取文本却得到一堆乱码？这时，一个可靠的预处理链可以决定是得到少量可读文字，还是陷入完整的转录噩梦。
@@ -242,8 +238,3 @@ A: 当然可以。`ImagePreprocessor` 可扩展——只需再次调用 `add_fil
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

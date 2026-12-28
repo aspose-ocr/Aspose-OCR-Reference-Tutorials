@@ -55,10 +55,6 @@ title: 'Python OCR öğreticisi: PNG''yi Aspose ile metne dönüştür'
 url: /tr/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR öğreticisi: PNG'yi metne dönüştürme Aspose ile
 
 Eğer bir **python OCR tutorial**'a ihtiyacınız varsa ve bir PNG görüntüsünü düzenlenebilir metne dönüştürmek istiyorsanız, bu kılavuz size eksiksiz, hemen çalıştırılabilir bir çözüm sunar. Aspose OCR kütüphanesini nasıl kuracağınızı, bir görüntüyü nasıl yükleyeceğinizi, tanıma motorunu nasıl çalıştıracağınızı ve sonuçları nasıl yazdıracağınızı göreceksiniz—hepsi birkaç özlü adımda.
@@ -261,8 +257,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 如何去除图像倾斜 – OCR 预处理完整指南
 url: /zh/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何去倾斜图像 – OCR 预处理完整指南
 
 是否曾好奇 **如何去倾斜图像** 文件，看起来像是从歪斜的扫描仪拍摄的？你并不孤单。在许多真实项目中，在 **从图像中提取文本** 之前，首先要做的就是把那种倾斜校正过来。
@@ -220,8 +216,3 @@ show_comparison(raw_image, preprocessed)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# OCR útmutató – Képek átalakítása kereshető PDF-ekbe
 url: /hu/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Képek átalakítása kereshető PDF‑ekké
 
 Gondoltad már, hogyan **szkenneld fel a szöveges képeket** egy C# projektben anélkül, hogy harmadik fél szolgáltatásait keresnéd? Nem vagy egyedül. Sok valós alkalmazásban – gondoljunk csak a számlaszkennerre, a nyugták nyomon követésére vagy a többnyelvű dokumentumarchívumokra – a fejlesztőknek megbízható, helyi OCR motorra van szükségük, amely még a bizalmi pontszámokat is kiadja.  
@@ -223,8 +219,3 @@ Ez a **c# ocr tutorial** megmutatja, hogyan:
 Mindez néhány sor kóddal, egy ingyenes Aspose.OCR próba verzióval és a fenti kóddal megvalósítható. Próbáld ki, finomítsd a nyelvi listát, és percek alatt egy termelés‑kész OCR csővezetéked lesz.
 
 ![c# ocr tutorial példakép](https://example.com/placeholder-image.jpg "c# ocr tutorial példakép")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

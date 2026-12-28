@@ -17,11 +17,6 @@ title: 如何使用 Aspose 运行 OCR – 添加后处理器的完整指南
 url: /zh/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 运行 OCR – 添加后处理器的完整指南
 
 有没有想过 **如何在照片上运行 OCR** 而不需要与数十个库斗争？你并不孤单。在本教程中，我们将演示一个 Python 解决方案，它不仅可以运行 OCR，还展示了 **如何添加后处理器**，以使用 Aspose 的 AI 模型提升准确性。  
@@ -247,8 +242,3 @@ A: 将每页转换为图像（例如使用 `pdf2image`），并依次传入同�
 尝试一下，调整参数，让 AI 为你的 OCR 项目承担繁重工作。祝编码愉快！
 
 ![示意图：OCR 引擎接收图像后，将原始结果传递给 AI 后处理器，最终输出校正文本 – 如何使用 Aspose 运行 OCR 并进行后处理](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

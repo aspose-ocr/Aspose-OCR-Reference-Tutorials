@@ -24,10 +24,6 @@ title: Orosz szöveg felismerése Aspose OCR C#-val – Teljes többoldalas PDF 
 url: /hu/net/text-recognition/recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # orosz szöveg felismerése Aspose OCR C#‑vel – Teljes többoldalas PDF útmutató
 
 Valaha is szükséged volt **orosz szöveg felismerésére** egy olyan PDF-ben, amely nyelveket kever, és elgondolkodtál, hogyan lehet ezt megoldani anélkül, hogy minden oldalhoz külön eszközt kellene használnod? Nem vagy egyedül. Sok valós projektben egyetlen PDF-et kapsz, amely különböző oldalakon angolt, oroszt és még kínait is tartalmaz, és mégis egyetlen, tiszta szövegkimenetet szeretnél.
@@ -200,8 +196,3 @@ Röviden:
 Nyugodtan alkalmazd ezt a mintát nagyobb dokumentumokra, adj hozzá hibakezelést, vagy csatlakoztasd az eredményeket egy keresőindexhez. A lényeges ötlet – oldalankénti nyelvválasztás – változatlan marad, és ez teszi lehetővé a megbízható **orosz szöveg felismerését** vegyes nyelvű PDF‑ekben.
 
 Másik szituációd van, például képek beolvasása PDF‑ek helyett? Ugyanaz a motor működik; csak cseréld le az `OcrImage.FromFile`‑t `OcrImage.FromStream`‑re vagy `FromBitmap`‑ra. Boldog kódolást, és legyen az OCR‑ed mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

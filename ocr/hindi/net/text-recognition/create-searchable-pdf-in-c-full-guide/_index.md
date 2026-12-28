@@ -22,10 +22,6 @@ title: C# में खोज योग्य PDF बनाएं – पूर�
 url: /hi/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सर्चेबल PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी स्कैन की हुई किताब से **सर्चेबल PDF** बनाना पड़ा लेकिन शुरू कहाँ से करें, समझ नहीं आया? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—क़ानूनी अभिलेख, शोध लाइब्रेरी, या सिर्फ व्यक्तिगत नोट‑टेकिंग—में रास्टर PDF को सर्चेबल बनाना एक आवश्यक कौशल है।  
@@ -203,8 +199,3 @@ OCR की सटीकता 150 dpi से नीचे गिर जात�
 अगले कदम? OCR की सटीकता बढ़ाने के लिए कस्टम फ़ॉन्ट जोड़ें, या इस वर्कफ़्लो को वेब API में इंटीग्रेट करें ताकि यूज़र्स स्कैन अपलोड कर सर्चेबल PDF तुरंत प्राप्त कर सकें। आप `Aspose.PDF` जैसे अन्य Aspose कंपोनेंट्स को भी एक्सप्लोर कर सकते हैं, जो OCR के बाद PDF मर्ज, स्प्लिट या स्टैम्प करने में मदद करेंगे।
 
 हैप्पी कोडिंग, और आपके PDF हमेशा सर्चेबल रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

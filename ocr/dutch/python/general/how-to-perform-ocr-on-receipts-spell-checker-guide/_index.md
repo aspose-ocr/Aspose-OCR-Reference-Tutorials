@@ -47,10 +47,6 @@ title: Hoe OCR op bonnen uit te voeren – Spellingscontrolegids
 url: /nl/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren op bonnen – Spellingscontrolegids
 
 Heb je je ooit afgevraagd **hoe je OCR** op een bon kunt uitvoeren zonder je haar uit te trekken? Je bent niet de enige. In veel real‑world apps—uitgaven trackers, boekhoudtools, of zelfs een eenvoudige boodschappenlijst‑scanner—moet je **tekst uit bon‑afbeeldingen** extraheren en ervoor zorgen dat die tekst leesbaar is. Het goede nieuws? Met een paar regels Python en Aspose AI kun je in enkele seconden een schone, spell‑gecontroleerde string krijgen.
@@ -245,8 +241,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

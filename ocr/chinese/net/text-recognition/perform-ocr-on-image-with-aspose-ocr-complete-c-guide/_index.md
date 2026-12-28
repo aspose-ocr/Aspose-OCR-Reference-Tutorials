@@ -28,10 +28,6 @@ title: 使用 Aspose.OCR 对图像进行 OCR – 完整 C# 指南
 url: /zh/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR 对图像执行 OCR – 完整 C# 指南
 
 是否曾想过如何 **对图像执行 OCR** 而不必花费数小时寻找合适的库？在我的经验中，Aspose.OCR 让整个过程轻松如散步，尤其是当你需要 **从 png 文件中提取文本**（且文本为西里尔字母）时。  
@@ -180,7 +176,6 @@ license.SetLicense(@"C:\Licenses\Aspose.OCR.lic");
 
 祝编码愉快，愿你的图像永远清晰可读！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇均提供完整可运行的代码示例和逐步说明。
@@ -188,8 +183,3 @@ license.SetLicense(@"C:\Licenses\Aspose.OCR.lic");
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

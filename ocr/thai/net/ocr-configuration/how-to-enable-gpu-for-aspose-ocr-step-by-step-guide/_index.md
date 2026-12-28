@@ -60,10 +60,6 @@ title: วิธีเปิดใช้งาน GPU สำหรับ Aspose 
 url: /th/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU สำหรับ Aspose OCR – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** เมื่อใช้ Aspose OCR หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาที่ต้องจัดการกับปริมาณเอกสารมหาศาลมักเจออุปสรรคด้านประสิทธิภาพเพราะเครื่องมือ OCR ติดอยู่ที่ CPU. ข่าวดี? การเปิดใช้งานการเร่งความเร็วด้วย GPU นั้นค่อนข้างง่ายและสามารถลดเวลาเพียงไม่กี่วินาทีต่อหน้าได้ ในคู่มือนี้เราจะอธิบาย **วิธีเปิดใช้งาน GPU**, รัน **การประมวลผล OCR แบบชุด**, ดึงข้อความที่ได้รับการจดจำ, และแม้กระทั่งเลือกอุปกรณ์ GPU ที่เหมาะสม. เมื่อจบคุณจะรู้ **วิธีใช้ Aspose** เพื่อการสกัดข้อความ OCR ที่เร็วเหมือนสายฟ้า.
@@ -313,8 +309,3 @@ class Program
 - [วิธีใช้ OCR ใน C เพื่อสกัดข้อความจากภาพด้วยการเร่งความเร็ว GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [สกัดข้อความจากภาพด้วย Aspose OCR GPU C Guide](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [ลบพื้นหลัง OCR ด้วย Aspose OCR คู่มือ GPU ฉบับสมบูรณ์](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

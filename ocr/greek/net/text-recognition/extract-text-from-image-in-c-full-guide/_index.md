@@ -19,10 +19,6 @@ title: Εξαγωγή κειμένου από εικόνα σε C# – Πλήρ�
 url: /el/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα σε C# – Πλήρης Οδηγός
 
 Χρειάζεστε **extract text from image** γρήγορα και αξιόπιστα; Με το Aspose OCR μπορείτε να το κάνετε ακριβώς αυτό με λίγες γραμμές C#.  
@@ -273,8 +269,3 @@ public class ConsoleLogger : ILogger
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

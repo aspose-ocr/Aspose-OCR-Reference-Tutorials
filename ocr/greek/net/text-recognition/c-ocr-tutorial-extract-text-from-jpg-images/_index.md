@@ -23,10 +23,6 @@ title: 'c# OCR οδηγός: Εξαγωγή κειμένου από εικόνε
 url: /el/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Μετατροπή Εικόνων σε Επεξεργάσιμο Κείμενο
 
 Ποτέ δεν χρειάστηκε **c# OCR tutorial** για ένα γρήγορο proof‑of‑concept, αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος. Είτε δημιουργείς έναν σαρωτή αποδείξεων, ένα αρχείο εγγράφων, είτε απλώς πειραματίζεσαι με τη μετατροπή εικόνας‑σε‑κείμενο, η ικανότητα *εξαγωγής κειμένου από αρχείο εικόνας* είναι μια χρήσιμη δεξιότητα για κάθε .NET προγραμματιστή.
@@ -176,8 +172,3 @@ public class OcrController : ControllerBase
 - Συνδύασε το αποτέλεσμα OCR με **Natural Language Processing** για αυτόματη ετικετοποίηση εγγράφων ή συμπλήρωση βάσεων δεδομένων.
 
 Έχεις ερώτηση για κάποιο συγκεκριμένο σενάριο, ή θέλεις να μοιραστείς πώς τροποποίησες τη ροή; Άφησε ένα σχόλιο παρακάτω—χάρηκα να βοηθήσω να αξιοποιήσεις στο έπακρο το *c# OCR tutorial* σου!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

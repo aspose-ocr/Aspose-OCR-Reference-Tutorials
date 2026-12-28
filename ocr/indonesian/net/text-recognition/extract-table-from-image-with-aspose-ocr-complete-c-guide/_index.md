@@ -24,10 +24,6 @@ title: Ekstrak Tabel dari Gambar dengan Aspose OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Tabel dari Gambar – Panduan Lengkap C#
 
 Pernahkah Anda perlu **extract table from image** tetapi tidak yakin pustaka mana yang dapat melakukannya tanpa harus melakukan parsing manual yang rumit? Anda tidak sendirian. Dalam banyak proyek pemrosesan faktur atau pemindaian struk, titik sakit yang sebenarnya adalah mengubah bitmap yang berisik menjadi tabel terstruktur yang dapat dikonsumsi oleh sistem hilir Anda.  
@@ -275,8 +271,3 @@ Setiap topik tersebut secara alami membawa kata kunci sekunder seperti **convert
 ### Conclusion
 
 Kami baru saja menunjukkan cara **extract table from image** menggunakan Aspose OCR, mengubah tabel tersebut menjadi JSON bersih, dan bahkan mendeserialisasikannya menjadi objek C#. Pola yang sama
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

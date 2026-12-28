@@ -23,10 +23,6 @@ title: Tutorial OCR c# – Ekstrak Teks dari Gambar dan Ekspor ke JSON
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Ekstrak Teks dari Gambar dan Ekspor ke JSON
 
 ern bertanya‑tanya bagaimana cara mengekstrak teks dari faktur yang dipindai tanpa menghabiskan berjam‑jam menulis parser khusus? Anda tidak sendirian. Dalam **c# OCR tutorial** ini kami akan menunjukkan secara tepat cara memuat gambar untuk OCR, menjalankan mesin pengenalan, dan kemudian **menulis JSON ke file** sehingga Anda dapat mengirim data ke sistem hilir.
@@ -213,8 +209,3 @@ Setiap ekstensi ini dibangun di atas konsep inti yang telah kami bahas: memuat g
 Dalam **c# OCR tutorial** ini kami menelusuri setiap langkah yang diperlukan untuk **load image for OCR**, **how to extract text**, mengubah hasil menjadi payload **OCR image to JSON**, dan akhirnya **write JSON to file**. Contoh kode lengkap siap disisipkan ke proyek .NET apa pun, dan penjelasan memberi Anda konteks untuk menyesuaikan solusi dengan skenario dunia nyata.
 
 Cobalah dengan kumpulan kwitansi atau faktur Anda sendiri—sesuaikan pra‑proses gambar, bereksperimen dengan bahasa berbeda, dan saksikan output JSON berkembang. Jika Anda menemui kendala, tinjau kembali tabel kesalahan atau tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

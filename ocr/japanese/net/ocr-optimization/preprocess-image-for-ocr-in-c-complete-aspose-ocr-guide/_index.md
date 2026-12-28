@@ -27,10 +27,6 @@ title: C#でOCR用画像を前処理する – 完全なAspose OCRガイド
 url: /ja/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR 用画像前処理 – 完全 Aspose OCR ガイド
 
 画像を **OCR 用に前処理** して、エンジンがすべての文字を完璧に読み取れるようにしたいと思ったことはありませんか？ あなただけではありません。実際のプロジェクトでは、スキャンしたレシートやぼやけた身分証明書の写真、回転した請求書など、元の画像だけではうまくいかないケースが多々あります。朗報です！ Aspose OCR ライブラリを使えば、数行のコードで画像をクリーンアップ、デスクュー、ノイズ除去でき、OCR エンジンに渡すだけで高精度な結果が得られます。
@@ -217,8 +213,3 @@ Hello World
 ## 結論
 
 ここまでで、C# と Aspose を使って **OCR 用に画像を前処理** する方法を網羅的に解説しました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

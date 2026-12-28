@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 离线从图像提取文本
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 离线提取图像文字
 
 是否曾想过 **如何在 .NET 项目中使用 OCR** 而不将数据发送到云端？你并不孤单。许多开发者需要在受保护的工作站上 *从图像文件中提取文字*，并担心网络流量会泄露敏感信息。  
@@ -236,8 +232,3 @@ class Program
 --- 
 
 ![离线 OCR 工作流示意图 – 在安全环境中如何使用 OCR](https://example.com/ocr-workflow.png "离线 OCR 工作流示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

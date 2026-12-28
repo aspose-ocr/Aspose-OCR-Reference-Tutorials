@@ -20,10 +20,6 @@ title: 如何在 OCR 中增強對比度 – 完整 C# 教程
 url: /zh-hant/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提升 OCR 對比度 – 完整 C# 教學
 
 有沒有想過 **如何提升對比度** 在 OCR 中，讓模糊的掃描瞬間變得清晰如水晶？你並不孤單。在許多實務專案中，適度的對比度提升可能是雜亂字串與完美可讀文字之間的差距。  
@@ -231,8 +227,3 @@ ocrEngine.LoadImage("temp.png");
 歡迎自行實驗——調整濾鏡參數、替換其他 Aspose 濾鏡，或將此程式碼整合至更大的文件擷取服務中。你在此學到的概念可套用於任何 .NET OCR 情境，無論是掃描收據、處理護照，或建構可搜尋的檔案庫。
 
 還有其他問題嗎？留下評論、嘗試下一篇「使用 Aspose 的批次 OCR」教學，或探索官方 Aspose.OCR 文件，了解語言套件與自訂字典等進階功能。祝程式開發愉快，並享受 OCR 結果的新清晰度！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

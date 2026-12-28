@@ -25,10 +25,6 @@ title: Uruchom OCR na PNG – Kompletny przewodnik Pythona po wyodrębnianiu tek
 url: /pl/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchamianie OCR na PNG – Kompletny przewodnik Pythona do wyodrębniania tekstu z obrazów
 
 Czy kiedykolwiek musiałeś **uruchomić OCR na plikach PNG**, ale nie wiedziałeś, która biblioteka da czyste, ustrukturyzowane wyniki? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o automatyzacji faktur czy skanowaniu paragonów — pierwszym krokiem jest **wyodrębnienie tekstu z pliku obrazu**, a PNG jest powszechnym formatem, ponieważ zachowuje jakość bezstratną.
@@ -277,8 +273,3 @@ Następnie możesz rozważyć:
 Spróbuj, dostosuj progi pewności i zobacz, jak Twój przepływ przetwarzania dokumentów staje się prosty jak bułka z masłem. Masz więcej pytań lub ciekawy przypadek użycia? zostaw komentarz poniżej — powodzenia w OCR!  
 
 ![przykład uruchamiania OCR na PNG](run-ocr-on-png.png "uruchamianie OCR na PNG – wizualny przykład wyniku OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python으로 손글씨 노트 처리하기 – 손글씨 OCR 가이드
 url: /ko/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 손글씨 메모 처리하기 – 손글씨 OCR 가이드
 
 Python에서 **손글씨 메모를 처리**해야 한다면, 이 가이드는 정확히 어떻게 해야 하는지 보여줍니다. 메모가 스캔한 영수증, 교실 화이트보드 사진, 혹은 할 일 목록을 찍은 셀카에 있든, **이미지에서 텍스트를 추출**하는 방법을 손쉽게 배울 수 있습니다.
@@ -202,8 +198,3 @@ Aspose OCR은 형식을 자동으로 감지하므로 `image_path` 의 파일 확
 앞으로 다양한 이미지 전처리 기법을 실험하고, 신뢰도 임계값을 높이거나, 수백 개의 메모를 배치 처리하도록 솔루션을 확장해 보세요. 가능성은 무한하며, 지금 배운 코드는 여러분의 출발점이 될 것입니다.
 
 *코딩 즐겁게, 손글씨 메모가 마침내 검색 가능한 텍스트가 되길 바랍니다!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

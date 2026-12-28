@@ -23,10 +23,6 @@ title: 이미지에서 OCR 수행 – 단계별 가이드
 url: /ko/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 수행 – 완전 프로그래밍 튜토리얼
 
 이미지에서 OCR을 수행해야 했지만 어떤 라이브러리를 선택해야 할지, 신뢰할 수 있는 결과를 얻는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 이 가이드에서는 **perform OCR on image**에 필요한 모든 것을, 사진을 로드하고 **extract text from image**까지, 언어 옵션을 조정하여 **improve OCR accuracy**를 단계별로 안내합니다.
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 | **Wrong language** | 기본 언어가 영어가 아닌 다른 언어로 설정될 수 있음 | `recognize()` 호출 전에 `engine.setLanguage("eng")` 호출 |
 | **Missing dictionary terms** | 도메인 특화 단어가 깨짐 | Step 3에서 보여준 대로 `setDictionary` 로 추가 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

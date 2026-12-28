@@ -25,10 +25,6 @@ title: C#'ta Aranabilir PDF Oluşturma – Tam Programlama Rehberi
 url: /tr/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta aranabilir PDF oluşturma – Tam Programlama Rehberi
 
 Hiç **aranabilir PDF** oluşturmak istediğinizde taranmış bir görüntüden nasıl başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, gürültülü bir PNG’yi aranabilir, arşivlenebilir bir PDF’ye dönüştürmeye çalıştıklarında aynı duvara çarpar. İyi haber? Aspose OCR ile bunu sadece birkaç satır kodla yapabilirsiniz ve aynı zamanda **görüntüyü PDF’ye dönüştürme**, **PDF meta verilerini ayarlama** ve **OCR doğruluğunu artırma** konularını da öğreneceksiniz.
@@ -215,8 +211,3 @@ C#’ta **aranabilir PDF oluşturma** için eksiksiz bir çözüm üzerinden ge�
 Deney yapmaktan, hatalar üretmekten ve ardından düzeltmekten çekinmeyin—en iyi kodlar böyle doğar. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya Aspose topluluk forumlarına bakın; topluluk oldukça yanıt vericidir.
 
 İyi kodlamalar, ve sabit taramaları aranabilir, aranabilir PDF’lere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

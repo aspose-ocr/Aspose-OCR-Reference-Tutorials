@@ -30,10 +30,6 @@ title: Hogyan végezzünk kötegelt OCR-t Pythonban – Teljes útmutató a kép
 url: /hu/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t Pythonban – Teljes útmutató a képekből történő szövegkivonáshoz
 
 Ha kíváncsi vagy **hogyan végezzünk kötegelt OCR-t Pythonban**, jó helyen vagy. Ez az útmutató gyors módot mutat be a **képekből történő szövegkivonásra** és a **beolvasott oldalak szöveggé alakítására** egyetlen OCR motor példány használatával. Nincs több másolás‑beillesztés egyes fájlok között – hagyd, hogy a kód végezze a nehéz munkát.
@@ -202,8 +198,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hogyan nyerjünk ki szöveget ZIP archívumokból Aspose.OCR for .NET használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

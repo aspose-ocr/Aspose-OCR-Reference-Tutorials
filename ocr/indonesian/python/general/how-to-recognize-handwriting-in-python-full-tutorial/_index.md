@@ -23,10 +23,6 @@ title: Cara Mengenali Tulisan Tangan di Python – Tutorial Lengkap
 url: /id/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengenali Tulisan Tangan di Python – Tutorial Lengkap
 
 Pernah membutuhkan **cara mengenali tulisan tangan** dalam proyek Python tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang terus bertanya, “Bisakah saya mengambil teks dari catatan yang dipindai?” Kabar baiknya, perpustakaan OCR modern membuat ini sangat mudah. Dalam panduan ini kami akan membahas **cara mengenali tulisan tangan** menggunakan Aspose OCR, dan Anda juga akan belajar **mengekstrak teks tulisan tangan** secara andal.
@@ -270,8 +266,3 @@ Kami telah membahas **cara mengenali tulisan tangan** di Python dari awal hingga
 Selanjutnya, Anda mungkin ingin menjelajahi **handwritten text recognition python** untuk catatan multibahasa, atau menggabungkan OCR dengan pemrosesan bahasa alami untuk secara otomatis merangkum notulen rapat. Tidak ada batasan—cobalah dan biarkan kode Anda memberi kehidupan pada coretan.
 
 Selamat coding, dan silakan tinggalkan pertanyaan Anda di komentar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

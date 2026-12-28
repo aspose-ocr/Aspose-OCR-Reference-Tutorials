@@ -24,10 +24,6 @@ title: Görüntülerde OCR Nasıl Çalıştırılır – Adım Adım Rehber
 url: /tr/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Nasıl Çalıştırılır – Doğru Metin Çıkarma İçin Tam Kılavuz
 
 Ekran görüntüsünde çok sayıda yazım hatası bulunan bir resimde **how to run OCR**'ı merak ettiniz mi? Yalnız değilsiniz. Birçok projede geliştiriciler taranmış belgelerden, fişlerden ya da hatta memlerden temiz, aranabilir metin çıkarmak zorundadır ve ham çıktı karışık olabilir. İyi haber? Birkaç Python satırıyla bir resmi yükleyebilir, OCR motorunu çalıştırabilir ve ardından sonuçları AI‑destekli bir post‑processor ile artırabilirsiniz.  
@@ -202,8 +198,3 @@ Bir sonraki meydan okumaya hazır mısınız? **extract text from image**'ı ara
 Kodlamanın tadını çıkarın! 🚀
 
 ![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

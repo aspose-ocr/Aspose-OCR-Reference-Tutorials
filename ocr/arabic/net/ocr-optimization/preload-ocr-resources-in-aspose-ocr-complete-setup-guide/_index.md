@@ -46,10 +46,6 @@ title: تحميل موارد OCR مسبقًا في Aspose.OCR – دليل ال�
 url: /ar/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل موارد OCR مسبقًا في Aspose.OCR – دليل الإعداد الكامل
 
 هل تساءلت يومًا كيف **تحمّل موارد OCR مسبقًا** حتى يتمكن تطبيقك من التعرف على النص فورًا، حتى في وضع عدم الاتصال؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تحاول أول استدعاء لـ OCR جلب حزم اللغات في الوقت الفعلي، مما يسبب تأخيرًا غير ضروري. في هذا الدرس سنستعرض الخطوات الدقيقة **لإعداد محرك OCR** باستخدام Aspose.OCR وسنوضح لك أيضًا كيفية **تنزيل بيانات OCR** للغات إضافية عند الحاجة.
@@ -277,8 +273,3 @@ All requested resources are cached locally.
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

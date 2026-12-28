@@ -69,8 +69,8 @@ schemas:
       - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
       - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
+       {{< /blocks/products/pf/main-container
+      >}}  {{< blocks/products/products-backtop-button
       >}}'
     question: How does denoising differ from sharpening?
   type: FAQPage
@@ -81,10 +81,6 @@ tags:
 title: जावा OCR में इमेज कंट्रास्ट बढ़ाएँ – पूर्ण प्रोग्रामिंग गाइड
 url: /hi/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # जावा OCR में इमेज कंट्रास्ट बढ़ाएँ – पूर्ण प्रोग्रामिंग गाइड
 
@@ -336,8 +332,3 @@ A: कंट्रास्ट को अत्यधिक बढ़ाने �
 
 **Q: डेनोइज़िंग और शार्पनिंग में क्या अंतर है?**  
 A: डेनोइज़िंग रैंडम पिक्सेल स्पाइक्स को स्मूथ करता है, जबकि शार्पनिंग किनारों को बढ़ाता है। इन्हें इस क्रम में चलाने से (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

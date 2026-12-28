@@ -29,10 +29,6 @@ title: Affichage formaté du JSON en Python – Guide complet du formatage et de
 url: /fr/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Affichage formaté du JSON Python – Guide complet du formatage et de la conversion
 
 Vous avez déjà eu besoin de **pretty print JSON Python** et vous vous êtes demandé pourquoi le résultat apparaît toujours sous forme d’une seule ligne illisible ? Vous n’êtes pas seul. Dans de nombreux projets, la chaîne JSON brute est un vrai fouillis, rendant le débogage comparable à la recherche d’une aiguille dans une botte de foin.  
@@ -306,8 +302,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

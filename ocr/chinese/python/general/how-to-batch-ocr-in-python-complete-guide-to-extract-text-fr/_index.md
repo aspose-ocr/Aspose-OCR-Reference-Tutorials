@@ -26,10 +26,6 @@ title: 如何在 Python 中批量 OCR – 提取图像文字的完整指南
 url: /zh/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中批量 OCR – 完整指南：从图像提取文本
 
 如果你在想 **how to batch OCR in Python**，你来对地方了。本教程向你展示一种快速的方式来 **extract text from images** 并 **convert scanned pages to text**，使用单个 OCR 引擎实例。无需再一次又一次地复制粘贴文件——让代码来完成繁重的工作。
@@ -198,8 +194,3 @@ A: 当然可以。先将每页 PDF 转换为图像（例如，使用 `pdf2image`
 - [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用文件夹的 OCR 操作提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [如何使用 Aspose.OCR for .NET 从 ZIP 存档中提取文本](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

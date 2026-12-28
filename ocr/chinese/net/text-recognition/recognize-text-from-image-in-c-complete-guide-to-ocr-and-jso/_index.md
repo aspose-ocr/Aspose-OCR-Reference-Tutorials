@@ -19,10 +19,6 @@ title: 在 C# 中从图像识别文本 – OCR 与 JSON 完全指南
 url: /zh/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别图像文字 – 完整 C# OCR 教程
 
 是否曾需要从图像中识别文字，却不确定该选哪个库？你并不孤单。在许多实际应用中——费用追踪器、收据扫描仪或文档归档系统——可靠地提取文字是第一道难关。
@@ -287,8 +283,3 @@ namespace ReceiptOcrDemo
 对 OCR、Aspose 或 JSON 处理还有其他疑问？欢迎在下方留言，祝编码愉快！
 
 ![识别图像文字的收据示例](receipt.jpg "收据图像示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

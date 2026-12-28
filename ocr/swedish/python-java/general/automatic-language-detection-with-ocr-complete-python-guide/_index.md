@@ -53,10 +53,6 @@ title: Automatisk språkidentifiering med OCR – Komplett Python‑guide
 url: /sv/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisk språkdetektering med OCR – Komplett Python‑guide
 
 Har du någonsin undrat hur man får en OCR‑motor att *gissa* språket i ett skannat dokument utan att du berättar vad den ska leta efter? Det är precis vad **automatic language detection** gör, och det är en total spelväxlare när du hanterar flerspråkiga PDF‑filer, foton av gatunskyltar eller någon bild som blandar skript.  
@@ -238,8 +234,3 @@ Känn dig fri att experimentera med olika bildformat (`.jpg`, `.tif`) och se hur
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Känna igen bildtext med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

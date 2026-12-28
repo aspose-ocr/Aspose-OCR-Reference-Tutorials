@@ -23,10 +23,6 @@ title: इमेज से सर्चेबल PDF बनाएं – पू�
 url: /hi/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से सर्चेबल PDF बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी स्कैन किए गए PNG से **searchable PDF** बनाने की ज़रूरत पड़ी लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस डिजिटाइज़ेशन या पुराने मैनुअल्स का आर्काइविंग—एक तस्वीर को ऐसे PDF में बदलना जो आप वास्तव में खोज सकें, एक गेम‑चेंजर है।  
@@ -237,8 +233,3 @@ license.SetLicense("Aspose.OCR.lic");
 अब आप बैच कन्वर्ज़न, विभिन्न भाषाओं, या अधिक कंप्रेशन के साथ प्रयोग कर सकते हैं—जो भी आपके वर्कफ़्लो में फिट हो। यदि आपको कोई अजीब समस्या आती है, तो Aspose फ़ोरम और API डॉक्यूमेंटेशन अच्छे संसाधन हैं, लेकिन ऊपर बताए गए मुख्य चरण सामान्य उपयोग‑केस के 90 % को कवर करेंगे।  
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा searchable रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

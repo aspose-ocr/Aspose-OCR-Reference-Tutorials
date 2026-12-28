@@ -21,10 +21,6 @@ title: 在 C# 中批次 OCR 圖像 – JPG 掃描的並行 OCR
 url: /zh-hant/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批次 OCR 圖像（C#） – JPG 掃描的平行 OCR
 
 有沒有需要 **批次 OCR 圖像**，卻不知該如何在多個檔案間擴展工作？你並不孤單——開發者在逐一讀取掃描檔文字時常會卡住。好消息是，使用 Aspose OCR 只要幾行 C# 程式碼，就能 **從 jpg 檔提取文字**、**從掃描件讀取文字**，以及 **平行處理影像清單**。
@@ -212,8 +208,3 @@ class BatchDemo
 有任何問題或想分享自己的調整嗎？歡迎在下方留言，祝開發順利！
 
 ![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

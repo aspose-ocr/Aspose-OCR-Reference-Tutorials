@@ -53,10 +53,6 @@ title: Prétraitement d'image pour l'OCR – Guide complet Python
 url: /fr/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraiter l'image pour l'OCR – Guide complet Python
 
 Vous êtes-vous déjà demandé comment **preprocess image for OCR** afin que le texte soit parfaitement lisible ? Vous n'êtes pas seul — de nombreux développeurs se heurtent à un mur lorsque le moteur OCR renvoie des caractères illisibles, surtout avec des scans cyrilliques inclinés ou bruyants. Bonne nouvelle ? Un pipeline de prétraitement d'image bien conçu peut augmenter considérablement les taux de reconnaissance.
@@ -279,17 +275,10 @@ Prêt pour le prochain défi ? Essayez de changer le modèle linguistique pour
 
 Bon codage, et que vos résultats OCR soient toujours cristallins !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

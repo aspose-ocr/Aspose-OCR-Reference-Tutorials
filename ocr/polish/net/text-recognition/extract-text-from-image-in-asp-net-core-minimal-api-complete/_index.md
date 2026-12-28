@@ -56,10 +56,6 @@ title: Wyodrębnianie tekstu z obrazu w ASP.NET Core Minimal API – Kompletny p
 url: /pl/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w ASP.NET Core Minimal API – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z obrazu** bez zmagania się z ciężkimi frameworkami? Nie jesteś sam. Wielu programistów potrzebuje szybkiego sposobu, aby pozwolić użytkownikom wrzucić zdjęcie i otrzymać surowe znaki, niezależnie od tego, czy chodzi o skanowanie paragonów, digitalizację odręcznych notatek, czy zasilanie indeksu wyszukiwania.
@@ -297,8 +293,3 @@ Masz pytania dotyczące obsługi PDF‑ów, przetwarzania wsadowego lub strojeni
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C# में OCR कॉन्फिडेंस स्कोर – प�
 url: /hi/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR confidence scores – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **OCR confidence scores** कैसे प्राप्त करें जब आपको *extract text from image* करना हो? शायद आप खर्च ट्रैकिंग के लिए **read receipt image** फ़ाइलें पढ़ने की कोशिश कर रहे हैं और जानना चाहते हैं कि इंजन किन अक्षरों के बारे में अनिश्चित है। अच्छी खबर? Aspose.OCR के साथ आप कुछ ही C# लाइनों में JPG से confidence percentages, bounding boxes, और plain text निकाल सकते हैं।
@@ -254,14 +250,8 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 
 ![Console output showing OCR confidence scores and bounding boxes for a receipt
 
-
 ## आगे आप क्या सीखें?
 
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज रिकग्निशन में पहचाने गए अक्षरों के लिए OCR कैरेक्टर विकल्प कैसे प्राप्त करें](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR कैसे उपयोग करें](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

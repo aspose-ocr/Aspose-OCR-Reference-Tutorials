@@ -29,10 +29,6 @@ title: 'ตัวอย่าง Aspose OCR Java: แยกข้อความ
 url: /th/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example: recognize text from image java
 
 เคยสงสัยไหมว่าจะดึงข้อความที่สะอาดและแก้ไขแล้วออกจากภาพที่มีสัญญาณรบกวนโดยใช้ Java อย่างไร? **aspose ocr java example** คือทางลัดที่คุณกำลังมองหา ในคู่มือนี้เราจะพาไปผ่านโค้ดตัวอย่างที่ทำงานเต็มรูปแบบซึ่งไม่เพียงอ่านภาพเท่านั้น แต่ยังทำการแก้ไขการสะกดสำหรับเนื้อหาภาษาอังกฤษ
@@ -184,8 +180,3 @@ The quick brown fox jumps over the lazy dog.
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

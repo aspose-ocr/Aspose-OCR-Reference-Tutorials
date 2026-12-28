@@ -26,10 +26,6 @@ title: Aspose OCR ile Çok Sayfalı TIFF Görüntülerinde OCR Nasıl Çalışt�
 url: /tr/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Çok Sayfalı TIFF Görüntülerinde OCR Nasıl Çalıştırılır
 
 Birden fazla sayfa içeren taranmış bir TIFF üzerinde **OCR'nin nasıl çalıştırılacağını** hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici eski belgelerden aranabilir metin çıkarmaya çalışırken bu soruna takılıyor. İyi haber? Aspose OCR ile sadece birkaç satır C# kodu kullanarak görüntü dosyalarından metin tanıyabilir ve indeksleme ya da daha fazla işleme hazır, düz birleştirilmiş metin elde edersiniz.
@@ -242,8 +238,3 @@ Artık Aspose OCR kullanarak C# içinde çok sayfalı TIFF dosyalarında **OCR
 Bir sonraki adıma hazır mısınız? Bu yaklaşımı bir klasör‑izleyici servisiyle birleştirerek **görüntü dosyalarında OCR otomatik olarak** çalıştırabilir, çıktıyı anında bir arama indeksine entegre edebilir ve tam metin arama özelliği ekleyebilirsiniz. Olasılıklar sınırsız, ve az önce gördüğünüz kod sağlam bir temel oluşturuyor.
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da GitHub üzerinden bana ulaşın. İyi kodlamalar, ve inatçı TIFF'leri aranabilir metne dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

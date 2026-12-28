@@ -24,10 +24,6 @@ title: Vytvořte prohledávatelný PDF z obrázku s OCR – Java tutoriál
 url: /cs/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z obrázku pomocí OCR – Java tutoriál
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného obrázku, ale nevedeli ste, kde začať? Nie ste sami – mnoho vývojárov narazí na tento problém, keď sa prvýkrát snažia premeniť JPEG na PDF, ktorý je možné skutočne prehľadávať.  
@@ -192,8 +188,3 @@ Teraz môžete **previesť obrázok na PDF**, **rozpoznať text z obrázku** a *
 Máte otázky ohľadom okrajových prípadov, licencovania alebo ladenia výkonu? Napíšte komentár nižšie a šťastné kódovanie! 
 
 ![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Diagram vytvářející prohledávatelné PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

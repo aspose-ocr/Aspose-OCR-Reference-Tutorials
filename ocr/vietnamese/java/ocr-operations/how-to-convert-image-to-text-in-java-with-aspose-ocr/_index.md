@@ -36,10 +36,6 @@ title: Cách chuyển đổi hình ảnh thành văn bản trong Java với Aspo
 url: /vi/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi hình ảnh thành văn bản trong Java với Aspose OCR
 
 Nếu bạn cần **chuyển đổi hình ảnh thành văn bản** nhanh chóng, hướng dẫn này sẽ cho bạn mã chính xác mà bạn có thể sao chép‑dán vào bất kỳ dự án Java nào. Bạn sẽ học cách **đọc văn bản từ hình ảnh** bằng thư viện Aspose OCR, thiết lập hình ảnh cho OCR và lấy chuỗi đã nhận dạng — tất cả trong chưa đầy mười dòng mã.
@@ -248,8 +244,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách đọc văn bản từ hình ảnh trong Java bằng Aspose OCR – Hướng dẫn đầy đủ](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [image to text java: Chuyển đổi hình ảnh thành văn bản với Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cách OCR văn bản hình ảnh với ngôn ngữ sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak wykonywać OCR wsadowo w C# – Wyodrębnić tekst z PNG
 url: /pl/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonywać OCR wsadowo w C# – Ekstrahowanie tekstu z PNG
 
 Zastanawiałeś się kiedyś **jak wykonywać OCR wsadowo** na stosie zrzutów ekranu bez pisania osobnego programu dla każdego pliku? Nie jesteś sam. W wielu projektach kończymy z dziesiątkami plików PNG, z których trzeba wyodrębnić tekst, a robienie tego jeden po drugim jest uciążliwe.  
@@ -221,8 +217,3 @@ Masz teraz kompletną **rozwiązanie do wsadowego OCR** w C#, które może **eks
 Śmiało dostosowuj równoległość, wymieniaj własne źródła obrazów lub podłącz wyniki do indeksu wyszukiwania. Nie ma ograniczeń, gdy opanujesz **wsadowe OCR** w C#.
 
 Miłego kodowania, niech Twoje uruchomienia OCR będą szybkie i wolne od błędów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

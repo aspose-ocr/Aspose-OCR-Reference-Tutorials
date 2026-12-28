@@ -24,10 +24,6 @@ title: Provést OCR na obrázku v Javě – Rozpoznat text z PNG
 url: /cs/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provést OCR na obrázku pomocí Javy – Rozpoznat text z PNG
 
 Už jste někdy potřebovali **provést OCR na obrázku** soubory, ale stále jste dostávali zkreslené výsledky? Nejste v tom sami—špinavé skeny, PNG s nízkým kontrastem a podivná písma mohou čistý dokument proměnit v chaotickou směs znaků.  
@@ -231,8 +227,3 @@ Snímek obrazovky ukazuje špinavý PNG vlevo a čistý, opravený výstup vprav
 ## Závěr
 
 Právě jsme prošli kompletním řešením od začátku do konce, jak **provést OCR na obrázku** soubory pomocí Aspose OCR pro Javu. Zapnutím vestavěného příznaku opravy pravopisu můžete **zlepšit
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

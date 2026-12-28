@@ -23,10 +23,6 @@ title: Thực hiện OCR trên hình ảnh – Tăng độ chính xác với Asp
 url: /vi/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên Hình ảnh – Tăng Độ chính xác với Aspose OCR
 
 Bạn đã bao giờ cần **thực hiện OCR trên hình ảnh** nhưng vẫn nhận được kết quả rối loạn? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một bản scan nhiễu, lệch có thể làm rối ngay cả các engine OCR tốt nhất, để lại cho bạn văn bản trông như được gõ bởi một con mèo đi ngang qua bàn phím.
@@ -218,8 +214,3 @@ Chúng tôi vừa trình diễn cách **perform OCR on image** các tệp bằng
 Bạn có thể thoải mái thử nghiệm với độ mạnh của các bộ lọc, thử các định dạng hình ảnh khác nhau, hoặc tích hợp mã này vào một dịch vụ xử lý tài liệu lớn hơn. Khi pipeline OCR đã vững chắc, không gì là không thể.
 
 Có câu hỏi hoặc trường hợp sử dụng thú vị? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

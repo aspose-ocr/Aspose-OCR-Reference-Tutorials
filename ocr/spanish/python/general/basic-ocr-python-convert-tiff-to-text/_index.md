@@ -25,10 +25,6 @@ title: OCR básico en Python – convertir TIFF a texto
 url: /es/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – Convertir TIFF a Texto con Post‑procesamiento de IA
 
 ¿Buscas una forma de hacer **basic ocr python** en tus documentos escaneados? En esta guía recorreremos el proceso de convertir un archivo TIFF en texto limpio y buscable usando Aspose OCR y un post‑procesador de IA.  
@@ -197,8 +193,3 @@ Siéntete libre de experimentar: prueba una cuantización diferente (`float16` p
 - Añadir una interfaz UI con Flask o FastAPI para que usuarios no técnicos puedan subir archivos y recibir texto limpio al instante.  
 
 ¡Feliz codificación, y que tus resultados OCR siempre sean nítidos y sin ceros!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Hogyan végezzünk kötegelt OCR-t Pythonban – Teljes lépésről‑lé
 url: /hu/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t Pythonban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan lehet kötegelt OCR‑t** végrehajtani egy halom beolvasott oldalon anélkül, hogy egy UI‑t blokkoló ciklust írnál? Nem vagy egyedül. Tüzököt PNG‑fájlok feldolgozása egy‑esével olyan, mintha a festék száradását néznéd, különösen, ha minden kép dekódolása egy‑két másodpercet vesz igénybe.  
@@ -289,7 +285,6 @@ Próbáld ki, finomítsd a nyelvi beállításokat, vagy cseréld le a `pyocr`�
 
 *Boldog kódolást!*
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
@@ -297,8 +292,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

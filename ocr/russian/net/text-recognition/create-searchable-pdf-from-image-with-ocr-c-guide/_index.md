@@ -25,10 +25,6 @@ title: Создание PDF с поиском из изображения с OCR
 url: /ru/net/text-recognition/create-searchable-pdf-from-image-with-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF с поисковым индексом из изображения с OCR – Руководство на C#
 
 Когда‑нибудь нужно **создать PDF с поисковым индексом** из отсканированного изображения? С Aspose OCR это делается в несколько строк, без тяжёлых библиотек. В этом руководстве мы **преобразуем изображение в PDF**, наложим **слой текста OCR** и, наконец, **запишем байты PDF в файл**, получив документ PDF/A‑2b, соответствующий стандартам, который пользователи действительно смогут искать.
@@ -188,8 +184,3 @@ Aspose предлагает бесплатную пробную версию б�
 *Готовы превратить свои отсканированные архивы в PDF с поисковым индексом? Возьмите код, укажите путь к изображениям и позвольте Aspose выполнить всю тяжёлую работу. Приятного кодинга!*
 
 ![Создание PDF с поисковым индексом пример](/images/create-searchable-pdf.png "Иллюстрация PDF с поисковым индексом, сгенерированного из изображения")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

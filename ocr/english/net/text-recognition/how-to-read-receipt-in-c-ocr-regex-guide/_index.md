@@ -22,10 +22,6 @@ title: How to Read Receipt in C# – OCR + Regex Guide
 url: /net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read Receipt in C# – OCR + Regex Guide
 
 Ever wondered **how to read receipt** images without manually typing every line? In many small‑business apps you need to pull the total amount out of a photo of a receipt, and doing it by hand defeats the purpose of automation. The good news? With Aspose OCR you can let the engine do the heavy lifting, then a simple regular expression will locate the total. In this tutorial we’ll walk through **process receipt with OCR**, extract the amount using regex, and end up with a ready‑to‑use total value.
@@ -305,8 +301,3 @@ We’ve covered **how to read receipt** images in C# using Aspose OCR, then **
 Ready for the next step? Try extending the solution to pull individual line items, calculate tax automatically, or integrate with an expense‑tracking API. And if you run into a receipt that breaks the pattern, remember the **regex find total** approach is just a starting point—you can always tweak the pattern to match your specific locale.
 
 Happy coding, and may your receipt‑processing be fast, accurate, and completely automated!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

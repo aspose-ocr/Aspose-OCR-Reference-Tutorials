@@ -22,10 +22,6 @@ title: C# OCRチュートリアル – 画像からテキストを抽出し、�
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – 画像からテキストを抽出し、インデントされた JSON としてエクスポート
 
 テキストの画像からすぐにきれいに整形された JSON ファイルへ変換する **c# ocr tutorial** が必要だったことはありませんか？ あなただけではありません。請求書のスキャン、レシートの解析、あるいはシンプルなミームテキストの抽出など、さまざまなプロジェクトで PNG ファイルができ、カスタムの文字認識器を作らずに文字を取り出す方法を悩んでいることでしょう。
@@ -239,8 +235,3 @@ class JsonExportExample
 ---  
 
 ![c# ocr tutorial diagram](image.png "Diagram illustrating OCR flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

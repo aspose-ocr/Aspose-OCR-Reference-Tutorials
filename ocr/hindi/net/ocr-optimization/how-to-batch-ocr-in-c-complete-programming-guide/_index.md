@@ -23,10 +23,6 @@ title: C# में बैच OCR कैसे करें – पूर्ण 
 url: /hi/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **how to batch OCR** स्कैन किए गए इनवॉइस के ढेर को बिना प्रत्येक फ़ाइल के लिए अलग स्क्रिप्ट लिखे कैसे प्रोसेस किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में समस्या OCR की सटीकता नहीं बल्कि छवियों की बड़ी मात्रा—अक्सर TIFFs—को सर्चेबल टेक्स्ट में बदलने की होती है।
@@ -291,8 +287,3 @@ dotnet run
 - भ्रष्ट TIFFs या परमिशन समस्याओं के लिए **error handling** जोड़ना।
 
 इसे आज़माएँ,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

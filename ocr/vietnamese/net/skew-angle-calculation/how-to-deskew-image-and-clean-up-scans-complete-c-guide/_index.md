@@ -24,10 +24,6 @@ title: Cách chỉnh nghiêng ảnh và làm sạch các bản quét – Hướn
 url: /vi/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Deskew Image – Hướng Dẫn Toàn Diện OCR C#
 
 Bạn có bao giờ tự hỏi **cách deskew image** các tệp ảnh trông như được chụp từ một máy quét lắc lư không? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp phải vấn đề này khi tệp TIFF nguồn hơi lệch, và kết quả OCR trở nên lộn xộn. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể làm thẳng hình ảnh, loại bỏ nền nhiễu, và lấy văn bản sạch, có thể tìm kiếm trực tiếp từ tệp.
@@ -204,8 +200,3 @@ Chúng ta đã đề cập đến **cách deskew image** các tệp, **cách gi�
 Sẵn sàng cho bước tiếp theo? Hãy thử thay `AutoDeskewFilter` bằng `AutoRotateFilter` nếu tài liệu của bạn bị lộn ngược, hoặc thử nghiệm `ContrastEnhancementFilter` cho các bản in mờ. Mẫu tương tự—engine → filters → load → recognize—áp dụng cho mọi trường hợp Aspose OCR, vì vậy bạn có thể tái sử dụng khung này cho PDF, PNG, hoặc thậm chí ảnh chụp bằng camera.
 
 Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

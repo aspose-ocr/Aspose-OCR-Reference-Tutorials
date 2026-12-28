@@ -27,10 +27,6 @@ title: Exécuter la reconnaissance optique de caractères sur une image avec Jav
 url: /fr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter l’OCR sur une image avec Java – Extraction de texte accélérée par GPU
 
 Vous avez déjà eu besoin d’**exécuter l’OCR sur des fichiers image** sans savoir par où commencer en Java ? Vous n’êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu’ils essaient pour la première fois d’extraire du texte d’un reçu numérisé ou d’une capture d’écran PNG.  
@@ -208,8 +204,3 @@ Et après ? Essayez de désactiver le drapeau GPU pour observer la différence
 Bon codage, et que vos reçus soient toujours lisibles !  
 
 ![exemple d’exécution d’OCR sur image](/images/run-ocr-on-image.png "exemple d’exécution d’OCR sur image – exemple Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

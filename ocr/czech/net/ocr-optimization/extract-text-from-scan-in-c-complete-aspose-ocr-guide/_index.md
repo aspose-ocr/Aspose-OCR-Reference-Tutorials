@@ -19,10 +19,6 @@ title: Extrahovat text ze skenu v C# – Kompletní průvodce Aspose OCR
 url: /cs/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text ze skenu – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **extrahovat text ze skenovaných** souborů, ale výstup byl nečitelný? Nejste v tom sami. V mnoha reálných projektech – například digitalizace faktur nebo archivace starých dokumentů – je získání čistého textu ze skenovaného obrázku první překážkou. Dobrá zpráva? Několik řádků C# a Aspose OCR dokáže převést špinavý JPEG na čitelné znaky a malé předzpracování udělá rozdíl mezi „meh“ a „wow“.
@@ -191,8 +187,3 @@ S těmito stavebními kameny můžete nyní integrovat OCR do zpracování faktu
 - Kombinujte výstup OCR s technikami zpracování přirozeného jazyka pro automatické získávání klíčových polí.
 
 Neváhejte zanechat komentář, pokud narazíte na problémy nebo objevíte chytrý trik. Šťastné kódování a ať jsou vaše skeny vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Python에서 OCR을 실행하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 OCR 실행 방법 – 완전 가이드
 
 스캔한 PDF 배치를 대상으로 **OCR을 실행하는 방법**을 고민해 본 적 있나요? 설정을 조정하는 데 시간을 들이지 않아도 됩니다. 많은 프로젝트에서 첫 번째 장애물은 이미지에서 신뢰할 수 있는 텍스트를 추출하는 것이며, 흔들리는 결과와 깔끔한 추출 사이의 차이는 몇 가지 스마트한 단계에 달려 있습니다.
@@ -288,8 +284,3 @@ Total $60.50
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java 고급 OCR 기술 사용법](/ocr/english/java/advanced-ocr-techniques/)
 - [OCR 정확도 향상 – 영역 감지 모드](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

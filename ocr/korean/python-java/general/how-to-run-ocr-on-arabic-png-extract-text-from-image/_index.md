@@ -22,10 +22,6 @@ title: 아랍어 PNG에 OCR 적용 방법 – 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arabic PNG에서 OCR 실행 방법 – 이미지에서 텍스트 추출
 
 아랍어 스크립트가 포함된 이미지에서 **how to run OCR** 하는 것이 궁금하셨나요? 스캔한 영수증, 역사적인 원고, 혹은 소셜 미디어 게시물의 스크린샷 등에서 텍스트를 검색 가능한 형식으로 변환해야 할 때가 있을 겁니다. 당신만 그런 것이 아닙니다—전 세계 개발자들이 오른쪽‑왼쪽(RTL) 언어를 다룰 때 이 문제에 부딪히곤 합니다.
@@ -222,8 +218,3 @@ A: Yes. `ocr_result` 는 종종 `get_confidences()` 메서드를 제공하며, �
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

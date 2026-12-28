@@ -60,10 +60,6 @@ title: Wykorzystaj wszystkie rdzenie CPU w Javie – efektywnie ustaw rozmiar pu
 url: /pl/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykorzystaj wszystkie rdzenie CPU w Javie – Kompletny przewodnik po konfiguracji puli wątków
 
 Zastanawiałeś się kiedyś, jak **wykorzystać wszystkie rdzenie CPU** w aplikacji Java bez nadmiernego komplikowania rozwiązania? Nie jesteś jedyny. Gdy uruchamiasz pracownika w tle lub potok przetwarzania danych, domyślna liczba wątków często pozostawia dużo surowej mocy obliczeniowej niewykorzystanej.  
@@ -261,8 +257,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

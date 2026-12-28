@@ -51,10 +51,6 @@ title: 使用 Aspose OCR 从图像提取文本 – 完整 Java 教程
 url: /zh/java/ocr-basics/extract-text-from-image-with-aspose-ocr-complete-java-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从图像提取文本 – 完整 Java 教程
 
 是否曾经需要**从图像中提取文本**，但不确定哪个库既快又准？你并不孤单。在许多项目中——比如发票扫描、收据数字化或多语言文档归档——能够直接从图片中提取字符是一个改变游戏规则的功能。
@@ -278,8 +274,3 @@ ocrEngine.setLanguage(detected);
 - [使用 Aspose.OCR 检测区域模式的 Java 图像文本提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR 按语言进行图像文本 OCR 的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR BufferedImage 将图像转换为 Java 文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

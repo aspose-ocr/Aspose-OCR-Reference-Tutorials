@@ -23,10 +23,6 @@ title: Extrahera text från bild i C# – Komplett Aspose OCR‑exempel
 url: /sv/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i C# – Komplett Aspose OCR-exempel
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek som skulle hålla ditt UI responsivt? Du är inte ensam. I många skrivbords- eller webbappar fryser hela tråden så fort du anropar en tung OCR-rutin—tills du upptäcker de asynkrona möjligheterna i Aspose OCR.  
@@ -247,8 +243,3 @@ Var och en av dessa ämnen bygger på samma grundkoncept som vi täckte, så du 
 ---
 
 *Lycklig kodning! Om du stötte på några konstigheter när du försökte extrahera text från bild, lämna en kommentar nedan—låt oss felsöka tillsammans.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

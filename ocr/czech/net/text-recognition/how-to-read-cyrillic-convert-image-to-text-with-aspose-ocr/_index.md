@@ -23,10 +23,6 @@ title: 'Jak číst cyrilici: převést obrázek na text pomocí Aspose OCR'
 url: /cs/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst cyrilici: převést obrázek na text pomocí Aspose OCR
 
 Už jste se někdy zamysleli **jak číst cyrilici** přímo ze screenshotu nebo naskenovaného dokumentu? Nejste jediní — vývojáři neustále potřebují vytáhnout ruský text z obrázků pro zadávání dat, lokalizaci nebo trénink chatbotů. Dobrá zpráva? S několika řádky C# a Aspose OCR můžete **převést obrázek na text** během chvilky.
@@ -178,8 +174,3 @@ Právě jste převáděli statický PNG na editovatelné cyrilické znaky — 
 Neváhejte změnit kód jazyka na `"uk"` pro ukrajinštinu nebo `"bg"` pro bulharštinu — Aspose OCR podporuje celou rodinu cyrilice.
 
 Máte otázky ohledně hraničních případů nebo ladění výkonu? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

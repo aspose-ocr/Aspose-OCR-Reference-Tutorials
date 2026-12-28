@@ -19,10 +19,6 @@ title: 如何在 Python 中辨識手寫字 – 完整教學
 url: /zh-hant/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中辨識手寫文字 – 完整教學
 
 有沒有在 Python 專案中需要 **how to recognize handwriting** 卻不知從何下手？你並不孤單——開發者常常會問：「我能從掃描的筆記中擷取文字嗎？」好消息是，現代的 OCR 函式庫讓這件事變得輕而易舉。在本指南中，我們將示範如何使用 Aspose OCR 來 **how to recognize handwriting**，同時教你如何可靠地 **extract handwritten text**。
@@ -268,8 +264,3 @@ Aspose OCR 也能處理 PDF 頁面，但必須先將每頁轉為圖片（例如�
 接下來，你可以探索 **handwritten text recognition python** 以支援多語言筆記，或結合 OCR 與自然語言處理自動摘要會議紀要。可能性無限——快試試看，讓程式為手寫塗鴉注入生命。
 
 祝程式開發順利，歡迎在留言區提出任何問題！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

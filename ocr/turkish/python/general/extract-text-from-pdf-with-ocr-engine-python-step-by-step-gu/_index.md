@@ -24,10 +24,6 @@ title: Python OCR Motoru ile PDF'den Metin Çıkarma – Adım Adım Kılavuz
 url: /tr/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Motoru Python ile PDF'den Metin Çıkarma – Tam Kılavuz
 
 Hiç **PDF'den metin çıkarma** ihtiyacı duydunuz mu, ama dosya sadece taranmış bir görüntü mü? Yalnız değilsiniz. Gerçek dünyadaki birçok projede aldığınız PDF'de seçilebilir metin yoktur, bu yüzden tek yol **OCR ile PDF okuma**dır.  
@@ -261,8 +257,3 @@ Konsolda blok‑seviyesi detayları ve düşük‑güven uyarılarını görecek
 - Karmaşık düzenler içeren PDF'leri ön‑işlemek için `pdf2image` entegrasyonu.  
 
 Çok sayfalı fatura gruplarında deneyin, güven eşiğini ayarlayın ve taranmış PDF'leri hızlıca aranabilir, düzenlenebilir metne dönüştürün. Sorun yaşarsanız, aşağıya yorum bırakın – iyi OCRlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

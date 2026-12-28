@@ -37,12 +37,6 @@ url: /zh/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 特定页面 Java – Java 光学字符识别教程
 
 如果您需要**在 Java 中从图像中提取文本**，尤其是当您只关心单页时，本教程将向您展示如何使用 Aspose.OCR 完成此操作。我们将逐步演示环境设置、导入正确的包以及编写执行**ocr specific page java**的 Java 代码。完成后，您将了解为何针对单页可以**提升 OCR 性能**，并拥有一个可在任何需要精确文本提取的项目中重复使用的代码片段。
@@ -170,10 +164,3 @@ A: 当前的 Java API 只返回纯文本；置信度数据在 .NET API 中可用
 - [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何在 Aspose.OCR 中识别页面矩形以进行 OCR 文本识别](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java 示例 – 识别图像中的行](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

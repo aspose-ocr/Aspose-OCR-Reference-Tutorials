@@ -23,10 +23,6 @@ title: Rotasi Gambar yang Benar di C# – Panduan Lengkap untuk Akurasi OCR
 url: /id/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotasi Gambar yang Benar – Tingkatkan Akurasi OCR di C#
 
 Pernah perlu **correct image rotation** sebelum mengambil teks dari dokumen yang dipindai? Anda bukan satu-satunya. Kebanyakan pengembang mengalami kebuntuan ketika foto sedikit miring beberapa derajat atau dipenuhi bintik‑bintik, dan mesin OCR menghasilkan teks yang tidak dapat dibaca.  
@@ -232,8 +228,3 @@ Anda kini memiliki resep menyeluruh yang solid untuk **correct image rotation** 
 Langkah selanjutnya? Cobalah bereksperimen dengan `DenoiseStrength` yang lebih tinggi, mainkan ambang binarisasi yang berbeda, atau integrasikan kode ke endpoint ASP.NET Core yang menerima unggahan. Prinsip yang sama berlaku apakah Anda memproses faktur, paspor, atau catatan tulisan tangan.
 
 Selamat coding, semoga hasil OCR Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

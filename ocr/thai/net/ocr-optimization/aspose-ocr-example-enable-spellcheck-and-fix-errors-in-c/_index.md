@@ -23,10 +23,6 @@ title: ตัวอย่าง Aspose OCR – เปิดใช้งานก
 url: /th/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Aspose OCR – เปิดใช้งานการตรวจสอบการสะกดและแก้ไขข้อผิดพลาดใน C#
 
 เคยต้องการ **ตัวอย่าง Aspose OCR** ที่ไม่เพียงแค่อ่านข้อความจากรูปภาพ แต่ยังทำความสะอาดข้อผิดพลาดการสะกดที่น่ารำคาญด้วยหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ผลลัพธ์ OCR ดิบมักเต็มไปด้วยคำที่พิมพ์ผิด โดยเฉพาะเมื่อภาพต้นทางมีฟอนต์ที่คอนทราสต์ต่ำหรือเป็นโน้ตมือ
@@ -211,8 +207,3 @@ namespace AsposeOcrDemo
 พร้อมก้าวต่อไปหรือยัง? ลองเปลี่ยนภาษาเป็นสเปน, ใส่ PDF หลายหน้า, หรือผสานผลลัพธ์เข้ากับดัชนี Azure Cognitive Search ที่ค้นหาได้ รูปแบบเดียวกันนี้ใช้ได้—แค่ปรับแฟล็กภาษาและอาจขยายพจนานุกรมเฉพาะ
 
 ถ้าคุณพบว่าคู่มือฉบับนี้มีประโยชน์ อย่าลืมให้ดาวน์โหลดดาวน์โหลดบน GitHub, แบ่งปันกับทีม, หรือแสดงความคิดเห็นด้านล่าง ขอให้เขียนโค้ดอย่างสนุกและผลลัพธ์ OCR ของคุณปราศจากข้อผิดพลาดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

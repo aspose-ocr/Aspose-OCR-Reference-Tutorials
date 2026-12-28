@@ -23,10 +23,6 @@ title: Cara Memproses Pasca OCR – Mengekstrak Teks dengan Koordinat di Python
 url: /id/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memproses Ulang OCR – Mengekstrak Teks dengan Koordinat di Python
 
 Pernahkah Anda perlu **cara memproses ulang OCR** karena output mentahnya berisik atau tidak sejajar? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata—pemindaian faktur, digitalisasi kwitansi, atau bahkan menambah pengalaman AR—mesin OCR memberi Anda kata‑kata mentah, tetapi Anda tetap harus membersihkannya dan melacak di mana setiap kata berada di halaman. Di sinilah mode output terstruktur yang dikombinasikan dengan post‑processor berbasis AI bersinar.
@@ -264,8 +260,3 @@ Jika Anda memiliki perpustakaan nyata yang terinstal, skrip akan memproses `inpu
 Anda kini memiliki resep menyeluruh yang solid untuk **cara memproses ulang OCR** dan secara andal **mengekstrak teks dengan koordinat**. Dengan mengaktifkan output terstruktur, mengalirkan hasil melalui lapisan koreksi AI, dan mempertahankan kotak‑pembatas asli, Anda dapat mengubah pemindaian OCR yang berisik menjadi teks bersih yang sadar spasial, siap untuk tugas selanjutnya seperti pembuatan PDF, otomatisasi entri data, atau overlay realitas tertambah.
 
 Siap untuk langkah selanjutnya? Coba ganti AI stub dengan panggilan OpenAI `gpt‑4o‑mini`, atau integrasikan pipeline ke dalam FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

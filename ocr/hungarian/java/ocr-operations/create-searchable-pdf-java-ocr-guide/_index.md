@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása – Java OCR útmutató
 url: /hu/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása – Java OCR útmutató
 
 Valaha is szükséged volt **create searchable PDF** fájlok létrehozására egy halom beolvasott könyvből, de már az első akadálynál elakadtál? Nem vagy egyedül. A legtöbb fejlesztő ugyanazzal a problémával szembesül, amikor a PDF-jeik statikus képek, és a keresőeszközök nem tudják indexelni őket. A jó hír? Néhány Java sorral és egy GPU‑t használó OCR motorral pillanatok alatt átalakíthatod ezeket a csak képet tartalmazó PDF-eket teljesen kereshető dokumentumokká.
@@ -243,8 +239,3 @@ Give it a try, tweak the settings to match your hardware, and let the searchable
 ---
 
 ![Kereshető PDF diagram](https://example.com/images/create-searchable-pdf.png "Kereshető PDF példa"){: alt="kereshető pdf munkafolyamat diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

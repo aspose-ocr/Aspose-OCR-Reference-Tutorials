@@ -25,10 +25,6 @@ title: स्कैन की गई छवियों से ePub कैसे
 url: /hi/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन किए गए इमेज से ePub कैसे बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **कैसे फोटो से ePub बनाएं**? आप अकेले नहीं हैं। कई डेवलपर्स को लेगेसी पेपर बुक्स को डिजिटल ePub फ़ाइलों में बदलना पड़ता है, लेकिन प्रक्रिया अक्सर बिना तस्वीर के पज़ल जोड़ने जैसी लगती है।  
@@ -288,8 +284,3 @@ Aspose ePub EPUB 3.2 स्पेसिफिकेशन का पाल�
 
 *इमेज वर्कफ़्लो को दर्शाता है (alt text: “Aspose OCR और ePub लाइब्रेरीज़ का उपयोग करके स्कैन की गई इमेज से ePub बनाने की प्रक्रिया”)*
 ![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

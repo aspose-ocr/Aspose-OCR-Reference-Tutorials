@@ -21,10 +21,6 @@ title: Aspose OCRでスキャン画像から検索可能なPDFを作成する
 url: /ja/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スキャン画像から Aspose OCR で検索可能な PDF を作成する
 
 紙だけの請求書から **検索可能な PDF** を作成したいけど、どこから始めればいいか分からないことはありませんか？Aspose OCR を使えば、数行の C# コードだけで **検索可能な PDF** を作成できます—外部サービス不要、手動でのコピー＆ペーストも不要です。
@@ -200,8 +196,3 @@ A: 無料トライアルはドキュメントあたり 20 ページまでです�
 ## 結論
 
 これで **検索可能な PDF を作成** する方法が分かりました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

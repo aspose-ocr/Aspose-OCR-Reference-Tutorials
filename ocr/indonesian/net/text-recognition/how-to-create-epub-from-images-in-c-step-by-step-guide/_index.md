@@ -25,10 +25,6 @@ title: Cara Membuat ePub dari Gambar di C# – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat ePub dari Gambar di C# – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara membuat ePub** dari sekumpulan halaman yang dipindai? Mungkin Anda memiliki beberapa PNG dari sebuah novel klasik dan ingin mengubahnya menjadi ePub rapi yang dapat dibaca di perangkat apa pun. Kabar baiknya, dengan Aspose OCR Anda dapat **memuat gambar untuk OCR**, mengambil teksnya, dan kemudian **mengonversi gambar ke ePub** hanya dalam beberapa baris C#.
@@ -227,8 +223,3 @@ Sekarang Anda tahu **bagaimana cara membuat ePub** dari gambar yang dipindai men
 Siap untuk tantangan berikutnya? Cobalah mengonversi PDF ke ePub, atau bereksperimen dengan ambang batas kepercayaan OCR untuk meningkatkan akurasi pada pemindaian yang berisik. Langit adalah batasnya ketika Anda menggabungkan OCR yang kuat dengan pembuatan ePub yang fleksibel.
 
 Selamat coding, dan selamat menikmati ePub baru Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

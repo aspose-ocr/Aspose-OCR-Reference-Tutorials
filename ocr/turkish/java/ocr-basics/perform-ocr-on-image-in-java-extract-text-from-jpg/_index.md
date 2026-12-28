@@ -56,10 +56,6 @@ title: Java'da Görüntü Üzerinde OCR Yap – JPG'den Metin Çıkar
 url: /tr/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Yapma Java’da – JPG’den Metin Çıkarma
 
 Java kullanarak **görüntüde OCR** yapmak mı istiyorsunuz? Doğru yerdesiniz. Önümüzdeki birkaç dakikada **OCR için görüntüyü yükleme**, modern bir motoru yapılandırma ve sonunda **görüntüden metin çıkarma** işlemini sadece birkaç satır kodla göreceksiniz. Gizemli kütüphaneler, ağır kurulumlar yok—sadece temiz, çalıştırılabilir kod.
@@ -257,17 +253,10 @@ public class OcrDemo {
         Ocr
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

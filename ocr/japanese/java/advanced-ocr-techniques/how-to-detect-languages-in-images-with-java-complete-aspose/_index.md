@@ -72,10 +72,6 @@ title: Javaで画像内の言語を検出する方法 – 完全なAspose OCRガ
 url: /ja/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像内の言語をJavaで検出する方法 – 完全な Aspose OCR ガイド
 
 画像内の **言語を検出** する方法を、手動で1つずつ指定せずに知りたくありませんか？ あなたは一人ではありません。レシートスキャナや多言語サイン読み取り、ソーシャルメディア画像解析など、実際のアプリケーションでは、言語を自動で判別してテキストを抽出できることが大きな差別化要因になります。
@@ -308,8 +304,3 @@ Happy coding, and may your applications always read the world correctly!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

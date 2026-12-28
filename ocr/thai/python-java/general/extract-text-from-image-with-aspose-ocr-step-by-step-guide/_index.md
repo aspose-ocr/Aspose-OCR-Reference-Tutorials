@@ -22,10 +22,6 @@ title: สกัดข้อความจากภาพด้วย Aspose OC
 url: /th/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด
 
 ต้องการ **ดึงข้อความจากรูปภาพ** อย่างรวดเร็วหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องต่อสู้กับสแกนที่มีเสียงรบกวน ใบเสร็จรับเงิน และใบแจ้งหนี้ ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันครบวงจรที่ไม่เพียงแสดงวิธี *ดึงข้อความจากรูปภาพ* แต่ยังสาธิตวิธี **กำหนดพื้นที่สนใจ** (region of interest), **โหลดรูปภาพสำหรับ OCR**, และดึงบรรทัดที่ต้องการจากใบแจ้งหนี้  
@@ -195,8 +191,3 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 ขอให้เขียนโค้ดสนุกและข้อความที่ดึงออกมาสะอาดเสมอ!  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Workflow to extract text from image using Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

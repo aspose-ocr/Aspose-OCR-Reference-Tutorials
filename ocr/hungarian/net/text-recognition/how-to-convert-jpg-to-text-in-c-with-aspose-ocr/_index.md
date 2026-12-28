@@ -37,10 +37,6 @@ title: Hogyan konvertáljunk JPG-t szöveggé C#-ban az Aspose OCR-rel
 url: /hu/net/text-recognition/how-to-convert-jpg-to-text-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk JPG‑t szöveggé C#‑ban az Aspose OCR segítségével
 
 Ha gyorsan **JPG‑t szöveggé kell konvertálni**, ez az útmutató pontosan megmutatja, hogyan. A tutorial végére egy futtatható C# OCR példát kapsz, amely betölt egy képet, beolvassa a szöveget, és kinyeri az eredményes karakterláncot – mindezt néhány kódsorral.
@@ -217,8 +213,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

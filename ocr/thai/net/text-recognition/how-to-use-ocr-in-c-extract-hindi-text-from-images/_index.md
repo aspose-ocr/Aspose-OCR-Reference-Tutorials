@@ -21,10 +21,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความฮ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – ดึงข้อความภาษาฮินดีจากรูปภาพ
 
 เคยสงสัยไหม **วิธีใช้ OCR** เพื่อดึงประโยคภาษาฮินดีจากใบเสร็จที่สแกน? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้อง *แปลงภาพเป็นข้อความ* สำหรับภาษาที่ใช้สคริปต์ซับซ้อน  
@@ -196,8 +192,3 @@ Aspose.OCR มุ่งเน้นที่ข้อความพิมพ์
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเปลี่ยน `Language.Hindi` เป็น `Language.Arabic` หรือ `Language.ChineseSimplified` เพื่อดูว่าโค้ดเดียวกัน **ดึงข้อความ** จากสคริปต์อื่นได้อย่างไร. หรือทดลองประมวลผลหลายภาพในโฟลเดอร์—เพียงวนลูปชื่อไฟล์และใช้อินสแตนซ์ `OcrEngine` เดียวกันเพื่อความเร็ว
 
 ขอให้เขียนโค้ดสนุกและผลลัพธ์ OCR ของคุณใสสะอาดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cách tạo fixed thread pool trong Java cho OCR song song
 url: /vi/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo fixed thread pool trong Java cho OCR song song
 
 Nếu bạn cần **create fixed thread pool java** để tăng tốc các công việc OCR, bạn đang ở đúng nơi. OCR đơn luồng nhanh chóng trở thành nút thắt khi bạn có hàng chục hình ảnh cần xử lý. Bằng cách tạo một pool các luồng làm việc chạy song song, bạn có thể giảm đáng kể thời gian xử lý tổng thể trong khi giữ mức sử dụng CPU dưới kiểm soát. Hướng dẫn này sẽ chỉ cho bạn cách trích xuất văn bản từ hình ảnh, chạy OCR một cách hiệu quả, và chuyển đổi image to text java mà không làm quá tải hệ thống của bạn.
@@ -271,11 +267,3 @@ public class ParallelOcrTutorial {
 - [Fixed Thread Pool Java Parallel OCR cho PNG](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Nhận dạng Văn bản từ Hình ảnh với Java OCR Xử lý Song song](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Ví dụ Aspose OCR Java Trích xuất Văn bản từ Tiff với Xử lý Song song](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

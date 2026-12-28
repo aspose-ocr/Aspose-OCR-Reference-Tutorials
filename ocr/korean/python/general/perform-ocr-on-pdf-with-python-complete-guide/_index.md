@@ -50,10 +50,6 @@ title: Python으로 PDF에서 OCR 수행하기 – 완전 가이드
 url: /ko/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 Python으로 OCR 수행 – 완전 가이드
 
 스캔한 계약서가 산더미처럼 쌓여 있거나, 일반 텍스트 추출기로는 읽히지 않는 방대한 핸드북을 다루어야 할 때 **PDF에 OCR을 수행**해야 할 필요를 느낀 적이 있나요? 요컨대, **PDF를 OCR용으로 로드**하고 텍스트를 추출한 뒤, 메모리 사용량을 크게 늘리지 않으면서 빠르게 미리보기를 보고 싶으신 거죠.
@@ -302,8 +298,3 @@ A: 물론 가능합니다. `aocr` 호출 부분을 `pytesseract.image_to` 등으
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

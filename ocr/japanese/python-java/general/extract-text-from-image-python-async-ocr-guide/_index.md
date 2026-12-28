@@ -17,10 +17,6 @@ title: 画像からテキストを抽出する Python – 非同期 OCR ガイ�
 url: /ja/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出する Python – 非同期 OCR ガイド
 
 スキャンしたドキュメントを **画像からテキストを抽出する Python** スクリプトで扱いたいけど、OCR の部分で行き詰まったことはありませんか？ あなただけではありません。多くの開発者が、スキャンした文書を検索可能なテキストに変換しようとして壁にぶつかります。
@@ -185,8 +181,3 @@ if __name__ == "__main__":
 - FastAPI などのウェブフレームワークと統合し、RESTful OCR サービスを提供する。
 
 コーディングを楽しみながら、スキャン画像を検索可能で編集可能なテキストに変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

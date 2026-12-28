@@ -24,10 +24,6 @@ title: Kiểm tra cờ giấy phép trong Aspose OCR – Hướng dẫn nhanh đ
 url: /vi/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kiểm tra cờ cấp phép – Xác minh giấy phép Aspose OCR trong C#
 
 Bạn đã bao giờ tự hỏi cách **kiểm tra cờ cấp phép** cho Aspose OCR mà không phải lục lọi qua vô số tài liệu? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi muốn biết ứng dụng của họ đang chạy với giấy phép đầy đủ hay bị kẹt ở chế độ đánh giá. Tin tốt là gì? Đó chỉ là một dòng lệnh trong C#, và bạn sẽ thấy kết quả ngay lập tức.
@@ -229,8 +225,3 @@ Tiếp theo? Hãy tích hợp kiểm tra này vào một pipeline OCR lớn hơn
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ, và hy vọng các lần chạy OCR của bạn luôn được cấp phép đầy đủ! 
 
 ![ảnh chụp màn hình kiểm tra cờ cấp phép](/images/check-license-flag.png "kiểm tra cờ cấp phép trong đầu ra console của Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

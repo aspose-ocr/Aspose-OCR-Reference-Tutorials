@@ -25,10 +25,6 @@ title: Simpan Tabel sebagai CSV di C# – Panduan Lengkap Aspose OCR
 url: /id/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Tabel sebagai CSV di C# – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara **menyimpan tabel sebagai CSV** ketika yang Anda miliki hanya faktur yang dipindai atau tangkapan layar spreadsheet? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata, data sumber berada dalam gambar, dan mengekstrak data tersebut ke format yang dapat dibaca mesin terasa sangat sulit.  
@@ -262,8 +258,3 @@ Kami baru saja mendemonstrasikan **cara mengekstrak tabel** dari gambar, melakuk
 Silakan bereksperimen—ganti delimiter, tambahkan logging, atau integrasikan dengan API web yang menerima gambar secara real‑time. Langit adalah batasnya, dan kini Anda memiliki fondasi kuat untuk alur kerja **save table as CSV** apa pun.
 
 Selamat coding, semoga CSV Anda selalu ter‑align dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

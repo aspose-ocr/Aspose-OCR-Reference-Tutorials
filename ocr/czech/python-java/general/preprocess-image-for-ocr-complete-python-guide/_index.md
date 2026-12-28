@@ -53,10 +53,6 @@ title: Předzpracování obrázku pro OCR – Kompletní průvodce v Pythonu
 url: /cs/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamysleli, jak **preprocess image for OCR** tak, aby text byl naprosto čistý? Nejste sami – mnoho vývojářů narazí na problém, když OCR engine vrací zkreslené znaky, zejména u nakloněných nebo šumivých cyrilických skenů. Dobrá zpráva? Dobře navržená pipeline pro předzpracování obrázku může dramaticky zvýšit míru rozpoznání.
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

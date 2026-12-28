@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – ดึงข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – แยกข้อความจากรูปภาพ
 
 เคยสงสัย **วิธีใช้ OCR** เมื่อคุณมีภาพหน้าจอที่เต็มไปด้วยข้อความภาษาเกาหลีและต้องการสตริงธรรมดากลับมาไหม? คุณไม่ได้เป็นคนเดียวที่งงกับเรื่องนี้ ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างที่สมบูรณ์พร้อมทำงานได้ทันทีที่ **แยกข้อความจากรูปภาพ**, **แปลงรูปภาพเป็นข้อความ**, และแม้กระทั่งแสดงวิธี **อ่านอักขระภาษาเกาหลี** ด้วย Aspose.OCR  
@@ -202,8 +198,3 @@ System.IO.File.WriteAllText("output.txt", recognizedText);
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองสลับภาษาอื่น, ประมวลผล PDF ทีละหน้า, หรือรวมการเรียก OCR เข้าไปใน Web API เพื่อให้ผู้ใช้อัปโหลดรูปแล้วรับข้อความทันที ความเป็นไปได้ไม่มีที่สิ้นสุด และตอนนี้คุณมีพื้นฐานที่มั่นคงเพื่อสร้างต่อได้แล้ว
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

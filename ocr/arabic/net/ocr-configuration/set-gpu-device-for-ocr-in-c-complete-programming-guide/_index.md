@@ -24,10 +24,6 @@ title: تعيين جهاز GPU للتعرف الضوئي على الأحرف ف�
 url: /ar/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين جهاز GPU لمعالجة OCR في C# – دليل برمجي كامل
 
 هل تحتاج إلى **تعيين جهاز GPU** للحصول على معالجة OCR أسرع؟ في هذا الدليل سنرشدك خطوة بخطوة إلى كيفية تعيين جهاز GPU باستخدام Aspose OCR، ثم استخراج النص من صورة إيصال في بضع أسطر من الشيفرة فقط.  
@@ -233,8 +229,3 @@ class GpuDemo
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، ونتمنى لك برمجة سعيدة!
 
 ![مخطط يوضح كيفية تعيين جهاز GPU لمعالجة OCR](set-gpu-device.png "تعيين جهاز GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

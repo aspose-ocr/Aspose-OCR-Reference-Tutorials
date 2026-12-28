@@ -22,10 +22,6 @@ title: TIFF konvertálása szöveggé C#-ban – Szkennelt kép szövegének kin
 url: /hu/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF konvertálása szöveggé C#‑ban – Szkennelt kép szövegének kinyerése
 
 Szükséged van **TIFF szöveggé konvertálására C#‑ban**? Nem vagy egyedül azokkal a többoldalas szkennelt képekkel, amelyek makacsul ellenállnak, hogy kereshető karakterláncokká váljanak.  
@@ -219,8 +215,3 @@ namespace TiffToTextDemo
 ```
 
 Mentsd el `Program.cs`‑ként, futtasd a `dotnet run` parancsot, és figyeld a szöveget
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

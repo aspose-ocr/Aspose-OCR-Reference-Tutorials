@@ -29,10 +29,6 @@ title: Python으로 이미지에서 텍스트 추출 – 전체 배치 OCR 가�
 url: /ko/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 (Python) – 전체 배치 OCR 가이드
 
 이미지를 **텍스트로 추출**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—개발자들은 스캔한 PDF, 사진으로 찍은 영수증, 스크린샷 등을 검색 가능한 텍스트로 변환하는 문제에 끊임없이 직면합니다. 이번 튜토리얼에서는 **스캔한 이미지를 텍스트로 변환**하고, 사진에서 텍스트를 인식하며, **list image files python** 스타일로 이미지 파일을 나열하는 완전한 실행 예제를 단계별로 살펴보겠습니다. 최종적으로 전체 폴더를 한 번에 처리할 수 있는 재사용 가능한 스크립트를 얻게 됩니다.
@@ -281,8 +277,3 @@ Happy coding, and may your text be ever legible!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

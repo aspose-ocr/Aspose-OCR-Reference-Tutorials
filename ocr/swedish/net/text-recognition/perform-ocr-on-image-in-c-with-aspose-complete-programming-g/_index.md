@@ -47,10 +47,6 @@ title: Utför OCR på bild i C# med Aspose – Komplett programmeringsguide
 url: /sv/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **perform OCR on image** filer men varit osäker på hur du omvandlar de råa pixlarna till användbar text? Du är inte ensam. Oavsett om du skannar kvitton, extraherar data från pass eller digitaliserar gamla dokument, är förmågan att **perform OCR on image** data programatiskt en spelväxlare för alla .NET‑utvecklare.
@@ -251,8 +247,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Konvertera bild till text – Perform OCR on Image från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

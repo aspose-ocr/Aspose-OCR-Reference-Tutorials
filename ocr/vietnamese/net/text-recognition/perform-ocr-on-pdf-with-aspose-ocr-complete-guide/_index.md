@@ -21,10 +21,6 @@ title: Thực hiện OCR trên PDF với Aspose OCR – Hướng dẫn đầy đ
 url: /vi/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên PDF với Aspose OCR – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **thực hiện OCR trên PDF** nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như xử lý hóa đơn tự động hoặc số hoá các báo cáo lưu trữ—khả năng trích xuất văn bản từ PDF đã quét là điều cần thiết.  
@@ -262,8 +258,3 @@ Tất cả các mở rộng này vẫn dựa trên khả năng cốt lõi **tả
 Chúng ta đã bao phủ mọi thứ bạn cần để **thực hiện OCR trên PDF** bằng Aspose OCR trong C#. Từ cài đặt thư viện, tải PDF, gán ngôn ngữ cho từng trang, chạy engine nhận dạng, đến cuối cùng **trích xuất văn bản từ PDF** và lưu lại, tutorial cung cấp một giải pháp tự chứa, sẵn sàng cho môi trường production.  
 
 Hãy tự do thử nghiệm với xử lý song song, các kết hợp ngôn ngữ khác nhau, hoặc thậm chí kết hợp văn bản OCR với các thư viện xử lý tài liệu khác. Nếu gặp khó khăn, hãy kiểm tra bảng khắc phục ở trên hoặc để lại bình luận—chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

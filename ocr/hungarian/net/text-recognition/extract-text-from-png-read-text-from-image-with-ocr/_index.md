@@ -24,10 +24,6 @@ title: Szöveg kinyerése PNG-ből – Szöveg olvasása képről OCR-rel
 url: /hu/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése PNG‑ből – Szöveg olvasása képről OCR‑rel
 
 Valaha is szükséged volt **extract text from PNG**-re, de nem tudtad, melyik könyvtár ad megbízható eredményt? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik: „Hogyan olvassak szöveget képfájlokból, például nyugtákról, anélkül, hogy saját neurális hálót írnám?” A jó hír, hogy az Aspose OCR elvégzi a nehéz munkát helyetted, és még a GPU‑t is bekapcsolhatod a sebesség növeléséhez.
@@ -252,8 +248,3 @@ Mentsd el, futtasd a `dotnet run` parancsot, és a nyugta tartalma megjelenik a 
 Nyugodtan kísérletezz – az OCR meglepően rugalmas eszköz, ha ismered a megfelelő beállításokat. Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább, vagy nézd meg az Aspose OCR API referenciát a mélyebb részletekért.
 
 Boldog kódolást, és élvezd, ahogy ezeket a makacs PNG nyugtákat kereshető szöveggé alakítod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

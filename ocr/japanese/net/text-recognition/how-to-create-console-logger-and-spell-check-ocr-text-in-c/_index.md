@@ -30,10 +30,6 @@ title: C#でコンソールロガーを作成し、OCRテキストのスペル�
 url: /ja/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でコンソールロガーとスペルチェック OCR テキストを作成する方法
 
 スキャンしたドキュメントを処理する際に診断出力用の **コンソールロガー** を作成したい場合、本ガイドでは完全なソリューションを示します。チュートリアルの最後までに、Aspose AI SDK の組み込みスペルチェック ポストプロセッサを使用して **OCR テキストを修正** できるようになります。
@@ -182,8 +178,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

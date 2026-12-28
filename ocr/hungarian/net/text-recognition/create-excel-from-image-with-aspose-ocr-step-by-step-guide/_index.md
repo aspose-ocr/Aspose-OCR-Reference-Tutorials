@@ -25,10 +25,6 @@ title: Excel létrehozása képből az Aspose OCR-rel – Lépésről lépésre 
 url: /hu/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Készítsen Excel-t képből az Aspose OCR-rel – Teljes útmutató
 
 Valaha szüksége volt **create Excel from image**-re, de nem tudta, melyik könyvtár képes megbízhatóan kezelni a táblázatokat? Nem egyedül van — sok fejlesztő akad el, amikor egy beolvasott nyugtát vagy egy PDF‑exportált diagramot próbál rendezett táblázatba átalakítani.  
@@ -243,8 +239,3 @@ Készen áll a következő kihívásra? Próbálja meg összekapcsolni ezt a mun
 ![Excel létrehozása képből példa](image.png "Excel létrehozása képből - Aspose OCR kimenet")
 
 *Képaláírás: A generált Excel fájl tükrözi az eredeti PNG-ben rögzített táblázatot.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

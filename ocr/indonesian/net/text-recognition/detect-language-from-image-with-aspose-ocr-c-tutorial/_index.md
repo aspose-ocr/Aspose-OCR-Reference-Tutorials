@@ -23,10 +23,6 @@ title: Mendeteksi Bahasa dari Gambar dengan Aspose OCR – Tutorial C#
 url: /id/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mendeteksi bahasa dari gambar – Panduan Lengkap C# 
 
 Pernah perlu **detect language from image** dan bertanya-tanya mengapa hasil OCR Anda terlihat berantakan? Anda tidak sendirian; tangkapan layar campuran bahasa merupakan masalah umum bagi pengembang yang bekerja pada otomatisasi dokumen. Dalam tutorial ini kami akan membahas solusi praktis yang tidak hanya **detect language from image** tetapi juga **extract text from image** dengan Aspose OCR, sambil menjaga kode tetap jelas dan dapat digunakan kembali.
@@ -155,8 +151,3 @@ Kami baru saja melewati contoh lengkap yang dapat dijalankan yang menunjukkan ca
 Cobalah dengan tangkapan layar Anda sendiri, bereksperimen dengan kualitas gambar yang berbeda, dan biarkan mesin melakukan pekerjaan berat. Jika Anda menemukan keanehan, tips di atas seharusnya membantu Anda terus maju tanpa terlalu banyak hambatan.
 
 Selamat coding, semoga hasil OCR Anda selalu tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

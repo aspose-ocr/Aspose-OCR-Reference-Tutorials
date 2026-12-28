@@ -24,10 +24,6 @@ title: Chạy OCR trên PNG với GPU – Hướng dẫn C# đầy đủ
 url: /vi/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên PNG với GPU – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **run OCR on PNG** nhưng gặp khó khăn về hiệu năng? Bạn không phải là người duy nhất. Trong nhiều quy trình thực tế, một tệp PNG độ phân giải cao có thể làm chậm engine OCR chỉ dùng CPU, biến việc tra cứu nhanh thành một phút chờ đợi.  
@@ -268,8 +264,3 @@ Từ đây bạn có thể:
 Hãy nhớ, chìa khóa không chỉ là mã mà còn là hiểu vì sao mỗi thiết lập quan trọng. Khi bạn biết cách **set GPU memory limit** và khi nào nên quay lại CPU, bạn sẽ xây dựng các giải pháp OCR mở rộng một cách linh hoạt.
 
 Có câu hỏi về kích thước PNG cụ thể, TIFF đa trang, hoặc khắc phục lỗi GPU? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

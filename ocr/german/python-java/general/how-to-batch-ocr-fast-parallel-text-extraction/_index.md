@@ -23,10 +23,6 @@ title: 'Wie man OCR stapelt: Schnelle parallele Textextraktion'
 url: /de/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR stapelt: schnelle parallele Textextraktion
 
 Haben Sie sich jemals gefragt **wie man OCR stapelt**, wenn Sie Dutzende gescannter Seiten, Screenshots und PDFs herumliegen haben? Sie sind nicht allein – die meisten Entwickler stoßen auf dasselbe Problem: das Verarbeiten jeder Datei einzeln wird zu einem schmerzhaften Engpass.  
@@ -242,8 +238,3 @@ Ab hier könnten Sie:
 * Den eingebauten Thread‑Pool durch `asyncio` ersetzen, falls Ihre OCR‑Bibliothek asynchrone APIs anbietet.  
 
 Experimentieren Sie weiter – tauschen Sie Tesseract, Azure Cognitive Services oder Google Vision aus, und Sie werden das gleiche Muster anwenden. Viel Spaß beim OCR‑en!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

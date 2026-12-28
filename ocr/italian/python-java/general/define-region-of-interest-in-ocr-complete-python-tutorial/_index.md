@@ -31,10 +31,6 @@ title: Definisci la regione di interesse nell'OCR – Tutorial completo di Pytho
 url: /it/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definisci la regione di interesse in OCR – Tutorial Python Completo
 
 Ti sei mai chiesto come **definire la regione di interesse in OCR** in modo da leggere solo la parte di un’immagine di cui hai realmente bisogno? In questo tutorial ti guideremo passo passo, mostrandoti anche come **caricare l’immagine per OCR** ed estrarre testo in spagnolo da una carta d’identità con poche righe di Python.  
@@ -209,8 +205,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Estrarre Testo da Immagine C# con Selezione della Lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

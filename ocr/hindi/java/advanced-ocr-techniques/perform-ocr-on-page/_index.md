@@ -38,12 +38,6 @@ url: /hi/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR विशिष्ट पृष्ठ जावा – जावा ऑप्टिकल कैरेक्टर रिकग्निशन ट्यूटोरियल
 
 यदि आपको **Java में किसी छवि से टेक्स्ट निकालना** है, विशेषकर जब आप केवल एक पृष्ठ की परवाह करते हैं, तो यह ट्यूटोरियल आपको Aspose.OCR के साथ इसे कैसे करना है, बिल्कुल दिखाएगा। हम पर्यावरण सेटअप, सही पैकेज इम्पोर्ट करने, और वह Java कोड लिखने के चरणों से गुजरेंगे जो **ocr specific page java** को तुरंत निष्पादित करता है। अंत तक आप समझ जाएंगे कि एकल पृष्ठ को लक्षित करने से **OCR प्रदर्शन में सुधार** क्यों होता है, और आपके पास किसी भी प्रोजेक्ट के लिए एक पुन: उपयोग योग्य स्निपेट होगा जिसे सटीक टेक्स्ट एक्सट्रैक्शन की आवश्यकता है।
@@ -170,10 +164,3 @@ A: वर्तमान Java API प्लेन टेक्स्ट लौ�
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR में OCR टेक्स्ट रिकग्निशन के लिए पेज रेक्टैंगल्स को कैसे पहचानें](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR जावा उदाहरण – इमेज में लाइनों को पहचानना](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

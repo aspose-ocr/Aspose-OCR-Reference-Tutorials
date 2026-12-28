@@ -22,10 +22,6 @@ title: Tạo PDF có thể tìm kiếm từ các tệp quét – Hướng dẫn 
 url: /vi/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ các tệp đã quét – Hướng dẫn Java
 
 Bạn đã bao giờ cần **create searchable PDF** từ một đống hình ảnh đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi quy trình làm việc với tài liệu yêu cầu khả năng tìm kiếm văn bản. Tin tốt là gì? Chỉ với vài dòng Java và Aspose OCR, bạn có thể biến một PDF đã quét thông thường thành tài liệu có thể tìm kiếm hoàn toàn trong vài giây.
@@ -191,8 +187,3 @@ Chúng ta đã bắt đầu với vấn đề biến một tài liệu quét th�
 * **Kết hợp với phân tích văn bản** – đưa văn bản đã trích xuất vào pipeline NLP để tự động phân loại hoặc che dấu.
 
 Hãy thoải mái thử nghiệm với các ngôn ngữ khác nhau, điều chỉnh cài đặt GPU, hoặc kết nối mã vào pipeline tài liệu hiện có của bạn. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—chúc bạn OCR vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

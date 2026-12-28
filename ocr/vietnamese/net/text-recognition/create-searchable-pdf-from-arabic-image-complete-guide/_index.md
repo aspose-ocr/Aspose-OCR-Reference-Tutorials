@@ -26,10 +26,6 @@ title: Tạo PDF có thể tìm kiếm từ ảnh tiếng Ả Rập – Hướng
 url: /vi/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ ảnh tiếng Ả Rập – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một hoá đơn tiếng Ả Rập đã quét nhưng không chắc làm sao để giữ nguyên giao diện gốc đồng thời cho phép văn bản được chọn? Bạn không đơn độc. Trong nhiều dự án tự động hoá tài liệu, thách thức không chỉ là chuyển đổi ảnh sang PDF, mà còn phải bảo tồn bố cục hình ảnh và thêm một lớp văn bản ẩn mà các công cụ tìm kiếm có thể lập chỉ mục.
@@ -258,8 +254,3 @@ Bây giờ bạn đã biết cách **tạo PDF có thể tìm kiếm** từ ản
 - **Tích hợp với Azure Blob Storage** – lưu trực tiếp các PDF đã tạo lên đám mây để phục vụ các quy trình downstream.
 
 Mỗi chủ đề trên đều tự nhiên liên quan đến các từ khóa phụ **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

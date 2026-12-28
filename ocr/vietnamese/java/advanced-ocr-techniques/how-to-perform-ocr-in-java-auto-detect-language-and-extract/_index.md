@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trong Java – Tự động phát hiện ngôn ng
 url: /vi/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong Java – Tự Động Phát Hiện Ngôn Ngữ và Trích Xuất Văn Bản
 
 Bạn đã bao giờ cần biết **cách thực hiện OCR** trên một bức ảnh chứa hỗn hợp tiếng Anh, tiếng Tây Ban Nha và có thể một vài ký tự tiếng Nhật chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn này khi ứng dụng của họ phải đọc văn bản từ tài liệu quét, biên lai hoặc các biển hiệu đa ngôn ngữ.  
@@ -242,8 +238,3 @@ Hãy nhớ, chìa khóa để **auto detect language OCR** hoạt động mượ
 Có trường hợp nào chưa được đề cập? Hãy để lại bình luận, chúng ta cùng nhau giải quyết. Chúc lập trình vui vẻ!  
 
 ![ví dụ cách thực hiện OCR](/images/ocr-demo.png "Ảnh chụp màn hình cho thấy cách thực hiện OCR với Aspose OCR trong Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

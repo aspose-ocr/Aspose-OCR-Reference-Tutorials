@@ -23,10 +23,6 @@ title: Extract Text from Image in C# – Complete Offline OCR Guide
 url: /net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image – Complete Offline OCR Guide
 
 Ever needed to **extract text from image** but were worried about network latency or licensing restrictions? You're not the only one. Many developers hit a wall when their app must work in a sandboxed environment, yet still needs reliable OCR. The good news? With Aspose OCR you can run the whole pipeline locally, **extract text from image** without ever touching the internet.
@@ -200,8 +196,3 @@ From setting up the NuGet package to handling edge cases like missing language p
 What’s next? Try feeding PDFs, scanning multiple pages, or integrating the output with a search index. The sky’s the limit once you master offline OCR.
 
 Happy coding, and may your images always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur man räta upp en bild – Fullständig guide med OCR
 url: /sv/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp en bild – Komplett guide med OCR
 
 Har du någonsin undrat **hur man räta upp en bild** som kom från en billig skanner? Du är inte ensam. En sned sida ser oprofessionell ut, och viktigare, lutningen kan störa vilken OCR-motor som helst som försöker **läsa text från bild**.  
@@ -202,8 +198,3 @@ Känn dig fri att experimentera med olika tröskelvärden, brusreduceringsradier
 ---
 
 *Happy coding! If you run into trouble, drop a comment below—I'll be glad to help you fine‑tune the pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

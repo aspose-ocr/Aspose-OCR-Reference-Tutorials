@@ -73,10 +73,6 @@ title: Lista zbuforowanych modeli AI w Pythonie – Kompletny przewodnik
 url: /pl/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista zbuforowanych modeli AI w Pythonie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **wyświetlić listę zbuforowanych modeli AI** na swoim komputerze, nie przeszukując niejasnych folderów? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą zweryfikować, które modele są już przechowywane lokalnie, szczególnie przy ograniczonej przepustowości lub wdrożeniach offline. W tym samouczku zobaczysz szybki, bez zbędnych dodatków sposób na zapytanie AI SDK, wydrukowanie zawartości pamięci podręcznej i odkrycie dokładnego miejsca, w którym znajdują się te pliki.
@@ -310,8 +306,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak przetwarzać wsadowo obrazy OCR przy użyciu List w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

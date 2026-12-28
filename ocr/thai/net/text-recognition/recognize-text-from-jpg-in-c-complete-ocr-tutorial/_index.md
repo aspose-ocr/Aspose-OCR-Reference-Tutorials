@@ -22,10 +22,6 @@ title: รู้จำข้อความจาก JPG ใน C# – บทเ
 url: /th/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก JPG ใน C# – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้องการ **จดจำข้อความจากไฟล์ JPG** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อลองดึงข้อความจากไฟล์รูปภาพครั้งแรก โดยเฉพาะเมื่อแหล่งที่มาคือ JPEG  
@@ -175,8 +171,3 @@ class Program
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเพิ่มการประมวลผลก่อน OCR เพื่อเพิ่มความแม่นยำ, หรือสำรวจความสามารถ OCR หลายภาษาของ Aspose. หากเจออุปสรรคใด, ตรวจสอบเอกสารอย่างเป็นทางการของ Aspose.OCR หรือแสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

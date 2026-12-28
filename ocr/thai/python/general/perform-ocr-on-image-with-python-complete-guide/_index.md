@@ -22,10 +22,6 @@ title: ทำ OCR บนภาพด้วย Python – คู่มือฉ�
 url: /th/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **perform OCR on image** ไฟล์แต่ติดขัดที่ขั้นตอนดาวน์โหลดโมเดลหรือการทำความสะอาดหน่วยความจำ GPU หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อลองผสานการจดจำอักขระด้วยแสง (OCR) กับโมเดลภาษาใหญ่เป็นครั้งแรก  
@@ -191,8 +187,3 @@ ocr_engine.dispose()
 ขั้นตอนต่อไป? ลองเปลี่ยนโมเดล Qwen 2.5 เป็นเวอร์ชัน LLaMA ที่ใหญ่กว่า, ทดลอง post‑processor ต่าง ๆ, หรือผสานผลลัพธ์ที่ทำความสะอาดแล้วเข้าสู่ดัชนี Elasticsearch ที่ค้นหาได้. ความเป็นไปได้ไม่มีที่สิ้นสุด, และคุณมีพื้นฐานที่มั่นคงเพื่อสร้างต่อ  
 
 Happy coding, and may your OCR pipelines be ever‑clean and memory‑friendly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

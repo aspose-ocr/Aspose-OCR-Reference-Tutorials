@@ -61,10 +61,6 @@ title: Получить поддерживаемые OCR‑символы в Pyt
 url: /ru/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить поддерживаемые OCR символы в Python – Полное руководство
 
 Когда‑то задумывались, как **получить поддерживаемые OCR символы** для конкретного языка, играя с OCR‑движком? Вы не одиноки. Будь то сканер чеков или многоязычный парсер документов, знание того, какие глифы ваш движок может распознать, спасает жизнь. В этом руководстве мы пройдём весь процесс — установку библиотеки, настройку языка и, наконец, вывод этих символов — чтобы вы могли отлаживать и тонко настраивать ваш OCR‑конвейер за считанные минуты.
@@ -284,8 +280,3 @@ A: aocr включает перечисление `ARABIC`. Список сим�
 - [Указать разрешённые символы OCR – используя Aspose.OCR для .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Постобработка OCR – Получить варианты символов](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

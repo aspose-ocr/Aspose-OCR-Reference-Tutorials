@@ -24,10 +24,6 @@ title: Python으로 이미지 텍스트 변환 – 전체 단계별 가이드
 url: /ko/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 변환 – 완전한 파이썬 튜토리얼
 
 이미지를 **텍스트로 변환**하려고 했지만 결과가 엉망이었나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 OCR 출력에 맞춤법 오류, 이상한 기호, 잘못된 줄 바꿈이 섞여 있는 상황에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 파이썬 코드와 Aspose OCR만 있으면 어떤 이미지에서도 바로 텍스트를 추출하고 자동으로 정리할 수 있다는 것입니다.
@@ -265,8 +261,3 @@ spell_checker.free_resources()
 * 결과를 벡터 데이터베이스에 저장해 의미 검색 구현하기
 
 한 번 직접 실행해보고, 모델 파라미터를 조정해보세요. OCR‑to‑text 파이프라인이 여러분의 데이터 수집 도구 상자에 꼭 필요한 요소가 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

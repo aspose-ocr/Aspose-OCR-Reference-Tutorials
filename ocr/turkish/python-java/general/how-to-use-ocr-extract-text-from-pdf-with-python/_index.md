@@ -23,10 +23,6 @@ title: OCR nasıl kullanılır – PDF'den Python ile Metin Çıkarma
 url: /tr/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Nasıl Kullanılır – PDF'den Metin Çıkarma Python ile
 
 Hiç **OCR nasıl kullanılır** diye merak ettiniz mi ve taranmış bir sözleşme, fiş ya da e‑kitaptan metin çıkarmak istediniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede aldığınız PDF sadece bir görüntüdür ve OCR olmadan içeriğini arayamaz, indeksleyemez ya da analiz edemezsiniz.  
@@ -224,8 +220,3 @@ Sırada ne var? Çıkarılan metni bir doğal dil işleme hattına besleyin, ara
 ![how to use OCR example](/images/ocr_workflow.png "how to use OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

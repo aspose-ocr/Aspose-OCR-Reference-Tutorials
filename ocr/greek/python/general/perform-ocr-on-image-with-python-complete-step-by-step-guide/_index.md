@@ -31,10 +31,6 @@ title: Εκτελέστε OCR σε εικόνα με Python – Πλήρης ο�
 url: /el/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Python – Complete Step‑by‑Step Guide
 
 Έχετε αναρωτηθεί ποτέ πώς να **perform OCR on image** αρχεία χωρίς να τα παραδίδετε σε υπηρεσία τρίτου; Δεν είστε μόνοι. Σε πολλά έργα—σκανάρες διαβατηρίων, ψηφιοποιητές αποδείξεων ή εργαλεία αρχειοθέτησης—η λήψη ακατέργαστου κειμένου από μια εικόνα είναι το πρώτο εμπόδιο.  
@@ -239,8 +235,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

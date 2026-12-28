@@ -24,10 +24,6 @@ title: Rozpoznat text na obrázku v C# – arabské OCR s Aspose
 url: /cs/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text na obrázku v C# – arabské OCR s Aspose
 
 Už jste někdy potřebovali **rozpoznat text na obrázku** z účtenky psané v arabštině, ale nebyli jste si jisti, kde začít? Nejste jediní – mnoho vývojářů narazí na tuto překážku při práci se skripty psanými zprava doleva. V tomto tutoriálu projdeme kompletním, připraveným k okamžitému spuštění C# OCR příkladem, který extrahuje arabský text, automaticky stáhne požadovaný jazykový model a vypíše výsledek do konzole.
@@ -217,8 +213,3 @@ From here you might explore:
 - Rozšíření řešení na další jazyky psané zprava doleva, jako hebrejština nebo perština.
 
 Vyzkoušejte to, upravte možnosti předzpracování a nechte OCR udělat těžkou práci. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

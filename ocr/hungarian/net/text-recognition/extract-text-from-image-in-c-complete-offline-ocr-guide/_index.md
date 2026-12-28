@@ -25,10 +25,6 @@ title: Szöveg kinyerése képből C#-ban – Teljes offline OCR útmutató
 url: /hu/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése – Teljes offline OCR útmutató
 
 Valaha is szükséged volt **kép szövegének kinyerésére**, de aggódtál a hálózati késleltetés vagy a licencelési korlátozások miatt? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor alkalmazásának egy elszigetelt környezetben kell működnie, de mégis megbízható OCR-re van szüksége. A jó hír? Az Aspose OCR segítségével a teljes folyamatot helyben futtathatod, **kép szövegének kinyerése** anélkül, hogy valaha is az internethez nyúlnál.
@@ -202,8 +198,3 @@ A NuGet csomag beállításától a hiányzó nyelvi csomagokkal kapcsolatos edg
 Mi a következő? Próbáld ki PDF-ek feldolgozását, több oldal beolvasását, vagy integráld a kimenetet egy keresőindexbe. Az ég a határ, ha már elsajátítottad az offline OCR-t.
 
 Boldog kódolást, és legyenek a képeid mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Afbeelding voor OCR pre-processen in C# – Complete programmeergids
 url: /nl/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorverwerken van afbeelding voor OCR in C# – Complete programmeergids
 
 Heb je je ooit afgevraagd hoe je **preprocess image for OCR** kunt doen wanneer de bronafbeelding weinig contrast heeft of ruis bevat? Je bent niet de enige. In veel real‑world projecten—denk aan gescande facturen, vage bonnen of oude documenten—is de ruwe afbeelding gewoon niet goed genoeg voor betrouwbare teksterkenning.
@@ -335,7 +331,6 @@ We hebben zojuist **preprocess image for OCR** in C# van de grond af opgebouwd: 
 
 Volg je de bovenstaande stappen, dan zie je merkbaar hogere nauwkeurigheid bij ruisende of low‑contrast documenten. Probeer vervolgens te experimenteren met verschillende drempels
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -343,8 +338,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe AspOCR te gebruiken: Preprocess Image OCR Filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe de drempelwaarde in OCR‑beeldherkenning in te stellen](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

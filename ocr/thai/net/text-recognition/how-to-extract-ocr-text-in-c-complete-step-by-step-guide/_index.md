@@ -21,10 +21,6 @@ title: วิธีดึงข้อความ OCR ใน C# – คู่ม
 url: /th/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความ OCR ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีดึง OCR** จากแบบฟอร์มที่สแกนโดยไม่ต้องเสียเวลานานในการเขียนพาร์เซอร์แบบกำหนดเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น การประมวลผลใบแจ้งหนี้, การสแกนพาสปอร์ต, หรือการแปลงเอกสารเก่าเป็นดิจิทัล—คุณต้องการวิธีที่เชื่อถือได้ในการดึงข้อความออกจากไฟล์รูปภาพ ข่าวดีคือ ด้วย Aspose.OCR คุณสามารถทำได้ในเพียงไม่กี่บรรทัดของ C#.
@@ -250,8 +246,3 @@ Aspose.OCR ทำงานกับภาพเท่านั้น แต่�
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมแชร์ให้ทีมงาน, กดดาวที่ repo, หรือแสดงความคิดเห็นเรื่องความสำเร็จ OCR ของคุณเอง ขอให้สนุกกับการเขียนโค้ด!
 
 ![วิธีดึง OCR ตัวอย่าง](https://example.com/ocr-demo.png "วิธีดึง OCR ตัวอย่าง")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

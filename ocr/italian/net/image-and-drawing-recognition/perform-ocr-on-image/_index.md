@@ -11,10 +11,6 @@ url: /it/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR su un'immagine – Eseguire OCR su un'immagine nel riconoscimento OCR
 
 ## Introduzione
@@ -141,10 +137,3 @@ Seguendo i passaggi sopra, ora sai **come eseguire OCR su un'immagine** usando A
 **Ultimo aggiornamento:** 2026-02-22  
 **Testato con:** Aspose.OCR per .NET 24.12 (ultima versione al momento della stesura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

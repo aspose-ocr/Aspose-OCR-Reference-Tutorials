@@ -45,10 +45,6 @@ title: Effectuer l’OCR sur PDF – Guide complet pour augmenter la précision
 url: /fr/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # exécuter OCR sur PDF – Guide complet pour améliorer la précision
 
 Vous êtes-vous déjà demandé comment **exécuter OCR sur PDF** sans dépenser une fortune en SDK commerciaux ? Vous n'êtes pas le seul. Que vous numérisiez des factures, extrayiez des données de rapports scannés, ou que vous soyez simplement curieux de l'extraction de texte améliorée par l'IA, la capacité à **exécuter OCR sur PDF** efficacement est une compétence indispensable pour tout développeur moderne.
@@ -258,8 +254,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Comment effectuer l'OCR PDF en .NET avec Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

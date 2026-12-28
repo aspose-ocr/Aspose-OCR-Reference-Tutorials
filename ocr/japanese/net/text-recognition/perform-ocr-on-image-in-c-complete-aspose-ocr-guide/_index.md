@@ -21,10 +21,6 @@ title: C#で画像のOCRを実行する – 完全なAspose OCRガイド
 url: /ja/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像の OCR を実行 – 完全な Aspose OCR ガイド
 
 画像ファイルで **perform OCR on image** を実行したいが、C# プロジェクトにどのライブラリを選べばよいか分からないことはありませんか？ あなたは一人ではありません。レシートスキャナや多言語サイン読み取り、アーカイブのデジタル化など、実際のアプリケーションでは **extract text from image** を迅速に行えることが大きな差別化要因となります。
@@ -193,8 +189,3 @@ ocrEngine.Settings.Language = Language.English; // or Language.Hindi, etc.
 ここからはバッチ処理を検討したり、OCR の出力を翻訳 API と統合したり、検索可能なデータベースに結果を保存したりすることが考えられます。次のステップが何であれ、基本パターンは変わりません：エンジンを初期化し、言語を設定し、画像を渡し、テキストを取得する。
 
 OCR、マルチリンガル対応、パフォーマンスチューニングについてさらに質問がありますか？以下にコメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ url: /fr/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Améliorer la précision OCR avec la vérification orthographique dans les images
 
 Lorsque vous travaillez avec la reconnaissance optique de caractères (OCR), l'objectif ultime est d'**améliorer la précision OCR** afin que le texte extrait corresponde parfaitement à l'image d'origine. Les mots mal orthographiés sont une source courante d'erreurs, surtout lorsque l'image source est bruitée ou contient des polices inhabituelles. Aspose.OCR pour .NET offre des capacités de vérification orthographique intégrées qui non seulement corrigent ces erreurs mais vous permettent également d'étendre le moteur avec des dictionnaires personnalisés. Dans ce tutoriel, vous apprendrez comment utiliser la vérification orthographique pour améliorer les résultats OCR, voir le rendu avant‑et‑après, et découvrir comment adapter le processus de correction à vos besoins linguistiques spécifiques.
@@ -171,10 +167,3 @@ R5 : Visitez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour le s
 **Dernière mise à jour :** 2026-04-29  
 **Testé avec :** Aspose.OCR for .NET dernière version  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

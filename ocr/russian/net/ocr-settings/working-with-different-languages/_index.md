@@ -64,10 +64,6 @@ url: /ru/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# пример – Распознавание текста на изображении с Aspose OCR в .NET
 
 ## Введение
@@ -184,15 +180,8 @@ Console.WriteLine(result);
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображений – Настройки OCR](/ocr/net/ocr-settings/)
 - [Извлечение текста из изображения с использованием Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

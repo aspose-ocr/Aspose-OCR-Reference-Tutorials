@@ -72,10 +72,6 @@ title: जावा में पूर्ण पथ प्राप्त क�
 url: /hi/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get absolute path java – पूर्ण गाइड
 
 यदि आपको OCR संसाधनों को संग्रहीत करने वाले फ़ोल्डर के लिए **get absolute path java** चाहिए, तो यह गाइड आपको कॉन्फ़िगर करने और स्थान पढ़ने के लिए सटीक कोड दिखाता है। पहले दो वाक्यों के अंत तक आप देखेंगे कि Resources API कैसे एक पथ को पूर्ण फ़ाइल सिस्टम स्थान में बदलता है।
@@ -257,8 +253,3 @@ Windows पर वही कोड चलाने से एक पथ प्�
 - [Aspose OCR लाइसेंस सेट करने और Java में सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR for Java के साथ PDF दस्तावेज़ों को OCR करने का तरीका](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR for Java का उपयोग करके URL से छवि से टेक्स्ट निकालने का तरीका](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

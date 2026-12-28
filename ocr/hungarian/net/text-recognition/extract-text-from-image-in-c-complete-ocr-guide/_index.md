@@ -26,10 +26,6 @@ title: Szöveg kinyerése képből C#‑ban – Teljes OCR útmutató
 url: /hu/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése C#-ban – Teljes OCR útmutató
 
 Valaha is szükséged volt **kép szövegének kinyerésére**, de nem tudtad, melyik könyvtár képes egy óriási TIFF-et kezelni anélkül, hogy elakadozna? Nem vagy egyedül. Sok valós projektben – gondolj a számlák digitalizálására vagy a beolvasott könyvek archiválására – a kép betöltése OCR-hez, majd a szöveg felismerése TIFF-ből gyorsan döntő funkcióvá válik.
@@ -177,8 +173,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Most már egy teljes, vég‑től‑végig példát kapsz, amely **kép szövegének kinyerését** valósítja meg Aspose OCR használatával C#-ban. A kép betöltésével OCR-hez, a motor meghívásával a TIFF-ből szöveg felismeréséhez, valamint a GPU és CPU szcenáriók kezelésével ez az útmutató egy termelés‑kész alapot nyújt, amelyet számlák, útlevelek vagy bármely beolvasott dokumentum esetén testre szabhatsz.
 
 Mi a következő? Próbáld meg a TIFF-et egy többoldalas PDF-re cserélni, kísérletezz egyedi nyelvi csomagokkal, vagy irányítsd az eredményt egy természetes nyelvfeldolgozó csővezetékbe az automatikus adatkinyeréshez. A lehetőségek végtelenek – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

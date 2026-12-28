@@ -23,10 +23,6 @@ title: Skapa sökbar PDF från bild i C# – Steg‑för‑steg‑guide
 url: /sv/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från bild i C# – Komplett guide
 
 Har du någonsin behövt **skapa sökbar PDF** från en skannad faktura men inte ville skriva in allt för hand? Du är inte ensam. I många kontorsarbetsflöden är det en daglig smärta att omvandla en bitmap‑scan till en PDF som du faktiskt kan söka i. De goda nyheterna? Med några rader C# och Asposes OCR‑ & PDF‑bibliotek kan du automatisera hela processen—ingen manuell kopiera‑och‑klistra krävs.
@@ -281,8 +277,3 @@ Vi har just visat dig hur du **skapar sökbara PDF**‑filer från enkla bilder 
 Redo för nästa steg? Prova att utöka koden för att batch‑processa en mapp med kvitton, eller integrera den i ett web‑API som returnerar sökbara PDF‑filer i realtid. Du kan också experimentera med olika teckensnitt, lägga till metadata, eller till och med bädda in OCR‑förtroendesiffror som PDF‑annotationer för revisionsspår.
 
 Om du fann den här guiden hjälpsam, ge den en stjärna, dela den med kollegor, eller lämna en kommentar med dina egna justeringar. Lycka till med kodandet, och må dina PDF‑er alltid vara sökbara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

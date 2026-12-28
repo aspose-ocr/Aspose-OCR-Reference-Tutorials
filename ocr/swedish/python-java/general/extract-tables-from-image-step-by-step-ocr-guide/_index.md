@@ -23,10 +23,6 @@ title: Extrahera tabeller från bild – Steg‑för‑steg OCR‑guide
 url: /sv/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera tabeller från bild – Komplett OCR‑handledning
 
 Har du någonsin behövt **extrahera tabeller från en bild** men inte vetat var du ska börja? Du är inte ensam. Många utvecklare fastnar när en PDF eller skärmdump innehåller tabulär data som måste bli redigerbara rader och kolumner. Den goda nyheten? Några rader Python‑kod, i kombination med en kraftfull OCR‑motor, kan förvandla den bilden till ett användbart kalkylblad på några sekunder.
@@ -256,8 +252,3 @@ Du har nu en komplett, end‑to‑end‑lösning för **extrahera tabeller från
 Vad blir nästa steg? Prova att låta OCR‑motorn bearbeta en PDF‑sida renderad som bild, eller experimentera med olika språk och typsnitt. Du kan också skicka DataFrames direkt till en databas eller ett rapportverktyg—din fantasi sätter gränsen.
 
 Om du tyckte att den här guiden var hjälpsam, dela gärna den, ge ett stjärnmärke till repot som hostar SDK:n, eller lämna en kommentar med dina egna knep. Lycka till med kodandet, och må dina tabeller alltid bli perfekt parsade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

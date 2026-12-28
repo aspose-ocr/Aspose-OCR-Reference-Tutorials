@@ -24,10 +24,6 @@ title: Kép nyelvének felismerése C#-ban – Teljes útmutató az OCR-hez és 
 url: /hu/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép nyelvének felismerése C#‑ban – Teljes útmutató az OCR‑hez és a szövegkinyeréshez
 
 Ever needed to detect image language before pulling the text out? You're not the only one. In many real‑world apps—think receipt scanners or multilingual sign readers—you first have to know *what* language the picture contains, then you can safely extract the characters.  
@@ -241,8 +237,3 @@ Most már egy szilárd, vég‑től‑végig példával rendelkezel, amely **fel
 Következő lépésként próbáld ki a `Language.Ukrainian` helyett más támogatott nyelveket, vagy add át az OCR kimenetet egy fordítási API‑nak. PDF‑eket vagy beolvasott dokumentumokat szeretnél feldolgozni? Ugyanaz a minta alkalmazható – csak egy a PDF oldalról kinyert bitmapet add át.
 
 Nyugodtan kísérletezz, oszd meg eredményeidet, vagy tegyél fel kérdéseket a megjegyzésekben. Boldog kódolást, és legyenek OCR projektjeid mindig pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

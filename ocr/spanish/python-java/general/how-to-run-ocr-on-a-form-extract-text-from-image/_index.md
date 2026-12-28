@@ -23,10 +23,6 @@ title: cómo ejecutar OCR en un formulario – extraer texto de una imagen
 url: /es/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo ejecutar ocr en un formulario – extraer texto de una imagen
 
 ¿Alguna vez te has preguntado **cómo ejecutar ocr** en un documento escaneado sin pasar horas jugando con bibliotecas poco conocidas? No estás solo. En muchos proyectos—ya sea digitalizando facturas, archivando contratos o extrayendo datos de formularios manuscritos—poder **extraer texto de una imagen** es un problema diario.
@@ -152,8 +148,3 @@ Hemos cubierto todo lo que necesitas para **cómo ejecutar ocr** en un formulari
 ¿Próximos pasos? Prueba cambiar el JPEG por un TIFF de varias páginas, experimenta con diferentes umbrales de confianza o integra la salida en una base de datos para la entrada de datos automatizada. Las posibilidades son tan amplias como los documentos que necesitas procesar.
 
 ¿Tienes más preguntas sobre OCR, preprocesamiento de imágenes o licencias? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

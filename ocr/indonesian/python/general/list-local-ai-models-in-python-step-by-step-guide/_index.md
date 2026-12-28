@@ -37,10 +37,6 @@ title: Daftar model AI lokal di Python – panduan langkah demi langkah
 url: /id/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar model AI lokal di Python – panduan langkah demi langkah
 
 Jika Anda perlu **mendaftar model AI lokal** pada mesin pengembangan, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara memverifikasi bahwa model AI telah diinisialisasi, memicu unduhan otomatis ketika model tidak ada, dan akhirnya menampilkan direktori yang menyimpan model-model tersebut.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

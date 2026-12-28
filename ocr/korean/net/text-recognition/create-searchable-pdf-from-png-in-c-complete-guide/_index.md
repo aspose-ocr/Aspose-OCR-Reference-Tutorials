@@ -22,10 +22,6 @@ title: C#에서 PNG로 검색 가능한 PDF 만들기 – 완전 가이드
 url: /ko/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PNG를 사용하여 검색 가능한 PDF 만들기 – 완전 가이드
 
 C#에서 PNG 파일로 **검색 가능한 PDF**를 만들어야 하나요? 혼자가 아닙니다—많은 개발자들이 스캔한 이미지를 **볼 수 있을 뿐만 아니라** 텍스트 검색도 가능하도록 만들고 싶을 때 이 문제에 부딪힙니다. 이 튜토리얼에서는 전체 파이프라인을 단계별로 살펴봅니다: **이미지를 PDF로 변환**, OCR을 실행하여 **png에서 텍스트 추출**, 그리고 최종적으로 **PDF/A‑2b** 규격을 준수하는 검색 가능한 문서로 저장합니다.  
@@ -217,8 +213,3 @@ class Program
 4. 파일을 저장하고 검색 가능한 레이어를 확인합니다.
 
 한 번 실행해 보고 옵션을 조정하면 스캔한 이미지를 아카이브 준비가 된 검색 가능한 PDF로 변환하는 견고한 파이프라인을 곧 구축할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

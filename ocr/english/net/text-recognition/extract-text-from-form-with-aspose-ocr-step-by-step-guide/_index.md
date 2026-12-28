@@ -23,10 +23,6 @@ title: Extract Text from Form with Aspose OCR – Step‑by‑Step Guide
 url: /net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Form with Aspose OCR – Step‑by‑Step Guide
 
 Ever needed to **extract text from form** but the whole page was a noisy mess? You’re not the only one—developers constantly wrestle with PDFs, scanned invoices, or handwritten surveys where only a single field matters. The good news? You can tell Aspose OCR to look at just the piece you care about, ignoring the rest.  
@@ -254,8 +250,3 @@ If you plan to run this as a background service, wrap the logic in an `async` me
 ## Conclusion
 
 You now have a solid, production‑ready way to **extract text from form** images using Aspose OCR. By focusing on a specific rectangle
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

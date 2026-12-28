@@ -22,10 +22,6 @@ title: Aspose OCRでPDFをOCRする方法 – 完全ステップバイステッ�
 url: /ja/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR で PDF を OCR する方法 – 完全ステップバイステップガイド
 
 コマンドラインツールに悩まされたり、高額な SaaS に支払ったりせずに **PDF を OCR する方法** を知りたくありませんか？ あなただけではありません。請求書の自動化、スキャンされた契約書のアーカイブ、検索可能なナレッジベースの構築など、さまざまなプロジェクトで PDF からテキストを高速かつ確実に抽出する必要に直面します。
@@ -176,8 +172,3 @@ OCR 出力を検索インデックス（Elasticsearch、Solr）やデータパ�
 ぜひ試してみて、DPI や言語設定を調整し、これまで読めなかった PDF を検索可能な資産へと変換してください。さらに踏み込むなら、JSON を Elasticsearch にインデックスしたり、XML を XSLT で加工してカスタムレポートを生成したりできます。
 
 Happy coding, and may your PDFs always be readable! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

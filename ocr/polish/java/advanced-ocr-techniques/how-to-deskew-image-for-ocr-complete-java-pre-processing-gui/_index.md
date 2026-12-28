@@ -63,10 +63,6 @@ title: Jak prostować obraz dla OCR – kompletny przewodnik po przetwarzaniu ws
 url: /pl/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz dla OCR – kompletny przewodnik po przetwarzaniu w Javie
 
 Zastanawiałeś się kiedyś **jak prostować obraz** przed przekazaniem go do silnika OCR? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o zeskanowanych fakturach, ręcznie wypełnionych formularzach czy archiwach starych gazet — krzywy skan może drastycznie obniżyć dokładność rozpoznawania. Dobra wiadomość? Wystarczy kilka linijek Javy i biblioteka Aspose OCR, aby wyprostować, wyczyścić i binaryzować obrazy, tak aby silnik OCR odczytywał je jak profesjonalista.
@@ -244,10 +240,3 @@ Jeśli napotkałeś jakiekolwiek problemy lub masz pomysły na dalsze ulepszenia
 - [Przetwarzanie obrazu OCR w Javie – zwiększ dokładność i wyodrębnij tekst](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Redukcja szumu obrazu w OCR z Aspose – pełny przewodnik Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Obliczanie kąta nachylenia przy użyciu Aspose OCR Java – pełny przewodnik](/ocr/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

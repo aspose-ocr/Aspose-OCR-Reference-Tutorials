@@ -24,10 +24,6 @@ title: Включить ускорение GPU для OCR в C# — извле�
 url: /ru/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение ускорения GPU для OCR в C# – Извлечение текста из чеков
 
 Задумывались ли вы, как **включить ускорение GPU** при выполнении OCR на изображении чека? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их CPU‑зависимые OCR‑конвейеры работают медленно, особенно с изображениями высокого разрешения.  
@@ -226,8 +222,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 Попробуйте на своих чеках, поиграйте с настройками языка и наблюдайте рост производительности. Если возникнут вопросы, оставляйте комментарии — happy coding! 
 
 ![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

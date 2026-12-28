@@ -21,10 +21,6 @@ title: Hoe OCR‑bronnen vrij te maken in Python – Stapsgewijze handleiding
 url: /nl/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR‑resources in Python vrij te geven – Complete gids
 
 Heb je je ooit afgevraagd **how to free ocr** resources nadat je klaar bent met het verwerken van afbeeldingen? Je bent niet de enige; veel ontwikkelaars lopen tegen een muur aan wanneer de OCR‑engine geheugen of bestands‑handles open houdt lang nadat de taak is voltooid. In deze tutorial beantwoorden we die vraag meteen, en laten we ook **how to list ai** modellen zien die op schijf staan, plus een snelle tip over **how to get ocr** modelpaden en **list ocr models** voor onderhoud.
@@ -257,8 +253,3 @@ Klaar voor de volgende uitdaging? Probeer het standaard Aspose‑model te vervan
 Heb je vragen of een slimme tip? Laat een reactie achter, deel je ervaring, en laten we de OCR‑community laten bruisen. Happy coding! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

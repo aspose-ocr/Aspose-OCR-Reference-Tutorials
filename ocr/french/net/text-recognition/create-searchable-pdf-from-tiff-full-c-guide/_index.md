@@ -25,10 +25,6 @@ title: Créer un PDF interrogeable à partir d’un TIFF – Guide complet C#
 url: /fr/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir de TIFF – Guide complet C# 
 
 Vous avez déjà eu besoin de **create searchable PDF** à partir d'un TIFF numérisé mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils ont besoin d'un document PDF/A‑2b qui peut être indexé par les moteurs de recherche. Dans ce tutoriel, nous passerons en revue le code exact dont vous avez besoin, expliquerons pourquoi chaque ligne est importante, et vous montrerons comment **convert tiff to pdf** sans perdre de texte.
@@ -229,8 +225,3 @@ Nous venons d'**create searchable PDF** à partir d'un TIFF multi‑pages en uti
 Prochaines étapes ? Essayez de traiter un lot de factures, expérimentez différents paramètres de langue, ou combinez ce flux de travail avec un système de gestion documentaire. Le ciel est la limite une fois que vous savez comment **create searchable pdf** à grande échelle.
 
 Si vous rencontrez des problèmes ou avez des idées d'amélioration, n'hésitez pas à laisser un commentaire. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

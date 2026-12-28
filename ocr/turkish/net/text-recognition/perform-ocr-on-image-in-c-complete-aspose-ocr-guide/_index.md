@@ -25,10 +25,6 @@ title: C#'ta Görüntü Üzerinde OCR Yapın – Tam Aspose OCR Kılavuzu
 url: /tr/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntü Üzerinde OCR Yapma – Tam Aspose OCR Rehberi
 
 C# projesi için hangi kütüphaneyi seçeceğinizi bilemediğiniz halde **perform OCR on image** dosyalarına ihtiyaç duyduğunuz oldu mu? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—fatura tarayıcıları, çok dilli tabela okuyucular veya arşiv dijitalleştirme gibi—**extract text from image**'i hızlı bir şekilde yapabilmek oyunu değiştiren bir özelliktir.  
@@ -197,8 +193,3 @@ Aspose OCR kullanarak C#'ta **perform OCR on image** nasıl yapılır gösterdik
 Buradan itibaren toplu işleme keşfedebilir, OCR çıktısını bir çeviri API'siyle entegre edebilir veya sonuçları aranabilir bir veritabanında saklayabilirsiniz. Bir sonraki adımınız ne olursa olsun, temel desen aynı kalır: motoru başlatın, dili yapılandırın, bir görüntü verin ve metni okuyun.
 
 OCR, çok dilli destek veya performans ayarlamaları hakkında daha fazla sorunuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

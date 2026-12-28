@@ -23,10 +23,6 @@ title: Αναγνώριση κειμένου από εικόνα με το Aspos
 url: /el/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα – Πλήρης Οδηγός C# με Επιτάχυνση GPU
 
 Κάποτε χρειάστηκε να **αναγνωρίσετε κείμενο από εικόνα** αλλά η έκδοση CPU ήταν εξαιρετικά αργή; Ίσως προσπαθείτε να **εξάγετε κείμενο από αποδείξεις** και η καθυστέρηση επηρεάζει την εμπειρία του χρήστη. Τα καλά νέα είναι ότι δεν χρειάζεται να συμβιβαστείτε με αργή απόδοση — το πακέτο GPU της Aspose OCR μπορεί να επιταχύνει τη διαδικασία, και ο κώδικας είναι μόλις μερικές γραμμές.
@@ -185,8 +181,3 @@ catch (GpuDeviceNotFoundException)
 *Καλή προγραμματιστική, και ας είναι η OCR σας πάντα γρήγορη!* 
 
 ![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

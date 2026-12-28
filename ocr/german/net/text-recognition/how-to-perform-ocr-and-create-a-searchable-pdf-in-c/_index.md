@@ -23,10 +23,6 @@ title: Wie man OCR durchführt und ein durchsuchbares PDF in C# erstellt
 url: /de/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR durchführt und ein durchsuchbares PDF in C# erstellt
 
 Haben Sie schon einmal **OCR durchführen** müssen, um ein gescanntes Dokument zu verarbeiten, waren sich aber nicht sicher, wie Sie das Ergebnis in ein durchsuchbares PDF verwandeln können? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie mit alten TIFF‑Archiven oder PDFs, die nur aus Bildern bestehen, arbeiten. Die gute Nachricht? Mit ein paar Zeilen C#‑Code und der Aspose.OCR‑Bibliothek können Sie ein TIFF oder jedes andere Bild in Sekundenschnelle in ein vollständig durchsuchbares PDF umwandeln.
@@ -195,8 +191,3 @@ Wir haben gezeigt, **wie man OCR** auf ein TIFF (oder jedes Bild) anwendet und n
 Ab hier können Sie mit Spracheinstellungen experimentieren, große Stapel verarbeiten oder die Ausgabe mit anderen PDF‑Manipulationen kombinieren. Das gleiche Muster funktioniert für **tiff zu durchsuchbarem pdf**, **durchsuchbare pdf aus Bild** und sogar für gescannte PDFs.
 
 Bereit für die nächste Herausforderung? Versuchen Sie, OCR in eine Web‑API einzubetten, sodass Benutzer Scans hochladen und sofort durchsuchbare PDFs erhalten, oder erkunden Sie OCR für handschriftliche Notizen mithilfe der erweiterten Einstellungen des `OcrEngine`. Die Möglichkeiten sind endlos – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

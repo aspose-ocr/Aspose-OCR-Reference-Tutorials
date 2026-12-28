@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – تحويل ملف TIFF
 url: /ar/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعةً في C# – تحويل ملفات TIFF متعددة الصفحات إلى نص
 
 هل تساءلت يومًا **كيف تقوم بعملية OCR دفعةً** لمجموعة من الصفحات الممسوحة ضوئيًا دون كتابة حلقة لكل صورة؟ لست الوحيد. في العديد من المشاريع—مثل معالجة الفواتير أو الرقمنة الأرشيفية—تظهر الحاجة إلى **تحويل TIFF إلى نص** يوميًا، وتصبح عملية القيام بذلك صفحةً بصفحة كابوسًا سريعًا.
@@ -253,8 +249,3 @@ ocrEngine.AutoRotate = true;             // Detects rotated text automatically
 هل أنت مستعد للخطوة التالية؟ جرّب دمج هذا النهج مع مكتبة إنشاء PDF لإنتاج ملفات PDF قابلة للبحث، أو اربط المخرجات بقاعدة بيانات لأرشفة قابلة للبحث. يمكنك أيضًا تجربة صيغ صور أخرى (PNG، JPEG) عن طريق استبدال `Image.FromMultiPageFile` بـ `Image.FromFile`.
 
 هل لديك أسئلة إضافية حول OCR أو الترخيص أو تحسين الأداء؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

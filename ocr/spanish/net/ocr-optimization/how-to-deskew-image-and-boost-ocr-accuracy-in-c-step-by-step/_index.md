@@ -26,10 +26,6 @@ title: Cómo corregir la inclinación de una imagen y mejorar la precisión del 
 url: /es/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen y mejorar la precisión del OCR en C#
 
 **Cómo enderezar una imagen** es un obstáculo común siempre que necesites extraer texto de una foto que no está perfectamente alineada. En esta guía recorreremos la carga de la imagen, su preprocesado y, finalmente, **reconocer texto en la imagen** usando la potente cadena de filtros de Aspose.OCR.
@@ -193,8 +189,3 @@ Hemos demostrado **cómo enderezar una imagen** programáticamente, recorrido el
 ¿Listo para el siguiente reto? Prueba integrar esta canalización en una API web, o experimenta con reconocimiento de notas manuscritas añadiendo `new BinarizationFilter()` antes del enderezado. Las posibilidades son infinitas—¡feliz codificación!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

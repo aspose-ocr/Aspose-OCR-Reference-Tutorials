@@ -22,10 +22,6 @@ title: Kép szövegének kinyerése Pythonban – Teljes Aspose OCR útmutató
 url: /hu/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése Pythonban – Teljes Aspose OCR útmutató
 
 Valaha szükséged volt **extract text from image python**-ra, de nem tudtad, melyik könyvtár képes kezelni a latin és cirill karakterek keverékét? Nem vagy egyedül – a fejlesztők folyamatosan ezzel a problémával találkoznak, amikor többnyelvű képernyőképeket OCR‑oznak.  
@@ -216,8 +212,3 @@ Más felhasználási eseted van, vagy problémába ütköztél? Írj egy megjegy
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

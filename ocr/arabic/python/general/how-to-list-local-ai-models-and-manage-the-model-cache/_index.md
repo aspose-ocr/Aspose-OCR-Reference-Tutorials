@@ -56,10 +56,6 @@ title: كيفية سرد نماذج الذكاء الاصطناعي المحلي
 url: /ar/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية سرد نماذج الذكاء الاصطناعي المحلية وإدارة ذاكرة التخزين المؤقت للنماذج
 
 إذا كنت بحاجة إلى **سرد نماذج الذكاء الاصطناعي المحلية**، يوضح لك هذا الدليل طريقة موثوقة لفحص الذاكرة المؤقتة، وتحديد المجلد الذي تُخزن فيه النماذج، والتأكد من أن محرك الذكاء الاصطناعي جاهز للتشغيل. سواءً كنت تقوم بتصحيح بيئة تطوير أو تبني أداة تُبلغ عن توفر النماذج، تغطي الخطوات أدناه كل ما تحتاجه.
@@ -280,8 +276,3 @@ INFO:root:AI engine ready for inference.
 - [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

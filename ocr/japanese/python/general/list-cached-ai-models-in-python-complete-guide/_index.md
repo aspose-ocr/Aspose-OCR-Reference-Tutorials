@@ -70,10 +70,6 @@ title: PythonでキャッシュされたAIモデルの一覧 – 完全ガイド
 url: /ja/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでキャッシュされたAIモデルを一覧表示する – 完全ガイド
 
 作業環境で**キャッシュされたAIモデル**を、わざわざ見つけにくいフォルダーを探さずに一覧表示する方法を考えたことはありませんか？ あなたは一人ではありません。特に帯域が限られている環境やオフライン展開で、ローカルにどのモデルが保存されているか確認する必要があるとき、多くの開発者が壁にぶつかります。このチュートリアルでは、AI SDKにクエリを投げ、キャッシュ内容を出力し、ファイルが正確にどこにあるかをすぐに把握できる、余計な説明のないシンプルな方法をご紹介します。
@@ -307,8 +303,3 @@ A: インポート行を実際のパッケージ名に置き換えてくださ�
 - [リストを使用した Aspose.OCR for .NET のバッチ OCR 画像処理](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET を使用した ZIP アーカイブからのテキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

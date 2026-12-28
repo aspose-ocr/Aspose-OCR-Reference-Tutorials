@@ -31,10 +31,6 @@ title: Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Java
 url: /id/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar dengan Aspose OCR – Panduan Java
 
 Pernah membutuhkan untuk **mengenali teks dari gambar** tetapi tidak yakin perpustakaan mana yang dapat menangani PDF berbahasa Jerman, PNG, dan bahkan menghasilkan spreadsheet? Anda tidak sendirian. Dalam tutorial ini kami akan membahas contoh lengkap Java yang tidak hanya mengekstrak karakter tetapi juga **mengonversi gambar ke docx**, **mengekstrak teks dari png**, dan bahkan **mengonversi gambar yang dipindai ke spreadsheet**—semua dengan beberapa baris kode.
@@ -183,8 +179,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Mengonversi Gambar ke Teks dalam Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Mengekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

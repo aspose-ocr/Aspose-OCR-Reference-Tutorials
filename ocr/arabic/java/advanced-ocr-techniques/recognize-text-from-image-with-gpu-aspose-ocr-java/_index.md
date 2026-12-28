@@ -24,10 +24,6 @@ title: التعرف على النص من الصورة باستخدام GPU Aspos
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-with-gpu-aspose-ocr-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام GPU Aspose OCR (Java)
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** بسرعة في خلفية Java؟ مع تسريع GPU في Aspose OCR يمكنك تقليل الثواني المستغرقة في كل عملية مسح — لا مزيد من الانتظار حتى يطحن المعالج المركزي ميغابايتات من البكسلات. في هذا الدرس سنستعرض كيفية تشغيل GPU، واختيارياً **تحديد حد ذاكرة GPU**، وأخيرًا **تحميل الصورة للـ OCR** للحصول على سلسلة نصية نظيفة في بضع أسطر من الشيفرة فقط.
@@ -147,8 +143,3 @@ Total          $3.75
 | **أداء بطيء في أول تشغيل** | تكلفة تهيئة سياق GPU | سخّن المحرك بمعالجة صورة تجريبية صغيرة قبل بدء العمل الفعلي |
 
 تذكّر أن **تحديد حد ذاكرة GPU** اختياري لكن
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

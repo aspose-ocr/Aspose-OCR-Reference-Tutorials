@@ -21,10 +21,6 @@ title: 對圖像執行 OCR – 步驟指南
 url: /zh-hant/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 完整程式教學
 
 曾經需要**在圖像上執行 OCR**，但不確定該選擇哪個函式庫或如何取得可靠的結果嗎？你並不孤單。在本指南中，我們將逐步說明取得**從圖像中提取文字**所需的一切，從載入圖片到微調語言選項，讓你在每個步驟都能**提升 OCR 準確度**。
@@ -228,8 +224,3 @@ if __name__ == "__main__":
 | **Wrong language** | 預設語言可能不是英文 | 在 `recognize()` 前呼叫 `engine.setLanguage("eng")` |
 | **Missing dictionary terms** | 領域特定詞彙會變成亂碼 | 如第 3 步所示，使用 `setDictionary` 加入詞彙 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

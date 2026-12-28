@@ -29,10 +29,6 @@ title: Mengenali teks dalam ROI dengan Aspose OCR – Tutorial Java
 url: /id/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks dalam ROI dengan Aspose OCR – Tutorial Java
 
 Pernah membutuhkan untuk **recognize text in ROI** tetapi tidak yakin cara mengisolasi bagian yang Anda butuhkan? Anda tidak sendirian. Baik Anda mengambil bidang nama dari formulir yang dipindai atau mengambil nomor seri dari label, memfokuskan OCR pada area tertentu menghemat waktu dan meningkatkan akurasi.
@@ -205,8 +201,3 @@ Cobalah dengan formulir Anda sendiri, sesuaikan koordinatnya, dan segera Anda ak
 - [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konversi Gambar ke Teks – Mengenali Teks dari Gambar dan Mengambil Persegi Panjang Area Teks](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
