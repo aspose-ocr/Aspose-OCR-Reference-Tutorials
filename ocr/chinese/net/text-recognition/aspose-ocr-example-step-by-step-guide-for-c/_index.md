@@ -58,7 +58,9 @@ url: /zh/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 - .NET 6.0 SDK 或更高版本（代码同样适用于 .NET Core 和 .NET Framework）
 - Visual Studio 2022（或你喜欢的任何 IDE）
 - 有效的 Aspose.OCR 许可证（免费试用可用于测试）
-- 已安装 NuGet 包 `Aspose.OCR`  ```bash
+- 已安装 NuGet 包 `Aspose.OCR`
+
+  ```bash
   dotnet add package Aspose.OCR
   ```
 - 一个图像文件（示例中的 `invoice.png`），放在代码可引用的文件夹中
@@ -76,8 +78,6 @@ url: /zh/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 5. **Write** 将 JSON 写入磁盘以供后续使用。  
 
 下面是一张可视化流程的图示。  
-
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
 
 *图片替代文字：aspose ocr example 工作流，展示引擎创建、图像加载、识别、JSON 转换以及文件保存。*
 
