@@ -227,8 +227,6 @@ ocrEngine.PreprocessOptions = PreprocessOptions.EnhanceContrast | PreprocessOpti
 
 <img src="https://example.com/ocr-output.png" alt="추출된 청구서 텍스트를 보여주는 PNG OCR 실행 예시 출력">
 
-*Alt 텍스트에 주요 키워드가 포함되어 SEO 요구 사항을 충족합니다.*
-
 ## 결론
 
 이제 Aspose.OCR을 사용해 바로 사용할 수 있는 견고한 **run OCR on PNG** 워크플로우를 갖추었습니다. 이 **OCR tutorial C#**을 따라 하면 몇 줄의 코드만으로 **how to extract text**, **read text PNG**, **recognize text PNG**를 수행할 수 있습니다. 엔진의 GPU 지원, 언어 로드, 간단한 API 덕분에 이미지를 검색 가능한 텍스트로 변환해야 하는 모든 .NET 개발자에게 최적의 솔루션이 됩니다.

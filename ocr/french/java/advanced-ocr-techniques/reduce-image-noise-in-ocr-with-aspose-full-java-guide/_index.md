@@ -179,8 +179,6 @@ Si l'image d'origine était bruitée, vous constaterez beaucoup moins de caract�
 
 [Exemple d'image d'entrée montrant le bruit avant le traitement – exemple de réduction du bruit d'image](https://example.com/images/noisy-scan.png "exemple de réduction du bruit d'image")
 
-Le texte alternatif ci‑dessus contient le **mot‑clé principal**, satisfaisant le SEO tout en décrivant l'image pour l'accessibilité.
-
 ## Questions fréquemment posées (FAQ)
 
 **Q : Quelle quantité de réduction du bruit est trop ?**  

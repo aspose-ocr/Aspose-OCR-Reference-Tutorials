@@ -184,7 +184,7 @@ Ezek mind ugyanazokra az alapvető koncepciókra épülnek, amelyeket már bemut
 
 ## Vizualizált áttekintés  
 
-Below is a simple diagram of the data flow. The alt text intentionally contains the primary keyword for accessibility and SEO.
+Below is a simple diagram of the data flow.
 
 ![Diagram, amely a képbemenetet → Aspose OCR motor → DOCX kimenetet (docx létrehozása képből) ábrázolja](ocr-flow.png "OCR folyamat – docx létrehozása képből")
 

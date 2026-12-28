@@ -205,7 +205,7 @@ Aspose OCR 可對從 PDF 轉出的位圖進行辨識。先將頁面轉為影像�
 
 ![如何使用 aspose OCR 範例](/images/aspose-ocr-arabic.png "如何使用 aspose OCR 範例 – C# 程式碼截圖")
 
-上圖顯示完整範例執行後的主控台輸出。alt 文字包含主要關鍵字，符合 SEO 要求。
+上圖顯示完整範例執行後的主控台輸出。
 
 ## 常見問答
 

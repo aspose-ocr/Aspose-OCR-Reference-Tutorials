@@ -203,8 +203,6 @@ If you’d like to see the cleaned image before OCR, you can export it:
 
 [how to deskew image example](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 
-The **alt text** includes the primary keyword, satisfying the SEO requirement and helping screen readers.
-
 ## Recap – what we covered  
 
 - **How to deskew image** using `DeskewFilter`.

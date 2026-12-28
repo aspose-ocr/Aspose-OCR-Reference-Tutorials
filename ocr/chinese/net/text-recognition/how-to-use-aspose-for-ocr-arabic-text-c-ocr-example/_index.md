@@ -206,7 +206,7 @@ Aspose OCR 可对从 PDF 提取的位图进行识别。先使用 Aspose.PDF 将�
 
 ![如何使用 aspose OCR 示例](/images/aspose-ocr-arabic.png "如何使用 aspose OCR 示例 – C# 代码截图")
 
-上图展示了运行完整示例后的控制台输出。alt 文本已包含主要关键词，满足 SEO 要求。
+上图展示了运行完整示例后的控制台输出。
 
 ## 常见问题
 

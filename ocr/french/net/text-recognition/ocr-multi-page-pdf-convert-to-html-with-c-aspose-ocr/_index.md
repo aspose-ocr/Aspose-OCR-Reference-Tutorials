@@ -201,8 +201,6 @@ Ainsi, n’importe quel client peut POST un PDF et recevoir un tableau de chaîn
 
 ## Vue d'ensemble visuelle
 
-Voici un schéma du flux (le mot‑clé principal apparaît dans le texte alternatif pour le SEO) :
-
 ![diagramme du flux de conversion ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "diagramme du flux de conversion ocr multi page pdf")
 
 *Le diagramme montre : Charger le PDF → Définir la sortie HTML → Reconnaître → Enregistrer le HTML page par page.*

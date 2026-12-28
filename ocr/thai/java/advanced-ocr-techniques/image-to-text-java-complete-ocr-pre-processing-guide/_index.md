@@ -168,8 +168,6 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 ![แผนภาพการทำงาน image to text java – โหลดภาพ, เตรียมข้อมูล (deskew, binarization), OCR, ส่งออกข้อความ](image-to-text-java-workflow.png)
 
-*(ข้อความ alt มีคีย์เวิร์ดหลักเพื่อให้เป็นไปตามข้อกำหนด SEO)*
-
 ## ทดสอบการตั้งค่าของคุณ
 
 1. วางไฟล์ `skewed_noisy.jpg` ในโฟลเดอร์ที่อ้างอิง

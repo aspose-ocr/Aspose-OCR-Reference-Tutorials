@@ -143,8 +143,6 @@ Níže je jednoduchý diagram, který ukazuje tok od konfigurace po připravený
 
 ![download ocr model diagram toku ukazující konfiguraci, automatické stažení a lokální cestu](/images/download-ocr-model-flow.png)
 
-*Alt text zahrnuje primární klíčové slovo pro SEO.*
-
 ---
 
 ## Common Variations & How to Handle Them

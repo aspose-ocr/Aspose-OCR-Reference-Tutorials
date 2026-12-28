@@ -208,7 +208,7 @@ Aspose OCR dapat bekerja pada bitmap yang diekstrak dari PDF. Konversi halaman k
 
 ![cara menggunakan contoh OCR aspose](/images/aspose-ocr-arabic.png "cara menggunakan contoh OCR aspose – screenshot kode C#")
 
-Tangkapan layar di atas menunjukkan output konsol setelah menjalankan contoh lengkap. Teks alt mencakup kata kunci utama, memenuhi persyaratan SEO.
+Tangkapan layar di atas menunjukkan output konsol setelah menjalankan contoh lengkap.
 
 ## Pertanyaan yang Sering Diajukan
 

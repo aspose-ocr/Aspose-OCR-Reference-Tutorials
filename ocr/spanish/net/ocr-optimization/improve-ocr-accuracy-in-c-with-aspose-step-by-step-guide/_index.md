@@ -136,7 +136,7 @@ Si el resultado contiene símbolos extraños, verifica que hayas habilitado el i
 
 ## Visión general visual (Opcional)
 
-Si prefieres un diagrama rápido del flujo, mira la imagen a continuación. El texto alternativo incluye nuestra palabra clave principal, cumpliendo los requisitos SEO.
+Si prefieres un diagrama rápido del flujo, mira la imagen a continuación.
 
 ![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 

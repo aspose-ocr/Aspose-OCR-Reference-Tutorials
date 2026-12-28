@@ -203,8 +203,6 @@ class ConvertImageToText
 
 ## สรุปภาพ
 
-ด้านล่างเป็นภาพหน้าจอตัวอย่างที่แสดงผลลัพธ์คอนโซล **alt text** มีคีย์เวิร์ดหลักสำหรับการทำ SEO
-
 ![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
 
 ---

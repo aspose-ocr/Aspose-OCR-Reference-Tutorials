@@ -205,7 +205,7 @@ Uruchom program za pomocą `dotnet run`, a zobaczysz arabski tekst wypisany w ko
 
 ## Wizualne podsumowanie
 
-Poniżej znajduje się przykładowy zrzut ekranu ilustrujący wynik w konsoli. **Tekst alternatywny** zawiera główne słowo kluczowe dla zgodności SEO.
+Poniżej znajduje się przykładowy zrzut ekranu ilustrujący wynik w konsoli. **
 
 ![przykład konwersji obrazu na tekst – konsola wyświetlająca wynik OCR w języku arabskim](convert-image-to-text-example.png)
 

@@ -230,8 +230,6 @@ Có—`ocrEngine.RecognizeWithDetails()` trả về một collection các đối
 
 <img src="https://example.com/ocr-output.png" alt="Kết quả ví dụ chạy OCR trên PNG hiển thị văn bản hoá đơn đã trích xuất">
 
-*Văn bản thay thế bao gồm từ khóa chính, đáp ứng yêu cầu SEO.*
-
 ## Kết luận
 
 Bây giờ bạn đã có một quy trình **run OCR on PNG** vững chắc, hoạt động ngay lập tức với Aspose.OCR. Bằng cách làm theo **OCR tutorial C#**, bạn có thể **how to extract text**, **read text PNG**, và **recognize text PNG** chỉ trong vài dòng code. Hỗ trợ GPU, tải ngôn ngữ và API đơn giản của engine khiến nó trở thành giải pháp hàng đầu cho bất kỳ nhà phát triển .NET nào cần chuyển đổi ảnh thành văn bản có thể tìm kiếm.

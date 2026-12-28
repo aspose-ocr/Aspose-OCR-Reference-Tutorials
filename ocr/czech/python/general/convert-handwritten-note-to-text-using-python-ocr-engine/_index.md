@@ -208,8 +208,6 @@ Pokud chcete vidět výstup OCR překrytý na originálním obrázku, mnoho knih
 
 ![Výsledek ručně psaného OCR zobrazující ohraničující rámečky kolem rozpoznaných slov – převod ručně psané poznámky na text](/images/handwritten_ocr_result.png)
 
-*Alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Často kladené otázky
 
 **Q: Funguje to na tabletech nebo fotografiích pořízených telefonem?**  

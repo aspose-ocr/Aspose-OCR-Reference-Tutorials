@@ -199,8 +199,6 @@ public class OcrController : ControllerBase
 
 ## विज़ुअल ओवरव्यू
 
-Below is a schematic of the flow (primary keyword appears in the alt text for SEO):
-
 ![ocr multi page pdf conversion flow diagram](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversion flow")
 
 *डायग्राम दिखाता है: PDF लोड करें → HTML आउटपुट सेट करें → Recognize → प्रति‑पेज HTML सेव करें.*

@@ -132,7 +132,7 @@ else:
 
 ## Tổng Quan Hình Ảnh
 
-Dưới đây là một hình ảnh placeholder minh họa quy trình – từ một ghi chú được chụp ảnh đến văn bản sạch. Văn bản alt chứa từ khóa chính, giúp hình ảnh thân thiện với SEO.
+Dưới đây là một hình ảnh placeholder minh họa quy trình – từ một ghi chú được chụp ảnh đến văn bản sạch.
 
 ![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
 

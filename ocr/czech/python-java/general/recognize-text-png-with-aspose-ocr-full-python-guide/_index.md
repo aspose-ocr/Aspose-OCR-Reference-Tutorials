@@ -157,7 +157,7 @@ Dávkové zpracování je běžný reálný scénář, když potřebujete **extr
 
 ## Ilustrace obrázku
 
-Níže je malý snímek obrazovky výstupu v konzoli. Alt text obsahuje hlavní klíčové slovo, splňující SEO požadavek.
+Níže je malý snímek obrazovky výstupu v konzoli.
 
 ![příklad rozpoznání textu png](path/to/console_screenshot.png "Výstup v konzoli po spuštění OCR skriptu – recognize text png")
 

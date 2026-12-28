@@ -185,7 +185,7 @@ Notice how the AI‑enhanced version corrected the zero‑letter mix‑ups (`Inv
 
 ## Optional: Visualizing the Process
 
-Below is a simple diagram that outlines the flow. The alt text contains the primary keyword to satisfy SEO.
+Below is a simple diagram that outlines the flow.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 

@@ -139,7 +139,7 @@ Nếu kết quả chứa các ký tự lạ, hãy kiểm tra lại rằng bạn 
 
 ## Tổng quan hình ảnh (Tùy chọn)
 
-Nếu bạn muốn một sơ đồ nhanh về luồng, xem hình ảnh dưới đây. Văn bản alt bao gồm từ khóa chính của chúng ta, đáp ứng yêu cầu SEO.
+Nếu bạn muốn một sơ đồ nhanh về luồng, xem hình ảnh dưới đây.
 
 ![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 

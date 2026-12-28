@@ -139,7 +139,7 @@ Si le résultat contient des symboles parasites, vérifiez que vous avez bien ac
 
 ## Vue d’ensemble visuelle (Optionnel)
 
-Si vous préférez un diagramme rapide du flux, consultez l’image ci‑dessous. Le texte alternatif inclut notre mot‑clé principal, répondant aux exigences SEO.
+Si vous préférez un diagramme rapide du flux, consultez l’image ci‑dessous.
 
 ![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 

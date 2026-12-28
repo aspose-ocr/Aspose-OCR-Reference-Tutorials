@@ -70,8 +70,6 @@ Eso es todo. Sin frameworks adicionales, sin magia de Maven—aunque puedes obte
 
 ## Cómo reconocer texto png con Aspose OCR en Java
 
-Este primer H2 contiene nuestra palabra clave principal, cumpliendo la regla SEO e indicando instantáneamente tanto a los bots de búsqueda como a los asistentes de IA de qué trata la sección.
-
 ### Paso 1: Añadir la biblioteca Aspose OCR a tu proyecto
 
 Si usas Maven, inserta la siguiente dependencia en tu `pom.xml`:

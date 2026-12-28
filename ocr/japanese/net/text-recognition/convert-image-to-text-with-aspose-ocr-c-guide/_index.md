@@ -201,7 +201,7 @@ class ConvertImageToText
 
 ## ビジュアルまとめ
 
-以下はコンソール出力を示すプレースホルダー画像です。**alt テキスト** には SEO 対応のための主要キーワードが含まれています。
+以下はコンソール出力を示すプレースホルダー画像です。**
 
 ![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
 

@@ -152,7 +152,7 @@ Jeśli wynik nadal jest nieczytelny, rozważ dostosowanie parametrów `ContrastE
 
 ## Krok 5 – Kontrola wizualna: Przed i po (opcjonalnie)
 
-Widok to wiara. Poniżej znajduje się ilustracja zastępcza, porównująca oryginalny plik z wersją po przetworzeniu. Tekst alternatywny wyraźnie zawiera główne słowo kluczowe dla SEO.
+Widok to wiara. Poniżej znajduje się ilustracja zastępcza, porównująca oryginalny plik z wersją po przetworzeniu.
 
 *Jeśli uruchomisz kod na własnym obrazie, zauważysz tę samą dramatyczną poprawę czytelności.*
 

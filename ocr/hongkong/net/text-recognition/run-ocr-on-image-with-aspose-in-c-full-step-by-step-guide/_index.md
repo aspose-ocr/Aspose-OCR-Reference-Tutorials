@@ -158,7 +158,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 ## 視覺參考
 
-以下是主控台輸出畫面的示意圖。 alt 文字特意包含主要關鍵字以利 SEO。
+以下是主控台輸出畫面的示意圖。
 
 ![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
 

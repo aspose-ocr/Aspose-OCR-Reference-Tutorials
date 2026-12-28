@@ -172,8 +172,6 @@ Nếu hình ảnh gốc có nhiễu, bạn sẽ thấy ít ký tự rối hơn �
 
 [Hình mẫu đầu vào hiển thị nhiễu trước khi xử lý – ví dụ giảm nhiễu ảnh](https://example.com/images/noisy-scan.png "giảm nhiễu ảnh")
 
-Văn bản thay thế ở trên chứa **từ khóa chính**, đáp ứng SEO đồng thời mô tả hình ảnh cho khả năng truy cập.
-
 ## Câu hỏi thường gặp (FAQs)
 
 **Q: Giảm nhiễu bao nhiêu là quá mức?**  

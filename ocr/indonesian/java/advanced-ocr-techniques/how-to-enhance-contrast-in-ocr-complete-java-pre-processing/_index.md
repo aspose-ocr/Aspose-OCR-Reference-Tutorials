@@ -152,7 +152,7 @@ Jika hasilnya masih kabur, pertimbangkan menyesuaikan parameter `ContrastEnhance
 
 ## Langkah 5 – Pemeriksaan Visual: Sebelum & Sesudah (Opsional)
 
-Seeing is believing. Di bawah ini ilustrasi placeholder yang membandingkan file asli dengan versi yang diproses. Alt‑text secara eksplisit menyebutkan kata kunci utama untuk SEO.
+Seeing is believing. Di bawah ini ilustrasi placeholder yang membandingkan file asli dengan versi yang diproses.
 
 *Jika Anda menjalankan kode pada gambar Anda sendiri, Anda akan melihat peningkatan keterbacaan yang dramatis.*
 

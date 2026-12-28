@@ -160,7 +160,7 @@ Ora non solo hai **eseguito OCR su immagine**, ma hai anche creato una pipeline 
 
 ## Riferimento Visivo
 
-Di seguito è presente uno screenshot segnaposto dell'output della console. Il testo alternativo contiene intenzionalmente la parola chiave principale per scopi SEO.
+Di seguito è presente uno screenshot segnaposto dell'output della console.
 
 ![Esempio di output OCR su immagine](example.png "OCR su immagine – risultato della console che mostra il testo Hindi riconosciuto")
 

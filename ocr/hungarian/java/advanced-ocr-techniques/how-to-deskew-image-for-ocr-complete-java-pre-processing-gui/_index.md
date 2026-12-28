@@ -203,8 +203,6 @@ Ha szeretnéd megtekinteni a megtisztított képet az OCR előtt, exportálhatod
 
 [hogyan korrigáljuk a képet példa](https://example.com/cleaned_form.png "Eredmény a képkorrigálásról Aspose OCR használatával")
 
-Az **alt szöveg** tartalmazza az elsődleges kulcsszót, megfelelve az SEO követelménynek és segítve a képernyőolvasókat.
-
 ## Összefoglalás – amit áttekintettünk  
 
 - **Hogyan korrigáljuk a képet** a `DeskewFilter` használatával.  

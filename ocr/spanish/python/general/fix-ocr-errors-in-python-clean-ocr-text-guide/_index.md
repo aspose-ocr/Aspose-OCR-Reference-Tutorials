@@ -197,8 +197,6 @@ Ejecutar esta prueba confirma que la función **corrige errores de OCR** de form
 
 ## Ilustración de imagen
 
-A continuación se muestra un boceto visual del pipeline (la palabra clave principal aparece en el texto alternativo para SEO).
-
 ![Diagrama del pipeline de corrección de errores de OCR – muestra OCR bruto alimentando a un post‑processor que reemplaza cero por O]()
 
 ## Conclusión – Lo que logramos

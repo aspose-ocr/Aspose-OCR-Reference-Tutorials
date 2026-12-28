@@ -233,8 +233,6 @@ Tak — `ocrEngine.RecognizeWithDetails()` zwraca kolekcję obiektów `OcrResult
 
 <img src="https://example.com/ocr-output.png" alt="Run OCR on PNG example output showing extracted invoice text">
 
-*Tekst alternatywny zawiera główne słowo kluczowe, spełniając wymagania SEO.*
-
 ---
 
 ## Zakończenie

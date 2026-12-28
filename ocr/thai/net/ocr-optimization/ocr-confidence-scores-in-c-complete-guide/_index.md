@@ -77,7 +77,7 @@ using Aspose.OCR.Models;
 
 ## ขั้นตอนที่ 2 – Get OCR confidence scores and OCR bounding boxes
 
-นี่คือหัวใจของบทแนะนำ. เราจะกำหนดค่า engine เพื่อให้แต่ละอักขระที่รู้จำมาพร้อมกับ **confidence score** และ **bounding box** (สี่เหลี่ยมที่ล้อมรอบ glyph). ส่วนหัว H2 เองก็มีคีย์เวิร์ดหลักตามกฎ SEO.
+นี่คือหัวใจของบทแนะนำ. เราจะกำหนดค่า engine เพื่อให้แต่ละอักขระที่รู้จำมาพร้อมกับ **confidence score** และ **bounding box** (สี่เหลี่ยมที่ล้อมรอบ glyph).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

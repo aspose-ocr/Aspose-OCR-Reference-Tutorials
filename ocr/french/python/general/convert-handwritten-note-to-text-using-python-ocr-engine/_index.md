@@ -208,8 +208,6 @@ Si vous aimez voir la sortie OCR superposée sur l'image originale, de nombreuse
 
 ![Résultat OCR manuscrit montrant des boîtes englobantes autour des mots reconnus – convertir une note manuscrite en texte](/images/handwritten_ocr_result.png)
 
-*Le texte alternatif inclut le mot‑clé principal pour le SEO.*
-
 ## Questions fréquemment posées
 
 **Q : Cela fonctionne-t-il sur des tablettes ou des photos prises avec un téléphone ?**  

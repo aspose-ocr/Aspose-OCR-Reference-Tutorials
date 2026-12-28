@@ -78,7 +78,7 @@ Te przestrzenie nazw dają dostęp do `OcrEngine`, `OcrOptions` oraz typów wyni
 
 ## Krok 2 – Pobieranie OCR confidence scores i OCR bounding boxes
 
-To jest serce tutorialu. Skonfigurujemy silnik tak, aby każdy rozpoznany znak posiadał **confidence score** i **bounding box** (prostokąt obejmujący glif). Sam nagłówek H2 zawiera główne słowo kluczowe, spełniając wymóg SEO.
+To jest serce tutorialu. Skonfigurujemy silnik tak, aby każdy rozpoznany znak posiadał **confidence score** i **bounding box** (prostokąt obejmujący glif).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

@@ -132,7 +132,7 @@ else:
 
 ## Vue d’ensemble visuelle
 
-Ci‑dessous se trouve une image de substitution qui illustre le flux de travail — d’une note photographiée à du texte propre. Le texte alternatif contient le mot‑clé principal, rendant l’image optimisée pour le SEO.
+Ci‑dessous se trouve une image de substitution qui illustre le flux de travail — d’une note photographiée à du texte propre.
 
 ![comment utiliser l'OCR sur une image de note manuscrite](/images/handwritten_ocr_flow.png "comment utiliser l'OCR sur une image de note manuscrite")
 

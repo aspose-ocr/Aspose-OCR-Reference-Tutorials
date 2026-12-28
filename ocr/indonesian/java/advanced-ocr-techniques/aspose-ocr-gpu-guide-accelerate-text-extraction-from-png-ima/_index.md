@@ -212,7 +212,7 @@ Jika GPU tidak tersedia, Anda akan melihat “CPU” pada baris terakhir.
 
 ## Visual Overview
 
-Berikut diagram singkat alur data—dari memuat PNG hingga mendapatkan teks mentah. Teks alt gambar berisi kata kunci utama untuk SEO.
+Berikut diagram singkat alur data—dari memuat PNG hingga mendapatkan teks mentah.
 
 ![aspose ocr gpu workflow – load image, enable GPU, recognize text]  
 

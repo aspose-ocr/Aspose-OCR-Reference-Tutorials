@@ -197,8 +197,6 @@ Uruchomienie tego testu potwierdza, że funkcja **naprawia błędy OCR** konsekw
 
 ## Ilustracja Obrazkowa
 
-Poniżej szkic wizualny pipeline (główne słowo kluczowe pojawia się w alt‑tekście dla SEO).
-
 ![Diagram przepływu naprawy błędów OCR – pokazuje surowy OCR podawany do post‑procesora, który zamienia zero na O]()
 
 ## Zakończenie – Co Osiągnęliśmy

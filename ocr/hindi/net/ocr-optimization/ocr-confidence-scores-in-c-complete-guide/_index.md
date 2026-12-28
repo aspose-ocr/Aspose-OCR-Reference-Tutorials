@@ -78,8 +78,6 @@ using Aspose.OCR.Models;
 
 ## चरण 2 – OCR confidence scores और OCR bounding boxes प्राप्त करें
 
-यह ट्यूटोरियल का मुख्य भाग है। हम इंजन को इस तरह कॉन्फ़िगर करेंगे कि प्रत्येक पहचाने गए अक्षर के साथ एक **confidence score** और एक **bounding box** (ग्लिफ को घेरने वाला आयत) हो। H2 हेडर स्वयं प्राथमिक कीवर्ड रखता है, जो SEO नियम को पूरा करता है।
-
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
 OcrEngine ocrEngine = new OcrEngine();

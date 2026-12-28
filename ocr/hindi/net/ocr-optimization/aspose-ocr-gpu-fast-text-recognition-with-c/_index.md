@@ -200,8 +200,6 @@ class Program
 
 ![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*Image alt text includes the primary keyword for SEO.*
-
 ## Conclusion
 
 आपने अभी **Aspose OCR GPU** को C# में तेज़ *gpu text recognition* के लिए कैसे उपयोग किया, सीख लिया है। `EnableGpu` के साथ इंजन को इनिशियलाइज़ करके, सही भाषा चुनकर, और फॉलबैक परिदृश्यों को संभालकर, आप एक मजबूत समाधान प्राप्त करते हैं जो ग्राफ़िक्स कार्ड मौजूद हो या न हो, दोनों ही स्थितियों में काम करता है।

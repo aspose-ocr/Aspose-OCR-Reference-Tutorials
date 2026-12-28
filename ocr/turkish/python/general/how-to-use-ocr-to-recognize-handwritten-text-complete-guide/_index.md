@@ -132,7 +132,7 @@ else:
 
 ## Görsel Genel Bakış
 
-Aşağıda, fotoğraflanmış bir nottan temiz metne kadar iş akışını gösteren bir yer tutucu görüntü bulunmaktadır. Alt metin, birincil anahtar kelimeyi içerir ve görüntüyü SEO‑dostu yapar.
+Aşağıda, fotoğraflanmış bir nottan temiz metne kadar iş akışını gösteren bir yer tutucu görüntü bulunmaktadır.
 
 ![el yazısı not görüntüsü üzerinde OCR nasıl kullanılır](/images/handwritten_ocr_flow.png "el yazısı not görüntüsü üzerinde OCR nasıl kullanılır")
 

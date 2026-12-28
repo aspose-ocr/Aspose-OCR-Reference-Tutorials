@@ -152,7 +152,7 @@ Si el resultado sigue viéndose borroso, considera ajustar los parámetros del `
 
 ## Paso 5 – Verificación visual: Antes y después (Opcional)
 
-Ver para creer. A continuación tienes una ilustración de marcador de posición que compara el archivo original con la versión procesada. El texto alternativo menciona explícitamente la palabra clave principal para SEO.
+Ver para creer. A continuación tienes una ilustración de marcador de posición que compara el archivo original con la versión procesada.
 
 *Si ejecutas el código con tu propia imagen, notarás el mismo aumento dramático en la legibilidad.*
 

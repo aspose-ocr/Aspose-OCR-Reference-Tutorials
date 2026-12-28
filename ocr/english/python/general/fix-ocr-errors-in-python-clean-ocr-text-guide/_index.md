@@ -197,8 +197,6 @@ Running this test confirms that the function **fixes OCR errors** consistently, 
 
 ## Image Illustration
 
-Below is a visual sketch of the pipeline (primary keyword appears in the alt text for SEO).
-
 ![Fix OCR errors pipeline diagram – shows raw OCR feeding into a post‑processor that replaces zero with O]()
 
 ## Conclusion – What We Achieved

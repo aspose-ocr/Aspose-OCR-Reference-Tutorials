@@ -210,8 +210,6 @@ Nếu bạn muốn xem đầu ra OCR được phủ lên trên ảnh gốc, nhi�
 
 ![Kết quả OCR viết tay hiển thị các hộp bao quanh các từ đã nhận dạng – chuyển ghi chú bằng tay thành văn bản](/images/handwritten_ocr_result.png)
 
-*Văn bản thay thế bao gồm từ khóa chính cho SEO.*
-
 ## Câu Hỏi Thường Gặp
 
 **Q: Điều này có hoạt động trên máy tính bảng hoặc ảnh chụp bằng điện thoại không?**  

@@ -78,7 +78,7 @@ These namespaces give you access to `OcrEngine`, `OcrOptions`, and the result ty
 
 ## Bước 2 – Lấy điểm tin cậy OCR và hộp bao OCR
 
-This is the heart of the tutorial. We’ll configure the engine so that each recognized character comes with a **confidence score** and a **bounding box** (the rectangle that encloses the glyph). The H2 header itself contains the primary keyword, satisfying the SEO rule.
+This is the heart of the tutorial. We’ll configure the engine so that each recognized character comes with a **confidence score** and a **bounding box** (the rectangle that encloses the glyph).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

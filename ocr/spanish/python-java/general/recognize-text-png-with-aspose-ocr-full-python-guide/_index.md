@@ -169,7 +169,7 @@ El procesamiento por lotes es un escenario real muy común cuando necesitas **ex
 
 ## Ilustración de imagen
 
-A continuación se muestra una pequeña captura de pantalla de la salida de la consola. El texto alternativo contiene la palabra clave principal, cumpliendo con el requisito SEO.
+A continuación se muestra una pequeña captura de pantalla de la salida de la consola.
 
 ![ejemplo de reconocer texto png](path/to/console_screenshot.png "Salida de consola después de ejecutar el script OCR – reconocer texto png")
 

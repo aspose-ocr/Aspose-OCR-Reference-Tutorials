@@ -170,8 +170,6 @@ Berikut diagram sederhana yang menunjukkan alur dari **image to text java** proc
 
 ![Diagram alur image to text java – memuat gambar, pra‑pemrosesan (deskew, binarisasi), OCR, output teks](image-to-text-java-workflow.png)
 
-*(Teks alt berisi kata kunci utama, memenuhi persyaratan SEO.)*
-
 ## Menguji Pengaturan Anda
 
 1. Tempatkan `skewed_noisy.jpg` di folder yang Anda referensikan.

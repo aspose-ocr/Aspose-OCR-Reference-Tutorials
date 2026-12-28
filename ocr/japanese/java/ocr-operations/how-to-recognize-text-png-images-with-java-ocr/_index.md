@@ -138,10 +138,6 @@ The program does exactly what the original four‑step snippet described, but it
 
 ### ## Java OCRでテキストPNGを認識する
 
-The first H2 header contains the primary keyword, satisfying SEO requirements while clearly stating the goal.
-
-最初の H2 ヘッダーは主要キーワードを含み、SEO 要件を満たすと同時に目的を明確に示しています。
-
 #### Step 1 – OCR 用に画像を読み込む (`load image ocr`)
 
 ```java

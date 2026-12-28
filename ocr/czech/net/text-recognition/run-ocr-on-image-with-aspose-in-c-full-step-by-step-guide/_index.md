@@ -160,7 +160,7 @@ Nyní jste nejen **spustili OCR na obrázku**, ale také vytvořili znovupoužit
 
 ## Vizuální reference
 
-Níže je zástupný snímek výstupu konzole. Alt text úmyslně obsahuje hlavní klíčové slovo pro SEO účely.
+Níže je zástupný snímek výstupu konzole.
 
 ![Spuštění OCR na obrázku – ukázkový výstup](example.png "Spuštění OCR na obrázku – výsledek v konzoli zobrazující rozpoznaný hindský text")
 

@@ -76,7 +76,7 @@ Estos espacios de nombres te dan acceso a `OcrEngine`, `OcrOptions` y los tipos 
 
 ## Paso 2 – Obtener puntuaciones de confianza OCR y bounding boxes OCR
 
-Este es el corazón del tutorial. Configuraremos el motor para que cada carácter reconocido venga con una **confidence score** y una **bounding box** (el rectángulo que envuelve el glifo). El propio encabezado H2 contiene la palabra clave principal, cumpliendo la regla SEO.
+Este es el corazón del tutorial. Configuraremos el motor para que cada carácter reconocido venga con una **confidence score** y una **bounding box** (el rectángulo que envuelve el glifo).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

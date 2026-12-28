@@ -143,8 +143,6 @@ Berikut diagram sederhana yang menunjukkan alur dari konfigurasi hingga model si
 
 ![diagram alur download ocr model yang menunjukkan konfigurasi, unduhan otomatis, dan jalur lokal](/images/download-ocr-model-flow.png)
 
-*Alt text mencakup kata kunci utama untuk SEO.*
-
 ---
 
 ## Variasi Umum & Cara Menanganinya

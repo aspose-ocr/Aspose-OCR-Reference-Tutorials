@@ -235,8 +235,6 @@ Jika Anda ingin petunjuk visual dalam artikel, Anda dapat menyisipkan screenshot
 
 ![output console tutorial c# OCR yang menampilkan teks yang diekstrak](/images/ocr-console.png)
 
-*Teks alt mencakup kata kunci utama untuk memenuhi SEO.*
-
 ## Pertanyaan Umum & Kasus Tepi
 
 **Q: Apakah ini bekerja pada PDF?**  

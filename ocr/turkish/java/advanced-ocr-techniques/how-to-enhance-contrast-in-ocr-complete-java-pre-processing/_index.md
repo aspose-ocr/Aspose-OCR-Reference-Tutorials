@@ -150,7 +150,7 @@ If the result still looks fuzzy, consider tweaking the `ContrastEnhancementFilte
 
 ## 5. Adım – Görsel Kontrol: Öncesi & Sonrası (İsteğe Bağlı)
 
-Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
+Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version.
 
 *If you run the code on your own image, you’ll notice the same dramatic lift in legibility.*
 

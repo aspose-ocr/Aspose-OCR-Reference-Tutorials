@@ -139,7 +139,7 @@ Om resultatet innehåller främmande symboler, dubbelkolla att du har aktiverat 
 
 ## Visuell översikt (valfritt)
 
-Om du föredrar ett snabbt diagram över flödet, se bilden nedan. Alt‑texten innehåller vårt primära nyckelord, vilket uppfyller SEO‑kraven.
+Om du föredrar ett snabbt diagram över flödet, se bilden nedan.
 
 ![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 

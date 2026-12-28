@@ -203,7 +203,7 @@ Run the program with `dotnet run` and you’ll see the Arabic text printed to th
 
 ## Visual recap
 
-Below is a placeholder screenshot that illustrates the console output. The **alt text** includes the primary keyword for SEO compliance.
+Below is a placeholder screenshot that illustrates the console output.
 
 ![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
 

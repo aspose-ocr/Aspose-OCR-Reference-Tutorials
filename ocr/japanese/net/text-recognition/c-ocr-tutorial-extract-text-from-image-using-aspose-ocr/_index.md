@@ -233,8 +233,6 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 ![c# OCR チュートリアル コンソール出力（抽出されたテキスト）](/images/ocr-console.png)
 
-*Alt text には SEO 対策のための主要キーワードが含まれています。*
-
 ## よくある質問とエッジケース
 
 **Q: PDF でも動作しますか？**  

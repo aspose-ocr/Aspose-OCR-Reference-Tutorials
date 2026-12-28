@@ -195,8 +195,6 @@ Att köra detta test bekräftar att funktionen **fixar OCR-fel** konsekvent, äv
 
 ## Bildillustration
 
-Nedan är en visuell skiss av pipelinen (primärt nyckelord visas i alt‑texten för SEO).
-
 ![Diagram för att fixa OCR-fel – visar rå OCR som matas in i en post‑processor som ersätter noll med O]()
 
 ## Slutsats – Vad vi uppnådde

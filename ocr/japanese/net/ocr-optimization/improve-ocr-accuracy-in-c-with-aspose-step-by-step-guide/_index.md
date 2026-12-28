@@ -136,7 +136,7 @@ PNG にキリル文字のフレーズ “Привет мир”（Hello world）
 
 ## ビジュアル概要（オプション）
 
-フローの簡易図が必要な方は、以下の画像をご覧ください。alt テキストに主要キーワードを含め、SEO 要件を満たしています。
+フローの簡易図が必要な方は、以下の画像をご覧ください。
 
 ![Improve OCR accuracy フロー図](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 

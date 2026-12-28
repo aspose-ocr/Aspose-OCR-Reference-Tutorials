@@ -234,8 +234,6 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 ![คอนโซลแสดงผลการสกัดข้อความจาก c# OCR tutorial](/images/ocr-console.png)
 
-*ข้อความแทนที่ (alt text) มีคีย์เวิร์ดหลักเพื่อรองรับ SEO.*
-
 ## Common Questions & Edge Cases
 
 **Q: Does this work on PDFs?**  

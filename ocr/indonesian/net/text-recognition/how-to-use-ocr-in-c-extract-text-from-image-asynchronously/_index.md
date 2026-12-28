@@ -42,7 +42,7 @@ Jika Anda belum memiliki salah satu dari itu, dapatkan paket NuGet dengan `dotne
 
 ## Cara Menggunakan OCR: Implementasi Langkah‑per‑Langkah
 
-Di bawah ini kami membagi proses menjadi empat langkah logis. Setiap langkah memiliki header H2 sendiri, dan header pertama mengulang kata kunci utama untuk memenuhi SEO.
+Di bawah ini kami membagi proses menjadi empat langkah logis.
 
 ### Langkah 1 – Inisialisasi Mesin OCR (How to Use OCR)
 

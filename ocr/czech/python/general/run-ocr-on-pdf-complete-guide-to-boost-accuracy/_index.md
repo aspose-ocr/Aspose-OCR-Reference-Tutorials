@@ -186,7 +186,7 @@ Všimněte si, jak AI‑vylepšená verze opravila záměny nuly a písmen (`Inv
 
 ## Volitelné: Vizualizace procesu
 
-Níže je jednoduchý diagram, který znázorňuje tok. Alt‑text obsahuje hlavní klíčové slovo pro SEO.
+Níže je jednoduchý diagram, který znázorňuje tok.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 

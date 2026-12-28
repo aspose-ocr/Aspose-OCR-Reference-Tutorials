@@ -75,7 +75,7 @@ using Aspose.OCR.Models;
 
 ## Step 2 – Get OCR confidence scores and OCR bounding boxes
 
-這是本教學的核心。我們會設定引擎，使每個辨識出的字元都帶有 **信心分數** 與 **邊界框**（包住字形的矩形）。此 H2 標題本身即包含主要關鍵字，符合 SEO 規則。
+這是本教學的核心。我們會設定引擎，使每個辨識出的字元都帶有 **信心分數** 與 **邊界框**（包住字形的矩形）。
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

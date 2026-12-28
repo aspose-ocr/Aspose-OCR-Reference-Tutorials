@@ -195,8 +195,6 @@ Si vous souhaitez voir l’image nettoyée avant l’OCR, vous pouvez l’export
 
 [how to deskew image example](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 
-Le **alt text** inclut le mot‑clé principal, répondant à l’exigence SEO et aidant les lecteurs d’écran.
-
 ## Récapitulatif – ce que nous avons couvert
 - **How to deskew image** using `DeskewFilter`.  
 - A full **preprocess image for OCR** chain (deskew → denoise → binarize).  

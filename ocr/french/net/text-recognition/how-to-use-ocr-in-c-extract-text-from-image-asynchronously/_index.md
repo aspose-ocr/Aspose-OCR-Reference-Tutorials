@@ -42,7 +42,7 @@ Si l’un de ces éléments vous manque, récupérez le package NuGet avec `dotn
 
 ## Comment utiliser l’OCR : implémentation étape par étape
 
-Ci‑dessous, nous décomposons le processus en quatre étapes logiques. Chaque étape possède son propre titre H2, et le premier titre répète le mot‑clé principal pour satisfaire le SEO.
+Ci‑dessous, nous décomposons le processus en quatre étapes logiques.
 
 ### Étape 1 – Initialiser le moteur OCR (Comment utiliser l’OCR)
 

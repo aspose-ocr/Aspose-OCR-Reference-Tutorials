@@ -205,7 +205,7 @@ Chạy chương trình bằng `dotnet run` và bạn sẽ thấy văn bản Arab
 
 ## Tóm tắt hình ảnh
 
-Dưới đây là ảnh chụp màn hình placeholder minh họa kết quả console. **alt text** bao gồm từ khóa chính để tuân thủ SEO.
+Dưới đây là ảnh chụp màn hình placeholder minh họa kết quả console. **
 
 ![ví dụ chuyển đổi hình ảnh thành văn bản – console hiển thị kết quả OCR Arabic](convert-image-to-text-example.png)
 

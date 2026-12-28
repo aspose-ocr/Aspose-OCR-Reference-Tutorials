@@ -211,7 +211,7 @@ GPU が存在しない場合、最後の行に “CPU” と表示されます�
 
 ## ビジュアル概要
 
-Below is a quick diagram of the data flow—from loading the PNG to getting back plain text. The image alt text contains the primary keyword for SEO.
+Below is a quick diagram of the data flow—from loading the PNG to getting back plain text.
 
 ![aspose ocr gpu ワークフロー – 画像のロード、GPUの有効化、テキスト認識]  
 

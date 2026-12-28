@@ -142,8 +142,6 @@ Dưới đây là một sơ đồ đơn giản thể hiện luồng từ cấu h
 
 ![lưu đồ tải mô hình ocr hiển thị cấu hình, tải tự động và đường dẫn cục bộ](/images/download-ocr-model-flow.png)
 
-*Alt text includes the primary keyword for SEO.*
-
 ---
 
 ## Common Variations & How to Handle Them

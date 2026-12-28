@@ -170,8 +170,6 @@ Di seguito è riportato un semplice diagramma che mostra il flusso del processo 
 
 ![Diagramma del flusso image to text java – carica immagine, pre‑processo (deskew, binarizzazione), OCR, testo di output](image-to-text-java-workflow.png)
 
-*(Il testo alternativo contiene la parola chiave principale, soddisfacendo il requisito SEO.)*
-
 ## Testare la configurazione
 
 1. Posiziona `skewed_noisy.jpg` nella cartella a cui hai fatto riferimento.

@@ -128,7 +128,7 @@ else:
 
 ## 可视化概览
 
-下面是一张占位图，展示了工作流——从拍摄的笔记到干净文本。alt 文本包含主要关键词，使图像更友好于 SEO。
+下面是一张占位图，展示了工作流——从拍摄的笔记到干净文本。
 
 ![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
 

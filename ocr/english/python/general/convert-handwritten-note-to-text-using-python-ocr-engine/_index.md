@@ -208,8 +208,6 @@ If you like to see the OCR output overlaid on the original image, many libraries
 
 ![Handwritten OCR result showing bounding boxes around recognized words – convert handwritten note to text](/images/handwritten_ocr_result.png)
 
-*Alt text includes the primary keyword for SEO.*
-
 ## Frequently Asked Questions
 
 **Q: Does this work on tablets or photos taken with a phone?**  

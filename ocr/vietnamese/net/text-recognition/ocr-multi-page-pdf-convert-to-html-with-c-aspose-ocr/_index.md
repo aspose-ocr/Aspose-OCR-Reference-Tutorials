@@ -199,8 +199,6 @@ Bây giờ bất kỳ client nào cũng có thể POST một PDF và nhận về
 
 ## Visual Overview
 
-Dưới đây là sơ đồ luồng (từ khóa chính xuất hiện trong alt text để SEO):
-
 ![luồng chuyển đổi ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "luồng chuyển đổi ocr multi page pdf")
 
 *Biểu đồ cho thấy: Load PDF → Set HTML output → Recognize → Save per‑page HTML.*

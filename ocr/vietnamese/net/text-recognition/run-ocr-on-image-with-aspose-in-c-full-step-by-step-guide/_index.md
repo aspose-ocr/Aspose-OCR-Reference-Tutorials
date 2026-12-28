@@ -160,7 +160,7 @@ Bây giờ bạn không chỉ **chạy OCR trên hình ảnh** mà còn tạo ra
 
 ## Tham chiếu hình ảnh
 
-Dưới đây là ảnh chụp màn hình mẫu của đầu ra console. Văn bản alt cố ý chứa từ khóa chính cho mục đích SEO.
+Dưới đây là ảnh chụp màn hình mẫu của đầu ra console.
 
 ![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
 

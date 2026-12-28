@@ -184,7 +184,7 @@ Total Amount: $1,234.56
 
 ## 可選：流程視覺化
 
-以下是一張簡易圖示，說明整體流程。alt 文字包含主要關鍵字以符合 SEO 要求。
+以下是一張簡易圖示，說明整體流程。
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 

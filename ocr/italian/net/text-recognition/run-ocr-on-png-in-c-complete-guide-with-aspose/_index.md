@@ -229,8 +229,6 @@ Sì—`ocrEngine.RecognizeWithDetails()` restituisce una collezione di oggetti `
 
 <img src="https://example.com/ocr-output.png" alt="Esempio di output di Run OCR su PNG che mostra il testo della fattura estratto">
 
-*Il testo alternativo include la parola chiave principale, soddisfacendo i requisiti SEO.*
-
 ## Conclusione
 
 Ora hai un flusso di lavoro solido per **eseguire OCR su PNG** che funziona subito con Aspose.OCR. Seguendo questo **tutorial OCR C#**, puoi **how to extract text**, **read text PNG**, e **recognize text PNG** in poche righe di codice. Il supporto GPU del motore, il caricamento delle lingue e l'API semplice lo rendono la soluzione ideale per qualsiasi sviluppatore .NET che deve trasformare le immagini in testo ricercabile.

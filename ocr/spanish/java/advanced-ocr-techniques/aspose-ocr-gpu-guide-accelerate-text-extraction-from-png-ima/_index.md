@@ -212,7 +212,7 @@ Si la GPU no está presente, verás “CPU” en la última línea.
 
 ## Visión General Visual
 
-A continuación hay un diagrama rápido del flujo de datos—desde cargar el PNG hasta obtener texto plano. El texto alternativo de la imagen contiene la palabra clave principal para SEO.
+A continuación hay un diagrama rápido del flujo de datos—desde cargar el PNG hasta obtener texto plano.
 
 ![flujo de trabajo aspose ocr gpu – cargar imagen, habilitar GPU, reconocer texto]  
 

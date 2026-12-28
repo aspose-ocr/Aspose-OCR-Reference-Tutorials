@@ -214,7 +214,7 @@ Si le GPU n’est pas présent, vous verrez « CPU » dans la dernière lign
 
 ## Vue d'ensemble visuelle
 
-Voici un diagramme rapide du flux de données — du chargement du PNG à la récupération du texte brut. Le texte alternatif de l’image contient le mot‑clé principal pour le SEO.
+Voici un diagramme rapide du flux de données — du chargement du PNG à la récupération du texte brut.
 
 ![aspose ocr gpu workflow – charger l'image, activer le GPU, reconnaître le texte]  
 

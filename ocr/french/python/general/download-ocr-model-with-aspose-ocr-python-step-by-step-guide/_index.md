@@ -133,8 +133,6 @@ Below is a simple diagram that shows the flow from configuration to a ready‑to
 
 ![diagramme du flux de téléchargement du modèle ocr montrant la configuration, le téléchargement automatique et le chemin local](/images/download-ocr-model-flow.png)
 
-*Le texte alternatif inclut le mot‑clé principal pour le SEO.*
-
 ## Variations courantes & comment les gérer
 
 ### 1. Utiliser un autre dépôt de modèle

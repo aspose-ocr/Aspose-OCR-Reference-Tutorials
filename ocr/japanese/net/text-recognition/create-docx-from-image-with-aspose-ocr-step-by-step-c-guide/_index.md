@@ -187,7 +187,7 @@ OCR の精度は 300 dpi 未満で急激に低下します。適切な補間�
 
 ## ビジュアル概要
 
-以下はデータフローのシンプルな図です。アクセシビリティと SEO のため、alt テキストには主要キーワードを意図的に含めています。
+以下はデータフローのシンプルな図です。
 
 ![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
 

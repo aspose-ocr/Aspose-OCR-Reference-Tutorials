@@ -40,7 +40,7 @@ Pokud vám něco z toho chybí, stáhněte si NuGet balíček pomocí `dotnet ad
 
 ## Jak používat OCR: Krok za krokem implementace
 
-Níže rozdělíme proces do čtyř logických kroků. Každý krok má vlastní nadpis H2 a první nadpis opakuje primární klíčové slovo pro SEO.
+Níže rozdělíme proces do čtyř logických kroků.
 
 ### Krok 1 – Inicializace OCR enginu (How to Use OCR)
 

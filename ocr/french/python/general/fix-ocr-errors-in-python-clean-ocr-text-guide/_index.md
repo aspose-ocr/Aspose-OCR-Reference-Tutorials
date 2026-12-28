@@ -199,8 +199,6 @@ Exécuter ce test confirme que la fonction **corrige les erreurs OCR** de façon
 
 ## Illustration visuelle
 
-Voici un croquis du pipeline (le mot‑clé principal apparaît dans le texte alternatif pour le SEO).
-
 ![Fix OCR errors pipeline diagram – shows raw OCR feeding into a post‑processor that replaces zero with O]()
 
 ## Conclusion – Ce que nous avons accompli

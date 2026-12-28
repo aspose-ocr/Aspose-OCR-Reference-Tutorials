@@ -199,8 +199,6 @@ Total                $6.50
 
 [how to deskew image example](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 
-**alt 文本** 包含主要关键词，满足 SEO 要求并帮助屏幕阅读器。
-
 ## 小结 – 本文覆盖内容  
 
 - 使用 `DeskewFilter` **how to deskew image**。  

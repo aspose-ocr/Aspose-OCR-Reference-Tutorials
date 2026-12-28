@@ -165,7 +165,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## 圖片說明
 
-以下是一張小型的主控台輸出截圖。alt 文字包含主要關鍵字，以符合 SEO 要求。
+以下是一張小型的主控台輸出截圖。
 
 ![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
 

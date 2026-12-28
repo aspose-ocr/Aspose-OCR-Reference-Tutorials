@@ -205,7 +205,7 @@ Jalankan program dengan `dotnet run` dan Anda akan melihat teks Arab tercetak di
 
 ## Ringkasan visual
 
-Berikut adalah tangkapan layar placeholder yang menggambarkan output konsol. **Teks alt** mencakup kata kunci utama untuk kepatuhan SEO.
+Berikut adalah tangkapan layar placeholder yang menggambarkan output konsol. **
 
 ![contoh mengonversi gambar menjadi teks – konsol menampilkan hasil OCR Arab](convert-image-to-text-example.png)
 

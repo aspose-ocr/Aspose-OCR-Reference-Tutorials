@@ -41,7 +41,7 @@ Si te falta alguno de estos, obtén el paquete NuGet con `dotnet add package Asp
 
 ## Cómo usar OCR: Implementación paso a paso
 
-A continuación dividimos el proceso en cuatro pasos lógicos. Cada paso tiene su propio encabezado H2, y el primer encabezado repite la palabra clave principal para satisfacer SEO.
+A continuación dividimos el proceso en cuatro pasos lógicos.
 
 ### Paso 1 – Inicializar el motor OCR (How to Use OCR)
 

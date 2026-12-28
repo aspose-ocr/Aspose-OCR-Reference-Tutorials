@@ -68,8 +68,6 @@ A to je vše. Žádné další frameworky, žádná Maven magie není potřeba�
 
 ## Jak rozpoznat text png pomocí Aspose OCR v Javě
 
-Toto první H2 obsahuje naše hlavní klíčové slovo, splňuje SEO pravidlo a okamžitě informuje jak vyhledávací roboty, tak AI asistenty o tom, o čem sekce je.
-
 ### Krok 1: Přidejte knihovnu Aspose OCR do svého projektu
 
 Pokud používáte Maven, vložte následující závislost do svého `pom.xml`:

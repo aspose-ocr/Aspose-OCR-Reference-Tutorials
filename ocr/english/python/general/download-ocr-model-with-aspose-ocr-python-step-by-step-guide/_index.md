@@ -141,8 +141,6 @@ Below is a simple diagram that shows the flow from configuration to a ready‑to
 
 ![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
 
-*Alt text includes the primary keyword for SEO.*
-
 ---
 
 ## Common Variations & How to Handle Them

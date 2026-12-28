@@ -230,8 +230,6 @@ ocrEngine.PreprocessOptions = PreprocessOptions.EnhanceContrast | PreprocessOpti
 
 <img src="https://example.com/ocr-output.png" alt="Run OCR on PNG example output showing extracted invoice text">
 
-*Alt 文字已包含主要關鍵字，以符合 SEO 需求。*
-
 ---
 
 ## 結論

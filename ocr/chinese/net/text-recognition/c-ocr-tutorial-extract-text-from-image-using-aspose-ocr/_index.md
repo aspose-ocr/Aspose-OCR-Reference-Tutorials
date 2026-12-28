@@ -232,8 +232,6 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 ![c# OCR 教程控制台输出显示提取的文本](/images/ocr-console.png)
 
-*Alt 文本包含主要关键词以满足 SEO 要求。*
-
 ## 常见问题与边缘情况
 
 **Q: 这能用于 PDF 吗？**  

@@ -204,8 +204,6 @@ Se desideri vedere l'immagine pulita prima dell'OCR, puoi esportarla:
 
 [esempio di correzione dell'inclinazione dell'immagine](https://example.com/cleaned_form.png "Risultato della correzione dell'inclinazione dell'immagine usando Aspose OCR")
 
-Il **testo alternativo** include la parola chiave principale, soddisfacendo il requisito SEO e aiutando gli screen reader.
-
 ## Riepilogo – cosa abbiamo coperto  
 
 - **Come correggere l'inclinazione di un'immagine** usando `DeskewFilter`.  

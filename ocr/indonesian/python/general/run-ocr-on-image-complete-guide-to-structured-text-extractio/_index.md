@@ -153,8 +153,6 @@ img.show()
 
 ![run OCR on image contoh menampilkan kotak pembatas](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Teks alt di atas mengandung **kata kunci utama**, memenuhi persyaratan SEO untuk atribut alt gambar.
-
 ---
 
 ## Mengapa Pengenalan OCR Terstruktur Lebih Baik daripada Ekstraksi Teks Sederhana

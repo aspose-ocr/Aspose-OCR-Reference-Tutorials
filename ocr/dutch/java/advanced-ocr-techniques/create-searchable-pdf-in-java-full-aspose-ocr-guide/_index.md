@@ -190,8 +190,6 @@ Als je ook de ruwe tekst nodig hebt — voor indexering, analytics, of simpelweg
 
 Hieronder staat een eenvoudig stroomdiagram dat elke stap in kaart brengt met het bijbehorende code‑fragment. Het helpt je visualiseren hoe de invoer‑PDF door voorbewerking, OCR, en uiteindelijk een zoekbaar document wordt.
 
-*Alt‑tekst bevat het primaire trefwoord om te voldoen aan de image‑SEO.*
-
 ---
 
 ## Veelgestelde vragen & randgevallen

@@ -201,7 +201,7 @@ class ConvertImageToText
 
 ## Visual recap
 
-以下是一張示意圖，展示主控台的 OCR 結果。**alt 文字** 已包含主要關鍵字以符合 SEO 規範。
+以下是一張示意圖，展示主控台的 OCR 結果。**
 
 ![轉換影像為文字範例 – 顯示阿拉伯文 OCR 結果的主控台](convert-image-to-text-example.png)
 

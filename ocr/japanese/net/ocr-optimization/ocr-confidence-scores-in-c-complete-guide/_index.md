@@ -75,7 +75,7 @@ using Aspose.OCR.Models;
 
 ## Step 2 – Get OCR confidence scores and OCR bounding boxes
 
-このセクションがチュートリアルの核心です。エンジンを構成して、認識された各文字に **信頼度スコア** と **バウンディングボックス**（文字を囲む矩形）が付与されるようにします。H2 見出し自体が主要キーワードを含んでおり、SEO ルールを満たしています。
+このセクションがチュートリアルの核心です。エンジンを構成して、認識された各文字に **信頼度スコア** と **バウンディングボックス**（文字を囲む矩形）が付与されるようにします。
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

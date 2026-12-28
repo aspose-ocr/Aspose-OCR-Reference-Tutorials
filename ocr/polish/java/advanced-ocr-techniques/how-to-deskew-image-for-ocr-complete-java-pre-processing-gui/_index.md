@@ -197,8 +197,6 @@ Jeśli chcesz zobaczyć wyczyszczony obraz przed OCR, możesz go wyeksportować:
 
 [przykład prostowania obrazu](https://example.com/cleaned_form.png "Wynik prostowania obrazu przy użyciu Aspose OCR")
 
-**Tekst alternatywny** zawiera główne słowo kluczowe, spełniając wymóg SEO i pomagając czytnikom ekranu.
-
 ## Podsumowanie – co omówiliśmy
 - **Jak prostować obraz** przy użyciu `DeskewFilter`.  
 - Pełny łańcuch **przetwarzania obrazu dla OCR** (prostowanie → usuwanie szumu → binaryzacja).  

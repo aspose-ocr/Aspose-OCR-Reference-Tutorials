@@ -212,7 +212,7 @@ Pokud GPU není přítomna, uvidíte místo toho na posledním řádku „CPU“
 
 ## Vizualizace
 
-Níže je rychlý diagram toku dat – od načtení PNG po získání čistého textu. Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.
+Níže je rychlý diagram toku dat – od načtení PNG po získání čistého textu.
 
 ![aspose ocr gpu workflow – načtení obrázku, povolení GPU, rozpoznání textu]  
 

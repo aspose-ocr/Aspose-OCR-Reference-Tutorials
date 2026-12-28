@@ -206,8 +206,6 @@ for file, txt in batch_results.items():
 
 ![手写 OCR 结果显示识别单词的边界框 – 将手写笔记转换为文本](/images/handwritten_ocr_result.png)
 
-*Alt 文本包含主要关键词以利 SEO。*
-
 ## 常见问答
 
 **问：这在平板或手机拍摄的照片上也能使用吗？**  

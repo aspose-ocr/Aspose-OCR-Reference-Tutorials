@@ -143,8 +143,6 @@ Below is a simple diagram that shows the flow from configuration to a ready‑to
 
 ![diagramma del flusso download ocr model che mostra configurazione, download automatico e percorso locale](/images/download-ocr-model-flow.png)
 
-*Il testo alternativo include la parola chiave principale per SEO.*
-
 ---
 
 ## Varianti comuni e come gestirle

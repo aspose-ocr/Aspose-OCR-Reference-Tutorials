@@ -138,8 +138,6 @@ Chương trình thực hiện chính xác những gì đoạn mã bốn bước 
 
 ### ## Nhận dạng PNG chứa văn bản bằng Java OCR
 
-Tiêu đề H2 đầu tiên chứa từ khóa chính, đáp ứng yêu cầu SEO đồng thời nêu rõ mục tiêu.
-
 #### Bước 1 – Tải ảnh cho OCR (`load image ocr`)
 
 ```java

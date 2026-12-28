@@ -173,8 +173,6 @@ Se l'immagine originale era rumorosa, noterai molti meno caratteri confusi rispe
 
 [Immagine di esempio di input che mostra il rumore prima dell'elaborazione – esempio di riduzione del rumore dell'immagine](https://example.com/images/noisy-scan.png "riduci rumore immagine")
 
-Il testo alternativo sopra contiene la **parola chiave primaria**, soddisfacendo la SEO e descrivendo l'immagine per l'accessibilità.
-
 ## Domande frequenti (FAQ)
 
 **Q: Quanto è eccessiva la riduzione del rumore?**  

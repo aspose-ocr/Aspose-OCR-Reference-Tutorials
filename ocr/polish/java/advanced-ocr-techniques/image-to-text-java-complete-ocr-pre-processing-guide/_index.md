@@ -170,8 +170,6 @@ Poniżej znajduje się prosty diagram przedstawiający przepływ przetwarzania *
 
 ![Diagram przepływu image to text java – załaduj obraz, przetwarzanie wstępne (deskew, binaryzacja), OCR, wyjście tekstu](image-to-text-java-workflow.png)
 
-*(Tekst alternatywny zawiera główne słowo kluczowe, spełniając wymóg SEO.)*
-
 ## Testowanie konfiguracji
 
 1. Umieść `skewed_noisy.jpg` w folderze, do którego się odwołujesz.

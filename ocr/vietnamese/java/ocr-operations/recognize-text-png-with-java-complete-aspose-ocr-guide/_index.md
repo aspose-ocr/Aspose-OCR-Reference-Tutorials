@@ -71,8 +71,6 @@ Chúng ta sẽ đi qua cách cài đặt Aspose OCR, tải một file PNG, chạ
 
 ## Cách recognize text png với Aspose OCR trong Java
 
-Tiêu đề H2 này chứa từ khóa chính, đáp ứng quy tắc SEO và ngay lập tức cho cả bot tìm kiếm và trợ lý AI biết phần này nói về gì.
-
 ### Bước 1: Thêm thư viện Aspose OCR vào dự án
 
 Nếu bạn dùng Maven, thêm dependency sau vào file `pom.xml` của bạn:

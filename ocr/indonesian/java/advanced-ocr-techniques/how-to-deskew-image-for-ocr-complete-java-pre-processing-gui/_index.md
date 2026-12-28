@@ -200,8 +200,6 @@ Jika Anda ingin melihat gambar yang telah dibersihkan sebelum OCR, Anda dapat me
 
 [contoh cara mengoreksi kemiringan gambar](https://example.com/cleaned_form.png "Hasil cara mengoreksi kemiringan gambar menggunakan Aspose OCR")
 
-**Teks alt** mencakup kata kunci utama, memenuhi persyaratan SEO dan membantu pembaca layar.
-
 ## Ringkasan – apa yang telah dibahas  
 
 - **Cara mengoreksi kemiringan gambar** menggunakan `DeskewFilter`.  

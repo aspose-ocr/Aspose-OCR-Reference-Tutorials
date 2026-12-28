@@ -78,7 +78,7 @@ Tyto jmenné prostory vám poskytují přístup k `OcrEngine`, `OcrOptions` a ty
 
 ## Krok 2 – Získání OCR confidence scores a OCR bounding boxes
 
-Toto je jádro tutoriálu. Nakonfigurujeme engine tak, aby každý rozpoznaný znak měl **confidence score** a **bounding box** (obdélník, který obklopuje glyfu). Nadpis H2 sám obsahuje primární klíčové slovo, splňující SEO pravidlo.
+Toto je jádro tutoriálu. Nakonfigurujeme engine tak, aby každý rozpoznaný znak měl **confidence score** a **bounding box** (obdélník, který obklopuje glyfu).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

@@ -208,8 +208,6 @@ OCR 결과를 원본 이미지 위에 겹쳐 보고 싶다면, 많은 라이브�
 
 ![Handwritten OCR 결과 – 인식된 단어 주변에 경계 상자를 표시 (convert handwritten note to text)](/images/handwritten_ocr_result.png)
 
-*Alt text includes the primary keyword for SEO.*
-
 ## Frequently Asked Questions
 
 **Q: 태블릿이나 휴대폰 사진에서도 작동하나요?**  

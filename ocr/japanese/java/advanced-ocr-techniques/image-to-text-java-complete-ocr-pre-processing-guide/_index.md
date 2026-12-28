@@ -166,8 +166,6 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 ![image to text java ワークフローの図 – 画像の読み込み、前処理（デスクュー、二値化）、OCR、テキスト出力](image-to-text-java-workflow.png)
 
-*(alt テキストには主要キーワードが含まれており、SEO 要件を満たしています。)*
-
 ## セットアップのテスト
 
 1. 参照したフォルダーに `skewed_noisy.jpg` を配置します。

@@ -140,8 +140,6 @@ A program pontosan azt csinálja, amit az eredeti négylépéses kódrészlet le
 
 ### ## Szöveg PNG felismerése Java OCR-rel
 
-Az első H2 fejléc tartalmazza az elsődleges kulcsszót, ezzel kielégítve az SEO követelményeket, miközben egyértelműen megfogalmazza a célt.
-
 #### 1. lépés – Kép betöltése OCR-hez (`load image ocr`)
 
 ```java

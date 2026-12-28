@@ -201,8 +201,6 @@ Uložte to jako `Program.cs`, obnovte NuGet balíčky (`dotnet add package Aspos
 
 ![Příklad Aspose OCR GPU zobrazující výstup konzole s počtem znaků](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Závěr
 
 Právě jste se naučili, jak využít **Aspose OCR GPU** pro bleskově rychlé *gpu text recognition* v C#. Inicializací engine pomocí `EnableGpu`, výběrem správného jazyka a ošetřením přechodových scénářů získáte robustní řešení, které funguje bez ohledu na to, zda je grafická karta přítomna.

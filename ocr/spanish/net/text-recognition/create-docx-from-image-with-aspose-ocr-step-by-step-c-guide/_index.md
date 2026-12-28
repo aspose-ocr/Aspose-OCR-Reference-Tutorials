@@ -184,7 +184,7 @@ Cada uno de estos se basa en los mismos conceptos centrales que cubrimos, por lo
 
 ## Vista visual  
 
-A continuación hay un diagrama simple del flujo de datos. El texto alternativo contiene intencionalmente la palabra clave principal para accesibilidad y SEO.
+A continuación hay un diagrama simple del flujo de datos.
 
 ![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
 

@@ -151,7 +151,7 @@ Nếu kết quả vẫn mờ, hãy cân nhắc điều chỉnh các tham số c�
 
 ## Bước 5 – Kiểm Tra Trực Quan: Trước & Sau (Tùy Chọn)
 
-Thấy mới tin. Dưới đây là một hình minh họa placeholder so sánh file gốc với phiên bản đã xử lý. Văn bản alt đề cập rõ ràng từ khóa chính cho SEO.
+Thấy mới tin. Dưới đây là một hình minh họa placeholder so sánh file gốc với phiên bản đã xử lý.
 
 *Nếu bạn chạy mã trên ảnh của mình, bạn sẽ nhận thấy sự cải thiện đáng kể trong khả năng đọc.*
 

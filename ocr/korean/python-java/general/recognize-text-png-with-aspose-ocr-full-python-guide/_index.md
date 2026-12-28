@@ -175,9 +175,9 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## 이미지 삽화
 
-Below is a tiny screenshot of the console output. The alt text contains the primary keyword, satisfying the SEO requirement.
+Below is a tiny screenshot of the console output.
 
-아래는 콘솔 출력의 작은 스크린샷입니다. alt 텍스트에 주요 키워드가 포함되어 SEO 요구사항을 충족합니다.
+아래는 콘솔 출력의 작은 스크린샷입니다.
 
 ![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
 

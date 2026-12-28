@@ -233,8 +233,6 @@ Si deseas una pista visual en el artículo, puedes incrustar una captura de pant
 
 ![Salida de consola del tutorial de OCR c# mostrando el texto extraído](/images/ocr-console.png)
 
-*El texto alternativo incluye la palabra clave principal para satisfacer SEO.*
-
 ## Preguntas comunes y casos límite
 
 **Q: ¿Funciona esto con PDFs?**  

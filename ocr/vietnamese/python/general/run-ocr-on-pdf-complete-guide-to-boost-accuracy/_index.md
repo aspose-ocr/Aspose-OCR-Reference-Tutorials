@@ -186,7 +186,7 @@ Chú ý cách phiên bản AI‑enhanced đã sửa các lỗi nhầm lẫn ch�
 
 ## Tùy chọn: Visualizing the Process
 
-Dưới đây là một sơ đồ đơn giản mô tả luồng xử lý. Văn bản thay thế (alt text) chứa từ khóa chính để đáp ứng SEO.
+Dưới đây là một sơ đồ đơn giản mô tả luồng xử lý.
 
 ![Sơ đồ mô tả các bước chạy OCR trên PDF và cải thiện độ chính xác OCR bằng một AI post‑processor](run-ocr-on-pdf-diagram.png)
 

@@ -201,8 +201,6 @@ Mentsd el `Program.cs` néven, állítsd vissza a NuGet csomagokat (`dotnet add 
 
 ![Aspose OCR GPU példa, amely a konzol kimenetét mutatja karakter számmal](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*A kép alt szövege tartalmazza az elsődleges kulcsszót a SEO‑hoz.*
-
 ## Összegzés
 
 Most megtanultad, hogyan használd a **Aspose OCR GPU**-t villámgyors *gpu text recognition*-hez C#-ban. A motor `EnableGpu`-val történő inicializálásával, a megfelelő nyelv kiválasztásával és a visszaesési helyzetek kezelésével egy robusztus megoldást kapsz, amely akkor is működik, ha nincs grafikus kártya.

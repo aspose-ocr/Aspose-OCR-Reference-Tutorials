@@ -198,8 +198,6 @@ public class OcrController : ControllerBase
 
 ## ビジュアル概要
 
-以下はフローの概略図です（主要キーワードは SEO 用に alt テキストに含まれています）：
-
 ![ocr マルチページ pdf 変換フローダイアグラム](/images/ocr-multi-page-pdf-flow.png "ocr マルチページ pdf 変換フロー")
 
 *この図は、PDF の読み込み → HTML 出力設定 → 認識 → ページごとの HTML 保存 を示しています。*

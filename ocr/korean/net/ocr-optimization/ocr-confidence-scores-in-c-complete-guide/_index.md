@@ -77,7 +77,7 @@ using Aspose.OCR.Models;
 
 ## 단계 2 – OCR 신뢰도 점수 및 OCR 경계 상자 가져오기
 
-이것이 튜토리얼의 핵심입니다. 각 인식된 문자에 **confidence score**와 **bounding box**(문자를 둘러싼 사각형)가 포함되도록 엔진을 구성합니다. H2 헤더 자체가 주요 키워드를 포함하고 있어 SEO 규칙을 만족합니다.
+이것이 튜토리얼의 핵심입니다. 각 인식된 문자에 **confidence score**와 **bounding box**(문자를 둘러싼 사각형)가 포함되도록 엔진을 구성합니다.
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

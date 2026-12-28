@@ -165,7 +165,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## Image illustration
 
-以下はコンソール出力の小さなスクリーンショットです。alt テキストに主要キーワードを含め、SEO 要件を満たしています。
+以下はコンソール出力の小さなスクリーンショットです。
 
 ![テキストPNG認識例](path/to/console_screenshot.png "OCRスクリプト実行後のコンソール出力 – テキストPNG認識")
 

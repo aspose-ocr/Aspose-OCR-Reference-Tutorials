@@ -170,8 +170,6 @@ Níže je jednoduchý diagram, který ukazuje tok zpracování **image to text j
 
 ![Diagram workflow image to text java – načtení obrázku, předzpracování (deskew, binarizace), OCR, výstup textu](image-to-text-java-workflow.png)
 
-*(Alt text obsahuje hlavní klíčové slovo, splňující požadavek na SEO.)*
-
 ## Testování nastavení
 
 1. Umístěte `skewed_noisy.jpg` do složky, na kterou odkazujete.

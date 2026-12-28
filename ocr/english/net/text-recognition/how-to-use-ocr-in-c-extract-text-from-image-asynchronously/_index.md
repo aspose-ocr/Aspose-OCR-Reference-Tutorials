@@ -40,7 +40,7 @@ If you’re missing any of those, grab the NuGet package with `dotnet add packag
 
 ## How to Use OCR: Step‑by‑Step Implementation
 
-Below we break the process into four logical steps. Each step has its own H2 header, and the first header repeats the primary keyword to satisfy SEO.
+Below we break the process into four logical steps.
 
 ### Step 1 – Initialize the OCR Engine (How to Use OCR)
 

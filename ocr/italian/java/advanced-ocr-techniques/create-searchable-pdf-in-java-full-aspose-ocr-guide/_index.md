@@ -189,8 +189,6 @@ Se hai anche bisogno del testo grezzo—per indicizzazione, analisi o sempliceme
 
 Di seguito trovi un semplice diagramma di flusso che associa ogni passo al relativo blocco di codice. Ti aiuta a visualizzare come il PDF di input attraversa il pre‑processing, l'OCR e infine diventa un documento ricercabile.
 
-*Il testo alternativo contiene la parola chiave principale per soddisfare la SEO dell'immagine.*
-
 ---
 
 ## Domande Frequenti & Casi Limite

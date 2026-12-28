@@ -152,7 +152,7 @@ Als het resultaat nog steeds wazig lijkt, overweeg dan de parameters van `Contra
 
 ## Stap 5 – Visuele Controle: Voor & Na (Optioneel)
 
-Zien is geloven. Hieronder staat een placeholder‑illustratie die het originele bestand vergelijkt met de verwerkte versie. De alt‑tekst vermeldt expliciet het primaire trefwoord voor SEO.
+Zien is geloven. Hieronder staat een placeholder‑illustratie die het originele bestand vergelijkt met de verwerkte versie.
 
 *Als je de code op je eigen afbeelding uitvoert, zul je dezelfde dramatische verbetering in leesbaarheid merken.*
 

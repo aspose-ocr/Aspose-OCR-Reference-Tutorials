@@ -196,8 +196,6 @@ Chạy test này xác nhận rằng hàm **fixes OCR errors** một cách nhất
 
 ## Hình minh họa
 
-Dưới đây là một bản phác thảo trực quan của pipeline (từ khóa chính xuất hiện trong alt text để SEO).
-
 ![Sơ đồ pipeline sửa lỗi OCR – hiển thị OCR thô đưa vào post‑processor thay thế số 0 bằng O]()
 
 ## Kết luận – Những gì chúng ta đã đạt được

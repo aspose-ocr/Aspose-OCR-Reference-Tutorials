@@ -199,7 +199,7 @@ DOCX file created.
 
 ## Visual Overview  
 
-下面是一张简易的数据流示意图。alt 文本特意包含主要关键词，以提升可访问性和 SEO。
+下面是一张简易的数据流示意图。
 
 ![显示图像输入 → Aspose OCR 引擎 → DOCX 输出（从图像创建 docx）的示意图](ocr-flow.png "OCR 流程 – 从图像创建 docx")
 

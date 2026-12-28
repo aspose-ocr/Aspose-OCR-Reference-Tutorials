@@ -160,7 +160,7 @@ If the result still looks fuzzy, consider tweaking the `ContrastEnhancementFilte
 
 ## Step 5 – 시각적 확인: 전후 (선택 사항)
 
-Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
+Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version.
 
 보는 것이 믿는 것입니다. 아래는 원본 파일과 처리된 버전을 비교하는 자리표시자 이미지입니다. alt‑text는 SEO를 위해 주요 키워드를 명시적으로 언급합니다.
 

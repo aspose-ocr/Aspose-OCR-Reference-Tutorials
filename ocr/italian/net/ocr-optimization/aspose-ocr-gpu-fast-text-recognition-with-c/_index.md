@@ -201,8 +201,6 @@ Salva questo file come `Program.cs`, ripristina i pacchetti NuGet (`dotnet add p
 
 ![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*Image alt text includes the primary keyword for SEO.*
-
 ## Conclusione
 
 Hai appena imparato a sfruttare **Aspose OCR GPU** per un *gpu text recognition* fulmineo in C#. Inizializzando il motore con `EnableGpu`, scegliendo la lingua corretta e gestendo gli scenari di fallback, ottieni una soluzione robusta che funziona sia con che senza scheda grafica.  

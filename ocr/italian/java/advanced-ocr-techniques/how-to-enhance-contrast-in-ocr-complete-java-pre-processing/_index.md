@@ -153,7 +153,7 @@ Se il risultato è ancora sfocato, considera di regolare i parametri di `Contras
 
 ## Passo 5 – Controllo visivo: Prima & Dopo (Opzionale)
 
-Vedere è credere. Di seguito trovi un'illustrazione segnaposto che confronta il file originale con la versione elaborata. Il testo alternativo menziona esplicitamente la parola chiave principale per la SEO.
+Vedere è credere. Di seguito trovi un'illustrazione segnaposto che confronta il file originale con la versione elaborata.
 
 *Se esegui il codice sulla tua immagine, noterai lo stesso notevole aumento di leggibilità.*
 

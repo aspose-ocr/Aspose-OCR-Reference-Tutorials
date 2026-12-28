@@ -209,8 +209,6 @@ Si te gusta ver la salida OCR superpuesta sobre la imagen original, muchas bibli
 
 ![Resultado de OCR manuscrito mostrando cajas delimitadoras alrededor de palabras reconocidas – convertir nota manuscrita a texto](/images/handwritten_ocr_result.png)
 
-*El texto alternativo incluye la palabra clave principal para SEO.*
-
 ## Preguntas frecuentes
 
 **P: ¿Esto funciona en tabletas o fotos tomadas con un teléfono?**  

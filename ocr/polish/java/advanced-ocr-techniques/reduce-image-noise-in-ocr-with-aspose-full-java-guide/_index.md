@@ -173,8 +173,6 @@ Jeśli oryginalny obraz był zaszumiony, zauważysz znacznie mniej zniekształco
 
 [Przykładowy obraz wejściowy pokazujący szum przed przetwarzaniem – przykład redukcji szumu obrazu](https://example.com/images/noisy-scan.png "redukcja szumu obrazu")
 
-Tekst alternatywny powyżej zawiera **główne słowo kluczowe**, spełniając wymagania SEO oraz opisując obraz dla dostępności.
-
 ## Najczęściej zadawane pytania (FAQ)
 
 **Q: Jak dużo redukcji szumu jest za dużo?**  

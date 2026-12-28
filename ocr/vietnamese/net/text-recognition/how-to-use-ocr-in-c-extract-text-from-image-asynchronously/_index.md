@@ -42,7 +42,7 @@ Nếu bạn thiếu bất kỳ mục nào ở trên, hãy tải gói NuGet bằn
 
 ## Cách sử dụng OCR: Triển khai từng bước
 
-Dưới đây chúng tôi chia quy trình thành bốn bước logic. Mỗi bước có tiêu đề H2 riêng, và tiêu đề đầu tiên lặp lại từ khóa chính để đáp ứng SEO.
+Dưới đây chúng tôi chia quy trình thành bốn bước logic.
 
 ### Bước 1 – Khởi tạo OCR Engine (Cách sử dụng OCR)
 

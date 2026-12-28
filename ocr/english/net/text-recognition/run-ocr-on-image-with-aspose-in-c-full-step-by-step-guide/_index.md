@@ -158,7 +158,7 @@ Now you’ve not only **run OCR on image** but also created a reusable pipeline 
 
 ## Visual Reference
 
-Below is a placeholder screenshot of the console output. The alt text intentionally contains the primary keyword for SEO purposes.
+Below is a placeholder screenshot of the console output.
 
 ![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
 

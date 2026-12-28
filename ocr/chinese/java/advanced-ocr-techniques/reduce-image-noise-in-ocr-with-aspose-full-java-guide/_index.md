@@ -170,8 +170,6 @@ Thank you for your business!
 
 [示例输入图像，显示处理前的噪声 – 降低图像噪声示例](https://example.com/images/noisy-scan.png "reduce image noise")
 
-上述 alt 文本包含 **primary keyword**，满足 SEO 要求，同时为可访问性描述了图像。
-
 ## 常见问题解答 (FAQs)
 
 **Q: 降噪程度过多会怎样？**  

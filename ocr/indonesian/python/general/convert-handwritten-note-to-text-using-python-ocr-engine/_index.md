@@ -210,8 +210,6 @@ Jika Anda suka melihat output OCR ditumpangkan pada gambar asli, banyak perpusta
 
 ![Handwritten OCR result showing bounding boxes around recognized words – convert handwritten note to text](/images/handwritten_ocr_result.png)
 
-*Alt text includes the primary keyword for SEO.*
-
 ## Pertanyaan yang Sering Diajukan
 
 **T: Apakah ini bekerja pada tablet atau foto yang diambil dengan ponsel?**  

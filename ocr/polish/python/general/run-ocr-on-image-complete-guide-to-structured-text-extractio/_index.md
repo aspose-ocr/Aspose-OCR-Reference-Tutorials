@@ -152,8 +152,6 @@ img.show()
 
 ![uruchom OCR na obrazie – przykład z bounding boxami](/images/ocr-bounding-boxes.png "uruchom OCR na obrazie – nakładka z bounding boxami")
 
-Tekst alternatywny powyżej zawiera **główne słowo kluczowe**, spełniając wymóg SEO dla atrybutów alt obrazów.
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction

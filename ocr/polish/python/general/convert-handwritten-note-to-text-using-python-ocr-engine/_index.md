@@ -205,8 +205,6 @@ Jeśli lubisz zobaczyć wynik OCR nałożony na oryginalny obraz, wiele bibliote
 
 ![Wynik OCR odręcznego pokazujący ramki wokół rozpoznanych słów – convert handwritten note to text](/images/handwritten_ocr_result.png)
 
-*Alt text zawiera główne słowo kluczowe dla SEO.*
-
 ## Najczęściej zadawane pytania
 
 **Q: Czy to działa na tabletach lub zdjęciach zrobionych telefonem?**  

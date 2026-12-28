@@ -198,8 +198,6 @@ class Program
 
 ![Aspose OCR GPU 示例，显示带字符计数的控制台输出](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*图片 alt 文本已包含主要关键词以提升 SEO。*
-
 ## 结论
 
 你已经学会如何在 C# 中利用 **Aspose OCR GPU** 实现闪电般的 *gpu 文本识别*。通过 `EnableGpu` 初始化引擎、选择正确的语言并处理回退场景，你将得到一个在有无显卡情况下都能稳健运行的解决方案。

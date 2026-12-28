@@ -138,8 +138,6 @@ Le programme fait exactement ce que le fragment original en quatre étapes décr
 
 ### ## Reconnaître le PNG texte avec Java OCR
 
-Le premier en-tête H2 contient le mot‑clé principal, répondant aux exigences SEO tout en indiquant clairement l’objectif.
-
 #### Étape 1 – Charger l’image pour l’OCR (`load image ocr`)
 
 ```java

@@ -152,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-The alt text above contains the **primary keyword**, satisfying the SEO requirement for image alt attributes.
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction

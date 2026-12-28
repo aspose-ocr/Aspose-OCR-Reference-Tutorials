@@ -185,8 +185,6 @@ Total Amount: $1,234.56
 
 ## Optional: Visualizing the Process
 
-ด้านล่างเป็นแผนภาพง่าย ๆ ที่สรุปขั้นตอนการทำงาน ข้อความแทนที่ (alt text) มีคีย์เวิร์ดหลักเพื่อรองรับ SEO
-
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 
 ---

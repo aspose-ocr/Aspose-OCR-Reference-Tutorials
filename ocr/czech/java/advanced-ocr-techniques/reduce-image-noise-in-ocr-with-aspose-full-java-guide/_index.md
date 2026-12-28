@@ -178,8 +178,6 @@ Pokud byl původní obrázek šumivý, všimnete si mnohem méně zkreslených z
 
 [Ukázkový vstupní obrázek ukazující šum před zpracováním – příklad snížení šumu obrázku](https://example.com/images/noisy-scan.png "snížení šumu obrázku")
 
-Výše uvedený alt text obsahuje **primární klíčové slovo**, což vyhovuje SEO a zároveň popisuje obrázek pro přístupnost.
-
 ## Často kladené otázky (FAQ)
 
 **Q: Jak moc snížení šumu je příliš mnoho?**  

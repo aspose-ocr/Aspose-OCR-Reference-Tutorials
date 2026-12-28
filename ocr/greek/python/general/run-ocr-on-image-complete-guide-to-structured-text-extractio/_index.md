@@ -152,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Το alt κείμενο παραπάνω περιέχει τη **primary keyword**, ικανοποιώντας την απαίτηση SEO για τα alt attributes των εικόνων.
-
 ---
 
 ## Γιατί η Structured OCR Recognition Υπερισχύει της Απλής Εξαγωγής Κειμένου

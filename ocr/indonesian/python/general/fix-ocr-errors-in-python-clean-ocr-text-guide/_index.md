@@ -199,8 +199,6 @@ Menjalankan tes ini mengonfirmasi bahwa fungsi **memperbaiki kesalahan OCR** sec
 
 ## Ilustrasi Gambar
 
-Berikut adalah sketsa visual dari pipeline (kata kunci utama muncul di teks alt untuk SEO).
-
 ![Diagram pipeline perbaikan kesalahan OCR – menunjukkan OCR mentah yang masuk ke post‑processor yang mengganti nol dengan O]()
 
 ## Kesimpulan – Apa yang Kami Capai

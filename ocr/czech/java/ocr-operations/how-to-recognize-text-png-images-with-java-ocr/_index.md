@@ -138,8 +138,6 @@ Program dělá přesně to, co popisoval původní čtyřkrokový úryvek, ale p
 
 ### ## Rozpoznání textového PNG pomocí Java OCR
 
-První H2 nadpis obsahuje primární klíčové slovo, splňuje SEO požadavky a jasně uvádí cíl.
-
 #### Krok 1 – Načtení obrázku pro OCR (`load image ocr`)
 
 ```java

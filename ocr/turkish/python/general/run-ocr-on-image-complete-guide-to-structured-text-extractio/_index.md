@@ -152,8 +152,6 @@ img.show()
 
 ![run OCR on image örneği, sınırlama kutularını gösteriyor](/images/ocr-bounding-boxes.png "run OCR on image – sınırlama kutusu katmanı")
 
-Yukarıdaki alt metin **primary keyword** içerir ve görüntü alt öznitelikleri için SEO gereksinimini karşılar.
-
 ---
 
 ## Neden Yapılandırılmış OCR Tanıma, Basit Metin Çıkarma'dan Daha İyi

@@ -187,7 +187,7 @@ Remarquez comment la version améliorée par l’IA a corrigé les confusions de
 
 ## Optionnel : Visualiser le processus
 
-Voici un diagramme simple qui décrit le flux. Le texte alternatif contient le mot‑clé principal pour satisfaire le SEO.
+Voici un diagramme simple qui décrit le flux.
 
 ![Diagramme montrant les étapes pour exécuter OCR sur PDF et améliorer la précision OCR avec un post‑processeur IA](run-ocr-on-pdf-diagram.png)
 

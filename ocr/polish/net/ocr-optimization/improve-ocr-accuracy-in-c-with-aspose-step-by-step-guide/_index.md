@@ -137,7 +137,7 @@ Jeśli wynik zawiera niechciane symbole, sprawdź ponownie, czy włączyłeś w�
 
 ## Przegląd wizualny (opcjonalnie)
 
-Jeśli wolisz szybki diagram przepływu, zobacz obraz poniżej. Tekst alternatywny zawiera nasze główne słowo kluczowe, spełniając wymagania SEO.
+Jeśli wolisz szybki diagram przepływu, zobacz obraz poniżej.
 
 ![Diagram przepływu poprawy dokładności OCR](/images/ocr-accuracy-flow.png "Diagram pokazujący kroki poprawy dokładności OCR")
 

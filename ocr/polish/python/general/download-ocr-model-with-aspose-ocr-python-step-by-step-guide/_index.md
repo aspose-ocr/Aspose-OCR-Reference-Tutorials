@@ -143,8 +143,6 @@ Poniżej prosty diagram ilustrujący przepływ od konfiguracji do gotowego do u�
 
 ![diagram przepływu pobierania modelu OCR pokazujący konfigurację, automatyczne pobranie i lokalną ścieżkę](/images/download-ocr-model-flow.png)
 
-*Tekst alternatywny zawiera główne słowo kluczowe dla SEO.*
-
 ---
 
 ## Typowe warianty i jak sobie z nimi radzić

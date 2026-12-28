@@ -231,8 +231,6 @@ Yes—`ocrEngine.RecognizeWithDetails()` returns a collection of `OcrResult` obj
 
 <img src="https://example.com/ocr-output.png" alt="Run OCR on PNG example output showing extracted invoice text">
 
-*Alt text includes the primary keyword, satisfying SEO requirements.*
-
 ---
 
 ## Conclusion

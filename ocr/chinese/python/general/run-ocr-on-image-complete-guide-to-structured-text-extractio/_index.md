@@ -150,8 +150,6 @@ img.show()
 
 ![run OCR on image 示例，显示边界框](/images/ocr-bounding-boxes.png "run OCR on image – 边界框覆盖")
 
-上面的 alt 文本包含了**primary keyword**，满足图片 alt 属性的 SEO 要求。
-
 ---
 
 ## 为什么 Structured OCR Recognition 优于简单文本提取

@@ -200,8 +200,6 @@ Lưu lại dưới tên `Program.cs`, khôi phục các gói NuGet (`dotnet add 
 
 ![Ví dụ Aspose OCR GPU hiển thị đầu ra console với số ký tự](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*Văn bản thay thế ảnh bao gồm từ khóa chính cho SEO.*
-
 ## Kết luận
 
 Bạn vừa học cách khai thác **Aspose OCR GPU** để thực hiện *gpu text recognition* siêu nhanh trong C#. Bằng cách khởi tạo engine với `EnableGpu`, chọn ngôn ngữ phù hợp, và xử lý các kịch bản fallback, bạn có được một giải pháp mạnh mẽ hoạt động dù có hay không có card đồ họa.

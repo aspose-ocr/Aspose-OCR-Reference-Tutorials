@@ -78,7 +78,7 @@ Ces espaces de noms vous donnent accès à `OcrEngine`, `OcrOptions` et aux type
 
 ## Étape 2 – Obtenir les scores de confiance OCR et les boîtes englobantes OCR
 
-C’est le cœur du tutoriel. Nous configurerons le moteur afin que chaque caractère reconnu soit accompagné d’un **score de confiance** et d’une **boîte englobante** (le rectangle qui entoure le glyphe). L’en‑tête H2 elle‑même contient le mot‑clé principal, respectant la règle SEO.
+C’est le cœur du tutoriel. Nous configurerons le moteur afin que chaque caractère reconnu soit accompagné d’un **score de confiance** et d’une **boîte englobante** (le rectangle qui entoure le glyphe).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

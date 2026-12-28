@@ -168,8 +168,6 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 ![image to text java 워크플로우 다이어그램 – 이미지 로드, 전처리(디스크윙, 이진화), OCR, 텍스트 출력](image-to-text-java-workflow.png)
 
-*(대체 텍스트에 주요 키워드가 포함되어 SEO 요구사항을 충족합니다.)*
-
 ## Testing Your Setup
 
 1. `skewed_noisy.jpg`를 참조한 폴더에 배치합니다.

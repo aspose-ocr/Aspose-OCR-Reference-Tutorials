@@ -78,7 +78,7 @@ Questi namespace ti danno accesso a `OcrEngine`, `OcrOptions` e ai tipi di risul
 
 ## Passo 2 – Ottieni i punteggi di confidenza OCR e i bounding boxes OCR
 
-Questo è il cuore del tutorial. Configureremo il motore in modo che ogni carattere riconosciuto venga restituito con un **punteggio di confidenza** e un **bounding box** (il rettangolo che racchiude il glifo). L’intestazione H2 stessa contiene la parola chiave principale, soddisfacendo la regola SEO.
+Questo è il cuore del tutorial. Configureremo il motore in modo che ogni carattere riconosciuto venga restituito con un **punteggio di confidenza** e un **bounding box** (il rettangolo che racchiude il glifo).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

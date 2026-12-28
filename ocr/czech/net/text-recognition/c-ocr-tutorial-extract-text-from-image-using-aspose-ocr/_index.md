@@ -230,8 +230,6 @@ Pokud chcete v článku vizuální nápovědu, můžete vložit snímek obrazovk
 
 ![c# OCR tutorial konzolový výstup zobrazující extrahovaný text](/images/ocr-console.png)
 
-*Alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Časté otázky a okrajové případy
 
 **Q: Funguje to i na PDF?**  

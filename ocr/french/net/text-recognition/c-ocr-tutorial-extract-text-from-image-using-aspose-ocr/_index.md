@@ -233,8 +233,6 @@ Si vous souhaitez ajouter un indice visuel dans l'article, vous pouvez intégrer
 
 ![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
 
-*Le texte alternatif inclut le mot‑clé principal pour satisfaire le SEO.*
-
 ## Questions fréquentes et cas particuliers
 
 **Q : Cela fonctionne‑t‑il sur les PDF ?**  

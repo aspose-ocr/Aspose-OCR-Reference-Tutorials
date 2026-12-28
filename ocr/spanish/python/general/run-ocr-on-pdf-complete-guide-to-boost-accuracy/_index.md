@@ -186,7 +186,7 @@ Observa cómo la versión mejorada por IA corrigió los errores de mezcla de cer
 
 ## Opcional: Visualizar el proceso
 
-A continuación hay un diagrama sencillo que describe el flujo. El texto alternativo contiene la palabra clave principal para satisfacer SEO.
+A continuación hay un diagrama sencillo que describe el flujo.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 

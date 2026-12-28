@@ -195,8 +195,6 @@ test_correct_ocr_errors()
 
 ## Image Illustration
 
-以下はパイプラインのビジュアルスケッチです（SEO 用に主要キーワードが alt テキストに含まれています）。
-
 ![OCR エラー修正パイプライン図 – 生 OCR がゼロを O に置き換えるポストプロセッサへ流れる様子]()
 
 ## Conclusion – What We Achieved

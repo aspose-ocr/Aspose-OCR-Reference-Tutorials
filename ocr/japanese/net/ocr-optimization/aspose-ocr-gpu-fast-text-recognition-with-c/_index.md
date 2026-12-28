@@ -198,8 +198,6 @@ class Program
 
 ![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*画像の alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ## 結論
 
 **Aspose OCR GPU** を活用して、C# で lightning‑fast *gpu text recognition* を実現する方法を学びました。`EnableGpu` でエンジンを初期化し、適切な言語を選択し、フォールバックシナリオに備えることで、GPU が有る環境でも無い環境でも堅牢に動作するソリューションが手に入ります。

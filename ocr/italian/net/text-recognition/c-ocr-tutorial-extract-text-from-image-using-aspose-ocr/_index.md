@@ -232,8 +232,6 @@ Se desideri un'indicazione visiva nell'articolo, puoi inserire uno screenshot de
 
 ![output della console del tutorial OCR c# che mostra il testo estratto](/images/ocr-console.png)
 
-*Il testo alternativo include la parola chiave principale per soddisfare la SEO.*
-
 ## Domande Frequenti & Casi Limite
 
 **Q: Funziona su PDF?**  

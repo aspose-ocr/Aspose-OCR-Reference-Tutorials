@@ -213,7 +213,7 @@ Nếu không có GPU, bạn sẽ thấy “CPU” ở dòng cuối.
 
 ## Tổng Quan Trực Quan
 
-Dưới đây là sơ đồ nhanh về luồng dữ liệu—from tải PNG tới nhận lại văn bản thuần. Văn bản alt của ảnh chứa từ khóa chính cho SEO.
+Dưới đây là sơ đồ nhanh về luồng dữ liệu—from tải PNG tới nhận lại văn bản thuần.
 
 ![luồng công việc aspose ocr gpu – tải hình ảnh, bật GPU, nhận dạng văn bản]  
 

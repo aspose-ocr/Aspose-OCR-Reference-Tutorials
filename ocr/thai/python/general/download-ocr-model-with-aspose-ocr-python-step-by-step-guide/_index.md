@@ -141,8 +141,6 @@ Model is ready at: C:\ocr_models\openai_gpt2
 
 ![แผนภาพการไหลของการดาวน์โหลดโมเดล ocr แสดงการตั้งค่า, การดาวน์โหลดอัตโนมัติ, และเส้นทางในเครื่อง](/images/download-ocr-model-flow.png)
 
-*ข้อความแทนภาพรวมถึงคีย์เวิร์ดหลักสำหรับ SEO.*
-
 ---
 
 ## Common Variations & How to Handle Them

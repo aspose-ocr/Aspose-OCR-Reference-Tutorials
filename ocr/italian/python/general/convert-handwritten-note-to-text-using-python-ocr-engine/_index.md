@@ -208,8 +208,6 @@ Se ti piace vedere l'output OCR sovrapposto all'immagine originale, molte librer
 
 ![Risultato OCR della scrittura a mano che mostra i riquadri intorno alle parole riconosciute – convert handwritten note to text](/images/handwritten_ocr_result.png)
 
-*Il testo alternativo include la parola chiave principale per SEO.*
-
 ## Domande frequenti
 
 **D: Funziona su tablet o foto scattate con il telefono?**  

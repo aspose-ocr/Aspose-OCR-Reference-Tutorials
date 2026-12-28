@@ -199,8 +199,6 @@ public class OcrController : ControllerBase
 
 ## ภาพรวมแบบภาพ
 
-ด้านล่างเป็นแผนผังของกระบวนการ (คีย์เวิร์ดหลักปรากฏในข้อความ alt เพื่อ SEO):
-
 ![แผนผังการแปลง ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "แผนผังการแปลง ocr multi page pdf")
 
 *แผนผังแสดง: โหลด PDF → ตั้งค่าเอาต์พุตเป็น HTML → Recognize → บันทึก HTML แยกตามหน้า*

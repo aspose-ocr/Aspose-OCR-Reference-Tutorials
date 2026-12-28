@@ -138,8 +138,6 @@ The program does exactly what the original four‑step snippet described, but it
 
 ### ## Recognize text PNG with Java OCR
 
-The first H2 header contains the primary keyword, satisfying SEO requirements while clearly stating the goal.
-
 #### Step 1 – Load the image for OCR (`load image ocr`)
 
 ```java

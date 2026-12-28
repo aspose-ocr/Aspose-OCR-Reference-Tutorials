@@ -187,7 +187,7 @@ Zauważ, że wersja ulepszona przez AI naprawiła pomyłki typu zero‑litera (`
 
 ## Opcjonalnie: Wizualizacja procesu
 
-Poniżej prosty diagram ilustrujący przepływ. Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.
+Poniżej prosty diagram ilustrujący przepływ.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 

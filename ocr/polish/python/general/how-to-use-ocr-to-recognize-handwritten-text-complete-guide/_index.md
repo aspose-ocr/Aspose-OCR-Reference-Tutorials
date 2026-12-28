@@ -131,7 +131,7 @@ else:
 
 ## Przegląd wizualny
 
-Poniżej znajduje się obraz zastępczy ilustrujący przepływ pracy — od sfotografowanej notatki do czystego tekstu. Tekst alternatywny zawiera główne słowo kluczowe, co sprawia, że obraz jest przyjazny SEO.
+Poniżej znajduje się obraz zastępczy ilustrujący przepływ pracy — od sfotografowanej notatki do czystego tekstu.
 
 ![jak używać OCR na obrazie notatki odręcznej](/images/handwritten_ocr_flow.png "jak używać OCR na obrazie notatki odręcznej")
 

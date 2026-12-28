@@ -274,9 +274,9 @@ Run the program with `dotnet run` and you’ll see the Arabic text printed to th
 
 ## 시각적 요약
 
-Below is a placeholder screenshot that illustrates the console output. The **alt text** includes the primary keyword for SEO compliance.
+Below is a placeholder screenshot that illustrates the console output.
 
-아래는 콘솔 출력 예시를 보여주는 자리표시자 스크린샷입니다. **alt 텍스트**에는 SEO 준수를 위한 주요 키워드가 포함되어 있습니다.
+아래는 콘솔 출력 예시를 보여주는 자리표시자 스크린샷입니다. **
 
 ![convert image to text example – console showing Arabic OCR result](convert-image-to-text-example.png)
 

@@ -184,7 +184,7 @@ Chacune de ces options s’appuie sur les mêmes concepts fondamentaux que nous 
 
 ## Vue d’ensemble visuelle  
 
-Voici un diagramme simple du flux de données. Le texte alternatif contient intentionnellement le mot‑clé principal pour l’accessibilité et le SEO.
+Voici un diagramme simple du flux de données.
 
 ![Diagramme montrant l'entrée d'image → moteur Aspose OCR → sortie DOCX (créer docx à partir d'image)](ocr-flow.png "OCR flow – create docx from image")  
 

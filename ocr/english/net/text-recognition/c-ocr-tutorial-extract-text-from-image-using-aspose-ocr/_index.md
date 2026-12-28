@@ -234,8 +234,6 @@ If you’d like a visual cue in the article, you can embed a screenshot of the c
 
 ![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ## Common Questions & Edge Cases
 
 **Q: Does this work on PDFs?**  

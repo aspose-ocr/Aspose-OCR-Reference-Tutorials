@@ -169,7 +169,7 @@ A kötegelt feldolgozás gyakori valós helyzet, amikor **extract text from imag
 
 ## Képi illusztráció
 
-Az alábbiakban egy apró képernyőfotó látható a konzolkimenetről. Az alt szöveg tartalmazza az elsődleges kulcsszót, ezzel teljesítve az SEO követelményt.
+Az alábbiakban egy apró képernyőfotó látható a konzolkimenetről.
 
 ![recognize text png példa](path/to/console_screenshot.png "Konzolkimenet az OCR szkript futtatása után – recognize text png")
 

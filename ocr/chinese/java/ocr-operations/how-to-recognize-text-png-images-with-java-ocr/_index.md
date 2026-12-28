@@ -134,8 +134,6 @@ Hello World
 
 ### ## 使用 Java OCR 识别文本 PNG
 
-第一个 H2 标题包含主要关键词，满足 SEO 要求，同时清晰阐述目标。
-
 #### 步骤 1 – 加载用于 OCR 的图像（`load image ocr`）
 
 ```java

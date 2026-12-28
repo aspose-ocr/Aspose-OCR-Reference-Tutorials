@@ -186,7 +186,7 @@ Perhatikan bagaimana versi yang ditingkatkan AI memperbaiki kesalahan huruf nol 
 
 ## Opsional: Memvisualisasikan Proses
 
-Di bawah ini diagram sederhana yang menggambarkan alur. Teks alt berisi kata kunci utama untuk memenuhi SEO.
+Di bawah ini diagram sederhana yang menggambarkan alur.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 

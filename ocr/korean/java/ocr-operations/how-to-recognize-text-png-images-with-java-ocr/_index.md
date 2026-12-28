@@ -136,8 +136,6 @@ Hello World
 
 ### ## Java OCR로 텍스트 PNG 인식
 
-첫 번째 H2 헤더에는 주요 키워드가 포함되어 SEO 요구 사항을 충족하면서 목표를 명확히 제시합니다.
-
 #### Step 1 – OCR을 위한 이미지 로드 (`load image ocr`)
 
 ```java

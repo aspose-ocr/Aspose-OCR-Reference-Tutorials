@@ -170,8 +170,6 @@ Hieronder staat een eenvoudige diagram die de stroom van **image to text java** 
 
 ![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
 
-*(De alt‑tekst bevat het primaire trefwoord, wat voldoet aan de SEO‑vereiste.)*
-
 ## Je setup testen
 
 1. Plaats `skewed_noisy.jpg` in de map die je hebt opgegeven.

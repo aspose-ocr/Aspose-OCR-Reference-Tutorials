@@ -178,8 +178,6 @@ Om den ursprungliga bilden var brusig kommer du att märka betydligt färre för
 
 [Exempel på inmatningsbild som visar brus före bearbetning – exempel på brusreducering](https://example.com/images/noisy-scan.png "reducera bildbrus")
 
-Alt‑texten ovan innehåller **primary keyword**, vilket uppfyller SEO‑krav samtidigt som den beskriver bilden för tillgänglighet.
-
 ## Vanliga frågor (FAQ)
 
 **Q: Hur mycket brusreducering är för mycket?**  

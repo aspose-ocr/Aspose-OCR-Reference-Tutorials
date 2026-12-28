@@ -145,7 +145,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 ## ビジュアルリファレンス
 
-以下はコンソール出力のプレースホルダー画像です。alt テキストには SEO 用に主要キーワードを意図的に含めています。
+以下はコンソール出力のプレースホルダー画像です。
 
 ![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
 

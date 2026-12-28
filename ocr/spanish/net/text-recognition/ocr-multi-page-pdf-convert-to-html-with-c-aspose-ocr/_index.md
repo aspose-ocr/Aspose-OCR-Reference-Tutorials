@@ -199,8 +199,6 @@ Ahora cualquier cliente puede enviar un PDF mediante POST y recibir un arreglo d
 
 ## Visual Overview
 
-A continuación se muestra un esquema del flujo (la palabra clave principal aparece en el texto alternativo para SEO):
-
 ![diagrama de flujo de conversión de ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "flujo de conversión de ocr multi page pdf")
 
 *El diagrama muestra: Cargar PDF → Establecer salida HTML → Recognize → Guardar HTML por página.*

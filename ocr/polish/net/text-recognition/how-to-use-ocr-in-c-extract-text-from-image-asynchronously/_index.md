@@ -40,7 +40,7 @@ Jeśli czegoś brakuje, pobierz pakiet NuGet poleceniem `dotnet add package Aspo
 
 ## Jak używać OCR: Implementacja krok po kroku
 
-Poniżej dzielimy proces na cztery logiczne kroki. Każdy krok ma własny nagłówek H2, a pierwszy nagłówek powtarza główne słowo kluczowe, aby spełnić wymagania SEO.
+Poniżej dzielimy proces na cztery logiczne kroki.
 
 ### Krok 1 – Inicjalizacja silnika OCR (How to Use OCR)
 

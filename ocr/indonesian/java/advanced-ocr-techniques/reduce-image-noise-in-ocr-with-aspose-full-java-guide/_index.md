@@ -172,8 +172,6 @@ Jika gambar asli berisik, Anda akan melihat jauh lebih sedikit karakter kacau di
 
 [Contoh gambar input yang menunjukkan noise sebelum pemrosesan – contoh mengurangi noise gambar](https://example.com/images/noisy-scan.png "mengurangi noise gambar")
 
-Teks alt di atas berisi **kata kunci utama**, memenuhi SEO sekaligus mendeskripsikan gambar untuk aksesibilitas.
-
 ## Pertanyaan yang Sering Diajukan (FAQ)
 
 **Q: Seberapa banyak pengurangan noise yang terlalu banyak?**  

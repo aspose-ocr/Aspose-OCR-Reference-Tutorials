@@ -132,7 +132,7 @@ else:
 
 ## Visual Overview
 
-Below is a placeholder image that illustrates the workflow—from a photographed note to clean text. The alt text contains the primary keyword, making the image SEO‑friendly.
+Below is a placeholder image that illustrates the workflow—from a photographed note to clean text.
 
 ![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
 

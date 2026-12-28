@@ -170,8 +170,6 @@ Dưới đây là một sơ đồ đơn giản thể hiện luồng xử lý t�
 
 ![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
 
-*(Văn bản alt chứa từ khóa chính, đáp ứng yêu cầu SEO.)*
-
 ## Kiểm Tra Cấu Hình Của Bạn
 
 1. Đặt `skewed_noisy.jpg` vào thư mục bạn đã tham chiếu.

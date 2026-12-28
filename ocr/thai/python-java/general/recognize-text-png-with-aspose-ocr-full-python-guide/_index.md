@@ -167,8 +167,6 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## ภาพประกอบ
 
-ด้านล่างเป็นภาพหน้าจอขนาดเล็กของผลลัพธ์คอนโซล ข้อความ alt มีคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับข้อกำหนด SEO
-
 ![ตัวอย่างการ recognize text png](path/to/console_screenshot.png "ผลลัพธ์คอนโซลหลังรันสคริปต์ OCR – recognize text png")
 
 ---

@@ -160,7 +160,7 @@ Ahora no solo has **ejecutado OCR en una imagen**, sino que también has creado 
 
 ## Referencia Visual
 
-A continuación se muestra una captura de pantalla de marcador de posición de la salida de la consola. El texto alternativo contiene intencionalmente la palabra clave principal para fines de SEO.
+A continuación se muestra una captura de pantalla de marcador de posición de la salida de la consola.
 
 ![Ejemplo de salida de OCR en imagen](example.png "OCR en imagen – resultado de consola mostrando texto hindi reconocido")
 

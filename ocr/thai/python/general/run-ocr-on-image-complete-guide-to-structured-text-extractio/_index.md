@@ -152,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-ข้อความ alt ด้านบนมี **primary keyword** อยู่แล้ว เพื่อตรงตามข้อกำหนด SEO ของ attribute alt รูปภาพ
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction

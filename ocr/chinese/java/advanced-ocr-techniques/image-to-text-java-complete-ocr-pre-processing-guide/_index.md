@@ -167,8 +167,6 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 ![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
 
-（alt 文本包含主要关键词，满足 SEO 要求。）
-
 ## 测试你的环境
 
 1. 将 `skewed_noisy.jpg` 放置在你引用的文件夹中。

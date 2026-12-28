@@ -201,8 +201,6 @@ public class OcrController : ControllerBase
 
 ## Οπτική Επισκόπηση
 
-Below is a schematic of the flow (primary keyword appears in the alt text for SEO):
-
 ![Διάγραμμα ροής μετατροπής ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "ροή μετατροπής ocr multi page pdf")
 
 *Το διάγραμμα δείχνει: Φόρτωση PDF → Ορισμός εξόδου HTML → Recognize → Αποθήκευση HTML ανά σελίδα.*

@@ -207,7 +207,7 @@ Aspose OCR can work on a bitmap extracted from a PDF. Convert the page to an ima
 
 ![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
 
-The screenshot above shows the console output after running the full example. The alt text includes the primary keyword, satisfying SEO requirements.
+The screenshot above shows the console output after running the full example.
 
 ## Frequently Asked Questions
 

@@ -169,7 +169,7 @@ Le traitement par lots est un scénario réel courant lorsque vous devez **extra
 
 ## Illustration d'image
 
-Ci‑dessous se trouve une petite capture d'écran de la sortie console. Le texte alt contient le mot‑clé principal, répondant à l'exigence SEO.
+Ci‑dessous se trouve une petite capture d'écran de la sortie console.
 
 ![exemple recognize text png](path/to/console_screenshot.png "Sortie console après exécution du script OCR – recognize text png")
 

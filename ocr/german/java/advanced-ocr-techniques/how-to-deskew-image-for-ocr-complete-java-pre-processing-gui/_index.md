@@ -201,8 +201,6 @@ If you’d like to see the cleaned image before OCR, you can export it:
 
 [Beispiel für das Entneigen eines Bildes](https://example.com/cleaned_form.png "Ergebnis des Entneigens eines Bildes mit Aspose OCR")
 
-The **alt text** includes the primary keyword, satisfying the SEO requirement and helping screen readers.
-
 ## Zusammenfassung – was wir behandelt haben  
 
 - **Wie man ein Bild entneigt** using `DeskewFilter`.  

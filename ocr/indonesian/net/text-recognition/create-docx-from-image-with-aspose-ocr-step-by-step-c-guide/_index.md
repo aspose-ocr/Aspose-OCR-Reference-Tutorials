@@ -184,7 +184,7 @@ Setiap hal ini dibangun di atas konsep inti yang sama yang telah kami bahas, jad
 
 ## Gambaran Visual  
 
-Di bawah ini adalah diagram sederhana alur data. Teks alt sengaja berisi kata kunci utama untuk aksesibilitas dan SEO.
+Di bawah ini adalah diagram sederhana alur data.
 
 ![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
 

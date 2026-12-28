@@ -137,7 +137,7 @@ Se il risultato contiene simboli estranei, ricontrolla di aver abilitato la ling
 
 ## Panoramica visiva (Opzionale)
 
-Se preferisci un diagramma rapido del flusso, vedi l'immagine qui sotto. Il testo alt include la nostra parola chiave principale, soddisfacendo i requisiti SEO.
+Se preferisci un diagramma rapido del flusso, vedi l'immagine qui sotto.
 
 ![Diagramma del flusso per migliorare l'accuratezza OCR](/images/ocr-accuracy-flow.png "Diagramma che mostra i passaggi per migliorare l'accuratezza OCR")
 

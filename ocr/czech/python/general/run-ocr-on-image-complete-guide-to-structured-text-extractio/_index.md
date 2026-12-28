@@ -142,8 +142,6 @@ img.show()
 
 ![příklad spuštění OCR na obrázku zobrazující ohraničující rámečky](/images/ocr-bounding-boxes.png "spuštění OCR na obrázku – překrytí ohraničujících rámečků")
 
-Výše uvedený alt text obsahuje **primary keyword**, což splňuje SEO požadavek na atributy alt obrázku.
-
 ## Proč strukturované rozpoznávání OCR převažuje nad jednoduchým extrahováním textu
 
 Možná se ptáte: „Nemohu jen spustit OCR a získat text? Proč se trápit s geometrií?“

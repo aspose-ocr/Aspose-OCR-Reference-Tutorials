@@ -190,8 +190,6 @@ Si también necesitas el texto bruto—para indexación, análisis o simplemente
 
 A continuación se muestra un diagrama de flujo sencillo que asigna cada paso al bloque de código correspondiente. Te ayuda a visualizar cómo el PDF de entrada pasa por el pre‑procesamiento, OCR y finalmente se convierte en un documento buscable.
 
-*El texto alternativo contiene la palabra clave principal para satisfacer el SEO de la imagen.*
-
 ---
 
 ## Preguntas frecuentes y casos límite

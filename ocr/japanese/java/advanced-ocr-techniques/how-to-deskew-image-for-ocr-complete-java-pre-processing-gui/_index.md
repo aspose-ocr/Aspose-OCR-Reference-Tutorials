@@ -200,8 +200,6 @@ If you’d like to see the cleaned image before OCR, you can export it:
 
 [画像のデスクューイング例](https://example.com/cleaned_form.png "Aspose OCR を使用した画像のデスクューイング結果")
 
-The **alt text** includes the primary keyword, satisfying the SEO requirement and helping screen readers.
-
 ## Recap – what we covered  
 
 - **How to deskew image** using `DeskewFilter`.

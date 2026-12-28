@@ -229,8 +229,6 @@ ocrEngine.PreprocessOptions = PreprocessOptions.EnhanceContrast | PreprocessOpti
 
 <img src="https://example.com/ocr-output.png" alt="Run OCR on PNG example output showing extracted invoice text">
 
-*Alt テキストには主要キーワードを含め、SEO 要件を満たしています。*
-
 ---
 
 ## 結論

@@ -133,7 +133,7 @@ Console.WriteLine(ocrResult);
 
 ## 視覺概覽（可選）
 
-如果你想快速瀏覽流程圖，請參考下方圖片。alt 文字已包含主要關鍵字，以符合 SEO 要求。
+如果你想快速瀏覽流程圖，請參考下方圖片。
 
 ![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 

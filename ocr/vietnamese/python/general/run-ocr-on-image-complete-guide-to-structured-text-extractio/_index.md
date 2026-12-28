@@ -152,8 +152,6 @@ img.show()
 
 ![ví dụ chạy OCR trên hình ảnh hiển thị các bounding box](/images/ocr-bounding-boxes.png "chạy OCR trên hình ảnh – lớp phủ bounding box")
 
-Văn bản alt phía trên chứa **primary keyword**, đáp ứng yêu cầu SEO cho thuộc tính alt của hình ảnh.
-
 ---
 
 ## Tại sao Structured OCR Recognition vượt trội so với Trích xuất Văn bản Đơn giản

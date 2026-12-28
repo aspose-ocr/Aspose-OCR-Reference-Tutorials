@@ -169,7 +169,7 @@ Pemrosesan batch adalah skenario dunia nyata yang umum ketika Anda harus **menge
 
 ## Ilustrasi Gambar
 
-Berikut adalah tangkapan layar kecil dari output konsol. Teks alt berisi kata kunci utama, memenuhi persyaratan SEO.
+Berikut adalah tangkapan layar kecil dari output konsol.
 
 ![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
 

@@ -135,7 +135,7 @@ Console.WriteLine(ocrResult);
 
 ## 可视化概览（可选）
 
-如果你更喜欢快速的流程图，请查看下方图片。Alt 文本已包含我们的主要关键词，满足 SEO 要求。
+如果你更喜欢快速的流程图，请查看下方图片。
 
 ![提升 OCR 准确率流程图](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 

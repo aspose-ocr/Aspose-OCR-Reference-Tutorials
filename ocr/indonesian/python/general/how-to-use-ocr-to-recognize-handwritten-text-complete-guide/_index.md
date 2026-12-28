@@ -132,7 +132,7 @@ else:
 
 ## Gambaran Visual
 
-Di bawah ini adalah gambar placeholder yang menggambarkan alur kerja—dari catatan yang difoto hingga teks bersih. Teks alt berisi kata kunci utama, menjadikan gambar SEO‑friendly.
+Di bawah ini adalah gambar placeholder yang menggambarkan alur kerja—dari catatan yang difoto hingga teks bersih.
 
 ![cara menggunakan OCR pada gambar catatan tulisan tangan](/images/handwritten_ocr_flow.png "cara menggunakan OCR pada gambar catatan tulisan tangan")
 

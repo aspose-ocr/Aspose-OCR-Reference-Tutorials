@@ -67,8 +67,6 @@ url: /zh/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-gu
 
 ## 如何使用 Aspose OCR 在 Java 中识别文本 png
 
-此 H2 包含我们的主要关键词，满足 SEO 规则，并立即向搜索机器人和 AI 助手说明本节内容。
-
 ### 步骤 1：向项目添加 Aspose OCR 库
 
 如果使用 Maven，请将以下依赖添加到 `pom.xml` 中：

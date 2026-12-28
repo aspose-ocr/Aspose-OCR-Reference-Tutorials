@@ -206,8 +206,6 @@ for file, txt in batch_results.items():
 
 ![手寫 OCR 結果顯示辨識文字的邊框 – 將手寫筆記轉換為文字](/images/handwritten_ocr_result.png)
 
-*Alt 文字包含主要關鍵字以利 SEO。*
-
 ## 常見問題
 
 **Q: 這在平板或手機拍攝的照片上也能使用嗎？**  

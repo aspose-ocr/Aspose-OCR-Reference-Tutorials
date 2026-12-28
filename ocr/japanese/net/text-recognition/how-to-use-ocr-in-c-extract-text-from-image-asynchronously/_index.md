@@ -38,7 +38,7 @@ url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynch
 
 ## How to Use OCR: ステップバイステップ実装
 
-以下では、プロセスを4つの論理的なステップに分解します。各ステップはそれぞれ H2 見出しを持ち、最初の見出しは SEO 対策として主要キーワードを繰り返しています。
+以下では、プロセスを4つの論理的なステップに分解します。
 
 ### Step 1 – OCR エンジンの初期化 (How to Use OCR)
 

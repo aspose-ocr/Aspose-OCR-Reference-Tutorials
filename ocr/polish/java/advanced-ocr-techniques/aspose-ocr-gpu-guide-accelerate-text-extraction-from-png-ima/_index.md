@@ -213,7 +213,7 @@ Jeśli GPU nie jest dostępne, w ostatniej linii zobaczysz „CPU”.
 
 ## Przegląd wizualny
 
-Poniżej znajduje się szybki diagram przepływu danych — od wczytania PNG po otrzymanie czystego tekstu. Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.
+Poniżej znajduje się szybki diagram przepływu danych — od wczytania PNG po otrzymanie czystego tekstu.
 
 ![aspose ocr gpu workflow – wczytaj obraz, włącz GPU, rozpoznaj tekst]  
 

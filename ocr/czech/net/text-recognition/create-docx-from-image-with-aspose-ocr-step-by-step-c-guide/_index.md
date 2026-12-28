@@ -183,7 +183,7 @@ Každý z nich staví na stejných základních konceptech, které jsme probíra
 
 ## Vizualizace  
 
-Níže je jednoduchý diagram datového toku. Alt text úmyslně obsahuje hlavní klíčové slovo pro přístupnost a SEO.
+Níže je jednoduchý diagram datového toku.
 
 ![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
 

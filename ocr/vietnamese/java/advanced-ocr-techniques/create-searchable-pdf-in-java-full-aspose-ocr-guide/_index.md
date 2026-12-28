@@ -190,8 +190,6 @@ Nếu bạn cũng cần văn bản thô — để lập chỉ mục, phân tích
 
 Dưới đây là một sơ đồ luồng đơn giản ánh xạ mỗi bước tới khối mã tương ứng. Nó giúp bạn hình dung cách PDF đầu vào đi qua quá trình tiền xử lý, OCR, và cuối cùng trở thành tài liệu có thể tìm kiếm.
 
-*Văn bản thay thế chứa từ khóa chính để đáp ứng SEO cho hình ảnh.*
-
 ---
 
 ## Các câu hỏi thường gặp & Trường hợp đặc biệt

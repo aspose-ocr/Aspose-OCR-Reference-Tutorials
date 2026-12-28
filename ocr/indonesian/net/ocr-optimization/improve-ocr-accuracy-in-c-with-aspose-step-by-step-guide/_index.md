@@ -137,7 +137,7 @@ Jika hasilnya mengandung simbol yang tidak diinginkan, periksa kembali bahwa And
 
 ## Gambaran Visual (Opsional)
 
-Jika Anda lebih suka diagram cepat alur, lihat gambar di bawah ini. Teks alt mencakup kata kunci utama kami, memenuhi persyaratan SEO.
+Jika Anda lebih suka diagram cepat alur, lihat gambar di bawah ini.
 
 ![Diagram alur meningkatkan akurasi OCR](/images/ocr-accuracy-flow.png "Diagram yang menunjukkan langkah-langkah untuk meningkatkan akurasi OCR")
 

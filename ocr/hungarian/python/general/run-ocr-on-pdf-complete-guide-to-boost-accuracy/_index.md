@@ -187,7 +187,7 @@ Vedd észre, hogy az AI‑javított verzió kijavította a nullával kevert bet�
 
 ## Opcionális: Visualizing the Process
 
-Az alábbi egyszerű diagram ábrázolja a folyamatot. Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO érdekében.
+Az alábbi egyszerű diagram ábrázolja a folyamatot.
 
 ![Diagram, amely bemutatja az OCR futtatásának lépéseit PDF-en és az OCR pontosságának javítását egy AI post‑processorrel](run-ocr-on-pdf-diagram.png)
 

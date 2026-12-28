@@ -150,8 +150,6 @@ img.show()
 
 ![在圖像上執行 OCR 示例 – 顯示邊界框](/images/ocr-bounding-boxes.png "在圖像上執行 OCR – 邊界框疊加")
 
-上述 alt 文字包含 **主要關鍵字**，符合圖片 alt 屬性的 SEO 要求。
-
 ---
 
 ## 為何結構化 OCR 辨識優於簡單文字提取

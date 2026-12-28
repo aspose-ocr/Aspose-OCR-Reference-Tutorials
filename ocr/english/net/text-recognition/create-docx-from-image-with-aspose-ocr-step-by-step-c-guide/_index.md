@@ -200,7 +200,7 @@ Each of these builds on the same core concepts we covered, so you won’t have t
 
 ## Visual Overview  
 
-Below is a simple diagram of the data flow. The alt text intentionally contains the primary keyword for accessibility and SEO.
+Below is a simple diagram of the data flow.
 
 ![Diagram showing image input → Aspose OCR engine → DOCX output (create docx from image)](ocr-flow.png "OCR flow – create docx from image")
 

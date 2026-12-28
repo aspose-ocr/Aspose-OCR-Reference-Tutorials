@@ -140,7 +140,7 @@ Pokud výsledek stále vypadá rozmazaně, zvažte doladění parametrů `Contra
 
 ## Krok 5 – Vizuální kontrola: Před a po (volitelné)
 
-Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
+Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version.
 
 *Pokud spustíte kód na vlastním obrázku, všimnete si stejného dramatického nárůstu čitelnosti.*
 

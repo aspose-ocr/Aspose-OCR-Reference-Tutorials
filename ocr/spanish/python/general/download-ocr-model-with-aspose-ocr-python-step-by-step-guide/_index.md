@@ -143,8 +143,6 @@ A continuación se muestra un diagrama sencillo que ilustra el flujo desde la co
 
 ![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
 
-*El texto alternativo incluye la palabra clave principal para SEO.*
-
 ---
 
 ## Variaciones comunes y cómo manejarlas

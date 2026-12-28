@@ -210,8 +210,6 @@ for file, txt in batch_results.items():
 
 ![Handwritten OCR result showing bounding boxes around recognized words – convert handwritten note to text](/images/handwritten_ocr_result.png)
 
-*النص البديل يتضمن الكلمة الرئيسية الأساسية لتحسين SEO.*
-
 ## الأسئلة المتكررة
 
 **س: هل يعمل هذا على الأجهزة اللوحية أو الصور الملتقطة بالهاتف؟**  

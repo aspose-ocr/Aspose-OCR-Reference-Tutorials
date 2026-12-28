@@ -140,8 +140,6 @@ El programa hace exactamente lo que describía el fragmento original de cuatro p
 
 ### ## Recognize text PNG with Java OCR
 
-El primer encabezado H2 contiene la palabra clave principal, cumpliendo los requisitos SEO mientras declara claramente el objetivo.
-
 #### Paso 1 – Cargar la imagen para OCR (`load image ocr`)
 
 ```java

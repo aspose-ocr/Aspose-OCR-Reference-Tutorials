@@ -201,8 +201,6 @@ Teraz dowolny klient może wysłać PDF metodą POST i otrzymać tablicę łańc
 
 ## Przegląd wizualny
 
-Poniżej schemat przepływu (główne słowo kluczowe pojawia się w tekście alternatywnym dla SEO):
-
 ![diagram przepływu konwersji ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "diagram przepływu konwersji ocr multi page pdf")
 
 *Diagram przedstawia: Load PDF → Set HTML output → Recognize → Save per‑page HTML.*

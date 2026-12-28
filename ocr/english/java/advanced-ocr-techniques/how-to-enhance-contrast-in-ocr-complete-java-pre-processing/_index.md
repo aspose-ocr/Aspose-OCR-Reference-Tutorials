@@ -150,7 +150,7 @@ If the result still looks fuzzy, consider tweaking the `ContrastEnhancementFilte
 
 ## Step 5 – Visual Check: Before & After (Optional)
 
-Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
+Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version.
 
 *If you run the code on your own image, you’ll notice the same dramatic lift in legibility.*
 

@@ -167,7 +167,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## Ilustracja obrazu
 
-Poniżej znajduje się mały zrzut ekranu wyniku w konsoli. Tekst alternatywny zawiera główne słowo kluczowe, spełniając wymóg SEO.
+Poniżej znajduje się mały zrzut ekranu wyniku w konsoli.
 
 ![przykład rozpoznawania tekstu png](path/to/console_screenshot.png "Wynik w konsoli po uruchomieniu skryptu OCR – rozpoznawanie tekstu png")
 

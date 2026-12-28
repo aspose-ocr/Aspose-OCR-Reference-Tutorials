@@ -199,8 +199,6 @@ class Program
 
 ![Aspose OCR GPU example showing console output with character count](aspose-ocr-gpu-example.png "aspose ocr gpu")
 
-*ข้อความอธิบายภาพรวมรวมคีย์เวิร์ดหลักสำหรับ SEO.*  
-
 ## สรุป
 
 คุณเพิ่งเรียนรู้วิธีใช้ **Aspose OCR GPU** สำหรับการจดจำข้อความด้วย GPU อย่างรวดเร็วใน C#. ด้วยการเริ่มต้นเอนจินด้วย `EnableGpu`, เลือกภาษาที่เหมาะสม, และจัดการสถานการณ์ fallback, คุณจะได้โซลูชันที่มั่นคงทำงานได้ไม่ว่ามีการ์ดกราฟิกหรือไม่  

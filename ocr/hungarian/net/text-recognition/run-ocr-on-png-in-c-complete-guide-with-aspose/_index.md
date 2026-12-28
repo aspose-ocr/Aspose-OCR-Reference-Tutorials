@@ -231,8 +231,6 @@ Igen – a `ocrEngine.RecognizeWithDetails()` egy `OcrResult` objektumok gyűjte
 
 <img src="https://example.com/ocr-output.png" alt="OCR futtatása PNG példakimenet, amely a kinyert számla szöveget mutatja">
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót, ezzel megfelelve az SEO követelményeknek.*
-
 ## Következtetés
 
 Most már egy stabil **run OCR on PNG** munkafolyttal rendelkezel, amely az Aspose.OCR-rel azonnal működik. Ennek a **OCR tutorial C#**-nek a követésével képes vagy **how to extract text**, **read text PNG**, és **recognize text PNG** néhány kódsorral. A motor GPU támogatása, a nyelvi betöltés és az egyszerű API egyaránt ideális megoldássá teszi minden .NET fejlesztő számára, aki képeket kereshető szöveggé szeretne alakítani.

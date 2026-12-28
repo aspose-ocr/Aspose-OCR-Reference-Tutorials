@@ -190,8 +190,6 @@ Jika Anda juga memerlukan teks mentah—untuk pengindeksan, analitik, atau sekad
 
 Berikut adalah diagram alur sederhana yang memetakan setiap langkah ke blok kode yang bersesuaian. Diagram ini membantu Anda memvisualisasikan bagaimana PDF input melewati pra‑pemrosesan, OCR, dan akhirnya menjadi dokumen yang dapat dicari.
 
-*Alt text contains the primary keyword to satisfy image SEO.*
-
 ---
 
 ## Pertanyaan Umum & Kasus Tepi

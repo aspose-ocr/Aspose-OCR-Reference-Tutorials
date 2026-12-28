@@ -38,7 +38,7 @@ url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynch
 
 ## 如何使用 OCR：逐步实现
 
-下面我们将过程拆分为四个逻辑步骤。每个步骤都有自己的 H2 标题，首个标题重复主要关键词以满足 SEO。
+下面我们将过程拆分为四个逻辑步骤。
 
 ### 步骤 1 – 初始化 OCR 引擎（How to Use OCR）
 

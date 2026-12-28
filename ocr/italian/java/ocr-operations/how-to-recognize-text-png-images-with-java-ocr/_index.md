@@ -138,8 +138,6 @@ Il programma fa esattamente ciò che lo snippet originale a quattro passaggi des
 
 ### ## Riconoscere PNG di testo con Java OCR
 
-Il primo header H2 contiene la parola chiave principale, soddisfacendo i requisiti SEO mentre dichiara chiaramente l'obiettivo.
-
 #### Passo 1 – Carica l'immagine per l'OCR (`load image ocr`)
 
 ```java

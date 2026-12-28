@@ -201,7 +201,7 @@ class ConvertImageToText
 
 ## Visual recap
 
-下面是一张占位截图，展示了控制台的输出效果。**alt 文本** 已包含主要关键词以满足 SEO 要求。
+下面是一张占位截图，展示了控制台的输出效果。**
 
 ![将图像转换为文本示例 – 控制台显示阿拉伯语 OCR 结果](convert-image-to-text-example.png)
 

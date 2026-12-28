@@ -181,8 +181,6 @@ If the original image was noisy, you’ll notice far fewer garbled characters co
 
 [Sample input image showing noise before processing – reduce image noise example](https://example.com/images/noisy-scan.png "reduce image noise")
 
-The alt text above contains the **primary keyword**, satisfying SEO while also describing the image for accessibility.
-
 ## Frequently asked questions (FAQs)
 
 **Q: How much noise reduction is too much?**  

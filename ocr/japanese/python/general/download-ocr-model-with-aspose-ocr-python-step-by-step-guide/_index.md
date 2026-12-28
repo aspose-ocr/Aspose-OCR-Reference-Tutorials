@@ -139,8 +139,6 @@ Model is ready at: C:\ocr_models\openai_gpt2
 
 ![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
 
-*Alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ---
 
 ## よくあるバリエーションと対処方法

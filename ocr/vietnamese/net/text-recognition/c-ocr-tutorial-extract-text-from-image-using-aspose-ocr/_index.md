@@ -233,8 +233,6 @@ Nếu muốn thêm hình ảnh minh hoạ trong bài, bạn có thể nhúng ả
 
 ![hướng dẫn c# OCR console output hiển thị văn bản đã trích xuất](/images/ocr-console.png)
 
-*Alt text bao gồm từ khóa chính để đáp ứng SEO.*
-
 ## Câu hỏi thường gặp & Trường hợp đặc biệt
 
 **Q: Có hoạt động trên PDF không?**  

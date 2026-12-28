@@ -233,8 +233,6 @@ Oui—`ocrEngine.RecognizeWithDetails()` renvoie une collection d'objets `OcrRes
 
 <img src="https://example.com/ocr-output.png" alt="Exemple de sortie de Run OCR on PNG montrant le texte de facture extrait">
 
-*Le texte alternatif inclut le mot‑clé principal, répondant aux exigences SEO.*
-
 ---
 
 ## Conclusion

@@ -139,8 +139,6 @@ Program robi dokładnie to, co opisywał oryginalny czterostopniowy fragment, al
 
 ### ## Rozpoznawanie tekstu PNG w Java OCR
 
-Pierwszy nagłówek H2 zawiera główne słowo kluczowe, spełniając wymagania SEO, jednocześnie jasno określając cel.
-
 #### Krok 1 – Wczytaj obraz do OCR (`load image ocr`)
 
 ```java

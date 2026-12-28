@@ -75,7 +75,7 @@ using Aspose.OCR.Models;
 
 ## 第二步 – 获取 OCR 置信度分数和 OCR 边界框
 
-这是本教程的核心。我们将配置引擎，使每个识别的字符都带有 **置信度分数** 和 **边界框**（包围字形的矩形）。此 H2 标题本身已包含主要关键词，满足 SEO 规则。
+这是本教程的核心。我们将配置引擎，使每个识别的字符都带有 **置信度分数** 和 **边界框**（包围字形的矩形）。
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

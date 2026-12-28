@@ -170,8 +170,6 @@ Voici un diagramme simple qui montre le flux du traitement **image to text java*
 
 ![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
 
-*(Le texte alternatif contient le mot‑clé principal, répondant ainsi à l’exigence SEO.)*
-
 ## Tester votre configuration
 
 1. Placez `skewed_noisy.jpg` dans le dossier que vous avez référencé.

@@ -138,8 +138,6 @@ Program ini melakukan persis apa yang dijelaskan oleh cuplikan empat langkah asl
 
 ### ## Mengenali PNG teks dengan Java OCR
 
-Header H2 pertama berisi kata kunci utama, memenuhi persyaratan SEO sekaligus menyatakan tujuan dengan jelas.
-
 #### Langkah 1 – Muat gambar untuk OCR (`load image ocr`)
 
 ```java

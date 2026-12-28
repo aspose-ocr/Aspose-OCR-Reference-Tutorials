@@ -160,7 +160,7 @@ Vous avez maintenant non seulement **exécuté la reconnaissance OCR sur une ima
 
 ## Référence visuelle
 
-Ci-dessous se trouve une capture d'écran factice du résultat console. Le texte alternatif contient intentionnellement le mot‑clé principal à des fins SEO.
+Ci-dessous se trouve une capture d'écran factice du résultat console.
 
 ![Exemple de sortie OCR sur image](example.png "OCR sur image – résultat console affichant le texte hindi reconnu")
 

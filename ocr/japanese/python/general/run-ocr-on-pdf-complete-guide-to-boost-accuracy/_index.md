@@ -185,7 +185,7 @@ AI 強化版がゼロ文字の混同（`Inv0ice` → `Invoice`）や余計な `@
 
 ## Optional: Visualizing the Process
 
-以下はフローを示すシンプルな図です。alt テキストには主要キーワードを入れて SEO に対応しています。
+以下はフローを示すシンプルな図です。
 
 ![PDFでOCRを実行し、AIポストプロセッサでOCR精度を向上させる手順を示す図](run-ocr-on-pdf-diagram.png)
 

@@ -166,8 +166,6 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 ![image to text java 工作流程圖 – 載入圖片、前處理（去斜、二值化）、OCR、輸出文字](image-to-text-java-workflow.png)
 
-*(替代文字已包含主要關鍵字，符合 SEO 要求。)*
-
 ## Testing Your Setup
 
 1. 將 `skewed_noisy.jpg` 放入先前指定的資料夾。

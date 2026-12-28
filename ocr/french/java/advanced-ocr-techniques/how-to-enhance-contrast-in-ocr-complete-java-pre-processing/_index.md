@@ -153,7 +153,7 @@ Si le résultat reste flou, envisagez d’ajuster les paramètres du `ContrastEn
 
 ## Étape 5 – Vérification visuelle : avant & après (optionnel)
 
-Voir, c’est croire. Ci‑dessous se trouve une illustration factice qui compare le fichier original à la version traitée. Le texte alternatif mentionne explicitement le mot‑clé principal pour le SEO.
+Voir, c’est croire. Ci‑dessous se trouve une illustration factice qui compare le fichier original à la version traitée.
 
 *Si vous exécutez le code sur votre propre image, vous remarquerez la même amélioration spectaculaire de la lisibilité.*
 

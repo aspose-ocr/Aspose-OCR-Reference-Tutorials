@@ -153,8 +153,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Il testo alternativo sopra contiene la **primary keyword**, soddisfacendo il requisito SEO per gli attributi alt delle immagini.
-
 ---
 
 ## Perché il riconoscimento OCR strutturato supera la semplice estrazione di testo

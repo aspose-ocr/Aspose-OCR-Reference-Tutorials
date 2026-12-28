@@ -78,7 +78,7 @@ Bu ad alanları, daha sonra ihtiyaç duyacağımız `OcrEngine`, `OcrOptions` ve
 
 ## 2. Adım – OCR güven puanlarını ve OCR sınırlama kutularını alın
 
-Bu, öğreticinin kalbidir. Motoru, tanınan her karakterin **confidence score** ve **bounding box** (glyph'i çevreleyen dikdörtgen) ile gelmesi için yapılandıracağız. H2 başlığı zaten birincil anahtar kelimeyi içeriyor, SEO kuralını karşılıyor.
+Bu, öğreticinin kalbidir. Motoru, tanınan her karakterin **confidence score** ve **bounding box** (glyph'i çevreleyen dikdörtgen) ile gelmesi için yapılandıracağız.
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output

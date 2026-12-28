@@ -131,7 +131,7 @@ else:
 
 ## Vizualizace
 
-Níže je zástupný obrázek, který ilustruje workflow – od vyfocené poznámky po čistý text. Alt text obsahuje hlavní klíčové slovo, což zvyšuje SEO přívětivost obrázku.
+Níže je zástupný obrázek, který ilustruje workflow – od vyfocené poznámky po čistý text.
 
 ![jak použít OCR na obrázku ručně psané poznámky](/images/handwritten_ocr_flow.png "jak použít OCR na obrázku ručně psané poznámky")
 

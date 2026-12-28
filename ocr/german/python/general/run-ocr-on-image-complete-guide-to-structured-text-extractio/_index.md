@@ -143,8 +143,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Der obige Alt‑Text enthält das **primary keyword**, was die SEO‑Anforderung für Bild‑Alt‑Attribute erfüllt.
-
 ## Warum strukturierte OCR-Erkennung die einfache Textextraktion übertrifft
 
 Sie fragen sich vielleicht: „Kann ich nicht einfach OCR ausführen und den Text erhalten? Warum die Geometrie?“.

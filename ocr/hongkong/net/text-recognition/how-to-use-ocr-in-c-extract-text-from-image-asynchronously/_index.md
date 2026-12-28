@@ -38,7 +38,7 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-a
 
 ## How to Use OCR：逐步實作
 
-以下我們將流程分為四個邏輯步驟。每個步驟都有自己的 H2 標題，且第一個標題會重複主要關鍵字以符合 SEO。
+以下我們將流程分為四個邏輯步驟。
 
 ### Step 1 – 初始化 OCR 引擎 (How to Use OCR)
 

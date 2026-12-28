@@ -228,8 +228,6 @@ ocrEngine.PreprocessOptions = PreprocessOptions.EnhanceContrast | PreprocessOpti
 
 <img src="https://example.com/ocr-output.png" alt="在 PNG 上运行 OCR 示例输出，显示提取的发票文本">
 
-*Alt 文本包含主要关键词，满足 SEO 要求。*
-
 ## 结论
 
 现在，你已经拥有一个可靠的 **在 PNG 上运行 OCR** 工作流，使用 Aspose.OCR 开箱即用。通过遵循本 **OCR 教程 C#**，你可以在几行代码内实现 **如何提取文本**、**读取文本 PNG** 和 **识别文本 PNG**。引擎的 GPU 支持、语言加载以及简洁的 API，使其成为任何需要将图像转换为可搜索文本的 .NET 开发者的首选方案。

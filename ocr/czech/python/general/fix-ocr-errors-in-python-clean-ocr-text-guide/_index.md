@@ -197,8 +197,6 @@ Spuštění tohoto testu potvrzuje, že funkce **opravuje chyby OCR** konzistent
 
 ## Ilustrace obrázku
 
-Níže je vizuální náčrt pipeline (primární klíčové slovo se objevuje v alt textu pro SEO).
-
 ![Diagram pipeline pro opravu chyb OCR – ukazuje surový OCR vstupující do post‑processoru, který nahrazuje nulu písmenem O]()
 
 ## Závěr – Co jsme dosáhli

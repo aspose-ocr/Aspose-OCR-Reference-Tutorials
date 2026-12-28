@@ -160,7 +160,7 @@ Nu heb je niet alleen **OCR op afbeelding** uitgevoerd, maar ook een herbruikbar
 
 ## Visuele referentie
 
-Hieronder staat een placeholder‑screenshot van de console‑output. De alt‑tekst bevat opzettelijk het primaire trefwoord voor SEO‑doeleinden.
+Hieronder staat een placeholder‑screenshot van de console‑output.
 
 ![Voorbeeldoutput van OCR op afbeelding](example.png "OCR op afbeelding – console‑resultaat met herkende Hindi‑tekst")
 

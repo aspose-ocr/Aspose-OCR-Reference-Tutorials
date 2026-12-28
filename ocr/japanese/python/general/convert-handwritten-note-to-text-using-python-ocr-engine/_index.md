@@ -206,8 +206,6 @@ OCR 結果を元画像にオーバーレイしたい場合、多くのライブ�
 
 ![Handwritten OCR result showing bounding boxes around recognized words – convert handwritten note to text](/images/handwritten_ocr_result.png)
 
-*Alt text includes the primary keyword for SEO.*
-
 ## よくある質問
 
 **Q: タブレットやスマートフォンで撮影した写真でも使えますか？**  

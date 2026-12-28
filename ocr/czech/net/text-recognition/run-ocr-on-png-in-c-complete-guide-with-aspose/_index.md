@@ -229,8 +229,6 @@ Ano — `ocrEngine.RecognizeWithDetails()` vrací kolekci objektů `OcrResult`
 
 <img src="https://example.com/ocr-output.png" alt="Příklad výstupu OCR na PNG zobrazující extrahovaný text faktury">
 
-*Alt text obsahuje primární klíčové slovo, splňující SEO požadavky.*
-
 ## Závěr
 
 Nyní máte robustní workflow **spustit OCR na PNG**, který funguje ihned po instalaci s Aspose.OCR. Dodržením tohoto **OCR tutorial C#** můžete **jak extrahovat text**, **číst text PNG** a **rozpoznat text PNG** během několika řádků kódu. GPU podpora enginu, načítání jazyků a jednoduché API z něj dělají ideální řešení pro každého .NET vývojáře, který potřebuje převést obrázky na prohledávatelný text.
