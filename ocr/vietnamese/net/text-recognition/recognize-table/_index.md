@@ -188,9 +188,9 @@ A8: Sau khi có được `result.RecognitionText`, bạn có thể phân tích c
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-19  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ---
 

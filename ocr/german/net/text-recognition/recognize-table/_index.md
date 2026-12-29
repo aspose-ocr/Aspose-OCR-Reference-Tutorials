@@ -188,9 +188,9 @@ A8: Nachdem Sie `result.RecognitionText` erhalten haben, können Sie die Zeilen 
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-19  
+**Getestet mit:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ---
 

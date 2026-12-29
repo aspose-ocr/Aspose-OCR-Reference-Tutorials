@@ -189,9 +189,9 @@ A8: Setelah memperoleh `result.RecognitionText`, Anda dapat mem‑parse baris da
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-19  
+**Diuji Dengan:** Aspose.OCR 24.11 for .NET  
+**Penulis:** Aspose  
 
 ---
 

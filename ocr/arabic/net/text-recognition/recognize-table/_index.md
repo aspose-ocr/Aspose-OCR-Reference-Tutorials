@@ -188,9 +188,9 @@ Console.WriteLine(result.RecognitionText);
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-19  
+**تم الاختبار مع:** Aspose.OCR 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ---
 

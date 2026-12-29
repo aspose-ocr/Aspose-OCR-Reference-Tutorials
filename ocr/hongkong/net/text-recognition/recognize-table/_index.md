@@ -187,9 +187,9 @@ A8: 取得 `result.RecognitionText` 後，您可解析行列並使用標準 .NET
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-06-19  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ---
 

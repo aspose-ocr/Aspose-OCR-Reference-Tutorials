@@ -179,9 +179,9 @@ A8: Αφού λάβετε το `result.RecognitionText`, μπορείτε να �
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-19  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ---
 

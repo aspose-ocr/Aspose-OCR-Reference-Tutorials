@@ -189,9 +189,9 @@ A8: Après avoir obtenu `result.RecognitionText`, vous pouvez analyser les ligne
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-19  
+**Testé avec :** Aspose.OCR 24.11 for .NET  
+**Auteur :** Aspose  
 
 ---
 
